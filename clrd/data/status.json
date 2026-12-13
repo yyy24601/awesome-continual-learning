@@ -1,11 +1,11 @@
 {
-  "arxiv_id": 3426,
+  "arxiv_id": 4200,
   "doi": 351,
-  "identity_review": 222,
-  "metadata_verified": 3406,
-  "paper_url": 4370,
+  "identity_review": 231,
+  "metadata_verified": 4177,
+  "paper_url": 5099,
   "raw_seed_records": 4245,
-  "records": 4513,
+  "records": 5242,
   "scope": "all venues, no rank filter",
   "source_counts": {
     "ContinualAI/continual-learning-papers": 329,
@@ -22,7 +22,7 @@
     "UConn-DSIS/Survey-of-Continual-Learning-on-Graphs": 10,
     "Wang-ML-Lab/llm-continual-learning-survey": 205,
     "YuyangSunshine/Awesome-Continual-learning-of-Vision-Language-Models": 96,
-    "arXiv": 3281,
+    "arXiv": 4056,
     "erfanMhi/awesome-continual-representation-learning": 3,
     "feifeiobama/Awesome-Continual-Learning": 324,
     "jhairgallardo/awesome-continual-self-supervised-learning": 117,
@@ -37,9 +37,9 @@
   },
   "sources": {
     "arXiv": {
-      "complete": false,
+      "complete": true,
       "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 1000
+      "parsed": 874
     },
     "crossref:catastrophic forgetting": {
       "complete": false,
@@ -51,13 +51,12 @@
     },
     "crossref:continual learning": {
       "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 7
+      "error_type": "HTTPError",
+      "http_status": 429
     },
     "crossref:lifelong learning": {
       "complete": false,
-      "error_type": "HTTPError",
-      "http_status": 429
+      "skipped": "provider rate limit or time budget"
     }
   },
   "terms": [
@@ -67,7 +66,7 @@
     "catastrophic forgetting"
   ],
   "venue_counts": {
-    "(unresolved)": 318,
+    "(unresolved)": 303,
     "27th Conference of the Oriental COCOSDA International Committee for the Co-ordination and Standardisation of Speech Databases and Assessment Techniques (O-COCOSDA)": 2,
     "30th European Signal Processing Conference (EUSIPCO)": 1,
     "A preliminary version of this work was presented at the Federated L": 1,
@@ -339,18 +338,18 @@
     "Zenodo preprint": 1,
     "and Christian Henning": 1,
     "and Eden Belouadah": 1,
-    "arXiv": 2297,
+    "arXiv": 3041,
     "arXiv21": 1,
     "arXiv22": 3,
     "arXiv23": 7,
     "bioRxiv": 1
   },
   "venue_review": 85,
-  "venue_unresolved": 318,
+  "venue_unresolved": 303,
   "warning": "Provisional candidates; no rank, venue, citation or open-access exclusion. Source coverage is not proof of exhaustiveness.",
   "window": [
-    "2026-07-01",
-    "2026-12-13"
+    "2025-01-01",
+    "2025-06-30"
   ],
   "year_counts": {
     "1980": 1,
@@ -383,9 +382,9 @@
     "2022": 236,
     "2023": 285,
     "2024": 447,
-    "2025": 414,
+    "2025": 1144,
     "2026": 2329,
-    "unknown": 180
+    "unknown": 179
   },
-  "year_unknown": 180
+  "year_unknown": 179
 }
