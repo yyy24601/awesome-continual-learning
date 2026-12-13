@@ -1,0 +1,53 @@
+# Few Shot Learning — page 10
+
+[Topic index](README.md) · [All libraries](../README.md)
+
+| Paper | Year | Venue | CCF | ICORE | Status |
+|---|---:|---|---|---|---|
+| [Optimized Generic Feature Learning for Few-shot Classification across Domains](https://arxiv.org/abs/2001.07926) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
+| [A Closer Look at Few-shot Classification](https://arxiv.org/abs/1904.04232) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
+| [Adaptive Cross-Modal Few-Shot Learning](https://arxiv.org/abs/1902.07104) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Fast and Flexible Multi-Task Classification Using Conditional Neural Adaptive Processes](https://arxiv.org/abs/1906.07697) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
+| [Meta-Dataset: A Dataset of Datasets for Learning to Learn from Few Examples](https://arxiv.org/abs/1903.03096) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
+| [Shaping Visual Representations with Language for Few-shot Classification](https://arxiv.org/abs/1911.02683) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
+| [Dynamic Few-Shot Visual Learning without Forgetting](https://arxiv.org/abs/1804.09458) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Low-Shot Learning from Imaginary Data](https://arxiv.org/abs/1801.05401) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [TADAM: Task dependent adaptive metric for improved few-shot learning](https://arxiv.org/abs/1805.10123) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Unsupervised Meta-Learning For Few-Shot Image Classification](https://arxiv.org/abs/1811.11819) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Active One-shot Learning](https://arxiv.org/abs/1702.06559) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [A Simple Neural Attentive Meta-Learner](https://arxiv.org/abs/1707.03141) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Data Augmentation Generative Adversarial Networks](https://arxiv.org/abs/1711.04340) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Few-Shot Image Recognition by Predicting Parameters from Activations](https://arxiv.org/abs/1706.03466) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Few-Shot Learning with Graph Neural Networks](https://arxiv.org/abs/1711.04043) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Generative Adversarial Residual Pairwise Networks for One Shot Learning](https://arxiv.org/abs/1703.08033) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Low-Shot Learning with Imprinted Weights](https://arxiv.org/abs/1712.07136) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Meta Networks](https://arxiv.org/abs/1703.00837) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks](https://arxiv.org/abs/1703.03400) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Prototypical Networks for Few-shot Learning](https://arxiv.org/abs/1703.05175) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Transfer of View-manifold Learning to Similarity Perception of Novel Objects](https://arxiv.org/abs/1704.00033) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Low-shot Visual Recognition by Shrinking and Hallucinating Features](https://arxiv.org/abs/1606.02819) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Matching Networks for One Shot Learning](https://arxiv.org/abs/1606.04080) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [One-shot Learning with Memory-Augmented Neural Networks](https://arxiv.org/abs/1605.06065) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Towards a Neural Statistician](https://arxiv.org/abs/1606.02185) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Active One-shot Learning &#91;Woodward et al. 2017](https://arxiv.org/abs/1702.06559) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Adaptive Cross-Modal Few-Shot Learning &#91;Xing et al. 2019](https://arxiv.org/abs/1902.07104) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [A Simple Neural Attentive Meta-Learner &#91;Mishra et al. 2018](https://arxiv.org/abs/1707.03141) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Data Augmentation Generative Adversarial Networks &#91;Antoniou et al. 2018](https://arxiv.org/abs/1711.04340) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Dynamic Few-Shot Visual Learning without Forgetting &#91;Gidaris &amp; Komodakis 2018](https://arxiv.org/abs/1804.09458) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Few-Shot Image Recognition by Predicting Parameters from Activations &#91;Qiao et al. 2017](https://arxiv.org/abs/1706.03466) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Few-Shot Learning with Graph Neural Networks &#91;Garcia &amp; Bruna 2018](https://arxiv.org/abs/1711.04043) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Generative Adversarial Residual Pairwise Networks for One Shot Learning &#91;Mehrota &amp; Dukkipatti 2017](https://arxiv.org/abs/1703.08033) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Learning to Compare: Relation Network for Few-Shot Learning &#91;Sung et al. 2018](https://arxiv.org/abs/1711.06025) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Low-Shot Learning from Imaginary Data &#91;Wang et al. 2018](https://arxiv.org/abs/1801.05401) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Low-Shot Learning with Imprinted Weights &#91;Qi et al. 2018](https://arxiv.org/abs/1712.07136) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Low-shot Visual Recognition by Shrinking and Hallucinating Features &#91;Hariharan, Girshick 2017](https://arxiv.org/abs/1606.02819) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Matching Networks for One Shot Learning &#91;Vinyals et al. 2017](https://arxiv.org/abs/1606.04080) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Meta Networks &#91;Munkhdalai &amp; Yu 2017](https://arxiv.org/abs/1703.00837) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks &#91;Finn et al. 2017](https://arxiv.org/abs/1703.03400) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [One-shot Learning with Memory-Augmented Neural Networks &#91;Santoro 2016](https://arxiv.org/abs/1605.06065) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Optimization as a Model for Few-Shot Learning &#91;Ravi, Larochelle 2017](https://openreview.net/pdf?id=rJY0-Kcll) | Unknown | Unknown | — | — | Candidate |
+| [Prototypical Networks for Few-shot Learning &#91;Snell et al. 2017](https://arxiv.org/abs/1703.05175) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [TADAM: Task dependent adaptive metric for improved few-shot learning &#91;Oreshkin et al. 2019](https://arxiv.org/abs/1805.10123) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Towarads a Neural Statistician &#91;Edwards &amp; Storkey 2017](https://arxiv.org/abs/1606.02185) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Transfer of View-Manifold Learning to Similarity Perception of Novel Objects &#91;Lin et al. 2017](https://arxiv.org/abs/1704.00033) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| [Unsupervised Meta-Learning for Few-Shot Image and Video Classification &#91;Khodadadeh et al. 2018](https://arxiv.org/abs/1811.11819) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict |

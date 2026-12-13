@@ -1,0 +1,12 @@
+# Graph Learning — page 15
+
+[Topic index](README.md) · [All libraries](../README.md)
+
+| Paper | Year | Venue | CCF | ICORE | Status |
+|---|---:|---|---|---|---|
+| [Deep Convolutional Networks on Graph-Structured Data](https://arxiv.org/abs/1506.05163) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
+| [Diffusion-Convolutional Neural Networks](https://arxiv.org/abs/1511.02136) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
+| [Gated Graph Sequence Neural Networks](https://arxiv.org/abs/1511.05493) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
+| [Structural-RNN: Deep Learning on Spatio-Temporal Graphs](https://arxiv.org/abs/1511.05298) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
+| [Unsupervised Visual Representation Learning by Context Prediction](https://arxiv.org/abs/1505.05192) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
+| [Spectral Networks and Locally Connected Networks on Graphs](https://arxiv.org/abs/1312.6203) | 2013 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
