@@ -1,4 +1,4 @@
-name: RRL and Mechanism Library bootstrap
+name: RRL and Mechanism Library V2 bulk bootstrap
 on:
   push:
     branches: [clrd-automation]
@@ -12,32 +12,42 @@ jobs:
   bootstrap:
     if: github.repository == 'yyy24601/awesome-continual-learning'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 55
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - name: Validate cross-library logic and seed integrity
+        with:
+          ref: clrd-automation
+          fetch-depth: 0
+      - name: Validate V2
         run: python -m unittest discover -s clrd/related -p 'test_*.py' -v
-      - name: Build unified related catalog
-        run: python clrd/related/library.py refresh --arxiv-limit 0 --crossref-limit 0
-      - name: Sync initial catalog
+      - name: Re-run prior audit and checkpoint
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add clrd/related/data/catalog.jsonl clrd/related/data/status.json clrd/related/COVERAGE.md
-          if ! git diff --cached --quiet; then
-            git commit -m 'Build RRL and Mechanism Library initial catalog'
-            git push origin HEAD:refs/heads/clrd-automation
-          fi
-      - name: Audit first metadata batch and discover recent papers
+          python clrd/related/bulk.py --pages 0 --seconds 0 --verify 450 --crossref-verify 35
+          bash clrd/related/sync.sh 'Recover initial audit in V2 catalog'
+      - name: Recover unparsed source identifiers
         run: |
-          python clrd/related/library.py refresh --discover --arxiv-limit 450 --crossref-limit 35
-          python -m unittest discover -s clrd/related -p 'test_*.py' -v
-      - name: Sync audited catalog
+          python clrd/related/recover_sources.py
+          python clrd/related/bulk.py --pages 0 --seconds 0
+          bash clrd/related/sync.sh 'Import source identifier recovery'
+      - name: Large multi-topic discovery batch
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: |
-          git add clrd/related/data/catalog.jsonl clrd/related/data/status.json clrd/related/data/discovery_state.json clrd/related/data/discovery_history.jsonl clrd/related/COVERAGE.md
-          if ! git diff --cached --quiet; then
-            git commit -m 'Verify first related research metadata batch'
-            git push origin HEAD:refs/heads/clrd-automation
-          fi
+          python clrd/related/bulk.py --pages 100 --seconds 1200 --verify 150 --crossref-verify 25
+          bash clrd/related/sync.sh 'V2 bulk bibliography discovery'
+      - name: Preserve generated results even if Git sync fails
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: related-v2-checkpoint
+          path: |
+            clrd/related/data/catalog_shards/
+            clrd/related/data/catalog_index.json
+            clrd/related/data/pages/
+            clrd/related/data/*status.json
+            clrd/related/data/*state.json
+            clrd/related/data/source_recovery.jsonl
+            clrd/related/COVERAGE.md
+          retention-days: 14
