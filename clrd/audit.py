@@ -77,6 +77,13 @@ def apply_crossref(row,recs):
     matched(row,"Crossref",same[0])
 def rank_labels(rows):
     refs=json.loads((DATA/"rank_reference_2026.json").read_text())
+    indexes={}
+    for ref in refs:
+        index={}
+        for e in ref["entries"]:
+            for k in {canon(e.get("abbreviation")),canon(e.get("name"))}-{""}:
+                index.setdefault(k,[]).append(e)
+        indexes[ref["scheme"]]=index
     for row in rows:
         v=row.get("venue_normalized")
         row["rank_matches"]={}
@@ -84,10 +91,11 @@ def rank_labels(rows):
             scheme=ref["scheme"]; field="ccf_rank" if scheme=="CCF" else "icore_rank"
             row[field]=None
             if not v or row.get("venue_review") or "workshop" in v.lower() or v=="arXiv": continue
-            matches=[e for e in ref["entries"] if canon(v) in {canon(e.get("abbreviation")),canon(e.get("name"))}]
+            index=indexes[scheme]
+            matches=index.get(canon(v),[])
             if not matches:
                 aliases={"CSUR":"ACM Computing Surveys","ACM MM":"ACM Multimedia","ECML PKDD":"European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases"}
-                if v in aliases: matches=[e for e in ref["entries"] if canon(aliases[v])==canon(e.get("name"))]
+                if v in aliases: matches=index.get(canon(aliases[v]),[])
             ranks={e["rank"] for e in matches}
             if len(ranks)==1:
                 row[field]=next(iter(ranks))
