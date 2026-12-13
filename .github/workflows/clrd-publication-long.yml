@@ -9,11 +9,14 @@ concurrency:
   group: clrd-data-writer
   cancel-in-progress: false
 jobs:
-  recover:
+  segment_1:
+    name: Recovery segment 1 of 5
     runs-on: ubuntu-latest
-    timeout-minutes: 345
+    timeout-minutes: 315
     permissions:
       contents: write
+    outputs:
+      stop: ${{ steps.recover.outputs.stop }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -24,24 +27,27 @@ jobs:
           python -m py_compile clrd/related/publication_long.py clrd/related/publication_overlay.py
           python -m unittest discover -s clrd -p 'test_*.py'
       - name: Resume six bounded batches and publish checkpoints
+        id: recover
         shell: bash
         run: |
           set -euo pipefail
+          echo "stop=false" >> "$GITHUB_OUTPUT"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for batch in 1 2 3 4 5 6; do
-            echo "Extended recovery batch $batch of 6"
-            python clrd/related/publication_long.py --minutes 52 --limit 1450
+            echo "Segment 1/5, batch $batch/6"
+            python clrd/related/publication_long.py --minutes 48 --limit 1450
             python clrd/related/build_browser.py
             git add clrd/related/data/publication_evidence.json clrd/related/data/publication_status.json clrd/related/data/publication_long_state.json clrd/browse
             if ! git diff --cached --quiet; then
-              git commit -m "Extended publication recovery checkpoint $batch"
+              git commit -m "24h publication recovery segment 1 checkpoint $batch"
               git fetch origin clrd-automation
               git rebase FETCH_HEAD
               git push origin HEAD:refs/heads/clrd-automation
             fi
             if python -c 'import json,sys; b=json.load(open("clrd/related/data/publication_long_state.json"))["batches"][-1]; sys.exit(0 if not b["counts"].get("titles_attempted") or len(b["disabled_providers"])==2 else 1)'; then
               echo "No actionable titles or both providers unavailable; stop rather than waste requests."
+              echo "stop=true" >> "$GITHUB_OUTPUT"
               break
             fi
           done
@@ -49,7 +55,227 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: extended-publication-recovery
+          name: extended-publication-recovery-segment-1
+          path: |
+            clrd/related/data/publication_evidence.json
+            clrd/related/data/publication_status.json
+            clrd/related/data/publication_long_state.json
+            clrd/browse/stats.json
+          retention-days: 14
+  segment_2:
+    name: Recovery segment 2 of 5
+    needs: segment_1
+    if: needs.segment_1.outputs.stop != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 315
+    permissions:
+      contents: write
+    outputs:
+      stop: ${{ steps.recover.outputs.stop }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: clrd-automation
+          fetch-depth: 0
+      - name: Validate recovery modules
+        run: |
+          python -m py_compile clrd/related/publication_long.py clrd/related/publication_overlay.py
+          python -m unittest discover -s clrd -p 'test_*.py'
+      - name: Resume six bounded batches and publish checkpoints
+        id: recover
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo "stop=false" >> "$GITHUB_OUTPUT"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for batch in 1 2 3 4 5 6; do
+            echo "Segment 2/5, batch $batch/6"
+            python clrd/related/publication_long.py --minutes 48 --limit 1450
+            python clrd/related/build_browser.py
+            git add clrd/related/data/publication_evidence.json clrd/related/data/publication_status.json clrd/related/data/publication_long_state.json clrd/browse
+            if ! git diff --cached --quiet; then
+              git commit -m "24h publication recovery segment 2 checkpoint $batch"
+              git fetch origin clrd-automation
+              git rebase FETCH_HEAD
+              git push origin HEAD:refs/heads/clrd-automation
+            fi
+            if python -c 'import json,sys; b=json.load(open("clrd/related/data/publication_long_state.json"))["batches"][-1]; sys.exit(0 if not b["counts"].get("titles_attempted") or len(b["disabled_providers"])==2 else 1)'; then
+              echo "No actionable titles or both providers unavailable; stop rather than waste requests."
+              echo "stop=true" >> "$GITHUB_OUTPUT"
+              break
+            fi
+          done
+      - name: Preserve latest recovery checkpoint
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: extended-publication-recovery-segment-2
+          path: |
+            clrd/related/data/publication_evidence.json
+            clrd/related/data/publication_status.json
+            clrd/related/data/publication_long_state.json
+            clrd/browse/stats.json
+          retention-days: 14
+  segment_3:
+    name: Recovery segment 3 of 5
+    needs: segment_2
+    if: needs.segment_2.outputs.stop != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 315
+    permissions:
+      contents: write
+    outputs:
+      stop: ${{ steps.recover.outputs.stop }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: clrd-automation
+          fetch-depth: 0
+      - name: Validate recovery modules
+        run: |
+          python -m py_compile clrd/related/publication_long.py clrd/related/publication_overlay.py
+          python -m unittest discover -s clrd -p 'test_*.py'
+      - name: Resume six bounded batches and publish checkpoints
+        id: recover
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo "stop=false" >> "$GITHUB_OUTPUT"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for batch in 1 2 3 4 5 6; do
+            echo "Segment 3/5, batch $batch/6"
+            python clrd/related/publication_long.py --minutes 48 --limit 1450
+            python clrd/related/build_browser.py
+            git add clrd/related/data/publication_evidence.json clrd/related/data/publication_status.json clrd/related/data/publication_long_state.json clrd/browse
+            if ! git diff --cached --quiet; then
+              git commit -m "24h publication recovery segment 3 checkpoint $batch"
+              git fetch origin clrd-automation
+              git rebase FETCH_HEAD
+              git push origin HEAD:refs/heads/clrd-automation
+            fi
+            if python -c 'import json,sys; b=json.load(open("clrd/related/data/publication_long_state.json"))["batches"][-1]; sys.exit(0 if not b["counts"].get("titles_attempted") or len(b["disabled_providers"])==2 else 1)'; then
+              echo "No actionable titles or both providers unavailable; stop rather than waste requests."
+              echo "stop=true" >> "$GITHUB_OUTPUT"
+              break
+            fi
+          done
+      - name: Preserve latest recovery checkpoint
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: extended-publication-recovery-segment-3
+          path: |
+            clrd/related/data/publication_evidence.json
+            clrd/related/data/publication_status.json
+            clrd/related/data/publication_long_state.json
+            clrd/browse/stats.json
+          retention-days: 14
+  segment_4:
+    name: Recovery segment 4 of 5
+    needs: segment_3
+    if: needs.segment_3.outputs.stop != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 315
+    permissions:
+      contents: write
+    outputs:
+      stop: ${{ steps.recover.outputs.stop }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: clrd-automation
+          fetch-depth: 0
+      - name: Validate recovery modules
+        run: |
+          python -m py_compile clrd/related/publication_long.py clrd/related/publication_overlay.py
+          python -m unittest discover -s clrd -p 'test_*.py'
+      - name: Resume six bounded batches and publish checkpoints
+        id: recover
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo "stop=false" >> "$GITHUB_OUTPUT"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for batch in 1 2 3 4 5 6; do
+            echo "Segment 4/5, batch $batch/6"
+            python clrd/related/publication_long.py --minutes 48 --limit 1450
+            python clrd/related/build_browser.py
+            git add clrd/related/data/publication_evidence.json clrd/related/data/publication_status.json clrd/related/data/publication_long_state.json clrd/browse
+            if ! git diff --cached --quiet; then
+              git commit -m "24h publication recovery segment 4 checkpoint $batch"
+              git fetch origin clrd-automation
+              git rebase FETCH_HEAD
+              git push origin HEAD:refs/heads/clrd-automation
+            fi
+            if python -c 'import json,sys; b=json.load(open("clrd/related/data/publication_long_state.json"))["batches"][-1]; sys.exit(0 if not b["counts"].get("titles_attempted") or len(b["disabled_providers"])==2 else 1)'; then
+              echo "No actionable titles or both providers unavailable; stop rather than waste requests."
+              echo "stop=true" >> "$GITHUB_OUTPUT"
+              break
+            fi
+          done
+      - name: Preserve latest recovery checkpoint
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: extended-publication-recovery-segment-4
+          path: |
+            clrd/related/data/publication_evidence.json
+            clrd/related/data/publication_status.json
+            clrd/related/data/publication_long_state.json
+            clrd/browse/stats.json
+          retention-days: 14
+  segment_5:
+    name: Recovery segment 5 of 5
+    needs: segment_4
+    if: needs.segment_4.outputs.stop != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 315
+    permissions:
+      contents: write
+    outputs:
+      stop: ${{ steps.recover.outputs.stop }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: clrd-automation
+          fetch-depth: 0
+      - name: Validate recovery modules
+        run: |
+          python -m py_compile clrd/related/publication_long.py clrd/related/publication_overlay.py
+          python -m unittest discover -s clrd -p 'test_*.py'
+      - name: Resume six bounded batches and publish checkpoints
+        id: recover
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo "stop=false" >> "$GITHUB_OUTPUT"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for batch in 1 2 3 4 5 6; do
+            echo "Segment 5/5, batch $batch/6"
+            python clrd/related/publication_long.py --minutes 48 --limit 1450
+            python clrd/related/build_browser.py
+            git add clrd/related/data/publication_evidence.json clrd/related/data/publication_status.json clrd/related/data/publication_long_state.json clrd/browse
+            if ! git diff --cached --quiet; then
+              git commit -m "24h publication recovery segment 5 checkpoint $batch"
+              git fetch origin clrd-automation
+              git rebase FETCH_HEAD
+              git push origin HEAD:refs/heads/clrd-automation
+            fi
+            if python -c 'import json,sys; b=json.load(open("clrd/related/data/publication_long_state.json"))["batches"][-1]; sys.exit(0 if not b["counts"].get("titles_attempted") or len(b["disabled_providers"])==2 else 1)'; then
+              echo "No actionable titles or both providers unavailable; stop rather than waste requests."
+              echo "stop=true" >> "$GITHUB_OUTPUT"
+              break
+            fi
+          done
+      - name: Preserve latest recovery checkpoint
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: extended-publication-recovery-segment-5
           path: |
             clrd/related/data/publication_evidence.json
             clrd/related/data/publication_status.json
