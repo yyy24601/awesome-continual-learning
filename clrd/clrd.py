@@ -160,7 +160,7 @@ def openalex(term,start,end,key,pages):
     cursor="*"; out=[]
     for _ in range(pages):
         p=json.loads(get("https://api.openalex.org/works",{"search":term,"filter":f"from_publication_date:{start},to_publication_date:{end}",
-          "per_page":100,"cursor":cursor,"api_key":key,"select":"id,doi,display_name,publication_year,publication_date,authorships,primary_location,type,is_retracted"}))
+          "per_page":100,"cursor":cursor,**({"api_key":key} if key else {}),"select":"id,doi,display_name,publication_year,publication_date,authorships,primary_location,type,is_retracted"}))
         batch=p.get("results",[])
         for w in batch:
             loc=w.get("primary_location") or {}; src=loc.get("source") or {}
@@ -245,11 +245,9 @@ def refresh(args):
                 ingest(repo,lambda repo=repo:(ix.curated_extra(get("https://raw.githubusercontent.com/"+repo+"/HEAD/README.md"),repo),True))
         if "arxiv" in requested: ingest("arXiv",lambda:arxiv(start,end,args.pages))
         if "openalex" in requested:
-            key=os.environ.get("OPENALEX_API_KEY")
-            if key:
-                for term in selected: ingest("OpenAlex:"+term,lambda term=term:openalex(term,start,end,key,args.pages))
-            else:
-                report["sources"]["OpenAlex"]={"complete":False,"skipped":"no free API key configured"}
+            key=os.environ.get("OPENALEX_API_KEY","")
+            # Official API permits a limited keyless budget. Fail closed on 429/403.
+            for term in selected: ingest("OpenAlex:"+term,lambda term=term:openalex(term,start,end,key,args.pages))
         for name,fn in [("crossref",ix.crossref_search),("dblp",ix.dblp_search),("semantic",ix.semantic_search),("openreview",ix.openreview_search)]:
             if name in requested:
                 for term in selected: ingest(name+":"+term,lambda term=term,fn=fn:fn(term,start,end,args.pages))
@@ -257,7 +255,7 @@ def refresh(args):
             checked=matched=0
             for r in rows:
                 if checked>=args.crossref or time.monotonic()>deadline: break
-                if r.get("doi") or r.get("crossref_checked"): continue
+                if r.get("doi") or r.get("crossref_checked") or r.get("audit",{}).get("Crossref"): continue
                 try:
                     ok=crossref(r); r["crossref_checked"]=True; checked+=1; matched+=int(ok); time.sleep(.25)
                 except Exception as e:
