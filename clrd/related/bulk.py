@@ -104,7 +104,8 @@ def normalized_record(r):
     return r
 def materialize(state,verify_limit=0,crossref_limit=0):
     seeds=[r for f in lib.SEEDS for r in lib.load(DATA/f)]
-    old=lib.load(lib.CAT)
+    old=lib.catalog_rows()
+    seeds+=lib.load(DATA/"source_recovery.jsonl")
     pages=[r for f in sorted(RAW.glob("*.jsonl")) for r in lib.load(f)]
     rows=lib.merge([normalized_record(r) for r in old+seeds+pages])
     checked,errors=lib.verify(rows,verify_limit,crossref_limit)
@@ -125,6 +126,7 @@ def materialize(state,verify_limit=0,crossref_limit=0):
     s["version"]="2.0";s["bulk_raw_rows"]=len(pages)
     s["catalog_format"]="catalog_shards/*.jsonl"
     save(lib.STATUS,s)
+    with (lib.HERE/"COVERAGE.md").open("a") as f:f.write("\nV2 catalog: `data/catalog_shards/`, indexed by `data/catalog_index.json`. See `data/bulk_status.json` for query-window coverage. Legacy catalog is a V1 snapshot.\n")
     return s
 def sync_progress(state):
     save(STATE,state)
@@ -135,11 +137,12 @@ def run(args):
     providers=args.providers.split(",");plan(state,today,providers)
     # Fairness: choose least-served topic/provider pair, then recent/newest unfinished window.
     # No paper-count ceiling. Limits are per run, with a persistent task/page cursor.
-    counts=Counter((t["topic"],t["provider"]) for t in state["tasks"].values() for _ in range(t.get("pages",0)))
+    counts=Counter()
+    for t in state["tasks"].values():counts[(t["topic"],t["provider"])]+=t.get("pages",0)
     done=0;events=[];blocked=set();deadline=time.monotonic()+args.seconds
     attempted=set()
     while done<args.pages and time.monotonic()<deadline:
-        choices=[(k,t) for k,t in state["tasks"].items() if t["provider"] in providers and t["provider"] not in blocked and t["state"] in ("pending","partial","error") and k not in attempted and (not t.get("retry_after") or t["retry_after"]<=str(today))]
+        choices=[(k,t) for k,t in state["tasks"].items() if t["provider"] in providers and t["provider"] not in blocked and (t["provider"]!="openalex" or os.getenv("OPENALEX_API_KEY") or not t.get("cursor")) and t["state"] in ("pending","partial","error") and k not in attempted and (not t.get("retry_after") or t["retry_after"]<=str(today))]
         if not choices:break
         k,t=min(choices,key=lambda pair:(counts[(pair[1]["topic"],pair[1]["provider"])],pair[1]["state"]=="error",pair[1]["mode"]!="recent",-day(pair[1]["end"]).toordinal(),pair[1]["pages"],lib.BY_TOPIC[pair[1]["topic"]]["priority"],pair[0]))
         t["attempts"]+=1;done+=1
@@ -155,7 +158,7 @@ def run(args):
             if not complete and (t["provider"]=="arxiv" and t["offset"]>=10000 or t["provider"] in ("crossref","openalex") and t["pages"]>=5):
                 if not split(state,t):t["state"]="capped"
             if t["provider"]=="openalex" and not os.getenv("OPENALEX_API_KEY") and not complete:
-                t["state"]="partial";t["retry_after"]=str(today+dt.timedelta(days=1));blocked.add("openalex")
+                t["state"]="partial";t["needs_free_key"]=True
             events.append({"task":k,"topic":t["topic"],"provider":t["provider"],"returned":len(rows),"scanned":scanned,"state":t["state"],"reported_total":total})
         except Exception as e:
             code=getattr(e,"code",None);t["last_error"]={"type":type(e).__name__,"http_status":code};t["state"]="error"
