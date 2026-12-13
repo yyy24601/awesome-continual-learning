@@ -46,7 +46,7 @@ def parse(raw,url,venue,year):
     if isinstance(raw,bytes):raw=raw.decode("utf8",errors="replace")
     p=Links();p.feed(raw);found=[]
     for href,label,ptitle in p.results:
-        if venue=="NeurIPS" and re.search(r"/hash/[^/]+-Abstract(?:-Conference|-Datasets_and_Benchmarks|-Datasets-and-Benchmarks)?\.html(?:$|\?)",href,re.I):title=label
+        if venue in ("NeurIPS","ICLR") and re.search(r"/hash/[^/]+-Abstract(?:-Conference|-Datasets_and_Benchmarks|-Datasets-and-Benchmarks)?\.html(?:$|\?)",href,re.I):title=label
         elif venue in ("CVPR","ICCV","WACV") and re.search(r"_paper\.html(?:$|\?)",href,re.I):title=label
         elif venue=="ECCV":
             m=re.search(r"/?papers/eccv_(20\d{2})/[^?]+/html/[^?]+_paper\.php(?:$|\?)",href,re.I)
@@ -96,6 +96,16 @@ def main():
     for title,aid,venue,year,url in ANCHORS:
         add(data,dict(title=title,arxiv_id=aid,venue=venue,year=year,url=url,method="official_paper_page"))
     sources=[]
+    # Direct publisher volumes avoid the OpenReview API's repeated HTTP 403.
+    for y in (2026,2025,2024):
+        sources.append(("ICLR",y,f"https://proceedings.iclr.cc/paper_files/paper/{y}"))
+    sources.append(("NeurIPS",2025,"https://proceedings.neurips.cc/paper_files/paper/2025/vol38-main-conference"))
+    sources.append(("ICML",2026,"https://proceedings.mlr.press/v306/"))
+    sources.append(("ICML",2016,"https://proceedings.mlr.press/v48/"))
+    # Retry legacy CVF with the actual historical CGI endpoint.
+    for v,y in [("CVPR",2018),("CVPR",2019),("CVPR",2020),("ICCV",2019)]:
+        sources.append((v,y,f"https://openaccess.thecvf.com/{v}{y}.py"))
+        sources.append((v,y,f"https://openaccess.thecvf.com/{v}{y}.py?day=all"))
     # One official ECVA index contains multiple editions; derive year from the paper URL.
     sources.append(("ECCV",2024,"https://www.ecva.net/papers.php"))
     # Earlier CVF indexes use the old URL structure (without the day query).
@@ -129,7 +139,7 @@ def main():
         base="https://api2.openreview.net/notes" if year>=2024 else "https://api.openreview.net/notes"
         source=base+"?content.venueid="+venueid
         s=data["sources"].get(source,{})
-        if s.get("state")=="parsed":continue
+        if s.get("state")=="parsed" or (s.get("http_status")==403):continue
         offset=s.get("offset",0);count=s.get("titles",0);hits=s.get("matched_catalog_titles",0)
         while checked<a.limit:
             checked+=1
