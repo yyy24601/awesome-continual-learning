@@ -1,35 +1,47 @@
 # Continual Learning Research Database (CLRD)
 
-This directory extends the bibliography accompanying *Continual Learning: A Systematic Literature Review* (Neural Networks, DOI 10.1016/j.neunet.2025.108226). The published survey and original README are preserved.
+An evolving research catalog extending *Continual Learning: A Systematic Literature Review* (Neural Networks; DOI 10.1016/j.neunet.2025.108226). The original survey README and 606 historical entries are preserved.
 
-## Quick start
-- Python 3.10+ with SQLite FTS5; no third-party Python packages, GPU or paid LLM API.
-- `python clrd/clrd.py refresh --offline` builds a catalog from the 606 historical entries and 2,501 upstream candidate records without networking.
-- `python clrd/clrd.py search "prototype centroid calibration" --limit 30` returns JSON candidates.
-- `python clrd/clrd.py refresh` imports public upstream README bibliographies, recent arXiv results and bounded Crossref enrichment. Set OPENALEX_API_KEY as an environment variable to enable OpenAlex. Never commit keys.
-- `python clrd/clrd.py refresh --start 2025-01-01 --end 2025-01-31 --pages 5` requests a bounded historical interval. Repeat incomplete windows with smaller date ranges.
+## Scope and admission policy
 
-## Data contract
-- data/legacy_seed.jsonl: immutable 606 numbered entries, with original README blob and row references; original citation counts per year are historical, not current.
-- data/upstream_seed.jsonl: 2,501 raw candidate rows extracted from eight upstream README lists (nine inspected); overlaps and parser noise remain possible. Source blob and line are retained. The ninth list initially yielded zero rows and needs re-ingestion using the updated parser.
-- data/catalog.jsonl: generated bibliography; provenance, identifiers, title, year, venue, code/paper links, preliminary title-based tags and analysis fields.
-- data/status.json: retrieval window, source errors, pagination truncation and record counts. A successful script exit does not imply complete retrieval.
-- Metadata verified means at least one metadata API returned a matching record; it does not certify peer review, relevance or novelty. Unverified candidates are retained. Missing analytical fields are null, never invented.
-- Exact IDs and conservative title matching are provisional identity resolution. Conflicting identifiers and ambiguous cases need review. Preprints and final versions may require manual linking.
-- Upstream import extracts factual bibliographic records only, with source repository, path, line, section and content hash. Do not copy upstream prose, abstracts or full text without appropriate permission. Parser coverage varies by source; zero results or a parsed source is not a completeness guarantee.
-- Use the original survey taxonomy for reviewed classification; current keyword tags are provisional multi-label search aids, not replacements for the taxonomy.
-- SQLite FTS5 is rebuilt in memory on demand; JSONL is the version-controlled source of truth.
+Search across **all** venues, without filtering by CCF/ICORE rank, citation count, publication status, language or open-access availability. Include conference proceedings (A*/A/B/C and unlisted), journals (including CSUR and interdisciplinary journals), workshops, arXiv, public OpenReview submissions, theses and relevant adjacent-domain research. Discovery candidates are not necessarily relevant or peer-reviewed. CCF and ICORE are optional descriptive metadata, not evidence of a paper's quality or novelty.
 
-## Automation and cost
-Weekly standard GitHub Actions CPU runner, manually runnable; bounded requests and no LLM inference. Free OpenAlex key optional; do not enable paid usage without approval. Public workflow updates only bibliographic metadata, not private research ideas. Review status after each run; API failures, caps and inactivity may require manual intervention. Historical backfill, Semantic Scholar, DBLP, OpenReview, CVF, PMLR, BibTeX export and evidence-linked full-text analysis are future enhancements, not implemented in this starter.
+See [source registry](source_registry.json) for the official CCF 2026 and ICORE2026 references, cross-disciplinary priority venue audit list and upstream sources. Full versioned rank tables and direct publisher-proceedings adapters are not yet imported; rank fields remain null. Cross-index coverage is not equivalent to complete proceedings coverage.
 
-## Novelty audit (private)
-For each new idea, use a private repository or local document (never this public catalog):
-1. Define the problem, assumptions, mechanisms and synonyms.
-2. Retrieve candidate works with several distinct queries; extend to related fields, official proceedings, preprints and forward/backward citations.
-3. Read the nearest full papers and compare actual equations, algorithms, experimental settings and limitations.
-4. Record source URLs, page/section references, search date, query and unresolved gaps; separate author-stated limitations from our assessment.
-5. Compare each component and combination in a matrix: method | problem | assumptions | mechanism | limitation | overlap | difference | evidence.
-6. Repeat before submission. No search establishes absolute novelty.
+## Current snapshot
 
-The database is a discovery tool, not evidence that a proposed method is original.
+v0.2 contains 4,287 raw records, provisionally consolidated into 2,485 candidates across 23 contributing repositories including this one. Read [coverage report](COVERAGE.md), [catalog](data/catalog.jsonl) and [status](data/status.json). The initial snapshots are not live-API-verified; DOI/title/venue ambiguities are retained.
+
+## Run locally
+
+Python 3.10+ with SQLite FTS5; no third-party Python dependencies, GPU or paid LLM API.
+- `python clrd/clrd.py refresh --offline` rebuilds coverage using the existing catalog; it does not contact the network.
+- `python clrd/clrd.py search "prototype centroid calibration" --limit 30` searches title, provisional tags and venue (OR; add `--all` for AND).
+- `python -m unittest discover -s clrd -p 'test_*.py' -v` runs offline regression tests.
+- `python clrd/clrd.py refresh` reads upstream bibliographies, arXiv, DBLP, Semantic Scholar, Crossref, public OpenReview and optionally OpenAlex.
+- `python clrd/clrd.py refresh --start 2025-01-01 --end 2025-01-31 --term-count 20 --pages 3` searches a bounded historical interval.
+- `python clrd/backfill.py` attempts one historical query window and saves its completion state. Split capped windows and retry manually as needed; a completed window only covers the configured queries.
+- Optional free OpenAlex and Semantic Scholar keys are environment variables OPENALEX_API_KEY and SEMANTIC_SCHOLAR_API_KEY. Never commit keys or enable paid usage without approval.
+
+## Data and evidence contract
+
+- `legacy_seed.jsonl`: immutable 606 original entries; original README row/blob lineage. Legacy cites/year values are historical.
+- `upstream_seed.jsonl`: 2,501 first-pass upstream rows.
+- `extended_seed_a.jsonl` and `extended_seed_b.jsonl`: 1,138 additional cross-domain rows.
+- `venue_hints.jsonl`: source-label recovery and 42 historical-list records.
+- `catalog.jsonl`: consolidated candidate records, explicit identity/venue review flags, DOI/arXiv and provider identifiers, URLs and provisional title tags.
+- `status.json`, `COVERAGE.md`: source/venue/year counts and unresolved metadata.
+- `coverage_history.jsonl`, `backfill_state.json`: generated by live runs; record attempted windows, term groups, caps, rate limits and failures.
+- Metadata verified means a provider returned a matching bibliographic record; not full-text review, peer-review certification or verified relevance. Do not infer method details. Missing analytical fields remain null.
+- Conflicting strong identifiers or incompatible titles are retained rather than silently merged. arXiv DOIs are treated as version identifiers rather than conflicting publisher DOIs. Exact title matching is provisional.
+- Source labels and URL-derived venue hints are not certified publication metadata. Workshop and main-track labels remain distinct.
+- Upstream extraction stores factual bibliography metadata and source attribution; it does not mirror prose, abstracts or PDFs. Unsupported layouts, publisher coverage and rights require separate review.
+- Title-based tags are provisional; reviewed classification should retain the original SLR taxonomy.
+
+## Automation
+
+The workflow has offline CI and a bounded, read-only live API preview on PRs. On the default branch, the configured schedule performs a weekly recent refresh and bounded historical backfill on other days, with CPU-only runners, no paid LLM, request/page limits, and provider failure logging. It commits only generated bibliographic metadata and coverage files. A scheduled workflow on a non-default branch is not active. API availability and limits vary. No claim of exhaustive coverage can be made.
+
+## Private research
+
+This repository is public, including branches and PRs. Do not store unpublished ideas, experiment details, private novelty matrices, sensitive notes or API keys here. Use private storage for novelty audits: search multiple synonyms and adjacent fields, check official proceedings and forward/backward citations, read the nearest full texts, compare actual equations and mechanisms, record sources with pages/sections, and repeat before submission. No database proves absolute novelty.
