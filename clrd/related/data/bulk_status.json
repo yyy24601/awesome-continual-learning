@@ -1,7 +1,1088 @@
 {
-  "events": [],
+  "events": [
+    {
+      "provider": "arxiv",
+      "reported_total": 741,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "0c7e6084bb7ce1b2a83292f6",
+      "topic": "online-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1579,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "19e14e80c01942c83a83206c",
+      "topic": "federated-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2074,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1a846b23559f4f04357e1233",
+      "topic": "self-supervised-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1188,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "ad0f5c8c8000c3ec529f016d",
+      "topic": "domain-adaptation"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 732,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1d70c211f969cbcdc7304aa7",
+      "topic": "meta-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 405,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "23b735a0de22a6ef445ca9a5",
+      "topic": "multi-task-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 288,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "4d412afbb9b0cb373930f814",
+      "topic": "few-shot-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1281,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "8f69f0053ea982b9f740763f",
+      "topic": "transfer-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 937,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "bba5390d79d693523366a715",
+      "topic": "domain-generalization"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 12466,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "07eb40bf8758ad3f87e96154",
+      "topic": "reinforcement-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2460,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "d99f18efaaa68952c5f3d197",
+      "topic": "graph-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 741,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "0c7e6084bb7ce1b2a83292f6",
+      "topic": "online-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1579,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "19e14e80c01942c83a83206c",
+      "topic": "federated-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2074,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1a846b23559f4f04357e1233",
+      "topic": "self-supervised-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1188,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "ad0f5c8c8000c3ec529f016d",
+      "topic": "domain-adaptation"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 732,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1d70c211f969cbcdc7304aa7",
+      "topic": "meta-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 405,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "23b735a0de22a6ef445ca9a5",
+      "topic": "multi-task-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 288,
+      "returned": 88,
+      "scanned": 88,
+      "state": "complete",
+      "task": "4d412afbb9b0cb373930f814",
+      "topic": "few-shot-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1281,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "8f69f0053ea982b9f740763f",
+      "topic": "transfer-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 937,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "bba5390d79d693523366a715",
+      "topic": "domain-generalization"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 12466,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "07eb40bf8758ad3f87e96154",
+      "topic": "reinforcement-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2460,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "d99f18efaaa68952c5f3d197",
+      "topic": "graph-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 741,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "0c7e6084bb7ce1b2a83292f6",
+      "topic": "online-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1579,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "19e14e80c01942c83a83206c",
+      "topic": "federated-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2074,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1a846b23559f4f04357e1233",
+      "topic": "self-supervised-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1188,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "ad0f5c8c8000c3ec529f016d",
+      "topic": "domain-adaptation"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 732,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1d70c211f969cbcdc7304aa7",
+      "topic": "meta-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 405,
+      "returned": 5,
+      "scanned": 5,
+      "state": "complete",
+      "task": "23b735a0de22a6ef445ca9a5",
+      "topic": "multi-task-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1281,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "8f69f0053ea982b9f740763f",
+      "topic": "transfer-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 937,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "bba5390d79d693523366a715",
+      "topic": "domain-generalization"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 12466,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "07eb40bf8758ad3f87e96154",
+      "topic": "reinforcement-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2460,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "d99f18efaaa68952c5f3d197",
+      "topic": "graph-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 741,
+      "returned": 141,
+      "scanned": 141,
+      "state": "complete",
+      "task": "0c7e6084bb7ce1b2a83292f6",
+      "topic": "online-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1579,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "19e14e80c01942c83a83206c",
+      "topic": "federated-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2074,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1a846b23559f4f04357e1233",
+      "topic": "self-supervised-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1188,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "ad0f5c8c8000c3ec529f016d",
+      "topic": "domain-adaptation"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 551,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "18e6ca3201e431f83cf51ec9",
+      "topic": "few-shot-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 732,
+      "returned": 132,
+      "scanned": 132,
+      "state": "complete",
+      "task": "1d70c211f969cbcdc7304aa7",
+      "topic": "meta-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1281,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "8f69f0053ea982b9f740763f",
+      "topic": "transfer-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 937,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "bba5390d79d693523366a715",
+      "topic": "domain-generalization"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 12466,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "07eb40bf8758ad3f87e96154",
+      "topic": "reinforcement-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2460,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "d99f18efaaa68952c5f3d197",
+      "topic": "graph-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1579,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "19e14e80c01942c83a83206c",
+      "topic": "federated-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2074,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1a846b23559f4f04357e1233",
+      "topic": "self-supervised-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1188,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "ad0f5c8c8000c3ec529f016d",
+      "topic": "domain-adaptation"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 609,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "0e456aa758862335b15c351e",
+      "topic": "multi-task-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 572,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1b4846256f67d9c122c955eb",
+      "topic": "online-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 551,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "18e6ca3201e431f83cf51ec9",
+      "topic": "few-shot-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1281,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "8f69f0053ea982b9f740763f",
+      "topic": "transfer-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 937,
+      "returned": 137,
+      "scanned": 137,
+      "state": "complete",
+      "task": "bba5390d79d693523366a715",
+      "topic": "domain-generalization"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 12466,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "07eb40bf8758ad3f87e96154",
+      "topic": "reinforcement-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2460,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "d99f18efaaa68952c5f3d197",
+      "topic": "graph-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1579,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "19e14e80c01942c83a83206c",
+      "topic": "federated-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2074,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1a846b23559f4f04357e1233",
+      "topic": "self-supervised-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1188,
+      "returned": 188,
+      "scanned": 188,
+      "state": "complete",
+      "task": "ad0f5c8c8000c3ec529f016d",
+      "topic": "domain-adaptation"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 794,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "8780f30eff0f0fdacdecefbb",
+      "topic": "meta-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 609,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "0e456aa758862335b15c351e",
+      "topic": "multi-task-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 572,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1b4846256f67d9c122c955eb",
+      "topic": "online-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 551,
+      "returned": 151,
+      "scanned": 151,
+      "state": "complete",
+      "task": "18e6ca3201e431f83cf51ec9",
+      "topic": "few-shot-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1281,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "8f69f0053ea982b9f740763f",
+      "topic": "transfer-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 12466,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "07eb40bf8758ad3f87e96154",
+      "topic": "reinforcement-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2460,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "d99f18efaaa68952c5f3d197",
+      "topic": "graph-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1579,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "19e14e80c01942c83a83206c",
+      "topic": "federated-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2074,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1a846b23559f4f04357e1233",
+      "topic": "self-supervised-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 817,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "b940079f8b4a8a797017c03d",
+      "topic": "domain-generalization"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1209,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "c93c0d00ceada5cbc817d0df",
+      "topic": "domain-adaptation"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 794,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "8780f30eff0f0fdacdecefbb",
+      "topic": "meta-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 609,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "0e456aa758862335b15c351e",
+      "topic": "multi-task-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 572,
+      "returned": 172,
+      "scanned": 172,
+      "state": "complete",
+      "task": "1b4846256f67d9c122c955eb",
+      "topic": "online-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 654,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "56e259eb11b918688e8a8a1d",
+      "topic": "few-shot-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1281,
+      "returned": 81,
+      "scanned": 81,
+      "state": "complete",
+      "task": "8f69f0053ea982b9f740763f",
+      "topic": "transfer-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 12466,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "07eb40bf8758ad3f87e96154",
+      "topic": "reinforcement-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2460,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "d99f18efaaa68952c5f3d197",
+      "topic": "graph-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1579,
+      "returned": 179,
+      "scanned": 179,
+      "state": "complete",
+      "task": "19e14e80c01942c83a83206c",
+      "topic": "federated-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2074,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1a846b23559f4f04357e1233",
+      "topic": "self-supervised-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 817,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "b940079f8b4a8a797017c03d",
+      "topic": "domain-generalization"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1209,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "c93c0d00ceada5cbc817d0df",
+      "topic": "domain-adaptation"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 794,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "8780f30eff0f0fdacdecefbb",
+      "topic": "meta-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 609,
+      "returned": 9,
+      "scanned": 9,
+      "state": "complete",
+      "task": "0e456aa758862335b15c351e",
+      "topic": "multi-task-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 535,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "0136d947eba368ca8d7be97f",
+      "topic": "online-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 654,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "56e259eb11b918688e8a8a1d",
+      "topic": "few-shot-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 12466,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "07eb40bf8758ad3f87e96154",
+      "topic": "reinforcement-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2460,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "d99f18efaaa68952c5f3d197",
+      "topic": "graph-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2074,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1a846b23559f4f04357e1233",
+      "topic": "self-supervised-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1449,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "8d5e648de3d21fcdb496216d",
+      "topic": "transfer-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1929,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "c40f864899e48fef59bae95e",
+      "topic": "federated-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 817,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "b940079f8b4a8a797017c03d",
+      "topic": "domain-generalization"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1209,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "c93c0d00ceada5cbc817d0df",
+      "topic": "domain-adaptation"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 794,
+      "returned": 194,
+      "scanned": 194,
+      "state": "complete",
+      "task": "8780f30eff0f0fdacdecefbb",
+      "topic": "meta-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 556,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "801caf27ef80f21978932b2d",
+      "topic": "multi-task-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 535,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "0136d947eba368ca8d7be97f",
+      "topic": "online-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 654,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "56e259eb11b918688e8a8a1d",
+      "topic": "few-shot-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 12466,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "07eb40bf8758ad3f87e96154",
+      "topic": "reinforcement-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2460,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "d99f18efaaa68952c5f3d197",
+      "topic": "graph-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2074,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1a846b23559f4f04357e1233",
+      "topic": "self-supervised-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1449,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "8d5e648de3d21fcdb496216d",
+      "topic": "transfer-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1929,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "c40f864899e48fef59bae95e",
+      "topic": "federated-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 817,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "b940079f8b4a8a797017c03d",
+      "topic": "domain-generalization"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1209,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "c93c0d00ceada5cbc817d0df",
+      "topic": "domain-adaptation"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 811,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "5c07fe0e422fb01e24508f43",
+      "topic": "meta-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 556,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "801caf27ef80f21978932b2d",
+      "topic": "multi-task-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 535,
+      "returned": 135,
+      "scanned": 135,
+      "state": "complete",
+      "task": "0136d947eba368ca8d7be97f",
+      "topic": "online-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 654,
+      "returned": 54,
+      "scanned": 54,
+      "state": "complete",
+      "task": "56e259eb11b918688e8a8a1d",
+      "topic": "few-shot-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 12466,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "07eb40bf8758ad3f87e96154",
+      "topic": "reinforcement-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2460,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "d99f18efaaa68952c5f3d197",
+      "topic": "graph-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2074,
+      "returned": 74,
+      "scanned": 74,
+      "state": "complete",
+      "task": "1a846b23559f4f04357e1233",
+      "topic": "self-supervised-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1449,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "8d5e648de3d21fcdb496216d",
+      "topic": "transfer-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1929,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "c40f864899e48fef59bae95e",
+      "topic": "federated-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 817,
+      "returned": 17,
+      "scanned": 17,
+      "state": "complete",
+      "task": "b940079f8b4a8a797017c03d",
+      "topic": "domain-generalization"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1209,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "c93c0d00ceada5cbc817d0df",
+      "topic": "domain-adaptation"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 811,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "5c07fe0e422fb01e24508f43",
+      "topic": "meta-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 556,
+      "returned": 156,
+      "scanned": 156,
+      "state": "complete",
+      "task": "801caf27ef80f21978932b2d",
+      "topic": "multi-task-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 584,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1c74334921e62a78413db409",
+      "topic": "few-shot-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 487,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "b07e4253dbdf3654491e64a7",
+      "topic": "online-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 12466,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "07eb40bf8758ad3f87e96154",
+      "topic": "reinforcement-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2460,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "d99f18efaaa68952c5f3d197",
+      "topic": "graph-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 2717,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "0221230bec4d22ec1d222fcf",
+      "topic": "self-supervised-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1449,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "8d5e648de3d21fcdb496216d",
+      "topic": "transfer-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1929,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "c40f864899e48fef59bae95e",
+      "topic": "federated-learning"
+    },
+    {
+      "provider": "arxiv",
+      "reported_total": 1209,
+      "returned": 200,
+      "scanned": 200,
+      "state": "partial",
+      "task": "c93c0d00ceada5cbc817d0df",
+      "topic": "domain-adaptation"
+    }
+  ],
   "mechanism_records": 3148,
-  "metadata_verified": 5838,
+  "metadata_verified": 26235,
   "note": "Completion is per provider/query/date-window. Partial, split, capped and failed tasks are not counted as complete. This is not an estimate of total literature recall.",
   "query_coverage": {
     "bayesian-learning|arxiv": {
@@ -105,13 +1186,13 @@
     },
     "domain-adaptation|arxiv": {
       "capped": 0,
-      "complete": 1,
+      "complete": 2,
       "error": 0,
-      "pages": 1,
-      "partial": 0,
-      "pending": 38,
+      "pages": 13,
+      "partial": 1,
+      "pending": 36,
       "planned": 39,
-      "returned": 109,
+      "returned": 2497,
       "split": 0
     },
     "domain-adaptation|crossref": {
@@ -138,13 +1219,13 @@
     },
     "domain-generalization|arxiv": {
       "capped": 0,
-      "complete": 2,
+      "complete": 4,
       "error": 0,
-      "pages": 2,
+      "pages": 12,
       "partial": 0,
-      "pending": 37,
+      "pending": 35,
       "planned": 39,
-      "returned": 154,
+      "returned": 1908,
       "split": 0
     },
     "domain-generalization|crossref": {
@@ -204,13 +1285,13 @@
     },
     "federated-learning|arxiv": {
       "capped": 0,
-      "complete": 1,
+      "complete": 2,
       "error": 0,
-      "pages": 1,
-      "partial": 0,
-      "pending": 38,
+      "pages": 13,
+      "partial": 1,
+      "pending": 36,
       "planned": 39,
-      "returned": 132,
+      "returned": 2511,
       "split": 0
     },
     "federated-learning|crossref": {
@@ -237,13 +1318,13 @@
     },
     "few-shot-learning|arxiv": {
       "capped": 0,
-      "complete": 2,
+      "complete": 5,
       "error": 0,
-      "pages": 2,
-      "partial": 0,
-      "pending": 37,
+      "pages": 12,
+      "partial": 1,
+      "pending": 33,
       "planned": 39,
-      "returned": 34,
+      "returned": 1727,
       "split": 0
     },
     "few-shot-learning|crossref": {
@@ -305,11 +1386,11 @@
       "capped": 0,
       "complete": 1,
       "error": 0,
-      "pages": 2,
-      "partial": 0,
-      "pending": 38,
+      "pages": 13,
+      "partial": 1,
+      "pending": 37,
       "planned": 39,
-      "returned": 232,
+      "returned": 2432,
       "split": 0
     },
     "graph-learning|crossref": {
@@ -369,13 +1450,13 @@
     },
     "meta-learning|arxiv": {
       "capped": 0,
-      "complete": 2,
+      "complete": 4,
       "error": 0,
-      "pages": 2,
-      "partial": 0,
-      "pending": 37,
+      "pages": 12,
+      "partial": 1,
+      "pending": 34,
       "planned": 39,
-      "returned": 125,
+      "returned": 2051,
       "split": 0
     },
     "meta-learning|crossref": {
@@ -501,13 +1582,13 @@
     },
     "multi-task-learning|arxiv": {
       "capped": 0,
-      "complete": 2,
+      "complete": 5,
       "error": 0,
-      "pages": 2,
+      "pages": 12,
       "partial": 0,
-      "pending": 37,
+      "pending": 34,
       "planned": 39,
-      "returned": 44,
+      "returned": 1614,
       "split": 0
     },
     "multi-task-learning|crossref": {
@@ -534,13 +1615,13 @@
     },
     "online-learning|arxiv": {
       "capped": 0,
-      "complete": 1,
+      "complete": 4,
       "error": 0,
-      "pages": 1,
-      "partial": 0,
-      "pending": 38,
+      "pages": 12,
+      "partial": 1,
+      "pending": 34,
       "planned": 39,
-      "returned": 84,
+      "returned": 2132,
       "split": 0
     },
     "online-learning|crossref": {
@@ -635,11 +1716,11 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 2,
-      "partial": 1,
-      "pending": 38,
+      "pages": 13,
+      "partial": 2,
+      "pending": 37,
       "planned": 39,
-      "returned": 400,
+      "returned": 2600,
       "split": 0
     },
     "reinforcement-learning|crossref": {
@@ -732,13 +1813,13 @@
     },
     "self-supervised-learning|arxiv": {
       "capped": 0,
-      "complete": 1,
+      "complete": 2,
       "error": 0,
-      "pages": 1,
-      "partial": 0,
-      "pending": 38,
+      "pages": 13,
+      "partial": 1,
+      "pending": 36,
       "planned": 39,
-      "returned": 159,
+      "returned": 2433,
       "split": 0
     },
     "self-supervised-learning|crossref": {
@@ -765,13 +1846,13 @@
     },
     "transfer-learning|arxiv": {
       "capped": 0,
-      "complete": 2,
+      "complete": 3,
       "error": 0,
-      "pages": 2,
-      "partial": 0,
-      "pending": 37,
+      "pages": 13,
+      "partial": 1,
+      "pending": 35,
       "planned": 39,
-      "returned": 228,
+      "returned": 2309,
       "split": 0
     },
     "transfer-learning|crossref": {
@@ -863,9 +1944,9 @@
       "split": 0
     }
   },
-  "records": 7285,
-  "requests_attempted": 0,
-  "rrl_records": 4352,
-  "run_utc": "2026-12-13T02:34:30.555256+00:00",
+  "records": 27626,
+  "requests_attempted": 120,
+  "rrl_records": 24784,
+  "run_utc": "2026-12-13T02:44:12.670492+00:00",
   "version": "2.0"
 }
