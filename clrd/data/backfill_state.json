@@ -1,0 +1,14 @@
+{
+  "attempts": {
+    "annual-2026": {
+      "complete": false,
+      "completed_offsets": [],
+      "count": 1,
+      "end": "2026-12-13",
+      "last_attempt_utc": "2026-12-13T19:17:33.416575+00:00",
+      "note": "Date-window query coverage, not proof of complete literature retrieval. Capped or failed queries stay incomplete.",
+      "sources": "dblp,semantic",
+      "start": "2026-01-01"
+    }
+  }
+}
