@@ -59,6 +59,17 @@ jobs:
           if [ "$(date -u +%u)" = 1 ]; then python clrd/related/recover_sources.py; fi
           python clrd/related/bulk.py --pages 75 --seconds 900 --verify 150 --crossref-verify 25
           bash clrd/related/sync.sh 'Scheduled V2 related research maintenance'
+      - name: Refresh cross-catalog audit and paper browser
+        run: |
+          python clrd/related/quality_counts.py
+          python clrd/related/build_browser.py
+          git add clrd/related/data/quality_counts.json clrd/browse
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh bibliographic identity report and browser'
+            git fetch origin clrd-automation
+            git rebase FETCH_HEAD
+            git push origin HEAD:refs/heads/clrd-automation
+          fi
       - name: Preserve related checkpoint on failure
         if: failure()
         uses: actions/upload-artifact@v4
