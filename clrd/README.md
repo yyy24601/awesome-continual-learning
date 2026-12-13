@@ -4,13 +4,14 @@ This directory extends the bibliography accompanying *Continual Learning: A Syst
 
 ## Quick start
 - Python 3.10+ with SQLite FTS5; no third-party Python packages, GPU or paid LLM API.
-- `python clrd/clrd.py refresh --offline` builds a catalog from the 606 historical entries without networking.
+- `python clrd/clrd.py refresh --offline` builds a catalog from the 606 historical entries and 2,501 upstream candidate records without networking.
 - `python clrd/clrd.py search "prototype centroid calibration" --limit 30` returns JSON candidates.
 - `python clrd/clrd.py refresh` imports public upstream README bibliographies, recent arXiv results and bounded Crossref enrichment. Set OPENALEX_API_KEY as an environment variable to enable OpenAlex. Never commit keys.
 - `python clrd/clrd.py refresh --start 2025-01-01 --end 2025-01-31 --pages 5` requests a bounded historical interval. Repeat incomplete windows with smaller date ranges.
 
 ## Data contract
 - data/legacy_seed.jsonl: immutable 606 numbered entries, with original README blob and row references; original citation counts per year are historical, not current.
+- data/upstream_seed.jsonl: 2,501 raw candidate rows extracted from eight upstream README lists (nine inspected); overlaps and parser noise remain possible. Source blob and line are retained. The ninth list initially yielded zero rows and needs re-ingestion using the updated parser.
 - data/catalog.jsonl: generated bibliography; provenance, identifiers, title, year, venue, code/paper links, preliminary title-based tags and analysis fields.
 - data/status.json: retrieval window, source errors, pagination truncation and record counts. A successful script exit does not imply complete retrieval.
 - Metadata verified means at least one metadata API returned a matching record; it does not certify peer review, relevance or novelty. Unverified candidates are retained. Missing analytical fields are null, never invented.
