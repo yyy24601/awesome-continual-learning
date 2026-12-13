@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Making Pre-trained Language Models Better Continual Few-Shot Relation Extractors](https://arxiv.org/abs/2402.15713) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MaLA-500: Massive Language Adaptation of Large Language Models](https://arxiv.org/abs/2401.13303) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Mamba-FSCIL: Dynamic Adaptation with Selective State Space Model for Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2407.06136) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Manifold Metric: A Loss Landscape Approach for Predicting Model Performance](https://arxiv.org/abs/2405.15895) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +203,4 @@
 | [SelfPiCo: Self-Guided Partial Code Execution with LLMs](https://arxiv.org/abs/2407.16974) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Self-Regulated Neurogenesis for Online Data-Incremental Learning](https://arxiv.org/abs/2403.14684) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Self-training from Self-memory in Data-to-text Generation](https://arxiv.org/abs/2401.10567) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Self-training Large Language Models through Knowledge Detection](https://arxiv.org/abs/2406.11275) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

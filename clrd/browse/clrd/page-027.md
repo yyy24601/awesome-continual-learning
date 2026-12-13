@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Positional Encoding via Token-Aware Phase Attention](https://arxiv.org/abs/2509.12635) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Position: Episodic Memory is the Missing Piece for Long-Term LLM Agents](https://arxiv.org/abs/2502.06975) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Post-Training Language Models for Continual Relation Extraction](https://arxiv.org/abs/2504.05214) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PPF: Pre-training and Preservative Fine-tuning of Humanoid Locomotion via Model-Assumption-based Regularization](https://arxiv.org/abs/2504.09833) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -130,7 +131,6 @@
 | [RWKV-X: A Linear Complexity Hybrid Language Model](https://arxiv.org/abs/2504.21463) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [S2IL: Structurally Stable Incremental Learning](https://arxiv.org/abs/2503.12193) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [S2-UniSeg: Fast Universal Agglomerative Pooling for Scalable Segment Anything without Supervision](https://arxiv.org/abs/2508.06995) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Safe and Nonconservative Contingency Planning for Autonomous Vehicles via Online Learning-Based Reachable Set Barriers](https://arxiv.org/abs/2509.07464) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Safe Continual Domain Adaptation after Sim2Real Transfer of Reinforcement Learning Policies in Robotics](https://arxiv.org/abs/2503.10949) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Safety Monitoring for Learning-Enabled Cyber-Physical Systems in Out-of-Distribution Scenarios](https://arxiv.org/abs/2504.13478) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [SAGE: Spliced-Audio Generated Data for Enhancing Foundational Models in Low-Resource Arabic-English Code-Switched Speech Recognition](https://arxiv.org/abs/2506.22143) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

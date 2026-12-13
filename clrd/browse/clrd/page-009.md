@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Overcoming Catastrophic Interference Using Conceptor-Aided Backpropagation](https://openreview.net/pdf?id=B1al7jg0b) | 2018 | ICLR | A | A&#42; | Candidate | curated_label |
 | [SLAYER: Spike Layer Error Reassignment in Time](https://proceedings.neurips.cc/paper_files/paper/2018/hash/82f2b308c3b01637c607ce05f52a2fed-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [A deep hierarchical approach to lifelong learning in minecraft](https://arxiv.org/abs/1604.07255) | 2017 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [Continual Learning Through Synaptic Intelligence](https://proceedings.mlr.press/v70/zenke17a.html) | 2017 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -119,9 +120,10 @@
 | [Robust Reasoning Segmentation for Open-World MLLMs without Catastrophic Forgetting](https://doi.org/10.1007/s11263-026-03118-1) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | metadata_api |
 | [TempRetriever: Fusion-based Temporal Dense Passage Retrieval for Time-Sensitive Questions](https://dl.acm.org/doi/10.1145/3773966.3777938) | 2026 | WSDM | B | A | Candidate | curated_label |
 | [Unsupervised Continual Clustering via Forward-Backward Knowledge Distillation](https://link.springer.com/chapter/10.1007/978-3-032-37657-2_4) | 2026 | ECML PKDD | B | A | Candidate | curated_label |
+| [Adapting Whisper for Parameter-efficient Code-Switching Speech Recognition via Soft Prompt Tuning](https://doi.org/10.21437/interspeech.2025-2549) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Analyzing Mitigation Strategies for Catastrophic Forgetting in End-to-End Training of Spoken Language Models](https://doi.org/10.21437/interspeech.2025-409) | 2025 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [CGoFed: Constrained Gradient Optimization Strategy for Federated Class Incremental Learning](https://doi.org/10.1109/tkde.2025.3544605) | 2025 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | metadata_api |
-| [Continuous Learning for Children&#x27;s ASR: Overcoming Catastrophic Forgetting with Elastic Weight Consolidation and Synaptic Intelligence](https://doi.org/10.21437/interspeech.2025-2393) | 2025 | INTERSPEECH | B | A | Metadata verified | curated_label |
+| [Continuous Learning for Children&#x27;s ASR: Overcoming Catastrophic Forgetting with Elastic Weight Consolidation and Synaptic Intelligence](https://doi.org/10.21437/interspeech.2025-2393) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CorpusBrain++: A Continual Generative Pre-Training Framework for Knowledge-Intensive Language Tasks](https://arxiv.org/abs/2402.16767) | 2025 | TOIS | A | — | Metadata verified | curated_label |
 | [From Matching to Generation: A Survey on Generative Information Retrieval](https://arxiv.org/abs/2404.14851) | 2025 | TOIS | A | — | Metadata verified | curated_label |
 | [HiDe-PET: Continual Learning via Hierarchical Decomposition of Parameter-Efficient Tuning](https://arxiv.org/abs/2407.05229) | 2025 | TPAMI | A | — | Metadata verified | curated_label |
@@ -202,5 +204,3 @@
 | [CTRL: Continual Representation Learning to Transfer Information of Pre-trained for WAV2VEC 2.0](https://doi.org/10.21437/interspeech.2022-10063) | 2022 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Dataset Knowledge Transfer for Class-Incremental Learning without Memory](https://doi.org/10.1109/wacv51458.2022.00337) | 2022 | WACV | — | A | Metadata verified | curated_label |
 | [Dealing with Unknowns in Continual Learning for End-to-end Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2022-11139) | 2022 | INTERSPEECH | B | A | Metadata verified | metadata_api |
-| [DEMix Layers: Disentangling Domains for Modular Language Modeling](https://arxiv.org/abs/2108.05036) | 2022 | NAACL | B | A | Metadata verified | curated_label |
-| [FeTrIL: Feature Translation for Exemplar-Free Class-Incremental Learning](https://arxiv.org/abs/2211.13131) | 2022 | WACV | — | A | Metadata verified | curated_label |

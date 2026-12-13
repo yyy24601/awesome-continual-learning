@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [What Does Model Growth Really Add? Functional Capacity Beyond Parameter Count](https://arxiv.org/abs/2607.14571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement](https://arxiv.org/abs/2611.37168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [What Is the Influence of Task Order in Continual Learning? An Empirical Study and Order-Aware Evaluation for Motion Forecasting](https://arxiv.org/abs/2611.04309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [What Must Replay Preserve? Separating Correctable Bias from Class Correspondence](https://arxiv.org/abs/2610.07077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [What Should We Freeze? Guarded Freezing: Connectivity Shapes the Fine-Tuning of Pretrained Models](https://arxiv.org/abs/2609.32124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [What Should World Models Forget? Stratified Retention for Continual Adaptation](https://arxiv.org/abs/2610.03713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [What to Preserve, Where to Adapt: A Depth-Wise Analysis of Forgetting in Continual Gynecological Image Segmentation](https://arxiv.org/abs/2608.13660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [When Agents Slow Down: Understanding LLM Agents&#x27; Test-Time Strategies via Elo-per-token Analysis](https://arxiv.org/abs/2609.15309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [When Classes Evolve: A Benchmark and Framework for Stage-Aware Class-Incremental Learning](https://arxiv.org/abs/2602.00573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [When Continual Learning Moves to Memory: A Study of Experience Reuse in LLM Agents](https://arxiv.org/abs/2604.27003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [When Does Continual Learning Require Learning](https://arxiv.org/abs/2607.07847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [When Does Structure Matter in Continual Learning? Dimensionality Controls When Modularity Shapes Representational Geometry](https://arxiv.org/abs/2604.27656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -61,7 +70,7 @@
 | [PIECED: Part-Aware Inter-Joint Exemplar-free Continual Self-Supervised Encoding and Distillation for Skeleton-Based Action Recognition](https://ieeexplore.ieee.org/document/11820693) | 2026 | IEEE Access | — | — | Candidate | curated_label |
 | [Real-Time Unsupervised Learning Based ECG Classification Platform for Continual Learning](https://ieeexplore.ieee.org/document/11694836) | 2026 | I2MTC | — | — | Candidate | curated_label |
 | [Unsupervised Continual Learning: A Review of Challenges, Techniques, and Evaluation Metrics](https://ieeexplore.ieee.org/document/11458775) | 2026 | IEEE Access | — | — | Candidate | curated_label |
-| [5G-DIL: Domain Incremental Learning with Similarity-Aware Sampling for Dynamic 5G Indoor Localization](https://doi.org/10.1109/icl-gnss65520.2025.11046094) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [5G-DIL: Domain Incremental Learning with Similarity-Aware Sampling for Dynamic 5G Indoor Localization](https://doi.org/10.1109/icl-gnss65520.2025.11046094) | 2025 | International Conference on Localization and GNSS (ICL-GNSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A $1000\times$ Faster LLM-enhanced Algorithm For Path Planning in Large-scale Grid Maps](https://arxiv.org/abs/2510.02716) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Benchmark for Incremental Micro-expression Recognition](https://arxiv.org/abs/2501.19111) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AbideGym: Turning Static RL Worlds into Adaptive Challenges](https://arxiv.org/abs/2509.21234) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -89,10 +98,9 @@
 | [Adapt, But Don&#x27;t Forget: Fine-Tuning and Contrastive Routing for Lane Detection under Distribution Shift](https://arxiv.org/abs/2507.18653) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adapting Large Language Models to Low-Resource Tibetan: A Two-Stage Continual and Supervised Fine-Tuning Study](https://arxiv.org/abs/2512.03976) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adapting to Change: A Comparison of Continual and Transfer Learning for Modeling Building Thermal Dynamics under Concept Drifts](https://arxiv.org/abs/2508.21615) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adapting Whisper for Parameter-efficient Code-Switching Speech Recognition via Soft Prompt Tuning](https://doi.org/10.21437/interspeech.2025-2549) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive Additive Parameter Updates of Vision Transformers for Few-Shot Continual Learning](https://arxiv.org/abs/2504.08982) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive Budget Allocation for Orthogonal-Subspace Adapter Tuning in LLMs Continual Learning](https://arxiv.org/abs/2505.22358) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adaptive Composition of Machine Learning as a Service (MLaaS) for IoT Environments](https://doi.org/10.1109/icws67624.2025.00082) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Adaptive Composition of Machine Learning as a Service (MLaaS) for IoT Environments](https://doi.org/10.1109/icws67624.2025.00082) | 2025 | IEEE International Conference on Web Services (ICWS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Cybersecurity: Dynamically Retrainable Firewalls for Real-Time Network Protection](https://arxiv.org/abs/2501.09033) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive Data Flywheel: Applying MAPE Control Loops to AI Agent Improvement](https://arxiv.org/abs/2510.27051) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive Decision Boundary for Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2504.10976) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -100,7 +108,6 @@
 | [Adaptive Drift Compensation for Soft Sensorized Finger Using Continual Learning](https://arxiv.org/abs/2503.16540) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive, Efficient and Fair Resource Allocation in Cloud Datacenters leveraging Weighted A3C Deep Reinforcement Learning](https://arxiv.org/abs/2506.00929) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AdaptiveGuard: Towards Adaptive Runtime Safety for LLM-Powered Software](https://arxiv.org/abs/2509.16861) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adaptive Intrusion Detection for Evolving RPL IoT Attacks Using Incremental Learning](https://doi.org/10.1109/ccnc65079.2026.11366367) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive Intrusion Detection System Leveraging Dynamic Neural Models with Adversarial Learning for 5G/6G Networks](https://doi.org/10.1109/icctech66294.2025.00028) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive Model Ensemble for Continual Learning](https://arxiv.org/abs/2509.19819) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive Neural Networks for Intelligent Data-Driven Development](https://arxiv.org/abs/2502.10603) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -186,7 +193,6 @@
 | [Anticipatory and Adaptive Footstep Streaming for Teleoperated Bipedal Robots](https://arxiv.org/abs/2508.11802) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Unlearning Framework for Continual Learning](https://arxiv.org/abs/2509.17530) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Apax: A Flexible and Performant Framework For The Development of Machine-Learned Interatomic Potentials](https://arxiv.org/abs/2505.22168) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [APCoTTA: Continual Test-Time Adaptation for Semantic Segmentation of Airborne LiDAR Point Clouds](https://doi.org/10.1016/j.isprsjprs.2026.04.040) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Plasticity-Aware Method for Continual Self-Supervised Learning in Remote Sensing](https://arxiv.org/abs/2503.24088) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Proposal for Networks Capable of Continual Learning](https://arxiv.org/abs/2503.22068) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AQCat25: Unlocking spin-aware, high-fidelity machine learning potentials for heterogeneous catalysis](https://arxiv.org/abs/2510.22938) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -198,9 +204,3 @@
 | [A roadmap for AI in robotics](https://doi.org/10.1038/s42256-025-01050-6) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Scenario-Driven Cognitive Approach to Next-Generation AI Memory](https://arxiv.org/abs/2509.13235) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ASCHOPLEX encounters Dafne: a federated continuous learning project for the generalizability of the Choroid Plexus automatic segmentation](https://arxiv.org/abs/2512.20741) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A-SEA3L-QA: A Fully Automated Self-Evolving, Adversarial Workflow for Arabic Long-Context Question-Answer Generation](https://arxiv.org/abs/2509.02864) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Semi-amortized Lifted Learning-to-Optimize Masked (SALLO-M) Transformer Model for Scalable and Generalizable Beamforming](https://arxiv.org/abs/2510.13077) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Simple Baseline for Stable and Plastic Neural Networks](https://arxiv.org/abs/2507.10637) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Ask-to-Clarify: Resolving Instruction Ambiguity through Multi-turn Dialogue](https://arxiv.org/abs/2509.15061) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Association and Consolidation: Evolutionary Memory-Enhanced Incremental Multi-View Clustering](https://arxiv.org/abs/2509.14544) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ASTRA: An Automated Framework for Strategy Discovery, Retrieval, and Evolution for Jailbreaking LLMs](https://arxiv.org/abs/2511.02356) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

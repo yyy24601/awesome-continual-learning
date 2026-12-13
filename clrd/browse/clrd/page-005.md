@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Overcoming Generic Knowledge Loss with Selective Parameter Update](https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_Overcoming_Generic_Knowledge_Loss_with_Selective_Parameter_Update_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [OVOR: OnePrompt with Virtual Outlier Regularization for Rehearsal-Free Class-Incremental Learning](https://proceedings.iclr.cc/paper_files/paper/2024/hash/827e6353044227937b77ef0f166354a3-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [PDF: A Probability-Driven Framework for Open World 3D Point Cloud Semantic Segmentation](https://openaccess.thecvf.com/content/CVPR2024/html/Xu_PDF_A_Probability-Driven_Framework_for_Open_World_3D_Point_Cloud_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [PediatricsGPT: Large Language Models as Chinese Medical Assistants for Pediatric Applications](https://proceedings.neurips.cc/paper_files/paper/2024/hash/fa5b423e24b442180bcd4e13ae75a27f-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [FedET: A Communication-Efficient Federated Class-Incremental Learning Framework Based on Enhanced Transformer](https://doi.org/10.24963/ijcai.2023/443) | 2023 | IJCAI | B | A&#42; | Metadata verified | curated_label |
 | [Few-Shot Class-Incremental Learning via Training-Free Prototype Calibration](https://proceedings.neurips.cc/paper_files/paper/2023/hash/30dfe47a3ccbee68cffa0c19ccb1bc00-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Foundation Model Drives Weakly Incremental Learning for Semantic Segmentation](https://openaccess.thecvf.com/content/CVPR2023/html/Yu_Foundation_Model_Drives_Weakly_Incremental_Learning_for_Semantic_Segmentation_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Git-Theta: A Git Extension for Collaborative Development of Machine Learning Models](https://proceedings.mlr.press/v202/kandpal23b.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

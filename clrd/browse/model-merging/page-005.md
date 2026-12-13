@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ThanoRA: Task Heterogeneity-Aware Multi-Task Low-Rank Adaptation](https://arxiv.org/abs/2505.18640) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Synergy Dilemma of Long-CoT SFT and RL: Investigating Post-Training Techniques for Reasoning VLMs](https://arxiv.org/abs/2507.07562) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Thinking Spectrum: An Empirical Study of Tunable Reasoning in LLMs through Model Merging](https://arxiv.org/abs/2509.22034) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Universal Personalizer: Few-Shot Dysarthric Speech Recognition via Meta-Learning](https://arxiv.org/abs/2509.15516) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Universal Weight Subspace Hypothesis](https://arxiv.org/abs/2512.05117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Unreasonable Effectiveness of Model Merging for Cross-Lingual Transfer in LLMs](https://arxiv.org/abs/2505.18356) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [To See a World in a Spark of Neuron: Disentangling Multi-task Interference for Training-free Model Merging](https://arxiv.org/abs/2503.05320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -12,7 +16,6 @@
 | [Towards Reversible Model Merging For Low-rank Weights](https://arxiv.org/abs/2510.14163) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Robust Knowledge Removal in Federated Learning with High Data Heterogeneity](https://arxiv.org/abs/2510.13606) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Watermarking of Open-Source LLMs](https://arxiv.org/abs/2502.10525) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Training-free LLM Merging for Multi-task Learning](https://arxiv.org/abs/2506.12379) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferring Textual Preferences to Vision-Language Understanding through Model Merging](https://arxiv.org/abs/2502.13487) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferring Visual Explainability from Self-Explaining to Prediction-Only Vision Transformers via Task Arithmetic](https://arxiv.org/abs/2507.04380) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Unforgotten Safety: Preserving Safety Alignment of Large Language Models with Continual Learning](https://arxiv.org/abs/2512.10150) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -45,7 +48,6 @@
 | [Bayesian Federated Inference for Survival Models](https://arxiv.org/abs/2404.17464) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Task Vectors: Selective Task Arithmetic Based on Importance Metrics](https://arxiv.org/abs/2411.16139) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bias Vector: Mitigating Biases in Language Models with Task Arithmetic Approach](https://arxiv.org/abs/2412.11679) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BioMistral: A Collection of Open-Source Pretrained Large Language Models for Medical Domains](https://arxiv.org/abs/2402.10373) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Blinded by Generated Contexts: How Language Models Merge Generated and Retrieved Contexts When Knowledge Conflicts?](https://arxiv.org/abs/2401.11911) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Branch-Train-MiX: Mixing Expert LLMs into a Mixture-of-Experts LLM](https://arxiv.org/abs/2403.07816) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Large Language Models Invent Algorithms to Improve Themselves?: Algorithm Discovery for Recursive Self-Improvement through Reinforcement Learning](https://arxiv.org/abs/2410.15639) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -78,7 +80,6 @@
 | [Ethos: Rectifying Language Models in Orthogonal Parameter Space](https://arxiv.org/abs/2403.08994) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating and Advancing Multimodal Large Language Models in Perception Ability Lens](https://arxiv.org/abs/2411.14725) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating LLMs&#x27; Mathematical and Coding Competency through Ontology-guided Interventions](https://arxiv.org/abs/2401.09395) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolutionary optimization of model merging recipes](https://doi.org/10.1038/s42256-024-00975-8) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EvoMerge: Neuroevolution for Large Language Models](https://arxiv.org/abs/2402.00070) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Model Kinship for Merging Large Language Models](https://arxiv.org/abs/2410.12613) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Extend Model Merging from Fine-Tuned to Pre-Trained Large Language Models via Weight Disentanglement](https://arxiv.org/abs/2408.03092) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -94,7 +95,6 @@
 | [Have You Merged My Model? On The Robustness of Large Language Model IP Protection Methods Against Model Merging](https://arxiv.org/abs/2404.05188) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Here&#x27;s a Free Lunch: Sanitizing Backdoored Models with Model Merge](https://arxiv.org/abs/2402.19334) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HM3: Heterogeneous Multi-Class Model Merging](https://arxiv.org/abs/2409.19173) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HPE-CogVLM: Advancing Vision Language Models with a Head Pose Grounding Task](https://doi.org/10.1109/tcsvt.2026.3675940) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyper Adversarial Tuning for Boosting Adversarial Robustness of Pretrained Large Vision Models](https://arxiv.org/abs/2410.05951) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [If You Can’t Use Them, Recycle Them: Optimizing Merging at Scale Mitigates Performance Tradeoffs](https://arxiv.org/abs/2412.04144) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving General Text Embedding Model: Tackling Task Conflict and Data Imbalance through Model Merging](https://arxiv.org/abs/2410.15035) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

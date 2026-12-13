@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Exact Risk-Complexity Laws for Projective Boundaries in Scenario Optimization and Distribution-Free Certification](https://arxiv.org/abs/2609.01355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exact Stiefel Optimization for Probabilistic PLS: Closed-Form Updates, Error Bounds, and Calibrated Uncertainty](https://arxiv.org/abs/2605.11607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Excited-state uncertainties in lattice-QCD calculations of multi-hadron systems](https://arxiv.org/abs/2601.22272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exemplar Diffusion: Improving Medical Object Detection with Opportunistic Labels](https://arxiv.org/abs/2603.15267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expert-Guided Explainable Few-Shot Learning with Active Sample Selection for Medical Image Analysis](https://arxiv.org/abs/2601.02409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expert Knowledge-Guided Decision Calibration for Accurate Fine-Grained Tree Species Classification](https://arxiv.org/abs/2601.16498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +199,8 @@
 | [Inferring Clinically Relevant Molecular Subtypes of Pancreatic Cancer from Routine Histopathology Using Deep Learning](https://arxiv.org/abs/2601.03410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InfGraND: An Influence-Guided GNN-to-MLP Knowledge Distillation](https://arxiv.org/abs/2601.08033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Aware KV Cache Compression for Long Reasoning](https://arxiv.org/abs/2606.26875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information-Based Calibration of Uncertainty Quantification in Product-of-Experts Gaussian Process Models](https://doi.org/10.1613/jair.1.20374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Based Exploration via Random Features for Reinforcement Learning](https://arxiv.org/abs/2607.17981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instance-Dependent Conformal Prediction with Temporal Adaptation for Time-Series Forecasting](https://arxiv.org/abs/2612.15806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Local and Global Entropy for Uncertainty Quantification in LLMs](https://arxiv.org/abs/2606.09875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Neural Encoders in Bayesian Generalized Linear Mixed Models for Multimodal Data](https://arxiv.org/abs/2607.04647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intelligent Visual Inspection of Copper-Conductor and Solder-Joint Defects in PCB and PCBA Manufacturing: A Review](https://doi.org/10.3390/met16121348) | 2026 | Metals | — | — | Metadata verified | metadata_api |
-| [Interaction-Aware Predictive Environmental Control Barrier Function for Emergency Lane Change](https://arxiv.org/abs/2603.21958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intercepting the Future: Latent-Space Predictive World Model for Dynamic VLA Manipulation](https://arxiv.org/abs/2606.02486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

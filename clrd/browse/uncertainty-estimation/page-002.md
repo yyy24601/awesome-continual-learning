@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An Account of Guardrail Validation via Conformal Prediction: What Works, What Does Not](https://arxiv.org/abs/2611.37059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Analytic Planning under Uncertainty with Moment Closure](https://arxiv.org/abs/2608.02519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Analytic Two-Dimensional Benchmark for Integrated Autocorrelation Times in Branching Monte Carlo Part I: Transport Spectra and Branching Theory](https://arxiv.org/abs/2611.18863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anatomically-aware conformal prediction for medical image segmentation with random walks](https://arxiv.org/abs/2601.18997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anatomically Normalized Macular OCT Thickness Maps for Neurodegenerative Disease Classification: A Model Benchmark](https://arxiv.org/abs/2611.40892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anchored Scenario Coverage for Failure-Aware First-Hit Batch Inverse Design](https://arxiv.org/abs/2608.27873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Calibration vs Decision Making: Revisiting the Reliability Paradox in Unlearned Language Models](https://arxiv.org/abs/2605.20915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CallScreenBench: Benchmarking Small Language Models as Phone Secretaries](https://arxiv.org/abs/2608.01033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CalPro: Prior-Aware Evidential--Conformal Prediction with Structure-Aware Guarantees for Protein Structures](https://arxiv.org/abs/2601.07201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAMO: A Class-Aware Minority-Optimized Ensemble for Robust Language Model Evaluation on Imbalanced Data](https://arxiv.org/abs/2604.07583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Canopy Tree Height Estimation Using Quantile Regression: Modeling and Evaluating Uncertainty in Remote Sensing](https://arxiv.org/abs/2604.06988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can the Confidence and Decisions of System 1 Models Be Trusted? An Explainability and Perturbation Audit of Jev-Style Decision Models](https://arxiv.org/abs/2611.12521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

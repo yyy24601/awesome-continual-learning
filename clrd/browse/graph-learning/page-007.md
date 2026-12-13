@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GraphMAS: A Systematic Benchmark of Multi-Agent Coordination for Graph Learning](https://arxiv.org/abs/2609.39777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Memory: Spectral Associative Memory via Dirichlet Energy](https://arxiv.org/abs/2609.32365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Modelling Analysis of Speech-Gesture Interaction for Aphasia Severity Estimation](https://arxiv.org/abs/2602.20163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Navier Stokes Networks](https://arxiv.org/abs/2605.21247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Negative Feedback Bias Correction Framework for Adaptive Heterophily Modeling](https://arxiv.org/abs/2603.03662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraphNetz: Statistical Benchmarking of Graph Neural Networks with Paired Tests and Rank Aggregation](https://arxiv.org/abs/2605.09099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Model Predictive Control for High-Dimensional Systems](https://arxiv.org/abs/2602.17601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Neural Multi-Agent Coordination for Distributed Access-Point Selection in Cell-Free Massive MIMO](https://arxiv.org/abs/2602.17954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Multilevel Preconditioners for Iterative Solvers](https://arxiv.org/abs/2607.28456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Network-based Algorithm Selection for the Traveling Salesman Problem: A Systematic Study of Cost and Rank Losses under Distinct Budget Regimes](https://arxiv.org/abs/2607.18632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Network-Based DDoS Protection for Data Center Infrastructure](https://arxiv.org/abs/2603.13694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Network based Hierarchy-Aware Embeddings of Knowledge Graphs: Applications to Yeast Phenotype Prediction](https://arxiv.org/abs/2605.03690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Neural Network based non-local models: Toward application to RANS turbulence modeling](https://arxiv.org/abs/2611.18858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph neural network-based prediction of atomic charges and optimization of Lennard–Jones parameters for organic molecular crystals](https://doi.org/10.35848/1347-4065/aec88a) | 2026 | Japanese Journal of Applied Physics | — | — | Metadata verified | metadata_api |
 | [Graph Neural Network-Driven Deep Reinforcement Learning for Scalable RIS Allocation](https://arxiv.org/abs/2610.06295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [In-Context Residual Calibration for Uncertainty Quantification of Energy Time Series over Graphs](https://arxiv.org/abs/2606.31804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incorporating Deep Learning Design in Database Queries](https://arxiv.org/abs/2605.24207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incorporating Inelasticity Reconstruction into Neutrino Mass Ordering Studies with IceCube](https://arxiv.org/abs/2604.23055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incremental GNN Embedding Computation on Streaming Graphs](https://arxiv.org/abs/2603.20622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inductive Biases in Field-Level Cosmological Inference from Galaxy Catalogs](https://doi.org/10.3847/1538-4357/aea400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inductive Correlation Clustering with Graph Neural Networks](https://arxiv.org/abs/2608.27153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inductive Subgraphs as Shortcuts: Causal Disentanglement for Heterophilic Graph Learning](https://doi.org/10.1145/3805712.3809673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inferring Inventory Dynamics from Supply Chain Networks: A Graph Learning Approach with Autonomous Validation](https://arxiv.org/abs/2607.10642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inferring the dynamics of glass-forming liquids from static structure across thermal states](https://arxiv.org/abs/2603.13820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inferring the Turbulent Breakup of Colloidal Aggregates Using Graph Neural Networks](https://doi.org/10.1016/j.ijmultiphaseflow.2026.105906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InfGraND: An Influence-Guided GNN-to-MLP Knowledge Distillation](https://arxiv.org/abs/2601.08033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information Principle Guided Structure Refinement for Robust Signed Graph Learning](https://arxiv.org/abs/2612.07320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information-Theoretic Limits of Node Localization under Hybrid Graph Positional Encodings](https://doi.org/10.18653/2026.findings-emnlp.734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Informative Graph Structure Learning](https://arxiv.org/abs/2605.16809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InRTL: Effective Intra-Inter Interaction Learning for Relational Tables](https://arxiv.org/abs/2609.12712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

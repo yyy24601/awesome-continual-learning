@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Scalable Information System for Personalized Rural Tourism Route Recommendation Integrating Knowledge Graphs and Graph Neural Networks](https://doi.org/10.21203/rs.3.rs-11462740/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Ascend-SpMM: Accelerating Sparse Matrix-Dense Matrix Multiplication on Ascend NPUs](https://arxiv.org/abs/2611.01936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Secure and Private Distributed Bayesian Federated Learning Design](https://arxiv.org/abs/2602.20003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ASEHybrid: When Geometry Matters Beyond Homophily in Graph Neural Networks](https://arxiv.org/abs/2601.18912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Separation Principle for Adversarial Attacks and Defense of Graph Neural Networks](https://arxiv.org/abs/2610.38127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Sparsity Analysis of Traffic Forecasting Architectures: How Much Missing Data is Too Much?](https://arxiv.org/abs/2611.26847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aspect-Aware MOOC Recommendation in a Heterogeneous Network](https://arxiv.org/abs/2602.05297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A spectral temporal graph neural network-based framework for daily soybean futures price forecasting](https://doi.org/10.1007/s44257-026-00105-1) | 2026 | Discover Analytics | — | — | Metadata verified | metadata_api |
+| [ASPIRE: Make Spectral Graph Collaborative Filtering Great Again via Adaptive Filter Learning](https://arxiv.org/abs/2604.22549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Assessing the Generalization of Graph Neural Networks for Fault Location Across Increasing Distributed Energy Resource Penetration Levels](https://arxiv.org/abs/2607.29293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Assessing the Performance of AI Models in Misinformation Detection Using Predefined Social Noise Constructs](https://arxiv.org/abs/2610.17469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Association-Aware GNN for Precoder Learning in Cell-Free Systems](https://arxiv.org/abs/2603.13035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASTRO: Adaptive Spatio-Temporal Reinforcement Optimization for GNN Powered Anomly Detection in Cyber Physical Systems](https://arxiv.org/abs/2605.25135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Astro Generative Network: A Variational Framework for Controlled Node Insertion in Incomplete Complex Networks](https://arxiv.org/abs/2605.09446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Structure-Preserving Graph Neural Solver for Parametric Hyperbolic Conservation Laws](https://arxiv.org/abs/2604.15617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [ChronoSheaf: Joint Spatio-Temporal Spectral Filtering on Cellular Sheaves](https://arxiv.org/abs/2610.21958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChronoSpike: An Adaptive Spiking Graph Neural Network for Dynamic Graphs](https://arxiv.org/abs/2602.01124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CIExplainer++: Generating Causal and Interpretable Explanations for Graph Neural Networks](https://arxiv.org/abs/2606.20747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CIGPose: Causal Intervention Graph Neural Network for Whole-Body Pose Estimation](https://arxiv.org/abs/2603.09418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CITED: A Decision Boundary-Aware Signature for GNNs Towards Model Extraction Defense](https://arxiv.org/abs/2602.20418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CIWI-CKT: Chaos-Informed Wave Interference Feature Fusion and Cross-City Knowledge Transfer for Traffic Flow Forecasting](https://arxiv.org/abs/2606.15642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clapeyron Neural Networks for Single-Species Vapor-Liquid Equilibria](https://arxiv.org/abs/2602.18313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Classifying hadronic objects in ATLAS with ML/AI algorithms](https://arxiv.org/abs/2603.12306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Climate-Native Machine Learning for Annual Power Conversion Efficiency Forecasting of Organic Photovoltaic Donor Materials](https://arxiv.org/abs/2612.15493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Closed-Form Node Classification with Exact Graph Unlearning](https://arxiv.org/abs/2605.25662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Closed-Loop Decision-Focused Learning for User-Aware Cloud Orchestration under Uncertainty](https://arxiv.org/abs/2608.05735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clustering-Based Collective Anomaly Detection in IoT Systems: A Graph Neural Network Approach](https://arxiv.org/abs/2609.22166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clustering Node Attributed Networks with Graph Neural Networks and Self Learning](https://arxiv.org/abs/2606.13444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CMGL: Confidence-guided Multi-omics Graph Learning for Cancer Subtype Classification](https://arxiv.org/abs/2604.24201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coarse-to-Fine Non-rigid Multi-modal Image Registration for Historical Panel Paintings based on Crack Structures](https://arxiv.org/abs/2601.16348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

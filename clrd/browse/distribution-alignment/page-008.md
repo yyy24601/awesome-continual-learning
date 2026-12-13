@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Quantile-Coupled Flow Matching for Distributional Reinforcement Learning](https://arxiv.org/abs/2605.08515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantile optimization in semidiscrete optimal transport](https://arxiv.org/abs/2602.10515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantiles, Not Points: Streaming Quantile Matching for Ordinal-Aware LLM-as-a-Judge Calibration](https://arxiv.org/abs/2611.00447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantitative homogenization of convex Hamilton-Jacobi equations in the Wasserstein space](https://arxiv.org/abs/2606.22103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -14,7 +15,7 @@
 | [Quantitative stability of optimal transport via regularization](https://arxiv.org/abs/2610.09640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantitative Uniqueness of Kantorovich Potentials](https://arxiv.org/abs/2603.29595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QuantSR+: Pushing the Limit of Quantized Image Super-Resolution Networks](https://arxiv.org/abs/2605.22351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum Advantage for Sensing Properties of Classical Fields](https://doi.org/10.1103/6ps1-mw9l) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum Advantage for Sensing Properties of Classical Fields](https://doi.org/10.1103/6ps1-mw9l) | 2026 | Physical Review X | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quantum Chaos and Quantum Optimal Transport](https://arxiv.org/abs/2608.27350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum-Enhanced Similarity Measures for Polarimetric Materials Classification](https://arxiv.org/abs/2606.07766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Monge-Kantorovich optimal transport in spacetime through spatiotemporal Kirkwood-Dirac distributions and spatiotemporal states](https://arxiv.org/abs/2611.23462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -47,7 +48,7 @@
 | [Recovering Expert Critic-Sourced Network Adjacency between Musical Artists from Acoustic Distributions: A Construct-Validity Approach](https://arxiv.org/abs/2608.27291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rectified Schrödinger Bridge Matching for Few-Step Visual Navigation](https://arxiv.org/abs/2604.05673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recurrent Barycenter Encoder: Prediction, Simulation and Applications to Time Series Analysis](https://arxiv.org/abs/2610.15027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RedditPersona: A Modular Framework for Community-Conditioned LLM Adaptation from Reddit](https://doi.org/10.1145/3799682.3840182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RedditPersona: A Modular Framework for Community-Conditioned LLM Adaptation from Reddit](https://doi.org/10.1145/3799682.3840182) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [REED: Post-Training Representation Editing for Cross-Domain Linguistic Steganalysis](https://arxiv.org/abs/2605.28298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReFP-AD: Rectified Flow Preconditioning for Energy-Based Anomaly Detection](https://arxiv.org/abs/2608.01793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RegFormer++: An Efficient Large-Scale 3D LiDAR Point Registration Network with Projection-Aware 2D Transformer](https://arxiv.org/abs/2603.14290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -56,7 +57,7 @@
 | [Regularity of the positional penalization function in inter-sign optimal transport on real measures](https://arxiv.org/abs/2606.19621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regularized Brascamp-Lieb inequalities via Optimal Transport and Study of Equality Cases](https://arxiv.org/abs/2603.21267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regularized Coupling Maps on Matrix Polytopes: From Assignment to Graph Matching and Optimal Transport](https://arxiv.org/abs/2608.29299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reinforcement learning for inverse silhouette design and rapid laser cutting of compact parallelogram quad kirigami prototypes](https://doi.org/10.1016/j.matdes.2026.116545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reinforcement learning for inverse silhouette design and rapid laser cutting of compact parallelogram quad kirigami prototypes](https://doi.org/10.1016/j.matdes.2026.116545) | 2026 | Materials &amp;amp; Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reinforcement Learning Towards Broadly and Persistently Beneficial Models](https://arxiv.org/abs/2606.24014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relational Knowledge Distillation Brings DNN Representations Close Enough to Humans to Be Aligned Without Supervision](https://arxiv.org/abs/2608.27877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relational Spatial Alignment for Vision-Language-Action Models](https://arxiv.org/abs/2610.24705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -71,7 +72,6 @@
 | [Representation-Aligned Distillation Enables Compact Networks to Match Pathology Foundation Models in Tissue Segmentation](https://arxiv.org/abs/2609.03947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Alignment from a Few Paired Data via Distilled Optimal Transport](https://arxiv.org/abs/2610.12781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Learning via Composite Subspace Flow Matching](https://arxiv.org/abs/2610.32256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RepSFNet : A Single Fusion Network with Structural Reparameterization for Crowd Counting](https://doi.org/10.1109/avss65446.2025.11149882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Residual Optimal Transport-Based Experts Collaboration Towards Modality-Aware Infrared-Visible Object Detection](https://arxiv.org/abs/2609.03516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resolving superposition in AI for interpretability and cross-modal alignment in patient-neuronal images](https://arxiv.org/abs/2606.31394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resource-Adaptive Federated Text Generation with Differential Privacy](https://arxiv.org/abs/2603.07027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -180,7 +180,6 @@
 | [Semimartingale Optimal Transport with Jumps: A General Framework and Equivalent Formulations](https://arxiv.org/abs/2606.27078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semiparametric Efficiency for Entropic Optimal Transport under Structured Distribution Shift](https://arxiv.org/abs/2611.27261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semismooth Newton methods for degenerate polyhedral projection](https://arxiv.org/abs/2607.12551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sensor array and camera fusion via unbalanced optimal transport for 3D source localization](https://arxiv.org/abs/2603.29940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SEP-YOLO: Fourier-Domain Feature Representation for Transparent Object Instance Segmentation](https://arxiv.org/abs/2603.02648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequential Entropic Optimal Transport for Bayesian Inverse Problems via Multilevel Monte Carlo](https://arxiv.org/abs/2610.29546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequential Transport for Causal Mediation Analysis](https://arxiv.org/abs/2603.15182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [SIGMA: Bridging Structural and Distributional Gaps for Vision Foundation Model Adaptation](https://arxiv.org/abs/2605.27893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Signal Reshaping for GRPO in Weak-Feedback Agentic Code Repair](https://arxiv.org/abs/2605.07276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Signed Wasserstein distance for room impulse response comparison](https://arxiv.org/abs/2610.31596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simulation-free Unbalanced Dynamic Optimal Transport with General Growth Penalty](https://arxiv.org/abs/2609.04710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

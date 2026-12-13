@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OneMall: One Architecture, More Scenarios -- End-to-End Generative Recommender Family at Kuaishou E-Commerce](https://arxiv.org/abs/2601.21770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One Model, All Roles: Multi-Turn, Multi-Agent Self-Play Reinforcement Learning for Conversational Social Intelligence](https://arxiv.org/abs/2602.03109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OneQuery: Unified Sequence-to-Structure Generation for Multilingual E-commerce Query Understanding](https://arxiv.org/abs/2611.33653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [One Ring to Rule Them All: Unifying Group-Based RL via Dynamic Power-Mean Geometry](https://arxiv.org/abs/2601.22521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One Sample to Rule Them All: Extreme Data Efficiency in Multidiscipline Reasoning with Reinforcement Learning](https://arxiv.org/abs/2601.03111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One-Step Bellman Alignment Enables Provably Efficient Transfer in Online RL](https://arxiv.org/abs/2601.21924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Action-Stacking Improves Reinforcement Learning Performance for Air Traffic Control](https://doi.org/10.2514/6.2026-2746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Adaptive Reinforcement Learning with Echo State Networks for Non-Stationary Dynamics](https://arxiv.org/abs/2602.06326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Causal Kalman Filtering for Stable and Effective Policy Optimization](https://arxiv.org/abs/2602.10609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -15,7 +21,6 @@
 | [On-Policy Supervised Fine-Tuning for Efficient Reasoning](https://arxiv.org/abs/2602.13407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Safer Reinforcement Learning for Sedation and Analgesia in Intensive Care](https://arxiv.org/abs/2601.23154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Complexity of Offline Reinforcement Learning with Q&#42;-Approximation and Partial Coverage](https://arxiv.org/abs/2602.12107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Equilibrium between Feasible Zone and Uncertain Model in Safe Exploration](https://doi.org/10.1109/tpami.2026.3669907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On-the-Fly VLA Adaptation via Test-Time Reinforcement Learning](https://arxiv.org/abs/2601.06748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Hidden Objective Biases of Group-based Reinforcement Learning](https://arxiv.org/abs/2601.05002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Optimal Reasoning Length for RL-Trained Language Models](https://arxiv.org/abs/2602.09591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -35,7 +40,6 @@
 | [Optimal Derivative Feedback Control for an Active Magnetic Levitation System: An Experimental Study on Data-Driven Approaches](https://doi.org/10.1109/tmech.2026.3732686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal-Horizon Social Robot Navigation in Heterogeneous Crowds](https://arxiv.org/abs/2603.00507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Multi-Debris Mission Planning in LEO: A Deep Reinforcement Learning Approach with Co-Elliptic Transfers and Refueling](https://arxiv.org/abs/2602.17685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Power Allocation and Sub-Optimal Channel Assignment for Downlink NOMA Systems Using Deep Reinforcement Learning](https://doi.org/10.7840/kics.2025.50.3.406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal trajectory-guided stochastic co-optimization for e-fuel system design and real-time operation](https://arxiv.org/abs/2603.03484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimistic Verifiers Get Hacked: Reward Hacking Under an Exact Process Oracle](https://arxiv.org/abs/2611.21538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimistic World Models: Efficient Exploration in Model-Based Deep Reinforcement Learning](https://arxiv.org/abs/2602.10044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -68,7 +72,6 @@
 | [PaCoRe: Learning to Scale Test-Time Compute with Parallel Coordinated Reasoning](https://arxiv.org/abs/2601.05593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PACT: Plan-Action Consistency Training by Preserving Correct Plans and Repairing Actions in GUI Agents](https://arxiv.org/abs/2611.22591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PAIR-MED: Policy-reward Alternation for Iterative Refinement in Multilingual Medical Reasoning](https://arxiv.org/abs/2611.25446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PaLMR: Towards Faithful Visual Reasoning via Multimodal Process Alignment](https://arxiv.org/abs/2603.06652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PanoEnv: Exploring 3D Spatial Intelligence in Panoramic Environments with Reinforcement Learning](https://arxiv.org/abs/2602.21992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PaperCritic: Training AI Reviewers to Assess the Soundness of Papers](https://arxiv.org/abs/2611.17834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PaperGuide: Making Small Language-Model Paper-Reading Agents More Efficient](https://arxiv.org/abs/2601.12988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -114,7 +117,7 @@
 | [Piece of CAKE: Adaptive Execution Engines via Microsecond-Scale Learning](https://arxiv.org/abs/2602.04181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PILOT: A Perceptive Integrated Low-level Controller for Loco-manipulation over Unstructured Scenes](https://arxiv.org/abs/2601.17440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents](https://arxiv.org/abs/2611.24362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pixel2Catch: Multi-Agent Sim-to-Real Transfer for Agile Manipulation with a Single RGB Camera](https://doi.org/10.1109/lra.2026.3703582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pixel2Catch: Multi-Agent Sim-to-Real Transfer for Agile Manipulation with a Single RGB Camera](https://doi.org/10.1109/lra.2026.3703582) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Pixel is All You Need](https://arxiv.org/abs/2611.22820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Plasticity vs. Rigidity: The Impact of Low-Rank Adapters on Reasoning on a Micro-Budget](https://arxiv.org/abs/2601.06677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PlatoLTL: Scaling LTL-Guided Multi-Task RL](https://arxiv.org/abs/2601.22891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -160,7 +163,6 @@
 | [Process Rewards for Outcome-Guided Reasoning Steps in LLM Reinforcement Learning](https://arxiv.org/abs/2604.02341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Process-Supervised Multi-Agent Reinforcement Learning for Reliable Clinical Reasoning](https://arxiv.org/abs/2602.14160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProDCARL: Reinforcement Learning-Aligned Diffusion Models for De Novo Antimicrobial Peptide Design](https://arxiv.org/abs/2602.00157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Profit Maximization for Electric Vehicle Charging Stations Using Multiagent Reinforcement Learning](https://doi.org/10.1016/j.segan.2025.102009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Programmable ultra-broadband photonic chaos platform enabled by microwave-chaos-driven electro-optic frequency combs](https://arxiv.org/abs/2601.01440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Progress Constraints for Reinforcement Learning in Behavior Trees](https://arxiv.org/abs/2602.06525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Promptable segmentation with region exploration enables minimal-effort expert-level prostate cancer delineation](https://arxiv.org/abs/2602.17813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Quantum Reinforcement Learning with Transformers for the Capacitated Vehicle Routing Problem](https://arxiv.org/abs/2602.05920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quark Medical Alignment: A Holistic Multi-Dimensional Alignment and Collaborative Optimization Paradigm](https://arxiv.org/abs/2602.11661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quenching Speculation in Quantum Markets via Entangled Neural Traders](https://arxiv.org/abs/2602.06367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QuRL: Efficient Reinforcement Learning with Quantized Rollout](https://arxiv.org/abs/2602.13953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Qwen3-Coder-Next Technical Report](https://arxiv.org/abs/2603.00729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

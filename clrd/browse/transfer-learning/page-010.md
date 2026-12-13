@@ -4,11 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HyperspectralMAE: The Hyperspectral Imagery Classification Model using Fourier-Encoded Dual-Branch Masked Autoencoder](https://arxiv.org/abs/2505.05710) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ICGNN: Graph Neural Network Enabled Scalable Beamforming for MISO Interference Channels](https://arxiv.org/abs/2502.03936) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying regions of interest in whole slide images of renal cell carcinoma](https://doi.org/10.1007/s42600-021-00178-9) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Brain Tumor Detection in MRI: Fuzzy Sigmoid Convolution in Deep Learning](https://arxiv.org/abs/2505.05208) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Dialectal Slot and Intent Detection with Auxiliary Tasks: A Multi-Dialectal Bavarian Case Study](https://arxiv.org/abs/2501.03863) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Local Air Quality Predictions Using Transfer Learning on Satellite Data and Graph Neural Networks](https://arxiv.org/abs/2505.05479) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Pretrained YAMNet for Enhanced Speech Command Detection via Transfer Learning](https://doi.org/10.1109/ictis62692.2024.10894266) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Quality Control Of MRI Images Using Synthetic Motion Data](https://doi.org/10.1109/isbi60581.2025.10981056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving variable selection properties with data integration and transfer learning](https://arxiv.org/abs/2502.15584) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inception networks, Data Augmentation and Transfer Learning in EEG-based photosensitivity diagnosis](https://arxiv.org/abs/2502.12021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -24,27 +25,26 @@
 | [Intermediate-Task Transfer Learning: Leveraging Sarcasm Detection for Stance Detection](https://arxiv.org/abs/2503.03172) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Classification of Levantine Ceramic Thin Sections via Neural Networks](https://arxiv.org/abs/2506.12250) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inter-Subject Variance Transfer Learning for EMG Pattern Classification Based on Bayesian Inference](https://doi.org/10.1109/embc53108.2024.10782091) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IoT Firmware Version Identification Using Transfer Learning with Twin Neural Networks](https://doi.org/10.1145/3799713) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is Intelligence the Right Direction in New OS Scheduling for Multiple Resources in Cloud Environments?](https://arxiv.org/abs/2504.15021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is It Still Fair? Investigating Gender Fairness in Cross-Corpus Speech Emotion Recognition](https://arxiv.org/abs/2501.00995) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Iterative Auto-Annotation for Scientific Named Entity Recognition Using BERT-Based Models](https://arxiv.org/abs/2502.16312) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Johnny: Structuring Representation Space to Enhance Machine Abstract Reasoning Ability](https://arxiv.org/abs/2506.01970) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JurisCTC: Enhancing Legal Judgment Prediction via Cross-Domain Transfer and Contrastive Learning](https://arxiv.org/abs/2504.17264) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KAN-powered large-target detection for automotive radar](https://doi.org/10.1109/trs.2025.3584994) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KAN-powered large-target detection for automotive radar](https://doi.org/10.1109/trs.2025.3584994) | 2025 | IEEE Transactions on Radar Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [k-NN as a Simple and Effective Estimator of Transferability](https://arxiv.org/abs/2503.18528) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge-Informed Deep Learning for Irrigation Type Mapping from Remote Sensing](https://arxiv.org/abs/2505.08302) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Know the Ropes: A Heuristic Strategy for LLM-based Multi-Agent System Design](https://arxiv.org/abs/2505.16979) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Konooz: Multi-domain Multi-dialect Corpus for Named Entity Recognition](https://arxiv.org/abs/2506.12615) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Large Language Models -- the Future of Fundamental Physics?](https://doi.org/10.21468/scipostphys.20.3.070) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Compositional Transferability of Time Series for Source-Free Domain Adaptation](https://arxiv.org/abs/2504.14994) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Hyperparameters via a Data-Emphasized Variational Objective](https://arxiv.org/abs/2502.01861) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Interpretable Rules from Neural Networks: Neurosymbolic AI for Radar Hand Gesture Recognition](https://arxiv.org/abs/2506.22443) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning phases with Quantum Monte Carlo simulation cell](https://doi.org/10.1088/2632-2153/ae107c) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning phases with Quantum Monte Carlo simulation cell](https://doi.org/10.1088/2632-2153/ae107c) | 2025 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Privacy from Visual Entities](https://arxiv.org/abs/2503.12464) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Harmonize Cross-vendor X-ray Images by Non-linear Image Dynamics Correction](https://doi.org/10.1007/978-3-031-98691-8_8) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Learn Weight Generation via Local Consistency Diffusion](https://arxiv.org/abs/2502.01117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Universal Human Mobility Patterns with a Foundation Model for Cross-domain Data Fusion](https://arxiv.org/abs/2503.15779) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LEKA:LLM-Enhanced Knowledge Augmentation](https://arxiv.org/abs/2501.17802) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LenNet: Direct Detection and Localization of Strong Gravitational Lenses in Wide-Field Sky Survey Images](https://doi.org/10.3389/fspas.2025.1656917) | 2025 | Frontiers in Astronomy and Space Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Leveraging Cross-Attention Transformer and Multi-Feature Fusion for Cross-Linguistic Speech Emotion Recognition](https://arxiv.org/abs/2501.10408) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging neural network interatomic potentials for a foundation model of chemistry](https://arxiv.org/abs/2506.18497) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging recurrence in neural network wavefunctions for large-scale simulations of Heisenberg antiferromagnets on the square lattice](https://arxiv.org/abs/2502.17144) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -54,12 +54,12 @@
 | [Lightweight Convolutional Neural Networks for Retinal Disease Classification](https://arxiv.org/abs/2506.03186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Limitations of Religious Data and the Importance of the Target Domain: Towards Machine Translation for Guinea-Bissau Creole](https://arxiv.org/abs/2504.02674) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linguistic Knowledge Transfer Learning for Speech Enhancement](https://arxiv.org/abs/2503.07078) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Linux Kernel Configurations at Scale: A Dataset for Performance and Evolution Analysis](https://arxiv.org/abs/2505.07487) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Linux Kernel Configurations at Scale: A Dataset for Performance and Evolution Analysis](https://doi.org/10.1145/3756681.3757004) | 2025 | Proceedings of the 29th International Conference on Evaluation and Assessment in Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LLM4WM: Adapting LLM for Wireless Multi-Tasking](https://arxiv.org/abs/2501.12983) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLMPR: A Novel LLM-Driven Transfer Learning based Petition Ranking Model](https://arxiv.org/abs/2505.21689) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Load Forecasting for Households and Energy Communities: Are Deep Learning Models Worth the Effort?](https://arxiv.org/abs/2501.05000) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Herb Identification Using Transfer Learning: A CNN-Powered Mobile Application for Nepalese Flora](https://arxiv.org/abs/2505.02147) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LOD1 3D City Model from LiDAR: The Impact of Segmentation Accuracy on Quality of Urban 3D Modeling and Morphology Extraction](https://doi.org/10.1016/j.rsase.2025.101534) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LOD1 3D City Model from LiDAR: The Impact of Segmentation Accuracy on Quality of Urban 3D Modeling and Morphology Extraction](https://doi.org/10.1016/j.rsase.2025.101534) | 2025 | Remote Sensing Applications: Society and Environment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Long-term simulation of physical and mechanical behaviors using curriculum-transfer-learning based physics-informed neural networks](https://arxiv.org/abs/2502.07325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Complexity Acoustic Scene Classification with Device Information in the DCASE 2025 Challenge](https://arxiv.org/abs/2505.01747) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-resource Information Extraction with the European Clinical Case Corpus](https://arxiv.org/abs/2503.20568) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -69,7 +69,7 @@
 | [M-ABSA: A Multilingual Dataset for Aspect-Based Sentiment Analysis](https://arxiv.org/abs/2502.11824) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning Models for Reinforced Concrete Pipes Condition Prediction: The State-of-the-Art Using Artificial Neural Networks and Multiple Linear Regression in a Wisconsin Case Study](https://arxiv.org/abs/2502.00363) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Making deep neural networks work for medical audio: representation, compression and domain adaptation](https://arxiv.org/abs/2506.13970) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Many-Body Neural Network Wavefunction for a Non-Hermitian Ising Chain](https://doi.org/10.1103/q8p7-k7ms) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Many-Body Neural Network Wavefunction for a Non-Hermitian Ising Chain](https://doi.org/10.1103/q8p7-k7ms) | 2025 | Physical Review Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Marigold: Affordable Adaptation of Diffusion-Based Image Generators for Image Analysis](https://arxiv.org/abs/2505.09358) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Masked Autoencoder Self Pre-Training for Defect Detection in Microelectronics](https://arxiv.org/abs/2504.10021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Masked Self-Supervised Pre-Training for Text Recognition Transformers on Large-Scale Datasets](https://arxiv.org/abs/2503.22513) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -78,7 +78,7 @@
 | [Measure Domain&#x27;s Gap: A Similar Domain Selection Principle for Multi-Domain Recommendation](https://arxiv.org/abs/2505.20227) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring Fine-Grained Relatedness in Multitask Learning via Data Attribution](https://arxiv.org/abs/2505.21438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mechanics Informatics: A paradigm for efficiently learning constitutive models](https://doi.org/10.1016/j.jmps.2025.106239) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MedicalBERT: enhancing biomedical natural language processing using pretrained BERT-based model](https://doi.org/10.11591/ijai.v14.i3.pp2367-2378) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MedicalBERT: enhancing biomedical natural language processing using pretrained BERT-based model](https://doi.org/10.11591/ijai.v14.i3.pp2367-2378) | 2025 | IAES International Journal of Artificial Intelligence (IJ-AI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MedNNS: Supernet-based Medical Task-Adaptive Neural Network Search](https://arxiv.org/abs/2504.15865) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaDSE: A Few-shot Meta-learning Framework for Cross-workload CPU Design Space Exploration](https://arxiv.org/abs/2504.13568) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaXCR: Reinforcement-Based Meta-Transfer Learning for Cross-Lingual Commonsense Reasoning](https://arxiv.org/abs/2503.06531) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -100,7 +100,6 @@
 | [Multi-dataset synergistic in supervised learning to pre-label structural components in point clouds from shell construction scenes](https://arxiv.org/abs/2502.14721) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Environment GLAMP: Approximate Message Passing for Transfer Learning with Applications to Lasso-based Estimators](https://arxiv.org/abs/2505.22594) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-fidelity emulator for large-scale 21 cm lightcone images: a few-shot transfer learning approach with generative adversarial network](https://arxiv.org/abs/2502.04246) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-label classification for multi-temporal, multi-spatial coral reef condition monitoring using vision foundation model with adapter learning](https://doi.org/10.1016/j.marpolbul.2025.119054) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-level datasets training method in Physics-Informed Neural Networks](https://arxiv.org/abs/2504.21328) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MultiMAE Meets Earth Observation: Pre-training Multi-modal Multi-task Masked Autoencoders for Earth Observation Tasks](https://arxiv.org/abs/2505.14951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal AI on Wound Images and Clinical Notes for Home Patient Referral](https://arxiv.org/abs/2501.13247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -128,14 +127,13 @@
 | [Nonhuman Primate Brain Tissue Segmentation Using a Transfer Learning Approach](https://arxiv.org/abs/2503.22829) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nonparametric inference for ratios of densities via uniformly valid and powerful permutation tests](https://arxiv.org/abs/2505.24529) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NSF-MAP: Neurosymbolic Multimodal Fusion for Robust and Interpretable Anomaly Prediction in Assembly Pipelines](https://arxiv.org/abs/2505.06333) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Numerical simulation of transient heat conduction with moving heat source using Physics Informed Neural Networks](https://doi.org/10.1002/msd2.70031) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Numerical simulation of transient heat conduction with moving heat source using Physics Informed Neural Networks](https://doi.org/10.1002/msd2.70031) | 2025 | International Journal of Mechanical System Dynamics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Offensive Language Detection on Social Media Using XLNet](https://arxiv.org/abs/2506.21795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Offline-to-online hyperparameter transfer for stochastic bandits](https://arxiv.org/abs/2501.02926) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Omni-Perception: Omnidirectional Collision Avoidance for Legged Locomotion in Dynamic Environments](https://arxiv.org/abs/2505.19214) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Designing Diffusion Autoencoders for Efficient Generation and Representation Learning](https://arxiv.org/abs/2506.00136) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On-site estimation of battery electrochemical parameters via transfer learning based physics-informed neural network approach](https://doi.org/10.1109/tii.2025.3632935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Acquisition of Shared Grammatical Representations in Bilingual Language Models](https://arxiv.org/abs/2503.03962) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Adversarial Vulnerabilities of Transfer Learning in Remote Sensing](https://doi.org/10.1109/tgrs.2025.3614488) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Mechanisms of Adversarial Data Augmentation for Robust and Adaptive Transfer Learning](https://arxiv.org/abs/2505.12681) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Role of Individual Differences in Current Approaches to Computational Image Aesthetics](https://arxiv.org/abs/2502.20518) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Transfer of Knowledge in Quantum Algorithms](https://arxiv.org/abs/2501.14120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -168,7 +166,7 @@
 | [Predicting Onflow Parameters Using Transfer Learning for Domain and Task Adaptation](https://arxiv.org/abs/2506.14784) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting Stress in Two-phase Random Materials and Super-Resolution Method for Stress Images by Embedding Physical Information](https://doi.org/10.1016/j.engappai.2026.114087) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prediction of Geoeffective CMEs Using SOHO Images and Deep Learning](https://arxiv.org/abs/2501.01011) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prediction of the Most Fire-Sensitive Point in Building Structures with Differentiable Agents for Thermal Simulators](https://doi.org/10.1111/mice.13534) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prediction of the Most Fire-Sensitive Point in Building Structures with Differentiable Agents for Thermal Simulators](https://doi.org/10.1111/mice.13534) | 2025 | Computer-Aided Civil and Infrastructure Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Pre-trained Models Succeed in Medical Imaging with Representation Similarity Degradation](https://arxiv.org/abs/2503.07958) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pre-trained Under Noise: A Framework for Robust Bone Fracture Detection in Medical Imaging](https://arxiv.org/abs/2507.09731) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRIOT: Pruning-Based Integer-Only Transfer Learning for Embedded Systems](https://doi.org/10.1109/les.2024.3485003) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +190,17 @@
 | [Quantum parallel information exchange (QPIE) hybrid network with transfer learning](https://arxiv.org/abs/2504.04235) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RadSAM: Segmenting 3D radiological images with a 2D promptable model](https://arxiv.org/abs/2504.20837) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rank-based transfer learning for high-dimensional survival data with application to sepsis data](https://arxiv.org/abs/2504.11270) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rapid Automated Mapping of Clouds on Titan With Instance Segmentation](https://doi.org/10.1029/2024jh000366) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rapid Automated Mapping of Clouds on Titan With Instance Segmentation](https://doi.org/10.1029/2024jh000366) | 2025 | Journal of Geophysical Research: Machine Learning and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rapid morphology characterization of two-dimensional TMDs and lateral heterostructures based on deep learning](https://arxiv.org/abs/2503.00470) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Realized Volatility Forecasting for New Issues and Spin-Offs using Multi-Source Transfer Learning](https://arxiv.org/abs/2503.12648) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReasonBridge: Efficient Reasoning Transfer from Closed to Open-Source Language Models](https://arxiv.org/abs/2506.22865) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Twinning for Hybrid Control of Flapping-Wing Drones](https://arxiv.org/abs/2505.18201) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relation-Aware Graph Foundation Model](https://arxiv.org/abs/2505.12027) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Remote Sensing Image Classification Using Convolutional Neural Network (CNN) and Transfer Learning Techniques](https://doi.org/10.3844/jcssp.2025.635.645) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Remote Sensing Image Classification Using Convolutional Neural Network (CNN) and Transfer Learning Techniques](https://doi.org/10.3844/jcssp.2025.635.645) | 2025 | Journal of Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Research on Cloud Platform Network Traffic Monitoring and Anomaly Detection System based on Large Language Models](https://arxiv.org/abs/2504.17807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Residual Learning Inspired Crossover Operator and Strategy Enhancements for Evolutionary Multitasking](https://arxiv.org/abs/2503.21347) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Membership Inference Attacks Against Transfer Learning](https://arxiv.org/abs/2501.11577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking the Role of Operating Conditions for Learning-based Multi-condition Fault Diagnosis](https://arxiv.org/abs/2506.17740) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revealing economic facts: LLMs know more than they say](https://arxiv.org/abs/2505.08662) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting Euclidean Alignment for Transfer Learning in EEG-Based Brain-Computer Interfaces](https://doi.org/10.1088/1741-2552/addd49) | 2025 | Journal of Neural Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Revisiting Self-attention for Cross-domain Sequential Recommendation](https://arxiv.org/abs/2505.21811) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ECTL-Net: Emotion-Cue Transfer Learning for multimodal behavioural intent detection](https://doi.org/10.1016/j.knosys.2026.117463) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
+| [Generative domain expansion-driven contrastive adversarial learning for single-source domain generalization in motor imagery classification](https://doi.org/10.1016/j.eswa.2026.133338) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
+| [Harmonize discriminability and invariance for domain generalization](https://doi.org/10.1007/s11227-026-08994-5) | 2026 | The Journal of Supercomputing | C | — | Metadata verified | metadata_api |
+| [Multi-view multi-scale adapter squeeze excitation network with domain generalization for cross-subject emotion recognition](https://doi.org/10.1016/j.eswa.2025.129222) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
+| [Semi-Supervised Domain Adaptation with Latent Diffusion for Pathology Image Classification](https://doi.org/10.1109/jbhi.2026.3727978) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [From Twelve Leads to Single: Cross-Lead Knowledge Distillation for Domain-Generalized Atrial Fibrillation Detection](https://doi.org/10.1016/j.bspc.2026.111520) | 2027 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [3rd Place Solution to Human Motion Challenges in Real-World and Clinical Settings (MoCha) @ECCV2026: Language-Aligned Motion Representations for Domain-Generalizable UPDRS-Gait Severity Estimation](https://arxiv.org/abs/2609.10187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Abduction-Deduction Entanglement: Domain Generalization via Representation Transplants](https://arxiv.org/abs/2605.25156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Causal Framework for Mitigating Data Shifts in Healthcare](https://arxiv.org/abs/2603.13595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accelerating Wildfire Hazard Mapping Across Canada with an AI Surrogate Modelling Framework](https://arxiv.org/abs/2610.30170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Comparative Study of Pre-trained Speech Encoders and Training Objectives for Large-Scale Indic Spoken Language Identification](https://arxiv.org/abs/2606.09317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Computational Framework for Modelling Organisation-Level Semantic Identity from Longitudinal Textual Data](https://arxiv.org/abs/2609.29584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Controlled Benchmark of Visual State-Space Backbones with Domain-Shift and Boundary Analysis for Remote-Sensing Segmentation](https://arxiv.org/abs/2604.18721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -33,6 +43,7 @@
 | [AI Automated Misinformation and Deepfake Detection](https://doi.org/10.5281/zenodo.25033714) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [AIDA-ReID: Adaptive Intermediate Domain Adaptation for Generalizable and Source-Free Person Re-Identification](https://arxiv.org/abs/2605.00111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-Enhanced Intelligent Eye Monitoring: A Real-Time Ocular Analytics, Gaze Tracking, and Fatigue Detection Architecture](https://doi.org/10.5281/zenodo.25038498) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [AIFloodSense: A Global Aerial Imagery Dataset for Semantic Segmentation and Understanding of Flooded Environments](https://doi.org/10.3390/rs18060938) | 2026 | Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Large Scale Open-Source Image and Video Dataset for Robust Wildfire Detection and Classification](https://arxiv.org/abs/2606.10174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning LLM Uncertainty with Human Disagreement in Subjectivity Analysis](https://arxiv.org/abs/2605.10415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ALIVE: Awakening LLM Reasoning via Adversarial Learning and Instructive Verbal Evaluation](https://arxiv.org/abs/2602.05472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -47,6 +58,7 @@
 | [Analyzing VLM-Based Approaches for Anomaly Classification and Segmentation](https://arxiv.org/abs/2601.13440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Nepali-Accented English Evaluation Dataset for Automatic Speech Recognition](https://doi.org/10.3126/east.v2i1.98619) | 2026 | Everest Advances in Science and Technology | — | — | Metadata verified | metadata_api |
 | [A New Dataset and Framework for Robust Road Surface Classification via Camera-IMU Fusion](https://arxiv.org/abs/2601.20847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An FPCA-enhanced Ensemble Learning Framework for Photometric Identification of Type Ia Supernovae](https://doi.org/10.3847/1538-4357/ae677b) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Anomaly-Aware Vision-Language Adapters for Zero-Shot Anomaly Detection](https://arxiv.org/abs/2605.12069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Any2Poster: Any-Source Poster Generation Across Modalities and Domains](https://arxiv.org/abs/2606.02915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Any Resolution Any Geometry: From Multi-View To Multi-Patch](https://arxiv.org/abs/2603.03026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Cross-Domain, Multi-Task Data-to-Text Generation without In-Domain Training Data](https://arxiv.org/abs/2608.23391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossEarth-SAR: A SAR-Centric and Billion-Scale Geospatial Foundation Model for Domain Generalizable Semantic Segmentation](https://arxiv.org/abs/2603.12008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossFlowDG: Bridging the Modality Gap with Cross-modal Flow Matching for Domain Generalization](https://arxiv.org/abs/2604.16892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CrossHallu: Do Hallucination Signals Generalize Across Languages and Domains in Large Language Model&#x27;s Internals?](https://arxiv.org/abs/2607.04029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CrossHGL: A Text-Free Foundation Model for Cross-Domain Heterogeneous Graph Learning](https://arxiv.org/abs/2603.27685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Modal-Domain Generalization Through Semantically Aligned Discrete Representations](https://arxiv.org/abs/2605.12145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CrossPan: A Comprehensive Benchmark for Cross-Sequence Pancreas MRI Segmentation and Generalization](https://arxiv.org/abs/2604.18797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Question Reliable Reinforcement Learning](https://arxiv.org/abs/2611.25292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Sample Relational Fusion: Unifying Domain Generalization and Class-Incremental Learning](https://arxiv.org/abs/2605.08839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Scenario Industrial Defect Detection via Domain-Robust Training and Metric-Aligned Selection](https://arxiv.org/abs/2610.19540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CrossTrace: A Cross-Domain Dataset of Grounded Scientific Reasoning Traces for Hypothesis Generation](https://arxiv.org/abs/2603.28924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-view Domain Generalization via Geometric Consistency for LiDAR Semantic Segmentation](https://arxiv.org/abs/2602.14525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-View Feature Matching: Survey, Benchmarking, and Foundation-Model Perspectives](https://arxiv.org/abs/2608.11093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CSWAM: Better Causal Semantic Representations for Out-of-Distribution Generalization in World Action Models](https://arxiv.org/abs/2609.18462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CT-Conditioned Diffusion Prior with Physics-Constrained Sampling for PET Super-Resolution](https://arxiv.org/abs/2603.13901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

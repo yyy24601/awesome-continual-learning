@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [UnGAP: Uncertainty-Guided Affine Prompting for Real-Time Crack Segmentation](https://arxiv.org/abs/2605.02380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unified Approach for Weakly Supervised Multicalibration](https://arxiv.org/abs/2605.09857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Multimodal Uncertain Inference](https://arxiv.org/abs/2604.08701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Zero-Shot Time Series Forecasting: A Darts Foundation](https://arxiv.org/abs/2606.27438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unifying Conformal Language Tasks with In-Context Ensembles](https://arxiv.org/abs/2609.03005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -49,7 +47,7 @@
 | [VoxSAOR: Semantic-Aware Occupancy Robustification via Aleatoric Uncertainty Modeling](https://arxiv.org/abs/2611.20507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Walking Through Uncertainty: An Empirical Study of Uncertainty Estimation for Audio-Aware Large Language Models](https://arxiv.org/abs/2604.25591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WebCryptoAgent: Agentic Crypto Trading with Web Informatics](https://arxiv.org/abs/2601.04687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [webSME: An online tool to infer stellar parameters and abundances](https://doi.org/10.1051/0004-6361/202556435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [webSME: An online tool to infer stellar parameters and abundances](https://doi.org/10.1051/0004-6361/202556435) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Weight Clipping for Robust Conformal Inference under Unbounded Covariate Shifts](https://arxiv.org/abs/2605.02072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weighted Bayesian Conformal Prediction](https://arxiv.org/abs/2604.06464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weighted Conformal Prediction for Lab-to-Track Thermal Transfer in EV Motorsport Powertrains](https://arxiv.org/abs/2607.02722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -83,6 +81,8 @@
 | [World Models for Cross-Machine CNC Transfer under Partial Sensor Overlap](https://arxiv.org/abs/2609.16071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [X-LIBS: Interpretable Soil Classification Using Explainable AI and Laser-Induced Breakdown Spectroscopy](https://arxiv.org/abs/2609.23204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Dimensional Attention Topology for Linguistic Acceptability](https://arxiv.org/abs/2611.22312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PDRNN: Modular Data-driven Pedestrian Dead Reckoning on Loosely Coupled Radio- and Inertial-Signalstreams](https://doi.org/10.1109/plans61210.2025.11028330) | 2025 | IEEE/ION Position, Location and Navigation Symposium (PLANS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TRIDENT: Efficient Triple-Task Learning of Dehazing, Depth, and Uncertainty Estimation for Underwater 3-D Robot Visual Perception](https://doi.org/10.1109/jsen.2024.3488495) | 2025 | IEEE Sensors Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification](https://arxiv.org/abs/2107.07511) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can You Trust Your Model&#x27;s Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift](https://arxiv.org/abs/1906.02530) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles](https://arxiv.org/abs/1612.01474) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

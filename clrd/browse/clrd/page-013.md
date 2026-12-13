@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Learning for non-stationary regression via Memory-Efficient Replay](https://arxiv.org/abs/2602.09720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning for Particle Accelerators](https://doi.org/10.2172/3012392) | 2026 | Unknown | — | — | Metadata verified | — |
+| [Continual Learning for Reliable In-Sequence Molecular Communication](https://arxiv.org/abs/2610.20426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning for Traversability Prediction with Uncertainty-Aware Adaptation](https://arxiv.org/abs/2609.17141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning in Modern Hopfield Networks with an Application to Diffusion Models](https://arxiv.org/abs/2605.27975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning in Transition](https://arxiv.org/abs/2608.06216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning Mechanisms Compose for Long-Horizon Memorization](https://arxiv.org/abs/2609.06986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning of Achieving Forgetting-free and Positive Knowledge Transfer](https://arxiv.org/abs/2601.05623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning of Dynamical Systems in Recurrent Neural Networks through Recyclable Unit Gating](https://arxiv.org/abs/2609.38356) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Learning of Feedback-based Molecular Communication](https://arxiv.org/abs/2605.01020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual-Learning Physics-Informed Neural Networks for Parameterized Partial Differential Equations](https://arxiv.org/abs/2608.04778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual-learning rules shape representational drift](https://arxiv.org/abs/2608.16141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -195,12 +204,3 @@
 | [DRDN: Decoupled Representation Dynamic Network for From-Scratch ViT Class-Incremental Learning](https://arxiv.org/abs/2607.01630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dream2Learn: Structured Generative Dreaming for Continual Learning](https://arxiv.org/abs/2603.01935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dreaming improves memorization in a Hopfield model with bounded synaptic strength](https://arxiv.org/abs/2603.09384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Dream to Remember: Continual Steering of Generalist Robot Policies with World Models](https://arxiv.org/abs/2610.13816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [DRIFT: A Benchmark for Task-Free Continual Graph Learning with Continuous Distribution Shifts](https://arxiv.org/abs/2605.12998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Drift-adaptive Representation Preservation for Domain-Incremental Learning](https://arxiv.org/abs/2611.06093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Drift-Aware Online Dynamic Learning for Nonstationary Multivariate Time Series: Application to Sintering Quality Prediction](https://arxiv.org/abs/2604.09358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Drift-Aware Variational Autoencoder-based Anomaly Detection with Two-level Ensembling](https://arxiv.org/abs/2602.12976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Drift-Conditioned Structural Replay for Continual Cardiac Ultrasound Segmentation](https://arxiv.org/abs/2611.19756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [DriftGuard: Mitigating Asynchronous Data Drift in Federated Learning](https://arxiv.org/abs/2603.18872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [DRILS: Dependency-based Requirement Change Impact Analysis Using LLMs](https://arxiv.org/abs/2610.33920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [DRIVE: Fine-tuning via Data Contribution- and Diversity-aware Weighting with Prior Regularization](https://arxiv.org/abs/2610.32501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

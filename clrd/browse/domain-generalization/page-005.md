@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Out-of-Distribution generalization of quantile regression with heavy tailed inputs: an SVM approach](https://arxiv.org/abs/2606.00265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Out-of-Distribution Generalization of Risk Aversion in Language Models](https://arxiv.org/abs/2607.02755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Overview of HIPE-2026: Person-Place Relation Extraction from Multilingual Historical Texts](https://arxiv.org/abs/2606.25935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pangram 4 Technical Report](https://arxiv.org/abs/2607.27183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PanoDP: Learning Collision-Free Navigation with Panoramic Depth and Differentiable Physics](https://arxiv.org/abs/2603.07644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PanoVGGT: Feed-Forward 3D Reconstruction from Panoramic Imagery](https://arxiv.org/abs/2603.17571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PAPT++: Risk-Aware Adversarial Tuning and Generation for Single Domain Generalization](https://arxiv.org/abs/2609.04837) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Efficient Temporal Domain Generalization](https://arxiv.org/abs/2602.11965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Partial domain generalization via variable data augmentation for machine fault diagnosis](https://doi.org/10.1016/j.measurement.2025.118690) | 2026 | Measurement | — | — | Metadata verified | metadata_api |
+| [Passive Reconnaissance of Routing-Layer Defenses in OLSR-Based MANETs using ML](https://doi.org/10.1016/j.comnet.2026.112910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Paying Less Generalization Tax: A Cross-Domain Generalization Study of RL Training for LLM Agents](https://arxiv.org/abs/2601.18217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PedestrianDiffusion: Multimodal Generative Denoising and Dense State Estimation for Inertial Navigation](https://arxiv.org/abs/2607.03349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PEPR: Privileged Event-based Predictive Regularization for Domain Generalization](https://arxiv.org/abs/2602.04583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Per-Domain Generalizing Policies: On Learning Efficient and Robust Q-Value Functions (Extended Version with Technical Appendix)](https://arxiv.org/abs/2603.17544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Performance Analysis of Lightweight ViT Models Using Knowledge Distillation From Large ViT-based Deepfake Detectors](https://doi.org/10.5302/j.icros.2026.26.0221) | 2026 | Journal of Institute of Control Robotics and Systems | — | — | Metadata verified | metadata_api |
 | [Periocular Soft Biometrics: A Survey and Applications to Multimedia Forensics and Disinformation Detection](https://arxiv.org/abs/2608.14701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PhaseAT: Fourier Phase Adversarial Training for Medical Image Domain Generalization](https://doi.org/10.1007/978-3-032-38072-2_40) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -13,7 +27,7 @@
 | [Physics-Aware Auxiliary Losses Improve Out-of-Distribution Generalization of a GNN Synthesizability Filter](https://arxiv.org/abs/2606.12651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-guided asymmetric domain generalization for sim-to-real fault diagnosis of rotating machinery](https://doi.org/10.1016/j.apacoust.2026.111711) | 2026 | Applied Acoustics | — | — | Metadata verified | metadata_api |
 | [Physics-Informed Deep Learning in Oncology](https://arxiv.org/abs/2610.18682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics-Informed Domain-Invariant Feature Learning with Autoencoder-Driven Gaussian Clustering for Robust Non-line-of-Sight Scenarios](https://doi.org/10.1109/icl-gnss70771.2026.11767892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics-Informed Domain-Invariant Feature Learning with Autoencoder-Driven Gaussian Clustering for Robust Non-line-of-Sight Scenarios](https://doi.org/10.1109/icl-gnss70771.2026.11767892) | 2026 | International Conference on Localization and GNSS (ICL-GNSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Physics-Informed Graph Learning with Uncertainty Awareness for Open-Set Domain Generalization in Fault Diagnosis](https://arxiv.org/abs/2607.04188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Transfer Learning: A Physics-Constrained Theory for Zero-Shot Generalization Along the Ladder of Complexity](https://arxiv.org/abs/2610.22376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PILOT: Privileged Imitation Learning for End-to-End Motion Planning of Autonomous UAVs under Partial Observability](https://arxiv.org/abs/2608.14082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -108,7 +122,7 @@
 | [S3-CoT: Self-Sampled Succinct Reasoning Enables Efficient Chain-of-Thought LLMs](https://arxiv.org/abs/2602.01982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAM2Matting: Generalized Image and Video Matting](https://arxiv.org/abs/2606.27339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SARIF: Segment Anything for Robust Image Forensics](https://arxiv.org/abs/2606.21108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SARNet: Rethinking Correspondence Granularity for Cross-Domain Few-Shot Segmentation](https://doi.org/10.1145/3767308.3835662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SARNet: Rethinking Correspondence Granularity for Cross-Domain Few-Shot Segmentation](https://doi.org/10.1145/3767308.3835662) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SatoyamaCT: A Multi-Axis Night-IR Camera-Trap Benchmark for Monitoring Crop-Damaging Wildlife in Japanese Agroforestry](https://arxiv.org/abs/2609.30278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Circuit Learning for Interpreting Large Language Models](https://arxiv.org/abs/2606.16939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Open-Source Visuotactile Sensor for 6-Axis Contact Wrench Estimation in Tensegrity Robots](https://arxiv.org/abs/2607.15633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -131,7 +145,6 @@
 | [SemAlign: Language Guided Semi-supervised Domain Generalization](https://arxiv.org/abs/2601.11724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantically Orthogonal Framework for Citation Classification: Disentangling Intent and Content](https://doi.org/10.1007/978-3-032-05409-8_12) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic Anchoring for Robotic Action Representations](https://arxiv.org/abs/2607.13597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semi-Supervised Domain Adaptation with Latent Diffusion for Pathology Image Classification](https://doi.org/10.1109/jbhi.2026.3727978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SENSESHIFT: Continuous Sentiment-Controlled Text Generation via Encoder-based Mask Infilling](https://arxiv.org/abs/2608.24304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SHED Light on Segmentation for Dense Prediction](https://arxiv.org/abs/2601.22529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SHED: Style-Homogenized Embedding Alignment for Domain Generalization](https://arxiv.org/abs/2605.16973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -147,7 +160,7 @@
 | [Slide-Level Active Learning Reduces Annotation Burden in H&amp;E images](https://arxiv.org/abs/2607.09831) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SL-S4Wave: Self-Supervised Learning of Physiological Waveforms with Structured State Space Models](https://arxiv.org/abs/2606.19888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Small LLMs for Biomedical Claim Verification: Cost-Effective Fine-Tuning, Structural Dataset Shortcuts, and Cross-Domain Generalization](https://arxiv.org/abs/2606.12854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Smart Enough to Go Extinct? An Evolutionary Challenge to the Value of General Intelligence and Its Ethical Implications for AGI](https://doi.org/10.1007/s13347-026-01176-4) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Smart Enough to Go Extinct? An Evolutionary Challenge to the Value of General Intelligence and Its Ethical Implications for AGI](https://doi.org/10.1007/s13347-026-01176-4) | 2026 | Philosophy &amp;amp; Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SNR-Adaptive Unified Diffusion for Multi-Task Medical Image Segmentation](https://arxiv.org/abs/2607.03103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SOAR: Self-Correction for Optimal Alignment and Refinement in Diffusion Models](https://arxiv.org/abs/2604.12617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SoFT: Soft Targets for Generalizable LLM Fine-Tuning](https://arxiv.org/abs/2609.32493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [TexSketch: Bringing Texture-Aware Colorization to Sketches](https://arxiv.org/abs/2607.24261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Chronicles of Radio Frequency Fingerprinting](https://arxiv.org/abs/2606.10031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Cross-Domain Generalization Cost of Offensive Language Detection](https://arxiv.org/abs/2607.23512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Data Hydration Gap: A Formal Model of Underinvestment in General-Purpose Data Products Under Decentralized Governance](https://arxiv.org/abs/2604.00218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [THE DEFAULT-ABSENCE PROJECTION ASYMMETRY THEORY (DAPAT)](https://doi.org/10.5281/zenodo.25102901) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [The Devil is in the Spectrum Bias: Spectrum-Balanced Feature Matching for Robust Representation Distillation](https://arxiv.org/abs/2609.34106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Effect of Training Task Diversity on In-Context Learning through the Lens of Low-Dimensional Subspaces](https://arxiv.org/abs/2606.06814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [THE EXTREMAL-THRESHOLD PROCESSING RECONFIGURATION THEORY](https://doi.org/10.5281/zenodo.25101664) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [The Four-Element Theory of Structure-Driven Methodology: A Methodological Shift from the Perspective of Natural Science and Engineering Practice](https://arxiv.org/abs/2611.25370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Good, the Bad, and the Brittle: Benchmarking Robustness and Generalisation of Histopathology Foundation Models](https://arxiv.org/abs/2607.04401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Thegra: Graph-based SLAM for Thermal Imagery](https://arxiv.org/abs/2602.08531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Mean is the Mirage: Entropy-Adaptive Model Merging under Heterogeneous Domain Shifts in Medical Imaging](https://arxiv.org/abs/2602.21372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [THE META-LEVEL ACCESS-CAUSAL TRANSFORMATION LIMITATION THEORY (MACTL)](https://doi.org/10.5281/zenodo.25062360) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [The Multipath Blind Spot: $K$-Agnostic Robust Calibration for Sparse-Anchor Metric Depth from Frozen Foundations](https://arxiv.org/abs/2607.04101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Theoretical Grounding of Out-Of-Distribution Detection With Reinforcement Learning Optimizer](https://arxiv.org/abs/2606.17477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Paradigm Shift: A Comprehensive Survey on Large Vision Language Models for Multimodal Fake News Detection](https://doi.org/10.1016/j.cosrev.2026.100893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

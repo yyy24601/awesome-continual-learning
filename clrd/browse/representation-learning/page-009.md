@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Segment-Level Mandarin Chinese Speech-Based Cognitive Impairment Detection via an Autoencoder with Contrastive Learning](https://arxiv.org/abs/2606.19996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Selecting Feature Interactions for Generalized Additive Models by Distilling Foundation Models](https://arxiv.org/abs/2604.13332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Conditioned Denoising for Atomistic Representation Learning](https://arxiv.org/abs/2603.17196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Distillation of Hidden Layers for Masked Self-Supervised Representation Learning](https://arxiv.org/abs/2603.15553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Predictive Representation for Autonomous UAV Object-Goal Navigation](https://arxiv.org/abs/2604.21130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised feature representation learning for optical inspection images of power equipment](https://doi.org/10.1117/12.3138014) | 2026 | Unknown | — | — | Metadata verified | — |
@@ -41,13 +44,11 @@
 | [Sharp feature-learning transitions and Bayes-optimal neural scaling laws in extensive-width networks](https://arxiv.org/abs/2605.10395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SHaSaM: Submodular Hard Sample Mining for Fair Facial Attribute Recognition](https://arxiv.org/abs/2602.05162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SiamCTC: Learning Speech Representations through Monotonic Temporal Alignment](https://doi.org/10.21437/interspeech.2025-2746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SIGMAE: A Spectral-Index-Guided Foundation Model for Multispectral Remote Sensing](https://doi.org/10.1016/j.neunet.2026.109931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SigMI: Sigmoid Contrastive Models Estimate Pointwise Mutual Information](https://arxiv.org/abs/2612.00292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SignFML: Gloss-Free Sign Language Production via Multi-Scale Latent Flow Matching](https://doi.org/10.5244/c.40.25) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SignMAE: Segmentation-Driven Self-Supervised Learning for Sign Language Recognition](https://arxiv.org/abs/2605.02094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SigVLP: Sigmoid Volume-Language Pre-Training for Self-Supervised CT-Volume Adaptive Representation Learning](https://arxiv.org/abs/2602.21735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sim2Real Deep Transfer for Per-Device CFO Calibration](https://arxiv.org/abs/2601.10264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Similarity-Based Bike Station Expansion via Hybrid Denoising Autoencoders](https://doi.org/10.1109/aicconf69182.2026.11600684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Similarity-Based Bike Station Expansion via Hybrid Denoising Autoencoders](https://doi.org/10.1109/aicconf69182.2026.11600684) | 2026 | 4th Cognitive Models and Artificial Intelligence Conference (AICCONF) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SIMPLER: H&amp;E-Informed Representation Learning for Structured Illumination Microscopy](https://arxiv.org/abs/2604.10334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SimReg: Achieving Higher Performance in the Pretraining via Embedding Similarity Regularization](https://arxiv.org/abs/2605.08809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SiST-GNN: Simultaneous Spatial-Temporal Message Passing for Dynamic Graph Representation Learning](https://arxiv.org/abs/2605.25548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -98,7 +99,6 @@
 | [Square Superpixel Generation and Representation Learning via Granular Ball Computing](https://arxiv.org/abs/2603.29460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SRENet: Spectral Re-Entry Network for Point Cloud Action Recognition](https://doi.org/10.1109/tcsvt.2026.3695515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SSFT: A Lightweight Spectral-Spatial Fusion Transformer for Generic Hyperspectral Classification](https://arxiv.org/abs/2604.15828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SSMamba: A Self-Supervised Hybrid State Space Model for Pathological Image Classification](https://doi.org/10.1016/j.media.2026.104080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SSPFormer: Self-Supervised Pretrained Transformer for MRI Images](https://arxiv.org/abs/2601.12747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stable Attention Response for Reliable Precipitation Nowcasting](https://arxiv.org/abs/2605.13181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stable Hybrid Cross-Attention Fusion for Audio-Visual Event Recognition](https://arxiv.org/abs/2606.03747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

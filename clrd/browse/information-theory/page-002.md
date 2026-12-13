@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An Alphabet-Size Bound for the Information Bottleneck Function](https://doi.org/10.1109/isit44484.2020.9174416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A neuromorphic vision system for open-world visual intelligence](https://arxiv.org/abs/2607.10066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Information Bottleneck for Post-hoc Memorization Mitigation in LLMs](https://arxiv.org/abs/2611.07669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An information-theoretic framework for quantifying coherence in the cosmic density field](https://arxiv.org/abs/2601.02351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ANTIOCH-VS: From Sequence to Hits with Modular, Open-Source Ensemble Virtual Screening](https://arxiv.org/abs/2611.14287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Poisson Transition and Bias Law for KSG Mutual-Information Estimation](https://arxiv.org/abs/2610.37941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Approximation and connected-instance hardness for graph-endpoint information bottlenecks](https://doi.org/10.6084/m9.figshare.35203843) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
+| [A Real-Time Privacy-Preserving Behavior Recognition System via Edge-Cloud Collaboration](https://arxiv.org/abs/2601.22938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Are Hypergraph Benchmarks Truly Higher Order? An Information Theoretic Evaluation](https://arxiv.org/abs/2612.10327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artificial Agency Program: Curiosity, compression, and communication in agents](https://arxiv.org/abs/2602.24100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ArtNet: A JEPA-Like Articulatory Predictive Framework for Robust Zero-Shot Phoneme Recognition](https://arxiv.org/abs/2606.16595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASSS: A Differentiable Adversarial Framework for Task-Aware Data Reduction](https://arxiv.org/abs/2601.02081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -22,6 +31,7 @@
 | [Binary symmetric optimality in Dikshtein, Ordentlich and Shamai&#x27;s double-sided bottleneck](https://doi.org/10.5281/zenodo.24796020) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [BlindU: Blind Machine Unlearning without Revealing Erasing Data](https://arxiv.org/abs/2601.07214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bottleneck strata for bounds on probabilities of causation from combined experimental and observational data](https://arxiv.org/abs/2611.37116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BrainIB++: Leveraging Graph Neural Networks and Information Bottleneck for Functional Brain Biomarkers in Schizophrenia](https://doi.org/10.1016/j.bspc.2025.108803) | 2026 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bridge-Induced Centrality Bottlenecks and Their Mitigation via Universal Vertex Augmentation](https://doi.org/10.5281/zenodo.24967303) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Bridging What the Model Thinks and How It Speaks: Expressive Speech Generation via Self-Aware Intent-Realization Alignment](https://arxiv.org/abs/2604.11424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition](https://arxiv.org/abs/2612.06841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -55,6 +65,7 @@
 | [Density Matrix RNN (DM-RNN): A Quantum Information Theoretic Framework for Modeling Musical Context and Polyphony](https://arxiv.org/abs/2601.04592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dependency, Compression, and Synergy: A Unified Information-Theoretic View of Multimodal Learning](https://arxiv.org/abs/2609.14421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Derivation of the Born Rule and Operational Quantum Formalism in the Accessibility Framework through Boundary Reduction](https://arxiv.org/abs/2604.27125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Designing lensless imaging systems to maximize information capture](https://doi.org/10.1364/optica.570334) | 2026 | Optica | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Detecting Hallucination in LLMs: Tracing the Topological Signatures of Impaired Context Sharing](https://arxiv.org/abs/2609.21096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DIB-OD: Preserving the Invariant Core for Robust Heterogeneous Graph Adaptation via Decoupled Information Bottleneck and Online Distillation](https://arxiv.org/abs/2604.10882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DICT: Data Injection and Contrastive Trajectory Refinement for Conditional Image Generation with Diffusion Models](https://arxiv.org/abs/2607.03899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -142,6 +153,7 @@
 | [Information Bottleneck under Perfect Privacy](https://arxiv.org/abs/2608.11003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Filtering via Variational Regularization for Robot Manipulation](https://arxiv.org/abs/2601.21926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Theoretic Decoupled Prompt Tuning for Continual Learning](https://arxiv.org/abs/2609.26257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information-Theoretic Grid Topology Reconstruction using Low-Precision Smart Meter Data](https://doi.org/10.1038/s41598-026-54490-4) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Information-Theoretic Spectroscopy: Universal Sparsity of Extinction Manifold and Optimal Sensing across Scattering Regimes](https://arxiv.org/abs/2603.10364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InfoSculpt: Sculpting the Latent Space for Generalized Category Discovery](https://arxiv.org/abs/2601.10098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InfoTok: Information-Theoretic Regularization for Capacity-Constrained Shared Visual Tokenization in Unified MLLMs](https://arxiv.org/abs/2602.01554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Multi-Perspective Feature Merging for Strip Steel Surface Defect Detection](https://doi.org/10.3390/ma19235217) | 2026 | Materials | — | — | Metadata verified | metadata_api |
 | [Multi-view Semantic-aware Resource Allocation for Edge AI](https://arxiv.org/abs/2610.34532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mutual information and task-relevant latent dimensionality](https://arxiv.org/abs/2602.08105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mutual Information Constrained Chernoff Bottleneck](https://arxiv.org/abs/2609.37994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mutual Information Estimation via Triangular Transport Maps: Finite Sample Guarantees and Sample Allocation](https://arxiv.org/abs/2611.00471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Neural Visual Decoding via Cognitive guided Adaptive Blurring and Information Constrained Alignment](https://arxiv.org/abs/2605.16418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NMINE: Normalized Mutual Information Neural Estimation](https://arxiv.org/abs/2607.27710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [No Image, No Problem: End-to-End Multi-Task Cardiac Analysis from Undersampled k-Space](https://arxiv.org/abs/2603.09945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Non-Parametric Mutual Information Estimation with Vine Copulas](https://arxiv.org/abs/2611.07693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Nonparametric Variational Differential Privacy via Embedding Parameter Clipping](https://arxiv.org/abs/2603.09583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Not All Directions Matter: Towards Structured and Task-Aware Low-Rank Model Adaptation](https://arxiv.org/abs/2603.14228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmniReview: A Large-scale Benchmark and LLM-enhanced Framework for Realistic Reviewer Recommendation](https://arxiv.org/abs/2602.08896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On convexity and efficiency in semantic systems](https://arxiv.org/abs/2602.08238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OneRank: Unified Transformer-Native Ranking Architecture for Multi-Task Recommendation](https://arxiv.org/abs/2606.16838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One-Step Score-Based Density Ratio Estimation](https://arxiv.org/abs/2604.10672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

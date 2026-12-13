@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [One-Step Generative Modeling via Unbalanced Optimal Transport](https://arxiv.org/abs/2609.32708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One-Step Generative Modeling via Wasserstein Gradient Flows](https://arxiv.org/abs/2605.11755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One Stone, Three Birds: Self-adaptive Optimal Transport for Multi-VLM Selection, Adaptation, and Ensembling](https://arxiv.org/abs/2606.08126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-third Hölder stability of optimal transport maps from log-concave sources](https://arxiv.org/abs/2611.05534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Vector or Many? Clustered Optimal-Transport Steering under Quantization](https://arxiv.org/abs/2610.40055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Foliated Optimal Transport](https://arxiv.org/abs/2610.03957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -18,7 +21,7 @@
 | [On the Limits of Representation-Based Test-Time Adaptation for Multimodal LLMs](https://arxiv.org/abs/2610.19892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Linear Convergence of SISTA for Entropic Martingale Optimal Transport](https://arxiv.org/abs/2610.26504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the partition function of a class of Mallows model](https://arxiv.org/abs/2605.03647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Physical Plausibility and Distribution Alignment for Sim-to-Real RF Positioning](https://doi.org/10.1109/cits70307.2026.11637244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Physical Plausibility and Distribution Alignment for Sim-to-Real RF Positioning](https://doi.org/10.1109/cits70307.2026.11637244) | 2026 | International Conference on Computer, Information and Telecommunication Systems (CITS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Planar Optimal Transport Problem](https://arxiv.org/abs/2611.28490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Regularity and Generalization of One-Step Wasserstein-guided Generative Models for PDE-Induced Measures](https://arxiv.org/abs/2605.21388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Role of Strain and Vorticity in Numerical Integration Error for Flow Matching](https://arxiv.org/abs/2605.06680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -48,7 +51,7 @@
 | [Optimal transportation under McKean-Vlasov dynamics](https://arxiv.org/abs/2610.17626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Transport Audio Distance with Learned Riemannian Ground Metrics](https://arxiv.org/abs/2605.05554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal-Transport-Based Cell Resampling for Negative and Pathological Event Weights](https://arxiv.org/abs/2607.08723) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transport-Based Decentralized Multi-Agent Distribution Matching](https://doi.org/10.1109/tac.2026.3668445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal Transport-Based Decentralized Multi-Agent Distribution Matching](https://doi.org/10.1109/tac.2026.3668445) | 2026 | IEEE Transactions on Automatic Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimal Transport-based Permutation-Invariant Bayesian Optimization of Offshore Wind Farm Layouts](https://arxiv.org/abs/2606.00009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Transport-based Semantic Alignment for LLM-based Audio-Visual Speech Recognition](https://arxiv.org/abs/2607.09001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal transport based theory for latent structured models](https://arxiv.org/abs/2601.11465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -58,7 +61,6 @@
 | [Optimal Transport Flow Matching by Design](https://arxiv.org/abs/2606.04092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Transport for Actuarial Science](https://arxiv.org/abs/2610.08797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Transport for Continuous-Time Mean-Variance Portfolio Selection](https://arxiv.org/abs/2610.18398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transport for Efficient, Unsupervised Anomaly Detection on Industrial Data](https://doi.org/10.1109/bigdata62323.2024.10825081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Transport for LLM Reward Modeling from Noisy Preference](https://arxiv.org/abs/2605.06036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Transport for Network Comparison: A Unified Review with New Spectral Bounds and Machine Learning Applications](https://arxiv.org/abs/2608.27500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Transport-Guided Adversarial Attacks on Graph Neural Network-Based Bot Detection](https://arxiv.org/abs/2602.00318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -173,7 +175,6 @@
 | [Primal-Dual Adaptive Subgradient Methods](https://arxiv.org/abs/2610.28300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRiSM: Prototype Regularization for Few-Shot VLMs](https://arxiv.org/abs/2607.17820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRISM-T: Pre-processing via Reference-aligned Information-aware Sinkhorn Mapping Transport](https://doi.org/10.48786/edbt.2027.39) | 2026 | OpenProceedings | — | — | Metadata verified | metadata_api |
-| [Privacy-Preserving Screening for Record Linkage](https://doi.org/10.1109/icde65448.2025.00280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probabilistic Geodesic Flow Matching on Location-Scale Families](https://arxiv.org/abs/2609.34613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probabilistic Geometric Alignment via Bayesian Latent Transport for Domain-Adaptive Foundation Models](https://arxiv.org/abs/2603.23783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probabilistic Modelling of Operational Design Domains, A New Approach for Testing AI Systems](https://arxiv.org/abs/2609.24397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Quantifying Entanglement via Quantum Wasserstein Distances](https://arxiv.org/abs/2606.04969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying internal variability in large-ensemble climate data with the Wasserstein distance](https://arxiv.org/abs/2608.14455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying research uniqueness with Unbalanced Optimal Transport: Case studies of ten leading universities in neuroscience](https://arxiv.org/abs/2610.17997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantile-Coupled Flow Matching for Distributional Reinforcement Learning](https://arxiv.org/abs/2605.08515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

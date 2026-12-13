@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [What Causes Knowledge Loss in Multilingual Language Models?](https://arxiv.org/abs/2504.20356) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [What is the role of memorization in Continual Learning?](https://arxiv.org/abs/2505.17664) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [What Neuroscience Can Teach AI About Learning in Continuously Changing Environments](https://arxiv.org/abs/2507.02103) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [What&#x27;s the next frontier for Data-centric AI? Data Savvy Agents](https://arxiv.org/abs/2511.01015) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -51,7 +50,7 @@
 | [A Belief Propagation Algorithm for Multipath-based SLAM with Multiple Map Features: A mmWave MIMO Application](https://arxiv.org/abs/2403.10095) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Benchmark Grocery Dataset of Realworld Point Clouds From Single View](https://arxiv.org/abs/2402.07819) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Classifier-Free Incremental Learning Framework for Scalable Medical Image Segmentation](https://arxiv.org/abs/2405.16328) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Continual and Incremental Learning Approach for TinyML On-device Training Using Dataset Distillation and Model Size Adaption](https://doi.org/10.1109/icps59941.2024.10639989) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Continual and Incremental Learning Approach for TinyML On-device Training Using Dataset Distillation and Model Size Adaption](https://doi.org/10.1109/icps59941.2024.10639989) | 2024 | IEEE 7th International Conference on Industrial Cyber-Physical Systems (ICPS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Continued Pretrained LLM Approach for Automatic Medical Note Generation](https://arxiv.org/abs/2403.09057) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Contrastive Symmetric Forward-Forward Algorithm (SFFA) for Continual Learning Tasks](https://arxiv.org/abs/2409.07387) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Acquiring Linguistic Knowledge from Multimodal Input](https://arxiv.org/abs/2402.17936) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +203,4 @@
 | [CLASSP: a Biologically-Inspired Approach to Continual Learning through Adjustment Suppression and Sparsity Promotion](https://arxiv.org/abs/2405.09637) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Class Similarity Transition: Decoupling Class Similarities and Imbalance from Generalized Few-shot Segmentation](https://arxiv.org/abs/2404.05111) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ClimateGPT: Towards AI Synthesizing Interdisciplinary Research on Climate Change](https://arxiv.org/abs/2401.09646) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLIP model is an Efficient Online Lifelong Learner](https://arxiv.org/abs/2405.15155) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

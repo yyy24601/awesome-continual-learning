@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FinRegimeBench: Evaluation Protocols Change Conclusions in Self-Supervised Market Regime Identification](https://arxiv.org/abs/2611.39172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FITMM: Adaptive Frequency-Aware Multimodal Recommendation via Information-Theoretic Representation Learning](https://arxiv.org/abs/2601.22498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flag Varieties: A Geometric Framework for Deep Network Alignment](https://arxiv.org/abs/2605.09861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FlexCausal: Flexible Causal Disentanglement via Structural Flow Priors and Manifold-Aware Interventions](https://arxiv.org/abs/2601.21567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flexible Online Representation Learning Based on Similarity Matching](https://arxiv.org/abs/2606.01546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FLIM Networks with Bag of Feature Points](https://doi.org/10.1007/978-3-032-23176-5_19) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flow-Based Generative Modeling for Optimizing Sampling Policies in Compressed Sensing Applications](https://arxiv.org/abs/2606.00078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FlowCLIP: Contrastive Pretraining Using Domain Names for Encrypted Traffic Classification](https://arxiv.org/abs/2606.17746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FMRFusion: Frequency-Aware Multi-View Representation Learning for Heterogeneous Image Fusion](https://arxiv.org/abs/2606.07985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Focus on What Matters: Two-Stage ROI-Aware Refinement for Anatomy-Preserving Fetal Ultrasound Reconstruction](https://arxiv.org/abs/2604.23839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Focus-to-Perceive Representation Learning: A Cognition-Inspired Hierarchical Framework for Endoscopic Video Analysis](https://arxiv.org/abs/2603.25778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forget Less, Generalize More: Unifying Temporal and Structural Adaptation for Dynamic Graphs](https://arxiv.org/abs/2605.29453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Forked Physics Informed Neural Networks for Coupled Systems of Differential equations](https://arxiv.org/abs/2602.14554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Formal Semantic Control over Language Models](https://arxiv.org/abs/2602.00638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FORTE: FOL-guided Optimal Refinement for Text-audio rEtrieval](https://arxiv.org/abs/2606.05812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Improving Layout Representation Learning Across Inconsistently Annotated Datasets via Agentic Harmonization](https://arxiv.org/abs/2604.11042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving RCT-Based Treatment Effect Estimation Under Covariate Mismatch via Calibrated Alignment](https://arxiv.org/abs/2603.19186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference-Time Decision Calibration for Temporal Classification](https://arxiv.org/abs/2606.16034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inferring Clinically Relevant Molecular Subtypes of Pancreatic Cancer from Routine Histopathology Using Deep Learning](https://arxiv.org/abs/2601.03410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Infinity-Wasserstein Distributionally Robust Principal Component Analysis: Exact Reformulation, Finite-Sample Guarantee, and Efficient Algorithm](https://arxiv.org/abs/2611.23877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Informationally Compressive Anonymization: Non-Degrading Sensitive Input Protection for Privacy-Preserving Supervised Machine Learning](https://arxiv.org/abs/2603.15842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information-theoretic Multimodal Representation Learning for Electrocardiogram Signals](https://arxiv.org/abs/2605.27583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information Theoretic Perspective on Representation Learning](https://arxiv.org/abs/2601.11334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [INST-Align: Implicit Neural Alignment for Spatial Transcriptomics via Canonical Expression Fields](https://arxiv.org/abs/2604.12084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InstanceRSR: Real-World Super-Resolution via Instance-Aware Representation Alignment](https://arxiv.org/abs/2603.24240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instrumental-Variable Causal Representation Learning with Correlated Disturbances](https://arxiv.org/abs/2612.16087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [INTACT: Intent-Aware Representation Learning for Cryptographic Traffic Violation Detection](https://arxiv.org/abs/2602.21252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating Color Histogram Analysis and Convolutional Neural Network for Skin Lesion Classification](https://doi.org/10.1016/j.compbiomed.2024.109250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating Latent Block Models into Variational Autoencoders for Disentangled Representation Learning](https://arxiv.org/abs/2611.20253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inter-domain Inference for Gaussian Process Variational Autoencoders](https://arxiv.org/abs/2612.15755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

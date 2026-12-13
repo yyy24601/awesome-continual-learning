@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Flow-Factory: A Unified Framework for Reinforcement Learning in Flow-Matching Models](https://arxiv.org/abs/2602.12529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flow Matching for Offline Reinforcement Learning with Discrete Actions](https://arxiv.org/abs/2602.06138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FlowPortrait: Reinforcement Learning for Audio-Driven Portrait Video Generation](https://arxiv.org/abs/2603.00159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FlowSE-GRPO: Training Flow Matching Speech Enhancement via Online Reinforcement Learning](https://arxiv.org/abs/2601.16483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FlowSteer: Towards Agents Designing Agentic Workflows via Reinforced Progressive Canvas Editing](https://arxiv.org/abs/2602.01664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fluid-Agent Reinforcement Learning](https://doi.org/10.65109/taxb8518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FMBench: Adaptive Large Language Model Output Formatting](https://arxiv.org/abs/2602.06384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FOE-Dreamer: Deployment-Efficient Learning of Cyber Defense Policies in Operational Networks](https://arxiv.org/abs/2611.14880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FoRe: A Force-Guided Framework for Autonomous Grasp Recovery in Vision-Language-Action Models](https://arxiv.org/abs/2611.27011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forecast Aware Deep Reinforcement Learning for Efficient Electricity Load Scheduling in Dairy Farms](https://arxiv.org/abs/2601.08052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ForgeryVCR: Visual-Centric Reasoning via Efficient Forensic Tools in MLLMs for Image Forgery Detection and Localization](https://arxiv.org/abs/2602.14098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents](https://arxiv.org/abs/2611.25123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FORLER: Federated Offline Reinforcement Learning with Q-Ensemble and Actor Rectification](https://arxiv.org/abs/2602.02055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Formal Entropy-Regularized Control of Stochastic Systems](https://arxiv.org/abs/2603.05021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Formally Verifying and Explaining Sepsis Treatment Policies with COOL-MC](https://arxiv.org/abs/2602.14505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Formal Synthesis of Certifiably Robust Neural Lyapunov-Barrier Certificates](https://arxiv.org/abs/2602.05311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Formulating Reinforcement Learning for Human-Robot Collaboration through Off-Policy Evaluation](https://arxiv.org/abs/2602.02530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [IG-RFT: An Interaction-Guided RL Framework for VLA Models in Long-Horizon Robotic Manipulation](https://arxiv.org/abs/2602.20715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [iGRPO: Self-Feedback-Driven LLM Reasoning](https://arxiv.org/abs/2602.09000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IIB-LPO: Latent Policy Optimization via Iterative Information Bottleneck](https://arxiv.org/abs/2601.05870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Imagine a City: CityGenAgent for Procedural 3D City Generation](https://arxiv.org/abs/2602.05362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ImagineAgent: What if Agents Could Imagine? Reinforcing Open-Vocabulary HOI Comprehension through Generation](https://arxiv.org/abs/2602.11499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IMAGINE: Intelligent Multi-Agent Godot-based Indoor Networked Exploration](https://arxiv.org/abs/2602.02858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Imitation Bootstrapped Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2611.18543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ImmuniFraug: A Metacognitive Intervention Anti-Fraud Approach to Enhance Undergraduate Students&#x27; Cyber Fraud Awareness](https://arxiv.org/abs/2601.06774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ImpedanceMimic: Learned Impedance as Action Space for Force-Accurate Motion Imitation](https://arxiv.org/abs/2611.19153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Implicit Q-Learning and SARSA: Liberating Policy Control from Step-Size Calibration](https://arxiv.org/abs/2601.18907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ImpRIF: Stronger Implicit Reasoning Leads to Better Complex Instruction Following](https://arxiv.org/abs/2602.21228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Data and Reward Design for Scientific Reasoning in Large Language Models](https://arxiv.org/abs/2602.08321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving HPC Code Generation Capability of LLMs via Online Reinforcement Learning with Real-Machine Benchmark Rewards](https://arxiv.org/abs/2602.12049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Imitation Policies for Multi-Phase Tasks through Residual Learning Allocation](https://arxiv.org/abs/2611.25320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Low-Resource Machine Translation via Round-Trip Reinforcement Learning](https://arxiv.org/abs/2601.12535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Parametric Knowledge Access in Reasoning Language Models](https://arxiv.org/abs/2602.22193) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Text-to-Image Generation with Intrinsic Self-Confidence Rewards](https://arxiv.org/abs/2603.00918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

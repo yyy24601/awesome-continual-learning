@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DreamVAR: Taming Reinforced Visual Autoregressive Model for High-Fidelity Subject-Driven Image Generation](https://arxiv.org/abs/2601.22507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Drifting, Discriminating, and Directioning for Action Coordination in Higher-dimensional Action Space](https://arxiv.org/abs/2611.25385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DriveFine: Refining-Augmented Masked Diffusion VLA for Precise and Robust Driving](https://arxiv.org/abs/2602.14577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Driving the Style: Velocity-Conditioned Whole-Body Control from Motion Demonstrations](https://arxiv.org/abs/2611.20888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DRL-based Power Allocation in LiDAL-Assisted RLNC-NOMA OWC Systems](https://doi.org/10.1038/s44459-026-00062-x) | 2026 | npj Wireless Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Dr. MAS: Stable Reinforcement Learning for Multi-Agent LLM Systems](https://arxiv.org/abs/2602.08847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DROGO: Default Representation Objective via Graph Optimization in Reinforcement Learning](https://arxiv.org/abs/2602.00403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DrugR: Optimizing Molecular Drugs through LLM-based Explicit Reasoning](https://arxiv.org/abs/2602.08213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DSDR: Dual-Scale Diversity Regularization for Exploration in LLM Reasoning](https://arxiv.org/abs/2602.19895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DSL-R1: From SQL to DSL for Training Retrieval Agents across Structured and Unstructured Data with Reinforcement Learning](https://arxiv.org/abs/2603.21018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-Agent Multiple-Model Reinforcement Learning for Event-Triggered Human-Robot Co-Adaptation in Decoupled Task Spaces](https://arxiv.org/abs/2603.06163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-Attention Heterogeneous GNN for Multi-robot Collaborative Area Search via Deep Reinforcement Learning](https://arxiv.org/abs/2601.03686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-Granularity Contrastive Reward via Generated Episodic Guidance for Efficient Embodied RL](https://arxiv.org/abs/2602.12636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-Interaction-Aware Cooperative Control Strategy for Alleviating Mixed Traffic Congestion](https://arxiv.org/abs/2603.03848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual Mind World Model Inspired Network Digital Twin for Access Scheduling](https://arxiv.org/abs/2602.04566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Modality Multi-Stage Adversarial Safety Training: Robustifying Multimodal Web Agents Against Cross-Modal Attacks](https://arxiv.org/abs/2603.04364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Phase LLM Reasoning: Self-Evolved Mathematical Frameworks](https://arxiv.org/abs/2601.05616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [Flexible Entropy Control in RLVR with a Gradient-Preserving Perspective](https://arxiv.org/abs/2602.09782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flexible Manufacturing Systems Intralogistics: Dynamic Optimization of AGVs and Tool Sharing Using Coloured-Timed Petri Nets and Actor-Critic RL with Actions Masking](https://doi.org/10.1016/j.jmsy.2025.06.017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlexMARL: Graph-Driven Rollout-Training Co-Design for LLM-Based Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2602.09578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flow-Factory: A Unified Framework for Reinforcement Learning in Flow-Matching Models](https://arxiv.org/abs/2602.12529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flow Matching for Offline Reinforcement Learning with Discrete Actions](https://arxiv.org/abs/2602.06138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FlowPortrait: Reinforcement Learning for Audio-Driven Portrait Video Generation](https://arxiv.org/abs/2603.00159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FlowSE-GRPO: Training Flow Matching Speech Enhancement via Online Reinforcement Learning](https://arxiv.org/abs/2601.16483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FlowSteer: Towards Agents Designing Agentic Workflows via Reinforced Progressive Canvas Editing](https://arxiv.org/abs/2602.01664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fluid-Agent Reinforcement Learning](https://doi.org/10.65109/taxb8518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FMBench: Adaptive Large Language Model Output Formatting](https://arxiv.org/abs/2602.06384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FOE-Dreamer: Deployment-Efficient Learning of Cyber Defense Policies in Operational Networks](https://arxiv.org/abs/2611.14880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FoRe: A Force-Guided Framework for Autonomous Grasp Recovery in Vision-Language-Action Models](https://arxiv.org/abs/2611.27011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Forecast Aware Deep Reinforcement Learning for Efficient Electricity Load Scheduling in Dairy Farms](https://arxiv.org/abs/2601.08052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ForgeryVCR: Visual-Centric Reasoning via Efficient Forensic Tools in MLLMs for Image Forgery Detection and Localization](https://arxiv.org/abs/2602.14098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents](https://arxiv.org/abs/2611.25123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FORLER: Federated Offline Reinforcement Learning with Q-Ensemble and Actor Rectification](https://arxiv.org/abs/2602.02055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Formal Entropy-Regularized Control of Stochastic Systems](https://arxiv.org/abs/2603.05021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

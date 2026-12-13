@@ -44,6 +44,7 @@
 | [Robust and Heavy-Tailed Mean Estimation Made Simple, via Regret Minimization](https://proceedings.neurips.cc/paper_files/paper/2020/hash/8a1276c25f5efe85f0fc4020fbf5b4f8-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Robust Gaussian Covariance Estimation in Nearly-Matrix Multiplication Time](https://proceedings.neurips.cc/paper_files/paper/2020/hash/9529fbba677729d3206b3b9073d1e9ca-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Tyler’s M-estimator Through the Lens of Convex-Concave Programming](https://proceedings.mlr.press/v300/cederberg26a.html) | 2026 | AISTATS | C | A | Metadata verified | metadata_api |
+| [Median-of-Means as an Extremal Convex Estimator and a Nonconvex Route to the Trimmed Oracle](https://doi.org/10.1007/s10994-026-07101-2) | 2026 | Machine Learning | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [$2B$ or Not $2B$: A Tale of Three Algorithms for Streaming: Covariance Estimation after Welford and Chan-Golub-LeVeque](https://arxiv.org/abs/2605.00247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Bayesian Generalized Bridge Regression Approach to Covariance Estimation in the Presence of Covariates](https://doi.org/10.1214/25-ba1534) | 2026 | Bayesian Analysis | — | — | Metadata verified | metadata_api |
 | [ACE-Merging: Data-Free Model Merging with Adaptive Covariance Estimation](https://arxiv.org/abs/2603.02945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -181,6 +182,7 @@
 | [Geometry-Aware Langevin Sampling for Matrix-Valued Graph Learning](https://arxiv.org/abs/2603.24913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Global Testing of Gaussian Means by Combining Marginal and Conditional Evidence](https://arxiv.org/abs/2610.40899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hedging market risk and uncertainty via a robust portfolio approach](https://arxiv.org/abs/2604.02126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Heuristic Quality Coefficients for Interferometric Phase Linking](https://doi.org/10.1016/j.isprsjprs.2026.04.015) | 2026 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hierarchical Variational Kalman Filtering](https://arxiv.org/abs/2607.00877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Dimensional Covariance Denoising and Geometric Robustness: A Statistical Framework for Portfolio Stability](https://doi.org/10.54097/3bv31503) | 2026 | Journal of innovation and development | — | — | Metadata verified | metadata_api |
 | [High-dimensional estimation with missing data: Statistical and computational limits](https://arxiv.org/abs/2603.16712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Inference for Newton Methods with Accelerated Sketch-and-Project via Random Scaling](https://arxiv.org/abs/2609.12421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference Theory for Functional Covariance Structure Across Sampling Regimes](https://arxiv.org/abs/2611.41049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Geometric First-Passage Monitoring of Distributional Stability in Stochastic Systems](https://arxiv.org/abs/2604.24083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information-Theoretic Bounds for Sparse Covariance Estimation in the Vertical-Split Distributed Model](https://arxiv.org/abs/2606.07124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intrinsic Riemannian Cross-covariance for Manifold-valued Random Objects](https://arxiv.org/abs/2606.10212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

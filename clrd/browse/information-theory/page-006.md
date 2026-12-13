@@ -4,10 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Infor-Coef: Information Bottleneck-based Dynamic Token Downsampling for Compact and Efficient language model](https://arxiv.org/abs/2305.12458) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Bottleneck in Peptide Conformation Determination by X-ray Absorption Spectroscopy](https://doi.org/10.1088/2399-6528/ad1f73) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Bottleneck Revisited: Posterior Probability Perspective with Optimal Transport](https://arxiv.org/abs/2308.11296) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information decomposition in complex systems via machine learning](https://arxiv.org/abs/2307.04755) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information Plane Analysis Visualization in Deep Learning via Transfer Entropy](https://doi.org/10.1109/iv60283.2023.00055) | 2023 | 27th International Conference Information Visualisation (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Information Screening whilst Exploiting! Multimodal Relation Extraction with Feature Denoising and Multimodal Topic Modeling](https://arxiv.org/abs/2305.11719) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InfoStyler: Disentanglement Information Bottleneck for Artistic Style Transfer](https://arxiv.org/abs/2307.16227) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intelligible Protocol Learning for Resource Allocation in 6G O-RAN Slicing](https://arxiv.org/abs/2312.07362) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

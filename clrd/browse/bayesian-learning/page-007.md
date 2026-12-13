@@ -4,9 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Leveraging Normalizing Flows for Orbital-Free Density Functional Theory](https://doi.org/10.1088/2632-2153/ad7226) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Normalizing Flows for Orbital-Free Density Functional Theory](https://doi.org/10.1088/2632-2153/ad7226) | 2024 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Likelihood approximations via Gaussian approximate inference](https://arxiv.org/abs/2410.20754) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LiRA: Light-Robust Adversary for Model-based Reinforcement Learning in Real World](https://doi.org/10.1016/j.robot.2025.105057) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Budget Simulation-Based Inference with Bayesian Neural Networks](https://arxiv.org/abs/2408.15136) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MCMC-driven learning](https://arxiv.org/abs/2402.09598) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modeling uncertainty for Gaussian Splatting](https://arxiv.org/abs/2403.18476) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -114,6 +113,7 @@
 | [Towards Improved Variational Inference for Deep Bayesian Models](https://doi.org/10.17863/cam.102025) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TrajPRed: Trajectory Prediction with Region-based Relation Learning](https://doi.org/10.1109/tits.2024.3381843) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tree-based variational inference for Poisson log-normal models](https://arxiv.org/abs/2406.17361) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TreeGRNG: Binary Tree Gaussian Random Number Generator for Efficient Probabilistic AI Hardware](https://doi.org/10.23919/date58400.2024.10546516) | 2024 | Design, Automation &amp;amp;amp; Test in Europe Conference &amp;amp;amp; Exhibition (DATE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Trustworthy Personalized Bayesian Federated Learning via Posterior Fine-Tune](https://arxiv.org/abs/2402.16911) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [U-FaceBP: Uncertainty-aware Bayesian Ensemble Deep Learning for Face Video-based Blood Pressure Estimation](https://doi.org/10.1109/tim.2026.3687304) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Artificial Intelligence for Gear Fault Diagnosis in Motor Drives](https://arxiv.org/abs/2412.01272) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

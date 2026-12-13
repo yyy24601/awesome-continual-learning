@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Deep Image Clustering Based on Curriculum Learning and Density Information](https://arxiv.org/abs/2604.03306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Image Segmentation via Discriminant Feature Learning](https://arxiv.org/abs/2605.14609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning as Neural Low-Degree Filtering: A Spectral Theory of Hierarchical Feature Learning](https://arxiv.org/abs/2605.13612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning-Enabled Prediction of Geoeffective CMEs Using SOHO and SDO Observations](https://arxiv.org/abs/2605.24748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Neural Regression Collapse](https://arxiv.org/abs/2603.23805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Prototype Learning: A Unified Taxonomy and Survey in Medical Imaging](https://arxiv.org/abs/2611.37458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Recurrent Hidden Markov Learning Framework for Multi-Stage Advanced Persistent Threat Prediction](https://arxiv.org/abs/2601.06734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeepRock: A Seismic Foundation Model Benchmark](https://arxiv.org/abs/2612.07379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Spatially-Regularized and Superpixel-Based Diffusion Learning for Unsupervised Hyperspectral Image Clustering](https://arxiv.org/abs/2604.13307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeFM: Learning Foundation Representations from Depth for Robotics](https://arxiv.org/abs/2601.18923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Demographic-Aware Self-Supervised Anomaly Detection Pretraining for Equitable Rare Cardiac Diagnosis](https://arxiv.org/abs/2603.19695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dense Feature Learning via Linear Structure Preservation in Medical Data](https://arxiv.org/abs/2602.07706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeReCo: Decoupling Representation and Coordination Learning for Object-Adaptive Decentralized Multi-Robot Cooperative Grasping and Lifting](https://arxiv.org/abs/2603.08111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeRep: Learning Depth Representations for End-to-End Navigation in Cluttered Environments](https://arxiv.org/abs/2611.13499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Design and Evaluation of an Energy-Aware Federated CNN–BiLSTM Framework for Privacy-Preserving Intrusion Detection in Multi-Cloud Environments](https://doi.org/10.21203/rs.3.rs-12059556/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
@@ -192,15 +204,3 @@
 | [Financial Bond Similarity Search Using Representation Learning](https://arxiv.org/abs/2602.07020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FineSpeaker: Reliable Speaker Representation Learning at Fine Temporal Resolution](https://arxiv.org/abs/2611.15288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finetune-Informed Pretraining Boosts Downstream Performance](https://arxiv.org/abs/2601.20884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinRegimeBench: Evaluation Protocols Change Conclusions in Self-Supervised Market Regime Identification](https://arxiv.org/abs/2611.39172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FITMM: Adaptive Frequency-Aware Multimodal Recommendation via Information-Theoretic Representation Learning](https://arxiv.org/abs/2601.22498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flag Varieties: A Geometric Framework for Deep Network Alignment](https://arxiv.org/abs/2605.09861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FlexCausal: Flexible Causal Disentanglement via Structural Flow Priors and Manifold-Aware Interventions](https://arxiv.org/abs/2601.21567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flexible Online Representation Learning Based on Similarity Matching](https://arxiv.org/abs/2606.01546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FLIM Networks with Bag of Feature Points](https://doi.org/10.1007/978-3-032-23176-5_19) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flow-Based Generative Modeling for Optimizing Sampling Policies in Compressed Sensing Applications](https://arxiv.org/abs/2606.00078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FlowCLIP: Contrastive Pretraining Using Domain Names for Encrypted Traffic Classification](https://arxiv.org/abs/2606.17746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FMRFusion: Frequency-Aware Multi-View Representation Learning for Heterogeneous Image Fusion](https://arxiv.org/abs/2606.07985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Focus on What Matters: Two-Stage ROI-Aware Refinement for Anatomy-Preserving Fetal Ultrasound Reconstruction](https://arxiv.org/abs/2604.23839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Focus-to-Perceive Representation Learning: A Cognition-Inspired Hierarchical Framework for Endoscopic Video Analysis](https://arxiv.org/abs/2603.25778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Forget Less, Generalize More: Unifying Temporal and Structural Adaptation for Dynamic Graphs](https://arxiv.org/abs/2605.29453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

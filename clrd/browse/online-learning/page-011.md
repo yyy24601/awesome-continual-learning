@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [FakeSwarm: Improving Fake News Detection with Swarming Characteristics](https://doi.org/10.5121/csit.2023.130815) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Faster Margin Maximization Rates for Generic and Adversarially Robust Optimization Methods](https://arxiv.org/abs/2305.17544) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finetuning from Offline Reinforcement Learning: Challenges, Trade-offs and Practical Solutions](https://arxiv.org/abs/2303.17396) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fixed-time Adaptive Neural Control for Physical Human-Robot Collaboration with Time-Varying Workspace Constraints](https://arxiv.org/abs/2303.02456) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Forecasting Competitions with Correlated Events](https://arxiv.org/abs/2303.13793) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -41,6 +39,7 @@
 | [New Guarantees for Learning Revenue Maximizing Menus of Lotteries and Two-Part Tariffs](https://arxiv.org/abs/2302.11700) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Non-stationary Projection-free Online Learning with Dynamic and Adaptive Regret Guarantees](https://arxiv.org/abs/2305.11726) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NSLF-OL: Online Learning of Neural Surface Light Fields alongside Real-time Incremental 3D Reconstruction](https://arxiv.org/abs/2305.00282) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OLR-WA: Online Weighted Average Linear Regression in Multivariate Data Streams](https://doi.org/10.1109/bigdata59044.2023.10386601) | 2023 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On Computable Online Learning](https://arxiv.org/abs/2302.04357) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Algorithms for Hierarchical Inference in Deep Learning applications at the Edge](https://doi.org/10.1109/tmlcn.2024.3366501) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online and Offline Learning of Player Objectives from Partial Observations in Dynamic Games](https://arxiv.org/abs/2302.01999) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -116,6 +115,7 @@
 | [Using Active Learning Methods to Strategically Select Essays for Automated Scoring](https://doi.org/10.1111/emip.12537) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Utility-based Perturbed Gradient Descent: An Optimizer for Continual Learning](https://arxiv.org/abs/2302.03281) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Virtual Fidgets: Opportunities and Design Principles for Bringing Fidgeting to Online Learning](https://arxiv.org/abs/2304.09299) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparative study of regression vs pairwise models for surrogate-based heuristic optimisation](https://doi.org/10.1016/j.swevo.2022.101176) | 2022 | Swarm and Evolutionary Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Interpretable Anomaly Detection with Mondrian Pólya Forests on Data Streams](https://arxiv.org/abs/2008.01505) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AMF: Aggregated Mondrian Forests for Online Learning](https://arxiv.org/abs/1906.10529) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online hierarchical clustering approximations](https://arxiv.org/abs/1909.09667) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

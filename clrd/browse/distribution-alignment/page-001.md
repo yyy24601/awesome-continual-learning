@@ -88,6 +88,7 @@
 | [The Art of Interrogation: Consistency Amplifies Factuality in Spatial Reasoning](https://proceedings.mlr.press/v306/uscidda26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [TIGaussian: Disentangle Gaussians for Spatial-Awared Text-Image-3D Alignment](https://proceedings.iclr.cc/paper_files/paper/2026/hash/0234a34d7c581d82dd94dfa6517841de-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [TimeLAVA: Learning-Agnostic Valuation for Time Series Data](https://proceedings.mlr.press/v306/liu26dh.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Towards Universal Spatial Transcriptomics Super-Resolution: A Generalist Physically Consistent Flow Matching Framework](https://doi.org/10.1145/3770855.3818973) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transport and Merge: Cross-Architecture Merging for Large Language Models](https://proceedings.mlr.press/v306/cui26j.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Transport Clustering: Solving Low-Rank Optimal Transport via Clustering](https://proceedings.mlr.press/v306/schmidt26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [TranX-Adapter: Bridging Artifacts and Semantics within MLLMs for Robust AI-generated Image Detection](https://proceedings.mlr.press/v306/wang26cj.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -172,6 +173,8 @@
 | [Dual-Selection and Optimal Transport for Robust Incomplete and Unaligned Multi-view Clustering](https://doi.org/10.1016/j.patcog.2026.113990) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [FAFN: Feature alignment and filtering network for fine-grained few-shot image classification](https://doi.org/10.1016/j.patcog.2026.114386) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Optimal Transport-Based Distributional Pairing in Transfer Multiobjective Optimization](https://doi.org/10.1109/tevc.2025.3624132) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
+| [Sensor array and camera fusion via unbalanced optimal transport for 3D source localization](https://doi.org/10.1109/icassp55912.2026.11461674) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Sinkhorn-CPD: Robust point cloud registration via unbalanced entropic optimal transport](https://doi.org/10.1016/j.cad.2026.104104) | 2026 | Computer-Aided Design | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive distribution calibration via optimal transport for imbalanced SAR automatic target recognition](https://doi.org/10.1016/j.sigpro.2026.110772) | 2026 | Signal Processing | C | — | Metadata verified | metadata_api |
 | [Adversarial Batch Representation Augmentation for Batch Correction in High-Content Cellular Screening](https://doi.org/10.1016/j.knosys.2026.115829) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BAC-TL: Behavior analogical construction transfer learning for P2P network threat detection](https://doi.org/10.1007/s12083-026-02317-4) | 2026 | Peer-to-Peer Networking and Applications | C | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [Acoustic Image Source Interpolation with Optimal Transport Barycenter](https://arxiv.org/abs/2609.15981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Actor-Critic with Active Importance Sampling](https://arxiv.org/abs/2605.07094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A c-transform optimal transport method for high-contrast freeform reflector design](https://arxiv.org/abs/2609.19663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adapted Optimal Transport between Filtered Gaussian Processes](https://arxiv.org/abs/2604.22159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adapted Wasserstein Barycenters of Gaussian Processes](https://arxiv.org/abs/2604.22453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adapted Wasserstein Distance for Credit Risk: Rating Information and Model-Transfer Hedging](https://arxiv.org/abs/2611.18677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

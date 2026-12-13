@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BridgeCodec: Mamba Enhanced Neural Audio Codec with Schrödinger Bridge at Low Bitrate](https://arxiv.org/abs/2610.15453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BridgeFlow: Fast and Robust SE(2)-Equivariant Motion Planning with Flow Matching](https://arxiv.org/abs/2607.14725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging classical and martingale Schrödinger bridges](https://arxiv.org/abs/2604.01299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Control, Inference, Transport, and Thermodynamics: From Theory to Applications in Learning](https://arxiv.org/abs/2609.15897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Human and Model Attention: Explainability Analysis of CNN, Mamba, and ViT Architectures with Gaze-Based Validation](https://arxiv.org/abs/2610.12703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Maximum Likelihood and Optimal Transport for Efficient Inference and Model Selection in Stochastic Block Models](https://arxiv.org/abs/2605.28488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Differentiable Systematic Resampling for Variational Sequential Monte Carlo](https://arxiv.org/abs/2610.12094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiating Bisimulation Metrics: A Framework for Parametric Markov Chain Fitting via Bicausal Optimal Transport](https://arxiv.org/abs/2609.37239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion Approximations to Schrödinger Bridges and the Convergence of Entropic Potentials](https://arxiv.org/abs/2609.22595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diffusion enabled Optimal Transport distances for graph matching](https://arxiv.org/abs/2607.06646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Digital Twin-Driven Adaptive Sim-to-Real Alignment via Reinforcement Learning for Vibration-Based Bearing Health Monitoring Under Data Scarcity](https://arxiv.org/abs/2606.24954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dimension-Free Sinkhorn for Optimal Transport: Bypassing Extremal Costs](https://arxiv.org/abs/2604.03787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Uncertainty Learning for Robust Control of Nonlinear Systems with Multiple Heterogeneous Uncertainties](https://arxiv.org/abs/2602.17174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Continuous-time q-learning for Markov regime switching system under Tsallis entropy](https://arxiv.org/abs/2601.19299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Continuous-time reinforcement learning: ellipticity enables model-free value function approximation](https://arxiv.org/abs/2602.06930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contraction Metric Based Safe Reinforcement Learning Force Control for a Hydraulic Actuator with Real-World Training](https://arxiv.org/abs/2602.08977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Activation-Guided Zeroth-Order Preference Optimisation for Memory-Efficient LLM Alignment](https://arxiv.org/abs/2611.20635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contribution-aware Token Compression for Efficient Video Understanding via Reinforcement Learning](https://arxiv.org/abs/2602.01649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ControlHarbor: A Benchmark for Control Design by Coding Agents](https://arxiv.org/abs/2611.16867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Controlling Multimodal Conversational Agents with Coverage-Enhanced Latent Actions](https://arxiv.org/abs/2601.07516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Controlling the Humanoid Robot H1-2 With a Simulated Biologically Plausible Network](https://arxiv.org/abs/2611.26074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Control Reinforcement Learning: Interpretable Token-Level Steering of LLMs via Sparse Autoencoder Features](https://arxiv.org/abs/2602.10437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [COOL-MC: Verifying and Explaining RL Policies for Platelet Inventory Management](https://arxiv.org/abs/2603.02396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoopDistill: Equilibrium-Guided Multi-Agent Policy Distillation for Cooperative Driving](https://arxiv.org/abs/2611.21069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cooperative-Competitive Team Play of Real-World Craft Robots](https://arxiv.org/abs/2602.21119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cooperative Edge Caching with Large Language Model in Wireless Networks](https://arxiv.org/abs/2602.13307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cooperative UAV and Ground Station for Robust MEC of Dynamic Aquatic IoT: A Generative AI-Enhanced Approach](https://arxiv.org/abs/2611.24466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coordinated Offloading: Cooperative Multi-Agent Reinforcement Learning for the Edge-Cloud Continuum](https://arxiv.org/abs/2611.25932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CORE: Code-based Inverse Self-Training Framework with Graph Expansion for Virtual Agents](https://arxiv.org/abs/2601.02201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [DreamHome-Pano: Design-Aware and Conflict-Free Panoramic Interior Generation](https://arxiv.org/abs/2602.06494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DreamID-V:Bridging the Image-to-Video Gap for High-Fidelity Face Swapping via Diffusion Transformer](https://arxiv.org/abs/2601.01425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DreamLander: A 6-DOF World Model based Reinforcement Learning Planetary Lander](https://doi.org/10.2514/6.2026-1035) | 2026 | AIAA SCITECH  Forum | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DreamVAR: Taming Reinforced Visual Autoregressive Model for High-Fidelity Subject-Driven Image Generation](https://arxiv.org/abs/2601.22507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Drifting, Discriminating, and Directioning for Action Coordination in Higher-dimensional Action Space](https://arxiv.org/abs/2611.25385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DriveFine: Refining-Augmented Masked Diffusion VLA for Precise and Robust Driving](https://arxiv.org/abs/2602.14577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Driving the Style: Velocity-Conditioned Whole-Body Control from Motion Demonstrations](https://arxiv.org/abs/2611.20888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DRL-based Power Allocation in LiDAL-Assisted RLNC-NOMA OWC Systems](https://doi.org/10.1038/s44459-026-00062-x) | 2026 | npj Wireless Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Dr. MAS: Stable Reinforcement Learning for Multi-Agent LLM Systems](https://arxiv.org/abs/2602.08847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DROGO: Default Representation Objective via Graph Optimization in Reinforcement Learning](https://arxiv.org/abs/2602.00403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DrugR: Optimizing Molecular Drugs through LLM-based Explicit Reasoning](https://arxiv.org/abs/2602.08213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DSDR: Dual-Scale Diversity Regularization for Exploration in LLM Reasoning](https://arxiv.org/abs/2602.19895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DSL-R1: From SQL to DSL for Training Retrieval Agents across Structured and Unstructured Data with Reinforcement Learning](https://arxiv.org/abs/2603.21018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-Agent Multiple-Model Reinforcement Learning for Event-Triggered Human-Robot Co-Adaptation in Decoupled Task Spaces](https://arxiv.org/abs/2603.06163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-Attention Heterogeneous GNN for Multi-robot Collaborative Area Search via Deep Reinforcement Learning](https://arxiv.org/abs/2601.03686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-Granularity Contrastive Reward via Generated Episodic Guidance for Efficient Embodied RL](https://arxiv.org/abs/2602.12636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-Interaction-Aware Cooperative Control Strategy for Alleviating Mixed Traffic Congestion](https://arxiv.org/abs/2603.03848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Flood Risk Follows Valleys, Not Grids: Graph Neural Networks for Flash Flood Susceptibility Mapping in Himachal Pradesh with Conformal Uncertainty Quantification](https://arxiv.org/abs/2603.15681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FlowAdam: Implicit Regularization via Geometry-Aware Soft Momentum Injection](https://arxiv.org/abs/2604.06652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flowette: Flow Matching with Graphette Priors for Graph Generation](https://arxiv.org/abs/2602.23566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flow Matching and Diffusion Models via PointNet for Generating Fluid Fields on Irregular Geometries](https://arxiv.org/abs/2601.03030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fluid-DiT: Graph-Free Diffusion Transformers for Fluid Flow Simulations Learning](https://arxiv.org/abs/2608.07161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FlyRouter: Measured Fly Motion Circuits as Routing Priors for Video Object Detection](https://arxiv.org/abs/2612.16211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FM Synthesizer Audio-Parameter Shared Embeddings](https://arxiv.org/abs/2608.18226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Focus on What Matters: Fisher-Guided Adaptive Multimodal Fusion for Vulnerability Detection](https://arxiv.org/abs/2601.02438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Force-Field-Aligned Equivariant Path Complex Neural Networks for Learning Interatomic Potentials](https://arxiv.org/abs/2612.16752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forecasting Equity Correlations with Hybrid Transformer Graph Neural Network](https://arxiv.org/abs/2601.04602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forecasting Individual NetFlows using a Predictive Masked Graph Autoencoder](https://doi.org/10.1109/mnc69143.2026.11680744) | 2026 | IEEE International Symposium on Measurement in Networking and Communications (MNC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Foundation Models Meet Power Grid Topology for Cascade Prediction](https://arxiv.org/abs/2610.32696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FPGA-based muon shower identification and graph neural network tracking algorithms for HL-LHC triggers](https://arxiv.org/abs/2610.06379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fragment-Level Graph Encoding for Interpretable Molecular Property Prediction](https://arxiv.org/abs/2610.29589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FragSift: Learning from Quantum-Scored Fragments Enables Efficient Molecular Screening](https://doi.org/10.64898/2026.12.10.772846) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
@@ -192,15 +204,3 @@
 | [Graph Learning with Spectral Connectivity Priors for Scarce Data](https://arxiv.org/abs/2609.27278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Mamba Operator: A Latent Simulator for Interacting Particle Systems](https://arxiv.org/abs/2606.09432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphMAR: Geometry-Aware Graph Learning Framework for Spatially Adaptive CT Metal Artifact Reduction](https://arxiv.org/abs/2605.17343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraphMAS: A Systematic Benchmark of Multi-Agent Coordination for Graph Learning](https://arxiv.org/abs/2609.39777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Memory: Spectral Associative Memory via Dirichlet Energy](https://arxiv.org/abs/2609.32365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Modelling Analysis of Speech-Gesture Interaction for Aphasia Severity Estimation](https://arxiv.org/abs/2602.20163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Navier Stokes Networks](https://arxiv.org/abs/2605.21247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Negative Feedback Bias Correction Framework for Adaptive Heterophily Modeling](https://arxiv.org/abs/2603.03662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraphNetz: Statistical Benchmarking of Graph Neural Networks with Paired Tests and Rank Aggregation](https://arxiv.org/abs/2605.09099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Neural Model Predictive Control for High-Dimensional Systems](https://arxiv.org/abs/2602.17601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph-Neural Multi-Agent Coordination for Distributed Access-Point Selection in Cell-Free Massive MIMO](https://arxiv.org/abs/2602.17954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Neural Multilevel Preconditioners for Iterative Solvers](https://arxiv.org/abs/2607.28456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Neural Network-based Algorithm Selection for the Traveling Salesman Problem: A Systematic Study of Cost and Rank Losses under Distinct Budget Regimes](https://arxiv.org/abs/2607.18632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Neural Network-Based DDoS Protection for Data Center Infrastructure](https://arxiv.org/abs/2603.13694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Neural Network based Hierarchy-Aware Embeddings of Knowledge Graphs: Applications to Yeast Phenotype Prediction](https://arxiv.org/abs/2605.03690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

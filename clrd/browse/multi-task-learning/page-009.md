@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Static for Dynamic: Towards a Deeper Understanding of Dynamic Facial Expressions Using Static Expression Data](https://doi.org/10.1109/taffc.2025.3623135) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Inference on High Dimensional Gaussian Graphical Regression Models](https://arxiv.org/abs/2411.01588) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Streamlined Transmission: A Semantic-Aware XR Deployment Framework Enhanced by Generative AI](https://arxiv.org/abs/2404.06182) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StreamSpeech: Simultaneous Speech-to-Speech Translation with Multi-task Learning](https://arxiv.org/abs/2406.03049) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structure-aware Fine-tuning for Code Pre-trained Models](https://arxiv.org/abs/2404.07471) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -88,6 +86,7 @@
 | [Data exploitation: multi-task learning of object detection and semantic segmentation on partially annotated data](https://arxiv.org/abs/2311.04040) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeGMix: Efficient Multi-Task Dense Prediction with Deformable and Gating Mixer](https://arxiv.org/abs/2308.05721) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DynaShare: Task and Instance Conditioned Parameter Sharing for Multi-Task Learning](https://arxiv.org/abs/2305.17305) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Multi-Task Learning via Generalist Recommender](https://doi.org/10.1145/3583780.3615229) | 2023 | Proceedings of the 32nd ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Examining Common Paradigms in Multi-Task Learning](https://arxiv.org/abs/2311.04698) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FAMO: Fast Adaptive Multitask Optimization](https://arxiv.org/abs/2306.03792) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [ForkMerge: Mitigating Negative Transfer in Auxiliary-Task Learning](https://arxiv.org/abs/2301.12618) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -103,6 +102,7 @@
 | [Sample-Level Weighting for Multi-Task Learning with Auxiliary Tasks](https://arxiv.org/abs/2306.04519) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalarization for Multi-Task and Multi-Domain Learning at Scale](https://arxiv.org/abs/2310.08910) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [tasksource: A Dataset Harmonization Framework for Streamlined NLP Multi-Task Learning and Evaluation](https://arxiv.org/abs/2301.05948) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [WAY: Estimation of Vessel Destination in Worldwide AIS Trajectory](https://doi.org/10.1109/taes.2023.3269729) | 2023 | IEEE Transactions on Aerospace and Electronic Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Generalist Agent](https://arxiv.org/abs/2205.06175) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Evolutionary Approach to Dynamic Introduction of Tasks in Large-scale Multitask Learning Systems](https://arxiv.org/abs/2205.12755) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Tree-Structured Multi-Task Model Recommender](https://arxiv.org/abs/2203.05092) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

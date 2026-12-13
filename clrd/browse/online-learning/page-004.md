@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LightTune: Lightweight Forward-Only Online Fine-Tuning with Applications to Link Adaptation](https://arxiv.org/abs/2604.12406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lightweight Ranking Heads: Accelerating Multi-Task Experimentation in Production Recommender Systems](https://arxiv.org/abs/2609.25433) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Live-Evo: Online Evolution of Agentic Memory from Continuous Feedback](https://arxiv.org/abs/2602.02369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Live Imitation: Robot Learning in Minutes](https://arxiv.org/abs/2612.16126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLM-as-RNN: A Recurrent Language Model for Memory Updates and Sequence Prediction](https://arxiv.org/abs/2601.13352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLM-Based Intelligent Notification Composition: From Static Personalization to Context-Aware Persuasive Messaging](https://arxiv.org/abs/2605.16264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Localized Hebbian Learning Stability of Large-Scale On-line Active Learning Systems](https://arxiv.org/abs/2612.05101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Local Spike Timing Enables Gradient-based Learning in Neural Microcircuits](https://arxiv.org/abs/2609.08070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lodestar: An Online-Learning LLM Inference Router](https://arxiv.org/abs/2606.00946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Longitudinal Learner Participation Profiling in Online Learning: Heterogeneous Consensus Clustering under Unequal Observation Windows](https://arxiv.org/abs/2610.17494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lower Bounds for Linear-Oracle Online Learning](https://arxiv.org/abs/2609.38375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine learning of quantum data using optimal similarity measurements](https://arxiv.org/abs/2602.23501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MA-FPPO: Multi-Agent Flow-Pretrained Policy Optimization](https://arxiv.org/abs/2609.32594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Making Sense of Numbers: Multimodal Storytelling and the Flipped Classroom in University Finance Education](https://doi.org/10.24197/hmrxfk82) | 2026 | Nudos Revista Transdisciplinar de Sociología Teoría y Didáctica de la Literatura | — | — | Metadata verified | metadata_api |
 | [Massive Redundancy in Gradient Transport Enables Sparse Online Learning](https://arxiv.org/abs/2603.15195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Match Made with Matrix Completion: Efficient Learning under Matching Interference](https://arxiv.org/abs/2601.06982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -36,10 +49,11 @@
 | [Multiparametric continuous-time optimal control via Pontryagin&#x27;s Maximum Principle: explicit solutions and comparisons with discrete-time formulations](https://arxiv.org/abs/2603.16887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Robot Trajectory Planning via Constrained Bayesian Optimization and Local Cost Map Learning with STL-Based Conflict Resolution](https://arxiv.org/abs/2603.05767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-User Dueling Bandits: A Fair Approach using Nash Social Welfare](https://arxiv.org/abs/2605.01961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Week, In-Class Deployments of Telepresence Robots With Four Homebound K-12 Students: Benefits, Challenges, and Recommendations](https://doi.org/10.1007/s10639-025-13855-4) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Week, In-Class Deployments of Telepresence Robots With Four Homebound K-12 Students: Benefits, Challenges, and Recommendations](https://doi.org/10.1007/s10639-025-13855-4) | 2026 | Education and Information Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Nearly Linear-Time Follow-the-Perturbed-Leader for Weakly Observable Graph Bandits](https://arxiv.org/abs/2611.04307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Near-Optimal Consistency-Robustness Bounds for Non-Clairvoyant Scheduling](https://arxiv.org/abs/2610.29037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Near-Optimal $\sqrt{K}$-Regret for Online Learning in Uninformed Markov Games](https://arxiv.org/abs/2611.01649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Near-Real-Time Resource Slicing for QoS Optimization in 5G O-RAN using Deep Reinforcement Learning](https://doi.org/10.1109/ton.2025.3628209) | 2026 | IEEE Transactions on Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Need We Teach Foundation Models What is a Generative Image? Gradient-Free Generative Artifact Detection via Analytic Spectral Adaptation](https://arxiv.org/abs/2606.07660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nested Convex-Body Chasing for Online Optimization with Evolving Feasible Sets](https://arxiv.org/abs/2608.29074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Barriers: An Online Certifiable Learning-enhanced Adaptive High Order Safety Critical Control](https://arxiv.org/abs/2610.05542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -51,7 +65,7 @@
 | [Not All Tokens Are Worth Caching: Learning Semantic-Aware Eviction for LLM Prefix Caches](https://arxiv.org/abs/2605.18825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NS-VLA: Towards Neuro-Symbolic Vision-Language-Action Models](https://arxiv.org/abs/2603.09542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Numerical Approach for On-the-Fly Active Flow Control via Flow Map Learning Method](https://arxiv.org/abs/2603.07678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Observing Teachers&#x27; Instrumental Pedagogical Orchestration in Synchronous Online Learning: A Multimodal Grid Based on Videoconferencing Traces](https://arxiv.org/abs/2606.14358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Observing Teachers&#x27; Instrumental Pedagogical Orchestration in Synchronous Online Learning: A Multimodal Grid Based on Videoconferencing Traces](https://doi.org/10.5220/0014974600004021) | 2026 | Proceedings of the 18th International Conference on Computer Supported Education | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [OCAP: Online Collaborative Adapter Personalization for Mental-Health Monitoring](https://arxiv.org/abs/2612.07357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OCP-Based Nonlinear Model Predictive Control for Quadrotor Trajectory Tracking](https://arxiv.org/abs/2611.01628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OCRR: A Benchmark for Online Correction Recovery under Distribution Shift](https://arxiv.org/abs/2605.03153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -60,6 +74,7 @@
 | [OLIVIA: Online Learning via Inference-time Action Adaptation for Decision Making in LLM ReAct Agents](https://arxiv.org/abs/2605.11169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Omni-3DEdit: Generalized Versatile 3D Editing in One-Pass](https://arxiv.org/abs/2603.17841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Omniprediction for All Mixable Proper Losses and Beyond](https://arxiv.org/abs/2610.41023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One-shot acceleration of transient PDE solvers via online-learned preconditioners](https://doi.org/10.1016/j.cpc.2026.110304) | 2026 | Computer Physics Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online3R: Online Learning for Consistent Sequential Reconstruction Based on Geometry Foundation Model](https://arxiv.org/abs/2604.09480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Adaptive Kernel Mixing for Gaussian Process Decision Making](https://arxiv.org/abs/2609.19891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online and Blended Postsecondary Learning: An Evidence-Based Perspective](https://doi.org/10.4324/9781003623601) | 2026 | Routledge eBooks | — | — | Metadata verified | metadata_api |
@@ -89,12 +104,13 @@
 | [Online Learning of Driver-Preferred Lateral References for Personalized Automated Driving](https://arxiv.org/abs/2612.11451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Heterogeneous Locomotion Dynamics under Reinforcement Learning Policies for Precise Loco-Manipulation](https://arxiv.org/abs/2610.41892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Kalman Filtering: From Output to State Estimation](https://arxiv.org/abs/2603.27159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online learning of neural state-space models](https://doi.org/10.1109/lcsys.2026.3745609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online learning of neural state-space models](https://doi.org/10.1109/lcsys.2026.3745609) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online learning of quantum states under structure](https://arxiv.org/abs/2608.05740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Robust Legged Odometry with Minimal Exteroceptive Supervision](https://arxiv.org/abs/2606.21669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Scale Parameters in Score-Driven Filters](https://arxiv.org/abs/2608.09218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online learning of smooth functions on $\mathbb{R}$](https://arxiv.org/abs/2604.03525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Strategic Defense against Ecological Adversaries under Partial Observability with Semi-Bandit Feedback](https://arxiv.org/abs/2603.11726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online learning of subgrid-scale models for quasi-geostrophic turbulence in planetary interiors](https://doi.org/10.1103/lcd6-p52d) | 2026 | Physical Review Fluids | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online Learning on Hidden-Convex Losses via Algorithmic Equivalence: Optimal Regret, Geometric Barrier, and Bandit Feedback](https://arxiv.org/abs/2605.26373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning-to-Defer with Varying Experts](https://arxiv.org/abs/2605.12340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning via Learned Latent Bayesian Tracking](https://arxiv.org/abs/2609.31559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [Prediction with Expert Advice: Anytime Regret with Many Experts Matches the Fixed-Time Constant](https://arxiv.org/abs/2609.27206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predictive Bayesian Arbitration: A Scalable Noisy-OR Model with Service Criticality Awareness](https://arxiv.org/abs/2604.11989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predictive maintenance in manufacturing: The operational value of continual machine learning](https://arxiv.org/abs/2611.18636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predictive Repair Management Using a Multi-Head Attention Transformer and Online Learning](https://arxiv.org/abs/2606.21364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predictive Rule-Based Energy Management Strategy for Stationary BESS in DC Trolleybus Networks](https://doi.org/10.3390/en19235824) | 2026 | Energies | — | — | Metadata verified | metadata_api |
-| [PREFER: Personalized Review Summarization with Online Preference Learning](https://arxiv.org/abs/2605.05911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Preserving Full 6-DOF Actuation Under Abrupt Total Rotor Failures: Passive Fault-Tolerant Flight Control Using a Biaxial-Tilt Hexacopter](https://arxiv.org/abs/2606.05663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Privacy-Preserving Spectrum Data Obfuscation in Next-Generation Spectrum Coexistence Systems](https://arxiv.org/abs/2611.15770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Private online learning and prediction for Littlestone classes](https://arxiv.org/abs/2610.06822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pro-Active Inference](https://arxiv.org/abs/2610.34681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Proactive Local-Minima-Free Robot Navigation: Blending Motion Prediction with Safe Control](https://arxiv.org/abs/2601.10233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Probabilistic Learning and Generation in Deep Sequence Models](https://arxiv.org/abs/2603.00888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProDVI: Programmatic Dynamics Priors for Value Network Initialization](https://arxiv.org/abs/2608.06015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Profit Maximization in Bilateral Trade against a Smooth Adversary](https://arxiv.org/abs/2605.12664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Progressive Learning Network Anomaly Detection Dataset for Resource-Constrained Edge Deployment](https://doi.org/10.5281/zenodo.24925052) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Projection-Free Bandit Online Optimization for Multi-Agent Systems with Dynamic Regret](https://arxiv.org/abs/2608.30159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProRAG: Process-Supervised Reinforcement Learning for Retrieval-Augmented Generation](https://arxiv.org/abs/2601.21912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Provably Efficient Self-Calibrating Quantum Fault Tolerance](https://arxiv.org/abs/2608.05686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Provably Sub-Linear Two-Timescale NeuroEvolution with Online Plasticity](https://arxiv.org/abs/2606.20817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

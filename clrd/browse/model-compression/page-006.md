@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Novel prediction modeling of flat plate solar collector using Kolmogorov–Arnold Networks (KAN) and Multi-Objective performance optimization via NSGA-II](https://doi.org/10.1016/j.ecmx.2026.102073) | 2026 | Energy Conversion and Management X | — | — | Metadata verified | metadata_api |
+| [OC-Distill: Ontology-aware Contrastive Learning with Cross-Modal Distillation for ICU Risk Prediction](https://arxiv.org/abs/2604.16878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OCR-Enhanced Multimodal ASR Can Read While Listening](https://arxiv.org/abs/2601.18393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OD-Gear: Online Decomposition and Group Sampling for Expert-Guided Adversarial Routing in Scalable Capacitated Vehicle Routing](https://arxiv.org/abs/2602.00488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OFA-Diffusion Compression: Compressing Diffusion Model in One-Shot Manner](https://arxiv.org/abs/2604.12668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Offline Cross-Tokenizer Distillation on a UTF-8 Byte Clock at Zero Teacher VRAM](https://arxiv.org/abs/2611.39489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Offline Guidance, Online Reasoning: Reusing LLM Feedback for Small Language Models](https://arxiv.org/abs/2609.39346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [&quot;OK Aura, Be Fair With Me&quot;: Demographics-Agnostic Training for Bias Mitigation in Wake-up Word Detection](https://arxiv.org/abs/2604.05830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OneComp: One-Line Revolution for Generative AI Model Compression](https://arxiv.org/abs/2603.28845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One Prior, Every Encoder: Distilling Where to Look into Histopathology MIL](https://arxiv.org/abs/2611.39859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OneTrans-V2: Unifying Retrieval, Pre-rank, and Fine-rank with One Transformer in Industrial Recommender](https://arxiv.org/abs/2609.28589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Hardware-Aware Design and Optimization of Edge Intelligence](https://doi.org/10.1109/mdat.2023.3307558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Mitigation of Subliminal Learning in Large Language Models](https://arxiv.org/abs/2609.22215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -24,7 +34,6 @@
 | [Opt.Gear Technical Report](https://arxiv.org/abs/2608.01034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimization with Region-Reduced ReLU Neural Networks](https://arxiv.org/abs/2609.31380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimized Federated Knowledge Distillation with Distributed Neural Architecture Search](https://arxiv.org/abs/2605.21322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing LSTM Neural Networks for Resource-Constrained Retail Sales Forecasting: A Model Compression Study](https://doi.org/10.1109/icuis67429.2025.11380599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Teacher-Student Partitioning for Scalable Knowledge Distillation on HPC Systems](https://arxiv.org/abs/2606.27797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OrthKD: Extracting Generalized Clinical Knowledge from Heterogeneous Teachers for Lightweight Deployment](https://arxiv.org/abs/2607.25545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OTT3R: Multi-View 3D Reconstruction and Fast Dataset Generation at 1% Compute](https://arxiv.org/abs/2609.36374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -45,7 +54,6 @@
 | [Pathway-Structured Privileged Distillation for Deployable Computational Pathology](https://arxiv.org/abs/2606.02877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PCC: Pivotal Channel Compensation for Layer Pruning of Large Language Models](https://arxiv.org/abs/2611.30183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PDF: PUF-based DNN Fingerprinting for Knowledge Distillation Traceability](https://arxiv.org/abs/2602.23587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PDNet: Exploring Pruning and Distillation for Real-Time Worker Activity Recognition in Industrial Assembly](https://doi.org/10.5220/0014477200004084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PEEK: Picking Essential frames via Efficient Knowledge distillation](https://arxiv.org/abs/2605.31029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Performance Analysis of Lightweight ViT Models Using Knowledge Distillation From Large ViT-based Deepfake Detectors](https://doi.org/10.5302/j.icros.2026.26.0221) | 2026 | Journal of Institute of Control Robotics and Systems | — | — | Metadata verified | metadata_api |
 | [Persistent Cross Entropy](https://arxiv.org/abs/2608.24549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -61,7 +69,7 @@
 | [Physics-Distilled Neural Network enabled by Large Language Models for Manufacturing Process-Property Predictive Modeling](https://arxiv.org/abs/2606.11605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Informed Neural Optimal Control for Precision Immobilization Technique in Emergency Scenarios](https://arxiv.org/abs/2604.05758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PicoSAM3: Real-Time In-Sensor Region-of-Interest Segmentation](https://arxiv.org/abs/2603.11917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Platonic Projection Structures: Operator-Induced Observability in Representation Learning](https://doi.org/10.3390/e28070768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Platonic Projection Structures: Operator-Induced Observability in Representation Learning](https://doi.org/10.3390/e28070768) | 2026 | Entropy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PMVSplat: Pyramidal Multi-View Stereo-Based Generalizable 3D Gaussian Splatting](https://arxiv.org/abs/2612.10824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PocketDVDNet: Realtime Video Denoising for Real Camera Noise](https://arxiv.org/abs/2601.16780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Poisson Exchange Beyond Submodularity: Effective Approximation Algorithms for Offline and Online Subset Selection over Matroids](https://arxiv.org/abs/2609.24569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -108,7 +116,7 @@
 | [Quantization Thresholds Replicate, Failure Modes Do Not: A Three-Model Study of Agentic Tool Use in Polish from 8-bit to 2-bit](https://arxiv.org/abs/2609.32042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantized Machine Learning Models for Medical Imaging in Low-Resource Healthcare Settings](https://arxiv.org/abs/2605.19207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantize, Qualify, Rerank: A Recipe for Compressing LLMs Without Losing Quality](https://arxiv.org/abs/2611.18587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum-Assisted Memory-Efficient Training for Parameter-Intensive Wi-Fi-Based Human Activity Recognition](https://doi.org/10.1109/tnse.2026.3725484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum-Assisted Memory-Efficient Training for Parameter-Intensive Wi-Fi-Based Human Activity Recognition](https://doi.org/10.1109/tnse.2026.3725484) | 2026 | IEEE Transactions on Network Science and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quantum-Gated Task-interaction Knowledge Distillation for Pre-trained Model-based Class-Incremental Learning](https://arxiv.org/abs/2604.11112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Knowledge Distillation: State-of-the-art, Applications and Open Problems](https://arxiv.org/abs/2611.08461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quasar: Quantized Self-Speculative Acceleration for Rapid Inference via Memory-Efficient Verification](https://arxiv.org/abs/2603.01399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [RTLGuard: A Lightweight Teacher-Student Defense for Poisoned RTL Code Generation Models](https://doi.org/10.1145/3831252.3834219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RT-SEMamba: Real-Time Speech Enhancement Mamba via Progressive Knowledge Distillation](https://arxiv.org/abs/2608.12099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RT-VLA: Real-Time Vision-Language-Action Models via Knowledge Distillation](https://arxiv.org/abs/2606.14010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Runtime Burden Allocation for Structured LLM Routing in Agentic Expert Systems: A Full-Factorial Cross-Backend Methodology](https://arxiv.org/abs/2604.01235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [S$^3$Geo: Structure-Semantic Synergistic Learning for Cross-View Geo-Localization](https://arxiv.org/abs/2610.11608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAD-LoRA: Spectral Alignment for Low-Rank Knowledge Distillation](https://arxiv.org/abs/2607.04306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safeguarding Text-to-Image Generative Models Against Unauthorized Knowledge Distillation](https://arxiv.org/abs/2605.22060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAFE-KD: Risk-Controlled Early-Exit Distillation for Vision Backbones](https://arxiv.org/abs/2602.03043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAFE-SVD: Sensitivity-Aware Fidelity-Enforcing SVD for Physics Foundation Models](https://arxiv.org/abs/2605.17985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safety-Potential Pruning for Enhancing Safety Prompts Against VLM Jailbreaking Without Retraining](https://arxiv.org/abs/2603.14219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAGE: Efficient Protected Vision-Language Inference on Smart Glasses](https://arxiv.org/abs/2610.14089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

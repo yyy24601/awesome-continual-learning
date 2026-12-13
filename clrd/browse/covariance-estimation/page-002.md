@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Information-Theoretic Bounds for Sparse Covariance Estimation in the Vertical-Split Distributed Model](https://arxiv.org/abs/2606.07124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Intrinsic Riemannian Cross-covariance for Manifold-valued Random Objects](https://arxiv.org/abs/2606.10212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InvarOrd: Self-Supervised Ordinal Knowledge Distillation with Rank-Invariant Alignment for Label-Efficient Cross-Species Hyperspectral Fish Freshness Assessment](https://arxiv.org/abs/2611.19472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Conditional Maximum Likelihood Estimation of Beta Regression for Panel Data with Higher-Order Autoregressive Errors](https://arxiv.org/abs/2609.26226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Learning of Covariance Estimation and White Noise Gain for Robust MVDR Beamforming](https://arxiv.org/abs/2606.24137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -26,7 +28,6 @@
 | [Mean Spatial Frequency Decoupling for Learning-Based Uplink-to-Downlink Covariance Conversion in FDD Massive MIMO](https://arxiv.org/abs/2610.00596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring climate backlash in Twitter and Reddit archives: Lexical definitions, recorded responses and participant turnover](https://arxiv.org/abs/2610.07634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring climate credibility? Talk, emissions, and corporate debt composition](https://arxiv.org/abs/2611.25951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Median-of-Means as an Extremal Convex Estimator and a Nonconvex Route to the Trimmed Oracle](https://doi.org/10.1007/s10994-026-07101-2) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Median Radial Function: A Robust, Covariance-Free Framework and Applications](https://arxiv.org/abs/2605.13439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mens: Nonlinear shrinkage estimation in nonparanormal models for financial applications](https://arxiv.org/abs/2607.19825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimax Robust Mean Estimation under Anisotropic Gaussian Noise and Star-Shaped Constraints](https://arxiv.org/abs/2612.01712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -67,7 +68,7 @@
 | [Pathway-based Bayesian factor models for &#x27;omics data](https://arxiv.org/abs/2601.13419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pengaruh Profitabilitas, Leverage, Kualitas Laba, dan Capital Intensity terhadap Penghindaran Pajak: Studi Empiris pada Perusahaan Indeks SRI-KEHATI Tahun 2021-2025](https://doi.org/10.59841/intellektika.v4i5.4116) | 2026 | Intellektika Jurnal Ilmiah Mahasiswa | — | — | Metadata verified | metadata_api |
 | [phoring: Unified Econometric Estimation, Specification Testing, and Diagnostics](https://doi.org/10.32614/cran.package.phoring) | 2026 | Unknown | — | — | Metadata verified | — |
-| [Physics-Informed Singular-Value Learning for Cross-Covariances Forecasting in Financial Markets](https://doi.org/10.1016/j.frl.2026.110602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics-Informed Singular-Value Learning for Cross-Covariances Forecasting in Financial Markets](https://doi.org/10.1016/j.frl.2026.110602) | 2026 | Finance Research Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Portfolio Diversification Revisited: An Out-of-Sample Comparison of Twenty-One Strategies Across Asset Universes and Rebalancing Frequencies](https://doi.org/10.3390/math14213941) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |
 | [Precision-Aware Hierarchical Spectrum Search for Finite-Precision MUSIC DOA Estimation](https://arxiv.org/abs/2610.29059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Private Adaptive Covariance Estimation via Gaussian Graphical Models](https://arxiv.org/abs/2605.24295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -179,6 +180,7 @@
 | [Differential Privacy in Kernelized Contextual Bandits via Random Projections](https://arxiv.org/abs/2507.13639) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion-based mass map reconstruction from weak lensing data](https://arxiv.org/abs/2502.04158) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dimension-free Bounds for Covariance Estimation with Tensor-Train Structure](https://arxiv.org/abs/2510.08174) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributionally Robust Adaptive Beamforming](https://doi.org/10.1109/tsp.2025.3587521) | 2025 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Covariance Estimation for Sparsified Functional Data](https://arxiv.org/abs/2511.18237) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Learning of Balanced Signed Graphs via Sparse Linear Programming](https://arxiv.org/abs/2506.01826) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Eigengap Sparsity for Covariance Parsimony](https://doi.org/10.1007/978-3-032-03921-7_6) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,7 +197,6 @@
 | [Fundamental limits of distributed covariance matrix estimation via a conditional strong data processing inequality](https://arxiv.org/abs/2507.16953) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Covariance Estimator under Misspecification](https://arxiv.org/abs/2509.13492) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GPU-Accelerated Parallel Selected Inversion for Structured Matrices Using sTiles](https://arxiv.org/abs/2504.19171) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Heuristic Quality Coefficients for Interferometric Phase Linking](https://doi.org/10.1016/j.isprsjprs.2026.04.015) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Forecast Reconciliation on Networks: A Network Flow Optimization Formulation](https://arxiv.org/abs/2505.03955) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High dimensional convergence rates for sparse precision estimators for matrix-variate data](https://arxiv.org/abs/2507.01741) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Impact of Simulation Box Size for Weak Lensing: Replication and Super-Sample Effects](https://arxiv.org/abs/2511.20423) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Indoor Fusion Positioning Based on &quot;IMU-Ultrasonic-UWB&quot; and Factor Graph Optimization Method](https://arxiv.org/abs/2503.12726) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference in pseudo-observation-based regression using (biased) covariance estimation and naive bootstrapping](https://arxiv.org/abs/2510.06815) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference on covariance structure in high-dimensional multi-view data](https://arxiv.org/abs/2509.02772) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating Score-Based Diffusion Models with Machine Learning-Enhanced Localization for Advanced Data Assimilation in Geological Carbon Storage](https://arxiv.org/abs/2511.05266) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

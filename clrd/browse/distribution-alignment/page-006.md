@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning from Your Own Mistakes: Constructing Learnable Micro-Reflective Trajectories for Self-Distillation](https://arxiv.org/abs/2606.18844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Gaussian Process Priors with Linear Semigroups and Kinetic Regularisation](https://arxiv.org/abs/2611.29796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning hidden-state dynamics from unpaired snapshots with lift-project SDEs](https://arxiv.org/abs/2611.00742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Image-Text Matching with Optimal Partial Transport](https://arxiv.org/abs/2603.14349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Individual Dynamics from Sparse Cross-Sectional Snapshots](https://arxiv.org/abs/2605.23470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Monge maps with constrained drifting models](https://arxiv.org/abs/2603.25182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -66,9 +69,9 @@
 | [M2StyleGS: Multi-Modality 3D Style Transfer with Gaussian Splatting](https://arxiv.org/abs/2604.03773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAGIC: Marginal-Guided Compression with Optimal Transport for Efficient Visual Document Retrieval](https://arxiv.org/abs/2609.21018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MambaDSF: Multi-Scale SSM with Dilated Feature Fusion for Sonar Small Target Detection](https://arxiv.org/abs/2605.24928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MambaLoc: Lightweight Indoor Localization Using Cross-Modal Knowledge Distillation](https://doi.org/10.1109/mdm71479.2026.00030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MambaLoc: Lightweight Indoor Localization Using Cross-Modal Knowledge Distillation](https://doi.org/10.1109/mdm71479.2026.00030) | 2026 | 27th IEEE International Conference on Mobile Data Management (MDM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mamba-VGGT: Persistent Long-Sequence Video Geometry Grounded Transformer via External Sliding Window Mamba Memory](https://arxiv.org/abs/2605.17478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mapping quark-level kinematics to hadrons in a new hybrid model of semileptonic $B$ meson decays](https://doi.org/10.1007/jhep09%282026%29137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mapping quark-level kinematics to hadrons in a new hybrid model of semileptonic $B$ meson decays](https://doi.org/10.1007/jhep09(2026)137) | 2026 | Journal of High Energy Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Marrying Optimal Transport and ODEs for Unified Continuous-Time 4D Reconstruction and Tracking](https://arxiv.org/abs/2608.09613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Martingale and signed diffusive optimal transport: geodesics and gradient flows](https://arxiv.org/abs/2611.19210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MA-SBI: Misspecification-Aware Simulation-Based Inference via Side-Channel Guidance](https://arxiv.org/abs/2606.16923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -174,7 +177,7 @@
 | [Neural Collapse-Informed Initialization with Perturbation Injection in Classification-based Metric Learning](https://arxiv.org/abs/2612.08641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Neural Message Passing on Structural Interaction Graphs for Fully-Inductive Graph Neural Networks](https://arxiv.org/abs/2608.08567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Optimal Transport in Hilbert Spaces](https://arxiv.org/abs/2602.14086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural solver for Wasserstein Geodesics and optimal transport dynamics](https://doi.org/10.1007/s10915-026-03359-9) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural solver for Wasserstein Geodesics and optimal transport dynamics](https://doi.org/10.1007/s10915-026-03359-9) | 2026 | Journal of Scientific Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Newton Method for Fixed-Support Doubly Entropic Wasserstein Barycenter](https://arxiv.org/abs/2607.29109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Newton&#x27;s method for optimal transport problem on graphs](https://arxiv.org/abs/2605.07408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [New Trends in the Stability of Sinkhorn Semigroups](https://arxiv.org/abs/2601.12633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [One mechanism for many mental spaces: a shared router over a value slot in language models](https://arxiv.org/abs/2607.10248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Prompt, Many Sounds: Modeling Listener Variability in LLM-Based Equalization](https://doi.org/10.1109/jstsp.2026.3710145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Size does not Fit All: Heterogeneous Latent Space Alignment for Unsupervised Domain Adaptation](https://arxiv.org/abs/2606.21415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One-Step Generative Modeling via Unbalanced Optimal Transport](https://arxiv.org/abs/2609.32708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One-Step Generative Modeling via Wasserstein Gradient Flows](https://arxiv.org/abs/2605.11755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Stone, Three Birds: Self-adaptive Optimal Transport for Multi-VLM Selection, Adaptation, and Ensembling](https://arxiv.org/abs/2606.08126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

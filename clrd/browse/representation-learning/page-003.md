@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bridging the Visual-to-Physical Gap: Physically Aligned Representations for Fall Risk Analysis](https://arxiv.org/abs/2603.13410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Topology and Deep Representation Learning: A TDA-ViT Fusion Model for Four-Class Brain Tumor Classification](https://arxiv.org/abs/2606.00927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Transferability and Discriminability via Positive-Unlabeled Domain Adaptation for Building Damage Mapping Across Disaster Events](https://arxiv.org/abs/2611.33790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging visual saliency and large language models for explainable deep learning in medical imaging](https://arxiv.org/abs/2605.06197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BROS: Bias-Corrected Randomized Subspaces for Memory-Efficient Single-Loop Bilevel Optimization](https://arxiv.org/abs/2605.10288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BSViT: A Burst Spiking Vision Transformer for Expressive and Efficient Visual Representation Learning](https://arxiv.org/abs/2604.23165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Building The Ph(ysical)AI Layer Of Machine Intelligence](https://arxiv.org/abs/2606.04106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Building World Models from Intrinsic Motivation](https://arxiv.org/abs/2611.13113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [C$^2$MOE: Consistency and Complementarity-guided Mixture of Experts for Incomplete Multimodal Emotion Learning](https://arxiv.org/abs/2608.04013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CABrain: A Correlation-Aware Brain Foundation Model for EEG Decoding](https://arxiv.org/abs/2611.11782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAETC: Causal Autoencoding and Treatment Conditioning for Counterfactual Estimation over Time](https://arxiv.org/abs/2603.11565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAIRO: Decoupling Order from Scale in Regression](https://arxiv.org/abs/2602.14440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CalibFree: Self-Supervised View Feature Separation for Calibration-Free Multi-Camera Multi-Object Tracking](https://arxiv.org/abs/2605.09245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Camera and Scene Motion Interfere with Each Other in Video Representations](https://arxiv.org/abs/2611.36350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAMPA: Efficient and Aligned Multimodal Graph Learning via Decoupled Propagation and Aggregation](https://arxiv.org/abs/2605.11468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Deep Distance Measurement Method for Unsupervised Multivariate Time Series Similarity Retrieval](https://doi.org/10.1109/icdmw69685.2025.00030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Doubly Debiased Longitudinal Effect Estimation with ICE G-Computation](https://arxiv.org/abs/2602.12379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deepfake and AI-Generated Image Detection: A Comparative Review of Convolutional Neural Network and Vision Transformer Approaches](https://doi.org/10.5281/zenodo.24992975) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Deep Image Clustering Based on Curriculum Learning and Density Information](https://arxiv.org/abs/2604.03306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Image Segmentation via Discriminant Feature Learning](https://arxiv.org/abs/2605.14609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Learning as Neural Low-Degree Filtering: A Spectral Theory of Hierarchical Feature Learning](https://arxiv.org/abs/2605.13612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Learning-Enabled Prediction of Geoeffective CMEs Using SOHO and SDO Observations](https://arxiv.org/abs/2605.24748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Neural Regression Collapse](https://arxiv.org/abs/2603.23805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Prototype Learning: A Unified Taxonomy and Survey in Medical Imaging](https://arxiv.org/abs/2611.37458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Recurrent Hidden Markov Learning Framework for Multi-Stage Advanced Persistent Threat Prediction](https://arxiv.org/abs/2601.06734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeepRock: A Seismic Foundation Model Benchmark](https://arxiv.org/abs/2612.07379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Spatially-Regularized and Superpixel-Based Diffusion Learning for Unsupervised Hyperspectral Image Clustering](https://arxiv.org/abs/2604.13307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeFM: Learning Foundation Representations from Depth for Robotics](https://arxiv.org/abs/2601.18923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Demographic-Aware Self-Supervised Anomaly Detection Pretraining for Equitable Rare Cardiac Diagnosis](https://arxiv.org/abs/2603.19695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dense Feature Learning via Linear Structure Preservation in Medical Data](https://arxiv.org/abs/2602.07706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

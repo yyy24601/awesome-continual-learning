@@ -4,15 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Test Time Adaptation Using Adaptive Quantile Recalibration](https://arxiv.org/abs/2511.03148) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Test-Time Optimization for Domain Adaptive Open Vocabulary Segmentation](https://arxiv.org/abs/2501.04696) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Test Time Training for 4D Medical Image Interpolation](https://arxiv.org/abs/2502.02341) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Text-to-SQL Domain Adaptation via Human-LLM Collaborative Data Annotation](https://doi.org/10.1145/3708359.3712083) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Text to Trust: Evaluating Fine-Tuning and LoRA Trade-offs in Language Models for Unfair Terms of Service Detection](https://arxiv.org/abs/2510.22531) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The 1st Solution for CARE Liver Task Challenge 2025: Contrast-Aware Semi-Supervised Segmentation with Domain Generalization and Test-Time Adaptation](https://arxiv.org/abs/2510.04243) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Bayesian Approach to Continual Learning: An Overview](https://arxiv.org/abs/2507.08922) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Data Efficiency Frontier of Financial Foundation Models: Scaling Laws from Continued Pretraining](https://arxiv.org/abs/2512.12384) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Domain Adaptation problem in photometric redshift estimation: a solution applied to the HSC Survey](https://doi.org/10.1051/0004-6361/202557504) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Harder The Better: Maintaining Supervised Fine-tuning Generalization with Less but Harder Data](https://arxiv.org/abs/2510.13892) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Importance of Being Adaptable: An Exploration of the Power and Limitations of Domain Adaptation for Simulation-Based Inference with Galaxy Clusters](https://arxiv.org/abs/2510.09748) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Three-Way Open-Set Detection for Robust Autonomous Navigation](https://arxiv.org/abs/2511.15343) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -61,9 +57,9 @@
 | [UniCodec: Unified Audio Codec with Single Domain-Adaptive Codebook](https://arxiv.org/abs/2502.20067) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified and Semantically Grounded Domain Adaptation for Medical Image Segmentation](https://arxiv.org/abs/2508.08660) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified modality separation: A vision-language framework for unsupervised domain adaptation](https://arxiv.org/abs/2508.04987) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unified Modeling Language Code Generation from Diagram Images Using Multimodal Large Language Models](https://doi.org/10.1016/j.mlwa.2025.100660) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unified Modeling Language Code Generation from Diagram Images Using Multimodal Large Language Models](https://doi.org/10.1016/j.mlwa.2025.100660) | 2025 | Machine Learning with Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [UniTrans: A Unified Vertical Federated Knowledge Transfer Framework for Enhancing Cross-Hospital Collaboration](https://arxiv.org/abs/2501.11388) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Universal Domain Adaptation Benchmark for Time Series Data Representation](https://doi.org/10.23919/eusipco63237.2025.11226069) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Universal Domain Adaptation Benchmark for Time Series Data Representation](https://doi.org/10.23919/eusipco63237.2025.11226069) | 2025 | 33rd European Signal Processing Conference (EUSIPCO) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unleashing the Potential of Large Language Models for Text-to-Image Generation through Autoregressive Representation Alignment](https://arxiv.org/abs/2503.07334) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unleashing the Power of Intermediate Domains for Mixed Domain Semi-Supervised Medical Image Segmentation](https://arxiv.org/abs/2505.24567) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unpaired Image-to-Image Translation for Segmentation and Signal Unmixing](https://arxiv.org/abs/2505.20746) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -84,7 +80,7 @@
 | [UWarp: A Whole Slide Image Registration Pipeline to Characterize Scanner-Induced Local Domain Shift](https://arxiv.org/abs/2503.20653) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VaCDA: Variational Contrastive Alignment-based Scalable Human Activity Recognition](https://doi.org/10.1109/icmla66185.2025.00160) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Validating Deep Models for Alzheimer&#x27;s 18F-FDG PET Diagnosis Across Populations: A Study with Latin American Data](https://arxiv.org/abs/2511.00728) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VALID-Mol: a Systematic Framework for Validated LLM-Assisted Molecular Design](https://doi.org/10.1109/ispacs68724.2025.11382717) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VALID-Mol: a Systematic Framework for Validated LLM-Assisted Molecular Design](https://doi.org/10.1109/ispacs68724.2025.11382717) | 2025 | International Symposium on Intelligent Signal Processing and Communication Systems (ISPACS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Variance Matters: Improving Domain Adaptation via Stratified Sampling](https://arxiv.org/abs/2512.05226) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$\varphi$-Adapt: A Physics-Informed Adaptation Learning Approach to 2D Quantum Material Discovery](https://arxiv.org/abs/2507.05184) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VFM-Guided Semi-Supervised Detection Transformer under Source-Free Constraints for Remote Sensing Object Detection](https://arxiv.org/abs/2508.11167) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -119,7 +115,7 @@
 | [XGen-Q: An Explainable Domain-Adaptive LLM Framework with Retrieval-Augmented Generation for Software Security](https://arxiv.org/abs/2510.19006) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [xOffense: An Autonomous Multi-Agent Framework for Penetration Testing with Domain-Adapted Large Language Models](https://arxiv.org/abs/2509.13021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [X-Sim: Cross-Embodiment Learning via Real-to-Sim-to-Real](https://arxiv.org/abs/2505.07096) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [YOLO-APD: Enhancing YOLOv8 for Robust Pedestrian Detection on Complex Road Geometries](https://doi.org/10.14445/22312803/ijctt-v73i6p108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [YOLO-APD: Enhancing YOLOv8 for Robust Pedestrian Detection on Complex Road Geometries](https://doi.org/10.14445/22312803/ijctt-v73i6p108) | 2025 | International Journal of Computer Trends and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [You Only Crash Once v2: Perceptually Consistent Strong Features for One-Stage Domain Adaptive Detection of Space Terrain](https://arxiv.org/abs/2501.13725) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [zERExtractor:An Automated Platform for Enzyme-Catalyzed Reaction Data Extraction from Scientific Literature](https://arxiv.org/abs/2508.09995) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ZeroLog: Zero-Label Generalizable Cross-System Log-based Anomaly Detection](https://arxiv.org/abs/2511.05862) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -128,7 +124,11 @@
 | [Zero-Shot Segmentation through Prototype-Guidance for Multi-Label Plant Species Identification](https://arxiv.org/abs/2512.19957) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ZO-ASR: Zeroth-Order Fine-Tuning of Speech Foundation Models without Back-Propagation](https://arxiv.org/abs/2512.01267) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D Can Be Explored In 2D: Pseudo-Label Generation for LiDAR Point Clouds Using Sensor-Intensity-Based 2D Semantic Segmentation](https://doi.org/10.1109/iv55156.2024.10588443) | 2024 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | metadata_api |
+| [CORE-ReID: Comprehensive Optimization and Refinement through Ensemble fusion in Domain Adaptation for person re-identification](https://doi.org/10.3390/software3020012) | 2024 | Software | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DenseGNN: universal and scalable deeper graph neural networks for high-performance property prediction in crystals and molecules](https://doi.org/10.1038/s41524-024-01444-x) | 2024 | npj Computational Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Evaluation of (Un-)Supervised Machine Learning Methods for GNSS Interference Classification with Real-World Data Discrepancies](https://doi.org/10.33012/2024.19887) | 2024 | ION GNSS+, The International Technical Meeting of the Satellite Division of The Institute of Navigation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving Object Detection via Local-global Contrastive Learning](https://arxiv.org/abs/2410.05058) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pseudolabel guided pixels contrast for domain adaptive semantic segmentation](https://doi.org/10.1038/s41598-024-78404-4) | 2024 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TransAdapter: Vision Transformer for Feature-Centric Unsupervised Domain Adaptation](https://arxiv.org/abs/2412.04073) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Adaptive Texture Filtering for Single-Domain Generalized Segmentation](https://arxiv.org/abs/2303.02943) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Re-Parameterized Vision Transformer (ReVT) for Domain-Generalized Semantic Segmentation](https://arxiv.org/abs/2308.13331) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

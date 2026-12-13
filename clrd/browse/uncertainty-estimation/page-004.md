@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Coverage as a Constraint: Learning Dual-Ascent Calibration for Conformal Quantile Forecasting](https://arxiv.org/abs/2612.07369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coverage Guarantees for Pseudo-Calibrated Conformal Prediction under Distribution Shift](https://arxiv.org/abs/2602.14913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CP-JDOT: Conformal Risk Minimization for Semi-Supervised Domain Adaptation via Optimal Transport](https://arxiv.org/abs/2608.23153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Credible long-term degradation prediction for proton exchange membrane fuel cell: A physics-informed neural network with conformal prediction approach](https://doi.org/10.1016/j.ress.2026.112945) | 2026 | Reliability Engineering &amp;amp; System Safety | — | — | Metadata verified | metadata_api |
 | [CREDO: Epistemic-Aware Conformalized Credal Envelopes for Regression](https://arxiv.org/abs/2603.06826) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Criminal Justice Risk Assessments with Unreliable Class Assignments](https://arxiv.org/abs/2609.22718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Exact Bayesian Tracking of Dynamic Network Topologies](https://arxiv.org/abs/2609.11263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact grid-free confidence-region computation from dependent p-value functions under arbitrary dependence](https://doi.org/10.1080/00949655.2026.2723318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact Record Omission in Delta Attention: A Transport Criterion, Its Cost, and a Replay Certificate](https://arxiv.org/abs/2609.06872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exact Risk-Complexity Laws for Projective Boundaries in Scenario Optimization and Distribution-Free Certification](https://arxiv.org/abs/2609.01355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exact Stiefel Optimization for Probabilistic PLS: Closed-Form Updates, Error Bounds, and Calibrated Uncertainty](https://arxiv.org/abs/2605.11607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Excited-state uncertainties in lattice-QCD calculations of multi-hadron systems](https://arxiv.org/abs/2601.22272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

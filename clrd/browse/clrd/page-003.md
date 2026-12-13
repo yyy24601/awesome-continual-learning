@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From RAG to Memory: Non-Parametric Continual Learning for Large Language Models](https://proceedings.mlr.press/v267/gutierrez25a.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Gated Integration of Low-Rank Adaptation for Continual Learning of Large Language Models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/63692d8d567db671c700df5df912204a-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [GaussianUpdate: Continual 3D Gaussian Splatting Update for Changing Environments](https://openaccess.thecvf.com/content/ICCV2025/html/Zeng_GaussianUpdate_Continual_3D_Gaussian_Splatting_Update_for_Changing_Environments_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [GCAL: Adapting Graph Models to Evolving Domain Shifts](https://proceedings.mlr.press/v267/qiao25a.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Flexi-FSCIL: Adaptive Knowledge Retention for Breaking the Stability-Plasticity Dilemma in Few-Shot Class-Incremental Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Xie_Flexi-FSCIL_Adaptive_Knowledge_Retention_for_Breaking_the_Stability-Plasticity_Dilemma_in_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Generalization-Preserved Learning: Closing the Backdoor to Catastrophic Forgetting in Continual Deepfake Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Generalization-Preserved_Learning_Closing_the_Backdoor_to_Catastrophic_Forgetting_in_Continual_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Geometric Feature Embedding for Effective 3D Few-Shot Class Incremental Learning](https://arxiv.org/abs/2506.00592) | 2025 | ICML | A | A&#42; | Conflict | curated_label |
-| [Gradient-Guided Epsilon Constraint Method for Online Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b3c2854d9e94282a373d8fa58b567b27-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |

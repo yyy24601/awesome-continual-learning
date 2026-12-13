@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing knowledge retention for continual learning with domain-specific adapters and features gating](https://arxiv.org/abs/2504.08613) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Enhancing Memory Recall in LLMs with Gauss-Tin: A Hybrid Instructional and Gaussian Replay Approach](https://arxiv.org/abs/2508.09510) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Enhancing Neural Adaptive Wireless Video Streaming via Lower-Layer Information Exposure and Online Tuning](https://arxiv.org/abs/2501.01044) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Enhancing Pre-Trained Model-Based Class-Incremental Learning through Neural Collapse](https://arxiv.org/abs/2504.18437) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Enhancing QoS in Edge Computing through Federated Layering Techniques: A Pathway to Resilient AI Lifelong Learning Systems](https://arxiv.org/abs/2507.20444) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Enhancing Reasoning to Adapt Large Language Models for Domain-Specific Applications](https://arxiv.org/abs/2502.04384) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Enhancing Reasoning with Collaboration and Memory](https://arxiv.org/abs/2503.05944) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Enhancing Rumor Detection Methods with Propagation Structure Infused Language Model](https://arxiv.org/abs/2508.07209) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -52,12 +57,10 @@
 | [Feature-based Graph Attention Networks Improve Online Continual Learning](https://arxiv.org/abs/2502.09143) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Feature Staleness Aware Incremental Learning for CTR Prediction](https://arxiv.org/abs/2505.02844) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FedCCL: Federated Clustered Continual Learning Framework for Privacy-focused Energy Forecasting](https://arxiv.org/abs/2504.20282) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [FedCTTA: A Collaborative Approach to Continual Test-Time Adaptation in Federated Learning](https://arxiv.org/abs/2505.13643) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FedDAA: Dynamic Client Clustering for Concept Drift Adaptation in Federated Learning](https://arxiv.org/abs/2506.21054) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FedEMA: Federated Exponential Moving Averaging with Negative Entropy Regularizer in Autonomous Driving](https://arxiv.org/abs/2505.00318) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Federated Class-Incremental Learning with New-Class Augmented Self-Distillation](https://arxiv.org/abs/2401.00622) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Federated-Continual Dynamic Segmentation of Histopathology guided by Barlow Continuity](https://arxiv.org/abs/2501.04588) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Federated Continual Learning: Concepts, Challenges, and Solutions](https://doi.org/10.1016/j.neucom.2025.130844) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Federated continual learning for vision-based plastic classification in recycling](https://doi.org/10.1016/j.wasman.2025.114976) | 2025 | Waste Management | — | — | Metadata verified | metadata_api |
 | [Federated Continual Recommendation](https://arxiv.org/abs/2508.04792) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Federated Isolation Forest for Efficient Anomaly Detection on Edge IoT Systems](https://arxiv.org/abs/2506.05138) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -201,6 +204,3 @@
 | [iCNN-LSTM: A batch-based incremental ransomware detection system using Sysmon](https://arxiv.org/abs/2501.01083) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [If an LLM Were a Character, Would It Know Its Own Story? Evaluating Lifelong Learning in LLMs](https://arxiv.org/abs/2503.23514) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [IKnow: Instruction-Knowledge-Aware Continual Pretraining for Effective Domain Adaptation](https://arxiv.org/abs/2510.20377) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Illuminating the Black Box: Real-Time Monitoring of Backdoor Unlearning in CNNs via Explainable AI](https://arxiv.org/abs/2511.21291) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [IMAGE-ALCHEMY: Advancing subject fidelity in personalised text-to-image generation](https://arxiv.org/abs/2505.10743) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ImagineBench: Evaluating Reinforcement Learning with Large Language Model Rollouts](https://arxiv.org/abs/2505.10010) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

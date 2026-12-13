@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mimicking the oracle: An initial phase decorrelation approach for class incremental learning](https://openaccess.thecvf.com/content/CVPR2022/html/Shi_Mimicking_the_Oracle_An_Initial_Phase_Decorrelation_Approach_for_Class_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Modular Lifelong Reinforcement Learning via Neural Composition](https://arxiv.org/abs/2207.00429) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Momentum-based Weight Interpolation of Strong Zero-Shot Models for Continual Learning](https://arxiv.org/abs/2211.03186) | 2022 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
 | [New Insights on Reducing Abrupt Representation Change in Online Continual Learning](https://arxiv.org/abs/2104.05025) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Lifelong Domain Adaptation via Consolidated Internal Distribution](https://proceedings.neurips.cc/paper_files/paper/2021/hash/5caf41d62364d5b41a893adc1a9dd5d4-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Mitigating Forgetting in Online Continual Learning with Neuron Calibration](https://arxiv.org/abs/2211.05347) | 2021 | NeurIPS | A | A&#42; | Conflict | curated_label |
 | [Prototype Augmentation and Self-Supervision for Incremental Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Zhu_Prototype_Augmentation_and_Self-Supervision_for_Incremental_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Remember and Reuse: Cross-Task Blind Image Quality Assessment via Relevance-aware Incremental Learning](https://doi.org/10.1145/3474085.3475642) | 2021 | ACM MM | A | A&#42; | Conflict | curated_label |

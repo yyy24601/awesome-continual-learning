@@ -24,6 +24,7 @@
 | [Beyond Point-wise Neural Collapse: A Topology-Aware Hierarchical Classifier for Class-Incremental Learning](https://proceedings.mlr.press/v306/yi26e.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Beyond Prompt Degradation: Prototype-guided Dual-pool Prompting for Incremental Object Detection](https://arxiv.org/abs/2603.02286) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [BIRD: Behavior Induction via Representation-structure Distillation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/fbbda4e85a6641bf425be3a6cfd84d20-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [BOFA: Bridge-Layer Orthogonal Low-Rank Fusion for CLIP-Based Class-Incremental Learning](https://doi.org/10.1609/aaai.v40i27.39461) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Branch, or Layer? Zeroth-Order Optimization for Continual Learning of Vision-Language Models](https://arxiv.org/abs/2506.12409) | 2026 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [Breaking the Synthetic-Real Domain Shortcut for Training-Free Generative Replay-based Class Incremental Learning](https://proceedings.mlr.press/v306/zhang26as.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Bring Your Dreams to Life: Continual Text-to-Video Customization](https://arxiv.org/abs/2512.05802) | 2026 | AAAI | A | A&#42; | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Turning Back Without Forgetting: Selective Backward Refinement for Parameter-Efficient Continual Learning](https://proceedings.mlr.press/v306/tiwari26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Understanding Catastrophic Forgetting In LoRA via Mean-Field Attention Dynamics](https://proceedings.mlr.press/v306/koubbi26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Understanding Data Temporality Impact on Large Language Models Pre-training](https://proceedings.mlr.press/v306/fabre26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Understanding Generalization and Forgetting in In-Context Continual Learning](https://proceedings.mlr.press/v306/li26ag.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

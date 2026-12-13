@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedEMA-Distill: Exponential Moving Average Guided Knowledge Distillation for Robust Federated Learning](https://arxiv.org/abs/2603.04422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Customization of Large Models: Approaches, Experiments, and Insights](https://doi.org/10.1109/mnet.2025.3648812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Foundation Models Fine-Tuning with Heterogeneous Compressed Clients](https://arxiv.org/abs/2607.29071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Lightweight Intrusion Detection in Drone Swarms with Knowledge Distillation](https://arxiv.org/abs/2607.17025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated User Behavior Modeling for Privacy-Preserving LLM Recommendation](https://arxiv.org/abs/2604.14833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedKDX: Federated Learning with Negative Knowledge Distillation for Enhanced Healthcare AI Systems](https://arxiv.org/abs/2601.04587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedMTFI: Feature Importance Based Optimized Multi Teacher Knowledge Distillation in Heterogeneous Federated Learning Environment](https://arxiv.org/abs/2606.01607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedOPAL: One-Shot Federated Learning via Analytic Visual Prompt Tuning](https://arxiv.org/abs/2607.08368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSAP: Federated Learning with Structured Adaptive Partitioning for Multi-Domain Heterogeneous Edge Devices](https://arxiv.org/abs/2610.01638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSIR: Spectral Client Identification and Relabeling for Federated Learning with Noisy Labels](https://arxiv.org/abs/2604.20825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedTransKD-IDS: Robust Federated Transfer Learning with Knowledge Distillation for Intrusion Detection in IoT](https://arxiv.org/abs/2608.06447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-Medoids: An Embarrassingly Simple Coreset Selection Method for Few-Shot Knowledge Distillation](https://arxiv.org/abs/2607.05891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Finding Sparse Subnetworks in One Training Cycle via Progressive Magnitude-Based Pruning](https://arxiv.org/abs/2606.12278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fine-Tuning Strategy, Not Just Data: A Statistically Rigorous Audit of Gender and Stereotypical Bias in Embedding Models for HR Recommendation Systems](https://arxiv.org/abs/2610.14579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flash-Unified: A Training-Free and Task-Aware Acceleration Framework for Native Unified Models](https://arxiv.org/abs/2603.15271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FlattenGPT: Depth Compression for Transformer with Layer Flattening](https://arxiv.org/abs/2602.08858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLoKD: Adaptive Knowledge Distillation for Federated Low-Rank LLM over Wireless Networks](https://arxiv.org/abs/2609.13580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow Augmentation and Knowledge Distillation for Lightweight Face Presentation Attack Detection](https://arxiv.org/abs/2605.13108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow-Map Distillation on Relation Manifolds for Image Restoration](https://doi.org/10.1145/3767308.3836125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -155,13 +171,12 @@
 | [KBSpec: LLM-driven Formal Specification Generation with Evolving Domain Knowledge Base](https://arxiv.org/abs/2606.21339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KD4MT: A Survey of Knowledge Distillation for Machine Translation](https://arxiv.org/abs/2602.15845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KDCM: Reducing Hallucination in LLMs through Explicit Reasoning Structures](https://arxiv.org/abs/2601.04086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KD-EKF: Knowledge-Distilled Adaptive Covariance EKF for Robust UWB/PDR Indoor Localization](https://doi.org/10.1016/j.iot.2026.102187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KD-EKF: Knowledge-Distilled Adaptive Covariance EKF for Robust UWB/PDR Indoor Localization](https://doi.org/10.1016/j.iot.2026.102187) | 2026 | Internet of Things | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [KDFlow: A User-Friendly and Efficient Knowledge Distillation Framework for Large Language Models](https://arxiv.org/abs/2603.01875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KDFP: A first-principles approach to knowledge distillation in large language models](https://arxiv.org/abs/2610.10854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KDGen-BF: A Generative Site-Specific Multi-User Beamforming Approach](https://arxiv.org/abs/2608.29838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KD-MARL: Resource-Aware Knowledge Distillation in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2604.06691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KD-NVC: A Search-and-Distill Framework to Accelerate Neural Video Coding](https://arxiv.org/abs/2606.04595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KDPhys: An Attention Guided 3D to 2D Knowledge Distillation for Real-time Video-Based Physiological Measurement](https://doi.org/10.1016/j.bspc.2025.107797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KDTwin: Task-Aware Knowledge Distillation for Lightweight Multi-Task Driving Scene Segmentation](https://arxiv.org/abs/2609.18955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Keyword Matters: Unveiling the Energy Sensitivity of On-Device LLM Prompting](https://arxiv.org/abs/2607.22568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KGLP-Net: Kalman-Reliable Global--Local Learning With Group Fisher Pruning for Hyperspectral Image Classification](https://arxiv.org/abs/2611.29944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -176,31 +191,16 @@
 | [Knowledge Distillation for Collaborative Learning in Distributed Communications and Sensing](https://doi.org/10.1109/mcom.001.2500665) | 2026 | IEEE Communications Magazine | — | — | Metadata verified | metadata_api |
 | [Knowledge Distillation for Efficient Acoustic Echo Control](https://arxiv.org/abs/2608.25596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation for Efficient Transformer-Based Reinforcement Learning in Hardware-Constrained Energy Management Systems](https://arxiv.org/abs/2603.26249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Distillation for Intelligent Softwarized Networks: Advances and Open Challenges](https://doi.org/10.1109/isncc70543.2026.11693877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Knowledge Distillation for Intelligent Softwarized Networks: Advances and Open Challenges](https://doi.org/10.1109/isncc70543.2026.11693877) | 2026 | International Symposium on Networks, Computers and Communications (ISNCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Knowledge Distillation for Large Language Models](https://arxiv.org/abs/2603.13765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation for Lightweight Multimodal Sensing-Aided mmWave Beam Tracking](https://arxiv.org/abs/2604.16708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation for LLM-Based Human Activity Recognition in Homes](https://arxiv.org/abs/2601.07469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation for Low-Resource Open-source Text-to-SQL Model](https://arxiv.org/abs/2605.22843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Distillation for mmWave Beam Prediction Using Sub-6 GHz Channels](https://doi.org/10.1109/icassp55912.2026.11461506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation for Temporal Knowledge Graph Reasoning with Large Language Models](https://arxiv.org/abs/2601.00202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation for Visual Autoregressive Models](https://arxiv.org/abs/2606.06078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation from Large Reasoning Models to Compact Student Models: A Case Study on the John O Bryan Mathematics Competition](https://arxiv.org/abs/2606.31048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation from Neural Networks to Differentiable Logic Networks](https://arxiv.org/abs/2611.09024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation Must Account for What It Loses](https://arxiv.org/abs/2604.25110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation of a Normalising Flow for Real-Time Anomaly Detection at LHC Level-1 Trigger](https://arxiv.org/abs/2609.15295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Distillation of a Protein Language Model Yields a Foundational Implicit Solvent Model](https://doi.org/10.1021/acs.jctc.6c00574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Knowledge Distillation of a Protein Language Model Yields a Foundational Implicit Solvent Model](https://doi.org/10.1021/acs.jctc.6c00574) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Knowledge distillation on regression tasks for healthcare time series using neural ordinary differential equations](https://arxiv.org/abs/2612.14033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Distillation under Teacher Misspecification: An Order-Parameter Analysis of the Gap between Teacher Mimicry and Task Performance](https://arxiv.org/abs/2608.29472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge-Distilled End-to-End Reinforcement Learning for Smooth 6-DOF Thrust Control and Rapid Adaptation to Ocean Currents in Remotely Operated Vehicles](https://arxiv.org/abs/2608.08598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Offloading: Decomposing LLMs into Sparse Backbones and Memory Modules](https://arxiv.org/abs/2605.29075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Know Thyself, Teach Thyself: Internal Information Flow for Selective Self-Distillation](https://arxiv.org/abs/2609.36695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KoVRE: Training an Efficient Embedding Model for Korean Visual Document Retrieval](https://arxiv.org/abs/2608.01389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [K-Quantization and its Impact on Output Performance](https://arxiv.org/abs/2605.19645) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Krum-Inspired Central Teacher Selection and Residual Channel Bottlenecks for Efficient DeepSC](https://arxiv.org/abs/2609.13405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KVAE: Family of Tokenizers for Multimodal Generative Models](https://arxiv.org/abs/2608.05798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KVE-KD: Key Visual Evidence-Guided Knowledge Distillation for Vision-Language Models](https://arxiv.org/abs/2610.03842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Label-Guided Knowledge Distillation for 3D-CNNs in Action Recognition](https://arxiv.org/abs/2609.13024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Labeling Training Data for Entity Matching Using Large Language Models](https://arxiv.org/abs/2606.28823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Labels matter: Incorporating label knowledge into dual branch knowledge distillation framework for long-tailed ICD code assignment](https://doi.org/10.1016/j.ipm.2026.104902) | 2026 | Information Processing &amp;amp; Management | — | — | Metadata verified | metadata_api |
-| [Label Smoothing in Disguise? Gated Knowledge Distillation for Low-Resource Bangla Generation](https://arxiv.org/abs/2611.01065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LACO: Adaptive Latent Communication for Collaborative Driving](https://arxiv.org/abs/2605.22504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

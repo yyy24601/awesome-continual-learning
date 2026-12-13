@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Topology-Aware Cooperative Beam-Hopping Scheduling for Efficient Resource Allocation in LEO Satellite Systems](https://arxiv.org/abs/2610.11103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Aware Gaussian Graph Repair for Robust Graph Neural Networks](https://arxiv.org/abs/2606.03462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Aware Graph Reinforcement Learning for Energy Storage Systems Optimal Dispatch in Distribution Networks](https://arxiv.org/abs/2603.26264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Aware Multiscale Mixture of Experts for Efficient Molecular Property Prediction](https://arxiv.org/abs/2601.12637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -57,7 +56,7 @@
 | [Training-Free Cross-Architecture Merging for Graph Neural Networks](https://arxiv.org/abs/2602.19332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Train Small, Deploy Large: Zero-Shot GNN Transfer Through Geometric Renormalization](https://arxiv.org/abs/2607.27767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transductive Generalization for GNNs via Optimal Transport](https://arxiv.org/abs/2603.09257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transferable FB-GNN-MBE Framework for Potential Energy Surfaces: Data-Adaptive Transfer Learning in Deep Learned Many-Body Expansion Theory](https://doi.org/10.1063/5.0337921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transferable FB-GNN-MBE Framework for Potential Energy Surfaces: Data-Adaptive Transfer Learning in Deep Learned Many-Body Expansion Theory](https://doi.org/10.1063/5.0337921) | 2026 | The Journal of Chemical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transferable Graph Condensation from the Causal Perspective](https://arxiv.org/abs/2601.21309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferable Graph Neural Network Surrogates for Molecular Dynamics Across Crystal Symmetries](https://arxiv.org/abs/2610.00100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferable Implicit Solvent Machine Learning Potential for Drugs and Proteins Approaching Ab Initio Accuracy](https://arxiv.org/abs/2607.10887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -66,7 +65,6 @@
 | [Transfer Learning for Edge Classification on Dynamic Text-Attributed Graphs](https://arxiv.org/abs/2609.32849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transformer Vibration Fault Diagnosis Based on Recursive Graph Transfer Learning and Differential Graphene Sensor](https://doi.org/10.1007/s11220-026-00756-0) | 2026 | Sensing and Imaging | — | — | Metadata verified | metadata_api |
 | [Transparent Malware Detection With Granular Assembly Flow Explainability via Graph Neural Networks](https://arxiv.org/abs/2601.14511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transpilation-Aware Runtime Prediction for Noisy Quantum Circuit Simulation](https://doi.org/10.1609/aaaiss.v10i1.43479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TRAVELFRAUDBENCH: A Configurable Evaluation Framework for GNN Fraud Ring Detection in Travel Networks](https://arxiv.org/abs/2604.21093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Treatment-aware multiscale graph neural networks for trajectory-informed risk propagation in single-cell transcriptomics](https://doi.org/10.64898/2026.12.08.772281) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
 | [TripleBound: Triplet-Guided Heterogeneous Graph Learning for Microservice Decomposition](https://arxiv.org/abs/2609.11212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -87,7 +85,7 @@
 | [U-CECE: A Universal Multi-Resolution Framework for Conceptual Counterfactual Explanations](https://arxiv.org/abs/2604.08295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UFO: A Unified Flow-Oriented Framework for Robust Continual Graph Learning](https://arxiv.org/abs/2605.09862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ultra-High-Definition Image Quality Assessment via Graph Representation Learning](https://arxiv.org/abs/2605.22192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unbiased Recommender Systems with Implicit Feedback](https://doi.org/10.1145/3773078.3831945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unbiased Recommender Systems with Implicit Feedback](https://doi.org/10.1145/3773078.3831945) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Uncertainty-Aware Graph Neural Reconstruction of Urban Temperature Fields from Sparse Sensors under Deployment Constraints](https://arxiv.org/abs/2606.02038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology](https://arxiv.org/abs/2612.07070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Calibrated Causal Spatiotemporal Graph Learning with Adaptive Quantum-Inspired Attention for Predictive Latency Estimation in Dynamic IoT Networks](https://doi.org/10.26562/ijirae.2026.v1312.03) | 2026 | International Journal of Innovative Research in Advanced Engineering | — | — | Metadata verified | metadata_api |
@@ -143,7 +141,6 @@
 | [WeaveVLA: 3D Relational Grounding for Vision-Language-Action Models](https://arxiv.org/abs/2611.31126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weisfeiler and Lehman Go Categorical](https://arxiv.org/abs/2602.06787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weisfeiler-Leman Is Incomplete on Simple Spectrum Graphs, so Canonicalize Them](https://arxiv.org/abs/2605.23446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Artificial Intelligence can do for High-Performance Computing systems?](https://doi.org/10.1016/j.engappai.2025.113248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Carries Architectural Signal? A Code-to-Architecture Mapping Study](https://arxiv.org/abs/2610.41628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Do Differentiable Rule Learners Need? FLARE: Fuzzy Rules with Additive Evidence](https://arxiv.org/abs/2611.28272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Does It Mean to Remove an Edge? Intervention-Aware Fidelity for Graph Neural Network Explanations](https://arxiv.org/abs/2611.04751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +196,11 @@
 | [Exploitation of Hidden Context in Dynamic Movement Forecasting: A Neural Network Journey from Recurrent to Graph Neural Networks and General Purpose Transformers](https://doi.org/10.1109/plans61210.2025.11028353) | 2025 | IEEE/ION Position, Location and Navigation Symposium (PLANS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explore Brain-Inspired Machine Intelligence for Connecting Dots on Graphs Through Holographic Blueprint of Oscillatory Synchronization](https://doi.org/10.1038/s41467-025-64471-2) | 2025 | Nature Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hardware-aware Graph Neural Networks prunning for embedded event-based vision](https://doi.org/10.23919/spa65537.2025.11215154) | 2025 | Signal Processing: Algorithms, Architectures, Arrangements, and Applications (SPA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Machine learning pipeline for identifying tracks of muons and hadrons at GRAPES-3 muon telescope](https://doi.org/10.22323/1.501.0410) | 2025 | Proceedings of 39th International Cosmic Ray Conference — PoS(ICRC2025) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [The Deep Learning Cosmic Ray Energy Reconstruction Pipeline for the GRAPES-3 Experiment](https://doi.org/10.22323/1.501.0383) | 2025 | Proceedings of 39th International Cosmic Ray Conference — PoS(ICRC2025) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dynamic Graph Information Bottleneck](https://arxiv.org/abs/2402.06716) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Graph Transformer with Correlated Spatial-Temporal Positional Encoding](https://arxiv.org/abs/2407.16959) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphPI: Efficient Protein Inference with Graph Neural Networks](https://doi.org/10.1021/acs.jproteome.3c00845) | 2024 | Journal of Proteome Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Latent Conditional Diffusion-based Data Augmentation for Continuous-Time Dynamic Graph Model](https://arxiv.org/abs/2407.08500) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [mmGAT: Pose Estimation by Graph Attention with Mutual Features from mmWave Radar Point Cloud](https://doi.org/10.1109/icc51166.2024.10622791) | 2024 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Feasibility of Simple Transformer for Dynamic Graph Modeling](https://arxiv.org/abs/2401.14009) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

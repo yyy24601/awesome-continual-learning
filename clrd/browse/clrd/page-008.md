@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Remember and Reuse: Cross-Task Blind Image Quality Assessment via Relevance-aware Incremental Learning](https://doi.org/10.1145/3474085.3475642) | 2021 | ACM MM | A | A&#42; | Conflict | curated_label |
 | [Striking a Balance between Stability and Plasticity for Class-Incremental Learning](https://openaccess.thecvf.com/content/ICCV2021/html/Wu_Striking_a_Balance_Between_Stability_and_Plasticity_for_Class-Incremental_Learning_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Synthesized Feature based Few-Shot Class-Incremental Learning on a Mixture of Subspaces](https://openaccess.thecvf.com/content/ICCV2021/html/Cheraghian_Synthesized_Feature_Based_Few-Shot_Class-Incremental_Learning_on_a_Mixture_of_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [A Boolean Task Algebra for Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/6ba3af5d7b2790e73f0de32e5c8c1798-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Lifelong Inverse Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2018/hash/2d969e2cee8cfa07ce7ca0bb13c7a36d-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Lifelong learning via progressive distillation and retrospection](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Saihui_Hou_Progressive_Lifelong_Learning_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Memory replay gans: Learning to generate new categories without forgetting](https://proceedings.neurips.cc/paper_files/paper/2018/hash/a57e8915461b83adefb011530b711704-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Overcoming Catastrophic Interference Using Conceptor-Aided Backpropagation](https://openreview.net/pdf?id=B1al7jg0b) | 2018 | ICLR | A | A&#42; | Candidate | curated_label |

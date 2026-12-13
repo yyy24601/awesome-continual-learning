@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Merging RLVR-Trained Experts via Policy-Shift-Guided Spectral Alignment](https://arxiv.org/abs/2612.03299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Merging the Knowledge of LLMs for Automatic Speech Recognition](https://arxiv.org/abs/2609.15743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Merging Triggers, Breaking Backdoors: Defensive Poisoning for Instruction-Tuned Language Models](https://arxiv.org/abs/2601.04448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Metacognitive Monitoring in Academic Assessments: Structure, Rank-Order Stability, and Correlates](https://doi.org/10.3390/jintelligence14120332) | 2026 | Journal of Intelligence | — | — | Metadata verified | metadata_api |
+| [Mi:dm K 2.5 Pro](https://arxiv.org/abs/2603.18788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mint-Agent: Introducing Finance-Native Agentic Foundation Models](https://arxiv.org/abs/2608.16386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mixture-Trained Merging for Unified Multi-Objective Models](https://arxiv.org/abs/2610.01238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [M-Loss: Quantifying Model Merging Compatibility with Limited Unlabeled Data](https://arxiv.org/abs/2602.08564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MMGRid: Navigating Temporal-aware and Cross-domain Generative Recommendation via Model Merging](https://arxiv.org/abs/2601.15930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Merging as Probabilistic Inference in Fine-Tuning Parameter Space](https://arxiv.org/abs/2607.01689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Merging Brings Back Knowledge Removed by Large Language Model Unlearning](https://doi.org/10.5281/zenodo.24694680) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -49,6 +57,7 @@
 | [Per-parameter Task Arithmetic for Unlearning in Large Language Models](https://arxiv.org/abs/2601.22030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Image Aesthetic Assessment via Preference-rich Sample Mining and Cohort Merging](https://arxiv.org/abs/2607.15752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PGSB: Pretrained-Guided Shared Basis for LoRA Model Merging](https://arxiv.org/abs/2610.14558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Phase transitions reveal hierarchical structure in deep neural networks](https://doi.org/10.1038/s44488-026-00021-z) | 2026 | Communications AI &amp;amp; Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PivotMerge: Bridging Heterogeneous Multimodal Pre-training via Post-Alignment Model Merging](https://arxiv.org/abs/2604.22823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PlaM: Training-Free Plateau-Guided Model Merging for Better Visual Grounding in MLLMs](https://arxiv.org/abs/2601.07645) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Platonic Task Arithmetic](https://arxiv.org/abs/2610.00929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -82,7 +91,6 @@
 | [Securing the Floor and Raising the Ceiling: A Merging-based Paradigm for Multi-modal Search Agents](https://arxiv.org/abs/2603.01416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Selective Transfer of RL Updates for Visual Reasoning](https://arxiv.org/abs/2610.08659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Separating Common and Unique Directions for Model Merging](https://arxiv.org/abs/2611.04108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sharpness-aware Model Merging with Salience Recovery for LLM-based Cross-Domain Sequential Recommendation](https://doi.org/10.1145/3770855.3817945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SiGMA: Sign-Guided Merging and Adaptation for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2607.20511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SimMerge: Learning to Select Merge Operators from Similarity Signals](https://arxiv.org/abs/2601.09473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SkillVec: Extracting Composable Skills via Weight-Space Editing](https://arxiv.org/abs/2612.02295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -176,12 +184,10 @@
 | [AIMMerging: Adaptive Iterative Model Merging Using Training Trajectories for Language Model Continual Learning](https://arxiv.org/abs/2509.17348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AlignMerge - Alignment-Preserving Large Language Model Merging via Fisher-Guided Geometric Constraints](https://arxiv.org/abs/2512.16245) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AMELIA: A Family of Multi-task End-to-end Language Models for Argumentation](https://arxiv.org/abs/2508.17926) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Modular Approach for Clinical SLMs Driven by Synthetic Data with Pre-Instruction Tuning, Model Merging, and Clinical-Tasks Alignment](https://doi.org/10.18653/v1/2025.acl-long.950) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analyzing Mitigation Strategies for Catastrophic Forgetting in End-to-End Training of Spoken Language Models](https://arxiv.org/abs/2505.17496) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analyzing the Role of Permutation Invariance in Linear Mode Connectivity](https://arxiv.org/abs/2503.06001) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Empirical Survey of Model Merging Algorithms for Social Bias Mitigation](https://arxiv.org/abs/2512.02689) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Novel Hierarchical Integration Method for Efficient Model Merging in Medical LLMs](https://arxiv.org/abs/2511.13373) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A parameter-efficient three-branch architecture for multimodal misinformation detection with limited annotations](https://doi.org/10.1016/j.cviu.2026.104929) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AP-BMM: Approximating Capability-Cost Pareto Sets of LLMs via Asynchronous Prior-Guided Bayesian Model Merging](https://arxiv.org/abs/2512.09972) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Pipeline to Assess Merging Methods via Behavior and Internals](https://arxiv.org/abs/2509.19476) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are Robust LLM Fingerprints Adversarially Robust?](https://arxiv.org/abs/2509.26598) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Bi-level Personalization for Federated Foundation Models: A Task-vector Aggregation Approach](https://arxiv.org/abs/2509.12697) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BILLY: Steering Large Language Models via Merging Persona Vectors for Creative Generation](https://arxiv.org/abs/2510.10157) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Black-box Model Merging for Language-Model-as-a-Service with Massive Model Repositories](https://arxiv.org/abs/2509.12951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bone Soups: A Seek-and-Soup Model Merging Approach for Controllable Multi-Objective Generation](https://arxiv.org/abs/2502.10762) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Breach in the Shield: Unveiling the Vulnerabilities of Large Language Models](https://arxiv.org/abs/2504.03714) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Breaking Language Barriers in Visual Language Models via Multilingual Textual Regularization](https://arxiv.org/abs/2503.22577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Breaking the Aggregation Bottleneck in Federated Recommendation: A Personalized Model Merging Approach](https://arxiv.org/abs/2508.12386) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging Training and Merging Through Momentum-Aware Optimization](https://doi.org/10.1016/j.ins.2026.123402) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BTS: Harmonizing Specialized Experts into a Generalist LLM](https://arxiv.org/abs/2502.00075) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

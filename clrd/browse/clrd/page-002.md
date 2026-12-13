@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Understanding Generalization and Forgetting in In-Context Continual Learning](https://proceedings.mlr.press/v306/li26ag.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Unlearning Isn&#x27;t Deletion: Investigating Reversibility of Machine Unlearning in LLMs](https://proceedings.mlr.press/v306/xu26cd.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Unlocking the Potential of Continual Model Merging: An ODE Perspective](https://proceedings.mlr.press/v306/lin26o.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Updating Parametric Knowledge with Context Distillation Retains Post-Training Capabilities](https://proceedings.mlr.press/v306/padmanabhan26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Ferret: An Efficient Online Continual Learning Framework under Varying Memory Constraints](https://openaccess.thecvf.com/content/CVPR2025/html/Zhou_Ferret_An_Efficient_Online_Continual_Learning_Framework_under_Varying_Memory_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Few-Shot Audio-Visual Class-Incremental Learning with Temporal Prompting and Regularization](https://doi.org/10.1609/aaai.v39i15.33770) | 2025 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [From Lazy to Rich: Exact Learning Dynamics in Deep Linear Networks](https://proceedings.iclr.cc/paper_files/paper/2025/hash/fde1a69a5b6e554b2f1f727197d2651d-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [From RAG to Memory: Non-Parametric Continual Learning for Large Language Models](https://proceedings.mlr.press/v267/gutierrez25a.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

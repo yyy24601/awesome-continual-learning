@@ -4,11 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Simulation-free Unbalanced Dynamic Optimal Transport with General Growth Penalty](https://arxiv.org/abs/2609.04710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simultaneous Neural Optimal Transport](https://arxiv.org/abs/2609.37424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sinkhorn algorithms for entropic vector quantile regression](https://arxiv.org/abs/2603.21554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sinkhorn Ambiguity Sets for Distributionally Robust Control: Convexity, Weak Compactness, and Tractability](https://arxiv.org/abs/2605.03845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sinkhorn-CPD: Robust point cloud registration via unbalanced entropic optimal transport](https://doi.org/10.1016/j.cad.2026.104104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sinkhorn-Drifting Generative Models](https://arxiv.org/abs/2603.12366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sinkhorn Hamiltonian Monte Carlo for Entropic Optimal Transport Generalized Bayes](https://arxiv.org/abs/2607.28015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sinkhorn-Knopp balancing with generalised martingale-type constraints](https://arxiv.org/abs/2606.26739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -131,7 +129,7 @@
 | [Synapse: A computational framework for multi-run pipeline in-line inspection alignment using modified dynamic time warping and sparse monotonic assignment](https://doi.org/10.5281/zenodo.25030383) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Synchronization of Unbalanced Dynamical Optimal Transport across Multiple Spaces](https://arxiv.org/abs/2602.18725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synchronized Optimal Transport Reconstructs Coupled Transcriptomic and Chromatin Dynamics](https://arxiv.org/abs/2611.08853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [System optimality versus self-organization in metro networks: An optimal transport analysis](https://doi.org/10.1016/j.compenvurbsys.2026.102479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [System optimality versus self-organization in metro networks: An optimal transport analysis](https://doi.org/10.1016/j.compenvurbsys.2026.102479) | 2026 | Computers, Environment and Urban Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [T2D: Target-to-Draft Model Pruning &amp; Adaptation for Efficient Speculative Decoding](https://arxiv.org/abs/2610.34103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [T2I-VeRW: Part-level Fine-grained Perception for Text-to-Image Vehicle Retrieval](https://arxiv.org/abs/2605.06012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TACoS: Weakly Supervised Learning of Two-Dimensional Materials from Scribble Annotations to Precise Segmentation](https://arxiv.org/abs/2607.07169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -162,7 +160,7 @@
 | [Text-guided flow matching enables sample-efficient crystal structure generation](https://arxiv.org/abs/2609.01076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Text-Phase Synergy Network with Dual Priors for Unsupervised Cross-Domain Image Retrieval](https://arxiv.org/abs/2603.12711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Advective Fisher-Rao Geometry of Deterministic Measure Transport](https://arxiv.org/abs/2608.12111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Back-in-time Void Finder: dynamical identification of cosmic voids through optimal transport reconstruction](https://doi.org/10.1051/0004-6361/202659626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Back-in-time Void Finder: dynamical identification of cosmic voids through optimal transport reconstruction](https://doi.org/10.1051/0004-6361/202659626) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The BAR-SOT Method: Long-term Average Cost Control as Stochastic Optimal Self-Transport](https://arxiv.org/abs/2609.17966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Circumbinary Disk of HD 34700A: I. CO gas kinematics indicate spirals, infall, and vortex motions](https://doi.org/10.1051/0004-6361/202556643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Circumplex Degeneracy Behind the Rare-Class Limit in Affect Recognition](https://arxiv.org/abs/2606.15763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [The Role of Weight Decay in Training Data Reconstruction from Feature-Learning Networks](https://arxiv.org/abs/2612.09583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Schrödinger problem on metric graphs](https://arxiv.org/abs/2607.00655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Semigeostrophic--Euler Limit via Perturbative Monge--Ampère Estimates](https://arxiv.org/abs/2601.04797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The sharp isoperimetric inequality for varifolds in codimension two](https://arxiv.org/abs/2609.22447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Skin-Restricted Reinhard Transform:Uniqueness under a Lightness-Preserving Constraint](https://arxiv.org/abs/2609.28424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

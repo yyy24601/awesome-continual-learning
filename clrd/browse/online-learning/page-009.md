@@ -45,7 +45,6 @@
 | [Estimation and Control of Motor Core Temperature with Online Learning of Thermal Model Parameters: Application to Musculoskeletal Humanoids](https://doi.org/10.1109/lra.2020.2990889) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating the Effectiveness of Video Anomaly Detection in the Wild: Online Learning and Inference for Real-world Deployment](https://arxiv.org/abs/2404.18747) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolving Multi-Scale Normalization for Time Series Forecasting under Distribution Shifts](https://arxiv.org/abs/2409.19718) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Examining Exams Using Rasch Models and Assessment of Measurement Invariance](https://doi.org/10.17713/ajs.v54i3.2055) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Examining the Role of Peer Acknowledgements on Social Annotations: Unraveling the Psychological Underpinnings](https://arxiv.org/abs/2401.12956) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Experiences from Integrating Large Language Model Chatbots into the Classroom](https://arxiv.org/abs/2406.04817) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploration of Adolescent Depression Risk Prediction Based on Census Surveys and General Life Issues](https://arxiv.org/abs/2401.03171) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -76,7 +75,6 @@
 | [Goal-Reaching Policy Learning from Non-Expert Observations via Effective Subgoal Guidance](https://arxiv.org/abs/2409.03996) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GPgym: A Remote Service Platform with Gaussian Process Regression for Online Learning](https://arxiv.org/abs/2412.13276) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient Methods with Online Scaling](https://arxiv.org/abs/2411.01803) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Grid-Aware Real-Time Dispatch of Microgrid with Generalized Energy Storage: A Prediction-Free Online Optimization Approach](https://doi.org/10.1109/tsg.2025.3627407) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Guiding-Based Importance Sampling for Walk on Stars](https://arxiv.org/abs/2410.18944) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hammer: Towards Efficient Hot-Cold Data Identification via Online Learning](https://arxiv.org/abs/2411.14759) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Handling Delayed Feedback in Distributed Online Optimization : A Projection-Free Approach](https://arxiv.org/abs/2402.02114) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -107,7 +105,6 @@
 | [Invisible Manipulation Deep Reinforcement Learning Enhanced Stealthy Attacks on Battery Energy Management Systems](https://arxiv.org/abs/2410.17402) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Iterative NLP Query Refinement for Enhancing Domain-Specific Information Retrieval: A Case Study in Career Services](https://arxiv.org/abs/2412.17075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Jump Starting Bandits with LLM-Generated Prior Knowledge](https://arxiv.org/abs/2406.19317) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lagrangian Index Policy for Restless Bandits with Average Reward](https://doi.org/10.1007/s11134-026-09976-3) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Language Model Can Do Knowledge Tracing: Simple but Effective Method to Integrate Language Model and Knowledge Tracing Task](https://arxiv.org/abs/2406.02893) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LASSE: Learning Active Sampling for Storm Tide Extremes in Non-Stationary Climate Regimes](https://arxiv.org/abs/2501.00149) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lattice piecewise affine approximation of explicit model predictive control with application to satellite attitude control](https://arxiv.org/abs/2403.13601) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -116,13 +113,12 @@
 | [Learning-Based Intermittent CSI Estimation with Adaptive Intervals in Integrated Sensing and Communication Systems](https://arxiv.org/abs/2405.14724) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Constrained Markov Decision Processes With Non-stationary Rewards and Constraints](https://arxiv.org/abs/2405.14372) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning in Budgeted Auctions with Spacing Objectives](https://doi.org/10.1145/3736252.3742512) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Minimum Linear Arrangement of Cliques and Lines](https://arxiv.org/abs/2405.15963) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Minimum Linear Arrangement of Cliques and Lines](https://doi.org/10.1109/icdcs60910.2024.00025) | 2024 | IEEE 44th International Conference on Distributed Computing Systems (ICDCS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Optimal Stable Matches in Decentralized Markets with Unknown Preferences](https://arxiv.org/abs/2409.04669) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Style Identification Using Semi-Supervised Self-Taught Labeling](https://doi.org/10.1109/tlt.2024.3358864) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Symbolic Task Representation from a Human-Led Demonstration: A Memory to Store, Retrieve, Consolidate, and Forget Experiences](https://arxiv.org/abs/2404.10591) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Cover: Online Learning and Optimization with Irreversible Decisions](https://arxiv.org/abs/2406.14777) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Defer in Congested Systems: The AI-Human Interplay](https://arxiv.org/abs/2402.12237) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Generate Gradients for Test-Time Adaptation via Test-Time Training Layers](https://arxiv.org/abs/2412.16901) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning with Adaptive Conservativeness for Distributionally Robust Optimization: Incentive Design for Voltage Regulation](https://arxiv.org/abs/2408.02765) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learn to Slice, Slice to Learn: Unveiling Online Optimization and Reinforcement Learning for Slicing AI Services](https://arxiv.org/abs/2411.03686) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Limitations of Agents Simulated by Predictive Models](https://arxiv.org/abs/2402.05829) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +200,7 @@
 | [Online Learning of Interaction Dynamics with Dual Model Predictive Control for Multi-Agent Systems Using Gaussian Processes](https://doi.org/10.23919/acc63710.2025.11107883) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Joint-Muscle Mapping Using Vision in Tendon-driven Musculoskeletal Humanoids](https://doi.org/10.1109/lra.2018.2789849) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online learning of Koopman operator using streaming data from different dynamical regimes](https://doi.org/10.1016/j.ifacol.2024.12.016) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning of Multiple Tasks and Their Relationships : Testing on Spam Email Data and EEG Signals Recorded in Construction Fields](https://arxiv.org/abs/2406.18311) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online learning of quadratic manifolds from streaming data for nonlinear dimensionality reduction and nonlinear model reduction](https://arxiv.org/abs/2409.02703) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online learning of quantum processes](https://arxiv.org/abs/2406.04250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning of Temporal Dependencies for Sustainable Foraging Problem](https://arxiv.org/abs/2407.01501) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Learning-based Bone Quality Classification Method for Spinal Metastasis](https://arxiv.org/abs/2402.08910) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Partially Aligned Item Representation for Cross-Domain Sequential Recommendation](https://arxiv.org/abs/2405.12473) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Maximize Mutual Information for Chain-of-Thought Distillation](https://arxiv.org/abs/2403.03348) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Navigate in Mazes with Novel Layouts using Abstract Top-down Maps](https://arxiv.org/abs/2412.12024) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging knowledge distillation for partial multi-task learning from multiple remote sensing datasets](https://arxiv.org/abs/2405.15394) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [SpinMultiNet: Neural Network Potential Incorporating Spin Degrees of Freedom with Multi-Task Learning](https://arxiv.org/abs/2409.03253) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spoofing-Aware Speaker Verification Robust Against Domain and Channel Mismatches](https://arxiv.org/abs/2409.06327) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Star+: A New Multi-Domain Model for CTR Prediction](https://arxiv.org/abs/2406.16568) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Static for Dynamic: Towards a Deeper Understanding of Dynamic Facial Expressions Using Static Expression Data](https://doi.org/10.1109/taffc.2025.3623135) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Inference on High Dimensional Gaussian Graphical Regression Models](https://arxiv.org/abs/2411.01588) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

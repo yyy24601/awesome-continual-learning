@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Banker Online Mirror Descent: A Universal Approach for Delayed Online Bandit Learning](https://proceedings.mlr.press/v202/huang23e.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Clip-OGD: An Experimental Design for Adaptive Neyman Allocation in Sequential Experiments](https://proceedings.neurips.cc/paper_files/paper/2023/hash/661d4fda173120a2f119e0319e6bcf97-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Doubly Optimal No-Regret Learning in Monotone Games](https://proceedings.mlr.press/v202/cai23g.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Dynamics of Finite Width Kernel and Prediction Fluctuations in Mean Field Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2023/hash/1ec69275e9f002ee068f5d68380f3290-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Grounding Large Language Models in Interactive Environments with Online Reinforcement Learning](https://proceedings.mlr.press/v202/carta23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Hardness of Independent Learning and Sparse Equilibrium Computation in Markov Games](https://proceedings.mlr.press/v202/foster23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Improved Learning-Augmented Algorithms for the Multi-Option Ski Rental Problem via Best-Possible Competitive Analysis](https://proceedings.mlr.press/v202/shin23c.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -28,7 +32,11 @@
 | [A Complete Recipe for Stochastic Gradient MCMC](https://proceedings.neurips.cc/paper_files/paper/2015/hash/9a4400501febb2a95e79248486a5f6d3-Abstract.html) | 2015 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Adaptive Regularization of Weight Vectors](https://papers.nips.cc/paper/3848-adaptive-regularization-of-weight-vectors.pdf) | Unknown | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [The Relaxed Online Maximum Margin Algorithm](https://papers.nips.cc/paper/1727-the-relaxed-online-maximum-margin-algorithm.pdf) | Unknown | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
+| [An Online Optimization-Based Trajectory Planning Approach for Cooperative Landing Tasks](https://doi.org/10.1109/iros60139.2025.11245920) | 2025 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Continuous Learning for Children&#x27;s ASR: Overcoming Catastrophic Forgetting with Elastic Weight Consolidation and Synaptic Intelligence](https://doi.org/10.21437/interspeech.2025-2393) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Federated Digital Twin Construction via Distributed Sensing: A Game-Theoretic Online Optimization with Overlapping Coalitions](https://doi.org/10.1109/tmc.2025.3582755) | 2025 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Online Machine Learning Multi-resolution Optimization Framework for Energy System Design Limit of Performance Analysis](https://doi.org/10.1016/j.engappai.2026.116080) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | metadata_api |
+| [Self-Supervised Online Robot-Agnostic Traversability Estimation for Open-World Environments](https://doi.org/10.1109/lra.2026.3753831) | 2027 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ABC: Advantage-Based Control Variates for Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2609.36058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Benchmark Suite for Online Learning of Non-Stationary User Preferences in Recommender Systems](https://arxiv.org/abs/2612.10421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Black-Box Reduction from Regret to Multi-Level Coverage](https://arxiv.org/abs/2611.12059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -49,6 +57,7 @@
 | [Adaptive Learning Strategies for AoA-Based Outdoor Localization: A Comprehensive Framework](https://arxiv.org/abs/2605.05055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Liquidity in Prediction Markets via Online Learning](https://arxiv.org/abs/2605.09599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Matrix Online Learning through Smoothing with Guarantees for Nonsmooth Nonconvex Optimization](https://arxiv.org/abs/2602.08232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Online Learning with LSTM Networks for Energy Price Prediction](https://doi.org/10.1007/s41060-026-01251-1) | 2026 | International Journal of Data Science and Analytics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Two-Stage Online Learning for Service-Affecting Failure Detection in Mobile Core Networks](https://arxiv.org/abs/2607.18522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Window Selection for Financial Risk Forecasting](https://arxiv.org/abs/2603.01157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaptLSTM: Efficient Adaptive Online Learning for Cloud Workload Forecasting under Distribution Drift](https://arxiv.org/abs/2610.12265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -95,6 +104,7 @@
 | [A Qualitative Study of IT Students&#x27; Skill Development: Comparing Online and Face- to-Face Learning Environments](https://doi.org/10.13140/rg.2.2.17561.94562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Query Is Not a Commitment: Learning to Correct Expert Answers in Online Deferral](https://arxiv.org/abs/2610.07084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Reduction from Delayed to Immediate Feedback for Online Convex Optimization with Improved Guarantees](https://arxiv.org/abs/2602.02634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A robust and adaptive MPC formulation for Gaussian process models](https://doi.org/10.1016/j.automatica.2026.113276) | 2026 | Automatica | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A scalable online machine learning approach for Stock Recommendation](https://arxiv.org/abs/2607.23120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASFL: An Adaptive Model Splitting and Resource Allocation Framework for Split Federated Learning](https://arxiv.org/abs/2603.04437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Simple and Unified Method for Gradient-Variation Regret](https://arxiv.org/abs/2610.26473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Data Reuse in Non-Stationary Learning](https://arxiv.org/abs/2610.10340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DBU-OFDM: A Structurally Constrained Deep Block-Unitary Waveform for Integrated Sensing and Communication](https://arxiv.org/abs/2604.10296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dec-BFTRL: Squre-Root Regret for Decentralized Online Upper-Linearizable Optimization under Separation Access with Application to Continuous Submodular Maximization](https://arxiv.org/abs/2608.30271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decentralized Online Riemannian Optimization for Strongly Geodesically Convex Functions](https://arxiv.org/abs/2607.20316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decentralized Parameter-Free Online Learning with Compressed Gossip](https://arxiv.org/abs/2605.27831) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decision Support under Prediction-Induced Censoring](https://arxiv.org/abs/2602.18031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decreasing Digital Distraction in College Students: Associated Online Learning Strategies Identified by Unsupervised Data Mining Approaches](https://doi.org/10.1177/07356331261429619) | 2026 | Journal of Educational Computing Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Deep reinforcement learning-based energy management for grid-connected PV-battery electric vehicle systems considering battery degradation and dynamic electricity pricing](https://doi.org/10.1177/09544070261509812) | 2026 | Proceedings of the Institution of Mechanical Engineers Part D Journal of Automobile Engineering | — | — | Metadata verified | metadata_api |
-| [Defensive Boosting for Online Probabilistic Forecasting](https://arxiv.org/abs/2608.13554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dendritic In-Context Learning in a Single-Layer Spiking Neural Network](https://arxiv.org/abs/2607.02283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Design-based causal inference for ROC curves](https://arxiv.org/abs/2611.34057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Designing Adaptive Affective Chatbots for Online Learning: Trade-offs Between User Control, Automation, and Transparency](https://arxiv.org/abs/2610.03803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Designing and Evaluating Instructor Training for an Online Machine Learning Course](https://doi.org/10.18260/1-2--58628) | 2026 | ASEE Annual Conference &amp; Exposition | — | — | Metadata verified | metadata_api |

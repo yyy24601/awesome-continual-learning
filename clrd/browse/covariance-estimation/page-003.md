@@ -4,8 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Integrating Score-Based Diffusion Models with Machine Learning-Enhanced Localization for Advanced Data Assimilation in Geological Carbon Storage](https://arxiv.org/abs/2511.05266) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Investment Portfolio Optimization Based on Modern Portfolio Theory and Deep Learning Models](https://arxiv.org/abs/2508.14999) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint State and Noise Covariance Estimation](https://arxiv.org/abs/2502.04584) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KiDS-Legacy: Covariance validation and the unified OneCovariance framework for projected large-scale structure observables](https://doi.org/10.1051/0004-6361/202452592) | 2025 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Kronecker sum covariance models for spatio-temporal data](https://arxiv.org/abs/2502.02848) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Shared and Source-specific Subspaces across Multiple Data Sources for Functional Data](https://arxiv.org/abs/2510.13010) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linear Dimensionality Reduction for Word Embeddings in Tabular Data Classification](https://arxiv.org/abs/2509.12346) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -49,24 +51,22 @@
 | [The Optimization Landscape of Carathéodory Decomposition of Toeplitz Covariances](https://arxiv.org/abs/2511.01605) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Robust LiDAR Localization: Deep Learning-based Uncertainty Estimation](https://arxiv.org/abs/2509.18954) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ultra-Light Test-Time Adaptation for Vision--Language Models](https://arxiv.org/abs/2511.09101) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Weighted Average Ensemble for Cholesky-based Covariance Matrix Estimation](https://arxiv.org/abs/2503.15991) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weighted Average Ensemble for Cholesky-based Covariance Matrix Estimation](https://doi.org/10.1080/24754269.2025.2484979) | 2025 | Statistical Theory and Related Fields | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Invariant Extended Kalman Filter with Noise Covariance Tuning for Attitude Estimation](https://arxiv.org/abs/2410.01958) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Geometric Unification of Distributionally Robust Covariance Estimators: Shrinking the Spectrum by Inflating the Ambiguity Set](https://arxiv.org/abs/2405.20124) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analysis of a multi-target linear shrinkage covariance estimator](https://arxiv.org/abs/2405.20086) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Analysis of wall-modelled particle/mesh PDF methods for turbulent parietal flows](https://doi.org/10.1515/mcma-2023-2017) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Assimilating Observed Surface Pressure into ML Weather Prediction Models](https://arxiv.org/abs/2412.18016) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymptotic utility of spectral anonymization](https://doi.org/10.1007/978-3-031-69651-0_4) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BA-LINS: A Frame-to-Frame Bundle Adjustment for LiDAR-Inertial Navigation](https://arxiv.org/abs/2401.11491) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bispectrum non-Gaussian Covariance in Redshift Space](https://arxiv.org/abs/2403.08634) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bit Efficient Toeplitz Covariance Estimation](https://arxiv.org/abs/2412.12678) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Block-diagonal idiosyncratic covariance estimation in high-dimensional factor models for financial time series](https://doi.org/10.1016/j.jocs.2024.102348) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Block-diagonal idiosyncratic covariance estimation in high-dimensional factor models for financial time series](https://doi.org/10.1016/j.jocs.2024.102348) | 2024 | Journal of Computational Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Conformal Multi-Target Hyperrectangles](https://arxiv.org/abs/2406.04498) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance estimation with direction dependence accuracy](https://arxiv.org/abs/2402.08288) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance Operator Estimation via Adaptive Thresholding](https://doi.org/10.1016/j.spa.2025.104705) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data Nuggets: A Method for Reducing Big Data While Preserving Data Structure](https://arxiv.org/abs/2403.03099) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Debiased Causal Mediation Analysis in Ultra-High-Dimensional Settings in the Presence of Interaction Effects](https://arxiv.org/abs/2412.08827) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dimension-free Structured Covariance Estimation](https://arxiv.org/abs/2402.10032) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributionally Robust Adaptive Beamforming](https://doi.org/10.1109/tsp.2025.3587521) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Double Machine Learning with Mismeasured High-Dimensional Controls](https://arxiv.org/abs/2408.14671) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic ETF Portfolio Optimization Using enhanced Transformer-Based Models for Covariance and Semi-Covariance Prediction(Work in Progress)](https://arxiv.org/abs/2411.19649) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhanced variable selection for boosting sparser and less complex models in distributional copula regression](https://arxiv.org/abs/2406.03900) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -84,7 +84,6 @@
 | [Improving the Finite Sample Estimation of Average Treatment Effects using Double/Debiased Machine Learning with Propensity Score Calibration](https://arxiv.org/abs/2409.04874) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Lower Bounds for Robust Mean Estimation](https://arxiv.org/abs/2403.01892) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Iterative Trace Minimization for the Reconciliation of Very Short Hierarchical Time Series](https://arxiv.org/abs/2409.18550) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KiDS-Legacy: Covariance validation and the unified OneCovariance framework for projected large-scale structure observables](https://doi.org/10.1051/0004-6361/202452592) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning the Covariance of Treatment Effects Across Many Weak Experiments](https://arxiv.org/abs/2402.17637) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linearized Wasserstein Barycenters: Synthesis, Analysis, Representational Capacity, and Applications](https://arxiv.org/abs/2410.23602) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linear Shrinkage Convexification of Penalized Linear Regression With Missing Data](https://arxiv.org/abs/2412.19963) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -130,6 +129,7 @@
 | [Adaptive Noise Covariance Estimation under Colored Noise using Dynamic Expectation Maximization](https://arxiv.org/abs/2308.07797) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Data Fusion Method for Quantile Treatment Effects](https://arxiv.org/abs/2307.07918) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Almost sharp covariance and Wishart-type matrix estimation](https://arxiv.org/abs/2307.09190) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Analysis of wall-modelled particle/mesh PDF methods for turbulent parietal flows](https://doi.org/10.1515/mcma-2023-2017) | 2023 | Monte Carlo Methods and Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Parameter-Free Two-Bit Covariance Estimator with Improved Operator Norm Error Rate](https://arxiv.org/abs/2308.16059) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Application of fused graphical lasso to statistical inference for multiple sparse precision matrices](https://arxiv.org/abs/2303.01326) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Simple Method for Predicting Covariance Matrices of Financial Returns](https://arxiv.org/abs/2305.19484) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
