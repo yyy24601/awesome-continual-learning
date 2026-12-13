@@ -4,23 +4,23 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 
 | Metric | Count |
 |---|---:|
-| records | 6,909 |
-| metadata verified | 5,927 |
-| identity review | 242 |
+| records | 7,706 |
+| metadata verified | 6,776 |
+| identity review | 249 |
 | venue review | 85 |
-| venue unresolved | 275 |
-| year unknown | 174 |
-| arxiv id | 5,958 |
+| venue unresolved | 256 |
+| year unknown | 156 |
+| arxiv id | 6,811 |
 | doi | 351 |
-| paper url | 6,769 |
+| paper url | 7,582 |
 
 ## Venue labels (provisional)
 
 | Name | Count |
 |---|---:|
-| arXiv | 4736 |
+| arXiv | 5552 |
 | CVPR | 287 |
-| (unresolved) | 275 |
+| (unresolved) | 256 |
 | NeurIPS | 232 |
 | ICML | 213 |
 | ICLR | 199 |
@@ -328,17 +328,17 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | 2020 | 182 |
 | 2021 | 195 |
 | 2022 | 236 |
-| 2023 | 285 |
+| 2023 | 1100 |
 | 2024 | 1245 |
 | 2025 | 2018 |
 | 2026 | 2329 |
-| unknown | 174 |
+| unknown | 156 |
 
 ## Sources (overlapping)
 
 | Name | Count |
 |---|---:|
-| arXiv | 5816 |
+| arXiv | 6672 |
 | xialeiliu/Awesome-Incremental-Learning | 1005 |
 | yyy24601/awesome-continual-learning | 599 |
 | lywang3081/Awesome-Continual-Learning | 512 |
