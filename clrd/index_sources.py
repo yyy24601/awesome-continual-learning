@@ -15,13 +15,16 @@ def source(provider,id):
 def crossref_search(term,start,end,pages):
     cursor="*"; out=[]
     for _ in range(pages):
-        p=fetch("https://api.crossref.org/works",{"query.bibliographic":term,"filter":f"from-pub-date:{start},until-pub-date:{end}",
+        p=fetch("https://api.crossref.org/works",{"query.title":term,"filter":f"from-pub-date:{start},until-pub-date:{end}",
           "rows":100,"cursor":cursor,"select":"DOI,title,author,container-title,published,type,URL"})["message"]
         batch=p.get("items",[])
         for w in batch:
             title=clean((w.get("title") or [""])[0])
             # Keep broad discovery candidates; Crossref fuzzy matches are not relevance decisions.
             if not title or not w.get("DOI"): continue
+            # Crossref relevance search is fuzzy; title token checks prevent unrelated floods.
+            words=re.findall(r"\w+",term.lower()); title_words=set(re.findall(r"\w+",title.lower()))
+            if not all(any(t.startswith(q) or q.startswith(t) for t in title_words if len(t)>2) for q in words if len(q)>2): continue
             date=(w.get("published") or {}).get("date-parts",[[None]])[0]
             venue=(w.get("container-title") or [None])[0]
             doi=w["DOI"].lower()
@@ -83,7 +86,7 @@ def openreview_search(term,start,end,pages):
     import datetime as dt
     out=[]
     for page in range(pages):
-        p=fetch("https://api2.openreview.net/notes/search",{"term":term,"content":"title","limit":100,"offset":page*100})
+        p=fetch("https://api2.openreview.net/notes/search",{"term":term,"content":"title","source":"forum","sort":True,"limit":100,"offset":page*100})
         batch=p.get("notes",[])
         for w in batch:
             c=w.get("content") or {}
@@ -100,3 +103,79 @@ def openreview_search(term,start,end,pages):
         if len(batch)<100: return out,True
         time.sleep(1)
     return out,False
+
+def curated_extra(raw,repo):
+    """Extract bibliographic titles and links from supported bullet/table layouts.
+    A short method alias is kept only with a scholarly identifier for later verification."""
+    import hashlib
+    from urllib.parse import urlparse
+    b=raw.encode("utf-8"); blob=hashlib.sha1(("blob "+str(len(b))+"\0").encode()+b).hexdigest()
+    section=""; out=[]
+    domains=("arxiv.org","doi.org","openreview.net","thecvf.com","mlr.press","neurips.cc","nips.cc","acm.org","ieee.org","springer.com","sciencedirect.com","elsevier.com","nature.com","aaai.org","ijcai.org","aclanthology.org","aclweb.org","jmlr.org","icml.cc","iclr.cc","bmva.org","mdpi.com","biorxiv.org","wiley.com","tandfonline.com","frontiersin.org","usenix.org","pnas.org","science.org","semanticscholar.org","hal.science")
+    def scholar(u):
+        h=urlparse(u).hostname or ""
+        return any(h==d or h.endswith("."+d) for d in domains)
+    def strip(t):
+        return re.sub(r"<[^>]+>","",t).strip(" *\x60🔥📄•\t")
+    for i,line in enumerate(raw.splitlines(),1):
+        if re.match(r"^#{1,6} ",line):
+            section=line.lstrip("# ").strip(); continue
+        if not re.match(r"^\s*(?:[-*]\s+|\|)",line): continue
+        s=strip(re.sub(r"^\s*[-*]\s+","",line))
+        links=re.findall(r"\]\((https?://[^\s)]+)\)",s)
+        papers=list(dict.fromkeys(x for x in links if scholar(x)))
+        if not papers: continue
+        codes=list(dict.fromkeys(x for x in links if x.startswith("https://github.com/")))
+        label=""; year=None; title=""
+        if line.lstrip().startswith("|"):
+            cells=[strip(c) for c in s.split("|")[1:]]
+            if not cells: continue
+            if re.fullmatch(r"\d{4}",cells[0]) and len(cells)>=3:
+                year=int(cells[0]); title=cells[1]; label=cells[2]
+            else:
+                m=re.match(r"\[([^\]]+)\]\(https?://[^)]+\)",cells[0])
+                if not m: continue
+                title=m.group(1)
+                label=next((x for x in cells[1:] if re.search(r"\b(?:19|20)\d{2}\b",x) and len(x)<100),"")
+        else:
+            if re.match(r"^(?:\d{4}\.\d+|\[\d{1,2}/\d{4}\]|we (?:have|are)|check out|community highlight|our new|new papers)",s,re.I): continue
+            m=re.match(r"^\[([^\]]+)\]\s*\((https?://[^)]+)\)(.*)",s)
+            if m and scholar(m.group(2)):
+                title=m.group(1); tail=m.group(3)
+                ys=re.findall(r"\b(?:19|20)\d{2}\b",tail)
+                if ys: year=int(ys[-1])
+                v=re.search(r"\*([^*]+)\*",tail)
+                if v: label=v.group(1)
+            else:
+                b=re.search(r"\*\*([^*]+)\*\*\s*\[[JC]\]",s)
+                if b:
+                    title=b.group(1); tail=s[b.end():]
+                    y=re.search(r"\b(?:19|20)\d{2}\b",tail)
+                    if y: year=int(y.group())
+                else:
+                    pre=re.match(r"^(?:\*\*)?\[(?:\*\*)?([^*\]]{1,60}(?:19|20)\d{2}|[A-Za-z .&-]+['’]\d{2})(?:\*\*)?\](?:\*\*)?",s)
+                    if pre: label=pre.group(1); s=s[pre.end():].strip()
+                    title=re.split(r"\[+\s*(?:paper|pdf|arxiv|arxiv paper|doi|link|code|project|github|website)\s*\]",s,maxsplit=1,flags=re.I)[0]
+                    if title==s and "](" in title: title=title[:title.rfind("[",0,title.find("]("))]
+                    suffix=re.search(r"\s*\(\*\*([^*]+)\*\*\)\s*$|\s*\(([^()]{0,60}(?:19|20)\d{2})\)\s*$",title)
+                    if suffix:
+                        label=label or suffix.group(1) or suffix.group(2); title=title[:suffix.start()]
+        title=strip(title).rstrip(". ")
+        if not title or len(title)>300 or re.search(r"https?:|^(?:paper|pdf|code|github|bibtex|repository|project page|download|here|updated version|link|we|please|check out|new papers|community highlight|feel free)\b",title,re.I): continue
+        ar=re.search(r"arxiv\.org/(?:abs|pdf|html)/(\d{4}\.\d{4,5}|[a-z.-]+/\d{7})"," ".join(papers),re.I)
+        doi=re.search(r"doi\.org/(10\.\d{4,9}/[^\s?#]+)"," ".join(papers),re.I)
+        kind="alias" if len(title)<12 or len(title.split())<3 else "title"
+        if kind=="alias" and not (ar or doi): continue
+        if not year:
+            y=re.search(r"\b(?:19|20)\d{2}\b",label)
+            sy=re.search(r"['’](\d{2})\b",label)
+            if y: year=int(y.group())
+            elif sy: year=(1900 if int(sy.group(1))>=80 else 2000)+int(sy.group(1))
+            elif re.fullmatch(r"(?:19|20)\d{2}",section): year=int(section)
+        venue=re.sub(r"\b(?:19|20)\d{2}\b|['’]\d{2}\b","",label).strip(" ,.")
+        x=dict(title=title,year=year,venue=venue or None,venue_label=label or None,title_kind=kind,paper_urls=papers,code_urls=codes,
+          status="unverified",sources=[dict(repo=repo,path="README.md",blob=blob,line=i,section=section)])
+        if ar: x["arxiv_id"]=ar.group(1).lower()
+        if doi: x["doi"]=doi.group(1).rstrip(".,").lower()
+        out.append(x)
+    return out
