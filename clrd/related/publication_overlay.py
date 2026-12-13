@@ -65,6 +65,7 @@ def compatible(r,e):
     if e.get("arxiv_id") and r.get("arxiv_id"):
         return canon(r["title"])==canon(e["title"]) and r["arxiv_id"].lower()==e["arxiv_id"].lower()
     if r.get("identity_review") or r.get("core_identity_review"):return False
+    if r.get("doi") and e.get("doi") and r["doi"].lower()!=e["doi"].lower():return False
     y=r.get("year")
     return isinstance(y,int) and abs(y-e["year"])<=2
 def apply(rows,data):
@@ -87,7 +88,7 @@ def apply(rows,data):
         r["formal_paper_url"]=e["url"]
         md.venue_fields(r)
         r["venue_evidence"]=e["method"]
-        changes["official_matches"]+=1
+        changes["index_matches" if e.get("method","").startswith("bibliographic_index_") else "official_matches"]+=1
     return dict(changes)
 def main():
     p=argparse.ArgumentParser();p.add_argument("--limit",type=int,default=35);a=p.parse_args()
