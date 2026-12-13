@@ -1,5 +1,5 @@
 {
   "requested": "2026-12-13",
-  "pass": 2,
-  "purpose": "Retry unresolved official proceedings and apply exact-ID anchor corrections"
+  "pass": 3,
+  "purpose": "Recover newer NeurIPS proceedings, ECCV and ICLR accepted publication evidence and retry legacy CVF"
 }
