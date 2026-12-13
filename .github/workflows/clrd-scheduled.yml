@@ -12,13 +12,14 @@ jobs:
   maintain:
     if: github.repository == 'yyy24601/awesome-continual-learning' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 75
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
         with:
           ref: clrd-automation
+          fetch-depth: 0
       - name: Validate catalog before maintenance
         run: python -m unittest discover -s clrd -p 'test_*.py' -v
       - name: Discover recent or historical records
@@ -46,16 +47,29 @@ jobs:
           done
           if ! git diff --cached --quiet; then
             git commit -m 'Scheduled CLRD bibliographic maintenance'
+            git fetch origin clrd-automation
+            git rebase FETCH_HEAD
             git push origin HEAD:refs/heads/clrd-automation
           fi
-      - name: Discover and audit cross-domain research
+      - name: V2 related bibliography maintenance
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: |
           python -m unittest discover -s clrd/related -p 'test_*.py' -v
-          python clrd/related/library.py refresh --discover --arxiv-limit 150 --crossref-limit 25
-      - name: Sync related library generated files only
-        run: |
-          git add clrd/related/data/catalog.jsonl clrd/related/data/status.json clrd/related/data/discovery_state.json clrd/related/data/discovery_history.jsonl clrd/related/COVERAGE.md
-          if ! git diff --cached --quiet; then
-            git commit -m 'Scheduled related research maintenance'
-            git push origin HEAD:refs/heads/clrd-automation
-          fi
+          if [ "$(date -u +%u)" = 1 ]; then python clrd/related/recover_sources.py; fi
+          python clrd/related/bulk.py --pages 75 --seconds 900 --verify 150 --crossref-verify 25
+          bash clrd/related/sync.sh 'Scheduled V2 related research maintenance'
+      - name: Preserve related checkpoint on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: related-v2-recovery
+          path: |
+            clrd/related/data/catalog_shards/
+            clrd/related/data/catalog_index.json
+            clrd/related/data/pages/
+            clrd/related/data/*status.json
+            clrd/related/data/*state.json
+            clrd/related/data/source_recovery.jsonl
+            clrd/related/COVERAGE.md
+          retention-days: 14
