@@ -4,21 +4,21 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 
 | Metric | Count |
 |---|---:|
-| records | 3,587 |
-| metadata verified | 2,472 |
+| records | 4,513 |
+| metadata verified | 3,406 |
 | identity review | 222 |
 | venue review | 85 |
 | venue unresolved | 318 |
 | year unknown | 180 |
-| arxiv id | 2,497 |
-| doi | 346 |
-| paper url | 3,444 |
+| arxiv id | 3,426 |
+| doi | 351 |
+| paper url | 4,370 |
 
 ## Venue labels (provisional)
 
 | Name | Count |
 |---|---:|
-| arXiv | 1377 |
+| arXiv | 2297 |
 | (unresolved) | 318 |
 | CVPR | 287 |
 | NeurIPS | 232 |
@@ -61,6 +61,7 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | CIKM | 4 |
 | Neural Computation | 4 |
 | Connection Science | 4 |
+| Pattern Recognition | 3 |
 | TOIS | 3 |
 | IEEE/ACM TASLP | 3 |
 | ECIR | 3 |
@@ -73,9 +74,10 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | CVIU | 3 |
 | arXiv22 | 3 |
 | SIGIR | 2 |
-| Pattern Recognition | 2 |
+| Information Fusion | 2 |
 | IEEE Transactions on Audio, Speech and Language Processing | 2 |
 | GRSL | 2 |
+| IEEE Journal of Biomedical and Health Informatics | 2 |
 | Expert Systems with Applications | 2 |
 | TCSVT | 2 |
 | WWW | 2 |
@@ -102,8 +104,10 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | ECCV Workshop | 1 |
 | IEEE Transactions on Transportation Electrification | 1 |
 | Reliability Engineering &amp; System Safety | 1 |
+| IEEE/ASME Transactions on Mechatronics | 1 |
 | Communications in Computer and Information Science | 1 |
 | Journal of Cardiothoracic and Vascular Anesthesia | 1 |
+| IEEE Journal of Solid-State Circuits | 1 |
 | ACM Transactions on Autonomous and Adaptive Systems | 1 |
 | ACML | 1 |
 | Chinese Journal of Mechanical Engineering | 1 |
@@ -236,7 +240,6 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | RecSys | 1 |
 | ICLR Workshop | 1 |
 | The Lancet Digital Health | 1 |
-| Information Fusion | 1 |
 | Frontiers in Neuroscience | 1 |
 | Proceedings of the Fifth Conference on Machine Translation | 1 |
 | ASRU | 1 |
@@ -328,14 +331,14 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | 2023 | 285 |
 | 2024 | 447 |
 | 2025 | 414 |
-| 2026 | 1403 |
+| 2026 | 2329 |
 | unknown | 180 |
 
 ## Sources (overlapping)
 
 | Name | Count |
 |---|---:|
-| arXiv | 2352 |
+| arXiv | 3281 |
 | xialeiliu/Awesome-Incremental-Learning | 1005 |
 | yyy24601/awesome-continual-learning | 599 |
 | lywang3081/Awesome-Continual-Learning | 512 |
@@ -344,8 +347,8 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | Wang-ML-Lab/llm-continual-learning-survey | 205 |
 | lucaznguyen/Awesome-Federated-Continual-Learning | 168 |
 | swagshaw/Awesome-Speech-and-Audio-Continual-Learning | 156 |
+| Crossref | 130 |
 | Ghy0501/Awesome-Continual-Learning-in-Generative-Models | 127 |
-| Crossref | 124 |
 | jhairgallardo/awesome-continual-self-supervised-learning | 117 |
 | ECNU-ICALK/Foundation-LMs-based-Continual-Learning | 102 |
 | YuyangSunshine/Awesome-Continual-learning-of-Vision-Language-Models | 96 |
