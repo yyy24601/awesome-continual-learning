@@ -54,6 +54,18 @@ def parse_md(raw,repo):
         papers=[v for k,v in links if k.lower() in {"paper","pdf","arxiv","arxiv paper","doi","link"} and "github.com" not in v]
         codes=[v for k,v in links if k.lower() in {"code","github","repo"} and "github.com" in v]
         prefix=re.match(r"^(?:\*\*)?[\[(](?:\d{4}\s+)?(?:CVPR|ICCV|ECCV|ICML|ICLR|NeurIPS|NIPS|AAAI|IJCAI|ACM|IEEE|TPAMI|TNNLS|arxiv|ACL|EMNLP|WACV|AISTATS|CoRL|UAI|JMLR|CVPRW|ICMLW|ICCVW)\b[^)\]]*[)\]](?:\*\*)?",s,re.I)
+        # ContinualAI uses [Title](URL) by Authors. *Venue*, YEAR.
+        if repo=="ContinualAI/continual-learning-papers":
+            m=re.match(r"^\[([^\]]+)\]\((https?://[^)]+)\)\s+by\s+(.+?)\.\s+(.*)",s)
+            if m:
+                title,link,authors,tail=m.groups()
+                links=re.findall(r"https?://\S+",link)
+                years=re.findall(r"\b(19\d\d|20[0-2]\d)\b",tail)
+                venue=re.search(r"\*([^*]+)\*",tail)
+                rows.append(dict(title=title,year=int(years[-1]) if years else None,
+                  venue=venue.group(1) if venue else None,authors_text=authors,paper_urls=links,
+                  **ids(links),status="unverified",sources=[dict(repo=repo,path="README.md",line=i,sha256=digest,section=section)]))
+                continue
         if not papers and not prefix: continue
         title=re.split(r"\[+\s*(?:paper|pdf|arxiv|arxiv paper|doi|link|code)\s*\]",s,maxsplit=1,flags=re.I)[0]
         if prefix: title=title[prefix.end():]
@@ -77,7 +89,7 @@ def add(rows,batch):
         if len(found)!=1:
             if same: x["identity_review"]=True
             # Repeated conflicting source records must not grow without bound.
-            if not any(r==x for r in found): rows.append(dict(x))
+            if not any(r==x or (norm(r["title"])==norm(x["title"]) and r.get("doi")==x.get("doi") and r.get("arxiv_id")==x.get("arxiv_id") and r.get("sources")==x.get("sources")) for r in same): rows.append(dict(x))
             continue
         r=found[0]
         for k,v in x.items():
