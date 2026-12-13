@@ -6,11 +6,19 @@ An evolving research catalog extending *Continual Learning: A Systematic Literat
 
 Search across **all** venues, without filtering by CCF/ICORE rank, citation count, publication status, language or open-access availability. Include conference proceedings (A*/A/B/C and unlisted), journals (including CSUR and interdisciplinary journals), workshops, arXiv, public OpenReview submissions, theses and relevant adjacent-domain research. Discovery candidates are not necessarily relevant or peer-reviewed. CCF and ICORE are optional descriptive metadata, not evidence of a paper's quality or novelty.
 
-See [source registry](source_registry.json) for the official CCF 2026 and ICORE2026 references, cross-disciplinary priority venue audit list and upstream sources. Full versioned rank tables and direct publisher-proceedings adapters are not yet imported; rank fields remain null. Cross-index coverage is not equivalent to complete proceedings coverage.
+See [source registry](source_registry.json) for the official CCF 2026 and ICORE2026 references, cross-disciplinary priority venue audit list and upstream sources. Versioned third-party rank transcriptions are imported in V3; independently validated official tables and direct publisher-proceedings adapters remain pending. Cross-index coverage is not equivalent to complete proceedings coverage.
+
+## V3 maintenance and verification
+
+- `python clrd/audit.py --arxiv-limit 350 --crossref-limit 80` checks existing IDs against arXiv in batches and DOIs/titles against Crossref, preserving unmatched and conflicting records. `--offline` only rebuilds rank and coverage statistics.
+- `data/audit_status.json` reports explicit exact matches separately from older provider metadata, unattempted records, ambiguity and provider errors. A failed match does not imply the paper is nonexistent. Unmatched records are eligible for retry after 30 days.
+- `data/rank_reference_2026.json` contains 681 CCF and 825 ICORE entries transcribed by qirunzeng/VenueRank-Lens (MIT, see source blob and official directory references in the file). Exact unambiguous matches are provisional, not independently verified against the official full directories. Workshops and unresolved venues are not assigned main-track ranks.
+- The default-branch scheduler checks out `clrd-automation`, updates only generated bibliographic files on that branch, and leaves the published survey README unchanged. The public branch is not private. No unpublished ideas, experiment results, or credentials belong there.
+- Source budgets and provider failures are recorded; OpenAlex can use the limited keyless tier, with an optional free API key. Do not configure paid usage.
 
 ## Current snapshot
 
-v0.2 contains 4,287 raw records, provisionally consolidated into 2,485 candidates across 23 contributing repositories including this one. Read [coverage report](COVERAGE.md), [catalog](data/catalog.jsonl) and [status](data/status.json). The initial snapshots are not live-API-verified; DOI/title/venue ambiguities are retained.
+The initial v0.2 snapshot contained 4,287 raw records, consolidated into 2,485 candidates; the first successful live refresh produced 2,672 candidates. For the current count, consult the generated report rather than this historical description. Read [coverage report](COVERAGE.md), [catalog](data/catalog.jsonl) and [status](data/status.json). Early snapshots were unverified; live provider records and exact audit matches are explicitly tracked; DOI/title/venue ambiguities are retained.
 
 ## Run locally
 
