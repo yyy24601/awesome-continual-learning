@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Self-Supervised Learning via Conditional Motion Propagation](https://arxiv.org/abs/1903.11412) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised Spatio-temporal Representation Learning for Videos by Predicting Motion and Appearance Statistics](https://arxiv.org/abs/1904.03597) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised Visual Feature Learning with Deep Neural Networks: A Survey](https://arxiv.org/abs/1902.06162) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Visual Terrain Classification from Unsupervised Acoustic Feature Learning](https://arxiv.org/abs/1912.03227) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -79,7 +80,6 @@
 | [Unsupervised Perceptual Rewards for Imitation Learning](https://arxiv.org/abs/1612.06699) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to See by Moving](https://arxiv.org/abs/1505.01596) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Supersizing Self-supervision: Learning to Grasp from 50K Tries and 700 Robot Hours](https://arxiv.org/abs/1509.06825) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Deep Embedding for Clustering Analysis](https://arxiv.org/abs/1511.06335) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Learning of Video Representations using LSTMs](https://arxiv.org/abs/1502.04681) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Visual Representation Learning by Context Prediction](https://arxiv.org/abs/1505.05192) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discriminative Unsupervised Feature Learning with Exemplar Convolutional Neural Networks](https://arxiv.org/abs/1406.6909) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

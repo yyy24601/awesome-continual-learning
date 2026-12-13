@@ -4,6 +4,71 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Frequency-Domain Regularized Adversarial Alignment for Transferable Attacks against Closed-Source MLLMs](https://arxiv.org/abs/2605.21541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FRFDet: Efficient UAV Small Object Detection with Symmetric Sampling and Scalable Fusion](https://arxiv.org/abs/2607.04125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Cone Geometry to Monge Structure: Local Defects and Global Regret in High-Dimensional Optimal Transport](https://arxiv.org/abs/2606.04695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Few-Shot to Zero-Shot: Towards Generalist Graph Anomaly Detection](https://arxiv.org/abs/2602.18793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Inference to Adaptation: Vision-Language Model Test-Time Adaptation via a Unified Optimal Transport View](https://arxiv.org/abs/2608.18339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From MWM to iSLIP: A Linear-Algebraic Tutorial on Input-Queued Switch Scheduling](https://arxiv.org/abs/2606.14771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Optimal Transport to Optimal Quantization: A Variational Study of the Witsenhausen Counterexample](https://arxiv.org/abs/2609.18992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From plans to maps: Nonlocal regularization of optimal transport](https://arxiv.org/abs/2609.05062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Points to Targets: Online Foreground Affinity and Background Learning for Infrared Small Target Detection](https://arxiv.org/abs/2605.00722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Proxy to Certificate: Two-Sided Ollivier-Ricci Bounds from Balanced Forman Curvature](https://arxiv.org/abs/2603.13535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Schrodinger Bridge to Optimal Transport over Sub-Riemannian Manifolds](https://arxiv.org/abs/2605.11429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Snapshots to Trajectories: Learning Single-Cell Gene Expression Dynamics via Conditional Flow Matching](https://arxiv.org/abs/2605.22340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Solver Trajectories to Teaching Trajectories: Cognition-Aligned Reasoning Distillation](https://arxiv.org/abs/2610.36445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Suppression to Repair: Mitigating Object Hallucination in Large Vision-Language Models via Localized Distribution Alignment](https://arxiv.org/abs/2610.11826) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Tsallis to KL: Convergence and Error Estimates for Tsallis-Regularized Optimal Transport](https://arxiv.org/abs/2609.06432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Video Frames to Robot Meta-Frames: A Unified Latent Interface for World Action Models](https://arxiv.org/abs/2611.14365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From What to Which: Decoding Modifier Grounding in Frozen MLLMs](https://arxiv.org/abs/2610.12305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Full Waveform Inversion using the Wasserstein metric for ultrasound transducer array based NDT](https://arxiv.org/abs/2602.22378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Functional Renormalization Group as a Ricci Flow: An \(\mathcal{F}\)-Entropy Perspective on Information Metric Dynamics](https://doi.org/10.1103/7gp7-hwh8) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fused ultrametric Gromov-Wasserstein for Scenario Tree generation in Multistage Stochastic Programming](https://arxiv.org/abs/2609.36963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FusionBERT: Multi-View Image--3D Retrieval via Attentive Visual Fusion and Normal-Aware 3D Encoder](https://arxiv.org/abs/2604.02583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GALA: Gallery-Level Alignment for Real-Life Vision Decoding from EEG](https://arxiv.org/abs/2611.24206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GalSBI: Forward Modelling Galaxy Clustering and Population](https://arxiv.org/abs/2606.23783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GAP-SAM: A Global Artifact Prior for Generalizable AI-Generated Image Manipulation Localization](https://arxiv.org/abs/2608.20929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gaussian Convolution, Internal Energies, and the Kneser--Poulsen Conjecture](https://arxiv.org/abs/2609.07041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GaussianDWM++: Language-Grounded 3D Gaussian Driving World Model for Unified Scene Understanding, Editing, and Multi-Modal Generation](https://arxiv.org/abs/2608.16234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gaussian-Restricted Barycenters for KL-Unbalanced Optimal Transport: Variational Theory and Fixed-Point Convergence](https://arxiv.org/abs/2609.02870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GAVAGAI: Referential Alignment for Infant-Scale Vision-Language Models via Balanced Optimal Transport](https://arxiv.org/abs/2611.00319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GCSR-OCC: Geometry Calibration and Semantic Routing for Open-Vocabulary Occupancy Prediction](https://arxiv.org/abs/2610.37149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalization Properties of Score-matching Diffusion Models for Intrinsically Low-dimensional Data](https://arxiv.org/abs/2603.03700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized and Convex Poincaré Inequalities via Transport-Divergence Inequalities](https://arxiv.org/abs/2611.23004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized Distributional Alignment Games for Unbiased Answer-Level Fine-Tuning](https://arxiv.org/abs/2605.02435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized Fine-Tuning of Diffusion Models via Stochastic Control and FBSDEs](https://arxiv.org/abs/2607.22660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized Hamiltonian gradient flow of contact type I: regularity of the fundamental solutions](https://arxiv.org/abs/2608.16846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized Logarithmic Sobolev Inequality by the JKO Scheme](https://arxiv.org/abs/2601.16620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized specific entropy on Wiener space with application to Martingale Optimal Transport](https://arxiv.org/abs/2605.22445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative Couplings via Majorization-Minimization](https://arxiv.org/abs/2612.10032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative Modeling on Metric Graphs via Neural Optimal Transport](https://arxiv.org/abs/2606.16273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative models for simulation based filtering: Formulations and Empirical Comparisons](https://arxiv.org/abs/2609.16317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative Model via Quantile Assignment](https://arxiv.org/abs/2602.18216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative Molecular Morphing for Flexible-Size Design via Unbalanced Optimal Transport](https://arxiv.org/abs/2606.07239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative optimal transport via forward-backward HJB matching](https://arxiv.org/abs/2604.07762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative Transfer for Entropic Optimal Transport with Unknown Costs](https://arxiv.org/abs/2605.11944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GenoMorph: Pathway-Grounded Genomic Disease Reasoning via Adaptive Latent Computation](https://arxiv.org/abs/2609.34079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GenSpan: Generation-Calibrated Motion Span Priors for Multi-Verb Video Corpus Moment Retrieval](https://arxiv.org/abs/2603.22121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GeoFunFlow-3D: A Physics-Guided Generative Flow Matching Framework for High-Fidelity 3D Aerodynamic Inference over Complex Geometries](https://arxiv.org/abs/2604.23350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GeoMAD: Geometry-Aware Multi-View Anomaly Detection via Deformable Fusion and Distributional Alignment](https://arxiv.org/abs/2608.26724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometric Decomposition of Entropy Production Based on General $f$-Divergences](https://arxiv.org/abs/2611.24024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometric Dictionary Learning of Dynamical Systems with Optimal Transport](https://arxiv.org/abs/2605.18276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometric Domain Adaptation via Optimal Transport for Linear Regression in R^2](https://arxiv.org/abs/2606.14023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometric Flow Matching for Molecular Conformation Generation via Manifold Decomposition](https://arxiv.org/abs/2605.25577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometric Refinement and Distributional Alignment for Sim2Real Roadside LiDAR Detection](https://arxiv.org/abs/2611.03936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometric Signatures of Compounding Error in Sequential Recommendation](https://arxiv.org/abs/2612.14596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Geometry-Aided Channel Deduction: A Robust Channel Acquisition Framework Utilizing Coarse Scenario Prompt](https://arxiv.org/abs/2605.07425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometry and Convergence of Quadratically Regularized Optimal Transport I](https://arxiv.org/abs/2609.20400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometry and Convergence of Quadratically Regularized Optimal Transport II](https://arxiv.org/abs/2610.02077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometry-aware deep learning for single-cell batch correction via explicit disentanglement and optimal transport](https://doi.org/10.1101/gr.282012.126) | 2026 | Genome Research | — | — | Metadata verified | metadata_api |
+| [Geometry-aware flow matching for molecular conformation generation](https://doi.org/10.21203/rs.3.rs-10722875/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Geometry-Aware Interpolation for Inverse Problems](https://arxiv.org/abs/2610.24687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometry-Aware Optimal Transport: Fast Intrinsic Dimension and Wasserstein Distance Estimation](https://arxiv.org/abs/2602.04335) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometry-First Generative Spatial Single-Cell Reconstruction](https://arxiv.org/abs/2605.28200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometry of Relaxed Fair Regression: A Unified Framework for Aware and Unaware Settings](https://arxiv.org/abs/2605.28233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GeoMVGen: Joint Appearance-Geometry Modeling for Multi-View Video Generation in Robotic Manipulation](https://arxiv.org/abs/2611.31689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GeoReader: Learning Latent Geometry for Spatial Reasoning in Vision-Language Models](https://arxiv.org/abs/2610.18694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GeoTTER: Leveraging Local Geometry of Optimal Transport for Zero-Shot Classification](https://arxiv.org/abs/2609.13518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeoWorld-VLM: Geometry from World Models for Vision-Language Models](https://arxiv.org/abs/2605.16713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GFPL: Generative Federated Prototype Learning for Resource-Constrained and Data-Imbalanced Vision Task](https://arxiv.org/abs/2602.21873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GIBLy: Improving 3D Semantic Segmentation through an Architecture-Agnostic Lightweight Geometric Inductive Bias Layer](https://arxiv.org/abs/2605.24243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -38,12 +103,9 @@
 | [Graph-Regularized Deep Learning for EEG-Based Emotion Recognition with Psychologically-Grounded Label Structure](https://arxiv.org/abs/2607.07773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Similarity Meets Optimal Transport](https://arxiv.org/abs/2611.05048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Green-Function and Information-Geometric Correspondences Between Inverse Eigenvalue Loci of Generalized Lucas Sequences and the Mandelbrot Set](https://doi.org/10.1016/j.chaos.2026.118191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gromov-Wasserstein at Scale, Beyond Squared Norms](https://arxiv.org/abs/2602.06658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gromov-Wasserstein Distillation for Inductive Multi-View Embedding](https://arxiv.org/abs/2609.40047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gromov Wasserstein Optimal Transport for Semantic Correspondences](https://arxiv.org/abs/2602.03105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Group Contrastive Learning for Weakly Paired Multimodal Data](https://arxiv.org/abs/2602.04021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GT-Space: Enhancing Heterogeneous Collaborative Perception with Ground Truth Feature Space](https://arxiv.org/abs/2603.19308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GuardAlign: Test-time Safety Alignment in Multimodal Large Language Models](https://arxiv.org/abs/2602.24027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion](https://arxiv.org/abs/2611.41506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Guerra Interpolation and Optimal Transport: Kantorovich Bounds, Brenier Maps and the Replicon](https://arxiv.org/abs/2611.18373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Guidance Without Labels: Flow Matching from Coupled Gaussian Mixtures](https://arxiv.org/abs/2610.16654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -61,7 +123,6 @@
 | [hia-gat: A Heterogeneous Interaction-Aware Graph Attention Network For Frame-Level Traffic Conflict Risk Prediction On Freeways](https://arxiv.org/abs/2606.27577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Fine-Grained Cross-Modal Alignment via Dynamic Granularity Discovery and Optimal Transport](https://arxiv.org/abs/2610.30912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Flow Matching for 3D Point Cloud Generation](https://arxiv.org/abs/2608.05557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Semantic-Augmented Navigation: Optimal Transport and Graph-Driven Reasoning for Vision-Language Navigation](https://arxiv.org/abs/2606.01565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Text-Guided Brain Tumor Segmentation via Sub-Region-Aware Prompts](https://arxiv.org/abs/2603.21083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Dimensional Spectral Limits for Gaussian KL-Unbalanced Optimal Transport](https://arxiv.org/abs/2608.26693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-dimensional two-sample testing: From optimal transport to optimal derangements](https://arxiv.org/abs/2610.38519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -78,16 +139,13 @@
 | [Homogeneous maximizers of the Blaschke--Santalo-type functionals](https://arxiv.org/abs/2602.09818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HOT: Harmonic-Constrained Optimal Transport for Remote Photoplethysmography Domain Adaptation](https://arxiv.org/abs/2604.01675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HOT-POT: Optimal Transport for Sparse Stereo Matching](https://doi.org/10.1007/s10851-026-01336-3) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How RL Unlocks the Aha Moment in Geometric Interleaved Reasoning](https://arxiv.org/abs/2603.01070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Huber-Wasserstein barycenters for robust distribution-valued data](https://arxiv.org/abs/2608.13131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HumAIN: Human-Aware Implicit Social Robot Navigation](https://arxiv.org/abs/2607.07357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human-Centric Topic Modeling with Goal-Prompted Contrastive Learning and Optimal Transport](https://arxiv.org/abs/2604.12663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperbolic Multimodal Generative Representation Learning for Generalized Zero-Shot Multimodal Information Extraction](https://arxiv.org/abs/2603.16259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyper Input Convex Neural Networks for Shape Constrained Learning and Optimal Transport](https://arxiv.org/abs/2604.26942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hyperparameter Trajectory Inference with Conditional Lagrangian Optimal Transport](https://arxiv.org/abs/2603.01771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperspherical Autoencoder for High-Fidelity Image Reconstruction and Generation](https://arxiv.org/abs/2601.22904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperTransport: Amortized Conditioning of T2I Generative Models](https://arxiv.org/abs/2605.08254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hystar: Hypernetwork-driven Style-adaptive Retrieval via Dynamic SVD Modulation](https://arxiv.org/abs/2605.10009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying common backbones of interactions underlying food webs via non-deterministic alignments](https://doi.org/10.1109/icassp55912.2026.11462837) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IGT-OMD: Implicit Gradient Transport for Decision-Focused Learning under Delayed Feedback](https://arxiv.org/abs/2605.12693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ill-Conditioning in Dictionary-Based Dynamic-Equation Learning: A Systems Biology Case Study](https://arxiv.org/abs/2603.11330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -101,7 +159,6 @@
 | [In-Context Operator Learning on the Space of Probability Measures](https://arxiv.org/abs/2601.09979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inexact Bregman Sparse Newton Method for Efficient Optimal Transport](https://arxiv.org/abs/2603.07156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference-Time Attribute Distribution Alignment for Unconditional Diffusion](https://arxiv.org/abs/2605.07456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InfoGeo: Information-Theoretic Object-Centric Learning for Cross-View Generalizable UAV Geo-Localization](https://arxiv.org/abs/2605.07099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Initialization Stability and Convergence of Projected Langevin Dynamics](https://arxiv.org/abs/2610.35369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Input-to-State Stability of Gradient Flows in Distributional Space](https://arxiv.org/abs/2603.28910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instability of the ray-monotone selector for $W_1$-optimal transport](https://arxiv.org/abs/2604.15474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -113,7 +170,6 @@
 | [Invariant Multi-Marginal Optimal Transport](https://arxiv.org/abs/2612.16592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Inverse Problems for the Monge-Ampère Equation: Linearization and Nonlinear Recovery](https://arxiv.org/abs/2606.13939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inverse Stochastic Control via Generalized Schrödinger Problems](https://arxiv.org/abs/2601.09210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ITSPACE: Monotone Gaussian Optimal Transport Updates](https://arxiv.org/abs/2606.30523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IUP-Pose: Decoupled Iterative Uncertainty Propagation for Real-time Relative Pose Regression via Implicit Dense Alignment v1](https://arxiv.org/abs/2603.19625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JEDI: JEPA-to-Edge Distillation for Efficient Cropland Segmentation from Satellite Imagery](https://arxiv.org/abs/2609.07915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JMT-YOLO: Multi-task Domain Adaptation via Segmentation-Guided Consistency Learning](https://arxiv.org/abs/2610.12901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -143,64 +199,8 @@
 | [Latent Bridge: From Video Latents to 3D Geometry via Feature Alignment](https://arxiv.org/abs/2610.28521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Latent Denoising Improves Visual Alignment in Large Multimodal Models](https://arxiv.org/abs/2604.21343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Layer-Resolved Optimal Transport for Hallucination Detection in NMT and Abstractive Summarization](https://arxiv.org/abs/2606.13216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Adaptive Distribution Alignment with Neural Characteristic Function for Graph Domain Adaptation](https://arxiv.org/abs/2602.10489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Cross-Atlas Consistent Brain Disorder Representations via Disentangled Multi-Atlas Functional Connectivity Learning](https://arxiv.org/abs/2605.07026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning fMRI activations dictionaries across individual geometries via optimal transport](https://arxiv.org/abs/2605.20883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning from Compressed CT: Feature Attention Style Transfer and Structured Factorized Projections for Resource-Efficient Medical Image Analysis](https://arxiv.org/abs/2605.00448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning from Your Own Mistakes: Constructing Learnable Micro-Reflective Trajectories for Self-Distillation](https://arxiv.org/abs/2606.18844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Gaussian Process Priors with Linear Semigroups and Kinetic Regularisation](https://arxiv.org/abs/2611.29796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning hidden-state dynamics from unpaired snapshots with lift-project SDEs](https://arxiv.org/abs/2611.00742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Image-Text Matching with Optimal Partial Transport](https://arxiv.org/abs/2603.14349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Individual Dynamics from Sparse Cross-Sectional Snapshots](https://arxiv.org/abs/2605.23470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Monge maps with constrained drifting models](https://arxiv.org/abs/2603.25182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Multimodal One-step Flow Policy via Value-weighted Optimal Transport](https://arxiv.org/abs/2609.15883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Optimal Transport Plans Via Autoregressive Token Regression](https://arxiv.org/abs/2611.22218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Probabilistic Embeddings for Unsupervised Action Segmentation](https://arxiv.org/abs/2607.05263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Structurally Consistent Representations for Multi-View Radar Semantic Segmentation](https://arxiv.org/abs/2606.31609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning sufficient low-dimensional structures through conditional optimal transport](https://arxiv.org/abs/2607.18861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning the Energy Landscapes of Dynamical Systems via Energetic Variational Optimal Transport under Data Quantity--Quality Trade-offs](https://arxiv.org/abs/2607.07919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning the Geometry of Collider Events with Metric-Aware Deep Sets](https://arxiv.org/abs/2609.12024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Adapt and Calibrate: Score Distribution Alignment for Few-Shot Uncertainty Prediction in Medical VLMs](https://arxiv.org/abs/2609.10333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Emulate Chaos: Adversarial Optimal Transport Regularization](https://arxiv.org/abs/2604.21097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Orchestrate Agents under Uncertainty](https://arxiv.org/abs/2605.27073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Reason: Temporal Saliency Distillation for Interpretable Knowledge Transfer](https://doi.org/10.3233/faia251144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Transferable Representations Across Distributional Shifts via Koopman Operator and Optimal Transport](https://arxiv.org/abs/2611.40883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Unified Video and Image Representation for Video Face Forgery Detection](https://arxiv.org/abs/2608.13064) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Universal Costs via Multi-Observation Inverse Optimal Transport](https://arxiv.org/abs/2609.37291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Urban Access Costs from Origin-Destination Flows via Inverse Optimal Transport](https://arxiv.org/abs/2606.14157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learn Less, Evolve More: Data Selection for Self-Improving LLM Agents](https://arxiv.org/abs/2604.26170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learn-To-Propagate: Distributionally Robust Motion Planning for Nonlinear Uncertain Systems](https://arxiv.org/abs/2611.13863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lecture Notes: Convex Optimization](https://arxiv.org/abs/2607.11664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LEDA: Latent Semantic Distribution Alignment for Multi-domain Graph Pre-training](https://arxiv.org/abs/2602.22660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LEVANTE-bench: Multi-Scale Comparison of VLMs to Children Using Cognitive Tasks (or, &quot;Is Your VLM Smarter Than a 5th Grader?&quot;)](https://arxiv.org/abs/2606.05497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging 2D Foundation Priors for Generalized Category Discovery under Test-Time Adaptation in 3D LiDAR Segmentation](https://arxiv.org/abs/2611.01682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging BART to Assess CS1 C++ Programming Assignments using Rubric-based Criteria](https://arxiv.org/abs/2606.03814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LEvITAS: An Operator-Theoretic Variational model for Generative Modeling and Structured Synthesis](https://arxiv.org/abs/2611.36762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lifting PCA in the Wasserstein Space](https://arxiv.org/abs/2610.29679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Light Entropic Optimal Transport on Riemannian Manifolds](https://arxiv.org/abs/2610.03085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LightVAE: Towards Compact and Efficient Video Autoencoders](https://arxiv.org/abs/2610.14726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lightweight 3D Object Detection via Mamba-Based Knowledge Distillation](https://doi.org/10.1109/lra.2026.3719203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lightweight Unpaired Smartphone ISP Transfer with Semantic Pseudo-Pairing](https://arxiv.org/abs/2605.07495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Likelihood-Free Inference for Multivariate Generalized Pareto Models](https://arxiv.org/abs/2605.27694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Limit Points of Reflow with Minibatch Optimal Transport](https://arxiv.org/abs/2608.07042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Limit Theorems for Persistent Homology of Multiparameter Complex Processes](https://arxiv.org/abs/2610.12197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Linear Independent Component Analysis via Optimal Transport](https://arxiv.org/abs/2607.14081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Linear quadratic optimal transport and interpolation inequalities](https://arxiv.org/abs/2605.23608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Linked flows - accelerating flow matching using instantaneous transformations](https://arxiv.org/abs/2612.02460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Linking high-mass X-ray binaries to binary compact object mergers in Milky Way-like galaxies](https://arxiv.org/abs/2608.23945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lin-Lu-Yau Curvature by Counting: Closed Formulas at Pairs of Vertices](https://arxiv.org/abs/2612.06772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lin--Lu--Yau Ricci Curvature of Digraphs via Optimal Transport Couplings](https://arxiv.org/abs/2606.16530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Local-discrepancy ambiguity sets for distributionally robust optimization](https://arxiv.org/abs/2610.18590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Local Fréchet Regression for Manifold-Valued Random Fields under Spatial Dependence](https://arxiv.org/abs/2612.01607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Local-Global Prompt Learning via Sparse Optimal Transport](https://arxiv.org/abs/2603.08347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Localisation for the second-order Beckmann problem: bimartingale couplings and leaf decompositions](https://doi.org/10.1007/s00526-026-03466-3) | 2026 | Calculus of Variations and Partial Differential Equations | — | — | Metadata verified | metadata_api |
-| [Locality-aware Private Class Identification for Domain Adaptation with Extreme Label Shift](https://arxiv.org/abs/2605.05567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Local Latent Recovery in Infinite Gaussian Mixtures: Sharp Near-Polynomial Rates](https://arxiv.org/abs/2612.13478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Local Manifold Identification with Latent Linear Models and OT Flows](https://arxiv.org/abs/2612.10081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Long-Tailed 3D Point Cloud Dataset Distillation](https://arxiv.org/abs/2607.26763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Look Both Ways Before You Cross: Lifting Cross Fields From 2D Visual Priors](https://arxiv.org/abs/2605.26062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LoopVLA: Learning Sufficiency in Recurrent Refinement for Vision-Language-Action Models](https://arxiv.org/abs/2605.09948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Losses that Cook: Topological Optimal Transport for Structured Recipe Generation](https://doi.org/10.18653/v1/2026.findings-acl.1318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low-Budget Active Learning through Entropic Optimal Transport](https://arxiv.org/abs/2610.01199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lower Bound for Weighted Intermediate Ricci Curvature and Tensorial Entropy Convexity](https://arxiv.org/abs/2608.03405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lower Estimates for $L_1$-Distortion of Transportation Cost Spaces](https://arxiv.org/abs/2602.14852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

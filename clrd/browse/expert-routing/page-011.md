@@ -4,10 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Çok Dilli MoE Modellerinde Unutma Riskinin Kullanım Önceliklerine Göre Yönetimi](https://doi.org/10.5281/zenodo.24992485) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Большие языковые модели в здравоохранении: технологические аспекты и применение в российской медицине](https://doi.org/10.18720/spbpu/2/id26-478) | 2026 | Electronic Library of Peter the Great Polytechnic University | — | — | Metadata verified | metadata_api |
 | [DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models](https://arxiv.org/abs/2401.06066) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Mixture of Experts: An Auto-Tuning Approach for Efficient Transformer Models](https://arxiv.org/abs/2405.14297) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixtral of Experts](https://arxiv.org/abs/2401.04088) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Sparse to Soft Mixtures of Experts](https://arxiv.org/abs/2308.00951) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging Experts into One: Improving Computational Efficiency of Mixture of Experts](https://arxiv.org/abs/2310.09832) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning](https://arxiv.org/abs/2201.12023) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Mixture-of-Expert Approach to RL-based Dialogue Management](https://arxiv.org/abs/2206.00059) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

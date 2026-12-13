@@ -4,8 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TinyML-Enabled Edge Processing for Multilingual Voice-Based Legal Advisory Systems](https://doi.org/10.1201/9781003756033-13) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
+| [TinyNeRV: Compact Neural Video Representations via Capacity Scaling, Distillation, and Low-Precision Inference](https://doi.org/10.1109/access.2026.3735991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TIP: Token Importance in On-Policy Distillation](https://arxiv.org/abs/2604.14084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TKRL: Targeted Knowledge Rectification Learning Against Teacher-Originated Defects in Domain Continual Segmentation](https://doi.org/10.1109/jbhi.2026.3656447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TM-BSN: Triangular-Masked Blind-Spot Network for Real-World Self-Supervised Image Denoising](https://arxiv.org/abs/2604.04484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ToaSt: Token Channel Selection and Structured Pruning for Efficient ViT](https://arxiv.org/abs/2602.15720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Token-level Response-visual Attention Guidance for Multimodal LLMs Knowledge Distillation](https://arxiv.org/abs/2607.02593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ToolFG: Towards Well-Grounded Fine-Grained Image Classification](https://arxiv.org/abs/2606.02518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Too much of a good thing -- when knowledge distillation promotes overfitting, and how to avoid it](https://arxiv.org/abs/2608.23752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -18,7 +21,6 @@
 | [Towards Foundation Models on Hardware Accelerators for Particle Physics](https://arxiv.org/abs/2609.26899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards High-performance and Fine-grained SSL Speech Foundation Models Pruning Using Sparsity-Aware Self-Pinching Gates](https://arxiv.org/abs/2611.38714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Resilient and Autonomous Networks: A BlueSky Vision on AI-Native 6G](https://arxiv.org/abs/2605.21395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Resource-Efficient LLMs: End-to-End Energy Accounting of Distillation Pipelines](https://arxiv.org/abs/2605.13981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Scalable Lightweight GUI Agents via Multi-role Orchestration](https://arxiv.org/abs/2604.13488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Video Anomaly Detection from Event Streams: A Baseline and Benchmark Datasets](https://arxiv.org/abs/2603.24991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TraceNAS: Zero-shot LLM Pruning via Gradient Trace Correlation](https://arxiv.org/abs/2602.02891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -59,7 +61,6 @@
 | [Understanding the Impact of Model Pruning on Long-Tail Forgetting and Explanation Reliability in Medical Imaging](https://arxiv.org/abs/2609.07803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding the Role of Prompt Template in Knowledge Distillation for Safety Alignment](https://arxiv.org/abs/2609.30802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniComp: A Unified Evaluation of Large Language Model Compression via Pruning, Quantization, and Distillation](https://arxiv.org/abs/2602.09130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unified Multimodal Visual Tracking with Dual Mixture-of-Experts](https://arxiv.org/abs/2605.03716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Response Geometry for Structured Pruning](https://arxiv.org/abs/2609.18239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unifying Depth and Width Pruning for LLMs via Binary Knapsack Optimization](https://arxiv.org/abs/2608.12953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uni-Light: An Ultra-Lightweight Framework via Uncertainty-Aware Knowledge Distillation for Brain Tumour Segmentation](https://arxiv.org/abs/2609.06729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -96,7 +97,6 @@
 | [WePM: Hierarchical Conflict Reconciliation for Unified MLLMs](https://arxiv.org/abs/2611.27365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Actually Makes Correlation-Based SSL Distillation Noise-Robust? A Mechanistic Correction](https://arxiv.org/abs/2610.02823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Do Students Learn? A Feature-Level Analysis of Dark Knowledge](https://arxiv.org/abs/2606.03052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Makes a Strong Model? A Unified Spectral Analysis of Knowledge Transfer over High-dimensional Linear Regression](https://arxiv.org/abs/2606.01292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Makes High-Magnification Knowledge Transferable? A Study of Cross-Resolution Distillation in Whole-Slide Imaging](https://arxiv.org/abs/2609.36407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Makes Low-Bit Quantization-Aware Training Work for Reasoning LLMs? A Systematic Study](https://arxiv.org/abs/2601.14888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Matters For Safety Alignment?](https://arxiv.org/abs/2601.03868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

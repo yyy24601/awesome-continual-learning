@@ -9,6 +9,10 @@
 | [Collapse-Aware Triplet Decoupling for Adversarially Robust Image Retrieval](https://proceedings.mlr.press/v235/tian24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Integrating Deep Metric Learning with Coreset for Active Learning in 3D Segmentation](https://proceedings.neurips.cc/paper_files/paper/2024/hash/83ce241ce40aef32225eb2833ca2363c-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning for Transductive Threshold Calibration in Open-World Recognition](https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_Learning_for_Transductive_Threshold_Calibration_in_Open-World_Recognition_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Learning Semantic Proxies from Visual Prompts for Parameter-Efficient Fine-Tuning in Deep Metric Learning](https://proceedings.iclr.cc/paper_files/paper/2024/hash/37094fdc81632915a5738293cf9b7ad4-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Mathematical Justification of Hard Negative Mining via Isometric Approximation Theorem](https://proceedings.iclr.cc/paper_files/paper/2024/hash/7664a7e946a84ac5e97649a967717cf2-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Mean Field Theory in Deep Metric Learning](https://proceedings.iclr.cc/paper_files/paper/2024/hash/1e55c38dd7d465c2526ae29d7ec85861-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Threshold-Consistent Margin Loss for Open-World Deep Metric Learning](https://proceedings.iclr.cc/paper_files/paper/2024/hash/16336d94a5ffca8de019087ab7fe403f-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Generalized Sum Pooling for Metric Learning](https://openaccess.thecvf.com/content/ICCV2023/html/Gurbuz_Generalized_Sum_Pooling_for_Metric_Learning_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Robust Concept Erasure via Kernelized Rate-Distortion Maximization](https://proceedings.neurips.cc/paper_files/paper/2023/hash/86bd650f85480c595ecab29081a3774e-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A Non-isotropic Probabilistic Take on Proxy-based Deep Metric Learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/3991_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -147,7 +151,6 @@
 | [FlameFinder: Illuminating Obscured Fire through Smoke with Attentive Deep Metric Learning](https://arxiv.org/abs/2404.06653) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Globally Correlation-Aware Hard Negative Generation](https://arxiv.org/abs/2411.13145) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Know Your Neighborhood: General and Zero-Shot Capable Binary Function Search Powered by Call Graphlets](https://arxiv.org/abs/2406.02606) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Semantic Proxies from Visual Prompts for Parameter-Efficient Fine-Tuning in Deep Metric Learning](https://arxiv.org/abs/2402.02340) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Longitudinal Mammogram Exam-based Breast Cancer Diagnosis Models: Vulnerability to Adversarial Attacks](https://arxiv.org/abs/2411.00837) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetricDepth: Enhancing Monocular Depth Estimation with Deep Metric Learning](https://arxiv.org/abs/2412.20390) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-threshold Deep Metric Learning for Facial Expression Recognition](https://arxiv.org/abs/2406.16434) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -185,7 +188,6 @@
 | [Learning Generalized Hybrid Proximity Representation for Image Recognition](https://doi.org/10.1109/ictai56018.2022.00138) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging triplet loss for unsupervised action segmentation](https://arxiv.org/abs/2304.06403) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linear Distance Metric Learning with Noisy Labels](https://arxiv.org/abs/2306.03173) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mean Field Theory in Deep Metric Learning](https://arxiv.org/abs/2306.15368) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProcSim: Proxy-based Confidence for Robust Similarity Learning](https://arxiv.org/abs/2311.00668) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoVAE: Prototypical Networks for Unsupervised Disentanglement](https://arxiv.org/abs/2305.09092) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PUMA: Deep Metric Imitation Learning for Stable Motion Primitives](https://arxiv.org/abs/2310.12831) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +198,9 @@
 | [SpaDen : Sparse and Dense Keypoint Estimation for Real-World Chart Understanding](https://arxiv.org/abs/2308.01971) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sphere2Vec: A General-Purpose Location Representation Learning over a Spherical Surface for Large-Scale Geospatial Predictions](https://arxiv.org/abs/2306.17624) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SSIG: A Visually-Guided Graph Edit Distance for Floor Plan Similarity](https://arxiv.org/abs/2309.04357) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Threshold-Consistent Margin Loss for Open-World Deep Metric Learning](https://arxiv.org/abs/2307.04047) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferable Deep Metric Learning for Clustering](https://arxiv.org/abs/2302.06523) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Triple-stream Deep Metric Learning of Great Ape Behavioural Actions](https://arxiv.org/abs/2301.02642) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Triplet Loss-less Center Loss Sampling Strategies in Facial Expression Recognition Scenarios](https://arxiv.org/abs/2302.04108) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ugly Ducklings or Swans: A Tiered Quadruplet Network with Patient-Specific Mining for Improved Skin Lesion Classification](https://arxiv.org/abs/2309.09689) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VGTS: Visually Guided Text Spotting for Novel Categories in Historical Manuscripts](https://arxiv.org/abs/2304.00746) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active Learning of Ordinal Embeddings: A User Study on Football Data](https://arxiv.org/abs/2207.12710) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Active metric learning and classification using similarity queries](https://arxiv.org/abs/2202.01953) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

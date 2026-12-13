@@ -4,10 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [What Makes You Unique? Attribute Prompt Composition for Object Re-Identification](https://arxiv.org/abs/2509.18715) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Claims Evolve: Evaluating and Enhancing the Robustness of Embedding Models Against Misinformation Edits](https://arxiv.org/abs/2503.03417) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Distributions Shifts: Causal Generalization for Low-Resource Languages](https://arxiv.org/abs/2510.27512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When is a System Discoverable from Data? Discovery Requires Chaos](https://arxiv.org/abs/2511.08860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When is Task Vector Provably Effective for Model Editing? A Generalization Analysis of Nonlinear Transformers](https://arxiv.org/abs/2504.10957) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Semantics Regulate: Rethinking Patch Shuffle and Internal Bias for Generated Image Detection with CLIP](https://arxiv.org/abs/2511.19126) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WHU-STree: A Multi-modal Benchmark Dataset for Street Tree Inventory](https://doi.org/10.1016/j.isprsjprs.2026.02.011) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Why Domain Generalization Fail? A View of Necessity and Sufficiency](https://arxiv.org/abs/2502.10716) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,37 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Curriculum reinforcement learning with measurable task representation learning](https://doi.org/10.1016/j.neunet.2026.109019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-efficient crack quantification in lithium-ion cathodes using foundation model transfer](https://arxiv.org/abs/2608.27162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DataProphet: Demystifying Supervision Data Generalization in Multimodal LLMs](https://arxiv.org/abs/2603.19688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dataset and Computational Code for Predictive Energy Flexibility Management in Dairy Farms Based on Machine Learning and Simulation-Based Optimization](https://doi.org/10.5281/zenodo.25091920) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Debye Relaxation in Model-Based Multi-Dimensional Magnetic Particle Imaging](https://arxiv.org/abs/2603.11708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoupled Latent Optimization of Diffusion Models for Full Waveform Inversion](https://arxiv.org/abs/2606.14139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Degree and arity of tracial separation for self-adjoint contractions](https://arxiv.org/abs/2611.02604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DELNet: Continuous All-in-One Weather Removal via Dynamic Expert Library](https://arxiv.org/abs/2601.22573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Demand Transfer Estimation at Scale via Restricted Logit Modeling](https://arxiv.org/abs/2608.12680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting Agitation Before Behavioral Escalation in Autistic Youth Through Multimodal Wearable Sensing](https://arxiv.org/abs/2609.24791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting Aimbot Cheaters in MOGs](https://arxiv.org/abs/2606.07650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting Clinical Hallucinations in LVLMs via Counterfactual Visual Grounding Uncertainty](https://arxiv.org/abs/2606.28520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detection Is Cheap, Routing Is Learned: Why Refusal-Based Alignment Evaluation Fails](https://arxiv.org/abs/2603.18280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Diffo: Differential Auditing of Formalizations of Code](https://arxiv.org/abs/2612.15219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Diffusion-Guided Adversarial Perturbation Injection for Generalizable Defense Against Facial Manipulations](https://arxiv.org/abs/2604.01635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Digital Twins for Clinical Development: A Five-Level Framework from Prognostic Adjustment to In-Silico Trials](https://arxiv.org/abs/2611.10888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dimensionality Controls When Modularity Helps in Continual Learning](https://arxiv.org/abs/2606.17889) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DinoDental: Benchmarking DINOv3 as a Unified Vision Encoder for Dental Image Analysis](https://arxiv.org/abs/2603.28297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Divide-and-shrink: An efficient and heterogeneity-agnostic approach for transfer estimation using summary statistics](https://arxiv.org/abs/2606.08981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Do ECG Foundation Models Transfer to Rare Cardiac Diseases? Evidence from Brugada Syndrome Detection](https://arxiv.org/abs/2607.03009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Do EEG Foundation Models Transfer to Speech? A Benchmark on Overt and Imagined Speech Decoding](https://arxiv.org/abs/2607.27268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Do Models Share Safety Representations? Cross-Model Steering for Safe Visual Generation](https://arxiv.org/abs/2606.05290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DORS: A Compact Dual-Observation Reverse Solver for Linear Inverse Problems](https://arxiv.org/abs/2611.38353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Do Segmentation Encoders Learn Diagnostic Representations? A Skin-Lesion Classification Study](https://arxiv.org/abs/2611.36242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Do Speech Emphasis Models Generalize across Languages and Emotions?](https://arxiv.org/abs/2606.27717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Double-dimer loops in the biased Aztec diamond converge to a diffeomorphic image of nested $CLE_4$](https://arxiv.org/abs/2611.31210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DPOison-VL: Clean Preference Poisoning in Vision-Language Direct Preference Optimization](https://arxiv.org/abs/2610.18609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DreamFormer: Dream Imitation with a Transformer World Model for Language-Conditioned Robotic Manipulation](https://arxiv.org/abs/2610.04540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DreamingGoose: Staged Distillation from Autoregressive Transformers to Bidirectional Recurrent Diffusion Language Models](https://arxiv.org/abs/2609.34253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Prediction of Diagnostic Success for Formative Triage in AI-simulated Patient Encounters](https://arxiv.org/abs/2612.05076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient and Precise Conformal Predictive Inference with Limited Data](https://doi.org/10.7939/85934) | 2026 | ERA: Education and Research Archive (University of Alberta) | — | — | Metadata verified | metadata_api |
 | [Eliciting Weak-to-Strong Generalization with On-Policy Reverse Distillation](https://arxiv.org/abs/2609.08798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EMG-FM-Bench: A Comprehensive Benchmark for Foundation Model Transfer and Adaptation on Electromyography](https://arxiv.org/abs/2610.06450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropy Estimates from Stochastic Interpolants](https://arxiv.org/abs/2609.18093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -11,7 +42,6 @@
 | [Erase but Preserve: Controllable Removal of Copyrighted Animation Characters via Optimized Semantic Anchors](https://doi.org/10.1145/3767308.3835380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Hallucinations in Domain-Adapted Large Language Models](https://arxiv.org/abs/2606.07521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Real-World Generalizability of Algorithm Selection Models](https://doi.org/10.1145/3795101.3805348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Feature Resemblance: Towards a Theoretical Understanding of Analogical Reasoning in Transformers](https://arxiv.org/abs/2603.05143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedTransKD-IDS: Robust Federated Transfer Learning with Knowledge Distillation for Intrusion Detection in IoT](https://arxiv.org/abs/2608.06447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FEVessel: Mesh-Independent Analysis of 3D Pressure Vessels with the Label-Free Pretrained Finite Element Method](https://arxiv.org/abs/2607.17318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fewer Tokens, More Answers: Verifiable-Reward Tuning of an Ornith-Style VLM for Multi-View Driving QA](https://arxiv.org/abs/2611.00833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -111,7 +141,6 @@
 | [MoHA: Model-Conditioned Harness Adaptation for Long-Video Agents](https://arxiv.org/abs/2611.27646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Monitoring Agentic Systems Before They&#x27;re Reliable](https://arxiv.org/abs/2606.02494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MPCS: Neuroplastic Continual Learning via Multi-Component Plasticity and Topology-Aware EWC](https://arxiv.org/abs/2605.02509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Domain Riemannian Graph Gluing for Building Graph Foundation Models](https://arxiv.org/abs/2603.00618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Emergency Vehicle Classification via Audio-Visual Transformers and Knowledge Distillation](https://arxiv.org/abs/2609.16535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-source Transfer Learning of Time Series with a Shapelet-based Distance Measure](https://arxiv.org/abs/2609.15148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Source Transfer Weighted Learning with Random Forest for Cross-Project Software Defect Prediction](https://doi.org/10.58482/ijeresm.v5i3.10) | 2026 | International Journal of Emerging Research in Engineering Science and Management | — | — | Metadata verified | metadata_api |
@@ -175,32 +204,3 @@
 | [Robustness of Vision Language Models Against Split-Image Harmful Input Attacks](https://arxiv.org/abs/2602.08136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rule-based curation and validation in batch fermentation of a genome-scale metabolic model of the mycoprotein fungus Fusarium venenatum A3/5](https://arxiv.org/abs/2611.21775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Author Identity Disambiguation to the World of Code: A Methodology](https://arxiv.org/abs/2607.06920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling Model-Generated Distillation Data Can Make Latent Teacher Traits More Recoverable](https://arxiv.org/abs/2608.26958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SciOVS: Benchmarking Open-Vocabulary Segmentation for Scientific Applications in Earth Observation](https://arxiv.org/abs/2612.03538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SecretAgent: A Multi-Agent Framework for Privacy Protection against Vision Language Models](https://arxiv.org/abs/2611.26936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Selective Transfer of RL Updates for Visual Reasoning](https://arxiv.org/abs/2610.08659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-diffusion in CO$_2$ as a quality criterion for molecular dynamics trajectories](https://doi.org/10.1016/j.cplett.2026.143148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Refining Prompt Induction for Streaming Text-to-SQL](https://arxiv.org/abs/2611.00960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Representation Learning: From Spectral Foundation Models to Auroral Emission Spectra](https://arxiv.org/abs/2609.31206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic Prism: Generative Segmentation with an Explicit Semantic-Image Interface](https://arxiv.org/abs/2608.11537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic Transferability of Generative Rate-Distortion-Perception Systems](https://arxiv.org/abs/2610.34697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sentinel-2 for Crop Yield Estimation: A Systematic Review](https://arxiv.org/abs/2603.23779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SEP-Attack: A Simple and Effective Paradigm for Transfer-Based Textual Adversarial Attack](https://arxiv.org/abs/2605.24958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ServeCast: Predicting LLM Serving Throughput and Latency Across Models from Microbenchmarks](https://arxiv.org/abs/2611.37708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SfMamba: Efficient Source-Free Domain Adaptation via Selective Scan Modeling](https://arxiv.org/abs/2601.08608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ShadowTransfer: A Geographic Transfer Benchmark for Overhead Shadow Detection](https://arxiv.org/abs/2611.24904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shaping the Document, Not the Model: Optimized Suffixes for Context Following](https://arxiv.org/abs/2610.26236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SHIFT: Steering Hidden Intermediates in Flow Transformers](https://arxiv.org/abs/2604.09213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SIFT: Robust Meta-Faithfulness Verification of Chain-of-Thought Reasoning Under Distribution Shift](https://arxiv.org/abs/2610.04594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Similar Is Not Useful: Selecting In-Context Demonstrations by Closed-Loop Utility](https://arxiv.org/abs/2611.22295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Similarity-Aware Mixture-of-Experts for Data-Efficient Continual Learning](https://arxiv.org/abs/2603.23436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Single-Image Food Mass Estimators Do Not Transfer Their Gram Scale Across Datasets](https://arxiv.org/abs/2610.29025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Singleton Higson Coronas and Coarse Ends of Polish Groups](https://arxiv.org/abs/2612.04289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Skill Proximity and Occupational Transitions in the U.S. Energy Sector: Evidence from Multi-Level Analysis Across Metropolitan Areas](https://doi.org/10.1177/08912424261510756) | 2026 | Economic Development Quarterly | — | — | Metadata verified | metadata_api |
-| [SLIM: Stealthy Low-Coverage Black-Box Watermarking via Latent-Space Confusion Zones](https://arxiv.org/abs/2601.03242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Small LLMs: Pruning vs. Training from Scratch](https://arxiv.org/abs/2606.14150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Smart Transfer: Leveraging Vision Foundation Model for Rapid Building Damage Mapping with Post-Earthquake VHR Imagery](https://arxiv.org/abs/2604.02627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SoDa2: Single-Stage Open-Set Domain Adaptation via Decoupled Alignment for Cross-Scene Hyperspectral Image Classification](https://arxiv.org/abs/2605.03371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SPADE-KD: Peer-to-Peer Collaborative Learning under Heterogeneous Settings](https://arxiv.org/abs/2610.24013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spontaneously emerging patterns show category-biased similarity to task-evoked visual patterns beyond human visual cortex](https://doi.org/10.1016/j.neuroimage.2026.122347) | 2026 | NeuroImage | — | — | Metadata verified | metadata_api |
-| [State Representation Shapes Long-Horizon Agent Learning and Transfer: An Empirical Study](https://arxiv.org/abs/2610.15407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

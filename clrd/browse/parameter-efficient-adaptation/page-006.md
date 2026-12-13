@@ -4,6 +4,30 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multimodal Graph Retrieval-Augmented Sequential Recommendation via Collaborative Filtering Paths](https://arxiv.org/abs/2610.11228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Medical Image Parsing with Task-Specific Low-Rank Adapters](https://arxiv.org/abs/2610.19901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Routing and Region Refinement for Language-Guided Medical Image Segmentation](https://arxiv.org/abs/2609.28860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Voice Activity Projection for Turn-Taking in Social Robots with Voice-Activity-Related Pretrained Encoders](https://arxiv.org/abs/2607.07294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multiple-Debias: A Full-process Debiasing Method for Multilingual Pre-trained Language Models](https://arxiv.org/abs/2604.02772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Source Cybersecurity Logs: An ATT&amp;CK-Labeled Dataset and SLM Evaluation](https://arxiv.org/abs/2606.18190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multitask Jet Analysis with Vision-Language Models: A Physics-Informed Four-Panel Representation](https://arxiv.org/abs/2609.24334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task LLM with LoRA Fine-Tuning for Automated Cancer Staging and Biomarker Extraction](https://arxiv.org/abs/2604.13328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-View Synergistic Learning with Vision-Language Adaption for Low-Resource Biomedical Image Classification](https://arxiv.org/abs/2604.23977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Muon Can Outperform Dedicated Continual Learning Methods](https://arxiv.org/abs/2609.24678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MuPACE: Learning to Pace Muon for LoRA Fine-Tuning](https://arxiv.org/abs/2610.28072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MuRA: Multi-Rank Adaptation for Efficient and Effective Test-Time Vision-Language Generalization](https://arxiv.org/abs/2608.03885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Music-Source-Separation-Training (MSST): A Unified Framework for Training and Evaluating Music Demixing Models](https://arxiv.org/abs/2607.23395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MuxTune: Efficient Multi-Task LLM Fine-Tuning in Multi-Tenant Datacenters via Spatial-Temporal Backbone Multiplexing](https://arxiv.org/abs/2603.02885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [myMediWhisper: Construction of Burmese Medical Speech Corpus and Whisper Fine-Tuning for Clinical Dialogue ASR](https://arxiv.org/abs/2608.11036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NativeSeg: Native Vision Language Segmentation of 3D Computed Tomography via Spatial Visual Tokens and Verified Local Zoom](https://arxiv.org/abs/2611.24443) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Natural-Image Stereograms for Feed-Forward 3D Models](https://arxiv.org/abs/2612.08126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NeST: Neuron Selective Tuning for LLM Safety](https://arxiv.org/abs/2602.16835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Digital Twins: Toward Next-Generation Brain-Computer Interfaces](https://arxiv.org/abs/2601.01539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Sentinel: Unified Vision Language Model (VLM) for License Plate Recognition with Human-in-the-Loop Continual Learning](https://arxiv.org/abs/2602.07051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Subspace Reallocation: Continual Learning as Retrieval-Based Subspace Memory Management](https://arxiv.org/abs/2606.30067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NeuroLoRA: Context-Aware Neuromodulation for Parameter-Efficient Multi-Task Adaptation](https://arxiv.org/abs/2603.12378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NeuroMambaLLM: Dynamic Graph Learning of fMRI Functional Connectivity in Autistic Brains Using Mamba and Language Model Reasoning](https://arxiv.org/abs/2602.13770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NeuroPilot: An Agent-Driven Smart Pipeline for Processing, Quality Control, and Managing Neuroimages](https://arxiv.org/abs/2608.07541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [New LoRA Skills Should Read but Never Write](https://arxiv.org/abs/2609.31600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NLP for Human–Robot Interaction: A Systematic Review of Architectures, Multilingual Challenges, and Parameter-Efficient Deployment](https://doi.org/10.3390/robotics15120264) | 2026 | Robotics | — | — | Metadata verified | metadata_api |
 | [NOBLE: Accelerating Transformers with Nonlinear Low-Rank Branches](https://arxiv.org/abs/2603.06492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -19,7 +43,6 @@
 | [Not How Many, But Which: Parameter Placement in Low-Rank Adaptation](https://arxiv.org/abs/2605.12207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Null-Space Constrained Low-Rank Adaptation for Response-Specified Large Language Model Unlearning](https://arxiv.org/abs/2606.10989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Object Tokens as a Bridge Between Segmentation and Visual Question Answering in Robotic Surgery](https://arxiv.org/abs/2606.15861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Obliviate: Efficient Unlearning in Recommender Systems](https://arxiv.org/abs/2607.22665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OCRR: A Benchmark for Online Correction Recovery under Distribution Shift](https://arxiv.org/abs/2605.03153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ODELoRA: Training Low-Rank Adaptation by Solving Ordinary Differential Equations](https://arxiv.org/abs/2602.07479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Omni2LoRA: Coherence-Preserving Parametric Memory for Efficient Omni Language Models](https://arxiv.org/abs/2608.09227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -60,7 +83,6 @@
 | [OSD-JSCC: Neural Joint Source-Channel Coding with One-Step Diffusion](https://arxiv.org/abs/2611.06437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Output Composability of QLoRA PEFT Modules for Plug-and-Play Attribute-Controlled Text Generation](https://arxiv.org/abs/2605.12345) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Overpainting: Localized Context-aware Diffusion Image Editing](https://arxiv.org/abs/2609.10811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PACE: Pretrained Audio Continual Learning](https://arxiv.org/abs/2602.03355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PACE: Progressive Angular-to-Norm Contrastive Embedding](https://arxiv.org/abs/2609.15152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PaCoLA: Guiding Low-Rank Adaptation with Paired-Prototype Completion for Visual Recognition with Missing Modalities](https://arxiv.org/abs/2612.10402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Paired Geometric Supervision for Generalizable Deepfake Detection](https://arxiv.org/abs/2611.14851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -102,7 +124,6 @@
 | [Parameter-efficient neural computing with programmable photonic meshes](https://arxiv.org/abs/2610.26429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient pretrained-CT-to-MRI Transfer for Rectal Cancer Segmentation: Performance-Calibration Trade-offs](https://arxiv.org/abs/2608.27178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient VLMs for Gastrointestinal Endoscopy: Medical Image Generation and Clinical Visual Question Answering](https://doi.org/10.1109/bhi67747.2025.11269532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameters as Experts: Adapting Vision Models with Dynamic Parameter Routing](https://arxiv.org/abs/2602.06862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pareto LoRA: Mitigating Modality Imbalance in Unified Multimodal Models via Pareto-Optimal Gradient Integration](https://arxiv.org/abs/2606.17296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Partition-Invariant Tuning for 3D Scene Understanding](https://arxiv.org/abs/2609.12473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Past, Future, All at Once: Mitigating Stability-Plasticity Dilemma via Post-hoc JANUS Rectification](https://arxiv.org/abs/2609.19985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -135,7 +156,6 @@
 | [Plasticity vs. Rigidity: The Impact of Low-Rank Adapters on Reasoning on a Micro-Budget](https://arxiv.org/abs/2601.06677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Platonic Task Arithmetic](https://arxiv.org/abs/2610.00929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PLUME: Parameter-Efficient Personalization of Large Language Models via Low-Rank User Modulation in Shared Subspaces](https://arxiv.org/abs/2609.04715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [pMoE: Prompting Diverse Experts Together Wins More in Visual Adaptation](https://arxiv.org/abs/2602.22938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PMR: MoE Routing with Shared Prototypes and Congestion Pricing](https://arxiv.org/abs/2611.19413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [POETS: Uncertainty-Aware LLM Optimization via Compute-Efficient Policy Ensembles](https://arxiv.org/abs/2605.07775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Point Clustering Encoders](https://arxiv.org/abs/2612.06017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -158,7 +178,6 @@
 | [Preference-Aligned LoRA Merging: Preserving Subspace Coverage and Addressing Directional Anisotropy](https://arxiv.org/abs/2603.26299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prefix-Tuning for Arbitrary Output Sequences on Pretrained Transformers](https://arxiv.org/abs/2610.24123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pre-PEFT Probing: Weight Statistics and Perturbation Robustness for Layer Selection in VLM Vision Encoders](https://arxiv.org/abs/2609.15229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Preserve-Then-Quantize: Balancing Rank Budgets for Quantization Error Reconstruction in LLMs](https://arxiv.org/abs/2602.02001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRESS-AD: PCA Residuals for Encoder Supervision and Scoring in Few-Shot Industrial Anomaly Detection](https://arxiv.org/abs/2612.03160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Preventing Rank Collapse in Federated Low-Rank Adaptation with Client Heterogeneity](https://arxiv.org/abs/2602.13486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRICE: A Systematic Study of LLM Adaptation Choices for Bitcoin Price Forecasting](https://arxiv.org/abs/2609.05235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -168,12 +187,10 @@
 | [Prior Predictive Matching for Bayesian LoRA](https://arxiv.org/abs/2610.35457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PriSAR: 3D Geometric-Prior-Guided Diffusion for Parameter-Controlled SAR Image Generation](https://arxiv.org/abs/2607.22963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRISM: Exposing and Resolving Spurious Isolation in Federated Multimodal Continual Learning](https://arxiv.org/abs/2605.01061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PRISM: Gauge-Invariant Tangent-Space Differentially Private LoRA](https://arxiv.org/abs/2606.00944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Privacy Enhanced PEFT: Tensor Train Decomposition Improves Privacy Utility Tradeoffs under DP-SGD](https://arxiv.org/abs/2601.10045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probing Invisible Actuation Shifts for Test-time Calibration of Visuomotor Policies](https://arxiv.org/abs/2611.28308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Procedural Knowledge Is Not Low-Rank: Why LoRA Fails to Internalize Multi-Step Procedures](https://arxiv.org/abs/2607.21612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation](https://arxiv.org/abs/2612.13678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProjQ: Project-and-Quantize for Adapter-Aware LLM Compression](https://arxiv.org/abs/2606.00494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProLand: A New Infeasible Manifold Optimization Method for LoRA Fine-Tuning](https://arxiv.org/abs/2611.00236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PROLA: Principal-Orthogonal Low-rank Adaptation for Predictive Spatiotemporal Weather Downscaling](https://arxiv.org/abs/2611.11318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProLA: Proprioception-Aware Low-Rank Adaptation for Vision-Language-Action Models](https://arxiv.org/abs/2612.01526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,20 +204,3 @@
 | [Prune, Don&#x27;t Rebuild: Efficiently Tuning $α$-Reachable Graphs for Nearest Neighbor Search](https://arxiv.org/abs/2602.08097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PSK at SemEval-2026 Task 9: Multilingual Polarization Detection Using Ensemble Gemma Models with Synthetic Data Augmentation](https://arxiv.org/abs/2605.05159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PsychoSafe: Eliciting Psychologically-Informed Refusals in Large Language Models](https://arxiv.org/abs/2606.09697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pub2FedIE: Public biomedical adapter preparation for efficient federated clinical information extraction with large language models](https://arxiv.org/abs/2611.37057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QINA: Quantum-Inspired Nonlinear Adapters for Pretrained Vision Models](https://arxiv.org/abs/2609.29592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QLoRA Fine-Tuning of Ministral LLM for Sequence-to-Function Protein Annotation](https://arxiv.org/abs/2609.24538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QMUL_AK at AISA-ArabicFC: Schema-Constrained Function Calling with ALLaM](https://arxiv.org/abs/2610.37995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quant Experts: Token-aware Adaptive Error Reconstruction with Mixture of Experts for Large Vision-Language Models Quantization](https://arxiv.org/abs/2602.24059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantization-Robust LLM Unlearning via Low-Rank Adaptation](https://arxiv.org/abs/2602.13151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantization with Unified Adaptive Distillation to enable multi-LoRA based one-for-all Generative Vision Models on edge](https://arxiv.org/abs/2603.29535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum-Inspired Fine-Tuning for Few-Shot AIGC Detection via Phase-Structured Reparameterization](https://arxiv.org/abs/2603.02281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum-inspired orthogonal adapters for certifiably robust medical image classification](https://arxiv.org/abs/2611.18775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum Spectral Adapter: Parameter-Efficient Fine-Tuning of Large Language Models via Spectral-Block Parameterized Quantum Circuits](https://arxiv.org/abs/2612.10917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [QuEPT: Quantized Elastic Precision Transformers with One-Shot Calibration for Multi-Bit Switching](https://arxiv.org/abs/2602.12609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Queryable LoRA: Instruction-Regularized Routing Over Shared Low-Rank Update Atoms](https://arxiv.org/abs/2605.08423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Query-aware routing for Cross-lingual performance gains in Encoders](https://arxiv.org/abs/2610.02875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Query-Conditioned Test-Time Self-Training for Large Language Models](https://arxiv.org/abs/2605.13369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QU-NLP at ArchEHR-QA 2026: Two-Stage QLoRA Fine-Tuning of Qwen3-4B for Patient-Oriented Clinical Question Answering and Evidence Sentence Alignment](https://arxiv.org/abs/2604.14175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QU-NLP at QIAS 2026: Multi-Stage QLoRA Fine-Tuning for Arabic Islamic Inheritance Reasoning](https://arxiv.org/abs/2604.16396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QuPID: Quantum Parameter-Efficient Input-Dependent Retrieval Adaptation for Medical RAG](https://arxiv.org/abs/2609.33351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

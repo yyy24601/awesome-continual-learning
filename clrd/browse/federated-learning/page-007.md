@@ -4,6 +4,53 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Highly Efficient Vertical Federated Clustering with Triangle-Inequality-based Pruning](https://arxiv.org/abs/2611.27117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [High-Probability Convergence of SGD via Batched Updates](https://arxiv.org/abs/2609.12765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HiLoRA: Hierarchical Low-Rank Adaptation for Personalized Federated Learning](https://arxiv.org/abs/2603.02785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HIPAA-Compliant AI Deployment Patterns in Clinical Settings: Privacy-Preserving Techniques and Governance Controls](https://arxiv.org/abs/2609.31626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HO-FL: Hybrid-Order Federated Learning for Heterogeneous Edge Devices](https://arxiv.org/abs/2609.39074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Holistic Evaluation Metrics: Use Case Sensitive Evaluation Metrics for Federated Learning](https://doi.org/10.26599/tst.2025.9010175) | 2026 | Tsinghua Science &amp; Technology | — | — | Metadata verified | metadata_api |
+| [How Edge of Stability Hinders SCAFFOLD in Federated Optimization](https://arxiv.org/abs/2608.25873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Much Regularization Survives Averaging? Update Masking in Federated Learning](https://arxiv.org/abs/2608.23286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Network Topology and Data Heterogeneity Shape Decentralized Learning: A Spectral Analysis](https://arxiv.org/abs/2611.26104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid clustering-guided federated learning for intrusion detection](https://doi.org/10.5281/zenodo.25097737) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Hybrid Federated and Split Learning for Privacy Preserving Clinical Prediction and Treatment Optimization](https://arxiv.org/abs/2602.15304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid Federated Learning for Multimodal Fusion under Missing Modalities and Site Heterogeneity](https://arxiv.org/abs/2611.03032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid Federated Learning for Noise-Robust Training](https://arxiv.org/abs/2601.04483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HybridFL: A Federated Learning Approach for Financial Crime Detection](https://arxiv.org/abs/2602.19207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HybridFLow: SDN-Orchestrated Client Partitioning for Hybrid Federated Learning](https://arxiv.org/abs/2609.10404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid Hierarchical Federated Learning over 5G/NextG Wireless Networking](https://arxiv.org/abs/2604.09680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid Quantum-inspired Kolmogorov-Arnold Networks for Privacy-Aware Federated Biosignal Learning](https://arxiv.org/abs/2608.13914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ICBAC: an Intelligent Contract-Based Access Control framework for supply chain management by integrating blockchain and federated learning](https://arxiv.org/abs/2602.08014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [iGRAIL: Blockchain-Based Generative Federated Learning for Trustworthy Healthcare Intelligence](https://arxiv.org/abs/2611.17703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Impact of domain adaptation in deep learning for medical image classifications](https://arxiv.org/abs/2602.09355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improved FedProx-TinyViT Model for Low-Voltage Distribution Area Topology Identification Under Smart Meter Voltage-Related Data](https://arxiv.org/abs/2611.38884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Federated Graph Recommendation with Semantic Guidance](https://arxiv.org/abs/2606.15277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Parameter-Efficient Federated Learning with Differentially Private Refactorization](https://arxiv.org/abs/2605.08443) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Incentive-Aware Federated Averaging with Performance Guarantees under Strategic Participation](https://arxiv.org/abs/2603.20873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Incremental Federated Learning for Intrusion Detection in IoT Networks under Evolving Threat Landscape](https://doi.org/10.5220/0014475900004061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inertia-Informed Federated Learning Control Framework for Distributed Smart Grid Resilience](https://arxiv.org/abs/2607.05720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information-Theoretically Secure Aggregation for Lightweight Federated Learning: Resilient to Dropouts and Adversaries](https://arxiv.org/abs/2607.20890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information-Theoretic Secure Aggregation in Decentralized Networks](https://arxiv.org/abs/2601.17970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information-Theoretic Secure Aggregation over Regular Graphs](https://arxiv.org/abs/2601.19183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information-Theoretic Secure Aggregation With Heterogeneous Client Quantization](https://arxiv.org/abs/2610.35833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Infusion of Blockchain to Establish Trustworthiness in AI Supported Software Evolution: A Systematic Literature Review](https://arxiv.org/abs/2601.20918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Initialization Is Critical: Advancing Federated Short-Term Load Forecasting under Load Heterogeneity via Model Initialization](https://arxiv.org/abs/2608.27791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Initiating Removal from Operational Symptoms in Federated Vehicular Networks](https://arxiv.org/abs/2610.22584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [In-network Attack Detection with Federated Deep Learning in IoT Networks: Real Implementation and Analysis](https://doi.org/10.1109/icei68356.2025.11603755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrating Homomorphic Encryption and Synthetic Data in FL for Privacy and Learning Quality](https://doi.org/10.1109/lanman66415.2025.11154574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrating Machine Learning Algorithms with IoT Sensor Networks to Enhance Residential Fire and Gas Safety Systems](https://doi.org/10.37815/rte.v38n2.1510) | 2026 | Revista Tecnológica - ESPOL | — | — | Metadata verified | metadata_api |
+| [Integration of AI in Cybersecurity: Current Trends with a Focused Look at Intrusion Detection Applications](https://arxiv.org/abs/2605.17219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpretable Machine Learning for Bioink Design and Printability Prediction](https://doi.org/10.1002/adhm.72050) | 2026 | Advanced Healthcare Materials | — | — | Metadata verified | metadata_api |
+| [IntraShuffler: A Privacy Preserving Framework for Heterogeneous DP Federated Learning](https://arxiv.org/abs/2606.02563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ISAC for AI: A Trade-off Framework Across Data Acquisition and Transfer in Federated Learning](https://arxiv.org/abs/2605.11915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ISAC for AI: Sensing Scheduling for Training-Efficient Data Distributions in Federated Learning](https://arxiv.org/abs/2612.07672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Is High Local Accuracy Enough? Geometric Consensus with Support-Adaptive Statistical Personalization for Federated Learning](https://arxiv.org/abs/2610.31133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Isolating the Effects of Label, Feature, and Quantity Skew in Federated Learning](https://doi.org/10.25073/2588-1086/vnucsce.7228) | 2026 | VNU Journal of Science Computer Science and Communication Engineering | — | — | Metadata verified | metadata_api |
+| [Is the Trigger Essential? A Feature-Based Triggerless Backdoor Attack in Vertical Federated Learning](https://arxiv.org/abs/2602.20593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Jellyfish: Zero-Shot Federated Unlearning Scheme with Knowledge Disentanglement](https://arxiv.org/abs/2604.04030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [JiRAIYA: A Reputation-Based Hierarchical Federated Learning Framework on Web3](https://arxiv.org/abs/2606.13180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Beamforming Design and Port Selection in Fluid Antenna-Assisted Multi-Cell Networks: A Personalized Federated Learning Approach](https://arxiv.org/abs/2608.25514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Channel Estimation and Dynamics-Aware Grouping for Time-Varying RIS-Assisted OTA Federated Learning](https://arxiv.org/abs/2607.17169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Client Scheduling and Resource Allocation for Optimal Federated Learning over Wireless Networks](https://arxiv.org/abs/2611.28782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Domain-Class Modeling for Federated Learning Under Feature Skew](https://arxiv.org/abs/2609.22932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -157,50 +204,3 @@
 | [Partition-Invariant Federated Class-Incremental Learning via Closed-Form Aggregation of Sufficient Statistics](https://arxiv.org/abs/2611.36249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PAS-QFL: Personalized Ansatz Selection for Quantum Federated Learning under Client Data Heterogeneity](https://arxiv.org/abs/2608.14995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pathwise Individual Rationality in Federated Learning: A Mechanism-Architecture Co-Design](https://arxiv.org/abs/2609.14591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pattern Recognition Tasks with Personalized Federated Learning](https://doi.org/10.28991/esj-2026-010-02-020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pay to Learn, Share to Earn: Incentivized Federated Multi-Player Bandits](https://arxiv.org/abs/2610.06062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PCDM: A Diffusion-Based Data Poisoning Attack Against Federated Learning Systems](https://arxiv.org/abs/2605.16098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PCHMR: Empowering and Benchmarking Human Mesh Recovery in Privacy-Constrained Real-World Settings](https://arxiv.org/abs/2610.24841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Peer-Relative Trust-Guided Update Screening for Robust Semi-Decentralized Federated Learning under Label-Flipping Attacks](https://arxiv.org/abs/2610.25714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PERFECT: Personalized Federated Learning for CBRS Radar Detection](https://arxiv.org/abs/2605.03199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Performance Analysis and Optimization for a Multi-tasking Federated Learning Framework](https://doi.org/10.1007/978-3-032-10202-7_8) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Performance Analysis of Fluid Antenna-Assisted Over-the-Air Federated Learning Under Spatially Correlated Fading](https://arxiv.org/abs/2605.06823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Performance and Energy Trade-Off Analysis of Hierarchical Federated Learning for Plant Disease Classification](https://doi.org/10.1109/eras69098.2026.11564301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Performance Benchmarking of Federated Learning Frameworks for Medical Image Classification](https://arxiv.org/abs/2611.10688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Perplexity Predicts Protection: Choosing Pretrained Backbones for Worst-Client Fairness in Federated Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2609.23463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalised federated learning for Riemannian and Euclidean EEG decoding](https://arxiv.org/abs/2609.29037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized and Adaptive Federated Learning for Canine Cardiomegaly Keypoint Prediction](https://arxiv.org/abs/2611.18789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Personalized Federated Learning by Energy-Efficient UAV Communications](https://arxiv.org/abs/2605.25212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Federated Learning for Gradient Alignment](https://arxiv.org/abs/2605.02143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Federated Learning for Tensor Regression](https://arxiv.org/abs/2608.27191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Federated Learning through Global Knowledge Distillation and Local Head Adaptation](https://arxiv.org/abs/2609.17284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Federated Learning via Gaussian Generative Modeling](https://arxiv.org/abs/2603.11620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Federated Learning via Variance-Aware Nonparametric Empirical Bayes](https://arxiv.org/abs/2608.09074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Federated Learning with Residual Fisher Information for Medical Image Segmentation](https://arxiv.org/abs/2603.14848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Longitudinal Medical Report Generation via Temporally-Aware Federated Adaptation](https://arxiv.org/abs/2602.19668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Multi-Agent Average Reward TD-Learning via Joint Linear Approximation](https://arxiv.org/abs/2603.02426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PFedHASNet: A Personalized Federated Hybrid Analog-Spike Network for Multi-Subject Motor Imagery EEG Decoding](https://arxiv.org/abs/2611.32019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [pFedNavi: Structure-Aware Personalized Federated Vision-Language Navigation for Embodied AI](https://arxiv.org/abs/2602.14401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PFedQFT: Personalized Federated Quantum-Inspired Fine-Tuning for Medical Large Language Models](https://arxiv.org/abs/2610.25712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [pFedUL: Layer-Aware Federated Unlearning for Personalized Federated Learning](https://doi.org/10.32604/cmc.2026.085409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PFL-IDS: Privacy-aware personalized federated learning for IoT intrusion detection (code and results)](https://doi.org/10.5281/zenodo.24155350) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Phyelds: A Pythonic Framework for Aggregate Computing](https://arxiv.org/abs/2603.29999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics-Attested Federated Learning: Securing Collaborative Anomaly Detection in Critical Water Infrastructure](https://doi.org/10.3390/info17111101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics-Informed Direction-of-Arrival Estimation Over Distributed Edge Devices](https://arxiv.org/abs/2607.02971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PIcsC: Partitioning-Induced Covariate Shift Correction](https://arxiv.org/abs/2607.25441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PID-Guided Partial Alignment for Multimodal Decentralized Federated Learning](https://arxiv.org/abs/2601.10012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pinching Antennas-Assisted Low-Latency Federated Learning Over Multi-User Wireless Networks](https://doi.org/10.1109/tcomm.2026.3726754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Placing the Control Plane: Cloud-Native Federated Learning Across Batch-Scheduled HPC](https://doi.org/10.1109/scw72768.2026.00335) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PoCoFL: A Framework for POlicy-COmpliant Federated Learning](https://arxiv.org/abs/2610.03650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PoCQ: Defending Decentralised Federated Learning Against Model Poisoning and Collusion with Verifiable Evidence](https://arxiv.org/abs/2606.05642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pod-wise Multimodal Federated Learning for Heterogeneous IoT](https://arxiv.org/abs/2611.03273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PoiCGAN: A Targeted Poisoning Based on Feature-Label Joint Perturbation in Federated Learning](https://arxiv.org/abs/2603.23574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Polar Code Based Federated Learning: Convergence Analysis and Resource Allocation](https://arxiv.org/abs/2608.13961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Position: Artificial Intelligence Needs Meta Intelligence -- the Case for Metacognitive AI](https://arxiv.org/abs/2605.15567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Poster: FedWM-Guard: Thwarting Imagination Poisoning in Federated World Model-based Autonomous Driving](https://doi.org/10.1145/3830454.3846449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Post-quantum Federated Learning: Secure And Scalable Threat Intelligence For Collaborative Cyber Defense](https://arxiv.org/abs/2603.07726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Potentials and Pitfalls of Applying Federated Learning in Hardware Assurance](https://arxiv.org/abs/2604.20020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Practical Quantum Federated Learning for Privacy-Sensitive Healthcare: Communication Efficiency and Noise Resilience](https://arxiv.org/abs/2603.03853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Practical Validity Conditions for Byzantine-Tolerant Federated Learning](https://arxiv.org/abs/2605.15887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pre-Deployment Complexity Estimation for Federated Perception Systems](https://arxiv.org/abs/2603.28282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predicting Block-Coordinate Performance via Cross-Curvature](https://arxiv.org/abs/2609.33489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Projected Latent Distillation for Data-Agnostic Consolidation in Distributed Continual Learning](https://arxiv.org/abs/2303.15888) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Prompt-Based Exemplar Super-Compression and Regeneration for Class-Incremental Learning](https://arxiv.org/abs/2311.18266) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Prompt Learning to Mitigate Catastrophic Forgetting in Cross-lingual Transfer for Open-domain Dialogue Generation](https://arxiv.org/abs/2305.07393) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Prompt Learning With Knowledge Memorizing Prototypes For Generalized Few-Shot Intent Detection](https://arxiv.org/abs/2309.04971) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Prompt Pool based Class-Incremental Continual Learning for Dialog State Tracking](https://arxiv.org/abs/2311.10271) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -162,7 +164,6 @@
 | [Towards Unified and Effective Domain Generalization](https://arxiv.org/abs/2310.10008) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [TRACE: A Comprehensive Benchmark for Continual Learning in Large Language Models](https://arxiv.org/abs/2310.06762) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Training Data Protection with Compositional Diffusion Models](https://arxiv.org/abs/2308.01937) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [TRAM: Bridging Trust Regions and Sharpness Aware Minimization](https://arxiv.org/abs/2310.03646) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Transport-Hub-Aware Spatial-Temporal Adaptive Graph Transformer for Traffic Flow Prediction](https://arxiv.org/abs/2310.08328) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Two Complementary Perspectives to Continual Learning: Ask Not Only What to Optimize, But Also How](https://arxiv.org/abs/2311.04898) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Two-level Graph Network for Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2303.13862) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -170,7 +171,6 @@
 | [UER: A Heuristic Bias Addressing Approach for Online Continual Learning](https://arxiv.org/abs/2309.04081) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Unbiased and Efficient Self-Supervised Incremental Contrastive Learning](https://arxiv.org/abs/2301.12104) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Uncertainty-Aware Distillation for Semi-Supervised Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2301.09964) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Understanding Catastrophic Forgetting in Language Models via Implicit Inference](https://arxiv.org/abs/2309.10105) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Understanding In-Context Learning via Supportive Pretraining Data](https://arxiv.org/abs/2306.15091) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Unified Emulation-Simulation Training Environment for Autonomous Cyber Agents](https://arxiv.org/abs/2304.01244) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Universal adversarial perturbations for multiple classification tasks with quantum classifiers](https://arxiv.org/abs/2306.11974) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

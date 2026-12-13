@@ -4,6 +4,73 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation](https://arxiv.org/abs/2611.32590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Learning and Dynamic Route Recommendation Under Unknown Traveler Compliance and Road Conditions](https://arxiv.org/abs/2611.30719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning-Augmented QUBO for Time-Expanded Multi-Commodity Flow](https://arxiv.org/abs/2611.29711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning from Yesterday&#x27;s Error: An Efficient Online Learning Method for Traffic Demand Prediction](https://arxiv.org/abs/2602.21757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Heterogeneous Spatial Frequency Mappings for SAR-to-Optical Image Translation via Mixture-of-Experts Routing](https://arxiv.org/abs/2612.12350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning How Much to Think: Difficulty-Aware Dynamic MoEs for Graph Node Classification](https://arxiv.org/abs/2604.11473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Individual Dynamics from Sparse Cross-Sectional Snapshots](https://arxiv.org/abs/2605.23470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Multi-Modal Trajectory Policies for Data-Efficient Robotic Manipulation](https://arxiv.org/abs/2606.01047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Physical Operators using Neural Operators](https://arxiv.org/abs/2602.23113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Sparse Latent Predictive Foundation Model for Multimodal Neuroimaging](https://arxiv.org/abs/2606.14957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Subset-Shared Invariances for Domain Generalization with Mixture-of-Experts](https://arxiv.org/abs/2606.25665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Access Computation: Accessibility Plasticity as a Principle of Adaptive Intelligence](https://arxiv.org/abs/2607.22748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Token-Population Geometry for Sparse Mixture-of-Experts](https://arxiv.org/abs/2612.07026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning When to See and When to Feel: Adaptive Vision-Torque Fusion for Contact-Aware Manipulation](https://arxiv.org/abs/2604.01414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LED-ML: Causal Lens of Layer-wise Energy Dissipation in LLM](https://arxiv.org/abs/2612.11729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training](https://arxiv.org/abs/2612.05807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [LER-YOLO: Reliability-Aware Expert Routing for Misaligned RGB-Infrared UAV Detection](https://arxiv.org/abs/2605.20667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Less Experts, Faster Decoding: Cost-Aware Speculative Decoding for Mixture-of-Experts](https://arxiv.org/abs/2607.12696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Less is MoE: Trimming Experts in Domain-Specialist Language Models](https://arxiv.org/abs/2606.05538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Let Experts Feel Uncertainty: A Multi-Expert Label Distribution Approach to Probabilistic Time Series Forecasting](https://arxiv.org/abs/2602.04678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Let&#x27;s Reward Step-by-Step: Step-Aware Contrastive Alignment for Vision-Language Navigation in Continuous Environments](https://arxiv.org/abs/2603.09740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Let&#x27;s Scale Step by Step: Compute-Efficient Hyperparameter Transfer for Large-Scale Mixture-of-Experts](https://arxiv.org/abs/2608.20061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Gradient Reversal Loss and Multitask Learning for Datasets-Aware Audio Deepfake Detection](https://arxiv.org/abs/2607.23961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Multimodal Large Language Models for All-in-One Image Restoration via a Mixture of Frequency Experts](https://arxiv.org/abs/2605.11444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Routing Dynamics in Mixture-of-Experts Models for Efficient Language Adaptation](https://arxiv.org/abs/2605.29714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Transfer Learning for Radio Map Estimation via Mixture of Experts](https://doi.org/10.1109/tccn.2025.3570469) | 2026 | IEEE Transactions on Cognitive Communications and Networking | — | — | Metadata verified | metadata_api |
+| [LGEST: Dynamic Spatial-Spectral Expert Routing for Hyperspectral Image Classification](https://arxiv.org/abs/2603.24045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LG-FiLM: Local-Global Mixture-of-Experts Modulation for RAW-to-RGB Reconstruction](https://arxiv.org/abs/2611.25639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Life-IQA+: Boosting Blind Image Quality Assessment via GCN-enhanced Layer Interaction and Flexible Hierarchical Expert Specialization](https://arxiv.org/abs/2611.25510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LigerMoE: Efficient Expert Parallelism via Warp-Specialized Communication-Compute Fusion](https://arxiv.org/abs/2612.13720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LightMem-Ego: Your AI Memory for Everyday Life](https://arxiv.org/abs/2607.11487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LightMoE: Reducing Mixture-of-Experts Redundancy through Expert Replacing](https://arxiv.org/abs/2603.12645) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lightweight Fairness for LLM-Based Recommendations via Kernelized Projection and Gated Adapters](https://arxiv.org/abs/2603.23780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Limited Stereotype Control Through Routing Reweighting in MoE Language Models](https://arxiv.org/abs/2603.27141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence](https://arxiv.org/abs/2612.16318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [LiteMVS: Efficient Multi-View Stereo with Foundation Distillation and Expert Aggregation](https://arxiv.org/abs/2608.03851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lit Up but Not Needed: Scoped Lesions Show Where Multimodal Mixture-of-Experts Depend on Their Experts](https://arxiv.org/abs/2611.31576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LiveFact: A Dynamic, Time-Aware Benchmark for LLM-Driven Fake News Detection](https://arxiv.org/abs/2604.04815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLaDA MoE v2: Scaling Mixture-of-Experts Diffusion Language Models](https://arxiv.org/abs/2608.03457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LL-GaussianImage: Efficient Image Representation for Zero-shot Low-Light Enhancement with 2D Gaussian Splatting](https://arxiv.org/abs/2601.15772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLM Compression by Block Removal with Constrained Binary Optimization](https://arxiv.org/abs/2602.00161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLM-Empowered Multimodal Fusion Framework for Autonomous Driving: Semantic Enhancement and Channel-Adaptive Design](https://arxiv.org/abs/2607.01772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLM-Powered Flood Depth Estimation from Social Media Imagery: A Vision-Language Model Framework with Mechanistic Interpretability for Transportation Resilience](https://arxiv.org/abs/2603.17108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLMs for Text-Based Exploration and Navigation Under Partial Observability](https://arxiv.org/abs/2604.09604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLMs or Naive Bayes? Old Gems or New Ways](https://arxiv.org/abs/2609.13185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LM-Lexicon: Improving Definition Modeling via Harmonizing Semantic Experts](https://arxiv.org/abs/2602.14060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LM-SimBench: A Unified Framework, Dataset, and Benchmark for Large Language Model Training Simulation](https://arxiv.org/abs/2611.14285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lngram v2: Latent N-Gram Memory with Balanced Binary Routing](https://arxiv.org/abs/2609.03426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Locale-Conditioned Few-Shot Prompting Mitigates Demonstration Regurgitation in On-Device PII Substitution with Small Language Models](https://arxiv.org/abs/2605.13538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Localized LoRA-MoE: Mixture of Low-Rank Experts With Adaptive Routing](https://arxiv.org/abs/2607.05114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Local Precise Refinement: A Dual-Gated Mixture-of-Experts for Enhancing Foundation Model Generalization against Spectral Shifts](https://arxiv.org/abs/2603.13352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Logit Distillation on Manifolds: Mapping by Learning](https://arxiv.org/abs/2606.00771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LongCat-Flash-Prover: Advancing Native Formal Reasoning via Agentic Tool-Integrated Reinforcement Learning](https://arxiv.org/abs/2603.21065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LongCat-Flash-Thinking-2601 Technical Report](https://arxiv.org/abs/2601.16725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Long-Horizon State Tracking in LLMs: Executing MD5 through a Deep Sequence of Dependent Tool Calls](https://arxiv.org/abs/2609.00012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LongMoE: Longitudinal Multimodal Learning via Trajectory-Aware Mixture-of-Experts](https://arxiv.org/abs/2606.09907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Look Less, Reason More: Block-wise Attention Skipping for Efficient Multimodal LLMs](https://arxiv.org/abs/2606.08511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LookME: Lookup-Based Multimodal Embeddings for Layer Injection in Vision-Language Models](https://arxiv.org/abs/2607.16305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Loop-Aware Compression for Looped Mixture-of-Experts: Pass-Stratified Expert Pruning and L2-Anchored Differentiable GGUF Block-Scale Distillation](https://doi.org/10.5281/zenodo.25058773) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [LoopCTR: Unlocking the Loop Scaling Power for Click-Through Rate Prediction](https://arxiv.org/abs/2604.19550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LooperMuscle: Fast and Stable Learning of Humanoid Whole-Body Tracking via Structured Mixture-of-Experts](https://arxiv.org/abs/2608.00820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LoopMoE: Unifying Iterative Computation with Mixture-of-Experts for Language Modeling](https://arxiv.org/abs/2606.04438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models](https://arxiv.org/abs/2612.10513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Loop the Loopies!](https://arxiv.org/abs/2607.16051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?](https://arxiv.org/abs/2611.34821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LORE: Learning to Omit Redundant Experts](https://arxiv.org/abs/2612.15200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lossless Compression of NVFP4 Expert Scales for Long-Context MoE Serving](https://doi.org/10.5281/zenodo.25015813) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Love Me, Love My Label: Rethinking the Role of Labels in Prompt Retrieval for Visual In-Context Learning](https://arxiv.org/abs/2604.03657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LP-NavOA: Integrated Local Navigation and Obstacle Avoidance for Humanoid Robots under Limited Perception](https://arxiv.org/abs/2606.23249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models](https://doi.org/10.5281/zenodo.25074813) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -51,20 +118,17 @@
 | [MEMOL: Mixture of experts for multimodal learning through multi-head attention to predict drug toxicity](https://doi.org/10.1016/j.cmpb.2025.109088) | 2026 | Computer Methods and Programs in Biomedicine | — | — | Metadata verified | metadata_api |
 | [MEOX: Modality-Conditioned Routing Before Fusion in a Compact Earth Observation Encoder](https://arxiv.org/abs/2609.05351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MEPA: Multi-Scale Representation Alignment for Visual Autoregressive Modeling with Mixture of Experts](https://arxiv.org/abs/2607.00371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MESA: Improving MoE Safety Alignment via Decentralized Expertise](https://arxiv.org/abs/2606.00651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MESH: Memory-Efficient Sinkhorn Optimization for Mixture-of-Experts Training](https://arxiv.org/abs/2608.04407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Attention: Bayesian Per-Token Routing for Efficient Transformer Inference](https://arxiv.org/abs/2605.28384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaGAI: A Large-Scale and High-Quality Benchmark for Generative AI Model and Data Card Generation](https://arxiv.org/abs/2604.23539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaKube: An Experience-Aware LLM Framework for Kubernetes Failure Diagnosis](https://arxiv.org/abs/2603.23580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning Where to Allocate Experts: Task-Conditioned Layer-Wise Compression for MoEs](https://arxiv.org/abs/2608.26650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MetaMoE: Diversity-Aware Proxy Selection for Privacy-Preserving Mixture-of-Experts Unification](https://arxiv.org/abs/2605.14289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems](https://arxiv.org/abs/2611.34327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Methodological Approach to Assessing the Reliability of a Multi‑Level Information and Computing Network Based on an Algorithm for Generating Backup Data Transmission Routes](https://doi.org/10.17586/0021-3454-2026-69-11-984-991) | 2026 | Известия высших учебных заведений. Приборостроение | — | — | Metadata verified | metadata_api |
 | [MFEN:Multi-Frequency Expert Network for Visible-Infrared Person Re-ID](https://arxiv.org/abs/2606.12051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MGDT: MLLM-Guided Diffusion Transformer with Relation-Adaptive Mixture-of-Experts for Multimodal Knowledge Graph Completion](https://arxiv.org/abs/2607.15592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MG-RWKV: Multi-Grained Context-Aware RWKV for Temporal Forgery Localization](https://arxiv.org/abs/2607.00902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MicroFuse: Protein-to-Genome Expert Fusion for Microbial Operon Reasoning](https://arxiv.org/abs/2605.08815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [M-IDoL: Information Decomposition for Modality-Specific and Diverse Representation Learning in Medical Foundation Model](https://arxiv.org/abs/2604.08936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MIH1 and TQT: Zero-LUT Trellis Quantization with Mechanized Lean 4 Verification Across 35B to 1.1T MoE Models](https://doi.org/10.5281/zenodo.25071076) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [MILD: Multi-Intent Learning and Disambiguation for Proactive Failure Prediction in Intent-based Networking](https://arxiv.org/abs/2602.14283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MiLorE-SSL: Scaling Multilingual Capabilities in Self-Supervised Models without Forgetting](https://arxiv.org/abs/2601.20300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -77,7 +141,6 @@
 | [Misrouter: Exploiting Routing Mechanisms for Input-Only Attacks on Mixture-of-Experts LLMs](https://arxiv.org/abs/2605.04446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MixCompress: Mixture of Experts for Variable Rate Learned Image Compression](https://doi.org/10.1007/978-3-032-37261-1_17) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixed Effects Mixture of Experts: Modeling Double Heterogeneous Trajectories](https://arxiv.org/abs/2603.07479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mixing Expertise with Confidence: A Mixture of Experts Framework for Robust Multi-Modal Continual Learning](https://arxiv.org/abs/2612.03084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mix-MoE: Improving Multilingual Machine Translation of Large Language Models through Mixed MoEs](https://doi.org/10.1109/taslpro.2026.3698013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MixMoMo: Accelerating Extra--Large MoE Inference with Mixed--Precision GPU--NPU Execution on Mobile Devices](https://arxiv.org/abs/2611.33981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MixServe: An Automatic Distributed Serving System for MoE Models with Hybrid Parallelism Based on Fused Communication Algorithm](https://arxiv.org/abs/2601.08800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -117,7 +180,6 @@
 | [Mixture of Heterogeneous Grouped Experts for Language Modeling](https://arxiv.org/abs/2604.23108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture of Layers with Hybrid Attention](https://arxiv.org/abs/2605.09516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture of Masters: Sparse Chess Language Models with Player Routing](https://arxiv.org/abs/2602.04447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mixture of Mini Experts: Overcoming the Linear Layer Bottleneck in Multiple Instance Learning](https://arxiv.org/abs/2603.22198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture-of-Models: Distributed Inference over Heterogeneous LLMs as Model-Level Mixture-of-Experts](https://doi.org/10.5281/zenodo.18234923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture-of-Parallelisms: Towards Memory-Efficient Training Stack for Mixture-of-Experts Models](https://arxiv.org/abs/2607.01844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture of Predefined Experts: Maximizing Data Usage on Vertical Federated Learning](https://arxiv.org/abs/2602.12708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -132,7 +194,6 @@
 | [MM-BizRAG: Rethinking Multimodal Retrieval-Augmented Generation for General Purpose Enterprise Q&amp;A](https://arxiv.org/abs/2606.04231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MME: Mixture of Mesh Experts with Random Walk Transformer Gating](https://arxiv.org/abs/2603.00828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MMPG: MoE-based Adaptive Multi-Perspective Graph Fusion for Protein Representation Learning](https://arxiv.org/abs/2601.10157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MM-Spectrum: Multimodal Multi-spectral Molecular Structural Elucidation with a Stable MoE Framework](https://arxiv.org/abs/2608.27286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoASE++: Mixture of Activation Sparsity Experts with Domain-Adaptive On-policy Distillation for Continual Test Time Adaptation](https://arxiv.org/abs/2605.17743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoBiE: Efficient Inference of Mixture of Binary Experts under Post-Training Quantization](https://arxiv.org/abs/2604.06798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MobileMoE: Scaling On-Device Mixture of Experts](https://arxiv.org/abs/2605.27358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -143,64 +204,3 @@
 | [MODE: Modality-Decomposed Expert-Level Mixed-Precision Quantization for MoE Multimodal LLMs](https://arxiv.org/abs/2606.17118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mode Recommendation and Dynamic Routing Guidance for Improved Trip Quality in Mixed Traffic Networks](https://arxiv.org/abs/2611.27091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modular Foundation Models for Time-Series Perception in Digital Twins](https://arxiv.org/abs/2607.03585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE$^2$-LoRA: When MoE Models Meet MoE-style Low-Rank Adaptation](https://arxiv.org/abs/2607.21978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE3D: A Mixture-of-Experts Module for 3D Reconstruction](https://arxiv.org/abs/2601.05208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE-ACT: Scaling Multi-Task Bimanual Manipulation with Sparse Task-Conditioned Mixture-of-Experts Transformers](https://arxiv.org/abs/2603.15265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE Adapter for Large Audio Language Models: Sparsity, Disentanglement, and Gradient-Conflict-Free](https://arxiv.org/abs/2601.02967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE-based Feature Adapter for Prompt-free Binary Coronary Artery Segmentation in X-ray Angiography](https://arxiv.org/abs/2608.24783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Moebius: Serving Mixture-of-Expert Models with Seamless Runtime Parallelism Switch](https://arxiv.org/abs/2606.26607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoEBlaze: Breaking the Memory Wall for Efficient MoE Training on Modern GPUs](https://arxiv.org/abs/2601.05296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoECa: Aligning Feature Reuse with Expert Decomposition in Diffusion Transformers](https://arxiv.org/abs/2606.15615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoECLIP: Patch-Specialized Experts for Zero-shot Anomaly Detection](https://arxiv.org/abs/2603.03101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoECodec: Image Compression for joint human and machine perception via Mixture-of-Experts](https://arxiv.org/abs/2606.21033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE-DeepMONet: A mixture-of-experts deep operator network for multi-operator learning of partial differential equations with conformalized uncertainty quantification](https://arxiv.org/abs/2612.10672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE-DisCo:Low Economy Cost Training Mixture-of-Experts Models](https://arxiv.org/abs/2601.06857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE-dqINR: A Unified Mixture-of-Experts Implicit Neural Representation Framework for Scan-Specific Dynamic and Quantitative MRI Reconstruction](https://arxiv.org/abs/2605.31302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoEEdit: Efficient and Routing-Stable Knowledge Editing for Mixture-of-Experts LLMs](https://arxiv.org/abs/2602.10965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE Enhanced Federated Learning for Spatiotemporal Prediction](https://arxiv.org/abs/2606.10499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE Expert Execution in Disaggregated LLM Serving with a High-Bandwidth ReRAM Near-Memory Architecture](https://arxiv.org/abs/2608.13962) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoEGen: Mixture-of-Experts for Instance-Adaptive LoRA Generation](https://arxiv.org/abs/2608.03275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE-GRPO: Optimizing Mixture-of-Experts via Reinforcement Learning in Vision-Language Models](https://arxiv.org/abs/2603.24984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE-Hub: Taming Software Complexity for Seamless MoE Overlap with Hardware-Accelerated Communication on Multi-GPU Systems](https://arxiv.org/abs/2605.05888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoEIoU: Rethinking Bounding-Box Regression as a Mixture of Experts](https://arxiv.org/abs/2606.00844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoEITS: A Green AI approach for simplifying MoE-LLMs](https://arxiv.org/abs/2604.10603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoEKD: Mixture-of-Experts Knowledge Distillation for Robust and High-Performing Compressed Code Models](https://arxiv.org/abs/2603.13213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE Lens -- An Expert Is All You Need](https://arxiv.org/abs/2603.05806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoEless: Efficient MoE LLM Serving with Serverless Experts](https://arxiv.org/abs/2603.06350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoEMambaMIL: Structure-Aware Selective State Space Modeling for Whole-Slide Image Analysis](https://arxiv.org/abs/2603.06378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE-Mamba: sparse mixture-of-experts state-space networks for federated alert triage in security operations centres](https://doi.org/10.1080/23742917.2026.2773414) | 2026 | Journal of Cyber Security Technology | — | — | Metadata verified | metadata_api |
-| [MoEMB: Scaling Universal Multimodal Embeddings with Efficient Mixture-of-Experts Models](https://arxiv.org/abs/2609.08663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE-nD: Per-Layer Mixture-of-Experts Routing for Multi-Axis KV Cache Compression](https://arxiv.org/abs/2604.17695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE Pretraining:Parallelism Layout Changes the Model, Not Quality](https://arxiv.org/abs/2611.15271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE Router-Guided Clustering for Heterogeneous Federated Instruction Tuning](https://arxiv.org/abs/2608.15311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE Routing Testbed: Studying Expert Specialization and Routing Behavior at Small Scale](https://arxiv.org/abs/2604.07030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoEScore: Mixture-of-Experts-Based Text-Audio Relevance Score Prediction for Text-to-Audio System Evaluation](https://arxiv.org/abs/2601.06829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE-Sieve: Routing-Guided LoRA for Efficient MoE Fine-Tuning](https://arxiv.org/abs/2603.24044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE-SpAc: Efficient MoE Inference Based on Speculative Activation Utility in Heterogeneous Edge Scenarios](https://arxiv.org/abs/2603.09983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE-Spec: Expert Budgeting for Efficient Speculative Decoding](https://arxiv.org/abs/2602.16052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE-ViE: Mixture of Experts Vision Encoder for Efficient Image and Video Understanding](https://arxiv.org/abs/2608.17402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoEWeaver: Efficient and Accurate MoE Inference on Resource-Constrained Devices](https://arxiv.org/abs/2612.13719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoEXViz: Interactive Visualizations of Sparse Mixture-of-Experts](https://arxiv.org/abs/2611.35407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoFE: A Novel Mixture-of-Experts Framework with Fourier Neural Operators for Cryptocurrency Forecasting](https://doi.org/10.1109/icbc67748.2026.11575439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing](https://arxiv.org/abs/2612.16948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MoG: Mixture of Experts for Graph-based Retrieval-Augmented Generation](https://arxiv.org/abs/2605.31010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoHETS: Long-term Time Series Forecasting with Mixture-of-Heterogeneous-Experts](https://arxiv.org/abs/2601.21866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoLF: Mixture-of-Latent-Flow for Pan-Cancer Spatial Gene Expression Prediction from Histology](https://arxiv.org/abs/2602.02282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoLGE: Mixture of Language Group Experts for Efficient Scaling of Massively Multilingual Speech Recognition](https://arxiv.org/abs/2607.24030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MOLT: A Hugging Face-Native, Minimal, and Scalable Framework for Agentic Reinforcement Learning](https://doi.org/10.13140/rg.2.2.23375.65447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MOMENTA: Mixture-of-Experts Over Multimodal Embeddings with Neural Temporal Aggregation for Misinformation Detection](https://arxiv.org/abs/2604.16172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoMoVL: Modality-Aware Adaptive Compression for On-Device Sparsely-Activated Vision-Language Models](https://doi.org/10.1145/3862322.3863775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MONA: Muon Optimizer with Nesterov Acceleration for Scalable Language Model Training](https://arxiv.org/abs/2605.26842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Monkey Jump : MoE-Style PEFT for Efficient Multi-Task Learning](https://arxiv.org/abs/2601.06356) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MonoMoE: An Efficient Fused Mega-kernel for Quantized MoE Decoding](https://arxiv.org/abs/2609.04244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoPET: Parameter-Efficient Mixture-of-Experts for Unified Medical Image Classification](https://arxiv.org/abs/2607.29462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoRE: A Mixture-of-Experts-Based Task-Adaptive End-to-End Network for Multimodal MRI Reconstruction](https://arxiv.org/abs/2606.01784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [More Experts, Worse Dynamics: Inverse Scaling and Spectral Bias in Mixture-of-Experts State-Space Models](https://arxiv.org/abs/2608.21840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoRE: Mixture-of-Experts for Multi-Physics Robotic World Models](https://arxiv.org/abs/2611.25336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MORES: Mobile Reasoning-as-a-Service via Distributed LLM Inference-Time Scaling](https://arxiv.org/abs/2607.08116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoRoute: Dynamic Routing for In-Context Multimodal Video Generation](https://arxiv.org/abs/2607.29545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MosaicIMU: Composing Carrier Experts for Generalizable Neural Inertial Odometry](https://arxiv.org/abs/2606.09355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoSE: Mixture of Slimmable Experts for Efficient and Adaptive Language Models](https://arxiv.org/abs/2602.06154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoSTE: Mixture of Spatio-Temporal Experts for Deepfake Detection in Videos](https://arxiv.org/abs/2611.12443) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoST: Mixing Speech and Text with Modality-Aware Mixture of Experts](https://arxiv.org/abs/2601.10272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoTE: Mixture of Task Experts for Multi-Task Video Understanding](https://arxiv.org/abs/2608.24763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

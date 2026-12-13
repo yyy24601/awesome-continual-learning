@@ -4,6 +4,38 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [COLORA: Efficient Fine-Tuning for Convolutional Models with a Study Case on Optical Coherence Tomography Image Classification](https://arxiv.org/abs/2505.18315) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Combinatorial Optimization Perspective based Framework for Multi-behavior Recommendation](https://arxiv.org/abs/2502.02232) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comments on the minimal training set for CNN: a case study of the frustrated $J_1$-$J_2$ Ising model on the square lattice](https://doi.org/10.1093/ptep/ptaf151) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoMMiT: Co-informed inference of microbiome-metabolome interactions via transfer learning](https://arxiv.org/abs/2506.24013) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comorbidity-Informed Transfer Learning for Neuro-developmental Disorder Diagnosis](https://doi.org/10.1016/j.neunet.2026.108980) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparative Analysis of Deep Learning Models for Crop Disease Detection: A Transfer Learning Approach](https://arxiv.org/abs/2506.20323) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparison of Neural Models for X-ray Image Classification in COVID-19 Detection](https://doi.org/10.14209/sbrt.2021.157072730) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Complying with the EU AI Act: Innovations in Explainable and User-Centric Hand Gesture Recognition](https://arxiv.org/abs/2503.15528) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comprehensive Lung Disease Detection Using Deep Learning Models and Hybrid Chest X-ray Data with Explainable AI](https://doi.org/10.1109/iccit64611.2024.11022605) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conditional Data Synthesis Augmentation](https://arxiv.org/abs/2504.07426) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conditional Electrocardiogram Generation Using Hierarchical Variational Autoencoders](https://doi.org/10.3103/s0005105525701407) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conditional Graph Neural Network for Predicting Soft Tissue Deformation and Forces](https://doi.org/10.1007/978-3-031-94128-3_7) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Prediction Under Generalized Covariate Shift with Posterior Drift](https://arxiv.org/abs/2502.17744) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conjuring Positive Pairs for Efficient Unification of Representation Learning and Image Synthesis](https://arxiv.org/abs/2503.15060) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Continual Deep Active Learning for Medical Imaging: Replay-Base Architecture for Context Adaptation](https://arxiv.org/abs/2501.08245) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Continual Reinforcement Learning for HVAC Systems Control: Integrating Hypernetworks and Transfer Learning](https://arxiv.org/abs/2503.19212) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive and Transfer Learning for Effective Audio Fingerprinting through a Real-World Evaluation Protocol](https://doi.org/10.48293/ijmsta-129) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convergence rate for Nearest Neighbour matching: geometry of the domain and higher-order regularity](https://arxiv.org/abs/2504.21633) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convolutional neural network approach to ion Coulomb crystal image analysis](https://arxiv.org/abs/2503.18846) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CopyQNN: Quantum Neural Network Extraction Attack under Varying Quantum Noise](https://arxiv.org/abs/2504.00366) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoRe-Net: Co-Operational Regressor Network with Progressive Transfer Learning for Blind Radar Signal Restoration](https://arxiv.org/abs/2501.17125) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [COVID-19 Pneumonia Diagnosis Using Medical Images: Deep Learning-Based Transfer Learning Approach](https://doi.org/10.2196/75015) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CR-BLEA: Contrastive Ranking for Adaptive Resource Allocation in Bilevel Evolutionary Algorithms](https://arxiv.org/abs/2506.06362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Domain Transfer of Depression Voice Biomarkers Depends on the Outcome Instrument: Leakage-Controlled Cross-Sectional Evaluation Study](https://arxiv.org/abs/2505.06412) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Domain Underwater Image Enhancement Guided by No-Reference Image Quality Assessment: A Transfer Learning Approach](https://arxiv.org/abs/2503.17937) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Environment Transfer Learning for Location-Aided Beam Prediction in 5G and Beyond Millimeter-Wave Networks](https://arxiv.org/abs/2503.14287) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-functional transferability in universal machine learning interatomic potentials](https://arxiv.org/abs/2504.05565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Lingual Transfer for Low-Resource Natural Language Processing](https://arxiv.org/abs/2502.02722) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-modal Knowledge Transfer Learning as Graph Matching Based on Optimal Transport for ASR](https://arxiv.org/abs/2505.13079) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Modal Transfer from Memes to Videos: Addressing Data Scarcity in Hateful Video Detection](https://doi.org/10.1145/3696410.3714534) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-platform Learning-based Fault Tolerant Surfacing Controller for Underwater Robots](https://doi.org/10.1109/icra55743.2025.11127355) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CrosswalkNet: An Optimized Deep Learning Framework for Pedestrian Crosswalk Detection in Aerial Images with High-Performance Computing](https://arxiv.org/abs/2506.07885) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CSSSTN: A Class-sensitive Subject-to-subject Semantic Style Transfer Network for EEG Classification in RSVP Tasks](https://arxiv.org/abs/2502.17468) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CSTRL: Context-Driven Sequential Transfer Learning for Abstractive Radiology Report Summarization](https://doi.org/10.18653/v1/2025.findings-acl.1360) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cued Speech Generation Leveraging a Pre-trained Audiovisual Text-to-Speech Model](https://arxiv.org/abs/2501.04799) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -85,7 +117,6 @@
 | [Enhancing Sports Strategy with Video Analytics and Data Mining: Automated Video-Based Analytics Framework for Tennis Doubles](https://arxiv.org/abs/2507.02906) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Epistemic Errors of Imperfect Multitask Learners When Distributions Shift](https://arxiv.org/abs/2505.23496) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimation with missing not at random binary outcomes via exponential tilts](https://arxiv.org/abs/2502.06046) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EvaLearn: Quantifying the Learning Capability and Efficiency of LLMs via Sequential Problem Solving](https://arxiv.org/abs/2506.02672) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Query Efficiency and Accuracy of Transfer Learning-based Model Extraction Attack in Federated Learning](https://arxiv.org/abs/2505.23791) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Standard and Dialectal Frisian ASR: Multilingual Fine-tuning and Language Identification for Improved Low-resource Performance](https://arxiv.org/abs/2502.04883) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluation and optimization of deep learning models for enhanced detection of brain cancer using transmission optical microscopy of thin brain tissue samples](https://arxiv.org/abs/2505.11735) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -122,7 +153,6 @@
 | [From Colors to Classes: Emergence of Concepts in Vision Transformers](https://arxiv.org/abs/2503.24071) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From High-SNR Radar Signal to ECG: A Transfer Learning Model with Cardio-Focusing Algorithm for Scenarios with Limited Data](https://doi.org/10.1109/tmc.2025.3625051) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Limited Labels to Open Domains:An Efficient Learning Method for Drone-view Geo-Localization](https://arxiv.org/abs/2503.07520) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Memorization to Parameter Interference: How Overtraining Experts Harms Model Merging](https://arxiv.org/abs/2506.14126) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fruit Fly Classification (Diptera: Tephritidae) in Images, Applying Transfer Learning](https://arxiv.org/abs/2502.00939) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FTA-FTL: A Fine-Tuned Aggregation Federated Transfer Learning Scheme for Lithology Microscopic Image Classification](https://arxiv.org/abs/2501.03349) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Full Conformal Adaptation of Medical Vision-Language Models](https://arxiv.org/abs/2506.06076) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -136,11 +166,9 @@
 | [Generative AI for Autonomous Driving: Frontiers and Opportunities](https://arxiv.org/abs/2505.08854) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative AI for Vision: A Comprehensive Study of Frameworks and Applications](https://arxiv.org/abs/2501.18033) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Distribution Prediction: A Unified Approach to Multimodal Learning](https://arxiv.org/abs/2502.07090) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative Graph Pattern Machine](https://arxiv.org/abs/2505.16130) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GenTL: A General Transfer Learning Model for Building Thermal Dynamics](https://doi.org/10.1145/3679240.3734589) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeoERM: Geometry-Aware Multi-Task Representation Learning on Riemannian Manifolds](https://arxiv.org/abs/2505.02972) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometrically Regularized Transfer Learning with On-Manifold and Off-Manifold Perturbation](https://arxiv.org/abs/2505.15191) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometric Embedding Alignment via Curvature Matching in Transfer Learning](https://arxiv.org/abs/2506.13015) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Flow Models over Neural Network Weights](https://arxiv.org/abs/2504.03710) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Properties and Graph-Based Optimization of Neural Networks: Addressing Non-Linearity, Dimensionality, and Scalability](https://arxiv.org/abs/2503.05761) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Getting More from Less: Transfer Learning Improves Sleep Stage Decoding Accuracy in Peripheral Wearable Devices](https://arxiv.org/abs/2506.00730) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -152,7 +180,6 @@
 | [Gradual Domain Adaptation for Graph Learning](https://arxiv.org/abs/2501.17443) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Attention Convolutional U-NET: A Semantic Segmentation Model for Identifying Flooded Areas](https://arxiv.org/abs/2502.15907) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Based Fault Diagnosis for Rotating Machinery: Adaptive Segmentation and Structural Feature Integration](https://doi.org/10.1016/j.rineng.2025.106566.) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraphBridge: Towards Arbitrary Transfer Learning in GNNs](https://arxiv.org/abs/2502.19252) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Positional Autoencoders as Self-supervised Learners](https://arxiv.org/abs/2505.23345) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Grokking Explained: A Statistical Phenomenon](https://arxiv.org/abs/2502.01774) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Group then Scale: Dynamic Mixture-of-Experts Multilingual Language Model](https://arxiv.org/abs/2506.12388) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -168,7 +195,6 @@
 | [Hold On! Is My Feedback Useful? Evaluating the Usefulness of Code Review Comments](https://doi.org/10.1007/s10664-025-10617-1) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Can Multimodal Remote Sensing Datasets Transform Classification via SpatialNet-ViT?](https://doi.org/10.1109/igarss55030.2025.11243935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Weight Resampling and Optimizers Shape the Dynamics of Continual Learning and Forgetting in Neural Networks](https://arxiv.org/abs/2507.01559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Well Do Supervised 3D Models Transfer to Medical Imaging Tasks?](https://arxiv.org/abs/2501.11253) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human Fall Detection using Transfer Learning-based 3D CNN](https://doi.org/10.1007/978-3-031-81935-3_9) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human Genome Book: Words, Sentences and Paragraphs](https://arxiv.org/abs/2501.16982) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Humble your Overconfident Networks: Unlearning Overfitting via Sequential Monte Carlo Tempered Deep Ensembles](https://arxiv.org/abs/2505.11671) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -178,29 +204,3 @@
 | [Hyperparameters in Score-Based Membership Inference Attacks](https://arxiv.org/abs/2502.06374) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperspectral Image Restoration and Super-resolution with Physics-Aware Deep Learning for Biomedical Applications](https://arxiv.org/abs/2503.02908) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperspectralMAE: The Hyperspectral Imagery Classification Model using Fourier-Encoded Dual-Branch Masked Autoencoder](https://arxiv.org/abs/2505.05710) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ICGNN: Graph Neural Network Enabled Scalable Beamforming for MISO Interference Channels](https://arxiv.org/abs/2502.03936) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Identifying lopsidedness in spiral galaxies using a Deep Convolutional Neural Network](https://doi.org/10.1051/0004-6361/202555659) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Identifying regions of interest in whole slide images of renal cell carcinoma](https://doi.org/10.1007/s42600-021-00178-9) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improved Brain Tumor Detection in MRI: Fuzzy Sigmoid Convolution in Deep Learning](https://arxiv.org/abs/2505.05208) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Dialectal Slot and Intent Detection with Auxiliary Tasks: A Multi-Dialectal Bavarian Case Study](https://arxiv.org/abs/2501.03863) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Local Air Quality Predictions Using Transfer Learning on Satellite Data and Graph Neural Networks](https://arxiv.org/abs/2505.05479) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Pretrained YAMNet for Enhanced Speech Command Detection via Transfer Learning](https://doi.org/10.1109/ictis62692.2024.10894266) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Quality Control Of MRI Images Using Synthetic Motion Data](https://doi.org/10.1109/isbi60581.2025.10981056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving variable selection properties with data integration and transfer learning](https://arxiv.org/abs/2502.15584) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inception networks, Data Augmentation and Transfer Learning in EEG-based photosensitivity diagnosis](https://arxiv.org/abs/2502.12021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incorporating Long-Range Interactions via the Multipole Expansion into Ground and Excited-State Molecular Simulations](https://arxiv.org/abs/2502.21045) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inferring genotype-phenotype maps using attention models](https://arxiv.org/abs/2504.10388) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InfoBridge: Mutual Information estimation via Bridge Matching](https://arxiv.org/abs/2502.01383) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InnateCoder: Learning Programmatic Options with Foundation Models](https://arxiv.org/abs/2505.12508) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instance-Based Transfer Learning with Similarity-Aware Subject Selection for Cross-Subject SSVEP-Based BCIs](https://doi.org/10.1109/jbhi.2025.3577813) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instance-dependent Early Stopping](https://arxiv.org/abs/2502.07547) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Institutional Preferences in the Laboratory](https://arxiv.org/abs/2502.06748) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instruction-Guided Autoregressive Neural Network Parameter Generation](https://arxiv.org/abs/2504.02012) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrate Meta-analysis into Specific Study (InMASS) for Estimating Conditional Average Treatment Effect](https://doi.org/10.1002/bimj.70169) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intelligent Incident Hypertension Prediction in Obstructive Sleep Apnea](https://arxiv.org/abs/2505.20615) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intent-based Radio Scheduler for RAN Slicing: Learning to deal with different network scenarios](https://doi.org/10.1109/tmc.2025.3614453) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intermediate-Task Transfer Learning: Leveraging Sarcasm Detection for Stance Detection](https://arxiv.org/abs/2503.03172) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpretable Classification of Levantine Ceramic Thin Sections via Neural Networks](https://arxiv.org/abs/2506.12250) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inter-Subject Variance Transfer Learning for EMG Pattern Classification Based on Bayesian Inference](https://doi.org/10.1109/embc53108.2024.10782091) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IoT Firmware Version Identification Using Transfer Learning with Twin Neural Networks](https://doi.org/10.1145/3799713) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is Intelligence the Right Direction in New OS Scheduling for Multiple Resources in Cloud Environments?](https://arxiv.org/abs/2504.15021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

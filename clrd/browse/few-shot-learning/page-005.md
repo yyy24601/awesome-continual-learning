@@ -4,9 +4,33 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LeapVAD: A Leap in Autonomous Driving via Cognitive Perception and Dual-Process Thinking](https://arxiv.org/abs/2501.08168) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learnable Loss Geometries with Mirror Descent for Scalable and Convergent Meta-Learning](https://arxiv.org/abs/2509.02418) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning an Efficient Optimizer via Hybrid-Policy Sub-Trajectory Balance](https://arxiv.org/abs/2511.00543) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Attribute-aware Representations for Few-shot Scene Text Segmentation](https://arxiv.org/abs/2504.11164) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Animate Images from A Few Videos to Portray Delicate Human Actions](https://arxiv.org/abs/2503.00276) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Learn Weight Generation via Local Consistency Diffusion](https://arxiv.org/abs/2502.01117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Search Effective Example Sequences for In-Context Learning](https://arxiv.org/abs/2503.08030) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Information Retrieval to Enhance Spoken Language Understanding Prompts in Few-Shot Learning](https://arxiv.org/abs/2506.03035) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging LLMs for Title and Abstract Screening for Systematic Review: A Cost-Effective Dynamic Few-Shot Learning Approach](https://arxiv.org/abs/2512.11261) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Libra-MIL: Multimodal Prototypes Stereoscopic Infused with Task-specific Language Priors for Few-shot Whole Slide Image Classification](https://arxiv.org/abs/2511.07941) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lightweight Relational Embedding in Task-Interpolated Few-Shot Networks for Enhanced Gastrointestinal Disease Classification](https://doi.org/10.1109/cai59869.2024.00157) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLINBO: Trustworthy LLM-in-the-Loop Bayesian Optimization](https://arxiv.org/abs/2505.14756) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLM-RIMSA: Large Language Models driven Reconfigurable Intelligent Metasurface Antenna Systems](https://arxiv.org/abs/2508.12728) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Logos as a Well-Tempered Pre-train for Sign Language Recognition](https://doi.org/10.18653/v1/2025.emnlp-main.1238) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LoopNet: A Multitasking Few-Shot Learning Approach for Loop Closure in Large Scale SLAM](https://arxiv.org/abs/2507.15109) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LUMIR: an LLM-Driven Unified Agent Framework for Multi-task Infrared Spectroscopy Reasoning](https://arxiv.org/abs/2507.21471) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [M2WLLM: Multi-Modal Multi-Task Ultra-Short-term Wind Power Prediction Algorithm Based on Large Language Model](https://arxiv.org/abs/2506.00531) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MaLei at MultiClinSUM: Summarisation of Clinical Documents using Perspective-Aware Iterative Self-Prompting with LLMs](https://arxiv.org/abs/2509.07622) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Malware Classification from Memory Dumps Using Machine Learning, Transformers, and Large Language Models](https://arxiv.org/abs/2503.02144) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Manifold-Aware Diffusion-Augmented Contrastive Learning for Noise-Robust Biosignal Representation](https://arxiv.org/abs/2509.20048) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MAPROC at AHaSIS Shared Task: Few-Shot and Sentence Transformer for Sentiment Analysis of Arabic Hotel Reviews](https://arxiv.org/abs/2511.15291) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MarginSel : Max-Margin Demonstration Selection for LLMs](https://arxiv.org/abs/2506.06699) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mathematics of Digital Twins and Transfer Learning for PDE Models](https://arxiv.org/abs/2501.06400) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [M-CALLM: Multi-level Context Aware LLM Framework for Group Interaction Prediction](https://arxiv.org/abs/2511.14661) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MCLRL: A Multi-Domain Contrastive Learning with Reinforcement Learning Framework for Few-Shot Modulation Recognition](https://arxiv.org/abs/2502.19071) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MCPTox: A Benchmark for Tool Poisoning Attack on Real-World MCP Servers](https://doi.org/10.1609/aaai.v40i42.40895) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring dissimilarity between convex cones by means of max-min angles](https://arxiv.org/abs/2511.10483) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mechanism of Task-oriented Information Removal in In-context Learning](https://arxiv.org/abs/2509.21012) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mechanistic Fine-tuning for In-context Learning](https://arxiv.org/abs/2505.14233) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mechanistic Finetuning of Vision-Language-Action Models via Few-Shot Demonstrations](https://arxiv.org/abs/2511.22697) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedFocusCLIP : Improving few shot classification in medical datasets using pixel wise attention](https://arxiv.org/abs/2501.03839) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -38,7 +62,6 @@
 | [Multiple Stochastic Prompt Tuning for Few-shot Adaptation under Extreme Domain Shift](https://arxiv.org/abs/2506.03926) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Network Traffic Classification Using Machine Learning, Transformer, and Large Language Models](https://arxiv.org/abs/2503.02141) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Compress-and-Forward for the Primitive Diamond Relay Channel](https://arxiv.org/abs/2512.07662) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Force Field: Few-shot Learning of Generalized Physical Reasoning](https://arxiv.org/abs/2502.08987) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Variational Dropout Processes](https://arxiv.org/abs/2510.19425) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Noise-Tolerant Hybrid Prototypical Learning with Noisy Web Data](https://doi.org/10.1145/3672396) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No time to train! Training-Free Reference-Based Instance Segmentation](https://arxiv.org/abs/2507.02798) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -64,8 +87,6 @@
 | [PNN: A Novel Progressive Neural Network for Fault Classification in Rotating Machinery under Small Dataset Constraint](https://arxiv.org/abs/2503.18263) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Policy Induction: Predicting Startup Success via Explainable Memory-Augmented In-Context Learning](https://arxiv.org/abs/2505.21427) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PQ-DAF: Pose-driven Quality-controlled Data Augmentation for Data-scarce Driver Distraction Detection](https://arxiv.org/abs/2508.10397) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Preference-driven Knowledge Distillation for Few-shot Node Classification](https://arxiv.org/abs/2510.10116) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Preserve and Sculpt: Manifold-Aligned Fine-tuning of Vision-Language Models for Few-Shot Learning](https://arxiv.org/abs/2508.12877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pre-trained Language Models and Few-shot Learning for Medical Entity Extraction](https://arxiv.org/abs/2504.04385) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProFi-Net: Prototype-based Feature Attention with Curriculum Augmentation for WiFi-based Gesture Recognition](https://arxiv.org/abs/2504.20193) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Promoting Security and Trust on Social Networks: Explainable Cyberbullying Detection Using Large Language Models in a Stream-Based Machine Learning Framework](https://doi.org/10.1109/snams64316.2024.10883785) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -88,7 +109,6 @@
 | [RAGs to Riches: RAG-like Few-shot Learning for Large Language Model Role-playing](https://arxiv.org/abs/2509.12168) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rapidly Adapting to New Voice Spoofing: Few-Shot Detection of Synthesized Speech Under Distribution Shifts](https://arxiv.org/abs/2508.13320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reasoning-Guided Claim Normalization for Noisy Multilingual Social Media Posts](https://arxiv.org/abs/2511.05078) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reason-RFT: Reinforcement Fine-Tuning for Visual Reasoning of Vision Language Models](https://arxiv.org/abs/2503.20752) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recent Advances in Medical Imaging Segmentation: A Survey](https://arxiv.org/abs/2505.09274) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reliable Few-shot Learning under Dual Noises](https://arxiv.org/abs/2506.16330) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representing Signs as Signs: One-Shot ISLR to Facilitate Functional Sign Language Technologies](https://arxiv.org/abs/2502.20171) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -114,7 +134,6 @@
 | [SEM-CLIP: Precise Few-Shot Learning for Nanoscale Defect Detection in Scanning Electron Microscope Image](https://doi.org/10.1145/3676536.3676752) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SeMoBridge: Semantic Modality Bridge for Efficient Few-Shot Adaptation of CLIP](https://arxiv.org/abs/2509.26036) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SemPT: Semantic Prompt Tuning for Vision-Language Models](https://arxiv.org/abs/2508.10645) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SensorLM: Learning the Language of Wearable Sensors](https://arxiv.org/abs/2506.09108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Serving Long-Context LLMs at the Mobile Edge: Test-Time Reinforcement Learning-based Model Caching and Inference Offloading](https://arxiv.org/abs/2501.14205) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shallow Deep Learning Can Still Excel in Fine-Grained Few-Shot Learning](https://arxiv.org/abs/2507.22041) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Show or Tell? Effectively prompting Vision-Language Models for semantic segmentation](https://arxiv.org/abs/2503.19647) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -171,7 +190,6 @@
 | [TULIP: Towards Unified Language-Image Pretraining](https://arxiv.org/abs/2503.15485) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unbiased Max-Min Embedding Classification for Transductive Few-Shot Learning: Clustering and Classification Are All You Need](https://arxiv.org/abs/2503.22193) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding In-context Learning of Addition via Activation Subspaces](https://arxiv.org/abs/2505.05145) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UniMatch: Universal Matching from Atom to Task for Few-Shot Drug Discovery](https://arxiv.org/abs/2502.12453) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Universal Music Representations? Evaluating Foundation Models on World Music Corpora](https://arxiv.org/abs/2506.17055) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unraveling the Capabilities of Language Models in News Summarization](https://arxiv.org/abs/2501.18128) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Use Me Wisely: AI-Driven Assessment for LLM Prompting Skills Development](https://doi.org/10.30191/ets.202507_28%283%29.sp12) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -179,7 +197,6 @@
 | [Using Large Language Models to Measure Symptom Severity in Patients At Risk for Schizophrenia](https://arxiv.org/abs/2508.10226) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ValuesRAG: Enhancing Cultural Alignment Through Retrieval-Augmented Contextual Learning](https://arxiv.org/abs/2501.01031) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VAPU: System for Autonomous Legacy Code Modernization](https://arxiv.org/abs/2510.18509) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Supervised Contrastive Learning](https://arxiv.org/abs/2506.07413) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViRefSAM: Visual Reference-Guided Segment Anything Model for Remote Sensing Segmentation](https://arxiv.org/abs/2507.02294) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Visual Species Recognition with Large Multimodal Models as Post-Hoc Correctors](https://arxiv.org/abs/2512.15748) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViTNF: Leveraging Neural Fields to Boost Vision Transformers in Generalized Category Discovery](https://arxiv.org/abs/2506.02367) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,20 +204,3 @@
 | [vMFCoOp: Towards Equilibrium on a Unified Hyperspherical Manifold for Prompting Biomedical VLMs](https://arxiv.org/abs/2511.09540) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vocabulary-free few-shot learning for Vision-Language Models](https://arxiv.org/abs/2506.04005) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vocabulary-free Fine-grained Visual Recognition via Enriched Contextually Grounded Vision-Language Model](https://arxiv.org/abs/2507.23070) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VT-FSL: Bridging Vision and Text with LLMs for Few-Shot Learning](https://arxiv.org/abs/2509.25033) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WatchGuardian: Enabling User-Defined Personalized Just-in-Time Intervention on Smartwatch](https://arxiv.org/abs/2502.05783) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WEBEYETRACK: Scalable Eye-Tracking for the Browser via On-Device Few-Shot Personalization](https://arxiv.org/abs/2508.19544) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Where to show Demos in Your Prompt: A Positional Bias of In-Context Learning](https://arxiv.org/abs/2507.22887) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero- and One-Shot Data Augmentation for Sentence-Level Dysarthric Speech Recognition in Constrained Scenarios](https://arxiv.org/abs/2510.16700) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero-Order Sharpness-Aware Minimization](https://arxiv.org/abs/2511.09156) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero-shot and Few-shot Learning with Instruction-following LLMs for Claim Matching in Automated Fact-checking](https://arxiv.org/abs/2501.10860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero-Training Task-Specific Model Synthesis for Few-Shot Medical Image Classification](https://arxiv.org/abs/2511.14082) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [3D-VirtFusion: Synthetic 3D Data Augmentation through Generative Diffusion Models and Controllable Editing](https://arxiv.org/abs/2408.13788) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [3P-LLM: Probabilistic Path Planning using Large Language Model for Autonomous Robot Navigation](https://arxiv.org/abs/2403.18778) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AAPL: Adding Attributes to Prompt Learning for Vision-Language Models](https://arxiv.org/abs/2404.16804) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Abstracted Gaussian Prototypes for True One-Shot Concept Learning](https://arxiv.org/abs/2408.17251) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Closer Look at Benchmarking Self-Supervised Pre-training with Image Classification](https://arxiv.org/abs/2407.12210) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Complete Survey on Contemporary Methods, Emerging Paradigms and Hybrid Approaches for Few-Shot Learning](https://arxiv.org/abs/2402.03017) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A comprehensive and easy-to-use multi-domain multi-task medical imaging meta-dataset](https://doi.org/10.1038/s41597-025-04866-4) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Comprehensive Review of Few-shot Action Recognition](https://arxiv.org/abs/2407.14744) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Contrastive Self-Supervised Learning scheme for beat tracking amenable to few-shot learning](https://arxiv.org/abs/2411.04152) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,8 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Robust Single Object Tracking in LiDAR Point Clouds under Adverse Weather Conditions](https://arxiv.org/abs/2501.07133) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scaling up self-supervised learning for improved surgical foundation models](https://doi.org/10.1016/j.media.2025.103873) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SCFCRC: Simultaneously Counteract Feature Camouflage and Relation Camouflage for Fraud Detection](https://arxiv.org/abs/2501.12430) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Score Combining for Contrastive OOD Detection](https://arxiv.org/abs/2501.12204) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sebra: Debiasing Through Self-Guided Bias Ranking](https://arxiv.org/abs/2501.18277) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Seeing the Whole in the Parts in Self-Supervised Representation Learning](https://arxiv.org/abs/2501.02860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised Benchmark Lottery on ImageNet: Do Marginal Improvements Translate to Improvements on Similar Datasets?](https://doi.org/10.1109/ijcnn60899.2024.10650017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Frameworks for Speaker Verification via Bootstrapped Positive Sampling](https://doi.org/10.1109/taslpro.2025.3587462) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -44,7 +46,6 @@
 | [KDMCSE: Knowledge Distillation Multimodal Sentence Embeddings with Adaptive Angular margin Contrastive Learning](https://arxiv.org/abs/2403.17486) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Grained Contrast for Data-Efficient Unsupervised Representation Learning](https://arxiv.org/abs/2407.02014) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Point Cloud Matters: Rethinking the Impact of Different Observation Spaces on Robot Learning](https://arxiv.org/abs/2402.02500) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topic Modeling as Multi-Objective Contrastive Optimization](https://arxiv.org/abs/2402.07577) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards evolution of Deep Neural Networks through contrastive Self-Supervised learning](https://arxiv.org/abs/2406.14525) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymmetric Patch Sampling for Contrastive Learning](https://arxiv.org/abs/2306.02854) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DINOv2: Learning Robust Visual Features without Supervision](https://arxiv.org/abs/2304.07193) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Self-Supervised Learning for Contextualized Extractive Summarization](https://arxiv.org/abs/1906.04466) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Learning of 3D Human Pose using Multi-view Geometry](https://arxiv.org/abs/1903.02330) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Learning of Pretext-Invariant Representations](https://arxiv.org/abs/1912.01991) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Learning via Conditional Motion Propagation](https://arxiv.org/abs/1903.11412) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

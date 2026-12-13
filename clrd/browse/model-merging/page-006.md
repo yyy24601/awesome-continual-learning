@@ -4,23 +4,23 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models](https://arxiv.org/abs/2304.01933) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lm-cocktail: Resilient tuning of language models via model merging](https://arxiv.org/abs/2311.13534) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LoraHub: Efficient Cross-Task Generalization via Dynamic LoRA Composition](https://arxiv.org/abs/2307.13269) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MerA: Merging pretrained adapters for few-shot learning](https://arxiv.org/abs/2308.15982) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging by Matching Models in Task Parameter Subspaces](https://arxiv.org/abs/2312.04339) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Merging Decision Transformers: Weight Averaging for Forming Multi-Task Policies](https://arxiv.org/abs/2303.07551) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging Experts into One: Improving Computational Efficiency of Mixture of Experts](https://arxiv.org/abs/2310.09832) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging Vision Transformers from Different Tasks and Domains](https://arxiv.org/abs/2312.16240) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating the Alignment Tax of RLHF](https://arxiv.org/abs/2309.06256) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model Merging by Uncertainty-Based Gradient Matching](https://arxiv.org/abs/2310.12808) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model soups to increase inference without increasing compute time](https://arxiv.org/abs/2301.10092) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Attention Merging for Improved Speech Recognition and Audio Event Classification](https://arxiv.org/abs/2312.14378) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Orbit decay in encounters between anisotropic spherical galaxies of equal mass](https://arxiv.org/abs/2312.00263) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter Efficient Multi-task Model Fusion with Partial Linearization](https://arxiv.org/abs/2310.04742) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Partial Fine-Tuning: A Successor to Full Fine-Tuning for Vision Transformers](https://arxiv.org/abs/2312.15681) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Soft Merging: A Flexible and Robust Soft Model Merging Approach for Enhanced Neural Network Performance](https://arxiv.org/abs/2309.12259) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparse Model Soups: A Recipe for Improved Pruning via Model Averaging](https://arxiv.org/abs/2306.16788) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task Arithmetic with LoRA for Continual Learning](https://arxiv.org/abs/2311.02428) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Data Efficient Model Merging between Different Datasets without Performance Degradation](https://arxiv.org/abs/2306.05641) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UnIVAL: Unified Model for Image, Video, Audio and Language Tasks](https://arxiv.org/abs/2307.16184) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ZipIt! Merging Models from Different Tasks without Training](https://arxiv.org/abs/2305.03053) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [π-Tuning: Transferring Multimodal Foundation Models with Optimal Multi-task Interpolation](https://arxiv.org/abs/2304.14381) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [1st Place Solution to NeurIPS 2022 Challenge on Visual Domain Adaptation](https://arxiv.org/abs/2211.14596) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bag of Tricks for Domain Adaptive Multi-Object Tracking](https://arxiv.org/abs/2205.15609) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

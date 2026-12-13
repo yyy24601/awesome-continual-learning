@@ -4,6 +4,64 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BEACON: Distilled Begin/End-Aware Structured Decoding for Continuous Sign Language Segmentation](https://arxiv.org/abs/2610.39553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BeFit: Shifting Complexity from Weights to Bernstein Activations for Resource-Constrained Sensing](https://arxiv.org/abs/2611.23520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Below the Noise Floor: Bimodal Seed Collapse and Distinct Failure Modes in Small-Model Knowledge Distillation](https://arxiv.org/abs/2608.27729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Distilled Language Models: Performance and Efficiency in Resource-Constrained Settings](https://arxiv.org/abs/2602.20164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Federated Learning and Knowledge Distillation for Point Cloud Classification](https://doi.org/10.1007/978-3-032-36987-1_34) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Model Compression Techniques Across Heterogeneous Edge Platforms: A Predictive Maintenance Use Case for Rotating Machinery](https://arxiv.org/abs/2610.30228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Trustworthiness of SLMs: Pre-trained vs. Compressed](https://arxiv.org/abs/2608.11981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bern2Edge: A Neurosymbolic Compiler for Edge Deployment via Bernstein Polynomial Networks](https://arxiv.org/abs/2608.20497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Dark Knowledge: Mixup-Based Distillation for Reliable Predictions](https://arxiv.org/abs/2606.12171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond FLOPs: Energy-Aware Knowledge Distillation for Sustainable LLMs on Code-Related Task](https://arxiv.org/abs/2608.17515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Hard Negatives: The Importance of Score Distribution in Knowledge Distillation for Dense Retrieval](https://arxiv.org/abs/2604.04734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference](https://arxiv.org/abs/2612.16326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Statistical Priors: Architecture-Agnostic Data-Free Knowledge Distillation via Unified Explicit Semantics](https://arxiv.org/abs/2608.09287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the Beep: Scalable Collision Anticipation and Real-Time Explainability with BADAS-2.0](https://arxiv.org/abs/2604.05767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BicKD: Bilateral Contrastive Knowledge Distillation](https://arxiv.org/abs/2602.01265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bielik-Minitron-7B: Compressing Large Language Models via Structured Pruning and Knowledge Distillation for the Polish Language](https://arxiv.org/abs/2603.11881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BiFedKD: Bidirectional Federated Knowledge Distillation Framework for Non-IID and Long-Tailed ECG Monitoring](https://arxiv.org/abs/2605.14886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Big2Small: A Unifying Neural Network Framework for Model Compression](https://arxiv.org/abs/2603.29768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Billions of Sketches Reveal Hidden Cultural Variation in Human Concepts](https://arxiv.org/abs/2607.07267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BioKD: Selective Physiology-to-Video Knowledge Distillation via Reliability Gate for Emotion Recognition](https://arxiv.org/abs/2608.06023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BiSCo-LLM: Lookup-Free Binary Spherical Coding for Extreme Low-Bit Large Language Model Compression](https://arxiv.org/abs/2607.08643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Black-Box Knowledge Transfer across Distinct Feature Sets](https://arxiv.org/abs/2608.12403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boosting Knowledge Diversity, Accuracy, and Stability via Tri-Enhanced Distillation for Domain Continual Medical Image Segmentation](https://doi.org/10.1016/j.media.2024.103112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boosting Robustness for All-Weather Self-Supervised Depth Estimation in Autonomous Driving](https://arxiv.org/abs/2607.21526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bound to Disagree: Generalization Bounds via Certifiable Surrogates](https://arxiv.org/abs/2602.23128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BrainDistill: Implantable Motor Decoding with Task-Specific Knowledge Distillation](https://arxiv.org/abs/2601.17625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Brain Network Sparsification for Energy-Efficient Motor Learning: Insights From a Driving Simulator Study](https://doi.org/10.1109/access.2026.3683697) | 2026 | IEEE Access | — | — | Metadata verified | metadata_api |
+| [Breaking the Compression Barrier: Cross-Architecture Compression Boundary Learning via Reverse Regrowth](https://arxiv.org/abs/2608.16010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Breaking the Geometric Bottleneck: Contrastive Expansion in Asymmetric Cross-Modal Distillation](https://arxiv.org/abs/2603.06698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Break Through the Compression Bottleneck: From Theory to Practice](https://arxiv.org/abs/2607.20434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BreathAI: Transfer Learning-Based Thermal Imaging for Automated Breathing Pattern Recognition](https://doi.org/10.1109/icip55913.2025.11084681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Speech, Emotion, and Motion: a VLM-based Multimodal Edge-deployable Framework for Humanoid Robots](https://arxiv.org/abs/2602.07434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Teacher-Student Capability Gaps with Recurrent Computation](https://arxiv.org/abs/2611.28603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging the Semantic Gap in 6G: Tiny Language Models Under the Latency-Accuracy-Size Trilemma](https://arxiv.org/abs/2607.03246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging the Topological Divide: Dual-Branch Graph Distillation with Semantic Priors for Robust Cold-Start Recommendation](https://arxiv.org/abs/2610.19578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BucketKD: A Safety-Aware Bucket-Based Knowledge Distillation Framework for End-to-End Motion Planning](https://arxiv.org/abs/2607.10565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Budgeted Attention Allocation: Cost-Conditioned Compute Control for Efficient Transformers](https://arxiv.org/abs/2605.05697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Budgeted LoRA: Distillation as Structured Compute Allocation for Efficient Inference](https://arxiv.org/abs/2605.04341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Building Better Encoder-only Cross-Encoders: A Controlled Study of Training Strategies for Neural Re-ranking](https://arxiv.org/abs/2603.03010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [C2E: Boosting Ego-Only 3D Object Detection via Multi-Teacher Contrastive Knowledge Distillation](https://arxiv.org/abs/2607.01827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [$C^3$ASD: Multi-Level Consistency-Driven Representation Learning for Robust Active Speaker Detection](https://arxiv.org/abs/2607.03018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAAD: Contrastive Audio-Aware Distillation for Efficient Speech Language Models](https://arxiv.org/abs/2606.23052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CABS+: Efficient and Scalable Model Merging via Conflict-Aware Sparsification and Adaptive Weight Allocation](https://arxiv.org/abs/2608.12842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cached LLM Probability Retrieval for Speech Recognition](https://arxiv.org/abs/2608.16023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CADENCE: Closing the Reasoning Gap via Coverage-Adaptive On-Policy Distillation](https://arxiv.org/abs/2607.16955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CalibCause: A Quality-Gated, Interpretable and Calibrated Deep Learning Framework for Diabetic Retinopathy Grading](https://arxiv.org/abs/2610.40699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Caliber: Cross-Architecture Extraction-Cost Control for Score-Returning APIs](https://arxiv.org/abs/2608.01023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CANAL: Channel-Aware Noise Allocation for Differentially Private Feature Distillation in Medical Image Segmentation](https://arxiv.org/abs/2609.13271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Jev Improve Demonstration Retrieval for In-Context Learning?](https://arxiv.org/abs/2611.00737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CANMentor: A Large-Small Model Collaboration Framework for CAN Bus Intrusion Detection](https://arxiv.org/abs/2611.07853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Native Safety Travel? Reusing Safety Pretraining Across Models via On-Policy Distillation](https://arxiv.org/abs/2610.27555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CanonicalPhys: Pose-Robust Remote Photoplethysmography via Canonical-Space Priors](https://arxiv.org/abs/2607.15995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Capability-Guided Compression: Toward Interpretability-Aware Budget Allocation for Large Language Models](https://arxiv.org/abs/2603.16440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAR-SAM: Cross-Attention Reconstruction for Post-Training Quantization of the Segment Anything Model](https://arxiv.org/abs/2605.16901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression of Vision Foundation Models](https://arxiv.org/abs/2610.16813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cascaded Multi-Granularity Pruning for On-Device LLM Inference in Industrial IoT](https://arxiv.org/abs/2606.26861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CASR: Content-Adaptive Neural Super-Resolution Post-Filter for Versatile Video Coding via Low-Rank Overfitting](https://arxiv.org/abs/2609.37328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Catastrophic Forgetting in Sequential Thermal Anti-UAV Detection: The Role of Scale-Conditioned Gradient Imbalance](https://arxiv.org/abs/2610.08315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CatchAll: Repository-Aware Exception Handling with Knowledge-Guided LLMs](https://arxiv.org/abs/2601.01271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Mechanism Reduction: Mechanism Replacement for Neural Network Pruning and Abstraction](https://arxiv.org/abs/2602.24266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CD-FKD: Cross-Domain Feature Knowledge Distillation for Robust Single-Domain Generalization in Object Detection](https://arxiv.org/abs/2603.16439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -88,7 +146,6 @@
 | [Cross-Modal Knowledge Distillation for Acoustic Pedestrian Detection](https://arxiv.org/abs/2609.31785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Modal Knowledge Distillation for PET-Free Amyloid-Beta Detection from MRI](https://arxiv.org/abs/2604.12574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Modal Knowledge Distillation from Spatial Transcriptomics to Histology](https://arxiv.org/abs/2604.09076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Modal Knowledge Distillation without Paired Data: Theoretical Foundation and Algorithm](https://arxiv.org/abs/2606.10504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Paradigm Knowledge Distillation: A Comprehensive Study of Bidirectional Transfer Between Random Forests and Deep Neural Networks for Big Data Applications](https://arxiv.org/abs/2605.19299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Resolution Diffusion Models via Network Pruning](https://arxiv.org/abs/2604.05524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossWave enables reduced-sensing microscopy through cross-wavelength knowledge distillation](https://arxiv.org/abs/2612.12060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -100,7 +157,6 @@
 | [CTPD: Cross Tokenizer Preference Distillation](https://arxiv.org/abs/2601.11865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curriculum Learning-Guided Progressive Distillation in Large Language Models](https://arxiv.org/abs/2605.11260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CutClean: Neural Network Pruning for Privacy-Preserving Inference](https://doi.org/10.1007/978-3-032-31452-9_30) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cut Less, Fold More: Model Compression through the Lens of Projection Geometry](https://arxiv.org/abs/2602.18116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CVKD-UDA: Cross-View Knowledge Distillation for 3D Unsupervised Domain Adaptive Segmentation](https://arxiv.org/abs/2607.10087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cyberattack Detection in Virtualized Microgrids Using LightGBM and Knowledge-Distilled Classifiers](https://arxiv.org/abs/2601.03495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cyber-Secure Wearable, Ultra-Low-Power Networked Sensors for Soldier Health Monitoring: Insights from the CAPSARII project](https://doi.org/10.1016/j.micpro.2026.105355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -134,7 +190,6 @@
 | [DefoEye: Python-Based Software for Facilitating Time-Series InSAR Analysis of Sentinel-1 Remote-Sensing Data](https://arxiv.org/abs/2608.04915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Demystifying Low-Rank Knowledge Distillation in Large Language Models: Convergence, Generalization, and Information-Theoretic Guarantees](https://arxiv.org/abs/2603.22355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Demystifying On-Policy Distillation: Where Does the Teacher&#x27;s Advantage Live?](https://arxiv.org/abs/2610.19145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Demystifying When Pruning Works via Representation Hierarchies](https://arxiv.org/abs/2603.24652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Denoised Variance-Based Pruning with Optimal Brain Bias Compensation](https://arxiv.org/abs/2608.17657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Denoising deterministic networks using iterative Fourier transforms](https://arxiv.org/abs/2602.00790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Denoising-Enhanced Coarse-to-Fine Infrared Small Target Detection with Attention Prior-Guided Knowledge Distillation](https://arxiv.org/abs/2606.21956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -146,61 +201,6 @@
 | [Depth through Recurrence: Towards Ultra-Efficient On-Device ASR](https://arxiv.org/abs/2610.37833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DerMAE: Improving skin lesion classification through conditioned latent diffusion and MAE distillation](https://doi.org/10.1109/isbi61048.2026.11515400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detecting Miscitation on the Scholarly Web through LLM-Augmented Text-Rich Graph Learning](https://doi.org/10.1145/3774904.3792568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deterministic Differentiable Structured Pruning for Large Language Models](https://arxiv.org/abs/2603.08065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DEX: Digit-Level Early Exit for Energy-Efficient MSDF Neural Network Inference](https://arxiv.org/abs/2610.11748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiariZen Explained: A Tutorial for the Open Source State-of-the-Art Speaker Diarization Pipeline](https://arxiv.org/abs/2604.21507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diet Your LLM: Dimension-wise Global Pruning of LLMs via Merging Task-specific Importance Score](https://arxiv.org/abs/2603.23985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DiffCVE: Diffusion-based Compressed Video Enhancement](https://arxiv.org/abs/2607.07195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Difference Feature Map Distillation: Transferring Inter-Sample Relational Knowledge Towards Efficient Transformer-Based Tracking](https://doi.org/10.1109/iv66570.2026.11624050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diff-ES: Stage-wise Structural Diffusion Pruning via Evolutionary Search](https://arxiv.org/abs/2603.05105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DiffKD-DCIS: Predicting Upgrade of Ductal Carcinoma In Situ with Diffusion Augmentation and Knowledge Distillation](https://arxiv.org/abs/2601.01507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diff-KD: Diffusion-based Knowledge Distillation for Collaborative Perception under Corruptions](https://arxiv.org/abs/2604.02061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Digital Twin-Driven Communication-Efficient Federated Anomaly Detection for Industrial IoT](https://arxiv.org/abs/2601.01701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DINO-Mix: Distilling Foundational Knowledge with Cross-Domain CutMix for Semi-supervised Class-imbalanced Medical Image Segmentation](https://arxiv.org/abs/2602.07819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DIPA: Distilled Preconditioned Algorithms for Solving Imaging Inverse Problems](https://arxiv.org/abs/2605.15456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Directional Anchored Knowledge Distillation: Decoupling Input Difficulty from Target Reliability](https://arxiv.org/abs/2612.03713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DIS2: Disentanglement Meets Distillation with Classwise Attention for Robust Remote Sensing Segmentation under Missing Modalities](https://arxiv.org/abs/2601.13502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DisaggKD: Efficient Knowledge Distillation through Teacher-Student Disaggregation and a Fused Loss](https://arxiv.org/abs/2610.17644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discovering and Preserving Category Correlation Knowledge via Adaptive Reciprocal Knowledge Distillation](https://arxiv.org/abs/2609.13199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dispersion Loss Counteracts Embedding Condensation and Improves Generalization in Small Language Models](https://arxiv.org/abs/2602.00217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Displacement Preserving Relational Distillation for Robust Medical Segmentation](https://arxiv.org/abs/2607.04599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DISTAL: Distillation and Self-Supervised Pretraining for Structure-Agnostic Materials Property Prediction](https://arxiv.org/abs/2609.00059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DiSteal: Evaluating Unauthorised Distillation and Its Defences](https://arxiv.org/abs/2612.08698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distillation-based Layer Dropping (DLD): Effective End-to-end Framework for Dynamic Speech Networks](https://arxiv.org/abs/2601.16117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distillation of a Normalising Flow into a Compact Symbolic Expression for Real-Time Anomaly Detection at the LHC Level-1 Trigger](https://arxiv.org/abs/2611.30896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distillation of Foundation Models for Time-dependent PDEs](https://arxiv.org/abs/2608.11937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distillation of Tabular Foundation Models into Efficient Predictors](https://arxiv.org/abs/2610.01435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distillation Traps and Guards: A Calibration Knob for LLM Distillability](https://arxiv.org/abs/2604.18963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distillation with Errors: Sparse Unbiased Backpropagation for Knowledge Distillation](https://arxiv.org/abs/2611.27131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DistilledGemma: Balanced Efficiency-Accuracy for Person-Place Relation Extraction from Multilingual Historical Articles](https://arxiv.org/abs/2606.29130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilled Roads: Generalisable Road Network Extraction Across Sensors, Resolutions, and Region](https://arxiv.org/abs/2608.03407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DistillER: Knowledge Distillation in Entity Resolution with Large Language Models](https://arxiv.org/abs/2602.05452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DistillGuard: Evaluating Defenses Against LLM Knowledge Distillation](https://arxiv.org/abs/2603.07835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DistillGuard: Malicious NPM Package Detection and API Attack Chain Analysis via Static Graph and LLM Distillation](https://arxiv.org/abs/2609.28996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DistillH-Mamba: A Hypergraph-Mamba-Based Knowledge Distillation Model for Efficient Impact Fall Detection](https://doi.org/10.1109/jsen.2025.3620575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling 3D Spatial Reasoning into a Lightweight Vision-Language Model with CoT](https://arxiv.org/abs/2605.09719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling and Adapting: A Topology-Aware Framework for Zero-Shot Interaction Prediction in Multiplex Biological Networks](https://arxiv.org/abs/2603.06618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling Directional Verification](https://arxiv.org/abs/2610.00997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling first-principles accuracy into compact machine learning potentials for condensed-phase chemistry](https://arxiv.org/abs/2606.06848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling Large-Scale Machine Learning Interatomic Potentials to Predict Long-Timescale Electrolyte Transport Properties](https://arxiv.org/abs/2610.39513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling Latent Manifolds: Resolution Extrapolation by Variational Autoencoders](https://arxiv.org/abs/2603.14536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling Lexical Product Associations into Deep Transformers: An Extreme Multi-Label Approach for Natural Language E-Commerce Search](https://arxiv.org/abs/2609.26921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling Lightweight Domain Experts from Large ML Models by Identifying Relevant Subspaces](https://arxiv.org/abs/2601.05913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling Model-Inherent Reasoning Circuit for Large Language Models](https://arxiv.org/abs/2612.03091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling Tabular Foundation Models for Structured Health Data](https://arxiv.org/abs/2605.18702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling Temporal Coherence into 2D Networks for Transrectal Ultrasound Prostate Video Segmentation](https://arxiv.org/abs/2606.31198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling Text LMs into Speech-to-Speech LMs by Matching Internal Text Predictions](https://arxiv.org/abs/2610.17461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling the knowledge with quantum neural networks](https://arxiv.org/abs/2603.21586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling Time Series Foundation Models for Efficient Forecasting](https://arxiv.org/abs/2601.12785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling Token-Trained Models into Byte-Level Models](https://arxiv.org/abs/2602.01007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling universal machine-learning potentials for moiré lattices across one million atoms](https://arxiv.org/abs/2610.04115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling Vision-Language Models for On-Device Fire Understanding](https://arxiv.org/abs/2609.05782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling Vision Transformers for Distortion-Robust Representation Learning](https://arxiv.org/abs/2604.22529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling Visual Reasoning into Text Space](https://arxiv.org/abs/2609.34408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling What Matters: Confidence-Aware Selective Distillation for Large Language Models](https://arxiv.org/abs/2609.36734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DistillLens: Symmetric Knowledge Distillation Through Logit Lens](https://arxiv.org/abs/2602.13567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distill on a Diet: Efficient Knowledge Distillation via Learnable Data Pruning](https://arxiv.org/abs/2606.25488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributed Learning as a Service: The Developer&#x27;s Perspective](https://arxiv.org/abs/2609.31061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributionally Robust Recovery of Omitted Factors from Forecast Residuals with Application to Interest Rate Risk Management](https://arxiv.org/abs/2601.04608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diverse Image Priors for Black-box Data-free Knowledge Distillation](https://arxiv.org/abs/2604.25794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DKD-KAN: A Lightweight knowledge-distilled KAN intrusion detection framework, based on MLP and KAN](https://arxiv.org/abs/2603.03486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

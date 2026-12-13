@@ -4,6 +4,53 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Data-Free Privacy-Preserving for LLMs via Model Inversion and Selective Unlearning](https://arxiv.org/abs/2601.15595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data Synthesis and Parameter-Efficient Fine-Tuning for Low-Resource NMT: A Case Study on Q&#x27;eqchi&#x27; Mayan](https://doi.org/10.1007/978-3-032-37249-9_16) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DA-UCT: Self-Supervised Domain-Adaptive Ultrasound Computed Tomography for Rapid Musculoskeletal Sound Speed Reconstruction](https://arxiv.org/abs/2605.25024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [&quot;Dear LLaVA, Please Drive&quot;: A Depth-Aware Vision-Language Agent for Closed-Loop Robotic Control](https://arxiv.org/abs/2609.22925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Debiasing LLMs by Fine-tuning](https://arxiv.org/abs/2604.02921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoding Pedestrian Crossing Intention from Egocentric Vision via Vision Language Models](https://arxiv.org/abs/2606.09142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeCoFlow: Structural Decomposition of Normalizing Flows for Continual Anomaly Detection](https://doi.org/10.1007/978-3-032-37092-1_5) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decomposing and Composing: Towards Efficient Vision-Language Continual Learning via Rank-1 Expert Pool in a Single LoRA](https://arxiv.org/abs/2601.22828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoupled and Distilled: Task-Adaptive LoRA-Teachers with Ensemble Knowledge Transfer for Few-Shot Class-Incremental Learning](https://doi.org/10.1016/j.neucom.2026.135200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoupled Smart Contract Audits: Lightweight LLM Framework via Distillation and Aggregation](https://arxiv.org/abs/2606.03128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeepForestSound: a multi-species automatic detector for passive acoustic monitoring in African tropical forests, a case study in Kibale National Park](https://doi.org/10.1109/ijcnn69854.2026.11728993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep LoRA-Unfolding Networks for Image Restoration](https://arxiv.org/abs/2602.18697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Reprogramming Distillation for Medical Foundation Models](https://arxiv.org/abs/2605.04447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeepTable: Structural Attention Biases and Tree Path Encoding for Hierarchical Table Understanding](https://arxiv.org/abs/2609.07707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeLo: Dual Decomposed Low-Rank Experts Collaboration for Continual Missing Modality Learning](https://arxiv.org/abs/2603.01632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Democratizing AI with Small Language Models: Structured Benchmarking and Parameter-Efficient Fine-Tuning for Local Deployment](https://arxiv.org/abs/2607.16202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Demonstration of Adapt4Me: An Uncertainty-Aware Authoring Environment for Personalizing Automatic Speech Recognition to Non-normative Speech](https://arxiv.org/abs/2603.20112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Depth Completion as Parameter-Efficient Test-Time Adaptation](https://arxiv.org/abs/2602.14751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DepthPilot: From Controllability to Interpretability in Colonoscopy Video Generation](https://arxiv.org/abs/2604.26232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DermaFlux: Synthetic Skin Lesion Generation with Rectified Flows for Enhanced Image Classification](https://arxiv.org/abs/2603.16392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting CSAM Text-to-Image LoRAs From Weights](https://arxiv.org/abs/2607.25750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detection Is Not Early Warning: Evaluating Token-Level Alarms on Language Model Failures](https://arxiv.org/abs/2611.16803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detection of Illicit Content on Online Marketplaces using Large Language Models](https://arxiv.org/abs/2603.04707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Developing an ESG-Oriented Large Language Model through ESG Practices](https://arxiv.org/abs/2603.20480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Development and Preliminary Evaluation of a Domain-Specific Large Language Model for Tuberculosis Care in South Africa](https://arxiv.org/abs/2604.19776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dialectics of Alignment: Harnessing Unsafe Knowledge for Dynamic Safety Routing](https://arxiv.org/abs/2606.00686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DICL-Qwen3VL: Decoupled Confidence Calibration for Interpretable Workwear Detection](https://arxiv.org/abs/2610.22929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differentiable Surrogate for Detector Simulation and Design with Diffusion Models](https://doi.org/10.1088/2632-2153/ae5c56) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differentially Private Clustered Federated Learning with Privacy-Preserving Initialization and Normality-Driven Aggregation](https://arxiv.org/abs/2604.20596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differentially Private Contrastive Learning via Bounding Group-level Contribution](https://arxiv.org/abs/2604.26467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Diffu-LoRA: A Novel Low-Rank Adaptation for Personalized Diffusion Models](https://arxiv.org/abs/2610.10550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DinoDental: Benchmarking DINOv3 as a Unified Vision Encoder for Dental Image Analysis](https://arxiv.org/abs/2603.28297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DINOFAS: Bonafide-Centric Representation Learning for Face Anti-Spoofing](https://arxiv.org/abs/2611.02756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DINO-GFSA: Geo-Localization via Semantic Gated Fusion and Mamba-based Sequential Aggregation](https://arxiv.org/abs/2606.00784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Direction or Magnitude? Learning Scalars over Task-Calibrated Directions](https://arxiv.org/abs/2611.17784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discovering Undisclosed Concepts in LoRA Adapters for Diffusion-Based AIGC Models](https://arxiv.org/abs/2610.18990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disentangle to create: Architecture-level disentangled diffusion model for few-shot Chinese font generation](https://doi.org/10.1016/j.neunet.2026.109825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disentangling Task Conflicts in Multi-Task LoRA via Orthogonal Gradient Projection](https://arxiv.org/abs/2601.09684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distilling Aggregate Mobility Statistics into a Language Model Policy for Post-Event Crowd Simulation](https://doi.org/10.1145/3841645.3843407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distilling LLM Ensemble Annotations for Weakly Supervised Malware Classification Using QLoRA](https://arxiv.org/abs/2604.02490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distilling Safe LLM Systems via Soft Prompts for On Device Settings](https://arxiv.org/abs/2606.09388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distinguishing Initial-Condition and Model Error Using Machine-Learning Weather Models](https://arxiv.org/abs/2611.05592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributional Energy-Based Models for Uncertainty-Aware Structured LLM Reasoning](https://arxiv.org/abs/2605.18871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dive Into the Implicit Biases of Low-rank Vision-language Alignment](https://arxiv.org/abs/2607.08194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DIY Customized Speech Recognition for a Person with Speech Disabilities](https://arxiv.org/abs/2611.11327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DocTalk: Enhancing Medical Knowledge Retrieval via Fine-tuned Large Language Models with Chain-of-Thought Reasoning for Robust Clinical Decision Support](https://arxiv.org/abs/2610.34871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Doc-to-LoRA Analysis: Query Conditioning, Wrong Facts, and Distractor Interference](https://arxiv.org/abs/2611.30825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Adaptation through Synthetic Data: Fine-Tuning Large Language Models for German Law](https://arxiv.org/abs/2601.14160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation Without the Compute Burden for Efficient Whole Slide Image Analysis](https://arxiv.org/abs/2603.15774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Agnostic Neural Topic Modeling with Contextual Token-Level Semantic Graph Representation](https://arxiv.org/abs/2608.16269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -59,14 +106,12 @@
 | [Encoder Awakening via Adapters: Effective Domain-Adaptive Fine-tuning of Speech-LLMs](https://arxiv.org/abs/2609.17981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EndoComparer: Comparative Surgical Video Question Answering with Pseudo-Siamese Visual Adaptation and Perceive-then-Compare Reasoning](https://arxiv.org/abs/2611.19578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy- and Memory-Efficient PEFT Methods for Personalized On-Device SLMs on Consumer GPUs](https://arxiv.org/abs/2608.04488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy-Structured Low-Rank Adaptation for Continual Learning](https://arxiv.org/abs/2605.27482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhanced LLM Reasoning by Optimizing Reward Functions with Search-Driven Reinforcement Learning](https://arxiv.org/abs/2605.02073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancement of E-commerce Sponsored Search Relevancy with LLM](https://arxiv.org/abs/2607.03886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Automated Essay Scoring With Three Techniques: Two-Stage Fine-Tuning, Score Alignment, and Self-Training](https://doi.org/10.1109/access.2026.3718177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Efficiency and Performance in Deepfake Audio Detection through Neuron-level Dropin &amp; Neuroplasticity Mechanisms](https://arxiv.org/abs/2603.24343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Law-Enforcement Audio Transcription: A LoRA-Based Adaptation of Whisper for BWC Footage](https://arxiv.org/abs/2607.27245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Linguistic Generalization of VLA: Fine-Tuning OpenVLA via Synthetic Instruction Augmentation](https://arxiv.org/abs/2603.16044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing LLMs for Graph Tasks via Graph-aware LoRA Generation](https://arxiv.org/abs/2606.22429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EpiHydra : Robust Multi-Clock Epigenetic Age Estimation via Foundation Model Adaptation](https://doi.org/10.64898/2026.12.08.771391) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
 | [EpiLoRA: Fusing Many LoRA Adapters into Low-Precision GEMMs for Serving and RL](https://arxiv.org/abs/2611.03899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Epistemic Uncertainty for Test-Time Discovery](https://arxiv.org/abs/2605.11328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -131,7 +176,6 @@
 | [FedReCall: Recalling Client-Specific Directions in Federated LoRA Fine-tuning](https://arxiv.org/abs/2612.01189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedSmoothLoRA: Toward Smoother and Faster Convergence in Federated Low-Rank Adaptation](https://arxiv.org/abs/2605.29460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedSpy-LLM: Towards Scalable and Generalizable Data Reconstruction Attacks from Gradients on LLMs](https://arxiv.org/abs/2604.06297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedTreeLoRA: Reconciling Statistical and Functional Heterogeneity in Federated LoRA Fine-Tuning](https://arxiv.org/abs/2603.13282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedUMM: A General Framework for Federated Learning with Unified Multimodal Models](https://arxiv.org/abs/2601.15390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Continual Learning for 3D Brain MRI with Frozen Foundation Models](https://arxiv.org/abs/2602.23533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Domain Incremental Learning via Continual Vision-Language Consolidation](https://arxiv.org/abs/2606.30190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -153,7 +197,6 @@
 | [Fine-tuning MLIP foundation models: strategies for accuracy and transferability](https://arxiv.org/abs/2606.12704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-Tuning Models for Automated Code Review Feedback](https://arxiv.org/abs/2605.12610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-tuning Multi-modal LLMs with ART: Art-based Reinforcement Training](https://arxiv.org/abs/2606.11854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Tuning of Transformer models with Frames](https://arxiv.org/abs/2608.26430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-tuning Pre-trained Vision-Language Models in a Human-Annotation-Free Manner](https://arxiv.org/abs/2602.04337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-Tuning Small Language Models for Solution-Oriented Windows Event Log Analysis](https://arxiv.org/abs/2605.06330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need](https://arxiv.org/abs/2611.23676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -161,46 +204,3 @@
 | [FirstPass: Grounding AI Scientific Judgment in Multi-Round Editorial Outcomes](https://arxiv.org/abs/2606.20769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FISGuard: Defending Against Membership Inference via Fixed Input Subspaces](https://arxiv.org/abs/2608.27836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fisher-Guided Progressive Parameter Selection for Adaptive Fine-Tuning](https://arxiv.org/abs/2606.10196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FishRoPE: Projective Rotary Position Embeddings for Omnidirectional Visual Perception](https://arxiv.org/abs/2604.10391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning](https://arxiv.org/abs/2611.41732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FLeX: Fourier-based Low-rank EXpansion for multilingual transfer](https://arxiv.org/abs/2604.06253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flexi-LoRA with Input-Adaptive Ranks: Efficient Finetuning for Speech and Reasoning Tasks](https://arxiv.org/abs/2605.01959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FlexLoRA: Entropy-Guided Flexible Low-Rank Adaptation](https://arxiv.org/abs/2601.22905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FlexMoRE: A Flexible Mixture of Rank-heterogeneous Experts for Efficient Federatedly-trained Large Language Models](https://arxiv.org/abs/2602.08818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FLoKD: Adaptive Knowledge Distillation for Federated Low-Rank LLM over Wireless Networks](https://arxiv.org/abs/2609.13580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FLoRG: Federated Fine-tuning with Low-rank Gram Matrices and Procrustes Alignment](https://arxiv.org/abs/2602.17095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FlowComposer: Composable Flows for Compositional Zero-Shot Learning](https://arxiv.org/abs/2603.16641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fog Computing and Large Language Models: A vision for mutual beneficiaries](https://doi.org/10.1109/mc.2026.3708686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FOLBench: A Logic-Grounded Evaluation Suite for Evaluating Open-Ended Responses using Graph-Based Semantic Metrics on First-Order Logic form of Natural Language](https://arxiv.org/abs/2611.38479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Follow the Norm: Accounting for Fine-Tuning and Prompt Effects on Model Rationales](https://arxiv.org/abs/2608.13250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FoRA: Fisher-orthogonal Rank Adaptation for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2605.29317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Forecasting Associations, Not Interventions: A Preregistered Causal Audit of Covariate-Aware Time Series Foundation Models](https://arxiv.org/abs/2610.31869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ForkKV: Scaling Multi-LoRA Agent Serving via Copy-on-Write Disaggregated KV Cache](https://arxiv.org/abs/2604.06370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Formalising the Logit Shift Induced by LoRA: A Technical Note](https://arxiv.org/abs/2604.20313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Forward versus Backward: Comparing Reasoning Objectives in Direct Preference Optimization](https://arxiv.org/abs/2601.07199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Foundation and Multimodal Large Language Models for Face Presentation and Morph Attack Detection](https://arxiv.org/abs/2608.29802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Foundation models for discovering robust biomarkers of neurological disorders from dynamic functional connectivity](https://arxiv.org/abs/2604.22018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FourierMoE: Fourier Mixture-of-Experts Adaptation of Large Language Models](https://arxiv.org/abs/2604.01762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FourTune: Towards Fully 4-Bit Efficient Post-Training for Diffusion Models](https://arxiv.org/abs/2607.05711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FOVI: A biologically-inspired foveated interface for deep vision models](https://arxiv.org/abs/2602.03766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frame2Freq: Spectral Adapters for Fine-Grained Video Understanding](https://arxiv.org/abs/2602.18977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FRAME: Learning the Adaptation Domain with a Mixture of Fractional-Fourier Experts](https://arxiv.org/abs/2607.00162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frames2LoRA: Parametric Video Internalization for Vision-Language Models](https://arxiv.org/abs/2606.04351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FraQ: Efficient Coordinate-Space Recompression for Federated Low-Rank Adaptation](https://arxiv.org/abs/2608.03605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Free the Language Model From the Vision Encoder: Semantic Serialization as a Perception Interface for Small Language Models](https://arxiv.org/abs/2609.29601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Freeze the Decoder, Heal the Encoder: Parameter-Efficient Adaptation for SVD-Based KV-Cache Compression](https://arxiv.org/abs/2610.10552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frequency Adapter with SAM for Generalized Medical Image Segmentation](https://arxiv.org/abs/2605.09925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frequency-Aware Continual Learning for Smart Contract Vulnerability Detection with Large Language Models](https://arxiv.org/abs/2608.19680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frequency Routing and Identity Conditioning for Thermal-to-Visible Face Translation](https://arxiv.org/abs/2610.17859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frequency Switching Mechanism for Parameter-E!cient Multi-Task Learning](https://arxiv.org/abs/2603.21111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FRISM: Fine-Grained Reasoning Injection via Subspace-Level Model Merging for Vision–Language Models](https://arxiv.org/abs/2601.21187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From 12 to 200 Demonstrations: How ACT, Diffusion Policy, SmolVLA and $π_{0.5}$ Scale on a Low-Cost Arm](https://arxiv.org/abs/2610.37170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Artefact to Insight: Efficient Low-Rank Adaptation of BrushNet for Scanning Probe Microscopy Image Restoration](https://arxiv.org/abs/2603.14850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Bilinear to Linear: Differentially Private Federated LoRA via Low-Dimensional Parameterization](https://arxiv.org/abs/2609.26091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Brute Force to Semantic Insight: Performance-Guided Data Transformation Design with LLMs](https://arxiv.org/abs/2601.03808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Classification to Generation: Vision-Language Models for Roman Imperial Coin Description](https://arxiv.org/abs/2611.14821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Documents to Reasoning: A Validated Synthetic Data Pipeline and Semantic-Aware Fine-Tuning for Financial Numerical Reasoning](https://arxiv.org/abs/2608.27919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Experts to Sub-experts: Fine-grained Parameter-Efficient Fine-Tuning for MoE LLMs](https://arxiv.org/abs/2609.25655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Generalization to Adaptation: Rolling-Origin Subject-Specific Continual Learning for EEG Foundation Models](https://arxiv.org/abs/2612.12572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Granular Revision Operations to Meaningful Revision Units: Evaluating LLMs for Revision Boundary Detection](https://arxiv.org/abs/2609.33720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From LoRA to Language: Recovering Skill Documents from Adapters](https://arxiv.org/abs/2611.09454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

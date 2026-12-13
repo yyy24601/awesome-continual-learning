@@ -1,11 +1,11 @@
 {
   "application": {
     "anchor_with_identity_flag_retained": 4,
-    "existing_venue_conflict": 41,
-    "official_matches": 2394
+    "existing_venue_conflict": 43,
+    "official_matches": 4711
   },
   "arxiv_journal_ref_hints": 2757,
-  "evidence_titles": 2372,
+  "evidence_titles": 4603,
   "note": "Official proceedings match uses exact normalized title and compatible year; anchor entries also carry arXiv IDs. Author-reported journal references remain hints; no claim all venues are confirmed. Source catalogs remain unchanged; evidence overlay is applied in the browser.",
   "source_attempts_this_run": 23,
   "sources": {
@@ -123,37 +123,73 @@
       "error": "ValueError",
       "http_status": null,
       "state": "error",
-      "utc": "2026-12-13T09:22:43.961286+00:00"
+      "utc": "2026-12-13T10:23:10.320863+00:00"
+    },
+    "https://openaccess.thecvf.com/CVPR2018.py": {
+      "error": "ValueError",
+      "http_status": null,
+      "state": "error",
+      "utc": "2026-12-13T10:22:58.113530+00:00"
+    },
+    "https://openaccess.thecvf.com/CVPR2018.py?day=all": {
+      "error": "ValueError",
+      "http_status": null,
+      "state": "error",
+      "utc": "2026-12-13T10:22:59.660784+00:00"
     },
     "https://openaccess.thecvf.com/CVPR2018?day=all": {
       "error": "ValueError",
       "http_status": null,
       "state": "error",
-      "utc": "2026-12-13T09:23:07.727065+00:00"
+      "utc": "2026-12-13T10:23:20.855601+00:00"
     },
     "https://openaccess.thecvf.com/CVPR2019": {
       "error": "ValueError",
       "http_status": null,
       "state": "error",
-      "utc": "2026-12-13T09:22:45.277629+00:00"
+      "utc": "2026-12-13T10:23:11.642238+00:00"
+    },
+    "https://openaccess.thecvf.com/CVPR2019.py": {
+      "error": "ValueError",
+      "http_status": null,
+      "state": "error",
+      "utc": "2026-12-13T10:23:01.224698+00:00"
+    },
+    "https://openaccess.thecvf.com/CVPR2019.py?day=all": {
+      "error": "ValueError",
+      "http_status": null,
+      "state": "error",
+      "utc": "2026-12-13T10:23:02.780382+00:00"
     },
     "https://openaccess.thecvf.com/CVPR2019?day=all": {
       "error": "ValueError",
       "http_status": null,
       "state": "error",
-      "utc": "2026-12-13T09:23:05.100909+00:00"
+      "utc": "2026-12-13T10:23:18.226111+00:00"
     },
     "https://openaccess.thecvf.com/CVPR2020": {
       "error": "ValueError",
       "http_status": null,
       "state": "error",
-      "utc": "2026-12-13T09:22:46.588830+00:00"
+      "utc": "2026-12-13T10:23:12.961943+00:00"
+    },
+    "https://openaccess.thecvf.com/CVPR2020.py": {
+      "error": "ValueError",
+      "http_status": null,
+      "state": "error",
+      "utc": "2026-12-13T10:23:04.333178+00:00"
+    },
+    "https://openaccess.thecvf.com/CVPR2020.py?day=all": {
+      "error": "ValueError",
+      "http_status": null,
+      "state": "error",
+      "utc": "2026-12-13T10:23:05.887741+00:00"
     },
     "https://openaccess.thecvf.com/CVPR2020?day=all": {
       "error": "ValueError",
       "http_status": null,
       "state": "error",
-      "utc": "2026-12-13T09:23:03.792361+00:00"
+      "utc": "2026-12-13T10:23:16.915646+00:00"
     },
     "https://openaccess.thecvf.com/CVPR2021?day=all": {
       "matched_catalog_titles": 68,
@@ -199,13 +235,25 @@
       "error": "ValueError",
       "http_status": null,
       "state": "error",
-      "utc": "2026-12-13T09:22:47.901712+00:00"
+      "utc": "2026-12-13T10:23:14.284136+00:00"
+    },
+    "https://openaccess.thecvf.com/ICCV2019.py": {
+      "error": "ValueError",
+      "http_status": null,
+      "state": "error",
+      "utc": "2026-12-13T10:23:07.452806+00:00"
+    },
+    "https://openaccess.thecvf.com/ICCV2019.py?day=all": {
+      "error": "ValueError",
+      "http_status": null,
+      "state": "error",
+      "utc": "2026-12-13T10:23:09.003472+00:00"
     },
     "https://openaccess.thecvf.com/ICCV2019?day=all": {
       "error": "ValueError",
       "http_status": null,
       "state": "error",
-      "utc": "2026-12-13T09:23:06.415088+00:00"
+      "utc": "2026-12-13T10:23:19.539712+00:00"
     },
     "https://openaccess.thecvf.com/ICCV2021?day=all": {
       "matched_catalog_titles": 45,
@@ -230,6 +278,30 @@
       "utc": "2026-12-13T08:37:55.794033+00:00",
       "venue": "ICCV",
       "year": 2025
+    },
+    "https://proceedings.iclr.cc/paper_files/paper/2024": {
+      "matched_catalog_titles": 100,
+      "state": "parsed",
+      "titles": 2260,
+      "utc": "2026-12-13T10:22:48.519596+00:00",
+      "venue": "ICLR",
+      "year": 2024
+    },
+    "https://proceedings.iclr.cc/paper_files/paper/2025": {
+      "matched_catalog_titles": 214,
+      "state": "parsed",
+      "titles": 3703,
+      "utc": "2026-12-13T10:22:45.819694+00:00",
+      "venue": "ICLR",
+      "year": 2025
+    },
+    "https://proceedings.iclr.cc/paper_files/paper/2026": {
+      "matched_catalog_titles": 517,
+      "state": "parsed",
+      "titles": 5351,
+      "utc": "2026-12-13T10:22:42.304212+00:00",
+      "venue": "ICLR",
+      "year": 2026
     },
     "https://proceedings.mlr.press/v119/": {
       "matched_catalog_titles": 30,
@@ -278,6 +350,22 @@
       "utc": "2026-12-13T08:38:47.864012+00:00",
       "venue": "ICML",
       "year": 2025
+    },
+    "https://proceedings.mlr.press/v306/": {
+      "matched_catalog_titles": 1014,
+      "state": "parsed",
+      "titles": 6552,
+      "utc": "2026-12-13T10:22:55.366082+00:00",
+      "venue": "ICML",
+      "year": 2026
+    },
+    "https://proceedings.mlr.press/v48/": {
+      "matched_catalog_titles": 5,
+      "state": "parsed",
+      "titles": 322,
+      "utc": "2026-12-13T10:22:56.529922+00:00",
+      "venue": "ICML",
+      "year": 2016
     },
     "https://proceedings.mlr.press/v70/": {
       "matched_catalog_titles": 12,
@@ -387,7 +475,15 @@
       "error": "ValueError",
       "http_status": null,
       "state": "error",
-      "utc": "2026-12-13T09:22:49.297456+00:00"
+      "utc": "2026-12-13T10:23:15.598240+00:00"
+    },
+    "https://proceedings.neurips.cc/paper_files/paper/2025/vol38-main-conference": {
+      "matched_catalog_titles": 381,
+      "state": "parsed",
+      "titles": 5286,
+      "utc": "2026-12-13T10:22:53.564022+00:00",
+      "venue": "NeurIPS",
+      "year": 2025
     },
     "https://www.ecva.net/papers.php": {
       "matched_catalog_titles": 236,
@@ -398,5 +494,5 @@
       "year": 2024
     }
   },
-  "utc": "2026-12-13T09:23:10.114133+00:00"
+  "utc": "2026-12-13T10:23:22.372164+00:00"
 }

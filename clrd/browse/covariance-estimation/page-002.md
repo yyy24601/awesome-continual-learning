@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [InvarOrd: Self-Supervised Ordinal Knowledge Distillation with Rank-Invariant Alignment for Label-Efficient Cross-Species Hyperspectral Fish Freshness Assessment](https://arxiv.org/abs/2611.19472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Conditional Maximum Likelihood Estimation of Beta Regression for Panel Data with Higher-Order Autoregressive Errors](https://arxiv.org/abs/2609.26226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Learning of Covariance Estimation and White Noise Gain for Robust MVDR Beamforming](https://arxiv.org/abs/2606.24137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Language as a Sensor: Calibrated Spatial Belief Estimation in 3D Scenes from Natural Language](https://arxiv.org/abs/2606.08666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Large Covariance Matrix Estimation by Penalized Log‐Det Heuristics](https://doi.org/10.1002/sam.70115) | 2026 | Statistical Analysis and Data Mining The ASA Data Science Journal | — | — | Metadata verified | metadata_api |
+| [Lean 4 formalization of &quot;Robust Mean Estimation With Auxiliary Samples&quot; (arXiv:2501.18095)](https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2501.18095) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
+| [Learning Arbitrary Finite Gaussian Location Mixtures](https://doi.org/10.5281/zenodo.23385522) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Learning Geometry-Aware Virtual Fixtures From Sparse Demonstrations](https://arxiv.org/abs/2609.32958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Mixture Models via Efficient High-dimensional Sparse Fourier Transforms](https://arxiv.org/abs/2601.05157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Moment Maps for Continuous-Time Markov Chains under Monte Carlo Noise](https://arxiv.org/abs/2606.18409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -161,7 +168,6 @@
 | [Binary Outcome Models with Extreme Covariates: Estimation and Prediction](https://arxiv.org/abs/2502.16041) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cellwise and Casewise Robust Covariance in High Dimensions](https://doi.org/10.1080/10618600.2026.2776082) | 2025 | Journal of Computational and Graphical Statistics | — | — | Conflict | metadata_api |
 | [Compressive Toeplitz Covariance Estimation From Few-Bit Quantized Measurements With Applications to DOA Estimation](https://arxiv.org/abs/2512.22527) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conditionally Whitened Generative Models for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2509.20928) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confidence Intervals for Conditional Covariances of Natural Frequencies](https://arxiv.org/abs/2509.26348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance based estimates of near-boundary diapycnal upwelling in a submarine canyon](https://arxiv.org/abs/2508.05679) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance Estimation for Matrix-variate Data via Fixed-rank Core Covariance Geometry](https://arxiv.org/abs/2512.01070) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Inference in pseudo-observation-based regression using (biased) covariance estimation and naive bootstrapping](https://arxiv.org/abs/2510.06815) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference on covariance structure in high-dimensional multi-view data](https://arxiv.org/abs/2509.02772) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Score-Based Diffusion Models with Machine Learning-Enhanced Localization for Advanced Data Assimilation in Geological Carbon Storage](https://arxiv.org/abs/2511.05266) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Investment Portfolio Optimization Based on Modern Portfolio Theory and Deep Learning Models](https://arxiv.org/abs/2508.14999) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint State and Noise Covariance Estimation](https://arxiv.org/abs/2502.04584) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Kronecker sum covariance models for spatio-temporal data](https://arxiv.org/abs/2502.02848) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Shared and Source-specific Subspaces across Multiple Data Sources for Functional Data](https://arxiv.org/abs/2510.13010) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Linear Dimensionality Reduction for Word Embeddings in Tabular Data Classification](https://arxiv.org/abs/2509.12346) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Local Interaction Autoregressive Model for High Dimension Time Series Data](https://arxiv.org/abs/2511.09542) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

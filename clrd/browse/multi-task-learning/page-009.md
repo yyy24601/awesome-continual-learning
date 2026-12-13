@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Static for Dynamic: Towards a Deeper Understanding of Dynamic Facial Expressions Using Static Expression Data](https://doi.org/10.1109/taffc.2025.3623135) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Inference on High Dimensional Gaussian Graphical Regression Models](https://arxiv.org/abs/2411.01588) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Streamlined Transmission: A Semantic-Aware XR Deployment Framework Enhanced by Generative AI](https://arxiv.org/abs/2404.06182) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StreamSpeech: Simultaneous Speech-to-Speech Translation with Multi-task Learning](https://arxiv.org/abs/2406.03049) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structure-aware Fine-tuning for Code Pre-trained Models](https://arxiv.org/abs/2404.07471) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [STTATTS: Unified Speech-To-Text And Text-To-Speech Model](https://arxiv.org/abs/2410.18607) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -12,8 +15,6 @@
 | [SurgeryV2: Bridging the Gap Between Model Merging and Multi-Task Learning with Deep Representation Surgery](https://arxiv.org/abs/2410.14389) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Survey on Large Language Model-Enhanced Reinforcement Learning: Concept, Taxonomy, and Methods](https://doi.org/10.1109/tnnls.2024.3497992) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SwinMTL: A Shared Architecture for Simultaneous Depth Estimation and Semantic Segmentation from Monocular Camera Images](https://arxiv.org/abs/2403.10662) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Swiss Army Knife: Synergizing Biases in Knowledge from Vision Foundation Models for Multi-Task Learning](https://arxiv.org/abs/2410.14633) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SynCL: A Synergistic Training Strategy with Instance-Aware Contrastive Learning for End-to-End Multi-Camera 3D Tracking](https://arxiv.org/abs/2411.06780) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SYNCS: Synthetic Data and Contrastive Self-Supervised Training for Central Sulcus Segmentation](https://arxiv.org/abs/2403.15121) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synergistic Learning with Multi-Task DeepONet for Efficient PDE Problem Solving](https://doi.org/10.1016/j.neunet.2024.107113) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synergistic pathways of modulation enable robust task packing within neural dynamics](https://arxiv.org/abs/2408.01316) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -62,7 +63,6 @@
 | [UniCoder: Scaling Code Large Language Model via Universal Code](https://arxiv.org/abs/2406.16441) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UnifiedRL: A Reinforcement Learning Algorithm Tailored for Multi-Task Fusion in Large-Scale Recommender Systems](https://arxiv.org/abs/2404.17589) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified View of Grokking, Double Descent and Emergent Abilities: A Perspective from Circuits Competition](https://arxiv.org/abs/2402.15175) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UniGEM: A Unified Approach to Generation and Property Prediction for Molecules](https://arxiv.org/abs/2410.10516) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniRQR: A Unified Model for Retrieval Decision, Query, and Response Generation in Internet-Based Knowledge Dialogue Systems](https://arxiv.org/abs/2401.06811) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniZero: Generalized and Efficient Planning with Scalable Latent World Models](https://arxiv.org/abs/2406.10667) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unleashing the Power of Multi-Task Learning: A Comprehensive Survey Spanning Traditional, Deep, and Pretrained Foundation Model Eras](https://arxiv.org/abs/2404.18961) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,79 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Attackers Strike Back? Not Anymore -- An Ensemble of RL Defenders Awakens for APT Detection](https://arxiv.org/abs/2508.19072) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attentional Graph Meta-Learning for Indoor Localization Using Extremely Sparse Fingerprints](https://arxiv.org/abs/2504.04829) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attention Schema-based Attention Control (ASAC): A Cognitive-Inspired Approach for Attention Management in Transformers](https://arxiv.org/abs/2509.16058) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AugFL: Augmenting Federated Learning with Pretrained Models](https://arxiv.org/abs/2503.02154) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Unified Information-Theoretic Framework for Meta-Learning Generalization](https://arxiv.org/abs/2501.15559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Unified Model for Human Mobility Generation in Natural Disasters](https://arxiv.org/abs/2511.01928) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Universal Banach--Bregman Framework for Stochastic Iterations: Unifying Stochastic Mirror Descent, Learning and LLM Training](https://arxiv.org/abs/2509.14216) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automated Grading of Students&#x27; Handwritten Graphs: A Comparison of Meta-Learning and Vision-Large Language Models](https://arxiv.org/abs/2507.03056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automated Machine Learning for Unsupervised Tabular Tasks](https://arxiv.org/abs/2510.07569) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automated Motion Artifact Check for MRI (AutoMAC-MRI): An Interpretable Framework for Motion Artifact Detection and Severity Assessment](https://arxiv.org/abs/2512.15315) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AutoML for Multi-Class Anomaly Compensation of Sensor Drift](https://arxiv.org/abs/2502.19180) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Autonomous state-space segmentation for Deep-RL sparse reward scenarios](https://arxiv.org/abs/2504.03420) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AutoSynth: Automated Workflow Optimization for High-Quality Synthetic Dataset Generation via Monte Carlo Tree Search](https://arxiv.org/abs/2511.09488) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Balancing Sparse RNNs with Hyperparameterization Benefiting Meta-Learning](https://arxiv.org/abs/2509.15057) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Banach neural operator for Navier-Stokes equations](https://doi.org/10.1063/5.0284818) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Basis-Oriented Low-rank Transfer for Few-Shot and Test-Time Adaptation](https://arxiv.org/abs/2512.02441) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Experimental Design for Model Discrepancy Calibration: An Auto-Differentiable Ensemble Kalman Inversion Approach](https://doi.org/10.1016/j.jcp.2025.114469) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Inverse Physics for Neuro-Symbolic Robot Learning](https://arxiv.org/abs/2506.08756) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Portfolio Optimization by Predictive Synthesis](https://arxiv.org/abs/2510.07180) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Classical, Deep, and Generative Models for Human Activity Recognition](https://arxiv.org/abs/2501.08471) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking for Practice: Few-Shot Time-Series Crop-Type Classification on the EuroCropsML Dataset](https://doi.org/10.1016/j.ophoto.2026.100117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond prior knowledge: The predictive role of knowledge-building in Tutor Learning](https://arxiv.org/abs/2508.18545) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Single-Step Updates: Reinforcement Learning of Heuristics with Limited-Horizon Search](https://arxiv.org/abs/2511.10264) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Statistical Learning: Exact Learning Is Essential for General Intelligence](https://arxiv.org/abs/2506.23908) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Visual Cues: Leveraging General Semantics as Support for Few-Shot Segmentation](https://arxiv.org/abs/2511.16435) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bhargava Cube--Inspired Quadratic Regularization for Structured Neural Embeddings](https://arxiv.org/abs/2512.11392) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bilevel gradient methods and the Morse parametric qualification condition](https://arxiv.org/abs/2502.09074) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bi-level Meta-Policy Control for Dynamic Uncertainty Calibration in Evidential Deep Learning](https://arxiv.org/abs/2510.08938) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bi-Level Optimization for Generative Recommendation: Bridging Tokenization and Generation](https://doi.org/10.1145/3805712.3809632) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Biomarker Integration and Biosensor Technologies Enabling AI-Driven Insights into Biological Aging](https://arxiv.org/abs/2508.20150) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BlackGoose Rimer: Harnessing RWKV-7 as a Simple yet Superior Replacement for Transformers in Large-Scale Time Series Modeling](https://arxiv.org/abs/2503.06121) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boosting Adversarial Transferability via Ensemble Non-Attention](https://arxiv.org/abs/2511.08937) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bottom-Up Reputation Promotes Cooperation with Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2502.01971) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Breath as a biomarker: A survey of contact and contactless applications and approaches in respiratory monitoring](https://doi.org/10.1016/j.smhl.2025.100579) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Lifelong and Multi-Task Representation Learning via Algorithm and Complexity Measure](https://arxiv.org/abs/2511.01847) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Pattern-Aware Complexity with NP-Hard Optimization: A Unifying Framework and Empirical Study](https://doi.org/10.5281/zenodo.15006676) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Calibrating Wireless AI via Meta-Learned Context-Dependent Conformal Prediction](https://arxiv.org/abs/2501.14566) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAMeL: Cross-modality Adaptive Meta-Learning for Text-based Person Retrieval](https://arxiv.org/abs/2504.18782) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Gradient Descent Simulate Prompting?](https://arxiv.org/abs/2506.20989) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Synthetic Data be Fair and Private? A Comparative Study of Synthetic Data Generation and Fairness Algorithms](https://arxiv.org/abs/2501.01785) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can you see how I learn? Human observers&#x27; inferences about Reinforcement Learning agents&#x27; learning processes](https://arxiv.org/abs/2506.13583) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Capability-Aware Shared Hypernetworks for Flexible Heterogeneous Multi-Robot Coordination](https://arxiv.org/abs/2501.06058) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Category-level Meta-learned NeRF Priors for Efficient Object Mapping](https://arxiv.org/abs/2503.01582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal Machine Learning for Surgical Interventions](https://doi.org/10.26599/bdma.2025.9020093) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal-Symbolic Meta-Learning (CSML): Inducing Causal World Models for Few-Shot Generalization](https://arxiv.org/abs/2509.12387) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CBIL: Collective Behavior Imitation Learning for Fish from Real Videos](https://doi.org/10.1145/3687904) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CC-LEARN: Cohort-based Consistency Learning](https://arxiv.org/abs/2506.15662) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CCoMAML: Efficient Cattle Identification Using Cooperative Model-Agnostic Meta-Learning](https://arxiv.org/abs/2509.11219) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CellCLAT: Preserving Topology and Trimming Redundancy in Self-Supervised Cellular Contrastive Learning](https://arxiv.org/abs/2505.21587) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CHOMET: Conditional Handovers via Meta-Learning](https://arxiv.org/abs/2507.07581) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Chrysalis: A Unified System for Comparing Active Teaching and Passive Learning with AI Agents in Education](https://arxiv.org/abs/2510.05271) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CICADA: Cross-Domain Interpretable Coding for Anomaly Detection and Adaptation in Multivariate Time Series](https://arxiv.org/abs/2505.00415) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLEP-GAN: An Innovative Approach to Subject-Independent ECG Reconstruction from PPG Signals](https://arxiv.org/abs/2502.17536) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLID-MU: Cross-Layer Information Divergence Based Meta Update Strategy for Learning with Noisy Labels](https://arxiv.org/abs/2507.11807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLIP-aware Domain-Adaptive Super-Resolution](https://arxiv.org/abs/2505.12391) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clustering-based Meta Bayesian Optimization with Theoretical Guarantee](https://arxiv.org/abs/2503.06093) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clustering by Attention: Leveraging Prior Fitted Transformers for Data Partitioning](https://arxiv.org/abs/2507.20369) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ClustRecNet: A Novel End-to-End Deep Learning Framework for Clustering Algorithm Recommendation](https://doi.org/10.1109/access.2026.3697689) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CodeAD: Synthesize Code of Rules for Log-based Anomaly Detection with LLMs](https://arxiv.org/abs/2510.22986) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CogRec: A Cognitive Recommender Agent Fusing Large Language Models and Soar for Explainable Recommendation](https://arxiv.org/abs/2512.24113) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoLa: Chinese Character Decomposition with Compositional Latent Components](https://arxiv.org/abs/2506.03798) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative Imputation of Urban Time Series through Cross-city Meta-learning](https://doi.org/10.1109/tkde.2025.3633492) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Color as the Impetus: Transforming Few-Shot Learner](https://arxiv.org/abs/2507.22136) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Combining Bayesian Inference and Reinforcement Learning for Agent Decision Making: A Review](https://arxiv.org/abs/2505.07911) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Combining Forecasts using Meta-Learning: A Comparative Study for Complex Seasonality](https://doi.org/10.1109/dsaa60987.2023.10302585) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparing Learning Paradigms for Egocentric Video Summarization](https://arxiv.org/abs/2506.21785) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Component-Based Fairness in Face Attribute Classification with Bayesian Network-informed Meta Learning](https://arxiv.org/abs/2505.01699) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compositional meta-learning through probabilistic task inference](https://arxiv.org/abs/2510.01858) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compressive Meta-Learning](https://doi.org/10.1145/3711896.3736889) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Context-aware Learned Mesh-based Simulation via Trajectory-Level Meta-Learning](https://arxiv.org/abs/2511.05234) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Context Parametrization with Compositional Adapters](https://arxiv.org/abs/2509.22158) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Continual Learning with Query-Only Attention](https://arxiv.org/abs/2510.00365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Continuous Resilience in Cyber-Physical Systems of Systems: Extending Architectural Models through Adaptive Coordination and Learning](https://arxiv.org/abs/2511.17017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Decoupled Representation Learning and Regularization for Speech-Preserving Facial Expression Manipulation](https://arxiv.org/abs/2504.05672) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convergence of regularized agent-state-based Q-learning in POMDPs](https://arxiv.org/abs/2508.21314) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convolutional Neural Networks Can (Meta-)Learn the Same-Different Relation](https://arxiv.org/abs/2503.23212) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -18,7 +91,6 @@
 | [CTSAC: Curriculum-Based Transformer Soft Actor-Critic for Goal-Oriented Robot Exploration](https://arxiv.org/abs/2503.14254) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cyber-Physical Systems Security: A Comprehensive Review of Anomaly Detection Techniques](https://doi.org/10.1016/j.iot.2026.101938) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents](https://arxiv.org/abs/2505.22954) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DataRater: Meta-Learned Dataset Curation](https://arxiv.org/abs/2505.17895) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deciphering Trajectory-Aided LLM Reasoning: An Optimization Perspective](https://arxiv.org/abs/2505.19815) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Active Inference Agents for Delayed and Long-Horizon Environments](https://arxiv.org/abs/2505.19867) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepBridge: A Unified and Production-Ready Framework for Multi-Dimensional Machine Learning Validation](https://arxiv.org/abs/2512.19744) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -28,8 +100,6 @@
 | [Detecting Sockpuppetry on Wikipedia Using Meta-Learning](https://doi.org/10.18653/v1/2025.acl-long.1083) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiffCoord: Differentiable Coordination for Distributed Multi-Agent Trajectory Optimization](https://arxiv.org/abs/2509.01630) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiable Semantic Meta-Learning Framework for Long-Tail Motion Forecasting in Autonomous Driving](https://arxiv.org/abs/2511.06649) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Differentially Private Bilevel Optimization: Efficient Algorithms with Near-Optimal Rates](https://arxiv.org/abs/2506.12994) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dimension Agnostic Neural Processes](https://arxiv.org/abs/2502.20661) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Directed-MAML: Meta Reinforcement Learning Algorithm with Task-directed Approximation](https://arxiv.org/abs/2510.00212) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discovering Quality-Diversity Algorithms via Meta-Black-Box Optimization](https://arxiv.org/abs/2502.02190) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discovering Sparse Recovery Algorithms Using Neural Architecture Search](https://arxiv.org/abs/2512.21563) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -41,7 +111,6 @@
 | [Do Edges Matter? Investigating Edge-Enhanced Pre-Training for Medical Image Segmentation](https://arxiv.org/abs/2508.02281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Generalization to Improve Learning in Meta-Learning Algorithms](https://arxiv.org/abs/2508.09418) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DreamPRM-Code: Function-as-Step Process Reward Model with Label Correction for LLM Coding](https://arxiv.org/abs/2512.15000) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DreamPRM: Domain-Reweighted Process Reward Model for Multimodal Reasoning](https://arxiv.org/abs/2505.20241) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DRESS: Disentangled Representation-based Self-Supervised Meta-Learning for Diverse Tasks](https://arxiv.org/abs/2503.09679) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-level Mixup for Graph Few-shot Learning with Fewer Tasks](https://doi.org/10.1145/3696410.3714905) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DUPLE: An Intelligent Cross-Deployment Recognition Framework for Fiber-Optic Perimeter Security under Scarce Target Labels](https://arxiv.org/abs/2511.17902) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -54,7 +123,6 @@
 | [Earthquake Damage Grades Prediction using An Ensemble Approach Integrating Advanced Machine and Deep Learning Models](https://arxiv.org/abs/2506.22129) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effects of Structural Allocation of Geometric Task Diversity in Linear Meta-Learning Models](https://arxiv.org/abs/2509.18349) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient and Scalable Self-Healing Databases Using Meta-Learning and Dependency-Driven Recovery](https://arxiv.org/abs/2507.13757) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Autoregressive Inference for Transformer Probabilistic Models](https://arxiv.org/abs/2510.09477) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Beamforming Optimization for STAR-RIS-Assisted Communications: A Gradient-Based Meta Learning Approach](https://arxiv.org/abs/2512.17928) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Continual Adaptation of Pretrained Robotic Policy with Online Meta-Learned Adapters](https://arxiv.org/abs/2503.18684) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Human-in-the-Loop Optimization via Priors Learned from User Models](https://doi.org/10.1145/3772318.3791976) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -77,8 +145,6 @@
 | [Entropic learning enables skilful forecasts of ENSO phase at up to two years lead time](https://arxiv.org/abs/2503.01412) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Episode-specific Fine-tuning for Metric-based Few-shot Learners with Optimization-based Training](https://arxiv.org/abs/2506.17499) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EReLiFM: Evidential Reliability-Aware Residual Flow Meta-Learning for Open-Set Domain Generalization under Noisy Labels](https://arxiv.org/abs/2510.12687) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimating Interventional Distributions with Uncertain Causal Graphs through Meta-Learning](https://arxiv.org/abs/2507.05526) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Data Influence in Meta Learning](https://arxiv.org/abs/2501.15963) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Model-Agnostic Meta-Learning on MetaWorld ML10 Benchmark: Fast Adaptation in Robotic Manipulation Tasks](https://arxiv.org/abs/2511.12383) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating the Pre-Dressing Step: Unfolding Medical Garments Via Imitation Learning](https://doi.org/10.1109/iros60139.2025.11247713) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluation framework for Image Segmentation Algorithms](https://arxiv.org/abs/2504.04435) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -99,7 +165,6 @@
 | [FairDropout: Using Example-Tied Dropout to Enhance Generalization of Minority Groups](https://arxiv.org/abs/2502.06695) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fairness-Aware Few-Shot Learning for Audio-Visual Stress Detection](https://arxiv.org/abs/2511.09039) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Online Adaptive Neural MPC via Meta-Learning](https://arxiv.org/abs/2504.16369) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast Rate Bounds for Multi-Task and Meta-Learning with Different Sample Sizes](https://arxiv.org/abs/2505.15496) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Transmission Control Adaptation for URLLC via Channel Knowledge Map and Meta-Learning](https://arxiv.org/abs/2502.10777) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning for Cross-Domain Data Privacy: A Distributed Approach to Secure Collaboration](https://arxiv.org/abs/2504.00282) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning: From Theory to Practice](https://doi.org/10.1007/978-981-95-1009-2) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -133,74 +198,9 @@
 | [Gaussian Process Assisted Meta-learning for Image Classification and Object Detection Models](https://arxiv.org/abs/2512.20021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gene finding revisited: improved robustness through structured decoding from learned embeddings](https://arxiv.org/abs/2505.03377) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalist++: A Meta-learning Framework for Mitigating Trade-off in Adversarial Training](https://arxiv.org/abs/2510.13361) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalizable Heuristic Generation Through LLMs with Meta-Optimization](https://arxiv.org/abs/2505.20881) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalizable speech deepfake detection via meta-learned LoRA](https://arxiv.org/abs/2502.10838) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeneralizeFormer: Layer-Adaptive Model Generation across Test-Time Distribution Shifts](https://arxiv.org/abs/2502.12195) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generating Auxiliary Tasks with Reinforcement Learning](https://arxiv.org/abs/2510.22940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative Adaptation of Dynamics to Environmental Shifts via Weight-space Diffusion](https://arxiv.org/abs/2505.13919) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Modeling and Decision Fusion for Unknown Event Detection and Classification Using Synchrophasor Data](https://doi.org/10.1109/tii.2026.3690931) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GenMetaLoc: Learning to Learn Environment-Aware Fingerprint Generation for Sample Efficient Wireless Localization](https://arxiv.org/abs/2503.18078) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Genomic Next-Token Predictors are In-Context Learners](https://arxiv.org/abs/2511.12797) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometric Meta-Learning via Coupled Ricci Flow: Unifying Knowledge Representation and Quantum Entanglement](https://arxiv.org/abs/2503.19867) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geo-ORBIT: A Federated Digital Twin Framework for Scene-Adaptive Lane Geometry Detection](https://doi.org/10.1109/tits.2026.3740049) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ghost in the Machine: Examining the Philosophical Implications of Recursive Algorithms in Artificial Intelligence Systems](https://arxiv.org/abs/2507.01967) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GLiDRE: Generalist Lightweight model for Document-level Relation Extraction](https://arxiv.org/abs/2508.00757) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GNSS/GPS Spoofing and Jamming Identification Using Machine Learning and Deep Learning](https://arxiv.org/abs/2501.02352) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Attention Neural Network for Botnet Detection: Evaluating Autoencoder, VAE and PCA-Based Dimension Reduction](https://arxiv.org/abs/2505.17357) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph-based Event Log Repair](https://arxiv.org/abs/2508.05145) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Neural Networks in Modern AI-aided Drug Discovery](https://arxiv.org/abs/2506.06915) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraphTOP: Graph Topology-Oriented Prompting for Graph Neural Networks](https://arxiv.org/abs/2510.22451) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GreyShot: Zeroshot and Privacy-preserving Recommender System by GM(1,1) Model](https://arxiv.org/abs/2511.05493) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Harnessing Meta-Learning for Controllable Full-Frame Video Stabilization](https://arxiv.org/abs/2508.18859) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Heterogeneous Self-Supervised Acoustic Pre-Training with Local Constraints](https://arxiv.org/abs/2508.19990) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Heterosynaptic Circuits Are Universal Gradient Machines](https://arxiv.org/abs/2505.02248) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Learning for Maze Navigation: Emergence of Mental Representations via Second-Order Learning](https://arxiv.org/abs/2509.14195) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Physics-Embedded Learning for Partially Known Spatiotemporal Dynamics](https://arxiv.org/abs/2510.25306) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High-Order Deep Meta-Learning with Category-Theoretic Interpretation](https://arxiv.org/abs/2507.02634) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High-order Regularization for Machine Learning and Learning-based Control](https://arxiv.org/abs/2505.08129) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HomographyAD: Deep Anomaly Detection Using Self Homography Learning](https://arxiv.org/abs/2506.08784) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Should We Meta-Learn Reinforcement Learning Algorithms?](https://arxiv.org/abs/2507.17668) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HPM-KD: Hierarchical Progressive Multi-Teacher Framework for Knowledge Distillation and Efficient Model Compression](https://arxiv.org/abs/2512.09886) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Deep Learning-Federated Learning Powered Intrusion Detection System for IoT/5G Advanced Edge Computing Network](https://arxiv.org/abs/2509.15555) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid FIM and STAR-BD-RIS-Aided Wireless Communications with Short Packet Length: A Meta-TD3 Approach](https://arxiv.org/abs/2509.16417) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Imitation Learning: Teleoperation Augmentation Primitives that Policies Learn to Trigger](https://arxiv.org/abs/2512.04960) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Meta-Learning Framework for Anomaly Forecasting in Nonlinear Dynamical Systems via Physics-Inspired Simulation and Deep Ensembles](https://arxiv.org/abs/2506.13828) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Robot Learning for Automatic Robot Motion Planning in Manufacturing](https://arxiv.org/abs/2502.19340) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HyperADRs: A Hierarchical Hypergraph Framework for Drug-Gene-ADR Prediction](https://arxiv.org/abs/2512.00137) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hyperbolic Dual Feature Augmentation for Open-Environment](https://arxiv.org/abs/2506.08906) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HyperMAN: Hypergraph-enhanced Meta-learning Adaptive Network for Next POI Recommendation](https://arxiv.org/abs/2503.22049) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HyPINO: Multi-Physics Neural Operators via HyperPINNs and the Method of Manufactured Solutions](https://arxiv.org/abs/2509.05117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [iADCPS: Time Series Anomaly Detection for Evolving Cyber-physical Systems via Incremental Meta-learning](https://arxiv.org/abs/2504.04374) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Iceberg: Enhancing HLS Modeling with Synthetic Data](https://arxiv.org/abs/2507.09948) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ICM-Fusion: In-Context Meta-Optimized LoRA Fusion for Multi-Task Adaptation](https://arxiv.org/abs/2508.04153) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Imbalanced Regression Pipeline Recommendation](https://doi.org/10.1007/s10994-025-06766-5) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Implementing a Sharia Chatbot as a Consultation Medium for Questions About Islam](https://arxiv.org/abs/2512.16644) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Multi-Label Contrastive Learning by Leveraging Label Distribution](https://arxiv.org/abs/2501.19145) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In-Context Learning for Gradient-Free Receiver Adaptation: Principles, Applications, and Theory](https://arxiv.org/abs/2506.15176) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In-Context Learning Is Provably Bayesian Inference: A Generalization Theory for Meta-Learning](https://arxiv.org/abs/2510.10981) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In-context Learning of Evolving Data Streams with Tabular Foundational Models](https://doi.org/10.1145/3770854.3780305) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In-Context Meta LoRA Generation](https://arxiv.org/abs/2501.17635) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inductive-Associative Meta-learning Pipeline with Human Cognitive Patterns for Unseen Drug-Target Interaction Prediction](https://arxiv.org/abs/2501.16391) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InEKFormer: A Hybrid State Estimator for Humanoid Robots](https://doi.org/10.1109/icar65334.2025.11338635) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InferLog: Accelerating LLM Inference for Online Log Parsing via ICL-oriented Prefix Caching](https://doi.org/10.1145/3744916.3764523) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information Structure in Mappings: An Approach to Learning, Representation, and Generalisation](https://arxiv.org/abs/2505.23960) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instance Generation for Meta-Black-Box Optimization through Latent Space Reverse Engineering](https://arxiv.org/abs/2509.15810) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InstructRAG: Leveraging Retrieval-Augmented Generation on Instruction Graphs for LLM-Based Task Planning](https://arxiv.org/abs/2504.13032) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [INTACT: Inducing Noise Tolerance through Adversarial Curriculum Training for LiDAR-based Safety-Critical Perception and Autonomy](https://arxiv.org/abs/2502.01896) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating Large Language Models with Network Optimization for Interactive and Explainable Supply Chain Planning: A Real-World Case Study](https://arxiv.org/abs/2508.21622) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating Personalized Federated Learning with Control Systems for Enhanced Performance](https://arxiv.org/abs/2501.15728) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intelligent Algorithm Selection for Recommender Systems: Meta-Learning via in-depth algorithm feature engineering](https://arxiv.org/abs/2509.20134) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intelligent Task Offloading in VANETs: A Hybrid AI-Driven Approach for Low-Latency and Energy Efficiency](https://arxiv.org/abs/2504.20735) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intelligent Travel Activity Monitoring: Generalized Distributed Acoustic Sensing Approaches](https://arxiv.org/abs/2506.10237) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interactive Imitation Learning for Dexterous Robotic Manipulation: Challenges and Perspectives -- A Survey](https://doi.org/10.3389/frobt.2025.1682437) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpretable Self-Supervised Learning via Representer Landmarks and Nyström Approximation](https://arxiv.org/abs/2509.24467) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IP$^{2}$-RSNN: Bi-level Intrinsic Plasticity Enables Learning-to-learn in Recurrent Spiking Neural Networks](https://arxiv.org/abs/2501.14539) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IP-Basis PINNs: Efficient Multi-Query Inverse Parameter Estimation](https://arxiv.org/abs/2509.07245) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IrisNet: Infrared Image Status Awareness Meta Decoder for Infrared Small Targets Detection](https://arxiv.org/abs/2511.20319) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IR-UWB Radar-Based Contactless Silent Speech Recognition with Attention-Enhanced Temporal Convolutional Networks](https://arxiv.org/abs/2509.26409) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is Q-learning an Ill-posed Problem?](https://arxiv.org/abs/2502.14365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Iterative Amortized Inference: Unifying In-Context Learning and Learned Optimizers](https://arxiv.org/abs/2510.11471) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint UAV-UGV Positioning and Trajectory Planning via Meta A3C for Reliable Emergency Communications](https://doi.org/10.1109/globecom59602.2025.11432753) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Kalman Bayesian Transformer](https://arxiv.org/abs/2509.10695) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Adaptation as Posterior Correction](https://arxiv.org/abs/2506.14262) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Latent Guided Sampling for Combinatorial Optimization](https://arxiv.org/abs/2506.03672) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

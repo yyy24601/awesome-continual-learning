@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TASER: Temporal Adaptive Sampling for Fast and Accurate Dynamic Graph Representation Learning](https://arxiv.org/abs/2402.05396) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Adaptive Neighborhood for Advancing Temporal Interaction Graph Modeling](https://arxiv.org/abs/2406.11891) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Higher-Order Temporal H-Index for Evolving Networks](https://arxiv.org/abs/2305.16001) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Deep Nonnegative Matrix Factorization for Community Detection](https://arxiv.org/abs/2311.02357) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,7 +198,6 @@
 | [Geometric deep learning: going beyond Euclidean data](https://doi.org/10.1109/msp.2017.2693418) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric deep learning on graphs and manifolds using mixture model CNNs](https://arxiv.org/abs/1611.08402) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRAM: Graph-based Attention Model for Healthcare Representation Learning](https://arxiv.org/abs/1611.07012) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Convolutional Neural Networks for Graphs](https://arxiv.org/abs/1605.05273) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Molecular Graph Convolutions: Moving Beyond Fingerprints](https://doi.org/10.1007/s10822-016-9938-8) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation](https://arxiv.org/abs/1612.00593) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semi-Supervised Classification with Graph Convolutional Networks](https://arxiv.org/abs/1609.02907) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

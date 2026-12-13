@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Active metric learning and classification using similarity queries](https://arxiv.org/abs/2202.01953) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaMS: Deep Metric Learning with Adaptive Margin and Adaptive Scale for Acoustic Word Discrimination](https://arxiv.org/abs/2210.14564) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive neighborhood Metric learning](https://doi.org/10.1109/tpami.2021.3073587) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advancing Deep Metric Learning Through Multiple Batch Norms And Multi-Targeted Adversarial Examples](https://arxiv.org/abs/2211.16253) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -41,7 +42,6 @@
 | [Learning to Generate Novel Classes for Deep Metric Learning](https://arxiv.org/abs/2201.01008) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lexical semantics enhanced neural word embeddings](https://doi.org/10.1016/j.knosys.2022.109298) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Magnetic Resonance Fingerprinting with compressed sensing and distance metric learning](https://arxiv.org/abs/2209.08734) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mathematical Justification of Hard Negative Mining via Isometric Approximation Theorem](https://arxiv.org/abs/2210.11173) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Metric Based Few-Shot Graph Classification](https://arxiv.org/abs/2206.03695) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixup-based Deep Metric Learning Approaches for Incomplete Supervision](https://arxiv.org/abs/2204.13572) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MORE: A Metric Learning Based Framework for Open-domain Relation Extraction](https://arxiv.org/abs/2206.00289) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
