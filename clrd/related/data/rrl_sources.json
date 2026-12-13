@@ -1,0 +1,58 @@
+[
+  {
+    "repo": "thuml/awesome-multi-task-learning",
+    "topic": "multi-task-learning",
+    "blob": "c8860c51e39a70b009cf0a962c7a9952af8806ce",
+    "parsed": 195,
+    "unparsed_link_rows": 4
+  },
+  {
+    "repo": "SimonVandenhende/Awesome-Multi-Task-Learning",
+    "topic": "multi-task-learning",
+    "blob": "44b6723c70e020d84a2cab96b1eb47565e57fcf3",
+    "parsed": 56,
+    "unparsed_link_rows": 1
+  },
+  {
+    "repo": "e-271/awesome-few-shot-learning",
+    "topic": "few-shot-learning",
+    "blob": "c55e4d634b86bc2427c85465fed8c314cc6cfe74",
+    "parsed": 22,
+    "unparsed_link_rows": 0
+  },
+  {
+    "repo": "artix41/awesome-transfer-learning",
+    "topic": "transfer-learning",
+    "blob": "4c7175745dd0279c180377df5718ae79894823bf",
+    "parsed": 104,
+    "unparsed_link_rows": 2
+  },
+  {
+    "repo": "dragen1860/awesome-meta-learning",
+    "topic": "meta-learning",
+    "blob": "0dcee2a41867c56cf025f6dbd96935850da55471",
+    "parsed": 30,
+    "unparsed_link_rows": 1
+  },
+  {
+    "repo": "zhaoxin94/awesome-domain-adaptation",
+    "topic": "domain-adaptation",
+    "blob": "b397be8d2883148f4c95e5e7ef0c51127f2033b8",
+    "parsed": 147,
+    "unparsed_link_rows": 564
+  },
+  {
+    "repo": "chaoyanghe/Awesome-Federated-Learning",
+    "topic": "federated-learning",
+    "blob": "94abcc67a48b1913a1cb4c63c9e655781445aaf4",
+    "parsed": 540,
+    "unparsed_link_rows": 3
+  },
+  {
+    "repo": "online-ml/awesome-online-machine-learning",
+    "topic": "online-learning",
+    "blob": "56f556e6bfaca46ee93ec82d2a0ddbb9931bdfe3",
+    "parsed": 28,
+    "unparsed_link_rows": 0
+  }
+]
