@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Language-Grounded Decoupled Action Representation for Robotic Manipulation](https://arxiv.org/abs/2603.12967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Laplacian Heads Improve Transformers by Smoothing Token Representations](https://arxiv.org/abs/2602.09297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LA-Pose: Latent Action Pretraining Meets Pose Estimation](https://arxiv.org/abs/2604.27448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Models for Battery Prognostics and Health Management: A Review and Future Roadmap](https://doi.org/10.1016/j.rser.2026.117120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Reported CHB-MIT Adaptation Gains Disappear with Pretrained Encoders and Matched Probes](https://arxiv.org/abs/2611.26929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -156,7 +158,6 @@
 | [MG-REPA: Multi-Granularity Representation Alignment for Generative Target Speaker Extraction](https://arxiv.org/abs/2610.32161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MIAR: Modality Interaction and Alignment Representation Fuison for Multimodal Emotion](https://arxiv.org/abs/2601.02414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Micro-AU CLIP: Fine-Grained Contrastive Learning from Local Independence to Global Dependency for Micro-Expression Action Unit Detection](https://arxiv.org/abs/2603.16302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MiLorE-SSL: Scaling Multilingual Capabilities in Self-Supervised Models without Forgetting](https://arxiv.org/abs/2601.20300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MIMO: Multilingual Information Retrieval via Monolingual Objectives](https://arxiv.org/abs/2605.31171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MindAlign: Bridging EEG, Vision, and Language for Zero-Shot Visual Decoding](https://arxiv.org/abs/2605.24523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mind the Microphone Gap: Benchmarking Array Upsampling Strategies for Latent Acoustic Mapping](https://arxiv.org/abs/2607.24463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -171,7 +172,6 @@
 | [Mitigating Positional Leakage in 3D Masked Autoencoders for Robust Representation Learning](https://arxiv.org/abs/2606.31570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MixFake: Benchmarking and Enhancing Audio Deepfake Detection in Diverse Real-world Mixed Audio](https://arxiv.org/abs/2605.23201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture of Enhanced-View Experts for Multi-Query Vehicle ReID and A Large-Scale Benchmark](https://arxiv.org/abs/2607.08085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mixture-of-Experts Knowledge Graph Retrieval-Augmented Generation for Multi-Agent LLM-based Recommendation](https://doi.org/10.1145/3770855.3817630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MJEPA: A Simple and Scalable Joint-Embedding Predictive Architecture for Audio-Visual Learning](https://arxiv.org/abs/2606.25225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [M-JEPA: Predictive Self-Supervised Learning for Molecular Graphs with Scaffold-Shift Evaluation on Tox21](https://doi.org/10.1021/acs.jcim.6c00828) | 2026 | Journal of Chemical Information and Modeling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ML-ECS: Heterogeneity-Aware Collaborative Multimodal Learning for Edge-Cloud Synergies](https://arxiv.org/abs/2602.14107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -203,4 +203,4 @@
 | [On cost-induced Santaló-type inequalities in Polish measure spaces](https://arxiv.org/abs/2609.01460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Knob to Rule Them All: A Unified Optimal Transport View of Cold-Start Active Learning](https://arxiv.org/abs/2608.03249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One mechanism for many mental spaces: a shared router over a value slot in language models](https://arxiv.org/abs/2607.10248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Prompt, Many Sounds: Modeling Listener Variability in LLM-Based Equalization](https://doi.org/10.1109/jstsp.2026.3710145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One Prompt, Many Sounds: Modeling Listener Variability in LLM-Based Equalization](https://doi.org/10.1109/jstsp.2026.3710145) | 2026 | IEEE Journal of Selected Topics in Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

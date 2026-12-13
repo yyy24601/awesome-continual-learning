@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Scaling Embeddings Outperforms Scaling Experts in Language Models](https://arxiv.org/abs/2601.21204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Inference Prefill with High-Radix Photonic Interconnects](https://doi.org/10.1109/hoti70696.2026.00020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Interpretable Transformers with Parity Bottleneck Layers](https://arxiv.org/abs/2607.20652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Laws for LLM Memory Sparsity](https://arxiv.org/abs/2611.37471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy in Mixture-of-Experts Inference](https://arxiv.org/abs/2612.10721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The $qs$ Inequality: Quantifying the Double Penalty of Mixture-of-Experts at Inference](https://arxiv.org/abs/2603.08960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Therapeutic hybrid intelligence with neural and knowledge-based expert reasoning for SRS (THINKERS): a mixture-of-experts AI model for brain arteriovenous malformations](https://doi.org/10.1007/s10143-026-04656-5) | 2026 | Neurosurgical Review | — | — | Metadata verified | metadata_api |
+| [THESIS-MoE: Trainable Hierarchical Extraction and SteerIng of Sycophancy in Mixture-of-Experts](https://arxiv.org/abs/2608.15687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

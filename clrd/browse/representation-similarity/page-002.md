@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Routing: Characterising Expert Tuning and Representation in Vision Mixture-of-Experts](https://arxiv.org/abs/2605.20610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the Baseband: Adaptive Multi-Band Encoding for Full-Spectrum Bioacoustics Classification](https://arxiv.org/abs/2604.27936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the Flat-Spike: Adaptive Sparse CCA for Decaying and Unbalanced Signals](https://doi.org/10.1109/tsp.2026.3745352) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Blind Quality Enhancement for G-PCC Compressed Dynamic Point Clouds](https://arxiv.org/abs/2603.24026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bose-Einstein condensation in exotic lattice geometries](https://doi.org/10.1103/dp1h-rfkg) | 2026 | Physical Review A | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Brain-Aligned Latent Actions: Imposing Premotor Cortex Geometry on a Robot&#x27;s Action Vocabulary](https://arxiv.org/abs/2611.11674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,7 +196,6 @@
 | [Moral Semantics Survive Machine Translation: Cross-Lingual Evidence from Moral Foundations Corpora](https://doi.org/10.1145/3794786.3830756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOSAIC: Towards a Universal Latent Space for Computational Pathology Foundation Models](https://arxiv.org/abs/2610.33059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MRUD: Maximally Redundant Unsigned Digit Number Systems for High-Performance Arithmetic Units](https://arxiv.org/abs/2610.39638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MSDS: Deep Structural Similarity with Multiscale Representation](https://arxiv.org/abs/2604.19159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MultiAttenGastro: Multi-Dimensional Attention Augmentation for Gastrointestinal Endoscopy Classification](https://arxiv.org/abs/2609.05070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal domain adaptation under label shift and blockwise missing modalities](https://arxiv.org/abs/2608.01282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multivariate associations between structural brain networks, genetics, environments, and cognitive-psychopathological traits in children](https://doi.org/10.1162/imag.a.1459) | 2026 | Imaging Neuroscience | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [NeighborDiv: Training-free Zero-shot Generalist Graph Anomaly Detection via Neighbor Diversity](https://arxiv.org/abs/2605.20879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Representation of Minimal Surfaces](https://arxiv.org/abs/2607.23437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neuroscience-Inspired Analyses of Visual Interestingness in Multimodal Transformers](https://arxiv.org/abs/2605.08188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NFTDELTA: Detecting Permission Control Vulnerabilities in NFT Contracts through Multi-View Learning](https://arxiv.org/abs/2604.15118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Noise-Aware Misclassification Attack Detection in Collaborative DNN Inference](https://arxiv.org/abs/2603.17914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

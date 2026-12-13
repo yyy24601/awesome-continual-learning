@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BINO: Encoder Centric Self Supervised Stereo With Native Pair Input](https://arxiv.org/abs/2603.27904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Biodiversity intactness maps depend on reference choice and model transferability](https://doi.org/10.22541/authorea.15013826/v1) | 2026 | Authorea | — | — | Metadata verified | metadata_api |
+| [Breaking MCP with Function Hijacking Attacks: Novel Threats for Function Calling and Agentic Models](https://arxiv.org/abs/2604.20994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization](https://arxiv.org/abs/2605.10764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Budgeted Subset Selection with a Transferable Learned Value Model](https://arxiv.org/abs/2611.27751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BuggyMLE: Scaling Machine Learning Engineering Difficulty with Bug Injection](https://arxiv.org/abs/2611.25088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bug or Noise? Automated Attribution of Quantum Program Failures on Real Hardware](https://arxiv.org/abs/2602.21253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building heterogeneous multistep workflows in automated microscopy: reward design and knowledge transfer for autonomous structure property discovery](https://arxiv.org/abs/2611.11609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAFE-AQI: Coverage-Aware Day-Ahead AQI Forecasting with Early Warning and Conformal Uncertainty in Bangladesh](https://arxiv.org/abs/2611.23815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Catastrophic Forgetting in Continual Reinforcement Learning](https://arxiv.org/abs/2608.08673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -156,11 +163,9 @@
 | [Monitoring Agentic Systems Before They&#x27;re Reliable](https://arxiv.org/abs/2606.02494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MPCS: Neuroplastic Continual Learning via Multi-Component Plasticity and Topology-Aware EWC](https://arxiv.org/abs/2605.02509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Emergency Vehicle Classification via Audio-Visual Transformers and Knowledge Distillation](https://arxiv.org/abs/2609.16535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-source Transfer Learning of Time Series with a Shapelet-based Distance Measure](https://arxiv.org/abs/2609.15148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Source Transfer Weighted Learning with Random Forest for Cross-Project Software Defect Prediction](https://doi.org/10.58482/ijeresm.v5i3.10) | 2026 | International Journal of Emerging Research in Engineering Science and Management | — | — | Metadata verified | metadata_api |
 | [Multitask Interactions in Recurrent Dynamics across 100 Cognitive Tasks](https://arxiv.org/abs/2610.33926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MUUNRiver-Bench: Diagnosing Relation-Dependent Music Retrieval with Multimodal Instructions](https://arxiv.org/abs/2609.16090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Form to Transfer Them All: Pretraining Multilingual Language Models Beyond Native Orthography](https://arxiv.org/abs/2608.25904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-Step Bellman Alignment Enables Provably Efficient Transfer in Online RL](https://arxiv.org/abs/2601.21924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Adversarial Robustness of Remote Sensing Semantic Change Detection](https://arxiv.org/abs/2608.15267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the heat flow conjecture for random matrices](https://arxiv.org/abs/2608.05185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -170,7 +175,7 @@
 | [Optimal Transfer Learning for Human Preference Scores from Heterogeneous Machine Judges with Application to LLM Rankings](https://arxiv.org/abs/2612.10590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Overloading Large Vision-Language Models for Jailbreaking](https://arxiv.org/abs/2607.02961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PA-Attack: Guiding Gray-Box Attacks on LVLM Vision Encoders with Prototypes and Attention](https://arxiv.org/abs/2602.19418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PC2Model: ISPRS benchmark on 3D point cloud to model registration](https://doi.org/10.5194/isprs-archives-xlix-b2-2026-1175-2026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PC2Model: ISPRS benchmark on 3D point cloud to model registration](https://doi.org/10.5194/isprs-archives-xlix-b2-2026-1175-2026) | 2026 | The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PerFact: Perception-Derived Fact Prompting for 3D Brain MRI Report Generation](https://arxiv.org/abs/2608.17926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Consistent Diffusion for Efficient Fluid Super-Resolution via Multiscale Residual Correction](https://arxiv.org/abs/2603.00149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Informed Tactile-based Shape Estimation of Deformable Linear Objects](https://arxiv.org/abs/2611.22990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -182,7 +187,6 @@
 | [Predicting Resource Efficient Hamiltonian Decomposition for Continuous-Time Quantum Walk Simulations](https://arxiv.org/abs/2608.20660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRISM-DR: Per-lesion Retinal Inference with Specialist Models for Diabetic Retinopathy](https://arxiv.org/abs/2607.19864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRISM: Exploring Heterogeneous Pretrained EEG Foundation Model Transfer to Clinical Differential Diagnosis](https://arxiv.org/abs/2603.02268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Probing Factual Knowledge Transfer with Training Data Interventions](https://arxiv.org/abs/2609.01341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probing Intrinsic Medical Task Relationships: A Contrastive Learning Perspective](https://arxiv.org/abs/2604.05651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prompt Embedding Probes (PEP): Hallucination Detection in LLMs from Hidden States](https://arxiv.org/abs/2608.08024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PsychJail: Exploring Psychological Jailbreaks via Multi-Turn Persuasion of LLM Policies](https://arxiv.org/abs/2608.23028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,7 +195,6 @@
 | [Quantifying geographic domain shift to decouple the geospatial transferability of human mobility flow generation models](https://doi.org/10.1080/24694452.2026.2733292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Machine Learning-based 6G edge Network: Enabling Adaptive Communication and Model Aggregation](https://arxiv.org/abs/2605.27417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RADAR: Relative Angular Divergence Across Representations](https://arxiv.org/abs/2605.23028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RADS: Reinforcement Learning-Based Sample Selection Improves Transfer Learning in Low-resource and Imbalanced Clinical Settings](https://arxiv.org/abs/2604.20256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAGrasp: Geometry-Semantic Template Retrieval and Grasp Transfer](https://arxiv.org/abs/2610.04438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReaDMi: Task-Aware Optimization of Reasoning Data Mixtures for Large Language Model Post-Training](https://arxiv.org/abs/2612.14277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Atomic-Resolution Electron Phase Imaging without Probe Calibration via Ptychography-Supervised Learning](https://arxiv.org/abs/2609.25684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +203,4 @@
 | [Representation-Aligned Auxiliary Supervision for Language Model Adaptation](https://arxiv.org/abs/2610.04098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation space evaluation of feature extractors for model transferability in fine-grained recognition](https://doi.org/10.1007/s11760-026-05474-4) | 2026 | Signal Image and Video Processing | — | — | Metadata verified | metadata_api |
 | [Repurposing Adversarial Perturbations for Continual Learning: From Defense to Active Alignment](https://arxiv.org/abs/2606.02322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Resource-Lean Lexicon Induction for German Dialects](https://arxiv.org/abs/2604.23824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Parameter Portability in Heterogeneous Model Transfer](https://arxiv.org/abs/2612.06865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Pivot Programming Languages in Code Language Models](https://arxiv.org/abs/2609.22988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Planning Recovery in Quantized Latent World Models](https://arxiv.org/abs/2611.40265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Resource-Lean Lexicon Induction for German Dialects](https://doi.org/10.63317/2feouaji2rxe) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

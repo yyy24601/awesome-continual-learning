@@ -155,7 +155,7 @@
 | [Multiple Domain Generalization Using Category Information Independent of Domain Differences](https://arxiv.org/abs/2604.07175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Sensor Matching with HyperNetworks](https://arxiv.org/abs/2601.12325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Fine-Tuning Enables Robust Out-of-Distribution Generalization in Atomistic Models](https://arxiv.org/abs/2601.08486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MuRA: Multi-Rank Adaptation for Efficient and Effective Test-Time Vision-Language Generalization](https://arxiv.org/abs/2608.03885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MuRA: Multi-Rank Adaptation for Efficient and Effective Test-Time Vision-Language Generalization](https://doi.org/10.1145/3767308.3835061) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning](https://arxiv.org/abs/2611.41423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Muses: Designing, Composing, Generating Nonexistent Fantasy 3D Creatures without Training](https://arxiv.org/abs/2601.03256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MVNN: A Measure-Valued Neural Network for Learning McKean-Vlasov Dynamics from Particle Data](https://arxiv.org/abs/2604.00333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,7 +187,7 @@
 | [One for All: A Non-Linear Transformer can Enable Cross-Domain Generalization for In-Context Reinforcement Learning](https://arxiv.org/abs/2605.09727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One scale to rule them all: interpretable multi-scale Deep Learning for predicting cell survival after proton and carbon ion irradiation](https://arxiv.org/abs/2601.15106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live IOS Apps](https://arxiv.org/abs/2610.39264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Effectiveness of Adaptation Strategies for VLM-Based Federated Learning in Remote Sensing](https://arxiv.org/abs/2608.04791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Effectiveness of Adaptation Strategies for VLM-Based Federated Learning in Remote Sensing](https://doi.org/10.1117/12.3116724) | 2026 | Artificial Intelligence and Image and Signal Processing for Remote Sensing XXXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Generalization Gap in LLM Planning: Tests and Verifier-Reward RL](https://arxiv.org/abs/2601.14456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the post-hoc Evaluation of PDE Discovery: A Multifaceted Challenge of Scientific Advancement](https://arxiv.org/abs/2607.23753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OOD-GraphLLM: Graph Large Language Model for Out-of-Distribution Generalized Drug Synergy Prediction](https://arxiv.org/abs/2605.30247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

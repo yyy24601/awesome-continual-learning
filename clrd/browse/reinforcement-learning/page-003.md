@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive combustion optimization control for high-altitude industrial boilers integrating LMM and transfer reinforcement learning](https://doi.org/10.1049/icp.2026.3046) | 2026 | IET Conference Proceedings | — | — | Metadata verified | metadata_api |
 | [Adaptive Control in Autonomous Driving via Real-Time Recurrent RL](https://arxiv.org/abs/2602.02236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Correlation-Weighted Intrinsic Rewards for Reinforcement Learning](https://arxiv.org/abs/2602.24081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Entropy-Sparing for Efficient Reasoning](https://arxiv.org/abs/2611.11901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Bait: Mitigating Harmful Agentic Reinforcement Learning via Probing Reward Function](https://arxiv.org/abs/2611.16369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Classification and Calibration Performance in Decision-Making LLMs via Calibration Aware Reinforcement Learning](https://arxiv.org/abs/2601.13284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Faithfulness and Performance in Reasoning via Multi-Listener Soft Execution](https://arxiv.org/abs/2602.16154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Balancing Multiple Objectives in Urban Traffic Control with Reinforcement Learning from AI Feedback](https://arxiv.org/abs/2602.20728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

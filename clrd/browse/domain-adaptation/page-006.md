@@ -100,7 +100,7 @@
 | [PVminer: A Domain-Specific Tool to Detect the Patient Voice in Patient Generated Data](https://arxiv.org/abs/2602.21165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QD-PCQA: Quality-Aware Domain Adaptation for Point Cloud Quality Assessment](https://arxiv.org/abs/2603.03726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying geographic domain shift to decouple the geospatial transferability of human mobility flow generation models](https://doi.org/10.1080/24694452.2026.2733292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QU-NLP at QIAS 2026: Multi-Stage QLoRA Fine-Tuning for Arabic Islamic Inheritance Reasoning](https://arxiv.org/abs/2604.16396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QU-NLP at QIAS 2026: Multi-Stage QLoRA Fine-Tuning for Arabic Islamic Inheritance Reasoning](https://doi.org/10.63317/2xw2ocj47xav) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RABC-Net: Reliability-Aware Annotation-Free Skin Lesion Segmentation for Low-Resource Dermoscopy](https://arxiv.org/abs/2604.05594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RACER: Residual-Adaptive Closed-Loop Estimation for Sampling-Based Planning in Wheeled-Quadruped Racing](https://arxiv.org/abs/2610.07409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RadDiff: Describing Differences in Radiology Image Sets with Natural Language](https://arxiv.org/abs/2601.03733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

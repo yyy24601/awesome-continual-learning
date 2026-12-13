@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CIM-Embed: Learning Instruction-Conditioned Multimodal Embeddings for Clustering](https://arxiv.org/abs/2610.21805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CL4D: Contrastive Language-4D Pretraining for Vision-Language Reasoning in Dynamic Scenes](https://arxiv.org/abs/2608.18734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Claim2Vec: Embedding Fact-Check Claims for Multilingual Similarity and Clustering](https://arxiv.org/abs/2604.09812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLAMP: Contrastive Learning for 3D Multi-View Action-Conditioned Robotic Manipulation Pretraining](https://arxiv.org/abs/2602.00937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLAP: Contrastive Latent Action Pretraining for Learning Vision-Language-Action Models from Human Videos](https://arxiv.org/abs/2601.04061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [DialogueSidon: Recovering Full-Duplex Dialogue Tracks from In-the-Wild Dialogue Audio](https://arxiv.org/abs/2604.09344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiffCold: A Diffusion-based Generative Model for Cold-Start Item Recommendation](https://arxiv.org/abs/2606.12245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiable Koopman Operator for Contrastive Learning on Dynamic Graphs](https://arxiv.org/abs/2610.02990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Differentially Private Contrastive Learning via Bounding Group-level Contribution](https://arxiv.org/abs/2604.26467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DiffPlace: Street View Generation via Place-Controllable Diffusion Model Enhancing Place Recognition](https://arxiv.org/abs/2602.11875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

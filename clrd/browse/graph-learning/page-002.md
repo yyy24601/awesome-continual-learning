@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Graph Neural Networks for Multicarrier Wideband Hybrid Beamforming Optimization](https://doi.org/10.1109/twc.2026.3732590) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [engGNN: A Dual-Graph Neural Network for Omics-Based Disease Classification and Feature Selection](https://doi.org/10.1093/bib/bbag481) | 2026 | Briefings in Bioinformatics | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evaluation of cross-silo federated graph learning under data heterogeneity](https://doi.org/10.1007/s11704-025-50666-9) | 2026 | Frontiers of Computer Science | B | — | Metadata verified | metadata_api |
 | [Evolutionary Knowledge Transfer via Graph Learning for Many-Task Heterogeneous Routing Problems](https://doi.org/10.1109/tevc.2025.3649317) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
 | [Graph Representation Learning in the Large Model Era: Foundations, Limitations, and Future Directions](https://doi.org/10.1145/3872810) | 2026 | ACM Transactions on Knowledge Discovery from Data | B | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Are LLM-Enhanced Graph Neural Networks Robust against Poisoning Attacks?](https://arxiv.org/abs/2603.26105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Research Prototype for Closed-Loop Generative Design of Customized Foot Orthoses via Semantic-Physics Alignment](https://arxiv.org/abs/2607.16631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Review of Emerging Technologies for Secure Online Transaction Fraud Detection](https://doi.org/10.5281/zenodo.25084217) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [ARGON: A GNN-Empowered Compilation Framework for Scalable Neutral Atom Computing](https://arxiv.org/abs/2607.21216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ARMA-C3: A Contrastive ARMA Convolutional Framework for Unsupervised and Semi-supervised Classification](https://arxiv.org/abs/2605.25657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

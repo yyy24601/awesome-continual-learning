@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [MIMIC: Integrating Diverse Personality Traits for Better Game Testing Using Large Language Model](https://doi.org/10.1109/ase63991.2025.00012) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MISE: Meta-knowledge Inheritance for Social Media-Based Stressor Estimation](https://arxiv.org/abs/2505.03827) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Spurious Correlations with Causal Logit Perturbation](https://arxiv.org/abs/2505.15246) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture of Experts in Large Language Models](https://arxiv.org/abs/2507.11181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MMformer with Adaptive Transferable Attention: Advancing Multivariate Time Series Forecasting for Environmental Applications](https://doi.org/10.1016/j.asoc.2025.114090) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -61,6 +59,7 @@
 | [ParaVul: A Parallel Large Language Model and Retrieval-Augmented Framework for Smart Contract Vulnerability Detection](https://arxiv.org/abs/2510.17919) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pediatric Pneumonia Detection from Chest X-Rays:A Comparative Study of Transfer Learning and Custom CNNs](https://arxiv.org/abs/2601.00837) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Federated Learning via Learning Dynamic Graphs](https://arxiv.org/abs/2503.05474) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Personalized Multi-Interest Modeling for Cross-Domain Recommendation to Cold-Start Users](https://doi.org/10.1109/icde65448.2025.00305) | 2025 | IEEE 41st International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Perturbed Gradient Descent via Convex Quadratic Approximation for Nonconvex Bilevel Optimization](https://arxiv.org/abs/2504.17215) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phase Shift Information Compression in IRS-aided Wireless Systems: Challenges and Opportunities](https://arxiv.org/abs/2505.04449) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phishing Detection System: An Ensemble Approach Using Character-Level CNN and Feature Engineering](https://arxiv.org/abs/2512.16717) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -117,6 +116,7 @@
 | [Robust Filtering -- Novel Statistical Learning and Inference Algorithms with Applications](https://arxiv.org/abs/2506.11530) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Invariant Representation Learning by Distribution Extrapolation](https://arxiv.org/abs/2505.16126) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust LLM Unlearning with MUDMAN: Meta-Unlearning with Disruption Masking And Normalization](https://arxiv.org/abs/2506.12484) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Safe and Adaptive Cloud Healing: Verifying LLM-Generated Recovery Plans with a Neural-Symbolic World Model](https://doi.org/10.1109/iaecst68792.2025.11414832) | 2025 | 7th International Academic Exchange Conference on Science and Technology Innovation (IAECST) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SafeMIL: Learning Offline Safe Imitation Policy from Non-Preferred Trajectories](https://arxiv.org/abs/2511.08136) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SalesRLAgent: A Reinforcement Learning Approach for Real-Time Sales Conversion Prediction and Optimization](https://arxiv.org/abs/2503.23303) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SaRoHead: Detecting Satire in a Multi-Domain Romanian News Headline Dataset](https://arxiv.org/abs/2504.07612) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

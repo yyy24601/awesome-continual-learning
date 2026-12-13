@@ -4,17 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rethinking Parameter Portability in Heterogeneous Model Transfer](https://arxiv.org/abs/2612.06865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Planning Recovery in Quantized Latent World Models](https://arxiv.org/abs/2611.40265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Test-Time Training: Tilting The Latent Distribution For Few-Shot Source-Free Adaptation](https://arxiv.org/abs/2602.02633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Transferable Adversarial Attacks on Point Clouds from a Compact Subspace Perspective](https://arxiv.org/abs/2601.23102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Retrieving Patristic References and Modelling Topics in Bullinger&#x27;s Reformation Correspondence](https://arxiv.org/abs/2611.25247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revealing Physical-World Semantic Vulnerabilities: Universal Adversarial Patch for Infrared Vision-Language Models](https://arxiv.org/abs/2604.03117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting the Generalization of Neural Graph Edit Distance Models](https://arxiv.org/abs/2610.04644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Risk-Sensitive Mission Planning for Multi-Target On-Orbit Inspection via Distributional Reinforcement Learning](https://arxiv.org/abs/2610.41647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rivet: Utility-Preserving Context Control for Repository-Level Coding Agents](https://arxiv.org/abs/2610.34967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [rMuscle: Robotic Muscle Memory for Efficient Vision-Language-Action Model Inference](https://arxiv.org/abs/2609.19104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust multi-task boosting using clustering and local ensembling](https://doi.org/10.1016/j.neucom.2026.134327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robustness of transferability estimation metrics for medical imaging](https://arxiv.org/abs/2608.09999) | 2026 | IT University Of Copenhagen (IT University of Copenhagen) | — | — | Metadata verified | metadata_api |
-| [Robustness of Vision Language Models Against Split-Image Harmful Input Attacks](https://arxiv.org/abs/2602.08136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robustness of Vision Language Models Against Split-Image Harmful Input Attacks](https://doi.org/10.1145/3830454.3846760) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rule-based curation and validation in batch fermentation of a genome-scale metabolic model of the mycoprotein fungus Fusarium venenatum A3/5](https://arxiv.org/abs/2611.21775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Author Identity Disambiguation to the World of Code: A Methodology](https://arxiv.org/abs/2607.06920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Model-Generated Distillation Data Can Make Latent Teacher Traits More Recoverable](https://arxiv.org/abs/2608.26958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

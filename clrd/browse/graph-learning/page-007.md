@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Graph Learning for Cross-Subject, Cross-Population EEG Emotion Decoding and Model-Derived Spatial-Spectral Neural Signatures](https://arxiv.org/abs/2609.22103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Learning Should Move Beyond Restrictive Views of Spectral and Message-Passing GNNs](https://arxiv.org/abs/2602.10031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Learning with Multiplicative Aggregation for Solar Filament Fragment Association Modeling in Full-disk H$α$ Images](https://doi.org/10.3847/1538-4365/aea152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Learning with Spectral Connectivity Priors for Scarce Data](https://arxiv.org/abs/2609.27278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Mamba Operator: A Latent Simulator for Interacting Particle Systems](https://arxiv.org/abs/2606.09432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Improving Human-Robot Teamwork in Urban Search and Rescue Through Episodic Memory of Prior Collaboration](https://doi.org/10.1109/ro-man72286.2026.11714607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving LLM Final Representations with Inter-Layer Geometry](https://arxiv.org/abs/2603.22665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Sensitivity to Rare Processes at the LHC with Geodesic-Aware Graph Neural Networks](https://arxiv.org/abs/2611.24091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Spatial Allocation for Energy System Coupling with Graph Neural Networks](https://arxiv.org/abs/2602.22249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incident-Guided Spatiotemporal Traffic Forecasting](https://arxiv.org/abs/2602.02528) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

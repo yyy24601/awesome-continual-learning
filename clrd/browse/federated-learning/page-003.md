@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Lifecycle Cost Analysis of Smart-Contract-Coordinated Federated Learning Marketplaces](https://arxiv.org/abs/2609.13170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AlignFed: Alignment-Aware Asynchronous Federated Fine-Tuning for Large Language Models in Heterogeneous Edge Environments](https://arxiv.org/abs/2606.08197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Locally Penalized Cross-Estimate Federated Method with Guarantees for Constrained Personalized Learning](https://arxiv.org/abs/2603.19617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Methodology to Assess Power Modeling in Energy-Aware Federated Learning on Heterogeneous Mobile Devices](https://arxiv.org/abs/2605.27601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Communication-Efficient Gluon in Federated Learning](https://arxiv.org/abs/2604.10689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Personalized Federated Learning via Layer-Wise Multi-Threshold Random Sketching](https://doi.org/10.1016/j.inffus.2026.105054) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
 | [Communication-Efficient Quantum Federated Learning over Large-Scale Wireless Networks](https://arxiv.org/abs/2603.01222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Learning Co-Design for Pinching-Antenna-Assisted Federated Learning in Heterogeneous Wireless Networks](https://arxiv.org/abs/2611.13987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [R$^2$PO: Decoupling Rollout and Inference Policies for LLM Reasoning](https://arxiv.org/abs/2601.11960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [R$^3$L: Reflect-then-Retry Reinforcement Learning with Language-Guided Exploration, Pivotal Credit, and Positive Amplification](https://arxiv.org/abs/2601.03715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [R^3: Replay, Reflection, and Ranking Rewards for LLM Reinforcement Learning](https://arxiv.org/abs/2601.19620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [R3S: Refining and Recovering Reinforcement Signals for Multilingual Understanding and Reasoning](https://arxiv.org/abs/2602.05940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -22,7 +23,6 @@
 | [Real-Time Generative Policy via Langevin-Guided Flow Matching for Autonomous Driving](https://arxiv.org/abs/2603.02613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Multi-Modal Detection of Deepfakes and AI-Generated Phishing Campaigns](https://doi.org/10.55041/ijcope.ngtdac.071) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Metadata verified | metadata_api |
 | [Real-World Applications of AI in LTE and 5G-NR Network Infrastructure](https://arxiv.org/abs/2602.02787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reasoning and Tool-use Compete in Agentic RL:From Quantifying Interference to Disentangled Tuning](https://arxiv.org/abs/2602.00994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reasoning-Aware Relational Representation Learning for Open-Vocabulary Scene Graph Generation](https://arxiv.org/abs/2611.13496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReasoningBomb: A Stealthy Denial-of-Service Attack by Inducing Pathologically Long Reasoning in Large Reasoning Models](https://arxiv.org/abs/2602.00154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reasoning Core: A Scalable Procedural Data Generation Suite for Symbolic Pre-training and Post-Training](https://arxiv.org/abs/2603.02208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,9 +192,9 @@
 | [Robotic odor source localization in clustered environment via inverse reinforcement learning from animals](https://doi.org/10.1038/s44182-026-00123-x) | 2026 | npj Robotics | — | — | Metadata verified | metadata_api |
 | [Robotic Video World Models: A Survey of Applications, Research Challenges, Future Directions](https://arxiv.org/abs/2601.07823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robot Path Planning Based on Model Policy Transfer Reinforcement Learning in Unknown Environment](https://doi.org/10.1109/ccssta69471.2026.11635800) | 2026 | IEEE China Conference on System Simulation Technology and its Applications (CCSSTA) | — | — | Metadata verified | metadata_api |
-| [Robust Exploration in Directed Controller Synthesis via Reinforcement Learning with Soft Mixture-of-Experts](https://arxiv.org/abs/2602.19244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Exploration in Directed Controller Synthesis via Reinforcement Learning with Soft Mixture-of-Experts](https://doi.org/10.1587/transinf.2026edp7061) | 2026 | IEICE Transactions on Information and Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Mean-Field Games with Risk Aversion and Bounded Rationality](https://arxiv.org/abs/2602.13353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robustness of Vision Language Models Against Split-Image Harmful Input Attacks](https://arxiv.org/abs/2602.08136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robustness of Vision Language Models Against Split-Image Harmful Input Attacks](https://doi.org/10.1145/3830454.3846760) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Rigid Body Assembly via Contact-Implicit Optimal Control with Exact Second-Order Derivatives](https://arxiv.org/abs/2601.22849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Tool Use via Fission-GRPO: Learning to Recover from Execution Errors](https://arxiv.org/abs/2601.15625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ROI-Reasoning: Rational Optimization for Inference via Pre-Computation Meta-Cognition](https://arxiv.org/abs/2601.03822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

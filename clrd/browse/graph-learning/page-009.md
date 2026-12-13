@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Machine learning and high accuracy: Neural preconditioners for computational gravity](https://arxiv.org/abs/2611.16106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine Learning-Enhanced Tabu Search for Tactical Wireless Network Design](https://arxiv.org/abs/2608.28627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine learning exploration of binding energy distributions of H2O at astrochemically relevant dust grain surfaces](https://arxiv.org/abs/2602.11050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning for Event Reconstruction in Imaging Atmospheric Cherenkov Telescopes](https://arxiv.org/abs/2606.11741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning for Scalable Multi-AP Coordination in IEEE 802.11bn Networks](https://arxiv.org/abs/2611.16634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -71,8 +73,6 @@
 | [MMFGU: Multimodal Federated Graph Unlearning](https://arxiv.org/abs/2607.28708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MMGNN: Multi-level, multi-color graph neural networks for molecular property prediction](https://arxiv.org/abs/2606.20906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MM-OpenFGL: A Comprehensive Benchmark for Multimodal Federated Graph Learning](https://arxiv.org/abs/2601.22416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MMPG: MoE-based Adaptive Multi-Perspective Graph Fusion for Protein Representation Learning](https://arxiv.org/abs/2601.10157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modality as Heterogeneity: Node Splitting and Graph Rewiring for Multimodal Graph Learning](https://arxiv.org/abs/2602.00067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modality-Aware Identity Construction and Counterfactual Structure Learning for ID-Free Multimodal Recommendation](https://arxiv.org/abs/2605.18044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Agnostic Graph Prompt Learning for Crystal Property Prediction](https://arxiv.org/abs/2607.08996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modeling Higher-Order Brain Interactions via a Multi-View Information Bottleneck Framework for fMRI-based Psychiatric Diagnosis](https://arxiv.org/abs/2604.17713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,7 +197,7 @@
 | [OceanLight: Efficient Global Ocean Forecasting via Geometry-Adaptive Unstructured Mesh Representation](https://arxiv.org/abs/2608.16070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OCELOT: Direct Atmospheric Forecasting from Heterogeneous Earth Observations Using a Graph-Transformer Hybrid Model](https://arxiv.org/abs/2607.14196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Octopus-inspired Distributed Control for Soft Robotic Arms: A Graph Neural Network-Based Attention Policy with Environmental Interaction](https://arxiv.org/abs/2603.10198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OFA-MAS: One-for-All Multi-Agent System Topology Design based on Mixture-of-Experts Graph Generative Models](https://arxiv.org/abs/2601.12996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OFA-MAS: One-for-All Multi-Agent System Topology Design based on Mixture-of-Experts Graph Generative Models](https://doi.org/10.1145/3774904.3792537) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ollivier-Ricci Curvature of Riemannian Manifolds and Directed Graphs with Applications to Graph Neural Networks](https://arxiv.org/abs/2604.14211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmicsGBench: A Framework for Evaluating Graph Neural Networks on Omics Data](https://arxiv.org/abs/2605.15511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniPMNet: Bridging discrete and gridded PM10 forecasts via omni-query neural processes](https://arxiv.org/abs/2607.11896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OneQuery: Unified Sequence-to-Structure Generation for Multilingual E-commerce Query Understanding](https://arxiv.org/abs/2611.33653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [One Ring to Rule Them All: Unifying Group-Based RL via Dynamic Power-Mean Geometry](https://arxiv.org/abs/2601.22521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Sample to Rule Them All: Extreme Data Efficiency in Multidiscipline Reasoning with Reinforcement Learning](https://arxiv.org/abs/2601.03111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-Step Bellman Alignment Enables Provably Efficient Transfer in Online RL](https://arxiv.org/abs/2601.21924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -112,7 +113,7 @@
 | [PhysProver: Advancing Automatic Theorem Proving for Physics](https://arxiv.org/abs/2601.15737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PhysRVG: Physics-Aware Unified Reinforcement Learning for Video Generative Models](https://arxiv.org/abs/2601.11087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Piece of CAKE: Adaptive Execution Engines via Microsecond-Scale Learning](https://arxiv.org/abs/2602.04181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PILOT: A Perceptive Integrated Low-level Controller for Loco-manipulation over Unstructured Scenes](https://arxiv.org/abs/2601.17440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PILOT: A Perceptive Integrated Low-level Controller for Loco-manipulation over Unstructured Scenes](https://doi.org/10.1109/tie.2026.3718165) | 2026 | IEEE Transactions on Industrial Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents](https://arxiv.org/abs/2611.24362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pixel2Catch: Multi-Agent Sim-to-Real Transfer for Agile Manipulation with a Single RGB Camera](https://doi.org/10.1109/lra.2026.3703582) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Pixel is All You Need](https://arxiv.org/abs/2611.22820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Quenching Speculation in Quantum Markets via Entangled Neural Traders](https://arxiv.org/abs/2602.06367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QuRL: Efficient Reinforcement Learning with Quantized Rollout](https://arxiv.org/abs/2602.13953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Qwen3-Coder-Next Technical Report](https://arxiv.org/abs/2603.00729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [R$^2$PO: Decoupling Rollout and Inference Policies for LLM Reasoning](https://arxiv.org/abs/2601.11960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

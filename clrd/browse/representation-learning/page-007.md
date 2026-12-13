@@ -4,7 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [MiLorE-SSL: Scaling Multilingual Capabilities in Self-Supervised Models without Forgetting](https://arxiv.org/abs/2601.20300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [mHC-HSI: Clustering-Guided Hyper-Connection Mamba for Hyperspectral Image Classification](https://arxiv.org/abs/2603.03418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MIC: Maximizing Informational Capacity in Adaptive Representations via Isotropic Subspace Alignment](https://arxiv.org/abs/2605.29987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mid-JEPA: Learning Representations and Control through Multiscale Goal Decomposition](https://arxiv.org/abs/2612.03235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MIMIC: A Generative Multimodal Foundation Model for Biomolecules](https://arxiv.org/abs/2604.24506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MINDI: The Missing Instance Dimension in Visual Foundation Models](https://arxiv.org/abs/2612.06304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mind the Privileged-to-Camera Gap: Actor-Centric Sidecar Supervision for Camera-First Open-Loop Waypoint Prediction](https://arxiv.org/abs/2606.20772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -18,12 +20,10 @@
 | [MMATR-X: High-Resolution Optical-SAR Joint Pretraining via Conditioned Alignment and Degraded-Target Prediction](https://arxiv.org/abs/2604.16952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MMEB-V3: Measuring the Performance Gaps of Omni-Modality Embedding Models](https://arxiv.org/abs/2604.23321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MMIntentFlow: An Intent-Driven Real-Time Multimodal Search System with Image-Text Queries at Xiaohongshu](https://arxiv.org/abs/2611.20448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MMPG: MoE-based Adaptive Multi-Perspective Graph Fusion for Protein Representation Learning](https://arxiv.org/abs/2601.10157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOCA: A Transformer-based Modular Causal Inference Framework with One-way Cross-attention and Cutting Feedback](https://arxiv.org/abs/2604.23107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modeling Vehicle-Type-Specific Pedestrian Crash Avoidance Behavior in Safety-Critical Interactions Using Smooth-Mamba Deep Reinforcement Learning](https://arxiv.org/abs/2605.28552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modular Multimodal Classification Without Fine-Tuning: A Simple Compositional Approach](https://arxiv.org/abs/2605.20674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modular Representation Compression: Adapting LLMs for Efficient and Effective Recommendations](https://arxiv.org/abs/2604.18146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE Adapter for Large Audio Language Models: Sparsity, Disentanglement, and Gradient-Conflict-Free](https://arxiv.org/abs/2601.02967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOLAR: Learning Multimodal Molecular Representations from Noisy Labels](https://arxiv.org/abs/2606.18390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Molecules Meet Language: Confound-Aware Representation Learning and Chemical Property Steering in Transformer-VAE Latent Spaces](https://arxiv.org/abs/2605.06303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MolEvolve: LLM-Guided Evolutionary Search for Interpretable Molecular Optimization](https://arxiv.org/abs/2603.24382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

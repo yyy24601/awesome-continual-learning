@@ -142,7 +142,7 @@
 | [Robust and Generalizable Atrial Fibrillation Detection from ECG Using Time-Frequency Fusion and Supervised Contrastive Learning](https://arxiv.org/abs/2601.10202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Audio-Text Retrieval via Cross-Modal Attention and Hybrid Loss](https://arxiv.org/abs/2604.23323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Contrastive Graph Clustering with Adaptive Local-Global Integration](https://arxiv.org/abs/2605.28209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Cross-Domain Generalization Using Unlabeled Target Data with Source-Domain Supervision](https://arxiv.org/abs/2605.29122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Cross-Domain Generalization Using Unlabeled Target Data with Source-Domain Supervision](https://doi.org/10.1016/j.compbiomed.2026.111788) | 2026 | Computers in Biology and Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robustness in Foundation Models](https://doi.org/10.1108/ftcgv-05-2026-0117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robustness of Graph Self-Supervised Learning to Real-World Noise: A Case Study on Text-Driven Biomedical Graphs](https://arxiv.org/abs/2605.05463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust parameter inference for Taiji via time-frequency contrastive learning and normalizing flows](https://arxiv.org/abs/2604.13867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

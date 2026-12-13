@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Equivalence Between Nested Gibbs Measures and Log-Linear Combinations of Gibbs Measures](https://arxiv.org/abs/2609.19988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ERIS: Enhancing the Privacy-Utility-Scalability Trade-Off in Federated Learning via Federated Shard Aggregation](https://arxiv.org/abs/2602.08617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Differential Privacy Against Membership Inference in Federated Learning: Insights from the NIST Genomics Red Team Challenge](https://arxiv.org/abs/2604.12737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Federated Learning approaches for mammography under breast density heterogeneity](https://arxiv.org/abs/2605.09137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Federated Optimization under Averaged Strong Convexity Assumption](https://arxiv.org/abs/2611.39302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Federated Parameter-Efficient Adaptation for Interference Mitigation at the Wireless Edge](https://arxiv.org/abs/2604.15936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Personalization of Early-Exit Networks](https://arxiv.org/abs/2601.10015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Personal Knowledge Graph Completion with Lightweight Large Language Models for Personalized Recommendations](https://arxiv.org/abs/2603.13264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

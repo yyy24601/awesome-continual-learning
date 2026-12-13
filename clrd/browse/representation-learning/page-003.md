@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Boundary-aware Prototype-driven Adversarial Alignment for Cross-Corpus EEG Emotion Recognition](https://arxiv.org/abs/2603.26713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BrainDINO: A Brain MRI Foundation Model for Generalizable Clinical Representation Learning](https://arxiv.org/abs/2604.27277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BrainSCL: Subtype-Guided Contrastive Learning for Brain Disorder Diagnosis](https://arxiv.org/abs/2603.19295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BrainWorld: Modeling Whole-Brain Functional Dynamics through Predictive 4D fMRI Generation](https://arxiv.org/abs/2606.17742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking Data Symmetry is Needed For Generalization in Feature Learning Kernels](https://arxiv.org/abs/2604.00316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking Noise Shortcuts in Self-Supervised Learning Via Noise-Aligned View Generation](https://arxiv.org/abs/2611.25335) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Debate to Align: Reliable Entity Alignment through Two-Stage Multi-Agent Debate](https://arxiv.org/abs/2604.13551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decision Boundary-aware Generation for Long-tailed Learning](https://arxiv.org/abs/2605.01468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoder-Free Supervoxel GNN for Accurate Brain-Tumor Localization in Multi-Modal MRI](https://arxiv.org/abs/2601.14055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decomposing SGD Dynamics in Neural Networks: Teacher-Induced Spikes and Variance Inflation](https://arxiv.org/abs/2611.24908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decomposition-Adaptive 2-FWL: Efficient Graph Representation Learning via Cut Vertices and Separation Pairs](https://arxiv.org/abs/2612.15180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Deconfounding Scores and Representation Learning for Causal Effect Estimation with Weak Overlap](https://arxiv.org/abs/2604.00811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Finite basis physics-informed neural networks with hard constraints for viscous fluid flow in highly perforated domains](https://arxiv.org/abs/2608.08114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finite-Sample Feature Recovery and Gradient-Aligned Activation Steering of Personas](https://arxiv.org/abs/2612.10211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [First Mathematical Runtime Analyses of Evolutionary Multitask Multi-Objective Optimization](https://arxiv.org/abs/2610.21311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [First-See-Then-Design: A Multi-Stakeholder View for Optimal Performance-Fairness Trade-Offs](https://doi.org/10.1145/3805689.3806541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -155,7 +156,6 @@
 | [mlr3mbo: Bayesian Optimization in R](https://arxiv.org/abs/2603.29730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modeling LLM Unlearning as an Asymmetric Two-Task Learning Problem](https://arxiv.org/abs/2604.14808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MODULE: A Mutual-Promoting Deep Unfolding Framework Towards Degradation-Robust Multi-modal Image Fusion](https://arxiv.org/abs/2611.27269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE Adapter for Large Audio Language Models: Sparsity, Disentanglement, and Gradient-Conflict-Free](https://arxiv.org/abs/2601.02967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MO-ELA: Rigorously Expanding Exploratory Landscape Features for Automated Algorithm Selection in Continuous Multi-Objective Optimisation](https://arxiv.org/abs/2602.00098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOELIGA: a multi-objective evolutionary approach for feature selection with local improvement](https://arxiv.org/abs/2603.20934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MolRGen: A Training and Evaluation Setting for De Novo Molecular Generation with Reasonning Models](https://arxiv.org/abs/2603.18256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

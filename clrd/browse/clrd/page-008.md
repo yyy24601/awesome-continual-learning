@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| Deep continual learning for emerging emotion recognition | 2021 | ACM MM | A | A&#42; | Candidate | curated_label |
+| [Effect of scale on catastrophic forgetting in neural networks](https://openreview.net/forum?id=GhVS8:yPeEa) | 2021 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Else-Net: Elastic Semantic Network for Continual Action Recognition from Skeleton Data](https://openaccess.thecvf.com/content/ICCV2021/html/Li_Else-Net_Elastic_Semantic_Network_for_Continual_Action_Recognition_From_Skeleton_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Generative vs. Discriminative: Rethinking The Meta-Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/b4e267d84075f66ebd967d95331fcc03-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Hyper-LifelongGAN: Scalable Lifelong Learning for Image Conditioned Generation](https://openaccess.thecvf.com/content/CVPR2021/html/Zhai_Hyper-LifelongGAN_Scalable_Lifelong_Learning_for_Image_Conditioned_Generation_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Memory Aware Synapses: Learning what (not) to forget](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Rahaf_Aljundi_Memory_Aware_Synapses_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Memory Replay GANs: learning to generate images from new categories without forgetting](https://arxiv.org/abs/1809.02058) | 2018 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
 | [Online Structured Laplace Approximations for Overcoming Catastrophic Forgetting](https://proceedings.neurips.cc/paper_files/paper/2018/hash/f31b20466ae89669f9741e047487eb37-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Overcoming Catastrophic Forgetting with Hard Attention to the Task](https://proceedings.mlr.press/v80/serra18a.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [PackNet: Adding Multiple Tasks to a Single Network by Iterative Pruning](https://arxiv.org/abs/1711.05769) | 2018 | CVPR | A | A&#42; | Metadata verified | curated_label |

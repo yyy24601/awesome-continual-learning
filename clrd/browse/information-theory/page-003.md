@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MetaSteer: Context-Conditioned, nonlinear Steering via Attention-Projection Adaptation](https://arxiv.org/abs/2609.38718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MIND: Lightweight and Effective Memory Injection Defense for LLM Agents via Intent-Aware Information Bottleneck](https://arxiv.org/abs/2607.28103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Representation Gaps in Amortized Bayesian Inference with Auxiliary Supervision](https://arxiv.org/abs/2609.39525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixed-Precision Information Bottlenecks for On-Device Trait-State Disentanglement in Bipolar Agitation Detection](https://arxiv.org/abs/2605.03039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -23,7 +24,6 @@
 | [No Image, No Problem: End-to-End Multi-Task Cardiac Analysis from Undersampled k-Space](https://arxiv.org/abs/2603.09945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Non-Parametric Mutual Information Estimation with Vine Copulas](https://arxiv.org/abs/2611.07693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Nonparametric Variational Differential Privacy via Embedding Parameter Clipping](https://arxiv.org/abs/2603.09583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Not All Directions Matter: Towards Structured and Task-Aware Low-Rank Model Adaptation](https://arxiv.org/abs/2603.14228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniReview: A Large-scale Benchmark and LLM-enhanced Framework for Realistic Reviewer Recommendation](https://arxiv.org/abs/2602.08896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On convexity and efficiency in semantic systems](https://arxiv.org/abs/2602.08238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OneRank: Unified Transformer-Native Ranking Architecture for Multi-Task Recommendation](https://arxiv.org/abs/2606.16838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

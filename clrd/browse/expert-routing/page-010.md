@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [THESIS-MoE: Trainable Hierarchical Extraction and SteerIng of Sycophancy in Mixture-of-Experts](https://arxiv.org/abs/2608.15687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Von-Neumann State-Space Transformer for neural decoding](https://arxiv.org/abs/2608.25088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Thinking in a Low-Resource Language: What SFT Builds, What RL Fixes, What Accuracy Cannot See](https://arxiv.org/abs/2608.17744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Three Million Models Are Not Three Million Compilation Problems](https://arxiv.org/abs/2612.12042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Alzheimer&#x27;s Disease Diagnosis using a Multimodal Approach with 3D MRI and PET](https://doi.org/10.1109/bibm66473.2025.11357133) | 2025 | IEEE International Conference on Bioinformatics and Biomedicine (BIBM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distilled Large Language Model-Driven Dynamic Sparse Expert Activation Mechanism](https://doi.org/10.1016/j.asoc.2025.114037) | 2025 | Applied Soft Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Diverse Skill Discovery for Quadruped Robots via Unsupervised Learning](https://doi.org/10.1109/aihcir67580.2025.11405350) | 2025 | 4th International Conference on Artificial Intelligence, Human-Computer Interaction and Robotics (AIHCIR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [IA-MoE: An Intensity-Aware Mixture of Experts for DNN Inference](https://doi.org/10.1109/icnsc66229.2025.00081) | 2025 | International Conference on Networking, Sensing and Control (ICNSC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

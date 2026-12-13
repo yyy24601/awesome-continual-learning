@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Goal-oriented Navigation Instruction Generation with Tour Video Priors](https://arxiv.org/abs/2608.08596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient-Based Latent Decomposition Reveals Mechanisms of Feature Degradation in Weakly Supervised Mammography](https://arxiv.org/abs/2607.24835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GRAML: Graph-Grounded Reasoning and Multi-Task Learning for LLM-Based Software Vulnerability Detection](https://arxiv.org/abs/2610.09605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph neural network for multitask prediction of rheological and microstructural behavior in suspensions](https://arxiv.org/abs/2602.07296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Grounding LTL Tasks in Sub-Symbolic RL Environments for Zero-Shot Generalization](https://arxiv.org/abs/2602.09761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Heterogeneous Mixture-of-Experts for Energy-Efficient Multimodal ISAC in Highly Mobile Networks](https://arxiv.org/abs/2604.06697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Heuristic Style Transfer for Real-Time, Efficient Weather Attribute Detection](https://arxiv.org/abs/2604.13947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -64,7 +68,6 @@
 | [Model Merging in the Era of Large Language Models: Methods, Applications, and Future Directions](https://arxiv.org/abs/2603.09938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Soups for the Real World: Merging Specialists Across Data Partitions](https://arxiv.org/abs/2612.08664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Modular Multi-Task Learning for Chemical Reaction Prediction](https://arxiv.org/abs/2602.10404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Monkey Jump : MoE-Style PEFT for Efficient Multi-Task Learning](https://arxiv.org/abs/2601.06356) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mono-Hydra++: Real-Time Monocular Scene Graph Construction with Multi-Task Learning for 3D Indoor Mapping](https://arxiv.org/abs/2605.17661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Monroe: A Molecular Foundation Model for In-Context Probabilistic Inference](https://arxiv.org/abs/2608.18982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOON: Multi-Objective OrthoNormalized Updates for Multitask Learning](https://arxiv.org/abs/2608.11749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -149,14 +152,11 @@
 | [Reproducibility Outputs for a Preliminary Multi-Task Learning Study of Nanoparticle Migration and Toxicity in Food-Contact Packaging](https://doi.org/10.5281/zenodo.24931715) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Response-free item difficulty modelling for multiple-choice items with fine-tuned transformers: Component-wise representation and multi-task learning](https://arxiv.org/abs/2605.16991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RF-Based Macronutrient Estimation in Liquid Foods via Composition-Aware Multi-Task Learning](https://arxiv.org/abs/2611.19052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RobuMTL: Enhancing Multi-Task Learning Robustness Against Weather Conditions](https://arxiv.org/abs/2601.10921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Multimodal Sentiment Analysis with Incomplete Modalities via Semantic-aware Completeness based Reconstruction](https://arxiv.org/abs/2609.10950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Multi-Source Covid-19 Detection in CT Images](https://arxiv.org/abs/2604.03320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust multi-task boosting using clustering and local ensembling](https://doi.org/10.1016/j.neucom.2026.134327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Multi-Task Learning for Principal Component Analysis](https://arxiv.org/abs/2609.20733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RoCo Challenge at AAAI 2026: Benchmarking Robotic Collaborative Manipulation for Assembly Towards Industrial Automation](https://arxiv.org/abs/2603.15469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RxnNano:Training Compact LLMs for Chemical Reaction and Retrosynthesis Prediction via Hierarchical Curriculum Learning](https://arxiv.org/abs/2603.02215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAMoRA: Semantic-Aware Mixture of LoRA Experts for Task-Adaptive Learning](https://arxiv.org/abs/2604.19048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scene-Conditioned Relation Routing for urban cellular activity forecasting](https://arxiv.org/abs/2609.20209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [scMTNI: Leveraging cellular trajectory and context to infer dynamic GRNs from single-cell multi-omics data](https://arxiv.org/abs/2607.01508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Second-order Methods for Multiobjective Composite Optimization: Preconditioning Strategies, Subspace Variants and Inexact Solutions](https://arxiv.org/abs/2606.26792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

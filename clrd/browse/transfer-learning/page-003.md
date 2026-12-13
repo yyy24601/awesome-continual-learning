@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Canonical Regularisation of Wide Feature-Learning Neural Networks](https://arxiv.org/abs/2605.18180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Capacity and Redundancy Trade-offs in Multi-Task Learning](https://arxiv.org/abs/2607.16554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CapBench: A Multi-PDK Dataset for Machine-Learning-Based Post-Layout Capacitance Extraction](https://doi.org/10.1145/3770743.3804116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CarbonBench: A Global Benchmark for Upscaling of Carbon Fluxes Using Zero-Shot Learning](https://doi.org/10.1145/3770855.3817566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cardiac Stability Theory: An Axiomatically Grounded Framework for Continuous Cardiac Health Monitoring via Smartphone Photoplethysmography](https://arxiv.org/abs/2604.23876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cascaded Transfer: Learning Many Tasks under Budget Constraints](https://arxiv.org/abs/2601.21513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAST: Channel-Aware Spatial Transfer Learning with Pseudo-Image Radar for Sign Language Recognition](https://arxiv.org/abs/2605.08663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal Cellular Context Transfer Learning (C3TL): An Efficient Architecture for Prediction of Unseen Perturbation Effects](https://arxiv.org/abs/2603.13051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causality-inspired Federated Learning for Dynamic Spatio-Temporal Graphs](https://arxiv.org/abs/2603.29384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Multi-Task Demand Learning](https://arxiv.org/abs/2602.09969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Transfer in Medical Image Analysis](https://arxiv.org/abs/2603.24388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Enhancing Shrimp Disease Detection via Deep Learning and Data Refinement for Resilient Aquaculture](https://arxiv.org/abs/2609.23397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Zero-Shot Domain Transfer in Low-Resource Sentiment Analysis: A Case Study in Marathi](https://arxiv.org/abs/2610.15757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ensuring Semantics in Weights of Implicit Neural Representations through the Implicit Function Theorem](https://arxiv.org/abs/2601.23181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Entropy-Guided Self-Supervised Learning for Medical Image Classification](https://arxiv.org/abs/2605.21970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Entropy Reveals Block Importance in Masked Self-Supervised Vision Transformers](https://arxiv.org/abs/2602.03918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EnviroBN: Bayesian Transition Modelling for PM2.5 Forecasting](https://doi.org/10.5281/zenodo.24758114) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [EnvShip: A Unified Framework for Context-Aware and Cross-Region Vessel Trajectory Forecasting](https://arxiv.org/abs/2606.15240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Eradicating Negative Transfer in Multi-Physics Foundation Models via Sparse Mixture-of-Experts Routing](https://arxiv.org/abs/2605.15179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EVA-Flow: Learning Shared Chemistry for Unified Environment-Aware Molecular Conformation Generation](https://arxiv.org/abs/2610.36280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Monolingual and Multilingual Large Language Models for Greek Question Answering: The DemosQA Benchmark](https://arxiv.org/abs/2602.16811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Semantic and Spatial Guidance for Foundation Model Segmentation of Small-Scale PV in Remote Sensing Imagery](https://arxiv.org/abs/2608.10801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

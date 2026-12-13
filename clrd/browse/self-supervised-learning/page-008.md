@@ -148,7 +148,7 @@
 | [PerMix: Anomalous sound detection by predicting the perturbation ratio of mixed samples](https://arxiv.org/abs/2610.31434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Permute-then-Adapt: Weak-to-Strong Contrastive Image-Text Adaptation](https://arxiv.org/abs/2611.10714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PersonaGest: Personalized Co-Speech Gesture Generation with Semantic-Guided Hierarchical Motion Representation](https://arxiv.org/abs/2605.07252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Fall Detection by Balancing Data with Selective Feedback Using Contrastive Learning](https://arxiv.org/abs/2603.17148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Personalized Fall Detection by Balancing Data with Selective Feedback Using Contrastive Learning](https://doi.org/10.1109/compsac69091.2026.00458) | 2026 | IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Personalizing Incremental Video Search with Hybrid Text and ID Embeddings](https://arxiv.org/abs/2607.13493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phase-Constrained Self-Supervised Reconstruction and Denoising for Ultra-High-Resolution MRI](https://arxiv.org/abs/2611.11121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PhASE-Flow: Phonetic-Conditioned Acoustic Flow Matching in SSL Representation Domain for Speech Enhancement](https://arxiv.org/abs/2606.17806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

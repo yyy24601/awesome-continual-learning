@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Overcoming Catastrophic Forgetting with Hard Attention to the Task](https://proceedings.mlr.press/v80/serra18a.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [PackNet: Adding Multiple Tasks to a Single Network by Iterative Pruning](https://arxiv.org/abs/1711.05769) | 2018 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Piggyback: Adapting a Single Network to Multiple Tasks by Learning to Mask Weights](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Arun_Mallya_Piggyback_Adapting_a_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Reinforced Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2018/hash/cee631121c2ec9232f3a2f028ad5c89b-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Riemannian Walk for Incremental Learning: Understanding Forgetting and Intransigence](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Arslan_Chaudhry__Riemannian_Walk_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Online Continual Learning in Keyword Spotting for Low-Resource Devices via Pooling High-Order Temporal Statistics](https://doi.org/10.21437/interspeech.2023-90) | 2023 | INTERSPEECH | B | A | Metadata verified | curated_label |
 | [Rehearsal-Free Online Continual Learning for Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2023-788) | 2023 | INTERSPEECH | B | A | Metadata verified | curated_label |
 | [Revisiting Distillation for Continual Learning on Visual Question Localized-Answering in Robotic Surgery](https://arxiv.org/abs/2307.12045) | 2023 | MICCAI | B | A | Metadata verified | curated_label |
-| [Sequence-Level Knowledge Distillation for Class-Incremental End-to-End Spoken Language Understanding](https://doi.org/10.21437/interspeech.2023-242) | 2023 | INTERSPEECH | B | A | Metadata verified | curated_label |
-| [Behavior Self-Organization Supports Task Inference for Continual Robot Learning](https://arxiv.org/abs/2309.16245) | 2023 | IROS | C | A | Conflict | curated_label |

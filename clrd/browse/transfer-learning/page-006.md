@@ -4,12 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Ordered-to-disordered transfer learning with graph neural networks for formation-energy and HOMO-LUMO gap prediction in high-entropy perovskite oxides](https://arxiv.org/abs/2607.29510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OrthoTryOn: Geometric Orthogonalization for Conflict-Free Unified Fashion Generation](https://arxiv.org/abs/2606.27880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Osmosis Distillation: Model Hijacking with the Fewest Samples](https://arxiv.org/abs/2603.04859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OT on the Map: Quantifying Domain Shifts in Geographic Space](https://arxiv.org/abs/2604.16220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Out-of-Distribution Object Detection in Street Scenes via Synthetic Outlier Exposure and Transfer Learning](https://arxiv.org/abs/2603.16122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OV3D-Bench: A Diagnostic Benchmark for Open-Vocabulary Monocular 3D Detection](https://arxiv.org/abs/2608.17110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Overfitting by design: neural network density functionals for water](https://arxiv.org/abs/2605.10266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Paired Geometric Supervision for Generalizable Deepfake Detection](https://arxiv.org/abs/2611.14851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Panda Diplomacy: Sensor-level Representation Learning across High-Energy and Nuclear Physics](https://arxiv.org/abs/2609.00611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ParaMETA: Towards Learning Disentangled Paralinguistic Speaking Styles Representations from Speech](https://arxiv.org/abs/2601.12289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Adaptation of Pretrained Language Models for Time-Series Forecasting](https://arxiv.org/abs/2609.15344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter-Efficient Multi-Task Fine-Tuning in Code-Related Tasks](https://arxiv.org/abs/2601.15094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Subspace Decoupling ViT for Mitigating Multi-Task Negative Transfer in Histological Scoring](https://arxiv.org/abs/2605.29852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Vocabulary Expansion via Cross-Lingual Embedding Alignment](https://arxiv.org/abs/2611.30123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pareto-Optimal Model Selection for Low-Cost, Single-Lead EMG Control in Embedded Systems](https://arxiv.org/abs/2601.06516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -22,7 +26,7 @@
 | [Performance Analysis of Image Classification on Bangladeshi Datasets](https://arxiv.org/abs/2601.04397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Performance and Interpretability of Convolutional, Transformer, and Hybrid Deep Learning Models in Colorectal Histology Classification](https://arxiv.org/abs/2606.23744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Performance Comparison of Pre-Trained and Fine-Tuned EfficientNet-B0 for Acute Lymphoblastic Leukemia Classification](https://doi.org/10.32877/bt.v9i2.4371) | 2026 | bit-Tech | — | — | Metadata verified | metadata_api |
-| [Personalized Fall Detection by Balancing Data with Selective Feedback Using Contrastive Learning](https://arxiv.org/abs/2603.17148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Personalized Fall Detection by Balancing Data with Selective Feedback Using Contrastive Learning](https://doi.org/10.1109/compsac69091.2026.00458) | 2026 | IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PHASE: Multi-Regime Modeling of Incompressible Magnetohydrodynamics](https://arxiv.org/abs/2609.37609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phase-wise MLLM Tuning for Multi-framework WebUI Code Generation](https://arxiv.org/abs/2611.01692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phonetic Error Analysis of Raw Waveform Acoustic Models](https://arxiv.org/abs/2606.07030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -75,7 +79,6 @@
 | [Public Machine Learning Solver Framework for Novices in the Machine Learning Domain](https://arxiv.org/abs/2606.08212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PYTHIA, a transferable machine learning framework for simultaneous defect and adsorption site optimization](https://arxiv.org/abs/2610.31539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Q-DIVER: Integrated Quantum Transfer Learning and Differentiable Quantum Architecture Search with EEG Data](https://arxiv.org/abs/2603.28122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QINA: Quantum-Inspired Nonlinear Adapters for Pretrained Vision Models](https://arxiv.org/abs/2609.29592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QSTAR: Quantum Selective Transfer with Adaptive Routing](https://arxiv.org/abs/2607.21411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quality Detection of Stored Potatoes via Transfer Learning: A CNN and Vision Transformer Approach](https://arxiv.org/abs/2601.00645) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying Explanation Consistency: The C-Score Metric for CAM-Based Explainability in Medical Image Classification](https://arxiv.org/abs/2604.08502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -94,7 +97,6 @@
 | [RAAR: Retrieval Augmented Agentic Reasoning for Cross-Domain Misinformation Detection](https://arxiv.org/abs/2601.04853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rabies diagnosis in low-data settings: A comparative study on the impact of data augmentation and transfer learning](https://doi.org/10.1109/icmi68585.2026.11539811) | 2026 | IEEE 5th International Conference on Computing and Machine Intelligence (ICMI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RADAR: Relative Angular Divergence Across Representations](https://arxiv.org/abs/2605.23028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RADS: Reinforcement Learning-Based Sample Selection Improves Transfer Learning in Low-resource and Imbalanced Clinical Settings](https://arxiv.org/abs/2604.20256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAFL: Generalizable Sim-to-Real of Soft Robots with Residual Acceleration Field Learning](https://arxiv.org/abs/2603.22039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RCAP: Robust, Class-Aware, Probabilistic Dynamic Dataset Pruning](https://arxiv.org/abs/2606.11761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Face Emotion Recognition Using Fine-Tuned ResNet18 on FER2013 Dataset with Webcam Integration](https://doi.org/10.25258/ijddt.16.79s.70) | 2026 | International Journal of Drug Delivery Technology | — | — | Conflict | metadata_api |
@@ -141,12 +143,10 @@
 | [Revisiting the LiRA Membership Inference Attack Under Realistic Assumptions](https://arxiv.org/abs/2603.07567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Risk-Aware Gating of CNN-Selected Control-Filter Initialization for Multichannel Active Noise Control Under Joint Noise and Secondary-Path Mismatch](https://doi.org/10.3390/app162412168) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [RobustDefect-LLM: Explainable and Robustness-Aware Industrial Surface Defect Classification with Decision Support and AI-Assisted Reporting](https://arxiv.org/abs/2608.08589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust multi-task boosting using clustering and local ensembling](https://doi.org/10.1016/j.neucom.2026.134327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robustness of transferability estimation metrics for medical imaging](https://arxiv.org/abs/2608.09999) | 2026 | IT University Of Copenhagen (IT University of Copenhagen) | — | — | Metadata verified | metadata_api |
 | [Robust Transfer Learning for Paper ECG Recognition](https://arxiv.org/abs/2609.39581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Transfer Learning with Side Information](https://arxiv.org/abs/2603.07921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rosetta at AlexandriaX-2026: LoRA-Adapted NileChat for Context-Aware Dialectal Arabic Dialogue Translation](https://arxiv.org/abs/2609.10395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Routing Is Not Enough: Diagnosing Intra-Adapter Subspace Contention in MoE+LoRA Fine-Tuning](https://arxiv.org/abs/2609.03150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RPM-Distill: Physiology-guided Adaptive Cross-modal Distillation for Robust Remote Physiological Measurement](https://arxiv.org/abs/2606.28089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RRM-GPT: A Framework and Vision for Radio Resource Management Foundation Models](https://arxiv.org/abs/2610.04296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Runtime Verification of Multiple Natural Language Criteria for Agent Governance](https://arxiv.org/abs/2611.23074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

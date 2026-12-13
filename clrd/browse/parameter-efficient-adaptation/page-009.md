@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Writing Weights or Training Them? Spatial Reasoning through Weight-Space Programming and Low-Rank Adaptation](https://arxiv.org/abs/2611.27089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [X2HDR: HDR Image Generation in a Perceptually Uniform Space](https://arxiv.org/abs/2602.04814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [YOLO-PEFT: Parameter-Efficient Fine-Tuning on YOLO Family](https://arxiv.org/abs/2608.07051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Your &quot;Pro&quot; LLM Subscription May Actually Be &quot;Free&quot;: Exposing Fingerprint Spoofing Risks in LLM Inference Services](https://arxiv.org/abs/2606.16100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -22,6 +21,7 @@
 | [Instruction Finetuning LLaMA-3-8B Model Using LoRA for Financial Named Entity Recognition](https://doi.org/10.1145/3800000.3800125) | 2025 | Proceedings of the  6th International Conference on Big Data Economy and Information Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Lightweight LLMs for Network Attack Detection in IoT Networks](https://doi.org/10.1109/comcomap68359.2025.11353200) | 2025 | Computing, Communications and IoT Applications (ComComAp) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Parameter Efficient Fine Tuning Llama 3.1 for Answering Arabic Legal Questions: A Case Study on Jordanian Laws](https://doi.org/10.1109/icciaa65327.2025.11013375) | 2025 | 1st International Conference on Computational Intelligence Approaches and Applications (ICCIAA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Parameter-Efficient VLMs for Gastrointestinal Endoscopy: Medical Image Generation and Clinical Visual Question Answering](https://doi.org/10.1109/bhi67747.2025.11269532) | 2025 | IEEE EMBS International Conference on Biomedical and Health Informatics (BHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [P-RAG: Prompt-Enhanced Parametric RAG with LoRA and Selective CoT for Biomedical and Multi-Hop QA](https://doi.org/10.54254/2755-2721/2025.ast28253) | 2025 | Applied and Computational Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards a Large Language-Vision Question Answering Model for MSTAR Automatic Target Recognition](https://doi.org/10.1117/12.3053859) | 2025 | Automatic Target Recognition XXXV | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Test-Time Prompt Tuning for Vision-Language Models](https://arxiv.org/abs/2408.05775) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

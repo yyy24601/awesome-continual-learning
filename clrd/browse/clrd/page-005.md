@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [One-stage Prompt-based Continual Learning](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/2053_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Online Continual Learning for Interactive Instruction Following Agents](https://proceedings.iclr.cc/paper_files/paper/2024/hash/557127988fc822e55f16aca5976cf0b7-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Online Continuous Generalized Category Discovery](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/10490_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [On the Diminishing Returns of Width for Continual Learning](https://proceedings.mlr.press/v235/guha24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Open-World Dynamic Prompt and Continual Visual Representation Learning](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6595_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [EgoObjects: A Large-Scale Egocentric Dataset for Fine-Grained Object Understanding](https://openaccess.thecvf.com/content/ICCV2023/html/Zhu_EgoObjects_A_Large-Scale_Egocentric_Dataset_for_Fine-Grained_Object_Understanding_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Error Sensitivity Modulation based Experience Replay: Mitigating Abrupt Representation Drift in Continual Learning](https://arxiv.org/abs/2302.11344) | 2023 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Exploring Data Geometry for Continual Learning](https://openaccess.thecvf.com/content/CVPR2023/html/Gao_Exploring_Data_Geometry_for_Continual_Learning_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Exploring the Benefits of Training Expert Language Models over Instruction Tuning](https://proceedings.mlr.press/v202/jang23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Fairness Continual Learning Approach to Semantic Scene Understanding in Open-World Environments](https://proceedings.neurips.cc/paper_files/paper/2023/hash/ce3cf998b7f59271e80ce03fb74a7115-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

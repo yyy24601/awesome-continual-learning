@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Contrastive Learning for Unpaired Image-to-Image Translation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/792_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Contrastive learning of global and local features for medical image segmentation with limited annotations](https://proceedings.neurips.cc/paper_files/paper/2020/hash/949686ecef4ee20a62d16b4a2d7ccca3-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Contrastive Multiview Coding](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/1453_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Contrastive Multi-View Representation Learning on Graphs](https://proceedings.mlr.press/v119/hassani20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -80,6 +81,7 @@
 | [GCB-MCDRP: Graph contrastive bilinear interactive attention framework for multi-omics cancer drug response prediction](https://doi.org/10.1371/journal.pcbi.1015009) | 2026 | PLoS Computational Biology | B | — | Metadata verified | metadata_api |
 | [Human-in-the-loop Adaptation in Group Activity Feature Learning for Team Sports Video Retrieval](https://doi.org/10.1016/j.cviu.2025.104577) | 2026 | Computer Vision and Image Understanding | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MALEFA: Multi-grAnularity Learning and Effective False Alarm Suppression for Zero-shot Keyword Spotting](https://doi.org/10.1109/icassp55912.2026.11463661) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MiLorE-SSL: Scaling Multilingual Capabilities in Self-Supervised Models without Forgetting](https://doi.org/10.1109/icassp55912.2026.11461310) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mitigating Spurious Invariance in Contrastive Learning: A Probabilistic Self-Supervised Learning Framework for Medical Image Analysis](https://doi.org/10.1109/tmi.2026.3687158) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multiparameter Uncertainty Mapping in Quantitative Molecular MRI using a Physics-Structured Variational Autoencoder (PS-VAE)](https://doi.org/10.1109/tmi.2026.3740952) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Noise-Robust Contrastive Learning with an MFCC-Conformer For Coronary Artery Disease Detection](https://doi.org/10.1109/icassp55912.2026.11462216) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [An overview of 3D Vision-Language Models](https://arxiv.org/abs/2609.05583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AntEmbed: Dual-Mode Multimodal Embedding Model for Efficient and Fine-Grained Retrieval](https://arxiv.org/abs/2611.16405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AntennaFlow: A Generative Flow Model for Offset Correction in Phaseless Antenna Testing](https://arxiv.org/abs/2609.16948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AnyContrast: Representing Anything with General-Purpose Contrastive Supervision](https://arxiv.org/abs/2612.11604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Aortic Valve Disease Screening from PPG via Physiology-Guided Self-Supervised Learning](https://arxiv.org/abs/2602.04266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

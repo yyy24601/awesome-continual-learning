@@ -4,7 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [IA-MoE: An Intensity-Aware Mixture of Experts for DNN Inference](https://doi.org/10.1109/icnsc66229.2025.00081) | 2025 | International Conference on Networking, Sensing and Control (ICNSC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [One-Shot Price Forecasting with Covariate-Guided Experts under Privacy Constraints](https://doi.org/10.1109/ei268505.2025.11425422) | 2025 | IEEE 9th Conference on Energy Internet and Energy System Integration (EI2) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The Rise of Sparse Mixture-of-Experts: A Survey from Algorithmic Foundations to Decentralized Architectures and Vertical Domain Applications](https://doi.org/10.54097/bvpfjj49) | 2025 | Journal of Computer Science and Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models](https://arxiv.org/abs/2401.06066) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixtral of Experts](https://arxiv.org/abs/2401.04088) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

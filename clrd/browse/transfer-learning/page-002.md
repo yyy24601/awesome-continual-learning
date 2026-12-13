@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Deep Visual Domain Adaptation: A Survey](https://doi.org/10.1016/j.neucom.2018.05.083) | 2018 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Portable Medical Imaging in Modern Healthcare: Fundamentals, AI-Based Taxonomy, Image Quality, and Open Challenges](https://doi.org/10.1016/j.bspc.2026.111876) | 2027 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SegRAG: Retrieval Augmented Spatial Prompting for Open Vocabulary Semantic Segmentation](https://doi.org/10.1016/j.ipm.2026.105190) | 2027 | Information Processing &amp;amp; Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [3D Diffusion Models for Medical Imaging](https://doi.org/10.1016/j.imu.2026.101832) | 2026 | Informatics in Medicine Unlocked | — | — | Metadata verified | metadata_api |
+| [3DLAND: 3D Lesion Abdominal Anomaly Localization Dataset](https://arxiv.org/abs/2602.12820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aberration-Free Optical Spectrometer](https://arxiv.org/abs/2606.05686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accelerating New Product Introduction for Visual Quality Inspection via Few-Shot Diffusion-Based Defect Synthesis](https://arxiv.org/abs/2604.22850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accelerating Transfer-Learning-Based Autotuning with Predictive LLVM IR Performance Ranking](https://arxiv.org/abs/2609.15807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accounting for variable detection functions in temporal abundance modeling via transfer learning](https://arxiv.org/abs/2605.08532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accurate Recognition of Pneumonia and COVID-19 by Geometric Shape Normalization of Lung Region using Automatic Landmark Detection and Piecewise Affine Warping](https://arxiv.org/abs/2606.29715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accurate structural modeling of chemically diverse molecular interfaces with Vilya-2](https://arxiv.org/abs/2607.25156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Can end-to-end learning from raw electronic structure explain magnetic anisotropy?](https://arxiv.org/abs/2610.11742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CangjieBench: Benchmarking LLMs on a Low-Resource General-Purpose Programming Language](https://arxiv.org/abs/2603.14501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can LLMs Write Correct TLA+ Specifications? Evaluating Natural-Language-to-TLA+ Generation](https://doi.org/10.5220/0015070400004088) | 2026 | Proceedings of the 21st International Conference on Software Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Canonical Regularisation of Wide Feature-Learning Neural Networks](https://arxiv.org/abs/2605.18180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Capacity and Redundancy Trade-offs in Multi-Task Learning](https://arxiv.org/abs/2607.16554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CapBench: A Multi-PDK Dataset for Machine-Learning-Based Post-Layout Capacitance Extraction](https://doi.org/10.1145/3770743.3804116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CarbonBench: A Global Benchmark for Upscaling of Carbon Fluxes Using Zero-Shot Learning](https://doi.org/10.1145/3770855.3817566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cardiac Stability Theory: An Axiomatically Grounded Framework for Continuous Cardiac Health Monitoring via Smartphone Photoplethysmography](https://arxiv.org/abs/2604.23876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cascaded Transfer: Learning Many Tasks under Budget Constraints](https://arxiv.org/abs/2601.21513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAST: Channel-Aware Spatial Transfer Learning with Pseudo-Image Radar for Sign Language Recognition](https://arxiv.org/abs/2605.08663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Cellular Context Transfer Learning (C3TL): An Efficient Architecture for Prediction of Unseen Perturbation Effects](https://arxiv.org/abs/2603.13051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

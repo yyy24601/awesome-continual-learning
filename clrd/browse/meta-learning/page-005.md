@@ -10,17 +10,15 @@
 | [RL-ATTACK: A Generalized Black-Box Adversarial Attack on Language Models via Reinforcement Learning](https://arxiv.org/abs/2611.08711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RLLBC-Lib: An Educational Code Library for Reinforcement Learning and Learning-Based Control](https://arxiv.org/abs/2609.19074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robotic Policy Adaptation via Weight-Space Meta-Learning](https://arxiv.org/abs/2606.07217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Cross-Domain Generalization Using Unlabeled Target Data with Source-Domain Supervision](https://arxiv.org/abs/2605.29122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Cross-Domain Generalization Using Unlabeled Target Data with Source-Domain Supervision](https://doi.org/10.1016/j.compbiomed.2026.111788) | 2026 | Computers in Biology and Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Domain Generalization under Divergent Marginal and Conditional Distributions](https://arxiv.org/abs/2602.02015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Neural Stimulation Response Modeling Through Meta-Learning and Pretraining](https://arxiv.org/abs/2608.26649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Self-Training with Closed-loop Label Correction for Learning from Noisy Labels](https://arxiv.org/abs/2603.13894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Unscented Kalman Filtering via Recurrent Meta-Adaptation of Sigma-Point Weights](https://arxiv.org/abs/2603.04360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RoIt-XMASA: Multi-Domain Multilingual Sentiment Analysis Dataset for Romanian and Italian](https://arxiv.org/abs/2604.17134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rough Path Signature-Guided Geometry Augmentation for Few-Shot Industrial Surface Defect Detection](https://arxiv.org/abs/2607.12245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Run-length certificates in quantum learning: sample complexity and noise thresholds](https://doi.org/10.1103/cn9t-dynd) | 2026 | Physical Review A | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [S$^2$COPE: Self-Supervised Concept Discovery via Preference Learning](https://arxiv.org/abs/2606.14586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [S$^3$LDBO: A Snapshot Single-Loop Algorithm for Decentralized Bilevel Optimization](https://arxiv.org/abs/2605.31311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safe and Adaptive Cloud Healing: Verifying LLM-Generated Recovery Plans with a Neural-Symbolic World Model](https://arxiv.org/abs/2607.01595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safe Continual Reinforcement Learning Methods for Nonstationary Environments. Towards a Survey of the State of the Art](https://arxiv.org/abs/2601.05152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAGE-PAIR: Source-Pretrained Routed Residual Adaptation for Sparse-Feedback Recommendation](https://arxiv.org/abs/2611.09728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sample-wise Targeted Adversarial Attacks on Test-time Adaptation](https://arxiv.org/abs/2605.23411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [AMFT: Aligning LLM Reasoners by Meta-Learning the Optimal Imitation-Exploration Balance](https://arxiv.org/abs/2508.06944) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Mixture of Experts Gating Network for Enhanced Surrogate Modeling in External Aerodynamics](https://arxiv.org/abs/2508.21249) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A model-agnostic active learning approach for animal detection from camera traps](https://arxiv.org/abs/2507.06537) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A multi-model approach using XAI and anomaly detection to predict asteroid hazards](https://arxiv.org/abs/2503.15901) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Analytic Personalized Federated Meta-Learning](https://doi.org/10.1016/j.patcog.2026.113512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

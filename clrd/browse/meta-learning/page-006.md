@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [A multi-model approach using XAI and anomaly detection to predict asteroid hazards](https://arxiv.org/abs/2503.15901) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Analytic Personalized Federated Meta-Learning](https://doi.org/10.1016/j.patcog.2026.113512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An experimental survey and Perspective View on Meta-Learning for Automated Algorithms Selection and Parametrization](https://arxiv.org/abs/2504.06207) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anomaly Detection in Human Language via Meta-Learning: A Few-Shot Approach](https://arxiv.org/abs/2507.20019) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Novel Task-Driven Diffusion-Based Policy with Affordance Learning for Generalizable Manipulation of Articulated Objects](https://doi.org/10.1109/tmech.2025.3602121) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [From Grunts to Lexicons: Emergent Language from Cooperative Foraging](https://arxiv.org/abs/2505.12872) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Physics to Machine Learning and Back: Part II - Learning and Observational Bias in PHM](https://arxiv.org/abs/2509.21207) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FSPO: Few-Shot Optimization of Synthetic Preferences Personalizes to Real Users](https://arxiv.org/abs/2502.19312) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FusionLog: Cross-System Log-based Anomaly Detection via Fusion of General and Proprietary Knowledge](https://arxiv.org/abs/2511.05878) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Future-Proofing Programmers: Optimal Knowledge Tracing for AI-Assisted Personalized Education](https://arxiv.org/abs/2509.23996) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

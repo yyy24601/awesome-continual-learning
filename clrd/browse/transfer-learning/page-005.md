@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Interpretable Prostate Cancer Detection using a Small Cohort of MRI Images](https://arxiv.org/abs/2603.18460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpreting Domain Adaptation in Cross-Subject EEG Classification Using Explainable AI](https://doi.org/10.5281/zenodo.25021908) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Interval and fuzzy physics-augmented neural networks (iPANN and fPANN) for uncertainty quantification and propagation in constitutive modeling](https://arxiv.org/abs/2607.20339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Intra-YOLO: A Small Object Detection Model for Caries and Molar-Incisor Hypomineralization in Intraoral Photography Based on Transfer Learning with Reinforcement Learning](https://arxiv.org/abs/2605.28157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Introduction to Computer Vision](https://arxiv.org/abs/2609.39627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inverse Design of Tunable Infrared Metasurface Absorbers via a Conditional Wasserstein Generative Adversarial Network](https://arxiv.org/abs/2602.03062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Investigating the Benefit of Transfer Learning from the Locus Coeruleus for Substantia Nigra Pars Compacta Segmentation](https://arxiv.org/abs/2611.21229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Iris: Bringing Real-World Priors into Diffusion Model for Monocular Depth Estimation](https://arxiv.org/abs/2603.16340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is One Score Enough? Rethinking the Evaluation of Sequentially Evolving LLM Memory](https://arxiv.org/abs/2605.15384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IViT: A Novel Interpretable Visual Transformer for Skin Disease Detection](https://arxiv.org/abs/2606.22892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](https://arxiv.org/abs/2611.40844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -106,7 +114,7 @@
 | [Memory Transfer Learning: How Memories are Transferred Across Domains in Coding Agents](https://arxiv.org/abs/2604.14004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaARIMA: Configuration-Level Transfer Learning for ARIMA Models](https://arxiv.org/abs/2610.34171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Metaphor-Induced Algorithmic Steering: Cross-Domain Procedural Transfer in LLM Code Generation](https://arxiv.org/abs/2607.28683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MetaSort: An Accelerated Approach for Non-uniform Compression and Few-shot Classification of Neural Spike Waveforms](https://arxiv.org/abs/2603.07602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaSort: An Accelerated Approach for Non-uniform Compression and Few-shot Classification of Neural Spike Waveforms](https://doi.org/10.1109/icbet70050.2026.11781295) | 2026 | 16th International Conference on Biomedical Engineering and Technology (ICBET) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Meta-Transfer Learning for mmWave Beam Alignment](https://arxiv.org/abs/2607.00860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MFTune: An Efficient Multi-fidelity Framework for Spark SQL Configuration Tuning](https://arxiv.org/abs/2603.16450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Microscopy and Histology Processing at the Pattern Recognition Lab: From Algorithms to Clinical Integration](https://doi.org/10.1007/978-3-032-43539-2_44) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
@@ -121,11 +129,10 @@
 | [Model-agnostic information transfer and fusion for classification with label noise](https://arxiv.org/abs/2604.25845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model-Driven GPR Inversion Network With Surrogate Forward Solver](https://arxiv.org/abs/2601.10284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoE-ACT: Scaling Multi-Task Bimanual Manipulation with Sparse Task-Conditioned Mixture-of-Experts Transformers](https://arxiv.org/abs/2603.15265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoE Router-Guided Clustering for Heterogeneous Federated Instruction Tuning](https://arxiv.org/abs/2608.15311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MoE Router-Guided Clustering for Heterogeneous Federated Instruction Tuning](https://doi.org/10.1109/coins69995.2026.11715607) | 2026 | IEEE International Conference on Omni Layer Intelligent Systems (COINS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MolGraphBench: A Benchmark of GNN Architectures for Molecular Regression Tasks](https://arxiv.org/abs/2602.20573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoPET: Parameter-Efficient Mixture-of-Experts for Unified Medical Image Classification](https://arxiv.org/abs/2607.29462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Motor compound fault diagnosis using an attention-based cross-talk architecture](https://arxiv.org/abs/2610.25893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MP-ISMoE: Mixed-Precision Interactive Side Mixture-of-Experts for Efficient Transfer Learning](https://arxiv.org/abs/2605.04058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MQAdapter: Multi-Modal Quantum Adapter for Coarse-to-Fine VLM Fine-tuning](https://arxiv.org/abs/2607.12418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MSAF-NeXt: A Unified Multi-Scale Feature Fusion Framework for Facial Emotion Recognition Across Benchmark and Autism-Related Datasets](https://arxiv.org/abs/2612.13268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MsFEM-Inspired CNNs with Transfer Learning for Multiscale Model Reduction](https://arxiv.org/abs/2606.01259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -153,7 +160,6 @@
 | [Multi-Scale Fruit Capsules: Dilated Convolutions and Dynamic Routing for In-the-Wild Explainable Fruit Recognition](https://arxiv.org/abs/2608.21454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Source Domain Transfer Learning for Accurate Property Prediction in Two-Dimensional Materials](https://arxiv.org/abs/2605.24455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Source Transfer Learning of Sparse Single-Index Models](https://arxiv.org/abs/2606.29658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-source Transfer Learning of Time Series with a Shapelet-based Distance Measure](https://arxiv.org/abs/2609.15148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multitask Conditional Generative Adversarial Network Enables Automatic Whole Knee Cartilage and Menisci Segmentation and Reliable $T_{1ρ}$ and $T_2$ Quantification Without High-Resolution Morphological Images](https://arxiv.org/abs/2610.06602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multitask Interactions in Recurrent Dynamics across 100 Cognitive Tasks](https://arxiv.org/abs/2610.33926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Multi-Task Learning for Heterogeneous Prediction from Video Game State with Transfer Learning](https://arxiv.org/abs/2607.21290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Optimized Car Damage Detection Using CNN and Object Detection Model](https://doi.org/10.1109/iccike58312.2023.10131804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Coverage and Difficulty in Reinforcement Learning for Quiz Composition](https://arxiv.org/abs/2603.27695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Spectral Prediction in MXene-Based Metasurfaces Through Multi-Channel Spectral Refinement and Savitzky-Golay Smoothing](https://arxiv.org/abs/2602.08406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ordered-to-disordered transfer learning with graph neural networks for formation-energy and HOMO-LUMO gap prediction in high-entropy perovskite oxides](https://arxiv.org/abs/2607.29510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OrthoTryOn: Geometric Orthogonalization for Conflict-Free Unified Fashion Generation](https://arxiv.org/abs/2606.27880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Osmosis Distillation: Model Hijacking with the Fewest Samples](https://arxiv.org/abs/2603.04859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OT on the Map: Quantifying Domain Shifts in Geographic Space](https://arxiv.org/abs/2604.16220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Out-of-Distribution Object Detection in Street Scenes via Synthetic Outlier Exposure and Transfer Learning](https://arxiv.org/abs/2603.16122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OV3D-Bench: A Diagnostic Benchmark for Open-Vocabulary Monocular 3D Detection](https://arxiv.org/abs/2608.17110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

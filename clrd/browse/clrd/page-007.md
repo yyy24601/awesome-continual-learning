@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning with Recoverable Forgetting](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/798_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [LFPT5: A Unified Framework for Lifelong Few-shot Language Learning Based on Prompt Tuning of T5](https://arxiv.org/abs/2110.07298) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Lifelong Graph Learning](https://arxiv.org/abs/2009.00647) | 2022 | CVPR | A | A&#42; | Conflict | curated_label |
 | [Lifelong Neural Predictive Coding: Learning Cumulatively Online without Forgetting](https://arxiv.org/abs/1905.10696) | 2022 | NeurIPS | A | A&#42; | Conflict | curated_label |
 | [Lifelong Unsupervised Domain Adaptive Person Re-identification with Coordinated Anti-forgetting and Adaptation](https://openaccess.thecvf.com/content/CVPR2022/html/Huang_Lifelong_Unsupervised_Domain_Adaptive_Person_Re-Identification_With_Coordinated_Anti-Forgetting_and_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Continual learning with filter atom swapping](https://openreview.net/pdf?id=metRpM4Zrcb) | 2021 | ICLR | A | A&#42; | Candidate | curated_label |
 | Contrastive continual learning | 2021 | ICCV | A | A&#42; | Candidate | curated_label |
 | Deep auto-encoders with sequential learning for multimodal dimensional emotion recognition | 2021 | ACM MM | A | A&#42; | Candidate | curated_label |
-| Deep continual learning for emerging emotion recognition | 2021 | ACM MM | A | A&#42; | Candidate | curated_label |
-| [Effect of scale on catastrophic forgetting in neural networks](https://openreview.net/forum?id=GhVS8:yPeEa) | 2021 | ICLR | A | A&#42; | Candidate | curated_label |

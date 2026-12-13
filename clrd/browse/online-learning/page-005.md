@@ -14,7 +14,7 @@
 | [Privacy-Preserving Spectrum Data Obfuscation in Next-Generation Spectrum Coexistence Systems](https://arxiv.org/abs/2611.15770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Private online learning and prediction for Littlestone classes](https://arxiv.org/abs/2610.06822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pro-Active Inference](https://arxiv.org/abs/2610.34681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Proactive Local-Minima-Free Robot Navigation: Blending Motion Prediction with Safe Control](https://arxiv.org/abs/2601.10233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Proactive Local-Minima-Free Robot Navigation: Blending Motion Prediction with Safe Control](https://doi.org/10.1109/lra.2026.3668447) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Probabilistic Learning and Generation in Deep Sequence Models](https://arxiv.org/abs/2603.00888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProDVI: Programmatic Dynamics Priors for Value Network Initialization](https://arxiv.org/abs/2608.06015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Profit Maximization in Bilateral Trade against a Smooth Adversary](https://arxiv.org/abs/2605.12664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

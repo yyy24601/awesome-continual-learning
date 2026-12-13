@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Class-Incremental Learning: A Survey](https://doi.org/10.1109/icmlt65785.2025.11193246) | 2025 | ICML | A | A&#42; | Metadata verified | metadata_api |
+| [Federated Continual Graph Learning](https://arxiv.org/abs/2411.18919) | 2025 | KDD | — | A&#42; | Metadata verified | curated_label |
 | [Federated Continual Instruction Tuning](https://openaccess.thecvf.com/content/ICCV2025/html/Guo_Federated_Continual_Instruction_Tuning_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Federated Continual Learning Goes Online: Uncertainty-Aware Memory Management for Vision Tasks and Beyond](https://proceedings.iclr.cc/paper_files/paper/2025/hash/23c9c94227f937cfb50592a15e7fbb63-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Ferret: An Efficient Online Continual Learning Framework under Varying Memory Constraints](https://openaccess.thecvf.com/content/CVPR2025/html/Zhou_Ferret_An_Efficient_Online_Continual_Learning_Framework_under_Varying_Memory_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Evolving and Regularizing Meta-Environment Learner for Fine-Grained Few-Shot Class-Incremental Learning](https://proceedings.neurips.cc/paper_files/paper/2025/hash/376b1b131609e764f687afca832e62b3-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Exploiting Presentative Feature Distributions for Parameter-Efficient Continual Learning of Large Language Models](https://proceedings.mlr.press/v267/cheng25j.html) | 2025 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [FALCON: Fairness Learning via Contrastive Attention Approach to Continual Semantic Scene Understanding](https://openaccess.thecvf.com/content/CVPR2025/html/Truong_FALCON_Fairness_Learning_via_Contrastive_Attention_Approach_to_Continual_Semantic_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Feature Decomposition-Recomposition in Large Vision-Language Model for Few-Shot Class-Incremental Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Xue_Feature_Decomposition-Recomposition_in_Large_Vision-Language_Model_for_Few-Shot_Class-Incremental_Learning_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Federated Continual Learning via Orchestrating Multi-Scale Expertise](https://proceedings.neurips.cc/paper_files/paper/2025/hash/20de741d21f1a038093c6e3ee7c09481-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |

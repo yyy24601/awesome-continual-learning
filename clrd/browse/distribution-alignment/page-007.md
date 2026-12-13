@@ -128,7 +128,7 @@
 | [Particle method for a nonlinear multimarginal optimal transport problem](https://arxiv.org/abs/2603.25584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PatchAlign3D: Local Feature Alignment for Dense 3D Shape Understanding](https://arxiv.org/abs/2601.02457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Patch the Distribution Mismatch: RL Rewriting Agent for Stable Off-Policy SFT](https://arxiv.org/abs/2602.11220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PathMark: Protecting Intellectual Property of Mixture-of-Expert LLMs via Path Watermarks](https://arxiv.org/abs/2607.03688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PathMark: Protecting Intellectual Property of Mixture-of-Expert LLMs via Path Watermarks](https://doi.org/10.1145/3830454.3832747) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Pathology Transport: Optimal-Transport Explanations for Clinical Data, and When Their Heatmaps (Fail to) Localize Disease](https://arxiv.org/abs/2608.17370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Path-Space Model Risk via Signature-Induced Optimal Transport](https://arxiv.org/abs/2607.20343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Path-Space Optimal Transport with Interactions: Kinetic Equations and Eikonal Structure](https://arxiv.org/abs/2610.05754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

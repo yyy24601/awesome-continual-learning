@@ -85,7 +85,7 @@
 | [Predictive variational inference for flexible regression models](https://arxiv.org/abs/2602.22582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prior Choice and the Cold Posterior Effect in Practical Bayesian Neural Networks](https://arxiv.org/abs/2611.38844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probabilistic adjustment of seasonal forecasts using cVAE with a non-parametric decoder: A case study of Arctic sea ice predictions](https://arxiv.org/abs/2605.29172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Probabilistic Federated Learning on Uncertain and Heterogeneous Data with Model Personalization](https://arxiv.org/abs/2603.18083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Probabilistic Federated Learning on Uncertain and Heterogeneous Data with Model Personalization](https://doi.org/10.1109/tetci.2026.3683744) | 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Probabilistic Forecasting of Norwegian Wind Power Generation Two Days Ahead](https://doi.org/10.5617/nmi.13614) | 2026 | Nordic Machine Intelligence | — | — | Metadata verified | metadata_api |
 | [Probabilistic Memory for Trustworthy Edge Intelligence](https://arxiv.org/abs/2607.02465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probabilistic Stellar Mass and Radius Estimation with Bayesian Hierarchical Stacking](https://arxiv.org/abs/2610.37968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
