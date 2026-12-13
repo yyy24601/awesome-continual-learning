@@ -1,0 +1,118 @@
+"""Publication evidence overlay; public proceedings, no new candidate papers.
+Keep discovery source, arXiv year and publication year separately.
+"""
+import argparse,json,re,time
+from collections import defaultdict,Counter
+from html.parser import HTMLParser
+from urllib.parse import urljoin
+from pathlib import Path
+import library as lib
+import clrd,audit,metadata as md
+DATA=lib.DATA
+OUT=DATA/"publication_evidence.json"
+REPORT=DATA/"publication_status.json"
+ANCHORS=[
+ ("Prototypical Networks for Few-shot Learning","1703.05175","NeurIPS",2017,"https://proceedings.neurips.cc/paper_files/paper/2017/hash/cb8da6767461f2812ae4290eac7cbc42-Abstract.html"),
+ ("Matching Networks for One Shot Learning","1606.04080","NeurIPS",2016,"https://proceedings.neurips.cc/paper/2016/hash/90e1357833654983612fb05e3ec9148c-Abstract.html"),
+ ("Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks","1703.03400","ICML",2017,"https://proceedings.mlr.press/v70/finn17a.html"),
+ ("Learning to Compare: Relation Network for Few-Shot Learning","1711.06025","CVPR",2018,"https://openaccess.thecvf.com/content_cvpr_2018/papers/Sung_Learning_to_Compare_CVPR_2018_paper.pdf"),
+ ("Similarity of Neural Network Representations Revisited","1905.00414","ICML",2019,"https://proceedings.mlr.press/v97/kornblith19a.html")
+]
+def canon(t):return lib.canon(t or "")
+def load_evidence():
+    return json.loads(OUT.read_text()) if OUT.exists() else {"evidence":{},"sources":{}}
+def add(data,e):
+    k=canon(e["title"]);lst=data["evidence"].setdefault(k,[])
+    if e not in lst:lst.append(e)
+class Links(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True);self.href=None;self.anchor=[];self.title=False;self.titleparts=[];self.last_title=None;self.results=[]
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=="p" and "title" in a.get("class","").split():
+            self.title=True;self.titleparts=[]
+        if tag=="a":
+            self.href=a.get("href");self.anchor=[]
+    def handle_data(self,data):
+        if self.href is not None:self.anchor.append(data)
+        if self.title:self.titleparts.append(data)
+    def handle_endtag(self,tag):
+        if tag=="p" and self.title:
+            self.last_title=" ".join("".join(self.titleparts).split());self.title=False
+        if tag=="a" and self.href is not None:
+            self.results.append((self.href," ".join("".join(self.anchor).split()),self.last_title));self.href=None
+def parse(raw,url,venue,year):
+    if isinstance(raw,bytes):raw=raw.decode("utf8",errors="replace")
+    p=Links();p.feed(raw);found=[]
+    for href,label,ptitle in p.results:
+        if venue=="NeurIPS" and re.search(r"/hash/[^/]+-Abstract\.html(?:$|\?)",href,re.I):title=label
+        elif venue in ("CVPR","ICCV","WACV") and re.search(r"_paper\.html(?:$|\?)",href,re.I):title=label
+        elif venue=="ICML" and label.lower() in ("abs","abstract") and ptitle:title=ptitle
+        else:continue
+        if not title or len(title)<6 or label.lower() in ("pdf","bibtex"):continue
+        found.append(dict(title=title,venue=venue,year=year,url=urljoin(url,href),method="official_proceedings_exact_title_year"))
+    return found
+def all_rows():return clrd.load(clrd.CAT)+lib.catalog_rows()
+def compatible(r,e):
+    if r.get("identity_review") or r.get("core_identity_review"):return False
+    if e.get("arxiv_id") and r.get("arxiv_id"):return r["arxiv_id"].lower()==e["arxiv_id"].lower()
+    y=r.get("year")
+    return isinstance(y,int) and abs(y-e["year"])<=2
+def apply(rows,data):
+    changes=Counter()
+    for r in rows:
+        k=canon(r["title"]);matches=[e for e in data["evidence"].get(k,[]) if compatible(r,e)]
+        venues={(e["venue"],e["year"]) for e in matches}
+        if len(venues)!=1:
+            if len(venues)>1:changes["ambiguous"]+=1
+            continue
+        e=matches[0];old=md.normalize_venue(r.get("verified_venue"))
+        if old and old!="arXiv" and old!=e["venue"]:
+            changes["existing_venue_conflict"]+=1;continue
+        if r.get("venue_review"):
+            changes["existing_venue_conflict"]+=1;continue
+        r["verified_venue"]=e["venue"];r["verified_year"]=e["year"]
+        r["publication_evidence"]=e
+        r["formal_paper_url"]=e["url"]
+        md.venue_fields(r)
+        r["venue_evidence"]=e["method"]
+        changes["official_matches"]+=1
+    return dict(changes)
+def main():
+    p=argparse.ArgumentParser();p.add_argument("--limit",type=int,default=35);a=p.parse_args()
+    data=load_evidence();rows=all_rows();bytitle=defaultdict(list)
+    for r in rows:bytitle[canon(r["title"])].append(r)
+    for title,aid,venue,year,url in ANCHORS:
+        add(data,dict(title=title,arxiv_id=aid,venue=venue,year=year,url=url,method="official_paper_page"))
+    sources=[]
+    for y in range(2025,2014,-1):
+        sources.append(("NeurIPS",y,f"https://proceedings.neurips.cc/paper_files/paper/{y}"))
+        if y>=2018:sources.append(("CVPR",y,f"https://openaccess.thecvf.com/CVPR{y}?day=all"))
+        if y%2==1 and y>=2019:sources.append(("ICCV",y,f"https://openaccess.thecvf.com/ICCV{y}?day=all"))
+    for y,v in [(2025,267),(2024,235),(2023,202),(2022,162),(2021,139),(2020,119),(2019,97),(2018,80),(2017,70)]:
+        sources.append(("ICML",y,f"https://proceedings.mlr.press/v{v}/"))
+    checked=0
+    for venue,year,url in sources:
+        if checked>=a.limit:break
+        if data["sources"].get(url,{}).get("state")=="parsed":continue
+        checked+=1
+        try:
+            raw=clrd.get(url)
+            found=parse(raw,url,venue,year)
+            if not found:raise ValueError("no proceedings titles parsed")
+            hits=[e for e in found if canon(e["title"]) in bytitle and any(compatible(r,e) for r in bytitle[canon(e["title"])])]
+            for e in hits:add(data,e)
+            data["sources"][url]={"state":"parsed","titles":len(found),"matched_catalog_titles":len(hits),"venue":venue,"year":year,"utc":audit.now()}
+        except Exception as e:data["sources"][url]={"state":"error","error":type(e).__name__,"http_status":getattr(e,"code",None),"utc":audit.now()}
+        lib.save_json(OUT,data)
+        time.sleep(1)
+    # Collect author-supplied journal_ref hints without presenting them as publisher-confirmed.
+    hints=Counter()
+    for r in rows:
+        ar=(r.get("verified_metadata") or {}).get("arXiv") or {}
+        if ar.get("journal_ref"):hints[md.normalize_venue(ar["journal_ref"]) or "(unparsed)"]+=1
+    changes=apply(rows,data)
+    report={"utc":audit.now(),"source_attempts_this_run":checked,"sources":data["sources"],"evidence_titles":len(data["evidence"]),"application":changes,"arxiv_journal_ref_hints":sum(hints.values()),"note":"Official proceedings match uses exact normalized title and compatible year; anchor entries also carry arXiv IDs. Author-reported journal references remain hints; no claim all venues are confirmed. Source catalogs remain unchanged; evidence overlay is applied in the browser."}
+    lib.save_json(OUT,data);lib.save_json(REPORT,report)
+    print(json.dumps({k:v for k,v in report.items() if k!="sources"},indent=2))
+if __name__=="__main__":main()
