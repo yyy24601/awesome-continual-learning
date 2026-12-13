@@ -1,0 +1,11 @@
+{
+  "stage": "initial seed consolidation; no live API verification",
+  "raw_records": 3107,
+  "legacy_records": 606,
+  "upstream_records": 2501,
+  "records": 1691,
+  "metadata_verified": 0,
+  "identity_review": 7,
+  "tagged_records": 826,
+  "source_coverage": "8 upstream lists yielded rows; ninth parser updated but not re-run; not exhaustive"
+}
