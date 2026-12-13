@@ -2,205 +2,205 @@
 
 [Topic index](README.md) · [All libraries](../README.md)
 
-| Paper | Year | Venue | CCF | ICORE | Status |
-|---|---:|---|---|---|---|
-| [Bayesian Neural Network For Personalized Federated Learning Parameter Selection](https://arxiv.org/abs/2402.16091) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Bayesian neural networks for predicting uncertainty in full-field material response](https://arxiv.org/abs/2406.14838) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Bayesian Neural Networks with Domain Knowledge Priors](https://arxiv.org/abs/2402.13410) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Bayesian Optimization via Continual Variational Last Layer Training](https://arxiv.org/abs/2412.09477) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Bayesian self-calibration and imaging in Very Long Baseline Interferometry](https://doi.org/10.1051/0004-6361/202449663) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [BayesNAM: Leveraging Inconsistency for Reliable Explanations](https://arxiv.org/abs/2411.06367) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Belief Aided Navigation using Bayesian Reinforcement Learning for Avoiding Humans in Blind Spots](https://arxiv.org/abs/2403.10105) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Beyond Asymptotics: Practical Insights into Community Detection in Complex Networks](https://arxiv.org/abs/2412.03805) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Beyond ELBOs: A Large-Scale Evaluation of Variational Methods for Sampling](https://arxiv.org/abs/2406.07423) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [BlackJAX: Composable Bayesian inference in JAX](https://arxiv.org/abs/2402.10797) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Brain-like Variational Inference](https://arxiv.org/abs/2410.19315) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Building Continuous Quantum-Classical Bayesian Neural Networks for a Classical Clinical Dataset](https://doi.org/10.1145/3665870.3665872) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [C$^{2}$INet: Realizing Incremental Trajectory Prediction with Prior-Aware Continual Causal Intervention](https://arxiv.org/abs/2411.12313) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Calibrating Bayesian Learning via Regularization, Confidence Minimization, and Selective Inference](https://arxiv.org/abs/2404.11350) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Can a Confident Prior Replace a Cold Posterior?](https://arxiv.org/abs/2403.01272) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Cauchy-Schwarz Divergence Information Bottleneck for Regression](https://arxiv.org/abs/2404.17951) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Causal effect estimation under network interference with mean-field methods](https://arxiv.org/abs/2407.19613) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [CausalMMM: Learning Causal Structure for Marketing Mix Modeling](https://doi.org/10.1145/3616855.3635766) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Causal Modeling of Climate Activism on Reddit](https://arxiv.org/abs/2410.10562) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Central Limit Theorem for Bayesian Neural Network trained with Variational Inference](https://arxiv.org/abs/2406.09048) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Classifying Modified Gravity and Dark Energy Theories with Bayesian Neural Networks: Massive Neutrinos, Baryonic Feedback, and the Theoretical Error](https://arxiv.org/abs/2403.16949) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Comparative Evaluation of Applicability Domain Definition Methods for Regression Models](https://arxiv.org/abs/2411.00920) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Comparison of Bayesian inference methods using the Loreli II database of hydro-radiative simulations of the 21-cm signal](https://doi.org/10.1051/0004-6361/202452901) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Comparison of Epilepsy Induced by Ischemic Hypoxic Brain Injury and Hypoglycemic Brain Injury using Multilevel Fusion of Data Features](https://doi.org/10.54216/fpa.100106) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Complementary Information Mutual Learning for Multimodality Medical Image Segmentation](https://arxiv.org/abs/2401.02717) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Compositional statistical mechanics, entropy and variational inference](https://arxiv.org/abs/2403.16104) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Computationally efficient variational-like approximations of possibilistic inferential models](https://doi.org/10.1016/j.ijar.2025.109506) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Concurrent Training and Layer Pruning of Deep Neural Networks](https://arxiv.org/abs/2406.04549) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Connecting the Dots: Is Mode-Connectedness the Key to Feasible Sample-Based Inference in Bayesian Neural Networks?](https://arxiv.org/abs/2402.01484) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Consistency of Variational Inference for Nonlinear Inverse Problems of Partial Differential Equations](https://arxiv.org/abs/2409.18415) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Convergence of coordinate ascent variational inference for log-concave measures via optimal transport](https://arxiv.org/abs/2404.08792) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Convergence rate of random scan Coordinate Ascent Variational Inference under log-concavity](https://arxiv.org/abs/2406.07292) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Correntropy-Based Improper Likelihood Model for Robust Electrophysiological Source Imaging](https://doi.org/10.1109/tmi.2025.3557528) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Counterfactual Generative Modeling with Variational Causal Inference](https://arxiv.org/abs/2410.12730) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Credal Wrapper of Model Averaging for Uncertainty Estimation in Classification](https://arxiv.org/abs/2405.15047) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [CreINNs: Credal-Set Interval Neural Networks for Uncertainty Estimation in Classification Tasks](https://arxiv.org/abs/2401.05043) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Decentralised Variational Inference Frameworks for Multi-object Tracking on Sensor Networks: Additional Notes](https://arxiv.org/abs/2408.13689) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Deep Bayesian Active Learning-to-Rank with Relative Annotation for Estimation of Ulcerative Colitis Severity](https://arxiv.org/abs/2409.04952) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Deep Bayesian segmentation for colon polyps: Well-calibrated predictions in medical imaging](https://doi.org/10.1016/j.bspc.2024.107383) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Deep Gaussian Covariance Network with Trajectory Sampling for Data-Efficient Policy Search](https://doi.org/10.1109/acdsa59508.2024.10467448) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Deep Generative Modeling for Identification of Noisy, Non-Stationary Dynamical Systems](https://arxiv.org/abs/2410.02079) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Deep Kernel Posterior Learning under Infinite Variance Prior Weights](https://arxiv.org/abs/2410.01284) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Deep Learning the Intergalactic Medium using Lyman-alpha Forest at $ 4 \leq z \leq 5$](https://arxiv.org/abs/2404.05794) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Deep priors for satellite image restoration with accurate uncertainties](https://doi.org/10.1109/tgrs.2025.3633774) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Demystifying Variational Diffusion Models](https://arxiv.org/abs/2401.06281) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Denoising Diffusion Variational Inference: Diffusion Models as Expressive Variational Posteriors](https://arxiv.org/abs/2401.02739) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Detecting Outbreaks Using a Latent Field: Part II -- Scalable Estimation](https://arxiv.org/abs/2407.11233) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Detecting State Changes in Functional Neuronal Connectivity using Factorial Switching Linear Dynamical Systems](https://arxiv.org/abs/2411.04229) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Detection of Electric Motor Damage Through Analysis of Sound Signals Using Bayesian Neural Networks](https://arxiv.org/abs/2409.08309) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Deterministic Fokker-Planck Transport -- With Applications to Sampling, Variational Inference, Kernel Mean Embeddings &amp; Sequential Monte Carlo](https://arxiv.org/abs/2410.18993) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Deterministic Uncertainty Propagation for Improved Model-Based Offline Reinforcement Learning](https://arxiv.org/abs/2406.04088) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Differentiable Annealed Importance Sampling Minimizes The Symmetrized Kullback-Leibler Divergence Between Initial and Target Distribution](https://arxiv.org/abs/2405.14840) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Diffusion Prior-Based Amortized Variational Inference for Noisy Inverse Problems](https://arxiv.org/abs/2407.16125) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Diffusive Gibbs Sampling](https://arxiv.org/abs/2402.03008) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Discovering Latent Causal Graphs from Spatiotemporal Data](https://arxiv.org/abs/2411.05331) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Disentangling impact of capacity, objective, batchsize, estimators, and step-size on flow VI](https://arxiv.org/abs/2412.08824) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Diversity-Aware Sign Language Production through a Pose Encoding Variational Autoencoder](https://arxiv.org/abs/2405.10423) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Divide-and-Conquer Predictive Coding: a structured Bayesian inference algorithm](https://arxiv.org/abs/2408.05834) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Doubly Adaptive Importance Sampling](https://doi.org/10.1080/10618600.2025.2530048) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [DPGIIL: Dirichlet Process-Deep Generative Model-Integrated Incremental Learning for Clustering in Transmissibility-based Online Structural Anomaly Detection](https://doi.org/10.1016/j.aei.2025.103926) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [DualVAE: Dual Disentangled Variational AutoEncoder for Recommendation](https://arxiv.org/abs/2401.04914) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Dynamic Learning Rate Decay for Stochastic Variational Inference](https://arxiv.org/abs/2412.15745) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Edge AI Collaborative Learning: Bayesian Approaches to Uncertainty Estimation](https://arxiv.org/abs/2410.08651) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Efficient and Generalized end-to-end Autonomous Driving System with Latent Deep Reinforcement Learning and Demonstrations](https://arxiv.org/abs/2401.11792) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Efficient Bayesian Full Waveform Inversion and Analysis of Prior Hypotheses in 3D](https://arxiv.org/abs/2409.09746) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Efficient Generative Modeling with Residual Vector Quantization-Based Tokens](https://arxiv.org/abs/2412.10208) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Efficient Iterative Proximal Variational Inference Motion Planning](https://doi.org/10.1016/j.robot.2025.105267) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Efficient Mixture Learning in Black-Box Variational Inference](https://arxiv.org/abs/2406.07083) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Efficient Model Compression for Bayesian Neural Networks](https://arxiv.org/abs/2411.00273) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Efficient Nonparametric Tensor Decomposition for Binary and Count Data](https://arxiv.org/abs/2401.07711) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Efficient Reinforcement Learning with Large Language Model Priors](https://arxiv.org/abs/2410.07927) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Efficient Solvers for Wyner Common Information with Application to Multi-Modal Clustering](https://arxiv.org/abs/2402.14266) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Efficient Training of Probabilistic Neural Networks for Survival Analysis](https://doi.org/10.1109/jbhi.2024.3417369) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [EigenVI: score-based variational inference with orthogonal function expansions](https://arxiv.org/abs/2410.24054) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [ELBOing Stein: Variational Bayes with Stein Mixture Inference](https://arxiv.org/abs/2410.22948) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Electronic structure prediction of medium and high entropy alloys across composition space](https://arxiv.org/abs/2410.08294) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Emotion-aware Personalized Music Recommendation with a Heterogeneity-aware Deep Bayesian Network](https://arxiv.org/abs/2406.14090) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Empirical Bayes for Dynamic Bayesian Networks Using Generalized Variational Inference](https://arxiv.org/abs/2406.17831) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Empowering Bayesian Neural Networks with Functional Priors through Anchored Ensembling for Mechanics Surrogate Modeling Applications](https://doi.org/10.1016/j.cma.2024.117645) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Enhance Vision-Language Alignment with Noise](https://arxiv.org/abs/2412.10817) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Enhancing Dropout-based Bayesian Neural Networks with Multi-Exit on FPGA](https://arxiv.org/abs/2406.14593) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Enhancing Exploration Efficiency using Uncertainty-Aware Information Prediction](https://arxiv.org/abs/2412.12825) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Enhancing Exploration with Diffusion Policies in Hybrid Off-Policy RL: Application to Non-Prehensile Manipulation](https://arxiv.org/abs/2411.14913) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Enhancing Reliability of Neural Networks at the Edge: Inverted Normalization with Stochastic Affine Transformations](https://arxiv.org/abs/2401.12416) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Epistemic Uncertainty Quantification For Pre-trained Neural Network](https://arxiv.org/abs/2404.10124) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Estimating Epistemic and Aleatoric Uncertainty with a Single Model](https://arxiv.org/abs/2402.03478) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Estimating Photometric Redshifts for Galaxies from the DESI Legacy Imaging Surveys with Bayesian Neural Networks Trained by DESI EDR](https://doi.org/10.1093/mnras/stae2713) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Estimating Uncertainty with Implicit Quantile Network](https://arxiv.org/abs/2408.14525) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [EuroPED-NN: Uncertainty aware surrogate model](https://doi.org/10.1088/1361-6587/ad6707) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Evaluating Bayesian deep learning for radio galaxy classification](https://arxiv.org/abs/2405.18351) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Evaluating deep learning models for fault diagnosis of a rotating machinery with epistemic and aleatoric uncertainty](https://arxiv.org/abs/2412.18980) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [EventSleep: Sleep Activity Recognition with Event Cameras](https://arxiv.org/abs/2404.01801) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Evolving Voices Based on Temporal Poisson Factorisation](https://doi.org/10.1177/1471082x251355682) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Exploring Diffusion Models&#x27; Corruption Stage in Few-Shot Fine-tuning and Mitigating with Bayesian Neural Networks](https://arxiv.org/abs/2405.19931) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Extending Mean-Field Variational Inference via Entropic Regularization: Theory and Computation](https://arxiv.org/abs/2404.09113) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Fast and Unified Path Gradient Estimators for Normalizing Flows](https://arxiv.org/abs/2403.15881) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Federated Automatic Latent Variable Selection in Multi-output Gaussian Processes](https://arxiv.org/abs/2407.16935) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Federated Bayesian Deep Learning: The Application of Statistical Aggregation Methods to Bayesian Models](https://doi.org/10.1109/access.2024.3513253) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Few-sample Variational Inference of Bayesian Neural Networks with Arbitrary Nonlinearities](https://arxiv.org/abs/2405.02063) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [FFHFlow: Diverse and Uncertainty-Aware Dexterous Grasp Generation via Flow Variational Inference](https://arxiv.org/abs/2407.15161) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [First spiral arm detection using dynamical mass measurements of the Milky Way disk](https://doi.org/10.1051/0004-6361/202449199) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Fisher Information based Stochastic Gradient Ascent for Online Learning of Dirichlet Process Mixture and Theory](https://arxiv.org/abs/2412.08951) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Fixed-Mean Gaussian Processes for Post-hoc Bayesian Deep Learning](https://arxiv.org/abs/2412.04177) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Flat Posterior Does Matter For Bayesian Model Averaging](https://arxiv.org/abs/2406.15664) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Flexible Tails for Normalizing Flows](https://arxiv.org/abs/2406.16971) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Focused Active Learning for Histopathological Image Classification](https://arxiv.org/abs/2404.04663) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [From NS observations to nuclear matter properties: a machine learning approach](https://doi.org/10.1103/physrevd.109.123038) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [From Orthogonality to Dependency: Learning Disentangled Representation for Multi-Modal Time-Series Sensing Signals](https://arxiv.org/abs/2405.16083) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Full Bayesian Significance Testing for Neural Networks](https://arxiv.org/abs/2401.13335) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Functional Gradient Flows for Constrained Sampling](https://arxiv.org/abs/2410.23170) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Functional normalizing flow for statistical inverse problems of partial differential equations](https://arxiv.org/abs/2411.13277) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Functional Stochastic Gradient MCMC for Bayesian Neural Networks](https://arxiv.org/abs/2409.16632) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Function-Space MCMC for Bayesian Wide Neural Networks](https://arxiv.org/abs/2408.14325) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Generative Modeling of Neural Dynamics via Latent Stochastic Differential Equations](https://arxiv.org/abs/2412.12112) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Generative Principal Component Regression via Variational Inference](https://arxiv.org/abs/2409.02327) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Global Test of Functional Effects in Mean Field Variational Bayesian Scalar-on-Function Regression](https://arxiv.org/abs/2406.08168) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Gradient-adjusted underdamped Langevin dynamics for sampling](https://arxiv.org/abs/2410.08987) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Gradient-based inference of abstract task representations for generalization in neural networks](https://arxiv.org/abs/2407.17356) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Gradient-based optimization for variational empirical Bayes multiple regression](https://arxiv.org/abs/2411.14570) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Gradient-free variational learning with conditional mixture networks](https://arxiv.org/abs/2408.16429) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Gradients of Functions of Large Matrices](https://arxiv.org/abs/2405.17277) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Graph Representation Learning via Causal Diffusion for Out-of-Distribution Recommendation](https://arxiv.org/abs/2408.00490) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Graph Structure Learning with Interpretable Bayesian Neural Networks](https://arxiv.org/abs/2406.14786) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Half-VAE: An Encoder-Free VAE to Bypass Explicit Inverse Mapping](https://arxiv.org/abs/2409.04140) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Hamiltonian Monte Carlo on ReLU Neural Networks is Inefficient](https://arxiv.org/abs/2410.22065) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Hardware-Aware Neural Dropout Search for Reliable Uncertainty Prediction on FPGA](https://arxiv.org/abs/2406.16198) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Hierarchical mixtures of Unigram models for short text clustering: The role of Beta-Liouville priors](https://doi.org/10.1007/s10479-025-06693-7) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Homodyned K-Distribution Parameter Estimation in Quantitative Ultrasound: Autoencoder and Bayesian Neural Network Approaches](https://arxiv.org/abs/2401.11006) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Hyperspectral Unmixing Under Endmember Variability: A Variational Inference Framework](https://arxiv.org/abs/2407.14899) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Idiographic Personality Gaussian Process for Psychological Assessment](https://arxiv.org/abs/2407.04970) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Implicit Generative Prior for Bayesian Neural Networks](https://arxiv.org/abs/2404.18008) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Importance sampling-based gradient method for dimension reduction in Poisson log-normal model](https://doi.org/10.1214/25-ejs2384) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Improved Depth Estimation of Bayesian Neural Networks](https://arxiv.org/abs/2410.10395) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Improved predictions of phenomenological nuclear charge radius formulae with Bayesian optimization approach](https://arxiv.org/abs/2405.12936) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Improved Variational Inference in Discrete VAEs using Error Correcting Codes](https://arxiv.org/abs/2410.07840) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Improving Graph Out-of-distribution Generalization Beyond Causality](https://arxiv.org/abs/2407.10204) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Improving the performance of Stein variational inference through extreme sparsification of physically-constrained neural network models](https://arxiv.org/abs/2407.00761) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Inadequacy of common stochastic neural networks for reliable clinical decision support](https://arxiv.org/abs/2401.13657) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Inclusive KL Gradient Flows: Otto-Wasserstein, Fisher-Rao-Gaussian, and Local-Estimator Dynamics](https://arxiv.org/abs/2411.00214) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Incorporating Group Prior into Variational Inference for Tail-User Behavior Modeling in CTR Prediction](https://arxiv.org/abs/2410.15098) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Incorporating uncertainty quantification into travel mode choice modeling: a Bayesian neural network (BNN) approach and an uncertainty-guided active survey framework](https://arxiv.org/abs/2406.10948) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Inferring the Langevin Equation with Uncertainty via Bayesian Neural Networks](https://doi.org/10.1016/j.chaos.2025.116440) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Injective flows for star-like manifolds](https://arxiv.org/abs/2406.09116) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Integrated Near Field Sensing and Communications Using Unitary Approximate Message Passing Based Matrix Factorization](https://arxiv.org/abs/2406.07272) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [jaxspec : a fast and robust Python library for X-ray spectral fitting](https://doi.org/10.1051/0004-6361/202451736) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Joint Bayesian Parameter and Model Order Estimation for Low-Rank Probability Mass Tensors](https://arxiv.org/abs/2410.06329) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [J-PLUS: Bayesian object classification with a strum of BANNJOS](https://doi.org/10.1051/0004-6361/202450503) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [J-UBIK: The JAX-accelerated Universal Bayesian Imaging Kit](https://arxiv.org/abs/2409.10381) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Kernel Semi-Implicit Variational Inference](https://arxiv.org/abs/2405.18997) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Language-guided Skill Learning with Temporal Variational Inference](https://arxiv.org/abs/2402.16354) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Lasso regularization for mixture experiments with noise variables](https://arxiv.org/abs/2406.12237) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Latent mixed-effect models for high-dimensional longitudinal data](https://arxiv.org/abs/2409.11008) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Latent variable model for high-dimensional point process with structured missingness](https://arxiv.org/abs/2402.05758) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [LazyDINO: Fast, scalable, and efficiently amortized Bayesian inversion via structure-exploiting and surrogate-driven measure transport](https://arxiv.org/abs/2411.12726) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Learned harmonic mean estimation of the Bayesian evidence with normalizing flows](https://doi.org/10.33232/001c.146026) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Learning Optimal Filters Using Variational Inference](https://arxiv.org/abs/2406.18066) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Learning Set Functions with Implicit Differentiation](https://arxiv.org/abs/2412.11239) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Learning Solutions of Stochastic Optimization Problems with Bayesian Neural Networks](https://arxiv.org/abs/2406.03082) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Learning Spatiotemporal Dynamical Systems from Point Process Observations](https://arxiv.org/abs/2406.00368) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Learning to Explore for Stochastic Gradient MCMC](https://arxiv.org/abs/2408.09140) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Learning to Forget: Bayesian Time Series Forecasting using Recurrent Sparse Spectrum Signature Gaussian Processes](https://arxiv.org/abs/2412.19727) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Learning with Importance Weighted Variational Inference](https://arxiv.org/abs/2410.12035) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Leveraging Normalizing Flows for Orbital-Free Density Functional Theory](https://doi.org/10.1088/2632-2153/ad7226) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Likelihood approximations via Gaussian approximate inference](https://arxiv.org/abs/2410.20754) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [LiRA: Light-Robust Adversary for Model-based Reinforcement Learning in Real World](https://doi.org/10.1016/j.robot.2025.105057) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Low-Budget Simulation-Based Inference with Bayesian Neural Networks](https://arxiv.org/abs/2408.15136) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [MCMC-driven learning](https://arxiv.org/abs/2402.09598) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Model and Feature Diversity for Bayesian Neural Networks in Mutual Learning](https://arxiv.org/abs/2407.02721) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Modeling uncertainty for Gaussian Splatting](https://arxiv.org/abs/2403.18476) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Multi-Fidelity Bayesian Neural Network for Uncertainty Quantification in Transonic Aerodynamic Loads](https://arxiv.org/abs/2407.05684) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Multilayer Simplex-structured Matrix Factorization for Hyperspectral Unmixing with Endmember Variability](https://arxiv.org/abs/2401.14592) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Multiple-models prediction for light neutron-rich isotopes cross section by $Q_g$ systematics in $^{40}$Ar projectile fragmentation reactions](https://arxiv.org/abs/2409.09367) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Multi-Robot Object SLAM Using Distributed Variational Inference](https://arxiv.org/abs/2404.18331) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Navigating the Unknown: Uncertainty-Aware Compute-in-Memory Autonomy of Edge Robotics](https://arxiv.org/abs/2401.17481) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Navigating Uncertainties in Machine Learning for Structural Dynamics: A Comprehensive Survey of Probabilistic and Non-Probabilistic Approaches in Forward and Inverse Problems](https://doi.org/10.1007/s11831-026-10688-3) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Neural information field filter](https://arxiv.org/abs/2407.16502) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Neural Markov Random Field for Stereo Matching](https://doi.org/10.1109/cvpr52733.2024.00522) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Neural Probabilistic Logic Learning for Knowledge Graph Reasoning](https://arxiv.org/abs/2407.03704) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Neuro-Symbolic Entity Alignment via Variational Inference](https://arxiv.org/abs/2410.04153) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [NeuSpin: Design of a Reliable Edge Neuromorphic System Based on Spintronics for Green AI](https://arxiv.org/abs/2401.06195) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Noise-Aware Differentially Private Variational Inference](https://arxiv.org/abs/2410.19371) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Nonlinear sparse variational Bayesian learning based model predictive control with application to PEMFC temperature control](https://arxiv.org/abs/2404.09519) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Nonparametric Automatic Differentiation Variational Inference with Spline Approximation](https://arxiv.org/abs/2403.06302) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [On Divergence Measures for Training GFlowNets](https://arxiv.org/abs/2410.09355) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [On foundation of generative statistics with G-entropy: a gradient-based approach](https://arxiv.org/abs/2405.05389) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [On the Convergence of Locally Adaptive and Scalable Diffusion-Based Sampling Methods for Deep Bayesian Neural Network Posteriors](https://arxiv.org/abs/2403.08609) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [On the Generality and Persistence of Cosmological Stasis](https://doi.org/10.1103/physrevd.110.075041) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [On the Identification of Temporally Causal Representation with Instantaneous Dependence](https://arxiv.org/abs/2405.15325) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [On the mean-field limit for Stein variational gradient descent: stability and multilevel approximation](https://arxiv.org/abs/2402.01320) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [On Uniform, Bayesian, and PAC-Bayesian Deep Ensembles](https://arxiv.org/abs/2406.05469) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Optimization Proxies using Limited Labeled Data and Training Time -- A Semi-Supervised Bayesian Neural Network Approach](https://arxiv.org/abs/2410.03085) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Optimizing MCMC-Driven Bayesian Neural Networks for High-Precision Medical Image Classification in Small Sample Sizes](https://arxiv.org/abs/2409.12355) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Parameter-efficient Bayesian Neural Networks for Uncertainty-aware Depth Estimation](https://arxiv.org/abs/2409.17085) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Parameterizations for Large-Scale Variational System Identification Using Unconstrained Optimization](https://doi.org/10.1016/j.automatica.2024.112086) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Partially Stochastic Infinitely Deep Bayesian Neural Networks](https://arxiv.org/abs/2402.03495) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Particle Semi-Implicit Variational Inference](https://arxiv.org/abs/2407.00649) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Pathwise Gradient Variance Reduction with Control Variates in Variational Inference](https://arxiv.org/abs/2410.05753) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Period Singer: Integrating Periodic and Aperiodic Variational Autoencoders for Natural-Sounding End-to-End Singing Voice Synthesis](https://arxiv.org/abs/2406.09894) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Permutation-based Inference for Variational Learning of Directed Acyclic Graphs](https://arxiv.org/abs/2402.02644) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Personalizing Low-Rank Bayesian Neural Networks Via Federated Learning](https://arxiv.org/abs/2410.14390) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
+| Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
+|---|---:|---|---|---|---|---|
+| [Approximation-Aware Bayesian Optimization](https://arxiv.org/abs/2406.04308) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Preference-oriented Diversity Model Based on Mutual-information in Re-ranking for E-commerce Search](https://arxiv.org/abs/2405.15521) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Primer on Variational Inference for Physics-Informed Deep Generative Modelling](https://arxiv.org/abs/2409.06560) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Priori Uncertainty Quantification of Reacting Turbulence Closure Models using Bayesian Neural Networks](https://doi.org/10.1016/j.engappai.2024.109821) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ASPIRE: Iterative Amortized Posterior Inference for Bayesian Inverse Problems](https://arxiv.org/abs/2405.05398) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Assessment of Uncertainty Quantification in Universal Differential Equations](https://arxiv.org/abs/2406.08853) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Structured Review of Literature on Uncertainty in Machine Learning &amp; Deep Learning](https://arxiv.org/abs/2406.00332) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A theoretical perspective on mode collapse in variational inference](https://arxiv.org/abs/2410.13300) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Trust-Region Method for Graphical Stein Variational Inference](https://arxiv.org/abs/2410.16195) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attacking Bayes: On the Adversarial Robustness of Bayesian Neural Networks](https://arxiv.org/abs/2404.19640) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automatic AI controller that can drive with confidence: steering vehicle with uncertainty knowledge](https://arxiv.org/abs/2404.16893) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Autoregressive Speech Synthesis without Vector Quantization](https://arxiv.org/abs/2407.08551) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BALI: Learning Neural Networks via Bayesian Layerwise Inference](https://arxiv.org/abs/2411.12102) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Batch, match, and patch: low-rank approximations for score-based variational inference](https://arxiv.org/abs/2410.22292) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayes2IMC: In-Memory Computing for Bayesian Binary Neural Networks](https://doi.org/10.1109/tcsi.2025.3543065) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayes-CATSI: A variational Bayesian deep learning framework for medical time series data imputation](https://arxiv.org/abs/2410.01847) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Binary Search](https://arxiv.org/abs/2410.01771) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Deep Learning for Remaining Useful Life Estimation via Stein Variational Gradient Descent](https://arxiv.org/abs/2402.01098) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Dynamic Generalized Additive Model for Mortality during COVID-19 Pandemic](https://arxiv.org/abs/2409.02378) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Entropy Neural Networks for Physics-Aware Prediction](https://arxiv.org/abs/2407.01015) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian evidence estimation from posterior samples with normalizing flows](https://doi.org/10.1103/physrevd.110.123007) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Inference Accelerator for Spiking Neural Networks](https://arxiv.org/abs/2401.15453) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Low-Rank LeArning (Bella): A Practical Approach to Bayesian Neural Networks](https://arxiv.org/abs/2407.20891) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Neural Network For Personalized Federated Learning Parameter Selection](https://arxiv.org/abs/2402.16091) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian neural networks for predicting uncertainty in full-field material response](https://arxiv.org/abs/2406.14838) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Neural Networks with Domain Knowledge Priors](https://arxiv.org/abs/2402.13410) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Optimization via Continual Variational Last Layer Training](https://arxiv.org/abs/2412.09477) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian self-calibration and imaging in Very Long Baseline Interferometry](https://doi.org/10.1051/0004-6361/202449663) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BayesNAM: Leveraging Inconsistency for Reliable Explanations](https://arxiv.org/abs/2411.06367) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Belief Aided Navigation using Bayesian Reinforcement Learning for Avoiding Humans in Blind Spots](https://arxiv.org/abs/2403.10105) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Asymptotics: Practical Insights into Community Detection in Complex Networks](https://arxiv.org/abs/2412.03805) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BlackJAX: Composable Bayesian inference in JAX](https://arxiv.org/abs/2402.10797) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Brain-like Variational Inference](https://arxiv.org/abs/2410.19315) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Building Continuous Quantum-Classical Bayesian Neural Networks for a Classical Clinical Dataset](https://doi.org/10.1145/3665870.3665872) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [C$^{2}$INet: Realizing Incremental Trajectory Prediction with Prior-Aware Continual Causal Intervention](https://arxiv.org/abs/2411.12313) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Calibrating Bayesian Learning via Regularization, Confidence Minimization, and Selective Inference](https://arxiv.org/abs/2404.11350) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can a Confident Prior Replace a Cold Posterior?](https://arxiv.org/abs/2403.01272) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cauchy-Schwarz Divergence Information Bottleneck for Regression](https://arxiv.org/abs/2404.17951) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal effect estimation under network interference with mean-field methods](https://arxiv.org/abs/2407.19613) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CausalMMM: Learning Causal Structure for Marketing Mix Modeling](https://doi.org/10.1145/3616855.3635766) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal Modeling of Climate Activism on Reddit](https://arxiv.org/abs/2410.10562) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Central Limit Theorem for Bayesian Neural Network trained with Variational Inference](https://arxiv.org/abs/2406.09048) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Classifying Modified Gravity and Dark Energy Theories with Bayesian Neural Networks: Massive Neutrinos, Baryonic Feedback, and the Theoretical Error](https://arxiv.org/abs/2403.16949) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparative Evaluation of Applicability Domain Definition Methods for Regression Models](https://arxiv.org/abs/2411.00920) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparison of Bayesian inference methods using the Loreli II database of hydro-radiative simulations of the 21-cm signal](https://doi.org/10.1051/0004-6361/202452901) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparison of Epilepsy Induced by Ischemic Hypoxic Brain Injury and Hypoglycemic Brain Injury using Multilevel Fusion of Data Features](https://doi.org/10.54216/fpa.100106) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Complementary Information Mutual Learning for Multimodality Medical Image Segmentation](https://arxiv.org/abs/2401.02717) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compositional statistical mechanics, entropy and variational inference](https://arxiv.org/abs/2403.16104) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Computationally efficient variational-like approximations of possibilistic inferential models](https://doi.org/10.1016/j.ijar.2025.109506) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Concurrent Training and Layer Pruning of Deep Neural Networks](https://arxiv.org/abs/2406.04549) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Consistency of Variational Inference for Nonlinear Inverse Problems of Partial Differential Equations](https://arxiv.org/abs/2409.18415) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convergence of coordinate ascent variational inference for log-concave measures via optimal transport](https://arxiv.org/abs/2404.08792) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convergence rate of random scan Coordinate Ascent Variational Inference under log-concavity](https://arxiv.org/abs/2406.07292) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Correntropy-Based Improper Likelihood Model for Robust Electrophysiological Source Imaging](https://doi.org/10.1109/tmi.2025.3557528) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Counterfactual Generative Modeling with Variational Causal Inference](https://arxiv.org/abs/2410.12730) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Credal Wrapper of Model Averaging for Uncertainty Estimation in Classification](https://arxiv.org/abs/2405.15047) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CreINNs: Credal-Set Interval Neural Networks for Uncertainty Estimation in Classification Tasks](https://arxiv.org/abs/2401.05043) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decentralised Variational Inference Frameworks for Multi-object Tracking on Sensor Networks: Additional Notes](https://arxiv.org/abs/2408.13689) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Bayesian Active Learning-to-Rank with Relative Annotation for Estimation of Ulcerative Colitis Severity](https://arxiv.org/abs/2409.04952) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Bayesian segmentation for colon polyps: Well-calibrated predictions in medical imaging](https://doi.org/10.1016/j.bspc.2024.107383) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Gaussian Covariance Network with Trajectory Sampling for Data-Efficient Policy Search](https://doi.org/10.1109/acdsa59508.2024.10467448) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Generative Modeling for Identification of Noisy, Non-Stationary Dynamical Systems](https://arxiv.org/abs/2410.02079) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Kernel Posterior Learning under Infinite Variance Prior Weights](https://arxiv.org/abs/2410.01284) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning the Intergalactic Medium using Lyman-alpha Forest at $ 4 \leq z \leq 5$](https://arxiv.org/abs/2404.05794) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep priors for satellite image restoration with accurate uncertainties](https://doi.org/10.1109/tgrs.2025.3633774) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Demystifying Variational Diffusion Models](https://arxiv.org/abs/2401.06281) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Denoising Diffusion Variational Inference: Diffusion Models as Expressive Variational Posteriors](https://arxiv.org/abs/2401.02739) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting Outbreaks Using a Latent Field: Part II -- Scalable Estimation](https://arxiv.org/abs/2407.11233) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting State Changes in Functional Neuronal Connectivity using Factorial Switching Linear Dynamical Systems](https://arxiv.org/abs/2411.04229) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detection of Electric Motor Damage Through Analysis of Sound Signals Using Bayesian Neural Networks](https://arxiv.org/abs/2409.08309) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deterministic Fokker-Planck Transport -- With Applications to Sampling, Variational Inference, Kernel Mean Embeddings &amp; Sequential Monte Carlo](https://arxiv.org/abs/2410.18993) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deterministic Uncertainty Propagation for Improved Model-Based Offline Reinforcement Learning](https://arxiv.org/abs/2406.04088) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differentiable Annealed Importance Sampling Minimizes The Symmetrized Kullback-Leibler Divergence Between Initial and Target Distribution](https://arxiv.org/abs/2405.14840) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Diffusion Prior-Based Amortized Variational Inference for Noisy Inverse Problems](https://arxiv.org/abs/2407.16125) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disentangling impact of capacity, objective, batchsize, estimators, and step-size on flow VI](https://arxiv.org/abs/2412.08824) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Diversity-Aware Sign Language Production through a Pose Encoding Variational Autoencoder](https://arxiv.org/abs/2405.10423) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Divide-and-Conquer Predictive Coding: a structured Bayesian inference algorithm](https://arxiv.org/abs/2408.05834) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Doubly Adaptive Importance Sampling](https://doi.org/10.1080/10618600.2025.2530048) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DPGIIL: Dirichlet Process-Deep Generative Model-Integrated Incremental Learning for Clustering in Transmissibility-based Online Structural Anomaly Detection](https://doi.org/10.1016/j.aei.2025.103926) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DualVAE: Dual Disentangled Variational AutoEncoder for Recommendation](https://arxiv.org/abs/2401.04914) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Learning Rate Decay for Stochastic Variational Inference](https://arxiv.org/abs/2412.15745) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Edge AI Collaborative Learning: Bayesian Approaches to Uncertainty Estimation](https://arxiv.org/abs/2410.08651) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient and Generalized end-to-end Autonomous Driving System with Latent Deep Reinforcement Learning and Demonstrations](https://arxiv.org/abs/2401.11792) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Bayesian Full Waveform Inversion and Analysis of Prior Hypotheses in 3D](https://arxiv.org/abs/2409.09746) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Iterative Proximal Variational Inference Motion Planning](https://doi.org/10.1016/j.robot.2025.105267) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Model Compression for Bayesian Neural Networks](https://arxiv.org/abs/2411.00273) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Nonparametric Tensor Decomposition for Binary and Count Data](https://arxiv.org/abs/2401.07711) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Reinforcement Learning with Large Language Model Priors](https://arxiv.org/abs/2410.07927) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Solvers for Wyner Common Information with Application to Multi-Modal Clustering](https://arxiv.org/abs/2402.14266) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Training of Probabilistic Neural Networks for Survival Analysis](https://doi.org/10.1109/jbhi.2024.3417369) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EigenVI: score-based variational inference with orthogonal function expansions](https://arxiv.org/abs/2410.24054) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ELBOing Stein: Variational Bayes with Stein Mixture Inference](https://arxiv.org/abs/2410.22948) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Electronic structure prediction of medium and high entropy alloys across composition space](https://arxiv.org/abs/2410.08294) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Emotion-aware Personalized Music Recommendation with a Heterogeneity-aware Deep Bayesian Network](https://arxiv.org/abs/2406.14090) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Empirical Bayes for Dynamic Bayesian Networks Using Generalized Variational Inference](https://arxiv.org/abs/2406.17831) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Empowering Bayesian Neural Networks with Functional Priors through Anchored Ensembling for Mechanics Surrogate Modeling Applications](https://doi.org/10.1016/j.cma.2024.117645) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhance Vision-Language Alignment with Noise](https://arxiv.org/abs/2412.10817) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Dropout-based Bayesian Neural Networks with Multi-Exit on FPGA](https://arxiv.org/abs/2406.14593) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Exploration Efficiency using Uncertainty-Aware Information Prediction](https://arxiv.org/abs/2412.12825) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Exploration with Diffusion Policies in Hybrid Off-Policy RL: Application to Non-Prehensile Manipulation](https://arxiv.org/abs/2411.14913) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Reliability of Neural Networks at the Edge: Inverted Normalization with Stochastic Affine Transformations](https://arxiv.org/abs/2401.12416) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Epistemic Uncertainty Quantification For Pre-trained Neural Network](https://arxiv.org/abs/2404.10124) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Estimating Epistemic and Aleatoric Uncertainty with a Single Model](https://arxiv.org/abs/2402.03478) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Estimating Photometric Redshifts for Galaxies from the DESI Legacy Imaging Surveys with Bayesian Neural Networks Trained by DESI EDR](https://doi.org/10.1093/mnras/stae2713) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Estimating Uncertainty with Implicit Quantile Network](https://arxiv.org/abs/2408.14525) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EuroPED-NN: Uncertainty aware surrogate model](https://doi.org/10.1088/1361-6587/ad6707) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Bayesian deep learning for radio galaxy classification](https://arxiv.org/abs/2405.18351) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating deep learning models for fault diagnosis of a rotating machinery with epistemic and aleatoric uncertainty](https://arxiv.org/abs/2412.18980) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EventSleep: Sleep Activity Recognition with Event Cameras](https://arxiv.org/abs/2404.01801) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evolving Voices Based on Temporal Poisson Factorisation](https://doi.org/10.1177/1471082x251355682) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring Diffusion Models&#x27; Corruption Stage in Few-Shot Fine-tuning and Mitigating with Bayesian Neural Networks](https://arxiv.org/abs/2405.19931) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Extending Mean-Field Variational Inference via Entropic Regularization: Theory and Computation](https://arxiv.org/abs/2404.09113) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast and Unified Path Gradient Estimators for Normalizing Flows](https://arxiv.org/abs/2403.15881) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Automatic Latent Variable Selection in Multi-output Gaussian Processes](https://arxiv.org/abs/2407.16935) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Bayesian Deep Learning: The Application of Statistical Aggregation Methods to Bayesian Models](https://doi.org/10.1109/access.2024.3513253) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-sample Variational Inference of Bayesian Neural Networks with Arbitrary Nonlinearities](https://arxiv.org/abs/2405.02063) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FFHFlow: Diverse and Uncertainty-Aware Dexterous Grasp Generation via Flow Variational Inference](https://arxiv.org/abs/2407.15161) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [First spiral arm detection using dynamical mass measurements of the Milky Way disk](https://doi.org/10.1051/0004-6361/202449199) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fisher Information based Stochastic Gradient Ascent for Online Learning of Dirichlet Process Mixture and Theory](https://arxiv.org/abs/2412.08951) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fixed-Mean Gaussian Processes for Post-hoc Bayesian Deep Learning](https://arxiv.org/abs/2412.04177) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flat Posterior Does Matter For Bayesian Model Averaging](https://arxiv.org/abs/2406.15664) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Focused Active Learning for Histopathological Image Classification](https://arxiv.org/abs/2404.04663) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From NS observations to nuclear matter properties: a machine learning approach](https://doi.org/10.1103/physrevd.109.123038) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Orthogonality to Dependency: Learning Disentangled Representation for Multi-Modal Time-Series Sensing Signals](https://arxiv.org/abs/2405.16083) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Full Bayesian Significance Testing for Neural Networks](https://arxiv.org/abs/2401.13335) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Functional Gradient Flows for Constrained Sampling](https://arxiv.org/abs/2410.23170) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Functional normalizing flow for statistical inverse problems of partial differential equations](https://arxiv.org/abs/2411.13277) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Functional Stochastic Gradient MCMC for Bayesian Neural Networks](https://arxiv.org/abs/2409.16632) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Function-Space MCMC for Bayesian Wide Neural Networks](https://arxiv.org/abs/2408.14325) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative Modeling of Neural Dynamics via Latent Stochastic Differential Equations](https://arxiv.org/abs/2412.12112) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative Principal Component Regression via Variational Inference](https://arxiv.org/abs/2409.02327) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Global Test of Functional Effects in Mean Field Variational Bayesian Scalar-on-Function Regression](https://arxiv.org/abs/2406.08168) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient-adjusted underdamped Langevin dynamics for sampling](https://arxiv.org/abs/2410.08987) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient-based inference of abstract task representations for generalization in neural networks](https://arxiv.org/abs/2407.17356) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient-based optimization for variational empirical Bayes multiple regression](https://arxiv.org/abs/2411.14570) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient-free variational learning with conditional mixture networks](https://arxiv.org/abs/2408.16429) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradients of Functions of Large Matrices](https://arxiv.org/abs/2405.17277) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Representation Learning via Causal Diffusion for Out-of-Distribution Recommendation](https://arxiv.org/abs/2408.00490) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Structure Learning with Interpretable Bayesian Neural Networks](https://arxiv.org/abs/2406.14786) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Half-VAE: An Encoder-Free VAE to Bypass Explicit Inverse Mapping](https://arxiv.org/abs/2409.04140) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hamiltonian Monte Carlo on ReLU Neural Networks is Inefficient](https://arxiv.org/abs/2410.22065) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hardware-Aware Neural Dropout Search for Reliable Uncertainty Prediction on FPGA](https://arxiv.org/abs/2406.16198) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical mixtures of Unigram models for short text clustering: The role of Beta-Liouville priors](https://doi.org/10.1007/s10479-025-06693-7) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Homodyned K-Distribution Parameter Estimation in Quantitative Ultrasound: Autoencoder and Bayesian Neural Network Approaches](https://arxiv.org/abs/2401.11006) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hyperspectral Unmixing Under Endmember Variability: A Variational Inference Framework](https://arxiv.org/abs/2407.14899) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Idiographic Personality Gaussian Process for Psychological Assessment](https://arxiv.org/abs/2407.04970) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Implicit Generative Prior for Bayesian Neural Networks](https://arxiv.org/abs/2404.18008) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Importance sampling-based gradient method for dimension reduction in Poisson log-normal model](https://doi.org/10.1214/25-ejs2384) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improved Depth Estimation of Bayesian Neural Networks](https://arxiv.org/abs/2410.10395) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improved predictions of phenomenological nuclear charge radius formulae with Bayesian optimization approach](https://arxiv.org/abs/2405.12936) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improved Variational Inference in Discrete VAEs using Error Correcting Codes](https://arxiv.org/abs/2410.07840) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Graph Out-of-distribution Generalization Beyond Causality](https://arxiv.org/abs/2407.10204) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving the performance of Stein variational inference through extreme sparsification of physically-constrained neural network models](https://arxiv.org/abs/2407.00761) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inadequacy of common stochastic neural networks for reliable clinical decision support](https://arxiv.org/abs/2401.13657) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inclusive KL Gradient Flows: Otto-Wasserstein, Fisher-Rao-Gaussian, and Local-Estimator Dynamics](https://arxiv.org/abs/2411.00214) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Incorporating Group Prior into Variational Inference for Tail-User Behavior Modeling in CTR Prediction](https://arxiv.org/abs/2410.15098) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Incorporating uncertainty quantification into travel mode choice modeling: a Bayesian neural network (BNN) approach and an uncertainty-guided active survey framework](https://arxiv.org/abs/2406.10948) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inferring the Langevin Equation with Uncertainty via Bayesian Neural Networks](https://doi.org/10.1016/j.chaos.2025.116440) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Injective flows for star-like manifolds](https://arxiv.org/abs/2406.09116) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrated Near Field Sensing and Communications Using Unitary Approximate Message Passing Based Matrix Factorization](https://arxiv.org/abs/2406.07272) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [jaxspec : a fast and robust Python library for X-ray spectral fitting](https://doi.org/10.1051/0004-6361/202451736) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Bayesian Parameter and Model Order Estimation for Low-Rank Probability Mass Tensors](https://arxiv.org/abs/2410.06329) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [J-PLUS: Bayesian object classification with a strum of BANNJOS](https://doi.org/10.1051/0004-6361/202450503) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [J-UBIK: The JAX-accelerated Universal Bayesian Imaging Kit](https://arxiv.org/abs/2409.10381) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lasso regularization for mixture experiments with noise variables](https://arxiv.org/abs/2406.12237) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Latent mixed-effect models for high-dimensional longitudinal data](https://arxiv.org/abs/2409.11008) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LazyDINO: Fast, scalable, and efficiently amortized Bayesian inversion via structure-exploiting and surrogate-driven measure transport](https://arxiv.org/abs/2411.12726) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learned harmonic mean estimation of the Bayesian evidence with normalizing flows](https://doi.org/10.33232/001c.146026) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Optimal Filters Using Variational Inference](https://arxiv.org/abs/2406.18066) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Set Functions with Implicit Differentiation](https://arxiv.org/abs/2412.11239) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Solutions of Stochastic Optimization Problems with Bayesian Neural Networks](https://arxiv.org/abs/2406.03082) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Spatiotemporal Dynamical Systems from Point Process Observations](https://arxiv.org/abs/2406.00368) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Forget: Bayesian Time Series Forecasting using Recurrent Sparse Spectrum Signature Gaussian Processes](https://arxiv.org/abs/2412.19727) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning with Importance Weighted Variational Inference](https://arxiv.org/abs/2410.12035) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Normalizing Flows for Orbital-Free Density Functional Theory](https://doi.org/10.1088/2632-2153/ad7226) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Likelihood approximations via Gaussian approximate inference](https://arxiv.org/abs/2410.20754) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LiRA: Light-Robust Adversary for Model-based Reinforcement Learning in Real World](https://doi.org/10.1016/j.robot.2025.105057) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low-Budget Simulation-Based Inference with Bayesian Neural Networks](https://arxiv.org/abs/2408.15136) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MCMC-driven learning](https://arxiv.org/abs/2402.09598) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model and Feature Diversity for Bayesian Neural Networks in Mutual Learning](https://arxiv.org/abs/2407.02721) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Modeling uncertainty for Gaussian Splatting](https://arxiv.org/abs/2403.18476) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Fidelity Bayesian Neural Network for Uncertainty Quantification in Transonic Aerodynamic Loads](https://arxiv.org/abs/2407.05684) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multilayer Simplex-structured Matrix Factorization for Hyperspectral Unmixing with Endmember Variability](https://arxiv.org/abs/2401.14592) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multiple-models prediction for light neutron-rich isotopes cross section by $Q_g$ systematics in $^{40}$Ar projectile fragmentation reactions](https://arxiv.org/abs/2409.09367) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Robot Object SLAM Using Distributed Variational Inference](https://arxiv.org/abs/2404.18331) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Navigating the Unknown: Uncertainty-Aware Compute-in-Memory Autonomy of Edge Robotics](https://arxiv.org/abs/2401.17481) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Navigating Uncertainties in Machine Learning for Structural Dynamics: A Comprehensive Survey of Probabilistic and Non-Probabilistic Approaches in Forward and Inverse Problems](https://doi.org/10.1007/s11831-026-10688-3) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural information field filter](https://arxiv.org/abs/2407.16502) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Probabilistic Logic Learning for Knowledge Graph Reasoning](https://arxiv.org/abs/2407.03704) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neuro-Symbolic Entity Alignment via Variational Inference](https://arxiv.org/abs/2410.04153) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NeuSpin: Design of a Reliable Edge Neuromorphic System Based on Spintronics for Green AI](https://arxiv.org/abs/2401.06195) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Noise-Aware Differentially Private Variational Inference](https://arxiv.org/abs/2410.19371) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Nonlinear sparse variational Bayesian learning based model predictive control with application to PEMFC temperature control](https://arxiv.org/abs/2404.09519) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Nonparametric Automatic Differentiation Variational Inference with Spline Approximation](https://arxiv.org/abs/2403.06302) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Divergence Measures for Training GFlowNets](https://arxiv.org/abs/2410.09355) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On foundation of generative statistics with G-entropy: a gradient-based approach](https://arxiv.org/abs/2405.05389) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Convergence of Locally Adaptive and Scalable Diffusion-Based Sampling Methods for Deep Bayesian Neural Network Posteriors](https://arxiv.org/abs/2403.08609) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Generality and Persistence of Cosmological Stasis](https://doi.org/10.1103/physrevd.110.075041) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Identification of Temporally Causal Representation with Instantaneous Dependence](https://arxiv.org/abs/2405.15325) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the mean-field limit for Stein variational gradient descent: stability and multilevel approximation](https://arxiv.org/abs/2402.01320) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

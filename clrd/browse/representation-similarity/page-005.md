@@ -2,205 +2,205 @@
 
 [Topic index](README.md) · [All libraries](../README.md)
 
-| Paper | Year | Venue | CCF | ICORE | Status |
-|---|---:|---|---|---|---|
-| [Exploiting Matrix Information Geometry for Integrated Decoding of Massive Uncoupled Unsourced Random Access](https://arxiv.org/abs/2405.03191) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Exploiting the Structure of Two Graphs with Graph Neural Networks](https://arxiv.org/abs/2411.05119) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Exploring ASR-Based Wav2Vec2 for Automated Speech Disorder Assessment: Insights and Analysis](https://arxiv.org/abs/2410.08250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Exploring Multilingual Probing in Large Language Models: A Cross-Language Analysis](https://arxiv.org/abs/2409.14459) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Exploring new territory: Calibration-free decoding for c-VEP BCI](https://doi.org/10.3217/978-3-99161-014-4-057) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Feature Augmentation based Test-Time Adaptation](https://arxiv.org/abs/2410.14178) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Feature-Aware Noise Contrastive Learning for Unsupervised Red Panda Re-Identification](https://arxiv.org/abs/2405.00468) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Feature Selection Based on Wasserstein Distance](https://arxiv.org/abs/2411.07217) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Fiducial Focus Augmentation for Facial Landmark Detection](https://arxiv.org/abs/2402.15044) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [FiLo: Zero-Shot Anomaly Detection by Fine-Grained Description and High-Quality Localization](https://arxiv.org/abs/2404.13671) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Fine-Tuning Text-To-Image Diffusion Models for Class-Wise Spurious Feature Generation](https://arxiv.org/abs/2402.08200) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Generalized Eigenvalue Problems with Generative Priors](https://arxiv.org/abs/2411.01326) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Generating surrogate temporal networks from mesoscale building blocks](https://doi.org/10.1038/s42005-025-02075-4) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Geometrical Quantum Time in the $U(1)^3$ Model of Euclidean Quantum Gravity](https://doi.org/10.1088/1572-9494/ad972b) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Going Beyond Feature Similarity: Effective Dataset Distillation based on Class-Aware Conditional Mutual Information](https://arxiv.org/abs/2412.09945) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Graph Unfolding and Sampling for Transitory Video Keyframe Selection via Gershgorin Disc Alignment](https://arxiv.org/abs/2408.01859) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Group-SAE: Efficient Training of Sparse Autoencoders for Large Language Models via Layer Groups](https://arxiv.org/abs/2410.21508) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Harmony in diversity: Merging neural networks with canonical correlation analysis](https://arxiv.org/abs/2407.05385) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Hierarchical Trait-State Model for Decoding Dyadic Social Interactions](https://arxiv.org/abs/2411.12145) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [How Do the Architecture and Optimizer Affect Representation Learning? On the Training Dynamics of Representations in Deep Neural Networks](https://arxiv.org/abs/2405.17377) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [How Redundant Is the Transformer Stack in Speech Representation Models?](https://arxiv.org/abs/2409.16302) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Hypergraph Self-supervised Learning with Sampling-efficient Signals](https://arxiv.org/abs/2404.11825) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Identifiable Shared Component Analysis of Unpaired Multimodal Mixtures](https://arxiv.org/abs/2409.19422) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Improving Out-of-Vocabulary Handling in Recommendation Systems](https://arxiv.org/abs/2403.18280) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Inferring directed spectral information flow between mixed-frequency time series](https://arxiv.org/abs/2408.06109) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Interpersonal Relationship Analysis with Dyadic EEG Signals via Learning Spatial-Temporal Patterns](https://arxiv.org/abs/2401.03250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Interpretability for Time Series Transformers using A Concept Bottleneck Framework](https://arxiv.org/abs/2410.06070) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [KenCoh: A Ranked-Based Canonical Coherence](https://arxiv.org/abs/2412.10521) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [KITE: A Kernel-based Improved Transferability Estimation Method](https://arxiv.org/abs/2405.01603) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Learning Accurate and Enriched Features for Stereo Image Super-Resolution](https://arxiv.org/abs/2406.16001) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Learning Goal-Conditioned Representations for Language Reward Models](https://arxiv.org/abs/2407.13887) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Leveraging Fine-Grained Information and Noise Decoupling for Remote Sensing Change Detection](https://arxiv.org/abs/2404.11318) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Leveraging Foundation Models for Multi-modal Federated Learning with Incomplete Modality](https://arxiv.org/abs/2406.11048) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Lightweight Predictive 3D Gaussian Splats](https://arxiv.org/abs/2406.19434) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [LIX: Implicitly Infusing Spatial Geometric Prior Knowledge into Visual Semantic Segmentation for Autonomous Driving](https://arxiv.org/abs/2403.08215) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Localized Evaluation for Constructing Discrete Vector Fields](https://arxiv.org/abs/2408.04769) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [MaFreeI2P: A Matching-Free Image-to-Point Cloud Registration Paradigm with Active Camera Pose Retrieval](https://arxiv.org/abs/2408.02392) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [MC-GTA: Metric-Constrained Model-Based Clustering using Goodness-of-fit Tests with Autocorrelations](https://arxiv.org/abs/2405.18395) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [MCPNet: An Interpretable Classifier via Multi-Level Concept Prototypes](https://arxiv.org/abs/2404.08968) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Measurement of the production and elliptic flow of (anti)nuclei in Xe-Xe collisions at $\sqrt{s_{\rm NN}}$ = 5.44 TeV](https://doi.org/10.1103/physrevc.110.064901) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Metric Learning Encoding Models: A Multivariate Framework for Interpreting Neural Representations](https://arxiv.org/abs/2402.11608) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Mid-Infrared Spectrum of the Disk around the Forming Companion GQ Lup B Revealed by JWST/MIRI](https://arxiv.org/abs/2404.07086) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Mixing, Enhanced Dissipation and Phase Transition in the Kinetic Vicsek Model](https://arxiv.org/abs/2409.19859) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [MPruner: Optimizing Neural Network Size with CKA-Based Mutual Information Pruning](https://arxiv.org/abs/2408.13482) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Multi-Objective Hardware Aware Neural Architecture Search using Hardware Cost Diversity](https://arxiv.org/abs/2404.12403) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Multi-scale Unified Network for Image Classification](https://arxiv.org/abs/2403.18294) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Multiview Canonical Correlation Analysis for Automatic Pathological Speech Detection](https://arxiv.org/abs/2409.17276) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Musical Systems with $\mathbb{Z}_n$ -- Cayley Graphs](https://arxiv.org/abs/2402.06833) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [MVSplat: Efficient 3D Gaussian Splatting from Sparse Multi-View Images](https://doi.org/10.1007/978-3-031-72664-4_21) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Negative Prototypes Guided Contrastive Learning for WSOD](https://arxiv.org/abs/2406.18576) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Neural Lineage](https://arxiv.org/abs/2406.11129) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [NoiseHGNN: Synthesized Similarity Graph-Based Neural Network For Noised Heterogeneous Graph Representation Learning](https://arxiv.org/abs/2412.18267) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Nonlinear optical responses and quantum geometry in rhombohedral trilayer graphene](https://doi.org/10.1103/physrevb.110.245122) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Objective drives the consistency of representational similarity across datasets](https://arxiv.org/abs/2411.05561) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [On Explaining Knowledge Distillation: Measuring and Visualising the Knowledge Transfer Process](https://arxiv.org/abs/2412.13943) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [OpenObject-NAV: Open-Vocabulary Object-Oriented Navigation Based on Dynamic Carrier-Relationship Scene Graph](https://arxiv.org/abs/2409.18743) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Optimal thresholds and algorithms for a model of multi-modal learning in high dimensions](https://doi.org/10.1088/1742-5468/ae0428) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Optimization without Retraction on the Random Generalized Stiefel Manifold](https://arxiv.org/abs/2405.01702) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Oracle complexities of augmented Lagrangian methods for nonsmooth manifold optimization](https://arxiv.org/abs/2404.05121) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Organized Grouped Discrete Representation for Object-Centric Learning](https://arxiv.org/abs/2409.03553) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Origin of Asteroid (101955) Bennu and its Connection to the New Polana Family](https://arxiv.org/abs/2406.19902) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Peeling Back the Layers: An In-Depth Evaluation of Encoder Architectures in Neural News Recommenders](https://arxiv.org/abs/2410.01470) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Pixel-Based Similarities as an Alternative to Neural Data for Improving Convolutional Neural Network Adversarial Robustness](https://arxiv.org/abs/2410.03952) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [PosDiffNet: Positional Neural Diffusion for Point Cloud Registration in a Large Field of View with Perturbations](https://doi.org/10.1609/aaai.v38i1.27775) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Pretrained Event Classification Model for High Energy Physics Analysis](https://doi.org/10.1088/1748-0221/21/08/p08006) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Preventing Model Collapse in Deep Canonical Correlation Analysis by Noise Regularization](https://arxiv.org/abs/2411.00383) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Probing the contents of semantic representations from text, behavior, and brain data using the psychNorms metabase](https://arxiv.org/abs/2412.04936) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Progressive Multi-modal Conditional Prompt Tuning](https://arxiv.org/abs/2404.11864) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Proto-OOD: Enhancing OOD Object Detection with Prototype Feature Similarity](https://arxiv.org/abs/2409.05466) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Prototypical Few-Shot Medical Image Semantic Segmentation with Background Fusion](https://arxiv.org/abs/2412.02983) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Quantifying Feature Space Universality Across Large Language Models via Sparse Autoencoders](https://arxiv.org/abs/2410.06981) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Ranking Plausible Patches by Historic Feature Frequencies](https://arxiv.org/abs/2407.17240) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Rates of convergence in CLT and ASIP for sequences of expanding maps](https://arxiv.org/abs/2401.08802) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Real-Time Text Detection with Similar Mask in Traffic, Industrial, and Natural Scenes](https://arxiv.org/abs/2411.02794) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Recurrent Joint Embedding Predictive Architecture with Recurrent Forward Propagation Learning](https://arxiv.org/abs/2411.16695) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [REEF: Representation Encoding Fingerprints for Large Language Models](https://arxiv.org/abs/2410.14273) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Refining Remote Photoplethysmography Architectures using CKA and Empirical Methods](https://arxiv.org/abs/2401.04801) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Regularised Canonical Correlation Analysis: graphical lasso, biplots and beyond](https://arxiv.org/abs/2403.02979) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Relativistic Electron Acceleration and the &#x27;Ankle&#x27; Spectral Feature in Earth&#x27;s Magnetotail Reconnection](https://arxiv.org/abs/2412.05974) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Representational Transfer Learning for Matrix Completion](https://arxiv.org/abs/2412.06233) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Representation Similarity: A Better Guidance of DNN Layer Sharing for Edge Computing without Training](https://doi.org/10.1145/3636534.3695903) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Reprogramming Distillation for Medical Foundation Models](https://arxiv.org/abs/2407.06504) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [ReSi: A Comprehensive Benchmark for Representational Similarity Measures](https://arxiv.org/abs/2408.00531) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Rethinking Centered Kernel Alignment in Knowledge Distillation](https://arxiv.org/abs/2401.11824) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [RETR: Multi-View Radar Detection Transformer for Indoor Perception](https://arxiv.org/abs/2411.10293) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [RIGID: A Training-free and Model-Agnostic Framework for Robust AI-Generated Image Detection](https://arxiv.org/abs/2405.20112) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [RisingBALLER: A player is a token, a match is a sentence, A path towards a foundational model for football players data analytics](https://arxiv.org/abs/2410.00943) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [RoMo: A Robust Solver for Full-body Unlabeled Optical Motion Capture](https://doi.org/10.1145/3680528.3687615) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [$S^5$: New insights from deep spectroscopic observations of the tidal tails of the globular clusters NGC 1261 and NGC 1904](https://doi.org/10.1051/0004-6361/202451930) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict |
-| [SAG-ViT: A Scale-Aware, High-Fidelity Patching Approach with Graph Attention for Vision Transformers](https://arxiv.org/abs/2411.09420) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Scalable Fine-tuning from Multiple Data Sources: A First-Order Approximation Approach](https://arxiv.org/abs/2409.19458) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Self-Labeling in Multivariate Causality and Quantification for Adaptive Machine Learning](https://arxiv.org/abs/2404.05809) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Self-Supervised Time-Series Anomaly Detection Using Learnable Data Augmentation](https://arxiv.org/abs/2406.12260) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Semantics or spelling? Probing contextual word embeddings with orthographic noise](https://arxiv.org/abs/2408.04162) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Semi-supervised segmentation of land cover images using nonlinear canonical correlation analysis with multiple features and t-SNE](https://arxiv.org/abs/2401.12164) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Setting the Record Straight on Transformer Oversmoothing](https://arxiv.org/abs/2401.04301) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Sewer Image Super-Resolution with Depth Priors and Its Lightweight Network](https://arxiv.org/abs/2407.19271) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [SGLP: A Similarity Guided Fast Layer Partition Pruning for Compressing Large Deep Models](https://arxiv.org/abs/2410.14720) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [SIMformer: Single-Layer Vanilla Transformer Can Learn Free-Space Trajectory Similarity](https://arxiv.org/abs/2410.14629) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [SiMilarity-Enhanced Homophily for Multi-View Heterophilous Graph Clustering](https://arxiv.org/abs/2410.03596) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Similarity-Navigated Conformal Prediction for Graph Neural Networks](https://arxiv.org/abs/2405.14303) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Somatosensory and motor contributions to emotion representation](https://arxiv.org/abs/2411.08973) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Source-Guided Similarity Preservation for Online Person Re-Identification](https://arxiv.org/abs/2402.15206) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [SpaGBOL: Spatial-Graph-Based Orientated Localisation](https://arxiv.org/abs/2409.15514) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [STATIC: Surface-normal-guided Two-branch Alignment and Temporal Integration for Consistent Video Depth Estimation](https://arxiv.org/abs/2412.01090) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Stimulus-Informed Generalized Canonical Correlation Analysis for Group Analysis of Neural Responses to Natural Stimuli](https://arxiv.org/abs/2401.17841) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [TEGLIE: Transformer encoders as strong gravitational lens finders in KiDS](https://doi.org/10.1051/0004-6361/202449929) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Temporal Complexity of a Hopfield-Type Neural Model in Random and Scale-Free Graphs](https://doi.org/10.5220/0013007600003837) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Temporal Correlation Meets Embedding: Towards a 2nd Generation of JDE-based Real-Time Multi-Object Tracking](https://arxiv.org/abs/2407.14086) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [TG-LLaVA: Text Guided LLaVA via Learnable Latent Embeddings](https://arxiv.org/abs/2409.09564) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [TiGDistill-BEV: Multi-view BEV 3D Object Detection via Target Inner-Geometry Learning Distillation](https://arxiv.org/abs/2412.20911) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [TOAST: Transformer Optimization using Adaptive and Simple Transformations](https://arxiv.org/abs/2410.04941) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Topological Representational Similarity Analysis in Brains and Beyond](https://arxiv.org/abs/2408.11948) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Towards Open-Vocabulary Audio-Visual Event Localization](https://arxiv.org/abs/2411.11278) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Towards Universality: Studying Mechanistic Similarity Across Language Model Architectures](https://arxiv.org/abs/2410.06672) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Tracing Representation Progression: Analyzing and Enhancing Layer-Wise Similarity](https://arxiv.org/abs/2406.14479) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Training the Untrainable: Introducing Inductive Bias via Representational Alignment](https://arxiv.org/abs/2410.20035) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [UFORecon: Generalizable Sparse-View Surface Reconstruction from Arbitrary and UnFavOrable Sets](https://arxiv.org/abs/2403.05086) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Unified View Imputation and Feature Selection Learning for Incomplete Multi-view Data](https://arxiv.org/abs/2401.10549) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Universal dimensions of visual representation](https://arxiv.org/abs/2408.12804) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Unlocking the Potential of Digital Pathology: Novel Baselines for Compression](https://doi.org/10.1016/j.jpi.2025.100421) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Unsupervised Meta-Learning via Dynamic Head and Heterogeneous Task Construction for Few-Shot Classification](https://arxiv.org/abs/2410.02267) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Unsupervised Template-assisted Point Cloud Shape Correspondence Network](https://arxiv.org/abs/2403.16412) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Using Self-supervised Learning Can Improve Model Fairness](https://arxiv.org/abs/2406.02361) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Variational Encoder-Decoders for Learning Latent Representations of Physical Systems](https://arxiv.org/abs/2412.05175) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Variational Quantum Subspace Construction via Symmetry-Preserving Cost Functions](https://doi.org/10.1103/6hpp-zl5h) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Vector Field Attention for Deformable Image Registration](https://arxiv.org/abs/2407.10209) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Vector-Symbolic Architecture for Event-Based Optical Flow](https://arxiv.org/abs/2405.08300) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Video Super-Resolution Transformer with Masked Inter&amp;Intra-Frame Attention](https://arxiv.org/abs/2401.06312) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Visual Verity in AI-Generated Imagery: Computational Metrics and Human-Centric Analysis](https://arxiv.org/abs/2408.12762) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Weak Supervision with Arbitrary Single Frame for Micro- and Macro-expression Spotting](https://arxiv.org/abs/2403.14240) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [What Representational Similarity Measures Imply about Decodable Information](https://arxiv.org/abs/2411.08197) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [ZoDi: Zero-Shot Domain Adaptation with Diffusion-Based Image Transfer](https://arxiv.org/abs/2403.13652) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [3-Dimensional Sonic Phase-invariant Echo Localization](https://arxiv.org/abs/2306.08281) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [3D View Prediction Models of the Dorsal Visual Stream](https://arxiv.org/abs/2309.01782) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [A Bayesian Methodology for Estimation for Sparse Canonical Correlation](https://arxiv.org/abs/2310.19621) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Adaptive Similarity Bootstrapping for Self-Distillation based Representation Learning](https://arxiv.org/abs/2303.13606) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [A Data-efficient Framework for Robotics Large-scale LiDAR Scene Parsing](https://arxiv.org/abs/2312.02208) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [A framework for interpretation and testing of sparse canonical correlations](https://doi.org/10.1093/bioadv/vbae021) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Agent-Aware Training for Agent-Agnostic Action Advising in Deep Reinforcement Learning](https://arxiv.org/abs/2311.16807) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Alert-ME: An Explainability-Driven Defense Against Adversarial Examples in Transformer-Based Text Classification](https://arxiv.org/abs/2307.01225) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [All Roads Lead to Rome? Exploring the Invariance of Transformers&#x27; Representations](https://arxiv.org/abs/2305.14555) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [A Multimodal Learning Framework for Comprehensive 3D Mineral Prospectivity Modeling with Jointly Learned Structure-Fluid Relationships](https://arxiv.org/abs/2309.02911) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [A Multi-View Joint Learning Framework for Embedding Clinical Codes and Text Using Graph Neural Networks](https://arxiv.org/abs/2301.11608) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Andreev reflection in altermagnets](https://arxiv.org/abs/2303.14236) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [An Overview on IEEE 802.11bf: WLAN Sensing](https://arxiv.org/abs/2310.17661) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Applications of No-Collision Transportation Maps in Manifold Learning](https://arxiv.org/abs/2304.00199) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [A Quantitative Approach to Understand Self-Supervised Models as Cross-lingual Feature Extractors](https://arxiv.org/abs/2311.15954) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [A Successive Two-stage Method for Sparse Generalized Eigenvalue Problems](https://arxiv.org/abs/2308.11904) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Axion electrodynamics without Witten effect in metamaterials](https://arxiv.org/abs/2308.08678) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Brain-like representational straightening of natural movies in robust feedforward neural networks](https://arxiv.org/abs/2308.13870) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Breaking Temporal Consistency: Generating Video Universal Adversarial Perturbations Using Image Models](https://arxiv.org/abs/2311.10366) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Cancer Subtype Identification through Integrating Inter and Intra Dataset Relationships in Multi-Omics Data](https://arxiv.org/abs/2312.02195) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Canonical correlation decomposition of numerical and experimental data for observable diagnosis](https://arxiv.org/abs/2312.14858) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [CLIP-KD: An Empirical Study of CLIP Model Distillation](https://arxiv.org/abs/2307.12732) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Commuting SYK: a pseudo-holographic model](https://arxiv.org/abs/2306.14988) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Computational Inference for Directions in Canonical Correlation Analysis](https://arxiv.org/abs/2308.11218) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [DCFL: Non-IID awareness Data Condensation aided Federated Learning](https://arxiv.org/abs/2312.14219) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [DCID: Deep Canonical Information Decomposition](https://arxiv.org/abs/2306.15619) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [DealMVC: Dual Contrastive Calibration for Multi-view Clustering](https://arxiv.org/abs/2308.09000) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Decoding In-Context Learning: Neuroscience-inspired Analysis of Representations in Large Language Models](https://arxiv.org/abs/2310.00313) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Deconstructing deep active inference](https://arxiv.org/abs/2303.01618) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Deep Spiking Neural Networks with High Representation Similarity Model Visual Pathways of Macaque and Mouse](https://arxiv.org/abs/2303.06060) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Demonstration of acoustic high-order Stiefel-Whitney semimetal in bilayer graphene sonic crystals](https://doi.org/10.1103/physrevlett.132.197202) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Dimensionality Reduction of Dynamics on Lie Manifolds via Structure-Aware Canonical Correlation Analysis](https://arxiv.org/abs/2311.10327) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Direct Fact Retrieval from Knowledge Graphs without Entity Linking](https://arxiv.org/abs/2305.12416) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Disentangling the Linguistic Competence of Privacy-Preserving BERT](https://arxiv.org/abs/2310.11363) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Dissecting RGB-D Learning for Improved Multi-modal Fusion](https://arxiv.org/abs/2308.10019) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [DONUT-hole: DONUT Sparsification by Harnessing Knowledge and Optimizing Learning Efficiency](https://arxiv.org/abs/2311.05778) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Dual Box Embeddings for the Description Logic EL++](https://arxiv.org/abs/2301.11118) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Dual Identities Enabled Low-Latency Visual Networking for UAV Emergency Communication](https://doi.org/10.1109/globecom48099.2022.10001505) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Duality of Bures and Shape Distances with Implications for Comparing Neural Representations](https://arxiv.org/abs/2311.11436) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Dual-view Correlation Hybrid Attention Network for Robust Holistic Mammogram Classification](https://arxiv.org/abs/2306.10676) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Dynamic Local Feature Aggregation for Learning on Point Clouds](https://arxiv.org/abs/2301.02836) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [EdgePruner: Poisoned Edge Pruning in Graph Contrastive Learning](https://arxiv.org/abs/2312.07022) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Efficient Segmentation with Texture in Ore Images Based on Box-supervised Approach](https://arxiv.org/abs/2311.05929) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Efficient Semantic Segmentation by Altering Resolutions for Compressed Videos](https://arxiv.org/abs/2303.07224) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Electron-induced non-monotonic pressure dependence of the lattice thermal conductivity of θ-TaN](https://doi.org/10.1103/physrevlett.132.116301) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Embedded Feature Similarity Optimization with Specific Parameter Initialization for 2D/3D Medical Image Registration](https://arxiv.org/abs/2305.06252) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Enhance audio generation controllability through representation similarity regularization](https://arxiv.org/abs/2309.08773) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Enhancement attacks in biomedical machine learning](https://arxiv.org/abs/2301.01885) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Enhancing Low-resolution Face Recognition with Feature Similarity Knowledge Distillation](https://arxiv.org/abs/2303.04681) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Evaluating The Robustness of Self-Supervised Representations to Background/Foreground Removal](https://arxiv.org/abs/2306.01398) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Evidence of fractal structures in hadrons](https://arxiv.org/abs/2308.16888) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Explicit Correspondence Matching for Generalizable Neural Radiance Fields](https://doi.org/10.1109/tpami.2025.3598711) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Exploring Linguistic Properties of Monolingual BERTs with Typological Classification among Languages](https://doi.org/10.18653/v1/2023.findings-emnlp.963) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Exploring new ways: Enforcing representational dissimilarity to learn new features and reduce error consistency](https://arxiv.org/abs/2307.02516) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [EXTRACT: Explainable Transparent Control of Bias in Embeddings](https://arxiv.org/abs/2311.00115) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Fair Canonical Correlation Analysis](https://arxiv.org/abs/2309.15809) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [False Alarms Revealed in a Planet Search of TESS Light Curves](https://arxiv.org/abs/2301.01900) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [FCDNet: Frequency-Guided Complementary Dependency Modeling for Multivariate Time-Series Forecasting](https://arxiv.org/abs/2312.16450) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [FedRec+: Enhancing Privacy and Addressing Heterogeneity in Federated Recommendation Systems](https://arxiv.org/abs/2310.20193) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [FETNet: Feature Erasing and Transferring Network for Scene Text Removal](https://doi.org/10.1016/j.patcog.2023.109531) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Few-shot Action Recognition via Intra- and Inter-Video Information Maximization](https://arxiv.org/abs/2305.06114) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Functional Generalized Canonical Correlation Analysis for studying multiple longitudinal variables](https://arxiv.org/abs/2310.07330) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Generalizing Few-Shot Named Entity Recognizers to Unseen Domains with Type-Related Features](https://arxiv.org/abs/2310.09846) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Generative AI in Agriculture: Creating Image Datasets Using DALL.E&#x27;s Advanced Large Language Model Capabilities](https://arxiv.org/abs/2307.08789) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Global-Local Processing in Convolutional Neural Networks](https://arxiv.org/abs/2306.08336) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [GMSF: Global Matching Scene Flow](https://arxiv.org/abs/2305.17432) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Going Beyond Neural Network Feature Similarity: The Network Feature Complexity and Its Interpretation Using Category Theory](https://arxiv.org/abs/2310.06756) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
+| Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
+|---|---:|---|---|---|---|---|
+| [Diagnosing Neural Convergence with Topological Alignment Spectra](https://arxiv.org/abs/2411.08687) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differentiable Optimization of Similarity Scores Between Models and Brains](https://arxiv.org/abs/2407.07059) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dimensionality Reduction Techniques for Statistical Inference in Cosmology](https://arxiv.org/abs/2409.02102) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discovering Elementary Discourse Units in Textual Data Using Canonical Correlation Analysis](https://doi.org/10.23940/ijpe.24.12.p2.723732) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disentangling and Mitigating the Impact of Task Similarity for Continual Learning](https://arxiv.org/abs/2405.20236) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributed Estimation and Gap-Free Analysis of Canonical Correlations](https://arxiv.org/abs/2412.17792) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DLO: Dynamic Layer Operation for Efficient Vertical Scaling of LLMs](https://arxiv.org/abs/2407.11030) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DMOFC: Discrimination Metric-Optimized Feature Compression](https://arxiv.org/abs/2405.04044) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DMT-JEPA: Discriminative Masked Targets for Joint-Embedding Predictive Architecture](https://arxiv.org/abs/2405.17995) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Do Large Language Models Mirror Cognitive Language Processing?](https://arxiv.org/abs/2402.18023) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DoubleCCA: Improving Foundation Model Group Robustness with Random Sentence Embeddings](https://arxiv.org/abs/2411.16236) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual origin of effective axion response](https://arxiv.org/abs/2407.20767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic in Static: Hybrid Visual Correspondence for Self-Supervised Video Object Segmentation](https://arxiv.org/abs/2404.13505) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DynaSeg: A Deep Dynamic Fusion Method for Unsupervised Image Segmentation Incorporating Feature Similarity and Spatial Continuity](https://arxiv.org/abs/2405.05477) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EchoAlign: Bridging Generative and Discriminative Learning under Noisy Labels](https://doi.org/10.1007/s11704-026-51604-z) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Effective Layer Pruning Through Similarity Metric Perspective](https://arxiv.org/abs/2405.17081) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Diversity in Bayesian Deep Learning via Hyperspherical Energy Minimization of CKA](https://arxiv.org/abs/2411.00259) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing GANs with Contrastive Learning-Based Multistage Progressive Finetuning SNN and RL-Based External Optimization](https://arxiv.org/abs/2409.20340) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Multimodal Sentiment Analysis for Missing Modality through Self-Distillation and Unified Modality Cross-Attention](https://arxiv.org/abs/2410.15029) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [E-Trojans: Ransomware, Tracking, DoS, and Data Leaks on Battery-powered Embedded Systems](https://arxiv.org/abs/2411.17184) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Representational Similarity Measures from the Lens of Functional Correspondence](https://arxiv.org/abs/2411.14633) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Examining Imbalance Effects on Performance and Demographic Fairness of Clinical Language Models](https://arxiv.org/abs/2412.17803) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explaining the Unexplained: Revealing Hidden Correlations for Better Interpretability](https://arxiv.org/abs/2412.01365) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploiting Matrix Information Geometry for Integrated Decoding of Massive Uncoupled Unsourced Random Access](https://arxiv.org/abs/2405.03191) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploiting the Structure of Two Graphs with Graph Neural Networks](https://arxiv.org/abs/2411.05119) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring ASR-Based Wav2Vec2 for Automated Speech Disorder Assessment: Insights and Analysis](https://arxiv.org/abs/2410.08250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring Multilingual Probing in Large Language Models: A Cross-Language Analysis](https://arxiv.org/abs/2409.14459) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring new territory: Calibration-free decoding for c-VEP BCI](https://doi.org/10.3217/978-3-99161-014-4-057) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feature Augmentation based Test-Time Adaptation](https://arxiv.org/abs/2410.14178) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feature-Aware Noise Contrastive Learning for Unsupervised Red Panda Re-Identification](https://arxiv.org/abs/2405.00468) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feature Selection Based on Wasserstein Distance](https://arxiv.org/abs/2411.07217) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fiducial Focus Augmentation for Facial Landmark Detection](https://arxiv.org/abs/2402.15044) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FiLo: Zero-Shot Anomaly Detection by Fine-Grained Description and High-Quality Localization](https://arxiv.org/abs/2404.13671) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fine-Tuning Text-To-Image Diffusion Models for Class-Wise Spurious Feature Generation](https://arxiv.org/abs/2402.08200) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized Eigenvalue Problems with Generative Priors](https://arxiv.org/abs/2411.01326) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generating surrogate temporal networks from mesoscale building blocks](https://doi.org/10.1038/s42005-025-02075-4) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometrical Quantum Time in the $U(1)^3$ Model of Euclidean Quantum Gravity](https://doi.org/10.1088/1572-9494/ad972b) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Going Beyond Feature Similarity: Effective Dataset Distillation based on Class-Aware Conditional Mutual Information](https://arxiv.org/abs/2412.09945) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Unfolding and Sampling for Transitory Video Keyframe Selection via Gershgorin Disc Alignment](https://arxiv.org/abs/2408.01859) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Group-SAE: Efficient Training of Sparse Autoencoders for Large Language Models via Layer Groups](https://arxiv.org/abs/2410.21508) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Trait-State Model for Decoding Dyadic Social Interactions](https://arxiv.org/abs/2411.12145) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Do the Architecture and Optimizer Affect Representation Learning? On the Training Dynamics of Representations in Deep Neural Networks](https://arxiv.org/abs/2405.17377) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Redundant Is the Transformer Stack in Speech Representation Models?](https://arxiv.org/abs/2409.16302) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hypergraph Self-supervised Learning with Sampling-efficient Signals](https://arxiv.org/abs/2404.11825) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Identifiable Shared Component Analysis of Unpaired Multimodal Mixtures](https://arxiv.org/abs/2409.19422) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Out-of-Vocabulary Handling in Recommendation Systems](https://arxiv.org/abs/2403.18280) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inferring directed spectral information flow between mixed-frequency time series](https://arxiv.org/abs/2408.06109) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpersonal Relationship Analysis with Dyadic EEG Signals via Learning Spatial-Temporal Patterns](https://arxiv.org/abs/2401.03250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpretability for Time Series Transformers using A Concept Bottleneck Framework](https://arxiv.org/abs/2410.06070) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KenCoh: A Ranked-Based Canonical Coherence](https://arxiv.org/abs/2412.10521) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KITE: A Kernel-based Improved Transferability Estimation Method](https://arxiv.org/abs/2405.01603) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Accurate and Enriched Features for Stereo Image Super-Resolution](https://arxiv.org/abs/2406.16001) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Goal-Conditioned Representations for Language Reward Models](https://arxiv.org/abs/2407.13887) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Fine-Grained Information and Noise Decoupling for Remote Sensing Change Detection](https://arxiv.org/abs/2404.11318) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Foundation Models for Multi-modal Federated Learning with Incomplete Modality](https://arxiv.org/abs/2406.11048) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lightweight Predictive 3D Gaussian Splats](https://arxiv.org/abs/2406.19434) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LIX: Implicitly Infusing Spatial Geometric Prior Knowledge into Visual Semantic Segmentation for Autonomous Driving](https://arxiv.org/abs/2403.08215) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Localized Evaluation for Constructing Discrete Vector Fields](https://arxiv.org/abs/2408.04769) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MaFreeI2P: A Matching-Free Image-to-Point Cloud Registration Paradigm with Active Camera Pose Retrieval](https://arxiv.org/abs/2408.02392) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Measurement of the production and elliptic flow of (anti)nuclei in Xe-Xe collisions at $\sqrt{s_{\rm NN}}$ = 5.44 TeV](https://doi.org/10.1103/physrevc.110.064901) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Metric Learning Encoding Models: A Multivariate Framework for Interpreting Neural Representations](https://arxiv.org/abs/2402.11608) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mid-Infrared Spectrum of the Disk around the Forming Companion GQ Lup B Revealed by JWST/MIRI](https://arxiv.org/abs/2404.07086) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mixing, Enhanced Dissipation and Phase Transition in the Kinetic Vicsek Model](https://arxiv.org/abs/2409.19859) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MPruner: Optimizing Neural Network Size with CKA-Based Mutual Information Pruning](https://arxiv.org/abs/2408.13482) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Objective Hardware Aware Neural Architecture Search using Hardware Cost Diversity](https://arxiv.org/abs/2404.12403) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-scale Unified Network for Image Classification](https://arxiv.org/abs/2403.18294) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multiview Canonical Correlation Analysis for Automatic Pathological Speech Detection](https://arxiv.org/abs/2409.17276) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Musical Systems with $\mathbb{Z}_n$ -- Cayley Graphs](https://arxiv.org/abs/2402.06833) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MVSplat: Efficient 3D Gaussian Splatting from Sparse Multi-View Images](https://doi.org/10.1007/978-3-031-72664-4_21) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Negative Prototypes Guided Contrastive Learning for WSOD](https://arxiv.org/abs/2406.18576) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NoiseHGNN: Synthesized Similarity Graph-Based Neural Network For Noised Heterogeneous Graph Representation Learning](https://arxiv.org/abs/2412.18267) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Nonlinear optical responses and quantum geometry in rhombohedral trilayer graphene](https://doi.org/10.1103/physrevb.110.245122) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Explaining Knowledge Distillation: Measuring and Visualising the Knowledge Transfer Process](https://arxiv.org/abs/2412.13943) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OpenObject-NAV: Open-Vocabulary Object-Oriented Navigation Based on Dynamic Carrier-Relationship Scene Graph](https://arxiv.org/abs/2409.18743) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal thresholds and algorithms for a model of multi-modal learning in high dimensions](https://doi.org/10.1088/1742-5468/ae0428) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Oracle complexities of augmented Lagrangian methods for nonsmooth manifold optimization](https://arxiv.org/abs/2404.05121) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Organized Grouped Discrete Representation for Object-Centric Learning](https://arxiv.org/abs/2409.03553) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Origin of Asteroid (101955) Bennu and its Connection to the New Polana Family](https://arxiv.org/abs/2406.19902) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Peeling Back the Layers: An In-Depth Evaluation of Encoder Architectures in Neural News Recommenders](https://arxiv.org/abs/2410.01470) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pixel-Based Similarities as an Alternative to Neural Data for Improving Convolutional Neural Network Adversarial Robustness](https://arxiv.org/abs/2410.03952) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PosDiffNet: Positional Neural Diffusion for Point Cloud Registration in a Large Field of View with Perturbations](https://doi.org/10.1609/aaai.v38i1.27775) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pretrained Event Classification Model for High Energy Physics Analysis](https://doi.org/10.1088/1748-0221/21/08/p08006) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Preventing Model Collapse in Deep Canonical Correlation Analysis by Noise Regularization](https://arxiv.org/abs/2411.00383) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Probing the contents of semantic representations from text, behavior, and brain data using the psychNorms metabase](https://arxiv.org/abs/2412.04936) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Progressive Multi-modal Conditional Prompt Tuning](https://arxiv.org/abs/2404.11864) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Proto-OOD: Enhancing OOD Object Detection with Prototype Feature Similarity](https://arxiv.org/abs/2409.05466) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prototypical Few-Shot Medical Image Semantic Segmentation with Background Fusion](https://arxiv.org/abs/2412.02983) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantifying Feature Space Universality Across Large Language Models via Sparse Autoencoders](https://arxiv.org/abs/2410.06981) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ranking Plausible Patches by Historic Feature Frequencies](https://arxiv.org/abs/2407.17240) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rates of convergence in CLT and ASIP for sequences of expanding maps](https://arxiv.org/abs/2401.08802) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Real-Time Text Detection with Similar Mask in Traffic, Industrial, and Natural Scenes](https://arxiv.org/abs/2411.02794) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Recurrent Joint Embedding Predictive Architecture with Recurrent Forward Propagation Learning](https://arxiv.org/abs/2411.16695) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [REEF: Representation Encoding Fingerprints for Large Language Models](https://arxiv.org/abs/2410.14273) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Refining Remote Photoplethysmography Architectures using CKA and Empirical Methods](https://arxiv.org/abs/2401.04801) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Regularised Canonical Correlation Analysis: graphical lasso, biplots and beyond](https://arxiv.org/abs/2403.02979) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Relativistic Electron Acceleration and the &#x27;Ankle&#x27; Spectral Feature in Earth&#x27;s Magnetotail Reconnection](https://arxiv.org/abs/2412.05974) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representational Transfer Learning for Matrix Completion](https://arxiv.org/abs/2412.06233) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representation Similarity: A Better Guidance of DNN Layer Sharing for Edge Computing without Training](https://doi.org/10.1145/3636534.3695903) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reprogramming Distillation for Medical Foundation Models](https://arxiv.org/abs/2407.06504) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReSi: A Comprehensive Benchmark for Representational Similarity Measures](https://arxiv.org/abs/2408.00531) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Centered Kernel Alignment in Knowledge Distillation](https://arxiv.org/abs/2401.11824) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RETR: Multi-View Radar Detection Transformer for Indoor Perception](https://arxiv.org/abs/2411.10293) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RIGID: A Training-free and Model-Agnostic Framework for Robust AI-Generated Image Detection](https://arxiv.org/abs/2405.20112) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RisingBALLER: A player is a token, a match is a sentence, A path towards a foundational model for football players data analytics](https://arxiv.org/abs/2410.00943) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RoMo: A Robust Solver for Full-body Unlabeled Optical Motion Capture](https://doi.org/10.1145/3680528.3687615) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [$S^5$: New insights from deep spectroscopic observations of the tidal tails of the globular clusters NGC 1261 and NGC 1904](https://doi.org/10.1051/0004-6361/202451930) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [SAG-ViT: A Scale-Aware, High-Fidelity Patching Approach with Graph Attention for Vision Transformers](https://arxiv.org/abs/2411.09420) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scalable Fine-tuning from Multiple Data Sources: A First-Order Approximation Approach](https://arxiv.org/abs/2409.19458) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Labeling in Multivariate Causality and Quantification for Adaptive Machine Learning](https://arxiv.org/abs/2404.05809) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Time-Series Anomaly Detection Using Learnable Data Augmentation](https://arxiv.org/abs/2406.12260) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantics or spelling? Probing contextual word embeddings with orthographic noise](https://arxiv.org/abs/2408.04162) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semi-supervised segmentation of land cover images using nonlinear canonical correlation analysis with multiple features and t-SNE](https://arxiv.org/abs/2401.12164) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Setting the Record Straight on Transformer Oversmoothing](https://arxiv.org/abs/2401.04301) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sewer Image Super-Resolution with Depth Priors and Its Lightweight Network](https://arxiv.org/abs/2407.19271) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SGLP: A Similarity Guided Fast Layer Partition Pruning for Compressing Large Deep Models](https://arxiv.org/abs/2410.14720) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SIMformer: Single-Layer Vanilla Transformer Can Learn Free-Space Trajectory Similarity](https://arxiv.org/abs/2410.14629) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SiMilarity-Enhanced Homophily for Multi-View Heterophilous Graph Clustering](https://arxiv.org/abs/2410.03596) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Similarity-Navigated Conformal Prediction for Graph Neural Networks](https://arxiv.org/abs/2405.14303) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Somatosensory and motor contributions to emotion representation](https://arxiv.org/abs/2411.08973) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Source-Guided Similarity Preservation for Online Person Re-Identification](https://arxiv.org/abs/2402.15206) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SpaGBOL: Spatial-Graph-Based Orientated Localisation](https://arxiv.org/abs/2409.15514) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [STATIC: Surface-normal-guided Two-branch Alignment and Temporal Integration for Consistent Video Depth Estimation](https://arxiv.org/abs/2412.01090) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stimulus-Informed Generalized Canonical Correlation Analysis for Group Analysis of Neural Responses to Natural Stimuli](https://arxiv.org/abs/2401.17841) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TEGLIE: Transformer encoders as strong gravitational lens finders in KiDS](https://doi.org/10.1051/0004-6361/202449929) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Complexity of a Hopfield-Type Neural Model in Random and Scale-Free Graphs](https://doi.org/10.5220/0013007600003837) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Correlation Meets Embedding: Towards a 2nd Generation of JDE-based Real-Time Multi-Object Tracking](https://arxiv.org/abs/2407.14086) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TG-LLaVA: Text Guided LLaVA via Learnable Latent Embeddings](https://arxiv.org/abs/2409.09564) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TiGDistill-BEV: Multi-view BEV 3D Object Detection via Target Inner-Geometry Learning Distillation](https://arxiv.org/abs/2412.20911) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TOAST: Transformer Optimization using Adaptive and Simple Transformations](https://arxiv.org/abs/2410.04941) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topological Representational Similarity Analysis in Brains and Beyond](https://arxiv.org/abs/2408.11948) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Universality: Studying Mechanistic Similarity Across Language Model Architectures](https://arxiv.org/abs/2410.06672) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tracing Representation Progression: Analyzing and Enhancing Layer-Wise Similarity](https://arxiv.org/abs/2406.14479) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training the Untrainable: Introducing Inductive Bias via Representational Alignment](https://arxiv.org/abs/2410.20035) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unified View Imputation and Feature Selection Learning for Incomplete Multi-view Data](https://arxiv.org/abs/2401.10549) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Universal dimensions of visual representation](https://arxiv.org/abs/2408.12804) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlocking the Potential of Digital Pathology: Novel Baselines for Compression](https://doi.org/10.1016/j.jpi.2025.100421) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Meta-Learning via Dynamic Head and Heterogeneous Task Construction for Few-Shot Classification](https://arxiv.org/abs/2410.02267) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Using Self-supervised Learning Can Improve Model Fairness](https://arxiv.org/abs/2406.02361) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Encoder-Decoders for Learning Latent Representations of Physical Systems](https://arxiv.org/abs/2412.05175) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Quantum Subspace Construction via Symmetry-Preserving Cost Functions](https://doi.org/10.1103/6hpp-zl5h) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vector Field Attention for Deformable Image Registration](https://arxiv.org/abs/2407.10209) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vector-Symbolic Architecture for Event-Based Optical Flow](https://arxiv.org/abs/2405.08300) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Visual Verity in AI-Generated Imagery: Computational Metrics and Human-Centric Analysis](https://arxiv.org/abs/2408.12762) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weak Supervision with Arbitrary Single Frame for Micro- and Macro-expression Spotting](https://arxiv.org/abs/2403.14240) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Representational Similarity Measures Imply about Decodable Information](https://arxiv.org/abs/2411.08197) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ZoDi: Zero-Shot Domain Adaptation with Diffusion-Based Image Transfer](https://arxiv.org/abs/2403.13652) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [3-Dimensional Sonic Phase-invariant Echo Localization](https://arxiv.org/abs/2306.08281) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [3D View Prediction Models of the Dorsal Visual Stream](https://arxiv.org/abs/2309.01782) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Bayesian Methodology for Estimation for Sparse Canonical Correlation](https://arxiv.org/abs/2310.19621) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Data-efficient Framework for Robotics Large-scale LiDAR Scene Parsing](https://arxiv.org/abs/2312.02208) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A framework for interpretation and testing of sparse canonical correlations](https://doi.org/10.1093/bioadv/vbae021) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agent-Aware Training for Agent-Agnostic Action Advising in Deep Reinforcement Learning](https://arxiv.org/abs/2311.16807) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Alert-ME: An Explainability-Driven Defense Against Adversarial Examples in Transformer-Based Text Classification](https://arxiv.org/abs/2307.01225) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [All Roads Lead to Rome? Exploring the Invariance of Transformers&#x27; Representations](https://arxiv.org/abs/2305.14555) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Multimodal Learning Framework for Comprehensive 3D Mineral Prospectivity Modeling with Jointly Learned Structure-Fluid Relationships](https://arxiv.org/abs/2309.02911) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Multi-View Joint Learning Framework for Embedding Clinical Codes and Text Using Graph Neural Networks](https://arxiv.org/abs/2301.11608) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Andreev reflection in altermagnets](https://arxiv.org/abs/2303.14236) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Overview on IEEE 802.11bf: WLAN Sensing](https://arxiv.org/abs/2310.17661) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Applications of No-Collision Transportation Maps in Manifold Learning](https://arxiv.org/abs/2304.00199) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Quantitative Approach to Understand Self-Supervised Models as Cross-lingual Feature Extractors](https://arxiv.org/abs/2311.15954) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Successive Two-stage Method for Sparse Generalized Eigenvalue Problems](https://arxiv.org/abs/2308.11904) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Axion electrodynamics without Witten effect in metamaterials](https://arxiv.org/abs/2308.08678) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Brain-like representational straightening of natural movies in robust feedforward neural networks](https://arxiv.org/abs/2308.13870) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cancer Subtype Identification through Integrating Inter and Intra Dataset Relationships in Multi-Omics Data](https://arxiv.org/abs/2312.02195) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Canonical correlation decomposition of numerical and experimental data for observable diagnosis](https://arxiv.org/abs/2312.14858) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Commuting SYK: a pseudo-holographic model](https://arxiv.org/abs/2306.14988) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Computational Inference for Directions in Canonical Correlation Analysis](https://arxiv.org/abs/2308.11218) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DCFL: Non-IID awareness Data Condensation aided Federated Learning](https://arxiv.org/abs/2312.14219) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DCID: Deep Canonical Information Decomposition](https://arxiv.org/abs/2306.15619) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DealMVC: Dual Contrastive Calibration for Multi-view Clustering](https://arxiv.org/abs/2308.09000) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoding In-Context Learning: Neuroscience-inspired Analysis of Representations in Large Language Models](https://arxiv.org/abs/2310.00313) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deconstructing deep active inference](https://arxiv.org/abs/2303.01618) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Spiking Neural Networks with High Representation Similarity Model Visual Pathways of Macaque and Mouse](https://arxiv.org/abs/2303.06060) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Demonstration of acoustic high-order Stiefel-Whitney semimetal in bilayer graphene sonic crystals](https://doi.org/10.1103/physrevlett.132.197202) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dimensionality Reduction of Dynamics on Lie Manifolds via Structure-Aware Canonical Correlation Analysis](https://arxiv.org/abs/2311.10327) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Direct Fact Retrieval from Knowledge Graphs without Entity Linking](https://arxiv.org/abs/2305.12416) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disentangling the Linguistic Competence of Privacy-Preserving BERT](https://arxiv.org/abs/2310.11363) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dissecting RGB-D Learning for Improved Multi-modal Fusion](https://arxiv.org/abs/2308.10019) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DONUT-hole: DONUT Sparsification by Harnessing Knowledge and Optimizing Learning Efficiency](https://arxiv.org/abs/2311.05778) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual Box Embeddings for the Description Logic EL++](https://arxiv.org/abs/2301.11118) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual Identities Enabled Low-Latency Visual Networking for UAV Emergency Communication](https://doi.org/10.1109/globecom48099.2022.10001505) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Duality of Bures and Shape Distances with Implications for Comparing Neural Representations](https://arxiv.org/abs/2311.11436) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-view Correlation Hybrid Attention Network for Robust Holistic Mammogram Classification](https://arxiv.org/abs/2306.10676) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Local Feature Aggregation for Learning on Point Clouds](https://arxiv.org/abs/2301.02836) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EdgePruner: Poisoned Edge Pruning in Graph Contrastive Learning](https://arxiv.org/abs/2312.07022) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Segmentation with Texture in Ore Images Based on Box-supervised Approach](https://arxiv.org/abs/2311.05929) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Electron-induced non-monotonic pressure dependence of the lattice thermal conductivity of θ-TaN](https://doi.org/10.1103/physrevlett.132.116301) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Embedded Feature Similarity Optimization with Specific Parameter Initialization for 2D/3D Medical Image Registration](https://arxiv.org/abs/2305.06252) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhance audio generation controllability through representation similarity regularization](https://arxiv.org/abs/2309.08773) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancement attacks in biomedical machine learning](https://arxiv.org/abs/2301.01885) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Low-resolution Face Recognition with Feature Similarity Knowledge Distillation](https://arxiv.org/abs/2303.04681) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating The Robustness of Self-Supervised Representations to Background/Foreground Removal](https://arxiv.org/abs/2306.01398) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evidence of fractal structures in hadrons](https://arxiv.org/abs/2308.16888) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explicit Correspondence Matching for Generalizable Neural Radiance Fields](https://doi.org/10.1109/tpami.2025.3598711) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring Linguistic Properties of Monolingual BERTs with Typological Classification among Languages](https://doi.org/10.18653/v1/2023.findings-emnlp.963) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring new ways: Enforcing representational dissimilarity to learn new features and reduce error consistency](https://arxiv.org/abs/2307.02516) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EXTRACT: Explainable Transparent Control of Bias in Embeddings](https://arxiv.org/abs/2311.00115) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fair Canonical Correlation Analysis](https://arxiv.org/abs/2309.15809) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [False Alarms Revealed in a Planet Search of TESS Light Curves](https://arxiv.org/abs/2301.01900) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FCDNet: Frequency-Guided Complementary Dependency Modeling for Multivariate Time-Series Forecasting](https://arxiv.org/abs/2312.16450) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

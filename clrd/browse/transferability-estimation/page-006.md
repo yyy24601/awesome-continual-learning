@@ -2,37 +2,37 @@
 
 [Topic index](README.md) · [All libraries](../README.md)
 
-| Paper | Year | Venue | CCF | ICORE | Status |
-|---|---:|---|---|---|---|
-| [The curious case of developmental BERTology: On sparsity, transfer learning, generalization and the brain](https://arxiv.org/abs/2007.03774) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [The Lottery Ticket Hypothesis for Pre-trained BERT Networks](https://arxiv.org/abs/2007.12223) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Three-dimensional convolutional neural network (3D-CNN) for heterogeneous material homogenization](https://arxiv.org/abs/2002.07600) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Transferable Universal Adversarial Perturbations Using Generative Models](https://arxiv.org/abs/2010.14919) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Transferring and Regularizing Prediction for Semantic Segmentation](https://arxiv.org/abs/2006.06570) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Transformers as Soft Reasoners over Language](https://arxiv.org/abs/2002.05867) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Understanding the Automated Parameter Optimization on Transfer Learning for CPDP: An Empirical Study](https://arxiv.org/abs/2002.03148) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [UniTrans: Unifying Model Transfer and Data Transfer for Cross-Lingual Named Entity Recognition with Unlabeled Data](https://arxiv.org/abs/2007.07683) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Unsupervised Paraphrasing with Pretrained Language Models](https://arxiv.org/abs/2010.12885) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Warm Starting CMA-ES for Hyperparameter Optimization](https://arxiv.org/abs/2012.06932) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [What does it mean to be language-agnostic? Probing multilingual sentence encoders for typological properties](https://arxiv.org/abs/2009.12862) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Word2Vec: Optimal Hyper-Parameters and Their Impact on NLP Downstream Tasks](https://arxiv.org/abs/2003.11645) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Representation Similarity Analysis for Efficient Task Taxonomy &amp; Transfer Learning](https://arxiv.org/abs/1904.11740) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [Taskonomy: Disentangling Task Transfer Learning](https://arxiv.org/abs/1804.08328) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified |
-| [A Mathematical Framework for Quantifying Transferability in Multi-source Transfer Learning](https://openreview.net/forum?id=wQZWg82TWx) | 2021 (hint) | Unknown | — | — | Candidate |
-| [Analysis of Task Transferability in Large Pre-trained Classifiers](https://openreview.net/forum?id=HCMmC8DETj) | 2023 (hint) | Unknown | — | — | Candidate |
-| [An information theoretic approach to transferability in task transfer learning](https://ieeexplore.ieee.org/document/8803726) | 2019 (hint) | Unknown | — | — | Candidate |
-| [Bridge the Modality and Capacity Gaps in Vision-Language Model Selection](https://arxiv.org/abs/2403.13797) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict |
-| [Efficient Prediction of Model Transferability in Semantic Segmentation Tasks](https://ieeexplore.ieee.org/abstract/document/10222912) | 2023 (hint) | Unknown | — | — | Candidate |
-| [Efficient Semantic Segmentation Backbone Evaluation for Unmanned Surface Vehicles based on Likelihood Distribution Estimation](https://ieeexplore.ieee.org/abstract/document/10076662) | 2022 (hint) | Unknown | — | — | Candidate |
-| [Estimating the Transfer Learning Ability of a Deep Neural Networks by Means of Representations](https://link.springer.com/chapter/10.1007/978-3-031-44865-2_50) | 2023 (hint) | Unknown | — | — | Candidate |
-| [Graph-based fine-grained model selection for multi-source domain](https://link.springer.com/article/10.1007/s10044-023-01176-6) | 2023 (hint) | Unknown | — | — | Candidate |
-| [Identifying Useful Learnwares for Heterogeneous Label Spaces](https://proceedings.mlr.press/v202/guo23l/guo23l.pdf) | 2023 (hint) | Unknown | — | — | Candidate |
-| [Learning to Select Pre-trained Deep Representations with Bayesian Evidence Framework](https://openaccess.thecvf.com/content_cvpr_2016/papers/Kim_Learning_to_Select_CVPR_2016_paper.pdf) | 2016 (hint) | Unknown | — | — | Candidate |
-| [Quick-Tune: Quickly Learning Which Pretrained Model to Finetune and How](https://arxiv.org/abs/2306.03828) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate |
-| [Ranking and rejecting of pre-trained deep neural networks in transfer learning based on separation index](https://arxiv.org/abs/2012.13717) | 2020 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate |
-| [Ranking and Tuning Pre-trained Models: A New Paradigm for Exploiting Model Hubs](https://www.jmlr.org/papers/volume23/21-1251/21-1251.pdf) | 2022 (hint) | Unknown | — | — | Candidate |
-| [Towards Estimating Transferability using Hard Subsets](https://arxiv.org/abs/2301.06928) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate |
-| [Towards Robust Multi-Modal Reasoning via Model Selection](https://arxiv.org/abs/2310.08446) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate |
-| [Transferability and Hardness of Supervised Classification Tasks](https://openaccess.thecvf.com/content_ICCV_2019/papers/Tran_Transferability_and_Hardness_of_Supervised_Classification_Tasks_ICCV_2019_paper.pdf) | 2019 (hint) | Unknown | — | — | Candidate |
-| [Transferability-Guided Cross-Domain Cross-Task Transfer Learning](https://arxiv.org/abs/2207.05510) | 2022 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate |
-| [Zero-Shot Embeddings Inform Learning and Forgetting with Vision-Language Encoders](https://arxiv.org/abs/2407.15731) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict |
+| Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
+|---|---:|---|---|---|---|---|
+| [Task-similarity Aware Meta-learning through Nonparametric Kernel Regression](https://arxiv.org/abs/2006.07212) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The curious case of developmental BERTology: On sparsity, transfer learning, generalization and the brain](https://arxiv.org/abs/2007.03774) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Three-dimensional convolutional neural network (3D-CNN) for heterogeneous material homogenization](https://arxiv.org/abs/2002.07600) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transferable Universal Adversarial Perturbations Using Generative Models](https://arxiv.org/abs/2010.14919) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transferring and Regularizing Prediction for Semantic Segmentation](https://arxiv.org/abs/2006.06570) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transformers as Soft Reasoners over Language](https://arxiv.org/abs/2002.05867) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding the Automated Parameter Optimization on Transfer Learning for CPDP: An Empirical Study](https://arxiv.org/abs/2002.03148) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniTrans: Unifying Model Transfer and Data Transfer for Cross-Lingual Named Entity Recognition with Unlabeled Data](https://arxiv.org/abs/2007.07683) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Paraphrasing with Pretrained Language Models](https://arxiv.org/abs/2010.12885) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Warm Starting CMA-ES for Hyperparameter Optimization](https://arxiv.org/abs/2012.06932) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What does it mean to be language-agnostic? Probing multilingual sentence encoders for typological properties](https://arxiv.org/abs/2009.12862) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Word2Vec: Optimal Hyper-Parameters and Their Impact on NLP Downstream Tasks](https://arxiv.org/abs/2003.11645) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representation Similarity Analysis for Efficient Task Taxonomy &amp; Transfer Learning](https://arxiv.org/abs/1904.11740) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Taskonomy: Disentangling Task Transfer Learning](https://arxiv.org/abs/1804.08328) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Mathematical Framework for Quantifying Transferability in Multi-source Transfer Learning](https://openreview.net/forum?id=wQZWg82TWx) | 2021 (hint) | Unknown | — | — | Candidate | — |
+| [Analysis of Task Transferability in Large Pre-trained Classifiers](https://openreview.net/forum?id=HCMmC8DETj) | 2023 (hint) | Unknown | — | — | Candidate | — |
+| [An information theoretic approach to transferability in task transfer learning](https://ieeexplore.ieee.org/document/8803726) | 2019 (hint) | Unknown | — | — | Candidate | — |
+| [Bridge the Modality and Capacity Gaps in Vision-Language Model Selection](https://arxiv.org/abs/2403.13797) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Efficient Prediction of Model Transferability in Semantic Segmentation Tasks](https://ieeexplore.ieee.org/abstract/document/10222912) | 2023 (hint) | Unknown | — | — | Candidate | — |
+| [Efficient Semantic Segmentation Backbone Evaluation for Unmanned Surface Vehicles based on Likelihood Distribution Estimation](https://ieeexplore.ieee.org/abstract/document/10076662) | 2022 (hint) | Unknown | — | — | Candidate | — |
+| [Estimating the Transfer Learning Ability of a Deep Neural Networks by Means of Representations](https://link.springer.com/chapter/10.1007/978-3-031-44865-2_50) | 2023 (hint) | Unknown | — | — | Candidate | — |
+| [Graph-based fine-grained model selection for multi-source domain](https://link.springer.com/article/10.1007/s10044-023-01176-6) | 2023 (hint) | Unknown | — | — | Candidate | — |
+| [Identifying Useful Learnwares for Heterogeneous Label Spaces](https://proceedings.mlr.press/v202/guo23l/guo23l.pdf) | 2023 (hint) | Unknown | — | — | Candidate | — |
+| [Learning to Select Pre-trained Deep Representations with Bayesian Evidence Framework](https://openaccess.thecvf.com/content_cvpr_2016/papers/Kim_Learning_to_Select_CVPR_2016_paper.pdf) | 2016 (hint) | Unknown | — | — | Candidate | — |
+| [Quick-Tune: Quickly Learning Which Pretrained Model to Finetune and How](https://arxiv.org/abs/2306.03828) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
+| [Ranking and rejecting of pre-trained deep neural networks in transfer learning based on separation index](https://arxiv.org/abs/2012.13717) | 2020 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
+| [Ranking and Tuning Pre-trained Models: A New Paradigm for Exploiting Model Hubs](https://www.jmlr.org/papers/volume23/21-1251/21-1251.pdf) | 2022 (hint) | Unknown | — | — | Candidate | — |
+| [Towards Estimating Transferability using Hard Subsets](https://arxiv.org/abs/2301.06928) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
+| [Towards Robust Multi-Modal Reasoning via Model Selection](https://arxiv.org/abs/2310.08446) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
+| [Transferability and Hardness of Supervised Classification Tasks](https://openaccess.thecvf.com/content_ICCV_2019/papers/Tran_Transferability_and_Hardness_of_Supervised_Classification_Tasks_ICCV_2019_paper.pdf) | 2019 (hint) | Unknown | — | — | Candidate | — |
+| [Transferability-Guided Cross-Domain Cross-Task Transfer Learning](https://arxiv.org/abs/2207.05510) | 2022 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
+| [Zero-Shot Embeddings Inform Learning and Forgetting with Vision-Language Encoders](https://arxiv.org/abs/2407.15731) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
