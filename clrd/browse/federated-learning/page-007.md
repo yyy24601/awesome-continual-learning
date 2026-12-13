@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GENMETA-Lite: A Fast and Flexible Approach to Federated Learning with Disparate Covariate Information Across Studies](https://arxiv.org/abs/2611.19154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geographically Regularized AUC-Maximizing Personalized Federated Learning](https://arxiv.org/abs/2609.08379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Fairness-Aware Routing for Federated Edge Networks](https://doi.org/10.1109/ton.2026.3699469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Knowledge-Assisted Federated Dual Knowledge Distillation Approach Towards Remote Sensing Satellite Imagery](https://arxiv.org/abs/2603.07774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GFPL: Generative Federated Prototype Learning for Resource-Constrained and Data-Imbalanced Vision Task](https://arxiv.org/abs/2602.21873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [On Electric Vehicle Energy Demand Forecasting and the Effect of Federated Learning](https://arxiv.org/abs/2602.20782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Round Is All You Need: Analytic Federated Learning for Task-Heterogeneous Multi-Label Medical Image Classification](https://arxiv.org/abs/2607.20641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-Shot Federated Model Editing for Device Dynamics at the Edge](https://arxiv.org/abs/2610.35212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One-Shot Federated Ridge Regression: Exact Recovery via Sufficient Statistic Aggregation](https://arxiv.org/abs/2601.08216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Penalty Parameter Adaptation for ADMM: From Convex Theory to Nonconvex AI Workloads](https://arxiv.org/abs/2612.08436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

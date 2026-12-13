@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VMF-GOS: Geometry-guided virtual Outlier Synthesis for Long-Tailed OOD Detection](https://arxiv.org/abs/2602.05415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VOICE: A Vision-Omics Foundation Model Integrating Direct and Retrieval-Based Prediction of In-situ Single-Cell Gene Expression](https://arxiv.org/abs/2608.08366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Voices, Faces, and Feelings: Multi-modal Emotion-Cognition Captioning for Mental Health Understanding](https://arxiv.org/abs/2603.01816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vol-Mark: A Watermark for 3D Medical Volume Data Via Cubic Difference Expansion and Contrastive Learning](https://arxiv.org/abs/2605.04705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VolTA-3D: Self-Supervised Learning for Brain MRI using 3D Volumetric Token Alignment](https://arxiv.org/abs/2605.16775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -77,8 +79,6 @@
 | [2-Tier SimCSE: Elevating BERT for Robust Sentence Embeddings](https://arxiv.org/abs/2501.13758) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D Cloud reconstruction through geospatially-aware Masked Autoencoders](https://arxiv.org/abs/2501.02035) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ACCEPT: Diagnostic Forecasting of Battery Degradation Through Contrastive Learning](https://arxiv.org/abs/2501.10492) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ACCon: Angle-Compensated Contrastive Regularizer for Deep Regression](https://arxiv.org/abs/2501.07045) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ACE: Anatomically Consistent Embeddings in Composition and Decomposition](https://arxiv.org/abs/2501.10131) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A CNN-Transformer for Classification of Longitudinal 3D MRI Images -- A Case Study on Hepatocellular Carcinoma Prediction](https://arxiv.org/abs/2501.10733) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Action Quality Assessment via Hierarchical Pose-guided Multi-stage Contrastive Regression](https://arxiv.org/abs/2501.03674) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advancing ALS Applications with Large-Scale Pre-training: Dataset Development and Downstream Assessment](https://arxiv.org/abs/2501.05095) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

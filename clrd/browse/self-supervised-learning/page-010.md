@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SeBA: Semi-supervised few-shot learning via Separated-at-Birth Alignment for tabular data](https://arxiv.org/abs/2605.08519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Securing Self-supervised Data Curation for Foundation Models Robustness](https://arxiv.org/abs/2606.09511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Seeing as Humans Do: Learning from Motion to Segment Anything Without Supervision](https://doi.org/10.1007/978-3-032-37232-1_33) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Seeing a Watermark through Insects: Cavity Splatting in 3D Gaussian Scenes](https://arxiv.org/abs/2611.35523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Seeing Like Radiologists: Context- and Gaze-Guided Vision-Language Pretraining for Chest X-rays](https://arxiv.org/abs/2603.26049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [TACENR: Task-Agnostic Contrastive Explanations for Node Representations](https://arxiv.org/abs/2604.19372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TACOS: Terrain-Aware COntact Supervision for Visual Footstep Planning](https://arxiv.org/abs/2610.37806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TACoS: Weakly Supervised Learning of Two-Dimensional Materials from Scribble Annotations to Precise Segmentation](https://arxiv.org/abs/2607.07169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tactile-JEPA: Topology-Aware Self-Supervised Representation Learning for Distributed Tactile Sensors](https://arxiv.org/abs/2609.24385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TacVerse: A Multi-Sensor Dataset and Benchmark for Cross-Sensor Vision-Based Tactile Perception](https://arxiv.org/abs/2606.25877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

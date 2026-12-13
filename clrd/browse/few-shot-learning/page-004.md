@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Benchmarking Open-Source Large Language Models for Persian in Zero-Shot and Few-Shot Learning](https://arxiv.org/abs/2510.12807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Vision-Language and Multimodal Large Language Models in Zero-shot and Few-shot Scenarios: A study on Christian Iconography](https://arxiv.org/abs/2509.18839) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Class Tokens: LLM-guided Dominant Property Mining for Few-shot Classification](https://arxiv.org/abs/2507.20511) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond CLIP Generalization: Against Forward&amp;Backward Forgetting Adapter for Continual Learning of Vision-Language Models](https://arxiv.org/abs/2505.07690) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Improving Audio Classification by Transitioning from Zero- to Few-Shot](https://arxiv.org/abs/2507.20036) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Fungi Prototype Representations for Few-Shot Classification](https://arxiv.org/abs/2509.11020) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Instruct Models for Free: A Study on Partial Adaptation](https://arxiv.org/abs/2504.11626) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [In-Context and Few-Shots Learning for Forecasting Time Series Data based on Large Language Models](https://arxiv.org/abs/2512.07705) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

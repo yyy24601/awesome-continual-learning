@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning curves for continual learning in neural networks: Self-knowledge transfer and forgetting](https://arxiv.org/abs/2112.01653) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Learning Fast, Learning Slow: A General Continual Learning Method based on Complementary Learning System](https://arxiv.org/abs/2201.12604) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Learning from Students: Online Contrastive Distillation Network for General Continual Learning](https://doi.org/10.24963/ijcai.2022/446) | 2022 | IJCAI | B | A&#42; | Metadata verified | metadata_api |
+| [Learning to Imagine: Diversify Memory for Incremental Learning using Unlabeled Data](https://openaccess.thecvf.com/content/CVPR2022/html/Tang_Learning_To_Imagine_Diversify_Memory_for_Incremental_Learning_Using_Unlabeled_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Learning to prompt for continual learning](https://openaccess.thecvf.com/content/CVPR2022/html/Wang_Learning_To_Prompt_for_Continual_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning with Recoverable Forgetting](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/798_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [LFPT5: A Unified Framework for Lifelong Few-shot Language Learning Based on Prompt Tuning of T5](https://arxiv.org/abs/2110.07298) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Lifelong Graph Learning](https://arxiv.org/abs/2009.00647) | 2022 | CVPR | A | A&#42; | Conflict | curated_label |
@@ -199,8 +204,3 @@
 | [Bns: Building network structures dynamically for continual learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/ac64504cc249b070772848642cffe6ff-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Class-Incremental Learning via Dual Augmentation](https://proceedings.neurips.cc/paper_files/paper/2021/hash/77ee3bc58ce560b86c2b59363281e914-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Contextual Transformation Networks for Online Continual Learning](https://openreview.net/forum?id=zx:uX-BO7CH) | 2021 | ICLR | A | A&#42; | Candidate | curated_label |
-| [Continual Few-Shot Learning for Text Classification](https://aclanthology.org/2021.emnlp-main.460/) | 2021 | EMNLP | B | A&#42; | Candidate | curated_label |
-| [Continual learning for named entity recognition](https://www.amazon.science/publications/continual-learning-for-named-entity-recognition) | 2021 | AAAI | A | A&#42; | Candidate | curated_label |
-| [Continual learning with filter atom swapping](https://openreview.net/pdf?id=metRpM4Zrcb) | 2021 | ICLR | A | A&#42; | Candidate | curated_label |
-| Contrastive continual learning | 2021 | ICCV | A | A&#42; | Candidate | curated_label |
-| Deep auto-encoders with sequential learning for multimodal dimensional emotion recognition | 2021 | ACM MM | A | A&#42; | Candidate | curated_label |

@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Scale-Invariant Adversarial Attack against Arbitrary-scale Super-resolution](https://arxiv.org/abs/2503.04385) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Crowdsourced Election Monitoring: Construction and Evaluation of Classification Models for Multilingual and Cross-Domain Classification Settings](https://arxiv.org/abs/2503.03582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Graph Neural Networks to Large Proteins](https://doi.org/10.1021/acs.jctc.4c01420) | 2025 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Small Models, Smarter Learning: The Power of Joint Task Training](https://arxiv.org/abs/2505.18369) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -41,6 +40,7 @@
 | [Weights initialization of neural networks for function approximation](https://arxiv.org/abs/2510.08780) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Robots Obey the Patch: Universal Transferable Patch Attacks on Vision-Language-Action Models](https://arxiv.org/abs/2511.21192) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XYZ integrability the easy way](https://arxiv.org/abs/2511.04674) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero-shot Cross-domain Knowledge Distillation: A Case study on YouTube Music](https://doi.org/10.1145/3705328.3748138) | 2025 | Proceedings of the Nineteenth ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [2D Matryoshka Sentence Embeddings](https://arxiv.org/abs/2402.14776) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A CMDP-within-online framework for Meta-Safe Reinforcement Learning](https://arxiv.org/abs/2405.16601) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advancing Adversarial Suffix Transfer Learning on Aligned Large Language Models](https://arxiv.org/abs/2408.14866) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

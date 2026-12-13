@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Custom Keep-Alive Cache Policies](https://arxiv.org/abs/2603.03091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Dependent Probability Estimation via Sample Amplification](https://arxiv.org/abs/2611.28399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven online control for real-time optimal economic dispatch and temperature regulation in district heating systems](https://arxiv.org/abs/2603.23748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Driven Performance Prediction and Operational Optimization of Water-Source Heat Pump Systems in the Hot Summer and Cold Winter Zone of China](https://doi.org/10.3390/buildings16244913) | 2026 | Buildings | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Learning to Absorb Corrections: Critic-Weighted Residual Flow for Vision-Based Insertion](https://arxiv.org/abs/2610.29117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Bid in FCR Markets: A Best-of-Both-Worlds Approach](https://arxiv.org/abs/2605.31070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Bid with Unknown Private Values in Budget-Constrained First-Price Auctions](https://arxiv.org/abs/2605.09448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Grade Efficiently: A Bandit-Driven Prompt-Selection Framework for Low-Cost LLM Essay Scoring](https://arxiv.org/abs/2608.23814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

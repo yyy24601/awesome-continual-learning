@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DLoop: Looped Speculative Decoding](https://arxiv.org/abs/2610.07659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Do Agent Optimizers Compound? A Continual-Learning Evaluation on Terminal-Bench 2.0](https://arxiv.org/abs/2607.14004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Do agents need to sleep?](https://arxiv.org/abs/2611.02216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Do Artificial Neural Networks Need Dendritic Nanotubes? Two Reasons for Shrinking Importance Estimates in Continual Learning](https://arxiv.org/abs/2610.14258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Do Cantonese-Adapted Language Models Better Predict Cantonese Reading? A Cross-Model Eye-Tracking Evaluation](https://arxiv.org/abs/2609.02163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [DODR: Deterministic Operator-Driven Reasoning in Latent Space](https://arxiv.org/abs/2609.04782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Does Continual Imitation Learning Remain Grounded? A Language-Perturbed Benchmark for Robotic Task Retention](https://arxiv.org/abs/2610.00542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Does Continued Pretraining on a Learner Corpus Improve Automated Essay Scoring on English Proficiency Tests? Evidence from EFCAMDAT](https://arxiv.org/abs/2605.25924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Does Financial Speech Need Continual Learning Regularization? A Study of EWC and mini-KFAC on Earnings Call ASR](https://arxiv.org/abs/2610.13432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Does language matter for spoken word classification? A multilingual generative meta-learning approach](https://arxiv.org/abs/2605.13084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Does Learning Order Explain Forgetting? The Lie Bracket as an Early-Warning Signal for Catastrophic Forgetting Without Old Data](https://arxiv.org/abs/2611.20087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Does Muon Need Fine-Grained Spectral Shaping?](https://arxiv.org/abs/2610.07497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -195,12 +204,3 @@
 | [Forget Less by Learning Together through Concept Consolidation](https://arxiv.org/abs/2601.01963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Forgetting, plasticity, and co-observation: a third facet of continual learning](https://arxiv.org/abs/2608.18803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Formalizing Forgetting: Theory of Forgetting for Online Continual Learning](https://arxiv.org/abs/2610.14787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [FormuLLA: A Large Language Model Approach to Generating Novel 3D Printable Formulations](https://arxiv.org/abs/2601.02071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [FOZO: Forward-Only Zeroth-Order Prompt Optimization for Test-Time Adaptation](https://arxiv.org/abs/2603.04733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [FrameScope: Temporal Data Valuation for Stream Active Learning in Autonomous Vehicle Systems](https://arxiv.org/abs/2608.28672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Free-Energy-Gated Plasticity for Real-Time Online Motor Learning in Physical Human-Robot Interaction](https://arxiv.org/abs/2608.23000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Free-Flow Class-Incremental Learning: Towards Robust CIL under Variable Class Arrivals](https://arxiv.org/abs/2604.02765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [FreeGNN: Continual Source-Free Graph Neural Network Adaptation for Renewable Energy Forecasting](https://arxiv.org/abs/2603.01657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [FreeMOCA: Memory-Free Continual Learning for Malicious Code Analysis](https://arxiv.org/abs/2605.09664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [FreeSolo: Linear-time Sparse Attention with Zero-Shot Length Extrapolation](https://arxiv.org/abs/2610.17191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [FreezeEmpath: Efficient Training for Empathetic Spoken Chatbots with Frozen LLMs](https://arxiv.org/abs/2604.18159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Towards Scalable Meta-Learning of near-optimal Interpretable Models via Synthetic Model Generations](https://arxiv.org/abs/2511.04000) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards the Next-generation Bayesian Network Classifiers](https://arxiv.org/abs/2508.11145) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Transparent Stance Detection: A Zero-Shot Approach Using Implicit and Explicit Interpretability](https://arxiv.org/abs/2511.03635) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TradingGroup: A Multi-Agent Trading System with Self-Reflection and Data-Synthesis](https://arxiv.org/abs/2508.17565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -29,6 +28,7 @@
 | [Zero-Shot Visual Deepfake Detection: Can AI Predict and Prevent Fake Content Before It&#x27;s Created?](https://doi.org/10.1561/2000000136) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero to Autonomy in Real-Time: Online Adaptation of Dynamics in Unstructured Environments](https://arxiv.org/abs/2509.12516) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A2C: A Modular Multi-stage Collaborative Decision Framework for Human-AI Teams](https://arxiv.org/abs/2401.14432) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A causal learning approach to in-orbit inertial parameter estimation for multi-payload deployers](https://doi.org/10.52202/078368-0008) | 2024 | IAF Astrodynamics Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accelerating the Evolution of Personalized Automated Lane Change through Lesson Learning](https://doi.org/10.1109/tits.2025.3576387) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A CMDP-within-online framework for Meta-Safe Reinforcement Learning](https://arxiv.org/abs/2405.16601) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Complete Survey on Contemporary Methods, Emerging Paradigms and Hybrid Approaches for Few-Shot Learning](https://arxiv.org/abs/2402.03017) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

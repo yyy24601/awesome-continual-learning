@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Assessing Robustness to Catastrophic Forgetting in Continual Deep Reinforcement Learning for Cyber-Physical Systems](https://doi.org/10.1007/978-3-032-45236-8_34) | 2026 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [ASTRO: Adaptive Spatio-Temporal Reinforcement Optimization for GNN Powered Anomly Detection in Cyber Physical Systems](https://arxiv.org/abs/2605.25135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Astrocyte Biocomputing: Astrocytic Contributions to Neural Network Computation](https://arxiv.org/abs/2611.17532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Survey on the Green Development of Large Models: From Resource-Efficient Architectures to Hardware-Software Co-Design](https://doi.org/10.23919/cje.2025.00.438) | 2026 | Chinese Journal of Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Survey on Wi-Fi Sensing Generalizability: Taxonomy, Techniques, Datasets, and Future Research Prospects](https://doi.org/10.1109/comst.2026.3670854) | 2026 | IEEE Communications Surveys &amp;amp; Tutorials | — | — | Metadata verified | metadata_api |
+| [Asymmetric Activations Keep Sinking Preactivations: A Mechanism of Plasticity Loss in MLPs and CNNs, with the kunekune Activation](https://arxiv.org/abs/2611.40882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Systematic Survey of Agentic Skills: Architecture, Lifecycle, and Security](https://doi.org/10.2139/ssrn.7245419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [A Taxonomy of Cognitive Capability Gaps in Generative and Agentic AI](https://arxiv.org/abs/2608.02553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Athena: Synergizing Data Prefetching and Off-Chip Prediction via Online Reinforcement Learning](https://doi.org/10.1109/hpca68181.2026.11408449) | 2026 | IEEE International Symposium on High Performance Computer Architecture (HPCA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Thermodynamic Theory of Learning Part II: History-Dependent Reachability and Continual Learning](https://arxiv.org/abs/2602.07950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ATLAS: Adaptive Topological Learning with Abstract Successors for Continual Learning](https://arxiv.org/abs/2608.04334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AtomicVLA: Unlocking the Potential of Atomic Skill Learning in Robots](https://arxiv.org/abs/2603.07648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -195,12 +204,3 @@
 | [Compensating Visual Insufficiency with Stratified Language Guidance for Long-Tail Class Incremental Learning](https://arxiv.org/abs/2603.21708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Composer 2 Technical Report](https://arxiv.org/abs/2603.24477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Compositional Concepts Erasing: Disentangling Object-Style via Domain Manifold Unlearning](https://arxiv.org/abs/2610.14514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Comprehensive AI governance requires addressing non-model gains](https://arxiv.org/abs/2606.00047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Compressible Representations: Functional Spines in Deep Neural Networks](https://arxiv.org/abs/2611.31817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CoNav-UAV: Cooperative Dual-Altitude Aerial Navigation via Stackelberg Learning](https://arxiv.org/abs/2608.01802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Confine to the Task, Anchor the Rest: Concept-Guided Retention Regularizer for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2610.17713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Conflict-Resolving and Sharpness-Aware Minimization for Generalized Knowledge Editing with Multiple Updates](https://arxiv.org/abs/2602.03696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Consolidation-Expansion Operator Mechanics:A Unified Framework for Adaptive Learning](https://arxiv.org/abs/2605.09968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Constitutive parameterized deep energy method for solid mechanics problems with random material parameters](https://arxiv.org/abs/2603.26030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Constrained Nonconvex Stochastic Optimization with One Projection](https://arxiv.org/abs/2609.34099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Construction and Dynamic Update of Channel Gain Maps via 3D Gaussian Splatting](https://arxiv.org/abs/2607.21099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

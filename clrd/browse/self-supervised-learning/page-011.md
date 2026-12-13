@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Tactile-JEPA: Topology-Aware Self-Supervised Representation Learning for Distributed Tactile Sensors](https://arxiv.org/abs/2609.24385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TacVerse: A Multi-Sensor Dataset and Benchmark for Cross-Sensor Vision-Based Tactile Perception](https://arxiv.org/abs/2606.25877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Take a Step Back: A Dual-Granularity Raw Feature Empowered Intermediate Fusion Graph Convolutional Network for Multimodal Recommendation](https://arxiv.org/abs/2611.19974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Take it Personally: The Limits of General SSL Representations for Real-Life PPG Emotion Detection](https://arxiv.org/abs/2608.14675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TALENT: Target-aware Efficient Tuning for Referring Image Segmentation](https://arxiv.org/abs/2604.00609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning](https://arxiv.org/abs/2603.14482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VLM2Rec: Resolving Modality Collapse in Vision-Language Models for Sequential Recommendation](https://arxiv.org/abs/2603.17450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms](https://arxiv.org/abs/2612.15175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VMF-GOS: Geometry-guided virtual Outlier Synthesis for Long-Tailed OOD Detection](https://arxiv.org/abs/2602.05415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VOICE: A Vision-Omics Foundation Model Integrating Direct and Retrieval-Based Prediction of In-situ Single-Cell Gene Expression](https://arxiv.org/abs/2608.08366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

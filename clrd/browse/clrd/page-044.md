@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Incremental Learning for Semantic Segmentation of Large-Scale Remote Sensing Data](https://arxiv.org/abs/1810.12448) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Learning Framework Using Cloud Computing](https://arxiv.org/abs/1805.04754) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Learning in Person Re-Identification](https://arxiv.org/abs/1808.06281) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Learning-to-Learn with Statistical Guarantees](https://arxiv.org/abs/1803.08089) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -97,7 +98,6 @@
 | [Progress &amp; Compress A scalable continual learning approach](https://arxiv.org/abs/1606.04671) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Subset Replay based Continual Learning for Scalable Improvement of Autonomous Systems](http://openaccess.thecvf.com/content_cvpr_2018_workshops/papers/w14/Brahma_Subset_Replay_Based_CVPR_2018_paper.pdf) | 2018 | Unknown | — | — | Candidate | — |
 | [Adaptive Correlation Filters with Long-Term and Short-Term Memory for Object Tracking](https://doi.org/10.1007/s11263-018-1076-4) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Addressing Expensive Multi-objective Games with Postponed Preference Articulation via Memetic Co-evolution](https://doi.org/10.1016/j.knosys.2018.05.012) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A First Empirical Study of Emphatic Temporal Difference Learning](https://arxiv.org/abs/1705.04185) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Analyzing Knowledge Transfer in Deep Q-Networks for Autonomously Handling Multiple Intersections](https://arxiv.org/abs/1705.01197) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Strategy for an Uncompromising Incremental Learner](https://arxiv.org/abs/1705.00744) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -174,6 +174,7 @@
 | [A Growing Long-term Episodic &amp; Semantic Memory](https://arxiv.org/abs/1610.06402) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Analysing health professionals&#x27; learning interactions in online social networks: A social network analysis approach](https://arxiv.org/abs/1604.02883) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Novel Progressive Multi-label Classifier for Classincremental Data](https://arxiv.org/abs/1609.07215) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Attending to experimental physics practices and lifelong learning skills in an introductory laboratory course](https://doi.org/10.1119/1.4955147) | 2016 | American Journal of Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bias Correction for Regularized Regression and its Application in Learning with Streaming Data](https://arxiv.org/abs/1603.04882) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Cascaded Continuous Regression for Real-time Incremental Face Tracking](https://arxiv.org/abs/1608.01137) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CLAASIC: a Cortex-Inspired Hardware Accelerator](https://arxiv.org/abs/1604.05897) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Observation of Collective Coulomb Blockade in a Gate-controlled Linear Quantum-dot Array](https://arxiv.org/abs/1603.04625) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Online Dual Coordinate Ascent Learning](https://arxiv.org/abs/1602.07630) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Online Open World Recognition](https://arxiv.org/abs/1604.02275) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [On the Influence of Momentum Acceleration on Online Learning](https://arxiv.org/abs/1603.04136) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

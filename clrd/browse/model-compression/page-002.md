@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Answer First, Reason Later: Aligning Search Relevance via Mode-Balanced Reinforcement Learning](https://arxiv.org/abs/2602.10006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Answer-then-Edit: Reasoning Skeleton Editing for Anti-Distillation with Preserved Utility](https://arxiv.org/abs/2607.20440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Antidistillation is Cheap: Lightweight Distillation-Resistance via Stylistic Corruption](https://arxiv.org/abs/2611.17772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anti-Shortcut Distillation via Temporal Negative Knowledge Transfer](https://arxiv.org/abs/2608.11789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [APQF: Agentic Profiling-Guided Structured Pruning and Mixed-Precision Quantization with Adaptive Fine-Tuning](https://arxiv.org/abs/2608.05499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [DADP: Dynamic Activity-Dependent Pruning, A Reverse Hebbian-Inspired Structural Pruning Method](https://arxiv.org/abs/2610.11853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAGFormer: Global Topology Prediction for Transformer Cross-Layer Connections](https://arxiv.org/abs/2610.19625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAIT: Distillation from Vision-Language Models to Lightweight Classifiers with Adaptive Intermediate Teacher Transfer](https://arxiv.org/abs/2603.15166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DALM: A Domain-Algebraic Language Model via Three-Phase Structured Generation](https://arxiv.org/abs/2604.15593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DARK: Diagonal-Anchored Repulsive Knowledge Distillation for Vision-Language Models under Extreme Compression](https://arxiv.org/abs/2603.05421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

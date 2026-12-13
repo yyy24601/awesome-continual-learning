@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Data-Driven Variational Basis Learning Beyond Neural Networks: A Non-Neural Framework for Adaptive Basis Discovery](https://arxiv.org/abs/2605.05221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DBCT-Net: a lightweight dual-branch CNN–transformer network for efficient chest X-ray lung disease classification](https://doi.org/10.3389/fmed.2026.2025640) | 2026 | Frontiers in Medicine | — | — | Metadata verified | metadata_api |
 | [DBGL: Decay-aware Bipartite Graph Learning for Irregular Medical Time Series Classification](https://arxiv.org/abs/2604.11842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DBHiCo: Dual-Branch Hierarchical Contrastive Learning for MRI Image Classification](https://arxiv.org/abs/2611.19511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [FAST3DIS: Feed-forward Anchored Scene Transformer for 3D Instance Segmentation](https://arxiv.org/abs/2603.25993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast and Featureless Node Representation Learning with Partial Pairwise Supervision](https://arxiv.org/abs/2605.19916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast and Geometrically Grounded Lorentz Neural Networks](https://arxiv.org/abs/2601.21529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast and principled equation discovery from chaos to climate](https://arxiv.org/abs/2604.11929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

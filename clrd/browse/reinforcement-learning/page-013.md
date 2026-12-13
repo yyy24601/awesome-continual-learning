@@ -129,7 +129,7 @@
 | [Toward Cognitive Supersensing in Multimodal Large Language Model](https://arxiv.org/abs/2602.01541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Efficient Agents: Memory, Tool learning, and Planning](https://arxiv.org/abs/2601.14192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Planning Representations That Separate Task Structure from Visual Content](https://arxiv.org/abs/2611.19621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Reliable Sim-to-Real Predictability for MoE-based Robust Quadrupedal Locomotion](https://arxiv.org/abs/2602.00678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Reliable Sim-to-Real Predictability for MoE-based Robust Quadrupedal Locomotion](https://doi.org/10.15607/rss.2026.xxii.156) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Toward Safe and Responsible AI Agents: A Three-Pillar Model for Transparency, Accountability, and Trustworthiness](https://arxiv.org/abs/2601.06223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards a foundation model for Type IIB flux vacua](https://arxiv.org/abs/2611.19950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards a Mechanistic Understanding of Large Reasoning Models: A Survey of Training, Inference, and Failures](https://arxiv.org/abs/2601.19928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

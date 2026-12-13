@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [In-Context and Few-Shots Learning for Forecasting Time Series Data based on Large Language Models](https://arxiv.org/abs/2512.07705) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Context Iterative Policy Improvement for Dynamic Manipulation](https://arxiv.org/abs/2508.15021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inferring Questions from Programming Screenshots](https://doi.org/10.1109/msr66628.2025.00111) | 2025 | IEEE/ACM 22nd International Conference on Mining Software Repositories (MSR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [In-N-On: Scaling Egocentric Manipulation with in-the-wild and on-task Data](https://arxiv.org/abs/2511.15704) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -151,6 +150,7 @@
 | [SaSi: A Self-augmented and Self-interpreted Deep Learning Approach for Few-shot Cryo-ET Particle Detection](https://arxiv.org/abs/2505.19948) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Medication Extraction and Discontinuation Identification from Electronic Health Records Using Large Language Models](https://arxiv.org/abs/2506.11137) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Crowdsourced Election Monitoring: Construction and Evaluation of Classification Models for Multilingual and Cross-Domain Classification Settings](https://arxiv.org/abs/2503.03582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SCOPE: Evaluating and Enhancing Permission Explanation Transparency in Mobile Apps](https://doi.org/10.1109/ase63991.2025.00302) | 2025 | 40th IEEE/ACM International Conference on Automated Software Engineering (ASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SD-MAD: Sign-Driven Few-shot Multi-Anomaly Detection in Medical Images](https://arxiv.org/abs/2505.16659) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Error-Instruct: Generalizing from Errors for LLMs Mathematical Reasoning](https://arxiv.org/abs/2505.22591) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic-Anchored, Class Variance-Optimized Clustering for Robust Semi-Supervised Few-Shot Learning](https://arxiv.org/abs/2501.14401) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

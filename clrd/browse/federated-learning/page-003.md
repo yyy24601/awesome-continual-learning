@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AI Security Research Should Better Incentivize Defense Research](https://arxiv.org/abs/2605.23448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Large-Dimensional Analysis of Least-Squares Federated Learning via Generalized Total Variation Minimization](https://arxiv.org/abs/2610.20075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Lifecycle Cost Analysis of Smart-Contract-Coordinated Federated Learning Marketplaces](https://arxiv.org/abs/2609.13170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AlignFed: Alignment-Aware Asynchronous Federated Fine-Tuning for Large Language Models in Heterogeneous Edge Environments](https://arxiv.org/abs/2606.08197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Locally Penalized Cross-Estimate Federated Method with Guarantees for Constrained Personalized Learning](https://arxiv.org/abs/2603.19617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Communication-Efficient Federated AUC Maximization with Cyclic Client Participation](https://arxiv.org/abs/2601.01649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Federated Domain Generalization in Edge Networks via Dynamic Prototype Regulation](https://arxiv.org/abs/2610.25810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Federated Learning by Exploiting Spatio-Temporal Correlations of Gradients](https://arxiv.org/abs/2601.10491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient Federated Learning of Latent Patient Representations from Multi-Institutional EHRs](https://arxiv.org/abs/2611.27900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient Gluon in Federated Learning](https://arxiv.org/abs/2604.10689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

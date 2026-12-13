@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CREDENCE: Claim Reduction for Decomposition &amp; Enhanced Credibility -- Semantic Metrics and Convergence Analysis](https://arxiv.org/abs/2606.19819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRISP: Compositional Relations as Invariant Structural Priors for Domain Generalization](https://arxiv.org/abs/2605.06043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Criteria-first, semantics-later: reproducible structure discovery in image-based sciences](https://arxiv.org/abs/2602.15712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Generalization Failure in Lightweight Intrusion Detection Models for IIoT Networks](https://arxiv.org/abs/2607.00553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [GPR-ProvenanceBench: Provenance-Aware Evaluation and Deconfounded Cross-Domain Generalization Suite for Ground-Penetrating Radar Recognition](https://doi.org/10.5281/zenodo.24967286) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [GPT-4o Lacks Core Features of Theory of Mind](https://arxiv.org/abs/2602.12150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GPU-Accelerated Astrodynamics World Models for Spacecraft Rendezvous and Proximity Operations](https://arxiv.org/abs/2609.03067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection](https://arxiv.org/abs/2612.16458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

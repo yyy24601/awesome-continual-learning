@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Model Tailor: Mitigating Catastrophic Forgetting in Multi-modal Large Language Models](https://proceedings.mlr.press/v235/zhu24l.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Neighboring Perturbations of Knowledge Editing on Large Language Models](https://proceedings.mlr.press/v235/ma24h.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [No Representation, No Trust: Connecting Representation, Collapse, and Trust Issues in PPO](https://proceedings.neurips.cc/paper_files/paper/2024/hash/81166fbd9cc5adf14031cdb69d3fd6a8-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Normalization and effective learning rates in reinforcement learning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/c04d37be05ba74419d2d5705972a9d64-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [One Size Fits All for Semantic Shifts: Adaptive Prompt Tuning for Continual Learning](https://proceedings.mlr.press/v235/kim24ai.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [One-stage Prompt-based Continual Learning](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/2053_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Online Continual Learning for Interactive Instruction Following Agents](https://proceedings.iclr.cc/paper_files/paper/2024/hash/557127988fc822e55f16aca5976cf0b7-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | [Does Continual Learning Equally Forget All Parameters?](https://proceedings.mlr.press/v202/zhao23n.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Do You Remember? Overcoming Catastrophic Forgetting for Fake Audio Detection](https://proceedings.mlr.press/v202/zhang23au.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [DualHSIC: HSIC-Bottleneck and Alignment for Continual Learning](https://proceedings.mlr.press/v202/wang23ar.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [EcoTTA: Memory-Efficient Continual Test-time Adaptation via Self-distilled Regularization](https://openaccess.thecvf.com/content/CVPR2023/html/Song_EcoTTA_Memory-Efficient_Continual_Test-Time_Adaptation_via_Self-Distilled_Regularization_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Efficient On-device Training via Gradient Filtering](https://openaccess.thecvf.com/content/CVPR2023/html/Yang_Efficient_On-Device_Training_via_Gradient_Filtering_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Efficient Parametric Approximations of Neural Network Function Space Distance](https://proceedings.mlr.press/v202/dhawan23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [EgoObjects: A Large-Scale Egocentric Dataset for Fine-Grained Object Understanding](https://openaccess.thecvf.com/content/ICCV2023/html/Zhu_EgoObjects_A_Large-Scale_Egocentric_Dataset_for_Fine-Grained_Object_Understanding_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

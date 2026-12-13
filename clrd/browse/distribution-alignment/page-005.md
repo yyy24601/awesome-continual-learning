@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Forgotten but Recognizable: Erasing Classes from Released Features](https://arxiv.org/abs/2611.39710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forward Tangent-Centered Sinkhorn DRO: Exact Nominal Recovery from Optimal Transport to KL](https://arxiv.org/abs/2610.30144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Foundations of Schrödinger Bridges for Generative Modeling](https://arxiv.org/abs/2603.18992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FoundDP: Revisiting Weak Disparity Observability in Dual-Pixel Depth Estimation](https://arxiv.org/abs/2607.01900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Four Quadrants of Difficulty: A Simple Categorisation and its Limits](https://arxiv.org/abs/2601.01488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Large-scale regularity theory for optimal $p-$transport maps and application to concentration in the matching problem](https://arxiv.org/abs/2611.25660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large-time behavior and accuracy of the Mean-Field Ensemble Kalman Filter in the Linear Detectable Setting](https://arxiv.org/abs/2606.07729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LaST-VLA: Thinking in Latent Spatio-Temporal Space for Vision-Language-Action in Autonomous Driving](https://arxiv.org/abs/2603.01928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Latent Bridge: From Video Latents to 3D Geometry via Feature Alignment](https://arxiv.org/abs/2610.28521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Latent Denoising Improves Visual Alignment in Large Multimodal Models](https://arxiv.org/abs/2604.21343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

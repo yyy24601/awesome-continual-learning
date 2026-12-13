@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [QuAD: Quantitative Assessment via Distribution-Alignment for Qualitative Data Quality Enabled by a Content-Aware Multi-Agent System](https://arxiv.org/abs/2610.23153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quadratic Optimization over Probability Measures with Coupling Constraints](https://arxiv.org/abs/2608.24184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying and Auditing LLM Evaluation via Positive--Unlabeled Learning](https://arxiv.org/abs/2606.19057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying Annotation Agreement in Object Detection with Optimal Transport](https://arxiv.org/abs/2610.19912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying Entanglement via Quantum Wasserstein Distances](https://arxiv.org/abs/2606.04969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Sharper path-cost certificates from conditional transport windows](https://doi.org/10.5281/zenodo.25025883) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Sharp error asymptotics for expected batch optimal transport plans: the semidiscrete case](https://arxiv.org/abs/2612.01230) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sharp local sparsity of regularized optimal transport](https://arxiv.org/abs/2604.00843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sharp mediation analysis with recanting witnesses](https://arxiv.org/abs/2612.15458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Sharp $O(1/k)$ convergence rate for the Sinkhorn algorithm via a local analysis](https://arxiv.org/abs/2606.28973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

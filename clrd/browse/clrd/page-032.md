@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Liquid Neural Network-based Adaptive Learning vs. Incremental Learning for Link Load Prediction amid Concept Drift due to Network Failures](https://arxiv.org/abs/2404.05304) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Live and Learn: Continual Action Clustering with Incremental Views](https://arxiv.org/abs/2404.07962) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [LLaMA-MoE: Building Mixture-of-Experts from LLaMA with Continual Pre-training](https://arxiv.org/abs/2406.16554) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLaMA Pro: Progressive LLaMA with Block Expansion](https://arxiv.org/abs/2401.02415) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [LLM for Everyone: Representing the Underrepresented in Large Language Models](https://arxiv.org/abs/2409.13897) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LLMs Can Evolve Continually on Modality for X-Modal Reasoning](https://arxiv.org/abs/2410.20178) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLMs in the Imaginarium: Tool Learning through Simulated Trial and Error](https://arxiv.org/abs/2403.04746) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LM-PUB-QUIZ: A Comprehensive Framework for Zero-Shot Evaluation of Relational Knowledge in Language Models](https://arxiv.org/abs/2408.15729) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -199,8 +204,3 @@
 | [Rethinking Class-Incremental Learning from a Dynamic Imbalanced Learning Perspective](https://arxiv.org/abs/2405.15157) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Reusable Architecture Growth for Continual Stereo Matching](https://arxiv.org/abs/2404.00360) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Reuse, Don&#x27;t Retrain: A Recipe for Continued Pretraining of Language Models](https://arxiv.org/abs/2407.07263) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Revisiting Catastrophic Forgetting in Large Language Model Tuning](https://arxiv.org/abs/2406.04836) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Revisiting Neural Networks for Continual Learning: An Architectural Perspective](https://arxiv.org/abs/2404.14829) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Revolutionizing Battery Disassembly: The Design and Implementation of a Battery Disassembly Autonomous Mobile Manipulator Robot(BEAM-1)](https://arxiv.org/abs/2407.06590) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Reward Centering](https://arxiv.org/abs/2405.09999) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Rho-1: Not All Tokens Are What You Need](https://arxiv.org/abs/2404.07965) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Scale-Robust and Global-Aware Representation Learning for Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2611.32033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](https://arxiv.org/abs/2612.06223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Laws from Sequential Feature Recovery: A Solvable Hierarchical Model](https://arxiv.org/abs/2605.14567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Mixture-of-Experts Image Generators with Better Representations](https://arxiv.org/abs/2611.41781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -50,7 +51,6 @@
 | [Separating Interpretability and Reconstruction in Sparse Autoencoders](https://arxiv.org/abs/2611.25165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SetCon: Setup-Conditioned IMU-Language Learning from 3D Human Motion](https://arxiv.org/abs/2611.32548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Setting Optimal Reserve Prices using Fine-Tuned Language Models](https://arxiv.org/abs/2611.18785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SfMamba: Efficient Source-Free Domain Adaptation via Selective Scan Modeling](https://arxiv.org/abs/2601.08608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SGDrive: Scene-to-Goal Hierarchical World Cognition for Autonomous Driving](https://arxiv.org/abs/2601.05640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shape-informed cardiac mechanics surrogates in data-scarce regimes via geometric encoding and generative augmentation](https://arxiv.org/abs/2602.20306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ShapeNet: Shape Analysis of Functions and Curves via Orbit-valued Weights](https://arxiv.org/abs/2611.38291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -95,7 +95,7 @@
 | [Spatial Representation Learning Beyond Pixels: Unifying Raster Data and Vector Semantics for Human-Centric Geospatial Foundation Models](https://arxiv.org/abs/2606.02374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpatialSV: Internalizing Interpretable 3D Spatial Awareness in MLLMs via Task-Oriented Visual Supervision](https://arxiv.org/abs/2606.19915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatio-Spectroscopic Representation Learning using Unsupervised Convolutional Long-Short Term Memory Networks](https://arxiv.org/abs/2602.18426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spatiotemporal Convolutions on EEG signal -- A Representation Learning Perspective on Efficient and Explainable EEG Classification with Convolutional Neural Nets](https://arxiv.org/abs/2605.03874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spatiotemporal Convolutions on EEG signal -- A Representation Learning Perspective on Efficient and Explainable EEG Classification with Convolutional Neural Nets](https://doi.org/10.1109/aicconf69182.2026.11600693) | 2026 | 4th Cognitive Models and Artificial Intelligence Conference (AICCONF) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Spatiotemporal Graph Transformer for 3D Neighborhood Interaction and Quality Prediction in Metal Additive Manufacturing](https://arxiv.org/abs/2606.10227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Speaker-Invariant Representation Learning for Spoofing Detection via Gradient Reversal and A Variational Information Bottleneck](https://arxiv.org/abs/2606.08678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpecTM: Spectral Targeted Masking for Trustworthy Foundation Models](https://arxiv.org/abs/2603.22097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

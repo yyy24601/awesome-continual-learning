@@ -187,6 +187,7 @@
 | [IBCapsNet: Information Bottleneck Capsule Network for Noise-Robust Representation Learning](https://doi.org/10.1109/lsp.2026.3675909) | 2026 | IEEE Signal Processing Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MTS-LOF: Medical Time-Series Representation Learning via Occlusion-Invariant Features](https://doi.org/10.1109/jbhi.2024.3373439) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [Quasi-multimodal-based pathophysiological feature learning for retinal disease diagnosis](https://doi.org/10.1016/j.media.2025.103886) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SfMamba: Efficient Source-Free Domain Adaptation via Selective Scan Modeling](https://doi.org/10.1016/j.eswa.2026.132421) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SSMamba: A Self-Supervised Hybrid State Space Model for Pathological Image Classification](https://doi.org/10.1016/j.media.2026.104080) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [3D CoCa v3: Contrastive Learners with Scene Graphs for Urban Scene Understanding](https://arxiv.org/abs/2611.33835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D Fourier-based Global Feature Extraction for Hyperspectral Image Classification](https://arxiv.org/abs/2603.16426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Accelerating New Product Introduction for Visual Quality Inspection via Few-Shot Diffusion-Based Defect Synthesis](https://arxiv.org/abs/2604.22850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating Structure-Property Relationship Discovery with Multimodal Machine Learning and Self-Driving Microscopy](https://arxiv.org/abs/2603.17028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Acep$K_{\rm a}$: Thermodynamics-Informed p$K_{\rm a}$ Prediction and Protonation-State Generation in PlayMolecule AI](https://arxiv.org/abs/2604.00841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AcePlayer: A Generalist 3D Game Player via Action-Conditioned Embedding Prediction of Scene Dynamics](https://arxiv.org/abs/2612.11122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

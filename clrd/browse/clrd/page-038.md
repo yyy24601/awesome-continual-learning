@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [What A Situated Language-Using Agent Must be Able to Do: A Top-Down Analysis](https://arxiv.org/abs/2302.08590) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [What Can AutoML Do For Continual Learning?](https://arxiv.org/abs/2311.11963) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [When Learning Is Out of Reach, Reset: Generalization in Autonomous Visuomotor Reinforcement Learning](https://arxiv.org/abs/2303.17600) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [When Meta-Learning Meets Online and Continual Learning: A Survey](https://arxiv.org/abs/2311.05241) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [(Why) Is My Prompt Getting Worse? Rethinking Regression Testing for Evolving LLM APIs](https://arxiv.org/abs/2311.11123) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [WIKITIDE: A Wikipedia-Based Timestamped Definition Pairs Dataset](https://arxiv.org/abs/2308.03582) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -107,7 +110,6 @@
 | [A First Look at Class Incremental Learning in Deep Learning Mobile Traffic Classification](https://arxiv.org/abs/2107.04464) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Fixed Version of Quadratic Program in Gradient Episodic Memory](https://arxiv.org/abs/2107.07384) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Hybrid Approach for Learning to Shift and Grasp with Elaborate Motion Primitives](https://arxiv.org/abs/2111.01510) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AirLoop: Lifelong Loop Closure Detection](https://doi.org/10.1109/icra46639.2022.9811658) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Algorithmic insights on continual learning from fruit flies](https://arxiv.org/abs/2107.07617) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Lightweight Concept Drift Detection and Adaptation Framework for IoT Data Streams](https://doi.org/10.1109/iotm.0001.2100012) | 2021 | IEEE Internet of Things Magazine | — | — | Metadata verified | metadata_api |
 | [AlterSGD: Finding Flat Minima for Continual Learning by Alternative Training](https://arxiv.org/abs/2107.05804) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -121,6 +123,7 @@
 | [An Empirical Investigation of the Role of Pre-training in Lifelong Learning](https://arxiv.org/abs/2112.09153) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Ensemble with Shared Representations Based on Convolutional Networks for Continually Learning Facial Expressions](https://arxiv.org/abs/2103.03934) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Incremental Class-Learning Approach with Acoustic Novelty Detection for Acoustic Event Recognition](https://doi.org/10.3390/s21196622) | 2021 | Sensors | — | — | Metadata verified | metadata_api |
+| [An Incremental Clustering Method for Anomaly Detection in Flight Data](https://doi.org/10.1016/j.trc.2021.103406) | 2021 | Transportation Research Part C: Emerging Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Investigation of Replay-based Approaches for Continual Learning](https://doi.org/10.1109/ijcnn52387.2021.9533862) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Investigation on Learning, Polluting, and Unlearning the Spam Emails for Lifelong Learning](https://arxiv.org/abs/2111.14609) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Novel Approach to Lifelong Learning: The Plastic Support Structure](https://arxiv.org/abs/2106.06298) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -201,6 +204,3 @@
 | [Continual Learning with Fully Probabilistic Models](https://arxiv.org/abs/2104.09240) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Learning with Neuron Activation Importance](https://arxiv.org/abs/2107.12657) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Novelty Detection](https://arxiv.org/abs/2106.12964) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Speaker Adaptation for Text-to-Speech Synthesis](https://arxiv.org/abs/2103.14512) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continuous Learning and Adaptation with Membrane Potential and Activation Threshold Homeostasis](https://arxiv.org/abs/2104.10851) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continuous Learning in Neural Machine Translation using Bilingual Dictionaries](https://arxiv.org/abs/2102.06558) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

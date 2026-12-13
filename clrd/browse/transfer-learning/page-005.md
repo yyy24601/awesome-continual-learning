@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Internal-State Probes Read the Situation, Not the Action: Three Negative Results for Pre-Action Misalignment Monitoring](https://arxiv.org/abs/2606.30449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Deep Learning Models for Breast Cancer Diagnosis Using Medical Imaging](https://arxiv.org/abs/2610.37026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Image-Level Acne Severity Grading via EfficientNet-B0 Transfer Learning and Grad-CAM](https://arxiv.org/abs/2607.26461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Patch-Based Deep Learning for Wildfire Spread Prediction from Ensemble Simulations](https://arxiv.org/abs/2609.18555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Open-source, no-code AI for triage of paranasal sinus CT: external validation for worklist prioritization](https://doi.org/10.1186/s43055-026-01924-8) | 2026 | The Egyptian Journal of Radiology and Nuclear Medicine | — | — | Metadata verified | metadata_api |
 | [Open-Source Reproduction and Explainability Analysis of Corrective Retrieval Augmented Generation](https://arxiv.org/abs/2603.16169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Operation-aware Multimodal Clinical Decision Support System for ICU Discharge Risk Assessment](https://arxiv.org/abs/2611.11960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Operon-aware graph models for bacterial stress dynamics, epistasis, and cross-species benchmarking](https://arxiv.org/abs/2612.07818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

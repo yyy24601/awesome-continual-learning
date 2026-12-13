@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AcePlayer: A Generalist 3D Game Player via Action-Conditioned Embedding Prediction of Scene Dynamics](https://arxiv.org/abs/2612.11122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Challenge-Oriented Enhanced Dense-2-Res-U-Net Framework for 3D Prostate Zonal Segmentation with Rician-Aware Denoising, Multi-Scale Feature Learning, and CBAM-Based Attention Refinement](https://doi.org/10.21203/rs.3.rs-11614396/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Achieving Fine-grained Cross-modal Understanding through Brain-inspired Hierarchical Representation Learning](https://arxiv.org/abs/2601.01339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Closer Look at the Application of Causal Inference in Graph Representation Learning](https://arxiv.org/abs/2604.08890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [BioLM-Score: Language-Prior Conditioned Probabilistic Geometric Potentials for Protein-Ligand Scoring](https://arxiv.org/abs/2602.18476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BIPCL: Bilateral Intent-Enhanced Sequential Recommendation via Embedding Perturbation Contrastive Learning](https://arxiv.org/abs/2604.02833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiScale-GTR: Fragment-Aware Graph Transformers for Multi-Scale Molecular Representation Learning](https://arxiv.org/abs/2604.06336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BiST: A Gold Standard Bangla-English Bilingual Corpus for Sentence Structure and Tense Classification with Inter-Annotator Agreement](https://arxiv.org/abs/2604.04708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

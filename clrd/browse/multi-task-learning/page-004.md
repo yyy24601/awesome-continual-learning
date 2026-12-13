@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Three-Dimensional Passive Localization with a Deep-Sea Horizontal Line Array Using Cross-Branch Residual Mapping](https://doi.org/10.3390/jmse14242399) | 2026 | Journal of Marine Science and Engineering | — | — | Metadata verified | metadata_api |
 | [Token-Level Cross-Modal Transformer with Contrastive Multi-Task Learning for Breast Cancer Subtype Classification and Survival Prediction](https://arxiv.org/abs/2607.16233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward an Integrated Cross-Urban Accident Prevention System: A Multi-Task Spatial-Temporal Learning Framework for Urban Safety Management](https://arxiv.org/abs/2601.05521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Compact Autonomous Driving Perception with Balanced Learning and Multi-sensor Fusion](https://doi.org/10.1109/tits.2022.3149370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -14,7 +15,6 @@
 | [Towards Long-Lived Robots: Continual Learning VLA Models via Reinforcement Fine-Tuning](https://arxiv.org/abs/2602.10503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards noise-robust speech inversion through multi-task learning with speech enhancement](https://arxiv.org/abs/2601.14516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TRACE: Expert-Aligned ECG Representation Learning with Rigorous Benchmarking and Real-World Validation in Acute Cardiac Care](https://arxiv.org/abs/2609.34088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tracking Large-scale Shared Bikes with Inertial Motion Learning in GNSS Blocked Environments](https://arxiv.org/abs/2605.07412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trade-offs in Ensembling, Merging and Routing Among Parameter-Efficient Experts](https://arxiv.org/abs/2603.03535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transformer-based Multisensor Data Fusion of Ultrasonic Guided Wave and FBG-based Strain Measurements for Multitask Aerospace Structural Health Monitoring](https://arxiv.org/abs/2607.02545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TriDifNet: A Unified Three-Task Diffusion Network for End-to-End RGB-T Perception](https://arxiv.org/abs/2610.37097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DGCPath: Distribution-Aware Generative Contrastive Framework for Self-supervised Path Representation Learning -- Extended Version](https://arxiv.org/abs/2609.07316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Diamond transports in quadratic-form and distorted optimal transport](https://arxiv.org/abs/2607.22589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiability and Convexity of the Solution Maps for Fully Non-linear Parabolic HJB Equations](https://arxiv.org/abs/2610.35476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiable Systematic Resampling for Variational Sequential Monte Carlo](https://arxiv.org/abs/2610.12094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiating Bisimulation Metrics: A Framework for Parametric Markov Chain Fitting via Bicausal Optimal Transport](https://arxiv.org/abs/2609.37239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [FocusOPD: Structure-Guided On-Policy Distillation for Diffusion Models](https://arxiv.org/abs/2610.21250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ForensicFormer: Hierarchical Multi-Scale Reasoning for Cross-Domain Image Forgery Detection](https://arxiv.org/abs/2601.08873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ForensicZip: More Tokens are Better but Not Necessary in Forensic Vision-Language Models](https://arxiv.org/abs/2603.12208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Forgotten but Recognizable: Erasing Classes from Released Features](https://arxiv.org/abs/2611.39710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Forward Tangent-Centered Sinkhorn DRO: Exact Nominal Recovery from Optimal Transport to KL](https://arxiv.org/abs/2610.30144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

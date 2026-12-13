@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Class Unlearning via Depth-Aware Removal of Forget-Specific Directions](https://arxiv.org/abs/2604.15166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Class-Wise Prototype-Based Analytical Radial Mapping for Explainable Classification](https://doi.org/10.5281/zenodo.24741354) | 2026 | CEUR Workshop Proceedings | — | — | Metadata verified | metadata_api |
+| [CLC-YOLO: A Compact Channel-Gated Prototype Network for Real-Time Leakage-Aware Breast Ultrasound Lesion Segmentation](https://arxiv.org/abs/2609.31702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Closing the Alignment-Maturity Gap in Federated Prototype Learning](https://arxiv.org/abs/2606.02172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Closing the Estimation Gap: Training-Free Transductive Inference for Cross-Domain Few-Shot Action Recognition](https://arxiv.org/abs/2610.18209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CMCC-ReID: Cross-Modality Clothing-Change Person Re-Identification](https://arxiv.org/abs/2604.02808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CNsEMD: An Expert-Annotated Multi-Field-Strength MRI Dataset and a Hyperspherical Manifold Network for Multimodal Cranial Nerve Parcellation](https://arxiv.org/abs/2609.07058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Covariance-aware Scoring: A Geometric Correction for Vision-Language Test-Time Adaptation](https://arxiv.org/abs/2611.00024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CrossHGL: A Text-Free Foundation Model for Cross-Domain Heterogeneous Graph Learning](https://arxiv.org/abs/2603.27685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-modal learning for SAR target recognition using optical vision foundation models](https://doi.org/10.1117/12.3118995) | 2026 | Artificial Intelligence for Security and Defence Applications IV | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Data-Efficient Agentic Graph Domain Adaptation via Reliability-Aware Prototype Learning](https://arxiv.org/abs/2609.14045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DATA-EFFICIENT DETECTION OF EMERGING CYBERATTACKS USING FEW-SHOT LEARNING](https://doi.org/10.32014/2026.2518-1726.491) | 2026 | NEWS OF THE NATIONAL ACADEMY OF SCIENCES OF THE REPUBLIC OF KAZAKHSTAN | — | — | Metadata verified | metadata_api |
 | [Decoupled Prototype Matching with Vision Foundation Models for Few-Shot Industrial Object Detection](https://arxiv.org/abs/2604.26404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decouple, Purify and Unite: Semantic-Structural Prototype Learning for Federated Medical Segmentation](https://arxiv.org/abs/2610.04700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Image Prototype Learning with Geometric Heat-Kernel Priors](https://arxiv.org/abs/2606.18658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -175,32 +187,20 @@
 | [Steered Generation via Gradient-Based Optimization on Sparse Query Features](https://arxiv.org/abs/2605.23040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SW-ProxyCE: Zero-Query Adversarial Transfer from Public EEG Encoders to Private Downstream Models](https://arxiv.org/abs/2608.16931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synthetic Speech Attribution via Prototypical Networks](https://arxiv.org/abs/2609.39722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tactile Recognition of Both Shapes and Materials with Automatic Feature Optimization-Enabled Meta Learning](https://arxiv.org/abs/2603.08423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TALON: Test-time Adaptive Learning for On-the-Fly Category Discovery](https://arxiv.org/abs/2603.08075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Taming Noise-Induced Prototype Degradation for Privacy-Preserving Personalized Federated Fine-Tuning](https://arxiv.org/abs/2604.27833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test Time Adaptation Methods for Point Cloud Registration in Laparoscopic Surgery](https://arxiv.org/abs/2608.02883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test-Time Adaptation with Online Personalized Energy-Based Cache for Fine-Grained Video Expression Recognition](https://arxiv.org/abs/2608.06467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Test-Time Prototype Adaptation for Open-Vocabulary Semantic Segmentation](https://arxiv.org/abs/2608.08290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TFB-Net: A Texture-Aware Few-Shot Bayesian Framework for Interpretable Malware Classification on MalNet](https://doi.org/10.31253/rubin.v5i1.5087) | 2026 | Rubinstein | — | — | Metadata verified | metadata_api |
-| [The Achilles&#x27; Heel of Angular Margins: A Chebyshev Polynomial Fix for Speaker Verification](https://arxiv.org/abs/2601.13198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The APL Doesn&#x27;t Fall Far From The Tree: Unsupervised Artefact Prototype Learning in Histopathology](https://arxiv.org/abs/2611.08838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Blending Ratio Is Not Where the Performance Is: Diagnosing Prototype Blending for Few-Shot Adaptation of Vision-Language Models](https://arxiv.org/abs/2608.23634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Boundary Already Lies in Concepts: Concept-Matrix Learning for On-the-Fly Category Discovery](https://arxiv.org/abs/2612.15742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [The Complex Magnetic Anatomy of a White Dwarf Chromosphere](https://arxiv.org/abs/2611.08766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Complex Magnetic Anatomy of a White Dwarf Chromosphere](https://doi.org/10.1093/mnras/stag2141) | 2026 | Monthly Notices of the Royal Astronomical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The Implicit Bias of Hyperbolic Representation Learning for Multiclass Data: A Busemann Risk Perspective](https://arxiv.org/abs/2610.07131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [This Looks Distinctly Like That: Grounding Interpretable Recognition in Stiefel Geometry against Neural Collapse](https://arxiv.org/abs/2603.08374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TinyVLM: Zero-Shot Object Detection on Microcontrollers via Vision-Language Distillation with Matryoshka Embeddings](https://arxiv.org/abs/2603.00136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TopoPath-Zero: Topology-Constrained Multi-Vision-Language Reasoning for Label-Free Histopathology Tissue Segmentation](https://arxiv.org/abs/2612.12627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards Adaptive Open-Set Object Detection via Category-Level Collaboration Knowledge Mining](https://arxiv.org/abs/2604.11195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Robust Adaptation of Graph Foundation Models under Label Noise](https://doi.org/10.1109/tkde.2026.3759196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Robust Continual Learning with Semantic-Gradient Coherence](https://arxiv.org/abs/2612.16430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards Zero-Shot Domain Generalization for ID Cards Presentation Attack Detection](https://arxiv.org/abs/2608.16591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training-Free Fine-Grained Semantic Segmentations in Low Data Regimes: A FungiTastic Baseline](https://arxiv.org/abs/2605.22492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-Aware Prototype Learning for Open-Set Test-Time Adaptation](https://arxiv.org/abs/2611.04689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-aware Prototype Learning with Variational Inference for Few-shot Point Cloud Segmentation](https://arxiv.org/abs/2603.19757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unified Unsupervised and Sparsely-Supervised 3D Object Detection by Semantic Pseudo-Labeling and Prototype Learning](https://arxiv.org/abs/2602.21484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unify the Views: View-Consistent Prototype Learning for Few-Shot Segmentation](https://arxiv.org/abs/2603.05952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unleashing the Potential of Vision-Language Models for Generalizable AI-Generated Image Detection](https://arxiv.org/abs/2608.04935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unlocking Prototype Potential: An Efficient Tuning Framework for Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2602.05271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Causal Prototypical Networks for De-biased Interpretable Dermoscopy Diagnosis](https://arxiv.org/abs/2602.23752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Local Plasticity in a Multi-Frequency VisNet Hierarchy](https://arxiv.org/abs/2604.09734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

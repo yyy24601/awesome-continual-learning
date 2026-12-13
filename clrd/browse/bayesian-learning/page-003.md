@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Iterative HOMER with uncertainties](https://doi.org/10.21468/scipostphys.20.2.042) | 2026 | SciPost Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IV-ICL: Bounding Causal Effects with Instrumental Variables via In-Context Learning](https://arxiv.org/abs/2605.12924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Causal Structure and Cluster Discovery Using Variational Inference](https://arxiv.org/abs/2608.22212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kinetic Tomography with Diffuse Interstellar Bands in APOGEE DR17](https://arxiv.org/abs/2611.25084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -186,7 +187,6 @@
 | [Uncertainty-Aware Deep Learning for Genomics Applications: Insights from an Empirical Study](https://arxiv.org/abs/2608.11054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Forecasting of Shield Tunneling Parameters Using Variational Bayesian Neural Networks](https://doi.org/10.1061/ajrua6.rueng-1893) | 2026 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering | — | — | Metadata verified | metadata_api |
 | [Uncertainty-aware Machine Learning Interatomic Potentials via Learned Functional Perturbations](https://arxiv.org/abs/2605.19939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-aware Prototype Learning with Variational Inference for Few-shot Point Cloud Segmentation](https://arxiv.org/abs/2603.19757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty quantification for trustworthy deep learning: Methods and measures](https://arxiv.org/abs/2607.28248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncovering Latent Reasoning Strategies in Language Models](https://arxiv.org/abs/2607.17674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding Gradient Dynamics of Restricted Boltzmann Machines for Variational Inference](https://arxiv.org/abs/2612.05267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Revisiting Catastrophic Forgetting in Large Language Model Tuning](https://arxiv.org/abs/2406.04836) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Revisiting Neural Networks for Continual Learning: An Architectural Perspective](https://arxiv.org/abs/2404.14829) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Revolutionizing Battery Disassembly: The Design and Implementation of a Battery Disassembly Autonomous Mobile Manipulator Robot(BEAM-1)](https://arxiv.org/abs/2407.06590) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Reward Centering](https://arxiv.org/abs/2405.09999) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Rho-1: Not All Tokens Are What You Need](https://arxiv.org/abs/2404.07965) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [RLEEGNet: Integrating Brain-Computer Interfaces with Adaptive AI for Intuitive Responsiveness and High-Accuracy Motor Imagery Classification](https://arxiv.org/abs/2402.09465) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Robust Active Learning (RoAL): Countering Dynamic Adversaries in Active Learning with Elastic Weight Consolidation](https://arxiv.org/abs/2408.07364) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Role Prompting Guided Domain Adaptation with General Capability Preserve for Large Language Models](https://arxiv.org/abs/2403.02756) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -199,8 +204,3 @@
 | [Adaptive Contact-Implicit Model Predictive Control with Online Residual Learning](https://arxiv.org/abs/2310.09893) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive Control of Resource Flow to Optimize Construction Work and Cash Flow via Online Deep Reinforcement Learning](https://doi.org/10.1016/j.autcon.2023.104817) | 2023 | Automation in Construction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Fake Audio Detection with Low-Rank Model Squeezing](https://arxiv.org/abs/2306.04956) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adaptive learning of effective dynamics: Adaptive real-time, online modeling for complex systems](https://arxiv.org/abs/2304.01732) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adaptively Integrated Knowledge Distillation and Prediction Uncertainty for Continual Learning](https://arxiv.org/abs/2301.07316) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adaptive Reorganization of Neural Pathways for Continual Learning with Spiking Neural Networks](https://arxiv.org/abs/2309.09550) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adaptive User-centered Neuro-symbolic Learning for Multimodal Interaction with Autonomous Systems](https://arxiv.org/abs/2309.05787) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Ada-QPacknet -- adaptive pruning with bit width reduction as an efficient continual learning method without forgetting](https://arxiv.org/abs/2308.07939) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

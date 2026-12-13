@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Test-Time Computing for Referring Multimodal Large Language Models](https://arxiv.org/abs/2602.19505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test Time Training for Supervised Causal Learning](https://arxiv.org/abs/2605.30015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test-Time Training for Zero-Resource Dense Retrieval Reranking](https://arxiv.org/abs/2606.01070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TexSketch: Bringing Texture-Aware Colorization to Sketches](https://arxiv.org/abs/2607.24261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -35,7 +36,6 @@
 | [TKCAM: Text and Keyframe to Camera Trajectory Generation](https://arxiv.org/abs/2610.11105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Token-Level Off-Policy Learning for Faithful Generation Under Distribution Shift](https://arxiv.org/abs/2607.17524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Token-Oriented Object Notation vs JSON: A Benchmark of Plain and Constrained Decoding Generation](https://arxiv.org/abs/2603.03306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Too Correct to Learn: Reinforcement Learning on Saturated Reasoning Data](https://arxiv.org/abs/2604.18493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topological Out-of-Domain Generalization in Dynamical Systems Reconstruction](https://arxiv.org/abs/2606.22969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TopoMamba: A Load-Support Relation-Guided Multi-Directional State-Space Model for Topology Optimization](https://arxiv.org/abs/2609.33688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [To Reason or to Fabricate: Reasoning Without Shortcuts via Hint-Anchored Pairwise Aggregation](https://arxiv.org/abs/2606.29481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

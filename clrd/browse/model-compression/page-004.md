@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Exploring the Trade-Off Between Structured Pruning and Fault Tolerance in Deep Neural Networks for Space Applications](https://arxiv.org/abs/2610.03117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Extraction of linearized models from pre-trained networks via knowledge distillation](https://doi.org/10.1587/nolta.2026ncp0002) | 2026 | Nonlinear Theory and Its Applications, IEICE | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [F2LLM-v2: Inclusive, Performant, and Efficient Embeddings for a Multilingual World](https://arxiv.org/abs/2603.19223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Failure Channel Exclusion is All Network Pruning Methods Need](https://arxiv.org/abs/2612.16624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FairCompressAgent: An Agentic Framework for Fairness-Aware Model Compression for FPGA Deployment](https://arxiv.org/abs/2609.17786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Keyword Matters: Unveiling the Energy Sensitivity of On-Device LLM Prompting](https://arxiv.org/abs/2607.22568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KGLP-Net: Kalman-Reliable Global--Local Learning With Group Fisher Pruning for Hyperspectral Image Classification](https://arxiv.org/abs/2611.29944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kilobyte Models: Neural Networks as a Seed and a Quantized Latent](https://arxiv.org/abs/2608.00860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Cascade: Reverse Knowledge Distillation on Nonparametric Multivariate Functional Estimation](https://arxiv.org/abs/2606.25927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge-Centric Self-Improvement](https://arxiv.org/abs/2607.19592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

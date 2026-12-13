@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Speaker Adaptation for Text-to-Speech Synthesis](https://arxiv.org/abs/2103.14512) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continuous Learning and Adaptation with Membrane Potential and Activation Threshold Homeostasis](https://arxiv.org/abs/2104.10851) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continuous Learning in Neural Machine Translation using Bilingual Dictionaries](https://arxiv.org/abs/2102.06558) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continuous learning of spiking networks trained with local rules](https://arxiv.org/abs/2111.09553) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continuum: Simple Management of Complex Continual Learning Scenarios](https://arxiv.org/abs/2102.06253) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Contrastive Continual Learning with Feature Propagation](https://arxiv.org/abs/2112.01713) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -201,6 +204,3 @@
 | [Personalizing Pre-trained Models](https://arxiv.org/abs/2106.01499) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PHiLIP on the HiL: Automated Multi-platform OS Testing with External Reference Devices](https://arxiv.org/abs/2107.07255) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Post-Selections in AI and How to Avoid Them](https://arxiv.org/abs/2106.13233) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Predicting Stress in Remote Learning via Advanced Deep Learning Technologies](https://arxiv.org/abs/2109.11076) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Preserving Earlier Knowledge in Continual Learning with the Help of All Previous Feature Extractors](https://arxiv.org/abs/2104.13614) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Preventing Catastrophic Forgetting and Distribution Mismatch in Knowledge Distillation via Synthetic Data](https://arxiv.org/abs/2108.05698) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

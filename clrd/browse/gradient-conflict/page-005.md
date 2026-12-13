@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Tailoring Optimization Approaches with Domain Knowledge in Industry Process for Meta-heuristic Development](https://arxiv.org/abs/2611.13940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Targeting integrated daylighting comfort in deep office by multi-objective optimization using partial vertical deployment of adaptive corrugated shadings](https://doi.org/10.1016/j.enbenv.2026.02.006) | 2026 | Energy and Built Environment | — | — | Metadata verified | metadata_api |
 | [Task-Centric Policy Optimization from Misaligned Motion Priors](https://arxiv.org/abs/2601.19411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-oriented Framework for Communication-Efficient Federated Learning: From Isolated Optimization to Holistic Synergy](https://arxiv.org/abs/2609.04945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -53,7 +54,6 @@
 | [UniAda: Universal Adaptive Multi-objective Adversarial Attack for End-to-End Autonomous Driving Systems](https://arxiv.org/abs/2604.23362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uni-FinLLM: A Unified Multimodal Large Language Model with Modular Task Heads for Micro-Level Stock Prediction and Macro-Level Systemic Risk Assessment](https://arxiv.org/abs/2601.02677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UnifSrv: AP Selection for Achieving Uniformly Good Performance of CF-mMIMO in Realistic Urban Networks](https://arxiv.org/abs/2602.06780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unifying Search and Recommendation in LLMs via Gradient Multi-Subspace Tuning](https://arxiv.org/abs/2601.09496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniPINN: A Unified PINN Framework for Multi-task Learning of Diverse Navier-Stokes Equations](https://arxiv.org/abs/2603.10466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Universal Pareto fronts and trade-off relations in multi-objective optimization of thermal machines](https://arxiv.org/abs/2603.19885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unlearning the Unpromptable: Prompt-free Instance Unlearning in Diffusion Models](https://arxiv.org/abs/2603.10445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

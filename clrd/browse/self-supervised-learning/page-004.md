@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ChemVD: Constructing Open-world Reaction Variable Spaces via Hierarchical Contrastive Alignment](https://arxiv.org/abs/2612.12286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Child-Centric Voice Anonymization in Single and Multi-Speaker Speech via Domain-Adapted SSL Models](https://arxiv.org/abs/2606.29897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChronoEarth-492K: A Large Scale and Long Horizon Spatiotemporal Hyperspectral Earth Observation Dataset and Benchmark](https://arxiv.org/abs/2605.15666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chronological Contrastive Learning: Few-Shot Progression Assessment in Irreversible Diseases](https://arxiv.org/abs/2603.21935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks](https://arxiv.org/abs/2612.07150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Deploying Self-Supervised Learning for Real Seismic Data Denoising](https://arxiv.org/abs/2605.11109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Depth-Guided Contrastive Learning for 2D Representations with 3D Spatial Awareness](https://arxiv.org/abs/2609.28159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Depth-Wise Representation Development Under Blockwise Self-Supervised Learning for Video Vision Transformers](https://arxiv.org/abs/2601.09040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detection and Identification of Penguins Using Appearance and Motion Features](https://arxiv.org/abs/2603.03603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DGCPath: Distribution-Aware Generative Contrastive Framework for Self-supervised Path Representation Learning -- Extended Version](https://arxiv.org/abs/2609.07316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

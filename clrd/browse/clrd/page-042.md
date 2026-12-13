@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Regional now- and forecasting for data reported with delay: Towards surveillance of COVID-19 infections](https://arxiv.org/abs/2007.16058) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Regularization Shortcomings for Continual Learning](https://arxiv.org/abs/1912.03049) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Rehearsal-Free Continual Learning over Small Non-I.I.D. Batches](https://arxiv.org/abs/1907.03799) | 2020 | CVPR Workshop | — | — | Metadata verified | curated_label |
 | [Reinforcement Learning for Test Case Prioritization](https://arxiv.org/abs/2011.01834) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [River: machine learning for streaming data in Python](https://arxiv.org/abs/2012.04740) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -101,7 +103,6 @@
 | [Adaptive Online Planning for Continual Lifelong Learning](https://arxiv.org/abs/1912.01188) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive Scheduling for Multi-Task Learning](https://arxiv.org/abs/1909.06434) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Distributed Incremental Update Scheme for Probability Distribution of Wind Power Forecast Error](https://arxiv.org/abs/1905.06420) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adversarial Feature Alignment: Avoid Catastrophic Forgetting in Incremental Task Lifelong Learning](https://doi.org/10.1162/neco_a_01232) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adversarially robust transfer learning](https://arxiv.org/abs/1905.08232) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A fast online cascaded regression algorithm for face alignment](https://arxiv.org/abs/1905.04010) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Framework for On-line Learning of Underwater Vehicles Dynamic Models](https://arxiv.org/abs/1903.05355) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Incremental learning of environment interactive structures from trajectories of individuals](https://arxiv.org/abs/1909.03980) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Learning of Motion Primitives for Pedestrian Trajectory Prediction at Intersections](https://arxiv.org/abs/1911.09476) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Learning Techniques for Semantic Segmentation](https://arxiv.org/abs/1907.13372) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incremental Learning Using a Grow-and-Prune Paradigm with Efficient Neural Networks](https://arxiv.org/abs/1905.10952) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

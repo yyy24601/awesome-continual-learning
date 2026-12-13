@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Preserving Commonsense Knowledge from Pre-trained Language Models via Causal Inference](https://arxiv.org/abs/2306.10790) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Preserving Locality in Vision Transformers for Class Incremental Learning](https://arxiv.org/abs/2304.06971) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Preserving Pre-trained Features Helps Calibrate Fine-tuned Language Models](https://arxiv.org/abs/2305.19249) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Preventing Catastrophic Forgetting in Continual Learning of New Natural Language Tasks](https://arxiv.org/abs/2302.11074) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Preventing Zero-Shot Transfer Degradation in Continual Learning of Vision-Language Models](https://arxiv.org/abs/2303.06628) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Primal Dual Continual Learning: Balancing Stability and Plasticity through Adaptive Memory Allocation](https://arxiv.org/abs/2310.00154) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -201,6 +204,3 @@
 | [Wakening Past Concepts without Past Data: Class-Incremental Learning from Online Placebos](https://arxiv.org/abs/2310.16115) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Wake-Sleep Consolidated Learning](https://arxiv.org/abs/2401.08623) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [WeaverBird: Empowering Financial Decision-Making with Large Language Model, Knowledge Base, and Search Engine](https://arxiv.org/abs/2308.05361) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What A Situated Language-Using Agent Must be Able to Do: A Top-Down Analysis](https://arxiv.org/abs/2302.08590) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [What Can AutoML Do For Continual Learning?](https://arxiv.org/abs/2311.11963) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [When Learning Is Out of Reach, Reset: Generalization in Autonomous Visuomotor Reinforcement Learning](https://arxiv.org/abs/2303.17600) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

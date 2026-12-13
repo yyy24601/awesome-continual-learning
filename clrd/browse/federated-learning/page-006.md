@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Modality-specific Encoders and Partially Personalized Fusion Decoder for Multimodal Brain Tumor Segmentation](https://doi.org/10.1016/j.media.2025.103759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Mortgage Default Modelling with Encrypted Aggregation: An Out-of-Time Evaluation of Probability Recalibration under Delayed Labels](https://doi.org/10.5281/zenodo.25114544) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Federated Multilingual Speech-LLMs: Architecture and Aggregation Strategy Benchmarking](https://arxiv.org/abs/2609.23825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Naive Bayes with Real Mixture of Gaussians and Institutional Governance Regularization for Network Intrusion Detection](https://arxiv.org/abs/2605.18647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Nested Learning: Collaborative Training of Self-Referential Memories for Test-Time Adaptation](https://arxiv.org/abs/2605.16350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Generative AI and Federated Learning for Intrusion Detection Systems: A Survey](https://arxiv.org/abs/2607.01305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Genetic Algorithm-Optimized Federated Learning for Privacy-Aware Water Potability Classification](https://doi.org/10.48084/etasr.21275) | 2026 | Engineering Technology &amp; Applied Science Research | — | — | Metadata verified | metadata_api |
 | [GEN-Guard: Correcting Generalization Failures for Deployable Federated Surgical AI](https://doi.org/10.1007/s11548-026-03713-0) | 2026 | International Journal of Computer Assisted Radiology and Surgery | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [GENMETA-Lite: A Fast and Flexible Approach to Federated Learning with Disparate Covariate Information Across Studies](https://arxiv.org/abs/2611.19154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geographically Regularized AUC-Maximizing Personalized Federated Learning](https://arxiv.org/abs/2609.08379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

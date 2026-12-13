@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Detection and Identification of Penguins Using Appearance and Motion Features](https://arxiv.org/abs/2603.03603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DGCPath: Distribution-Aware Generative Contrastive Framework for Self-supervised Path Representation Learning -- Extended Version](https://arxiv.org/abs/2609.07316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DIA-CLIP: a universal representation learning framework for zero-shot DIA proteomics](https://arxiv.org/abs/2602.01772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diagnosis-Conditioned Spatial Gating and Decoder-Level Supervised Contrastive Learning for Radiology Report Generation](https://arxiv.org/abs/2610.04159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DialogueSidon: Recovering Full-Duplex Dialogue Tracks from In-the-Wild Dialogue Audio](https://arxiv.org/abs/2604.09344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Frequency-Corrupt Based Graph Self-Supervised Learning](https://arxiv.org/abs/2604.15699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From 2.1M Hours of Raw Broadcast Audio to Finnish Speech SSL: Confidence Filtering and Architectural Analysis at Scale](https://arxiv.org/abs/2610.13102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Alignment to Prediction: A Study of Self-Supervised Learning and Predictive Representation Learning](https://arxiv.org/abs/2604.13518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From buildings to blocks: Graph contrastive learning for integrated urban architectural morphology classification](https://doi.org/10.1016/j.foar.2025.11.004) | 2026 | Frontiers of Architectural Research | — | — | Metadata verified | metadata_api |
-| [From Codebase to Culprit (C2C): Reducing the Search Space for Bugs with Semantic Retrieval and Hierarchical Reinforcement Learning](https://arxiv.org/abs/2609.38402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

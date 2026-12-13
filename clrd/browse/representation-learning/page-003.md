@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BiST: A Gold Standard Bangla-English Bilingual Corpus for Sentence Structure and Tense Classification with Inter-Annotator Agreement](https://arxiv.org/abs/2604.04708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bi-TEAM: A Unified Cross-Scale Representation Learning Framework for Chemically Modified Biomolecules](https://arxiv.org/abs/2603.01873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Blind Dexterous Grasping via Real2Sim2Real Tactile Policy Learning](https://arxiv.org/abs/2606.11767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BMdataset: A Musicologically Curated LilyPond Dataset](https://arxiv.org/abs/2604.10628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Data and code for Building AI-Ready Data for Reticular Chemistry: Units, Labels and Leakage-Aware Evaluation](https://doi.org/10.5281/zenodo.25059338) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Data-Driven Decoding of Russell&#x27;s Circumplex Model of Affect](https://arxiv.org/abs/2606.16843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Driven Generation of Neutron Star Equations of State Using Variational Autoencoders](https://arxiv.org/abs/2601.21231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Driven Variational Basis Learning Beyond Neural Networks: A Non-Neural Framework for Adaptive Basis Discovery](https://arxiv.org/abs/2605.05221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

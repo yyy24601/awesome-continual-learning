@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CoMIR: Contrastive Multimodal Image Representation for Registration](https://proceedings.neurips.cc/paper_files/paper/2020/hash/d6428eecbe0f7dff83fc607c5044b2b9-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Contrastive Learning for Unpaired Image-to-Image Translation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/792_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Contrastive learning of global and local features for medical image segmentation with limited annotations](https://proceedings.neurips.cc/paper_files/paper/2020/hash/949686ecef4ee20a62d16b4a2d7ccca3-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Contrastive Multiview Coding](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/1453_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -69,6 +70,7 @@
 | [PePESeg3D: Perception Prior Enhances Multi-Scale Segmentation for 3D Gaussian Splatting](https://doi.org/10.5244/c.40.148) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [STAR: Skeletal Token Alignment and Rearrangement for Interaction Recognition](https://doi.org/10.1109/tmm.2026.3660144) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Zero-Shot Respiratory Sound Classification through LLM-Augmented Audio-Text Alignment](https://doi.org/10.21437/interspeech.2026-2235) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ACE: Anatomically Consistent Embeddings in Composition and Decomposition](https://doi.org/10.1109/wacv61041.2025.00376) | 2025 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Intent Propagation Contrastive Collaborative Filtering](https://doi.org/10.1109/tkde.2025.3543241) | 2025 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-Supervised Model Adaptation for Multimodal Semantic Segmentation](https://doi.org/10.1007/s11263-019-01188-y) | 2019 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Test-time Adaptation for Point Cloud Denoising under Unseen Noise](https://doi.org/10.1016/j.cad.2026.104182) | 2027 | Computer-Aided Design | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [An Initial Exploration of Contrastive Prompt Tuning to Generate Energy-Efficient Code](https://arxiv.org/abs/2604.02352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Investigation of the Relation Between Immersion and Learning Across Three Domains](https://arxiv.org/abs/2603.01644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Annotation-Free Representation Learning for Polyp Retrieval in Colonoscopy Videos](https://arxiv.org/abs/2610.39648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Anomalous Sound Detection Meets Noise-Aware Self-Supervised Learning](https://arxiv.org/abs/2608.00447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A novel FFT and stacked co-attention mechanism to enhance the semantics of sentence representations](https://doi.org/10.1080/0952813x.2026.2772898) | 2026 | Journal of Experimental &amp; Theoretical Artificial Intelligence | — | — | Metadata verified | metadata_api |

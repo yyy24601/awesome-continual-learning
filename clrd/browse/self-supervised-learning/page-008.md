@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Modulation Consistency-based Contrastive Learning for Self-Supervised Automatic Modulation Classification](https://arxiv.org/abs/2605.11875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MoEMB: Scaling Universal Multimodal Embeddings with Efficient Mixture-of-Experts Models](https://arxiv.org/abs/2609.08663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOMENTA: Mixture-of-Experts Over Multimodal Embeddings with Neural Temporal Aggregation for Misinformation Detection](https://arxiv.org/abs/2604.16172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Moment-guided edge sampling](https://arxiv.org/abs/2609.30472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Momentum-Guided Semantic Forecasting (MoFore) for Self-Supervised Video Representation Learning](https://arxiv.org/abs/2606.14765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Post-Operative Glioma Segmentation via Loss Stabilization, Normalization and Subspace Attention](https://arxiv.org/abs/2607.22749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PPG-LM: A Photoplethysmography-Language Model with Multi-Level Clinical Alignment](https://arxiv.org/abs/2609.33516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting Cognitive Tasks from Single-Channel EEG through Task-Semantic Alignment](https://arxiv.org/abs/2610.15104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prediction-Layer Branch Calibration for Multimodal Sentiment Analysis](https://arxiv.org/abs/2609.37100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predictive Reasoning with Augmented Anomaly Contrastive Learning for Compositional Visual Relations](https://arxiv.org/abs/2603.01125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

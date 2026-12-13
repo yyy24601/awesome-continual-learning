@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GeoFormer: A Lightweight Swin Transformer for Joint Building Height and Footprint Estimation from Sentinel Imagery](https://arxiv.org/abs/2602.09932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Glass Surface Detection Grounded in 3D Visual Geometry](https://arxiv.org/abs/2608.26752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GMF-EDPS: Emotion-Guided Decision Prediction from Physiological Signals via Gated Multimodal Fusion](https://doi.org/10.21203/rs.3.rs-11469010/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Goal-oriented Navigation Instruction Generation with Tour Video Priors](https://arxiv.org/abs/2608.08596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient-Based Latent Decomposition Reveals Mechanisms of Feature Degradation in Weakly Supervised Mammography](https://arxiv.org/abs/2607.24835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -160,7 +162,7 @@
 | [Robust Multi-Task Learning for Principal Component Analysis](https://arxiv.org/abs/2609.20733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RoCo Challenge at AAAI 2026: Benchmarking Robotic Collaborative Manipulation for Assembly Towards Industrial Automation](https://arxiv.org/abs/2603.15469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RxnNano:Training Compact LLMs for Chemical Reaction and Retrosynthesis Prediction via Hierarchical Curriculum Learning](https://arxiv.org/abs/2603.02215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scene-Conditioned Relation Routing for urban cellular activity forecasting](https://arxiv.org/abs/2609.20209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scene-Conditioned Relation Routing for urban cellular activity forecasting](https://doi.org/10.1109/smc63593.2026.11788770) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [scMTNI: Leveraging cellular trajectory and context to infer dynamic GRNs from single-cell multi-omics data](https://arxiv.org/abs/2607.01508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Second-order Methods for Multiobjective Composite Optimization: Preconditioning Strategies, Subspace Variants and Inexact Solutions](https://arxiv.org/abs/2606.26792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SeerGuard: A Safety Framework for Mobile GUI Agents via World Model Prediction](https://arxiv.org/abs/2607.15550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -178,7 +180,6 @@
 | [Short-Term Three-Phase Voltage Forecasting with EVD-Guided Multi-Task Mixture-of-Experts](https://doi.org/10.3390/en19246021) | 2026 | Energies | — | — | Metadata verified | metadata_api |
 | [Sim-MSTNet: sim2real based Multi-task SpatioTemporal Network Traffic Forecasting](https://arxiv.org/abs/2601.21384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SMART: A Spectral Transfer Approach to Multi-Task Learning](https://arxiv.org/abs/2604.20161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SMES: Towards Scalable Multi-Task Recommendation via Expert Sparsity](https://arxiv.org/abs/2602.09386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatial Multi-Task Learning for Breast Cancer Molecular Subtype Prediction from Single-Phase DCE-MRI](https://arxiv.org/abs/2601.07001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatio-Temporal Uncertainty-Modulated Physics-Informed Neural Networks for Solving Hyperbolic Conservation Laws with Strong Shocks](https://doi.org/10.1016/j.enganabound.2026.106971) | 2026 | Engineering Analysis with Boundary Elements | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [STProtein: predicting spatial protein expression from multi-omics data](https://arxiv.org/abs/2602.05811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [The Geometry of Multitask Learning: Sharp Rates for Shared Subspace Estimation](https://arxiv.org/abs/2610.40713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Information-Theoretic Benefit of Shared Representations under Orthogonality Constraints](https://arxiv.org/abs/2606.16028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The role of spatial context and multitask learning in the detection of organic and conventional farming systems based on Sentinel-2 time series](https://arxiv.org/abs/2603.24552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Three-Dimensional Passive Localization with a Deep-Sea Horizontal Line Array Using Cross-Branch Residual Mapping](https://doi.org/10.3390/jmse14242399) | 2026 | Journal of Marine Science and Engineering | — | — | Metadata verified | metadata_api |

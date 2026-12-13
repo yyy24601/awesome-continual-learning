@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity](https://arxiv.org/abs/2612.15336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Rethinking Knowledge Distillation for Diffusion Language Models](https://arxiv.org/abs/2611.33670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking LLM Pruning via Test-Time Scaling](https://arxiv.org/abs/2611.01133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Neural Nonlinearity as Gating](https://arxiv.org/abs/2607.03148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Reverse KL as Adaptive Entropy Distillation](https://arxiv.org/abs/2608.14685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -86,7 +88,6 @@
 | [SITA: Learning Speaker-Invariant and Tone-Aware Speech Representations for Low-Resource Tonal Languages](https://arxiv.org/abs/2601.09050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SkillFusion: Towards Reliable Multi-Skill Composition for LLM Agents](https://arxiv.org/abs/2610.15481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SLaB: Sparse-Lowrank-Binary Decomposition for Efficient Large Language Models](https://arxiv.org/abs/2604.04493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SLAD : Shared LoRA Adapters for Task Specific Distillation](https://arxiv.org/abs/2605.29726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SlimDiffSR: Toward Lightweight and Efficient Remote Sensing Image Super-Resolution via Diffusion Model Distillation](https://arxiv.org/abs/2605.02198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Slim Foundation Models for Latency-Critical Recommendation Serving](https://arxiv.org/abs/2611.11013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SlimQwen: Exploring the Pruning and Distillation in Large MoE Model Pre-training](https://arxiv.org/abs/2605.08738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -125,12 +126,11 @@
 | [SPEAR: Distilling Domain-Adaptive Reasoning Skeletons via Sequential Symbolic Alignment in Reinforcement Learning](https://arxiv.org/abs/2608.26550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spectral-Aligned Pruning for Universal Error-Correcting Code Transformers](https://arxiv.org/abs/2602.01602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spectral Geometry for Deep Learning: Compression and Hallucination Detection via Random Matrix Theory](https://arxiv.org/abs/2601.17357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral Outliers Reveal Dominant Learned Structure in Transformer Attention](https://arxiv.org/abs/2608.07921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpikeLogBERT: Energy-Efficient Log Parsing Using Spiking Transformer Networks](https://arxiv.org/abs/2606.31781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpikeOPD: Stable On-Policy Distillation for Autoregressive Spiking Language Models](https://arxiv.org/abs/2608.27857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPQ: An Ensemble Technique for Large Language Model Compression](https://arxiv.org/abs/2602.18420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPRKD: Effective Knowledge Distillation for Deep Neural Networks via Saddle Region Approximation](https://arxiv.org/abs/2607.23346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SQuaD-SQL: Efficient Text-to-SQL with Small Language Models via LLM-Guided Knowledge Distillation](https://arxiv.org/abs/2607.08161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SQuaD-SQL: Efficient Text-to-SQL with Small Language Models via LLM-Guided Knowledge Distillation](https://doi.org/10.1109/smc63593.2026.11789205) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SQuaT: Self-Supervised Knowledge Distillation via Student-Aware Quantized Teacher Features](https://arxiv.org/abs/2608.10709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SRA: Selective Residual Adaptation for LLM Reasoning Enhancement](https://arxiv.org/abs/2610.34199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SRA: Span Representation Alignment for Large Language Model Distillation](https://arxiv.org/abs/2605.01205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

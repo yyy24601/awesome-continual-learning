@@ -4,29 +4,29 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Weight-Space Mixture-of-Experts for Implicit Neural Representation Classification](https://arxiv.org/abs/2607.29463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce](https://arxiv.org/abs/2611.30662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WEQA: Wearable hEalth Question Answering with Query-Adaptive Agentic Reasoning](https://arxiv.org/abs/2606.18147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What can artificial intelligence learn from biological nervous systems to achieve greater efficiency, adaptability and robustness?](https://doi.org/10.3389/frai.2026.1964185) | 2026 | Frontiers in Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [What Compact MoE Models Reveal About Coding Harnesses](https://arxiv.org/abs/2611.38385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What MoE Routing Controls: Causal Interventions on Expert Trajectories](https://arxiv.org/abs/2611.22120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What to Protect When You Quantize a Mixture of Experts: Pricing the Router-Preservation Instinct Across Nine MoE Families](https://arxiv.org/abs/2612.13752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What VGGT Knows About Overlap: Probing Geometric Foundation Models for Co-Visibility](https://arxiv.org/abs/2607.09503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When an AI agent makes a mistake in a database, what decides the damage?](https://arxiv.org/abs/2611.30483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When and How to Ask: Dynamic Preference Elicitation Strategies for Conversational Recommendation](https://arxiv.org/abs/2607.06765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Are Experts Misrouted? Counterfactual Routing Analysis in Mixture-of-Experts Language Models](https://arxiv.org/abs/2605.07260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Do Attention Circuits Form? Developmental Trajectories of Capability and Attention-Sink Emergence Across Three 1B-ClassArchitectures](https://arxiv.org/abs/2606.02378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Does Bigger Help? A Controlled Study of LLM Scale for Ontology Learning](https://arxiv.org/abs/2608.31118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Does Context Routing Help? A Systematic Study of Multi-Modal Fusion in Time Series Forecasting](https://arxiv.org/abs/2608.25128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Does Sparse MoE Help in Vision? The Role of Backbone Compute Leverage in Sparse Routing](https://arxiv.org/abs/2605.15484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Efficiency Becomes Fragility: Exploiting Dynamic Routing Vulnerabilities in Adaptive UAV Tracking](https://arxiv.org/abs/2608.03902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Efficiency Becomes Fragility: Exploiting Dynamic Routing Vulnerabilities in Adaptive UAV Tracking](https://doi.org/10.1145/3767308.3835106) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [When LLMs Agree, Are They Right? Auditing Self-Consistency and Cross-Model Agreement as Confidence Signals](https://arxiv.org/abs/2607.08065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Load-Balancing Goes Too Far: Expert Pruning in Over-Dispersed Mixture-of-Experts Models](https://arxiv.org/abs/2609.04453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Text Hijacks Vision: Benchmarking and Mitigating Text Overlay-Induced Hallucination in Vision Language Models](https://arxiv.org/abs/2604.17375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When the Model Said &#x27;No Comment&#x27;, We Knew Helpfulness Was Dead, Honesty Was Alive, and Safety Was Terrified](https://arxiv.org/abs/2602.07381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where Should Optimizer State Live? Tiered State Allocation for Memory-Efficient Mixture-of-Experts Training](https://arxiv.org/abs/2607.19058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Who Should Own the Expert Cache? Kernel-Managed Tiering for Trillion-Parameter MoE Inference](https://arxiv.org/abs/2608.12103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WiFo-E: A Scalable Wireless Foundation Model for End-to-End FDD Precoding in Communication Networks](https://arxiv.org/abs/2601.09186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WiFo-MiSAC: A Wireless Foundation Model for Multimodal Sensing and Communication Integration via Synesthesia of Machines (SoM)](https://arxiv.org/abs/2604.18255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WILD-SAM: Phase-Aware Expert Adaptation of SAM for Landslide Detection in Wrapped InSAR Interferograms](https://arxiv.org/abs/2604.14540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Wireless Federated Multi-Task LLM Fine-Tuning via Sparse-and-Orthogonal LoRA](https://arxiv.org/abs/2602.20492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wireless World Model Toward AI-Native Air Interfaces: A Multimodal Foundation Model forGeneralizable Physical-Layer Intelligence](https://arxiv.org/abs/2612.14476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [WiSDoM: Wireless Sparse Decision Transformer with Mixture-of-Experts for Multi-Task Mobile Network Optimization](https://arxiv.org/abs/2609.00284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WiSP: A Working-Set View of Mixture-of-Experts Serving on Extremely Low-Resource Hardware](https://arxiv.org/abs/2606.21868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -49,7 +49,7 @@
 | [Zenith: Scaling up Ranking Models for Billion-scale Livestreaming Recommendation](https://arxiv.org/abs/2601.21285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ZeRO-Prefill: Zero Redundancy Overheads in MoE Prefill Serving](https://arxiv.org/abs/2605.02960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zeta: Dual Whitening for Matrix Optimization via Coordinate-Adaptive Preconditioning](https://arxiv.org/abs/2606.14187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ZipCCL: Efficient Lossless Data Compression of Communication Collectives for Accelerating LLM Training](https://arxiv.org/abs/2604.27844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ZipCCL: Efficient Lossless Data Compression of Communication Collectives for Accelerating LLM Training](https://doi.org/10.1145/3789240.3829204) | 2026 | Proceedings of the ACM SIGCOMM  Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Z-Loss Backward Geometry in Dense Output Heads and Sparse Routers](https://arxiv.org/abs/2609.16179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ZONOS2 Technical Report](https://arxiv.org/abs/2606.24320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Çok Dilli MoE Modellerinde Unutma Riskinin Kullanım Önceliklerine Göre Yönetimi](https://doi.org/10.5281/zenodo.24992485) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

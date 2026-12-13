@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Accuracy: Assessing Calibration of Geospatial Foundation Models and Their Sensitivity to Distribution Shifts](https://arxiv.org/abs/2608.16614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Activation Alignment: The Geometry of Neural Sensitivity](https://arxiv.org/abs/2605.03222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Adjacent Layers: Graph-Guided Layer Fusion for Compressing Large Language Models](https://arxiv.org/abs/2610.15159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Clumsy Agentic Tool Calling: How Cueing and Spotting Make the Difference](https://arxiv.org/abs/2611.19275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond EER: Multi-Dimensional Evaluation of Information Leakage in Speaker De-Identification](https://doi.org/10.1109/ijcb69177.2026.11800593) | 2026 | IEEE International Joint Conference on Biometrics (IJCB) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Output Matching: Preserving Internal Geometry in NVFP4 LLM Distillation](https://arxiv.org/abs/2606.05682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Representational Similarity: Source-Conditioned Description-Length Gain for Generative Plagiarism Detection and Candidate Source Reranking](https://arxiv.org/abs/2608.03859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Mechanistic Distillation using Attributed Graph Alignment](https://doi.org/10.18130/gdgz-3j19) | 2026 | Libra | — | — | Metadata verified | metadata_api |
 | [Methodological advances for the analysis of electrophysiological brain activity elicited during naturalistic stimulation](https://doi.org/10.3389/fnhum.2026.1982847) | 2026 | Frontiers in Human Neuroscience | — | — | Metadata verified | metadata_api |
 | [Micro–Macro Relations Under Developmental Compression: An Exploratory Study of Representation Drift, Group-Structure Readout, and Predictive Sufficiency](https://doi.org/10.5281/zenodo.23763577) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Minimax and Adaptive Transfer Learning for Sparse Canonical Correlation Analysis](https://arxiv.org/abs/2610.05735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model-intrinsic, Weight-level, and Training-free Spectral Fingerprinting for Large Language Models](https://arxiv.org/abs/2610.30626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Monotone Piecewise-Linear Harmonization of Multitemporal Multispectral Surface Reflectance With Unsupervised Deep Multiview Pseudoinvariant Features Learning](https://arxiv.org/abs/2610.21183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Moral Semantics Survive Machine Translation: Cross-Lingual Evidence from Moral Foundations Corpora](https://doi.org/10.1145/3794786.3830756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adversarial Attacks on Online Learning to Rank with Click Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/820e42f39773c6cbbd875553db45658f-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Attacks on Online Learners: a Teacher-Student Analysis](https://proceedings.neurips.cc/paper_files/paper/2023/hash/46e37aeccafc3b4b697b17b8a36f3b30-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Banker Online Mirror Descent: A Universal Approach for Delayed Online Bandit Learning](https://proceedings.mlr.press/v202/huang23e.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Clip-OGD: An Experimental Design for Adaptive Neyman Allocation in Sequential Experiments](https://proceedings.neurips.cc/paper_files/paper/2023/hash/661d4fda173120a2f119e0319e6bcf97-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [CUDA MPC: A GPU-Native Solver for Model Predictive Control](https://arxiv.org/abs/2608.03051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curriculum-Guided Acquisition of Hierarchical Task Knowledge from LLM-Generated Experience](https://arxiv.org/abs/2610.34677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curvature-Independent Regret Bounds for Distributed Online Optimization on Hadamard Manifolds](https://arxiv.org/abs/2609.13646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Custom Keep-Alive Cache Policies](https://arxiv.org/abs/2603.03091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

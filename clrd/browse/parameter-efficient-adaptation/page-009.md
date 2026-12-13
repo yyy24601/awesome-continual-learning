@@ -4,9 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Why LoRA Resists Label Noise: A Theoretical Framework for Noise-Robust Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2602.00084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WILD-SAM: Phase-Aware Expert Adaptation of SAM for Landslide Detection in Wrapped InSAR Interferograms](https://arxiv.org/abs/2604.14540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WinFLoRA: Incentivizing Client-Adaptive Aggregation in Federated LoRA under Privacy Heterogeneity](https://doi.org/10.1145/3774904.3792295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Wireless Federated Multi-Task LLM Fine-Tuning via Sparse-and-Orthogonal LoRA](https://arxiv.org/abs/2602.20492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WinFLoRA: Incentivizing Client-Adaptive Aggregation in Federated LoRA under Privacy Heterogeneity](https://doi.org/10.1145/3774904.3792295) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Workload Identification with Physical Side Channels for AI Governance](https://arxiv.org/abs/2609.00309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Writing Weights or Training Them? Spatial Reasoning through Weight-Space Programming and Low-Rank Adaptation](https://arxiv.org/abs/2611.27089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [X2HDR: HDR Image Generation in a Perceptually Uniform Space](https://arxiv.org/abs/2602.04814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

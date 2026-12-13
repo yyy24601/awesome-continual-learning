@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OT on the Map: Quantifying Domain Shifts in Geographic Space](https://arxiv.org/abs/2604.16220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Out-of-Distribution Generalization Across Five Directed Graph Families and Tiered Fast-First Scaling to n = 32: Sealed Turing Audits (v12), Chvatal Toughness Obstructions, and Formal Soundness in Lean 4](https://doi.org/10.5281/zenodo.24848386) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Out-of-Distribution Generalization for Neural Physics Solvers](https://arxiv.org/abs/2601.19091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Out-of-Distribution Generalization in Graph Foundation Models](https://arxiv.org/abs/2601.21067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [TaxonRL: Reinforcement Learning with Intermediate Rewards for Interpretable Fine-Grained Visual Reasoning](https://arxiv.org/abs/2603.04380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TDSL: Text-Guided Dual-Stream Learning with CLIP for Generalized Multimodal Face Anti-Spoofing](https://arxiv.org/abs/2612.12860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Teach Me After You Learn It: Lookahead Self-Distillation for RLVR](https://arxiv.org/abs/2610.18256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Test-Time Computing for Referring Multimodal Large Language Models](https://arxiv.org/abs/2602.19505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

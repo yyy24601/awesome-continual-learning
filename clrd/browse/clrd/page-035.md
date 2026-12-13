@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CoVIO: Online Continual Learning for Visual-Inertial Odometry](https://arxiv.org/abs/2303.10149) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CQural: A Novel CNN based Hybrid Architecture for Quantum Continual Machine Learning](https://arxiv.org/abs/2305.09738) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Create and Find Flatness: Building Flat Training Spaces in Advance for Continual Learning](https://arxiv.org/abs/2309.11305) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Cross-Class Feature Augmentation for Class Incremental Learning](https://arxiv.org/abs/2304.01899) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [CSSL-MHTR: Continual Self-Supervised Learning for Scalable Multi-script Handwritten Text Recognition](https://arxiv.org/abs/2303.09347) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CTP: Towards Vision-Language Continual Pretraining via Compatible Momentum Contrast and Topology Preservation](https://arxiv.org/abs/2308.07146) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Incremental Learning on Food Instance Segmentation](https://arxiv.org/abs/2306.15910) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Object Detection with CLIP](https://arxiv.org/abs/2310.08815) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Outlier Detection Modelling Using Streaming Analytics in Finance &amp; Health Care](https://arxiv.org/abs/2305.09907) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Industry Practices for Challenging Autonomous Driving Systems with Critical Scenarios](https://arxiv.org/abs/2305.14146) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [InfoCL: Alleviating Catastrophic Forgetting in Continual Text Classification from An Information Theoretic Perspective](https://arxiv.org/abs/2310.06362) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Information Association for Language Model Updating by Mitigating LM-Logical Discrepancy](https://arxiv.org/abs/2305.18582) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

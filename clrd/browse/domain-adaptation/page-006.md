@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Source Domain Adaptation for Dependency Parsing via In-Depth Feature Transfer](https://doi.org/10.1109/taslpro.2025.3572796) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | metadata_api |
 | [Multi-Source Domain Adaptation via Alignment-Guided Distributionally Robust Learning](https://arxiv.org/abs/2612.14326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Multi-Source Multi-View Graph Domain Adaptation with Hyperbolic Residual Encoding for Cross-Site MDD Identification from rs-fMRI](https://arxiv.org/abs/2607.29531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multispectral Blind Image Super-Resolution for Standing Dead Tree Segmentation](https://arxiv.org/abs/2605.02471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Self-supervised Pretraining of Cell Segmentation Models](https://arxiv.org/abs/2604.10609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Uncalibrated Multi-View Video Anonymization in the Operating Room](https://arxiv.org/abs/2602.02850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Train, Then Buy: Budgeted Adaptation of Hate-Speech Classifiers under Cross-Dataset Shift](https://arxiv.org/abs/2611.37244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantically Compatible Knowledge Distillation for Cross-Domain Object Detection with Vision Foundation Models](https://arxiv.org/abs/2608.20916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

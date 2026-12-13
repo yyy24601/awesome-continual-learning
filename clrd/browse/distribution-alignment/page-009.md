@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sharp mediation analysis with recanting witnesses](https://arxiv.org/abs/2612.15458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Sharp $O(1/k)$ convergence rate for the Sinkhorn algorithm via a local analysis](https://arxiv.org/abs/2606.28973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sharp Sobolev inequalities on minimal immersions via optimal transport](https://arxiv.org/abs/2610.13052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sharp Stability of Brenier Potentials and its Link to Poincaré Inequalities](https://doi.org/10.24350/cirm.v.20550003) | 2026 | Centre International de Rencontres Mathématiques | — | — | Metadata verified | metadata_api |
 | [Sieve Estimation of Optimal Transport Maps from Paired Data in Gaussian Spaces](https://arxiv.org/abs/2609.09089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -22,7 +24,6 @@
 | [Sketch and Text Synergy: Fusing Structural Contours and Descriptive Attributes for Fine-Grained Image Retrieval](https://arxiv.org/abs/2604.15735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SketchFlow: Zero-Shot Vector Sketch Generation via GMM Prior Flow in CLIP Latent Space](https://doi.org/10.1145/3829340.3842307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SkillReason: Reasoning-Enhanced Agent Skill Retrieval for Implicit User Requests](https://arxiv.org/abs/2608.08640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SLAD : Shared LoRA Adapters for Task Specific Distillation](https://arxiv.org/abs/2605.29726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SLAP: Selective Local Vision-Language Alignment for Fish Re-Identification via Partial Optimal Transport](https://arxiv.org/abs/2608.08840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sliced-Regularized Optimal Transport](https://arxiv.org/abs/2604.23944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sliced-Wasserstein Distribution Alignment Loss Improves the Ultra-Low-Bit Quantization of Large Language Models](https://arxiv.org/abs/2601.07878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -32,7 +33,6 @@
 | [Small Cues, Big Consequences: Learning Pivotal Cues for Multimodal Meme Classification](https://arxiv.org/abs/2609.26907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Small noise limit for Entropic Variational Mean-Field Games](https://arxiv.org/abs/2611.27695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations](https://arxiv.org/abs/2612.00963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Smart Transfer: Leveraging Vision Foundation Model for Rapid Building Damage Mapping with Post-Earthquake VHR Imagery](https://arxiv.org/abs/2604.02627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Socialized Detector Learning: Trajectory-Guided and Reciprocal Distillation for Heterogeneous Object Detectors](https://arxiv.org/abs/2608.25836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SODA: Semi On-Policy Black-Box Distillation for Large Language Models](https://arxiv.org/abs/2604.03873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Solution or Skeleton? Distributional Alignment and Mode Switching in Code Language Models](https://arxiv.org/abs/2611.39436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Few-Shot Learning for Text Classification](https://aclanthology.org/2021.emnlp-main.460/) | 2021 | EMNLP | B | A&#42; | Candidate | curated_label |
+| [Continual learning for named entity recognition](https://www.amazon.science/publications/continual-learning-for-named-entity-recognition) | 2021 | AAAI | A | A&#42; | Candidate | curated_label |
+| [Continual learning with filter atom swapping](https://openreview.net/pdf?id=metRpM4Zrcb) | 2021 | ICLR | A | A&#42; | Candidate | curated_label |
+| Contrastive continual learning | 2021 | ICCV | A | A&#42; | Candidate | curated_label |
+| Deep auto-encoders with sequential learning for multimodal dimensional emotion recognition | 2021 | ACM MM | A | A&#42; | Candidate | curated_label |
 | Deep continual learning for emerging emotion recognition | 2021 | ACM MM | A | A&#42; | Candidate | curated_label |
 | [Effect of scale on catastrophic forgetting in neural networks](https://openreview.net/forum?id=GhVS8:yPeEa) | 2021 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Else-Net: Elastic Semantic Network for Continual Action Recognition from Skeleton Data](https://openaccess.thecvf.com/content/ICCV2021/html/Li_Else-Net_Elastic_Semantic_Network_for_Continual_Action_Recognition_From_Skeleton_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -199,8 +204,3 @@
 | [Generalisation in humans and deep neural networks](https://proceedings.neurips.cc/paper_files/paper/2018/hash/0937fb5864ed06ffb59ae5f9b5ed67a9-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [HOUDINI: Lifelong Learning as Program Synthesis](https://proceedings.neurips.cc/paper_files/paper/2018/hash/edc27f139c3b4e4bb29d1cdbc45663f9-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Life-Long Disentangled Representation Learning with Cross-Domain Latent Homologies](https://proceedings.neurips.cc/paper_files/paper/2018/hash/a0afdf1ac166b8652ffe9dee6eac779e-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Low-shot Learning via Covariance-Preserving Adversarial Augmentation Networks](https://proceedings.neurips.cc/paper_files/paper/2018/hash/81448138f5f163ccdba4acc69819f280-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Measuring Catastrophic Forgetting in Neural Networks](https://arxiv.org/abs/1708.02072) | 2018 | AAAI | A | A&#42; | Metadata verified | curated_label |
-| [Memory Aware Synapses: Learning what (not) to forget](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Rahaf_Aljundi_Memory_Aware_Synapses_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Memory Replay GANs: learning to generate images from new categories without forgetting](https://arxiv.org/abs/1809.02058) | 2018 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
-| [Online Structured Laplace Approximations for Overcoming Catastrophic Forgetting](https://proceedings.neurips.cc/paper_files/paper/2018/hash/f31b20466ae89669f9741e047487eb37-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

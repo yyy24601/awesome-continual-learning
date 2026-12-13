@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On the Influence of Momentum Acceleration on Online Learning](https://arxiv.org/abs/1603.04136) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [On the large time behaviour of the solution of an SDE driven by a Poisson Point Process](https://arxiv.org/abs/1602.01325) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Recursion-Free Online Multiple Incremental/Decremental Analysis Based on Ridge Support Vector Learning](https://arxiv.org/abs/1608.00619) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Regret Bounds for Lifelong Learning](https://arxiv.org/abs/1610.08628) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -26,7 +27,7 @@
 | [A Fast Incremental Gaussian Mixture Model](https://doi.org/10.1371/journal.pone.0139931) | 2015 | PLOS ONE | — | — | Metadata verified | metadata_api |
 | [An Empirical Investigation of Catastrophic Forgetting in Gradient-Based Neural Networks](https://arxiv.org/abs/1312.6211) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Asynchronous adaptive networks](https://arxiv.org/abs/1511.09180) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Attending to lifelong learning skills through guided reflection in a physics class](https://doi.org/10.1119/1.4930083) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Attending to lifelong learning skills through guided reflection in a physics class](https://doi.org/10.1119/1.4930083) | 2015 | American Journal of Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distilling the knowledge in a neural network](https://arxiv.org/abs/1503.02531) | 2015 | Jeff Dean. arXiv | — | — | Metadata verified | curated_label |
 | [Diverse Large-Scale ITS Dataset Created from Continuous Learning for Real-Time Vehicle Detection](https://arxiv.org/abs/1510.02055) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dual Memory Architectures for Fast Deep Learning of Stream Data via an Online-Incremental-Transfer Strategy](https://arxiv.org/abs/1506.04477) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -57,7 +58,6 @@
 | [Active Mining of Parallel Video Streams](https://arxiv.org/abs/1405.3382) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An agent-driven semantical identifier using radial basis neural networks and reinforcement learning](https://doi.org/10.13140/2.1.1446.7843) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Plug&amp;Play P300 BCI Using Information Geometry](https://arxiv.org/abs/1409.0107) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Attending to experimental physics practices and lifelong learning skills in an introductory laboratory course](https://doi.org/10.1119/1.4955147) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Diffusion-Based Adaptive Distributed Detection: Steady-State Performance in the Slow Adaptation Regime](https://arxiv.org/abs/1401.5742) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ICE: Enabling Non-Experts to Build Models Interactively for Large-Scale Lopsided Problems](https://arxiv.org/abs/1409.4814) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Learning of Event Definitions with Inductive Logic Programming](https://arxiv.org/abs/1402.5988) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

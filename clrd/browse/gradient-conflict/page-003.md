@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedSmoothLoRA: Toward Smoother and Faster Convergence in Federated Low-Rank Adaptation](https://arxiv.org/abs/2605.29460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSurrogate: Backdoor Defense in Federated Learning via Layer Criticality and Surrogate Replacement](https://arxiv.org/abs/2605.11122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedWeave: Rethinking the Unit of Specialization in Heterogeneous Federated MoE-LoRA](https://arxiv.org/abs/2607.26618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-for-Many Personalized Federated Learning](https://arxiv.org/abs/2603.11992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finding Structure in Continual Learning](https://arxiv.org/abs/2602.04555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Multi-objective optimization of gradient obstacle channels for enhanced electrochemical performance of solid oxide fuel cells](https://doi.org/10.1007/s11581-026-07675-w) | 2026 | Ionics | — | — | Metadata verified | metadata_api |
 | [Multi-objective Optimization of Hybrid Photovoltaic-Wind Microgrids under Sahelian Climatic Conditions: Application to the Tafaghatt Mini-Grid, Niger](https://doi.org/10.9734/psij/2026/v30i61013) | 2026 | Physical Science International Journal | — | — | Metadata verified | metadata_api |
 | [Multi-objective optimization of machining parameters for drilling LM5/ZrO2/Gr composites by grey relational analysis](https://doi.org/10.1186/s40712-026-00663-y) | 2026 | Journal of Materials Science Materials in Engineering | — | — | Metadata verified | metadata_api |
-| [Multi objective optimization of process variables using grey relational analysis for drilling of hybrid composites (LM6/B4C/fly ash)](https://doi.org/10.1016/j.matpr.2024.04.062) | 2026 | Materials Today: Proceedings | — | — | Metadata verified | metadata_api |
-| [Multi-objective optimization through NSGA-II of the functional resilience of seismically isolated hospitals](https://doi.org/10.1016/j.rcns.2026.12.001) | 2026 | Resilient Cities and Structures | — | — | Metadata verified | metadata_api |

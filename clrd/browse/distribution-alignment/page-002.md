@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A combinatorial Approach to $α$-Ricci and Lin-Lu-Yau Ricci curvatures on Graphs](https://arxiv.org/abs/2606.24261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comparative Analysis of CT Degradation for LDCT Nodule Classification using Radiomics](https://arxiv.org/abs/2605.12164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Controllability Gramain Shaping with LMI Constraints under Bures--Wasserstein Distance](https://arxiv.org/abs/2608.19754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A convex numerical scheme for the Evans-Gangbo transport-density system, in one, two, and three dimensions](https://arxiv.org/abs/2609.29987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Acoustic Image Source Interpolation with Optimal Transport Barycenter](https://arxiv.org/abs/2609.15981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Bolbosh: Script-Aware Flow Matching for Kashmiri Text-to-Speech](https://arxiv.org/abs/2603.07513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BoneFusion: Optimal transport-guided cross-modal alignment for CT and point cloud segmentation of bone metastases](https://doi.org/10.1016/j.inffus.2026.104560) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
 | [Boundary $ C^{2, γ} $ regularity for optimal transport potentials under the A3s MTW condition](https://arxiv.org/abs/2611.24027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Branched Optimal Transport Amortization](https://arxiv.org/abs/2609.15072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Branched Optimal Transport for Stimulus to Reaction Brain Mapping](https://arxiv.org/abs/2603.19751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

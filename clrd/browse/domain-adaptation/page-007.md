@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Semantically Compatible Knowledge Distillation for Cross-Domain Object Detection with Vision Foundation Models](https://arxiv.org/abs/2608.20916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic-guided dual-space adversarial graph neural network for unsupervised domain adaptation on heterogeneous graphs](https://doi.org/10.1016/j.asoc.2026.116973) | 2026 | Applied Soft Computing | — | — | Metadata verified | metadata_api |
 | [Semantic Prism: Generative Segmentation with an Explicit Semantic-Image Interface](https://arxiv.org/abs/2608.11537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantics of Subterfuge: Benchmarking Legal Deception Detection Against General-domain State-of-the-Art](https://arxiv.org/abs/2607.29066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -13,7 +14,6 @@
 | [SerpentFlow: Generative Unpaired Domain Alignment via Shared-Structure Decomposition](https://arxiv.org/abs/2601.01979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Severity-Channel Conditioning: An Injection-Level Study for Consumer-Device Deblurring](https://arxiv.org/abs/2610.24599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SFDATrack: Generalized Source-Free Domain Adaptive Tracking Under Adverse Weather Conditions](https://arxiv.org/abs/2607.00369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SfMamba: Efficient Source-Free Domain Adaptation via Selective Scan Modeling](https://arxiv.org/abs/2601.08608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [S-GRPO: Unified Post-Training for Large Vision-Language Models](https://arxiv.org/abs/2604.16557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SHAPE: Structure-aware Hierarchical Unsupervised Domain Adaptation with Plausibility Evaluation for Medical Image Segmentation](https://arxiv.org/abs/2603.21904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ShobdoSetu: A Data-Centric Framework for Bengali Long-Form Speech Recognition and Speaker Diarization](https://arxiv.org/abs/2603.19256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -40,7 +40,7 @@
 | [SPEAR: Distilling Domain-Adaptive Reasoning Skeletons via Sequential Symbolic Alignment in Reinforcement Learning](https://arxiv.org/abs/2608.26550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPGen: Stochastic scanpath generation for paintings using unsupervised domain adaptation](https://arxiv.org/abs/2602.22049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPG: Sparse-Projected Guides with Sparse Autoencoders for Zero-Shot Anomaly Detection](https://arxiv.org/abs/2604.02871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SQuaD-SQL: Efficient Text-to-SQL with Small Language Models via LLM-Guided Knowledge Distillation](https://arxiv.org/abs/2607.08161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SQuaD-SQL: Efficient Text-to-SQL with Small Language Models via LLM-Guided Knowledge Distillation](https://doi.org/10.1109/smc63593.2026.11789205) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Stabilizing In-Context Multi-Source Domain Adaptation for Biomedical Images Through Controls](https://doi.org/10.5281/zenodo.24710928) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [STaG: Human-Annotation-Free Unsupervised Domain Adaptation for Text-Based Person Retrieval](https://arxiv.org/abs/2611.18172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [STDA-Net: Spectrogram-Based Domain Adaptation for cross-dataset Sleep Stage Classification](https://arxiv.org/abs/2605.06736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -73,7 +73,7 @@
 | [Take It or Leave It: Intent-Controlled Partial Optimal Transport](https://arxiv.org/abs/2605.20030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Taming Noise-Induced Prototype Degradation for Privacy-Preserving Personalized Federated Fine-Tuning](https://arxiv.org/abs/2604.27833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TAMUSA-Chat: A Domain-Adapted Large Language Model Conversational System for Research and Responsible Deployment](https://arxiv.org/abs/2603.09992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TAPE: A two-stage parameter-efficient adaptation framework for foundation models in OCT-OCTA analysis](https://arxiv.org/abs/2604.04571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TAPE: A two-stage parameter-efficient adaptation framework for foundation models in OCT-OCTA analysis](https://doi.org/10.1109/isbi61048.2026.11516023) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Taramandal-GPT: Enhancing Astrodynamics Problem-Solving with Knowledge Retrieval and Structured Thinking](https://arxiv.org/abs/2609.24246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TC-ADA: One-Shot Active Domain Adaptation for Semantic Segmentation](https://arxiv.org/abs/2609.33432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teacher-Student Structure for Domain Adaptation in Ensemble Audio-Visual Video Deepfake Detection](https://doi.org/10.1109/tai.2025.3642217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

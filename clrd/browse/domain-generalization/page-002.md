@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [iFuzz-Meta: An Interpretable Fuzzy Learning Framework Bridging Top-Down and Bottom-Up Knowledge Integration](https://doi.org/10.1109/tfuzz.2026.3683688) | 2026 | IEEE Transactions on Fuzzy Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving domain generalization via enhanced style transfer incorporating PCA](https://doi.org/10.1016/j.patcog.2025.112171) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [REVELIO: Multimodal Task Load Estimation for Cross-Domain Generalization](https://doi.org/10.1080/10447318.2026.2766765) | 2026 | International Journal of Human-Computer Interaction | B | — | Conflict | metadata_api |
 | [Text domain generalization via domain fuzzification and fuzzy relation-aware contrastive learning](https://doi.org/10.1016/j.patcog.2026.114327) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [CorteXforge: Scenario-Based RF Dataset Generation on Real Testbeds](https://arxiv.org/abs/2610.26999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coupled Cluster con MōLe: Molecular Orbital Learning for Neural Wavefunctions](https://arxiv.org/abs/2602.20232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CPR for LLMs: Critical-Point Routing against Catastrophic Forgetting in Domain Adaptation](https://arxiv.org/abs/2608.30158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CREDENCE: Claim Reduction for Decomposition &amp; Enhanced Credibility -- Semantic Metrics and Convergence Analysis](https://arxiv.org/abs/2606.19819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

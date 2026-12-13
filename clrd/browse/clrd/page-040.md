@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Predicting Stress in Remote Learning via Advanced Deep Learning Technologies](https://arxiv.org/abs/2109.11076) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Preserving Earlier Knowledge in Continual Learning with the Help of All Previous Feature Extractors](https://arxiv.org/abs/2104.13614) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Preventing Catastrophic Forgetting and Distribution Mismatch in Knowledge Distillation via Synthetic Data](https://arxiv.org/abs/2108.05698) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Principal Gradient Direction and Confidence Reservoir Sampling for Continual Learning](https://arxiv.org/abs/2108.09592) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Private Language Model Adaptation for Speech Recognition](https://arxiv.org/abs/2110.10026) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Prototype-Guided Memory Replay for Continual Learning](https://arxiv.org/abs/2108.12641) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -156,7 +159,6 @@
 | [An Empirical Investigation Towards Efficient Multi-Domain Language Model Pre-training](https://arxiv.org/abs/2010.00784) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Empirical Study of Incremental Learning in Neural Network with Noisy Training Set](https://arxiv.org/abs/2005.03266) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Neural-Symbolic Framework for Mental Simulation](https://arxiv.org/abs/2008.02356) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [An Incremental Clustering Method for Anomaly Detection in Flight Data](https://doi.org/10.1016/j.trc.2021.103406) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Novel Incremental Cross-Modal Hashing Approach](https://arxiv.org/abs/2002.00677) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Any-Shot Sequential Anomaly Detection in Surveillance Videos](https://arxiv.org/abs/2004.02072) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Applying Incremental Deep Neural Networks-based Posture Recognition Model for Injury Risk Assessment in Construction](https://arxiv.org/abs/2008.01679) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -202,5 +204,3 @@
 | [Compositional Visual Generation and Inference with Energy Based Models](https://arxiv.org/abs/2004.06030) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Compression-aware Continual Learning using Singular Value Decomposition](https://arxiv.org/abs/2009.01956) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Computational principles of intelligence: learning and reasoning with neural networks](https://arxiv.org/abs/2012.09477) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Conditionally Adaptive Multi-Task Learning: Improving Transfer Learning in NLP Using Fewer Parameters &amp; Less Data](https://arxiv.org/abs/2009.09139) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Consequences of Slow Neural Dynamics for Incremental Learning](https://arxiv.org/abs/2012.06694) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

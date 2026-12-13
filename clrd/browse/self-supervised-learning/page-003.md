@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Anomalous Sound Detection Meets Noise-Aware Self-Supervised Learning](https://arxiv.org/abs/2608.00447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A novel FFT and stacked co-attention mechanism to enhance the semantics of sentence representations](https://doi.org/10.1080/0952813x.2026.2772898) | 2026 | Journal of Experimental &amp; Theoretical Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [A Novel Graph Fraud Detector via Grouped Attribute Completion and Confidence-Aware Contrastive Learning](https://arxiv.org/abs/2607.11107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An overview of 3D Vision-Language Models](https://arxiv.org/abs/2609.05583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AntEmbed: Dual-Mode Multimodal Embedding Model for Efficient and Fine-Grained Retrieval](https://arxiv.org/abs/2611.16405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Cheeger--Hodge Contrastive Learning for Structurally Robust Graph Representation Learning](https://arxiv.org/abs/2604.26301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChemCLIP: Bridging Organic and Inorganic Anticancer Compounds Through Contrastive Learning](https://arxiv.org/abs/2603.28575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChemoMAE: Self-Supervised Spectral Representation Learning Reveals Chemical Heterogeneity in Historical Wood](https://arxiv.org/abs/2611.34581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChemVD: Constructing Open-world Reaction Variable Spaces via Hierarchical Contrastive Alignment](https://arxiv.org/abs/2612.12286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Child-Centric Voice Anonymization in Single and Multi-Speaker Speech via Domain-Adapted SSL Models](https://arxiv.org/abs/2606.29897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

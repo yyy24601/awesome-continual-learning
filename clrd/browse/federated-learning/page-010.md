@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Tokenized Reward Systems for Federated Learning: The Privacy vs. Fairness Tradeoff](https://arxiv.org/abs/2611.16065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Aware Two-Stage Federated Learning via Proxy Models for Sub-THz Heterogeneous LEO Communications](https://arxiv.org/abs/2605.04512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Totoro$^+$: An Adaptive and Scalable Edge Federated Learning System](https://doi.org/10.1109/tpds.2026.3696917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward a Sustainable Federated Learning Ecosystem: A Practical Least Core Mechanism for Payoff Allocation](https://arxiv.org/abs/2602.03387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -120,7 +121,6 @@
 | [Wireless Aggregation Latency in Edge Learning with Fractional Power Control](https://arxiv.org/abs/2607.29248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wireless AI Networks: Co-Adapting Communication Resources and Distributed Intelligence](https://arxiv.org/abs/2611.11774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wireless Decentralized Federated Learning via Device Clustering and Inter-Cluster Link Enhancement](https://arxiv.org/abs/2607.08797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Wireless Federated Multi-Task LLM Fine-Tuning via Sparse-and-Orthogonal LoRA](https://arxiv.org/abs/2602.20492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WuJun84048502/sr-wzs: SR-WZS v1.0.0 - Research Code and Experimental Summary Data](https://doi.org/10.5281/zenodo.25034613) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [XAI FL-IDS: A Federated Learning and SHAP-Based Explainable Framework for Distributed Intrusion Detection Systems](https://arxiv.org/abs/2605.19448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XAI-SOH-FL: Enhancing SOH-FL with Adaptive Aggregation and Explainable AI for Intrusion Detection in Heterogeneous IoT](https://arxiv.org/abs/2606.00134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

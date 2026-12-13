@@ -4,6 +4,32 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Calibrated Closed-Form Direct Knowledge Editing in Language Models](https://arxiv.org/abs/2612.06650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Calibrated Evidence Inference With a Small, Permissively Licensed Open Model](https://arxiv.org/abs/2610.07019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CalVLA: Shaping Native Confidence in Vision-Language-Action Policies with Outcome Supervision](https://arxiv.org/abs/2611.00394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Camera3R: Feed-Forward 3D Reconstruction from Heterogeneous Camera Models](https://arxiv.org/abs/2611.13453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can an LLM Repair a Language Model in Weight Space Without Gradient Training?](https://arxiv.org/abs/2611.25613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Language Models Learn While They Think? Testing Gradient Adaptation Across Architectures](https://arxiv.org/abs/2610.33025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can LLMs Predict Polymer Physics Just by Reading Synthesis and Processing Prose?](https://arxiv.org/abs/2605.08255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Local Vision-Language Models improve Activity Recognition over Vision Transformers? -- Case Study on Newborn Resuscitation](https://arxiv.org/abs/2602.12002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can One Adapted Model Do It All? Fine-Tuning Strategy Selection for Customer Support LLMs](https://arxiv.org/abs/2609.27262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives](https://arxiv.org/abs/2612.16160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Capacity over TFLOPS: Memory-Centric Deployment of Large Clinical Language Models on Consumer CPUs](https://arxiv.org/abs/2610.17551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAPER: Circuit-Aware Parameter-Efficient Reasoning in LLMs for Analog Verification](https://arxiv.org/abs/2611.00187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CARA: Capacity-Aware Rank Allocation via Task Affinity for Multi-Task PEFT](https://doi.org/10.1145/3862739.3863272) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
+| [CAREF: Calibration-Aware Regularization for Explanation Faithfulness Without Rationale Supervision](https://arxiv.org/abs/2605.27835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CARE-FL: Federated Fine-Tuning of Multimodal LLMs in Resource-Constrained Edge Networks](https://arxiv.org/abs/2611.06169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CARE-LoRA: Compressed Activation REconstruction for Memory-Efficient LoRA](https://arxiv.org/abs/2607.11940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CASR: Content-Adaptive Neural Super-Resolution Post-Filter for Versatile Video Coding via Low-Rank Overfitting](https://arxiv.org/abs/2609.37328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Catalyzing Informed Residential Energy Retrofit Decisions via Domain-Specific LLM](https://arxiv.org/abs/2602.20181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causally coherent structures in turbulent dynamical systems](https://doi.org/10.1103/16fy-qvdp) | 2026 | Physical Review E | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [C-CoT: Counterfactual Chain-of-Thought with Vision-Language Models for Safe Autonomous Driving](https://arxiv.org/abs/2605.10744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CD-LoRA: Consistency-Driven Low-Rank Adaptation for Multi-Task Fine-Tuning](https://arxiv.org/abs/2608.21909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cells on Autopilot: Adaptive Cell (Re)Selection via Reinforcement Learning](https://doi.org/10.23919/wiopt71098.2026.11568224) | 2026 | 24th International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (WiOpt) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CellxPert: Inference-Time MCMC Steering of a Multi-Omics Single-Cell Foundation Model for In-Silico Perturbation](https://arxiv.org/abs/2605.00930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CeRA: Breaking the Linear Ceiling of Low-Rank Adaptation with Non-linearity Retained at Inference](https://arxiv.org/abs/2602.22911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CERSA: Cumulative Energy-Retaining Subspace Adaptation for Memory-Efficient Fine-Tuning](https://arxiv.org/abs/2605.08174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Certification Frontiers for Gaussian LoRA: Independent Priors, Posterior Risk, and Prediction-Preserving Balancing](https://arxiv.org/abs/2609.32271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CFLoRA: Federated Fine-tuning of LLMs with Complementary Factors for Error-free Aggregation](https://arxiv.org/abs/2609.33147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChainDoRA: Tensor-Train Factorized Weight-Decomposed Low-Rank Adaptation for Parameter-Efficient LLM Fine-Tuning](https://arxiv.org/abs/2609.25058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChainLoRA: Geometry-Preserving Task Vector Merging for Continual Learning in LLMs](https://arxiv.org/abs/2610.00431) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -178,29 +204,3 @@
 | [EG-ARSA: An Expert-Grounded Open Model for Visual Road Safety Auditing in Low-Resource Settings](https://arxiv.org/abs/2608.23563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Embedding Metagenomes via Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2612.07352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Embedding-Space Fingerprinting of LoRA Fine-Tunes: Recovering the Training-Data Domain from the Model Artifact Alone](https://arxiv.org/abs/2611.07610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Encoder Awakening via Adapters: Effective Domain-Adaptive Fine-tuning of Speech-LLMs](https://arxiv.org/abs/2609.17981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EndoComparer: Comparative Surgical Video Question Answering with Pseudo-Siamese Visual Adaptation and Perceive-then-Compare Reasoning](https://arxiv.org/abs/2611.19578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy- and Memory-Efficient PEFT Methods for Personalized On-Device SLMs on Consumer GPUs](https://arxiv.org/abs/2608.04488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced LLM Reasoning by Optimizing Reward Functions with Search-Driven Reinforcement Learning](https://arxiv.org/abs/2605.02073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancement of E-commerce Sponsored Search Relevancy with LLM](https://arxiv.org/abs/2607.03886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Automated Essay Scoring With Three Techniques: Two-Stage Fine-Tuning, Score Alignment, and Self-Training](https://doi.org/10.1109/access.2026.3718177) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Enhancing Efficiency and Performance in Deepfake Audio Detection through Neuron-level Dropin &amp; Neuroplasticity Mechanisms](https://arxiv.org/abs/2603.24343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Law-Enforcement Audio Transcription: A LoRA-Based Adaptation of Whisper for BWC Footage](https://arxiv.org/abs/2607.27245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Linguistic Generalization of VLA: Fine-Tuning OpenVLA via Synthetic Instruction Augmentation](https://arxiv.org/abs/2603.16044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EpiHydra : Robust Multi-Clock Epigenetic Age Estimation via Foundation Model Adaptation](https://doi.org/10.64898/2026.12.08.771391) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
-| [EpiLoRA: Fusing Many LoRA Adapters into Low-Precision GEMMs for Serving and RL](https://arxiv.org/abs/2611.03899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Epistemic Uncertainty for Test-Time Discovery](https://arxiv.org/abs/2605.11328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EPnG: Adaptive Expert Prune-and-Grow for Parameter-Efficient MoE Fine-tuning](https://doi.org/10.1145/3812836.3814761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EulerLoRA: Rank-Driven Jump Dynamics for Calibrated Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2608.01142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Fine-Tuned and Base Language Models in Maternal and Vaccination Healthcare for African Settings](https://arxiv.org/abs/2609.22110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating QLoRA Fine-Tuning of Llama 3.2-3B for Medical Question Answering](https://doi.org/10.7759/s44389-025-00090-8) | 2026 | Cureus Journal of Computer Science | — | — | Metadata verified | metadata_api |
-| [EventFace: Event-Based Face Recognition via Structure-Driven Spatiotemporal Modeling](https://arxiv.org/abs/2604.06782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Events as Triggers for Behavioral Diversity in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2605.12388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evi-Steer: Learning to Steer Biomedical Vision-Language Models through Efficient and Generalizable Evidential Tuning](https://arxiv.org/abs/2605.26292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EvoFoundry: Turning Experience into Enterprise Agent Capability](https://arxiv.org/abs/2612.06629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EvoPref: Multi-Objective Evolutionary Optimization Discovers Diverse LLM Alignments Beyond Gradient Descent](https://arxiv.org/abs/2605.09777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evo-RAD: Navigating Rare Retinal Disease Diagnosis via Self-Evolving Agentic Retrieval](https://arxiv.org/abs/2606.22955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EWC-IA3: Adapter Geometry Determines Forgetting in Continual Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2612.04849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Expert Pyramid Tuning: Efficient Parameter Fine-Tuning for Expertise-Driven Task Allocation](https://arxiv.org/abs/2603.12577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainable Diabetic Retinopathy Classification Using Vision Foundation Models](https://doi.org/10.1007/s44584-026-00015-8) | 2026 | Discover Computer Vision | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Explainable foundation model-based optimization for renal function prediction using retinal fundus images](https://doi.org/10.1186/s12911-026-04003-0) | 2026 | BMC Medical Informatics and Decision Making | — | — | Metadata verified | metadata_api |

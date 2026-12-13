@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DALM: A Domain-Algebraic Language Model via Three-Phase Structured Generation](https://arxiv.org/abs/2604.15593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DARK: Diagonal-Anchored Repulsive Knowledge Distillation for Vision-Language Models under Extreme Compression](https://arxiv.org/abs/2603.05421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven Video Codec with Implicit Neural Representations](https://arxiv.org/abs/2607.15298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAVSS: Distilled Audio-Visual State Space Models](https://arxiv.org/abs/2608.19523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Debias-SparseGPT: Bias-Aware Pruning for Large Language Models](https://arxiv.org/abs/2609.02496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Explicit, Not Longer: What Makes Epistemic Stance Survive Memory Compression](https://arxiv.org/abs/2608.06953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Correlations in Federated Learning: Opportunities and Practical Limitations](https://arxiv.org/abs/2604.14751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the Performance Frontier of Compact Unified Image Generation Models](https://arxiv.org/abs/2608.20334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring the Trade-Off Between Structured Pruning and Fault Tolerance in Deep Neural Networks for Space Applications](https://arxiv.org/abs/2610.03117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Extraction of linearized models from pre-trained networks via knowledge distillation](https://doi.org/10.1587/nolta.2026ncp0002) | 2026 | Nonlinear Theory and Its Applications, IEICE | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

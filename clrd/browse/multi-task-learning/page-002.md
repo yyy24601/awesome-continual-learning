@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning to Relate Depth and Semantics for Unsupervised Domain Adaptation](https://openaccess.thecvf.com/content/CVPR2021/papers/Saha_Learning_To_Relate_Depth_and_Semantics_for_Unsupervised_Domain_Adaptation_CVPR_2021_paper.pdf) | 2021 (hint) | CVPR | A | A&#42; | Candidate | publisher_url_hint |
 | [Online Learning for Auxiliary losses (OL-AUX)&#93;&#42;&#42; Lin, X., Baweja, H., Kantor, G., &amp; Held, D. &#91;Adaptive Auxiliary Task Weighting for Reinforcement Learning](https://papers.nips.cc/paper/2019/hash/0e900ad84f63618452210ab8baae0218-Abstract.html) | 2019 (hint) | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [On the Theory of Transfer Learning: The Importance of Task Diversity](https://proceedings.neurips.cc//paper/2020/file/59587bffec1c7846f3e34230141556ae-Paper.pdf) | 2020 (hint) | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [Pareto Multi-Task Learning](http://papers.nips.cc/paper/9374-pareto-multi-task-learning.pdf) | 2019 (hint) | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
@@ -23,6 +24,7 @@
 | [Domain-generalizable Face Anti-Spoofing with Patch-based Multi-tasking and Artifact Pattern Conversion](https://doi.org/10.1016/j.patcog.2026.113640) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PathRWKV: Enhancing Whole Slide Image Inference with Asymmetric Recurrent Modeling](https://doi.org/10.1109/tmi.2026.3700967) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Revolutionizing Turn-by-Turn Navigation with Cloud-Edge Deep Learning](https://doi.org/10.1109/tits.2026.3662685) | 2026 | IEEE Transactions on Intelligent Transportation Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Tracking Large-scale Shared Bikes with Inertial Motion Learning in GNSS Blocked Environments](https://doi.org/10.1109/tits.2026.3708215) | 2026 | IEEE Transactions on Intelligent Transportation Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transferable Physics-Informed Representations via Closed-Form Head Adaptation](https://doi.org/10.1109/ijcnn69854.2026.11729888) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Knowledge Transfer in Model-Based Reinforcement Learning Agents for Efficient Multi-Task Learning](https://doi.org/10.65109/ikof8512) | 2025 | International Joint Conference on Autonomous Agents and Multiagent Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Metadata-Enhanced Speech Emotion Recognition: Augmented Residual Integration and Co-Attention in Two-Stage Fine-Tuning](https://doi.org/10.1109/icassp49660.2025.10890812) | 2025 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [GCond: Gradient Conflict Resolution via Accumulation-based Stabilization for Large-Scale Multi-Task Learning](https://doi.org/10.1109/access.2026.3673372) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generalizable Multi-Task Learning for Wireless Networks Using Prompt Decision Transformers](https://arxiv.org/abs/2606.04328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Evolutionary Design of Voxel-Based Soft Robots with Provable Optimality](https://arxiv.org/abs/2609.29491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GeoFormer: A Lightweight Swin Transformer for Joint Building Height and Footprint Estimation from Sentinel Imagery](https://arxiv.org/abs/2602.09932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Glass Surface Detection Grounded in 3D Visual Geometry](https://arxiv.org/abs/2608.26752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EcoTTA: Memory-Efficient Continual Test-time Adaptation via Self-distilled Regularization](https://openaccess.thecvf.com/content/CVPR2023/html/Song_EcoTTA_Memory-Efficient_Continual_Test-Time_Adaptation_via_Self-Distilled_Regularization_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Efficient On-device Training via Gradient Filtering](https://openaccess.thecvf.com/content/CVPR2023/html/Yang_Efficient_On-Device_Training_via_Gradient_Filtering_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Efficient Parametric Approximations of Neural Network Function Space Distance](https://proceedings.mlr.press/v202/dhawan23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [EgoObjects: A Large-Scale Egocentric Dataset for Fine-Grained Object Understanding](https://openaccess.thecvf.com/content/ICCV2023/html/Zhu_EgoObjects_A_Large-Scale_Egocentric_Dataset_for_Fine-Grained_Object_Understanding_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Error Sensitivity Modulation based Experience Replay: Mitigating Abrupt Representation Drift in Continual Learning](https://arxiv.org/abs/2302.11344) | 2023 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Exploring Data Geometry for Continual Learning](https://openaccess.thecvf.com/content/CVPR2023/html/Gao_Exploring_Data_Geometry_for_Continual_Learning_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Exploring the Benefits of Training Expert Language Models over Instruction Tuning](https://proceedings.mlr.press/v202/jang23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -141,6 +145,7 @@
 | [VQACL: A Novel Visual Question Answering Continual Learning Setting](https://openaccess.thecvf.com/content/CVPR2023/html/Zhang_VQACL_A_Novel_Visual_Question_Answering_Continual_Learning_Setting_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | Warping the Space: Weight Space Rotation for Class-Incremental Few-Shot Learning | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Adaptive orthogonal projection for batch and online continual learning](https://doi.org/10.1609/aaai.v36i6.20634) | 2022 | AAAI | A | A&#42; | Metadata verified | metadata_api |
+| [AirLoop: Lifelong Loop Closure Detection](https://doi.org/10.1109/icra46639.2022.9811658) | 2022 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ALIFE: Adaptive Logit Regularizer and Feature Replay for Incremental Semantic Segmentation](https://proceedings.neurips.cc/paper_files/paper/2022/hash/5d516fc09b53e9a7fade4fbad703e686-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Anti-retroactive interference for lifelong learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1179_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A simple but strong baseline for online continual learning: Repeated Augmented Rehearsal](https://arxiv.org/abs/2209.13917) | 2022 | NeurIPS | A | A&#42; | Conflict | curated_label |
@@ -199,8 +204,3 @@
 | [Information-theoretic Online Memory Selection for Continual Learning](https://arxiv.org/abs/2204.04763) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Learngene: From Open-World to Your Learning Task](https://arxiv.org/abs/2106.06788) | 2022 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [Learning Bayesian Sparse Networks With Full Experience Replay for Continual Learning](https://openaccess.thecvf.com/content/CVPR2022/html/Yan_Learning_Bayesian_Sparse_Networks_With_Full_Experience_Replay_for_Continual_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Learning curves for continual learning in neural networks: Self-knowledge transfer and forgetting](https://arxiv.org/abs/2112.01653) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Learning Fast, Learning Slow: A General Continual Learning Method based on Complementary Learning System](https://arxiv.org/abs/2201.12604) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Learning from Students: Online Contrastive Distillation Network for General Continual Learning](https://doi.org/10.24963/ijcai.2022/446) | 2022 | IJCAI | B | A&#42; | Metadata verified | metadata_api |
-| [Learning to Imagine: Diversify Memory for Incremental Learning using Unlabeled Data](https://openaccess.thecvf.com/content/CVPR2022/html/Tang_Learning_To_Imagine_Diversify_Memory_for_Incremental_Learning_Using_Unlabeled_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Learning to prompt for continual learning](https://openaccess.thecvf.com/content/CVPR2022/html/Wang_Learning_To_Prompt_for_Continual_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

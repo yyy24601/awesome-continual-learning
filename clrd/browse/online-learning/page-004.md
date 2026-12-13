@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning to Grade Efficiently: A Bandit-Driven Prompt-Selection Framework for Low-Cost LLM Essay Scoring](https://arxiv.org/abs/2608.23814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Price: Interpretable Attribute-Level Models for Dynamic Markets](https://doi.org/10.65109/fjua8337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to target with network interference](https://arxiv.org/abs/2605.27794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Transmit: Volatility-Aware Predictive Communication for Energy-Efficient IoT Networks](https://arxiv.org/abs/2607.19590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [POLAR: Online Learning for LoRA Adapter Caching and Routing in Edge LLM Serving](https://arxiv.org/abs/2604.16583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Policy of Thoughts: Scaling Test-Time Training for LLM Reasoning via Online Policy Evolution](https://arxiv.org/abs/2601.20379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Policy Optimization and Statistical Inference for Online Contextual Matrix Games](https://arxiv.org/abs/2608.17173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Policy Plasticity Matters in Offline-to-Online Reinforcement Learning: Refitting Offline Policies for Online Adaptation](https://arxiv.org/abs/2609.33127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

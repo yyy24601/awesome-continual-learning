@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Industry Practices for Challenging Autonomous Driving Systems with Critical Scenarios](https://arxiv.org/abs/2305.14146) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [InfoCL: Alleviating Catastrophic Forgetting in Continual Text Classification from An Information Theoretic Perspective](https://arxiv.org/abs/2310.06362) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Information Association for Language Model Updating by Mitigating LM-Logical Discrepancy](https://arxiv.org/abs/2305.18582) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Inherit with Distillation and Evolve with Contrast: Exploring Class Incremental Semantic Segmentation Without Exemplar Memory](https://arxiv.org/abs/2309.15413) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [InOR-Net: Incremental 3D Object Recognition Network for Point Cloud Representation](https://arxiv.org/abs/2302.09886) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Instant Continual Learning of Neural Radiance Fields](https://arxiv.org/abs/2309.01811) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -201,6 +204,3 @@
 | [POP: Prompt Of Prompts for Continual Learning](https://arxiv.org/abs/2306.08200) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Practical Insights on Incremental Learning of New Human Physical Activity on the Edge](https://arxiv.org/abs/2308.11691) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Predictive World Models from Real-World Partial Observations](https://arxiv.org/abs/2301.04783) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Preserving Commonsense Knowledge from Pre-trained Language Models via Causal Inference](https://arxiv.org/abs/2306.10790) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Preserving Locality in Vision Transformers for Class Incremental Learning](https://arxiv.org/abs/2304.06971) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Preserving Pre-trained Features Helps Calibrate Fine-tuned Language Models](https://arxiv.org/abs/2305.19249) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

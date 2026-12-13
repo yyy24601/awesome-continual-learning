@@ -84,6 +84,7 @@
 | [Second-Order Smooth Planning with Optimal-Transport Bellman Smoothing](https://proceedings.mlr.press/v306/dam26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [SIMPC: Learning Self-Induced Mirror-Point Consistency for Unsupervised Point Cloud Denoising](https://proceedings.mlr.press/v306/zhang26il.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Sinkhorn Treatment Effects: A Causal Optimal Transport Measure](https://proceedings.mlr.press/v306/agarwal26c.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [SLAD : Shared LoRA Adapters for Task Specific Distillation](https://doi.org/10.1109/cvprf71909.2026.00289) | 2026 | CVPR | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SoftJAX &amp; SoftTorch: Empowering Automatic Differentiation Libraries with Informative Gradients](https://proceedings.mlr.press/v306/paulus26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [SOTAlign: Semi-Supervised Alignment of Unimodal Vision and Language Models via Optimal Transport](https://proceedings.mlr.press/v306/roschmann26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [The Art of Interrogation: Consistency Amplifies Factuality in Spatial Reasoning](https://proceedings.mlr.press/v306/uscidda26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -184,6 +185,7 @@
 | [BAC-TL: Behavior analogical construction transfer learning for P2P network threat detection](https://doi.org/10.1007/s12083-026-02317-4) | 2026 | Peer-to-Peer Networking and Applications | C | — | Metadata verified | metadata_api |
 | [Cross-Domain Distribution Alignment for Segmentation of Private Unannotated 3D Medical Images](https://doi.org/10.1145/3822597) | 2026 | ACM Transactions on Computing for Healthcare | C | — | Metadata verified | metadata_api |
 | [Optimal transport-guided multivariable model for point set matching problems](https://doi.org/10.1016/j.sigpro.2025.110090) | 2026 | Signal Processing | C | — | Metadata verified | metadata_api |
+| [Smart Transfer: Leveraging Vision Foundation Model for Rapid Building Damage Mapping with Post-Earthquake VHR Imagery](https://doi.org/10.1016/j.rse.2026.115744) | 2027 | Remote Sensing of Environment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [3D-Fixer: Coarse-to-Fine In-place Completion for 3D Scenes from a Single Image](https://arxiv.org/abs/2604.04406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D Transport-based Morphometry (3D-TBM) for medical image analysis](https://arxiv.org/abs/2602.07260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [4DGS-JEPA: Temporally Compositional Joint-Embedding Prediction for Dynamic Gaussian Splatting](https://arxiv.org/abs/2609.25036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [A characteristic mapping method for dissipative evolution equations](https://arxiv.org/abs/2611.08261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cognitive Distribution and Behavior-Consistent Framework for Black-Box Attacks on Recommender Systems](https://arxiv.org/abs/2602.10633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Collaborative Multi-Modality Interaction for VLA-based End-to-End Autonomous Driving](https://arxiv.org/abs/2608.20890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A combinatorial Approach to $α$-Ricci and Lin-Lu-Yau Ricci curvatures on Graphs](https://arxiv.org/abs/2606.24261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Comparative Analysis of CT Degradation for LDCT Nodule Classification using Radiomics](https://arxiv.org/abs/2605.12164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

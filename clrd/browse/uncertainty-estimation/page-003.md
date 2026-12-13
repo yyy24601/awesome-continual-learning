@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Calibrating the Uncertainty of Self-Supervised Monocular Depth without Labels](https://arxiv.org/abs/2611.19188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibration and Conformal Prediction for Medical Question Answering in Arabic and English: Evidence from Two Non-Parallel Benchmarks](https://arxiv.org/abs/2611.16821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibration-First Cross-Cohort Multimodal Temporal Learning for Transferable Asthma-Risk Forecasting](https://arxiv.org/abs/2609.35795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibration, Uncertainty Communication, and Deployment Readiness in CKD Risk Prediction: A Framework Evaluation Study](https://arxiv.org/abs/2605.21566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Convolutionally Low-Rank Models with Modified Quantile Regression for Interval Time Series Forecasting](https://arxiv.org/abs/2604.15791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convolution Smoothed Quantile Regression for XGBoost](https://arxiv.org/abs/2608.15290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cooperative contextual MARL for adaptive context selection and uncertainty calibration in station-level EV load forecasting](https://doi.org/10.1016/j.apenergy.2026.129512) | 2026 | Applied Energy | — | — | Metadata verified | metadata_api |
-| [Cooperative UAV and Ground Station for Robust MEC of Dynamic Aquatic IoT: A Generative AI-Enhanced Approach](https://arxiv.org/abs/2611.24466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

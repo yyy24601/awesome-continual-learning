@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection](https://arxiv.org/abs/2612.16458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Granular Ball Guided Stable Latent Domain Discovery for Domain-General Crowd Counting](https://arxiv.org/abs/2603.24106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphThink: Graph-Enhanced LLM Thinking for Long-Horizon Embodied Task Planning](https://arxiv.org/abs/2608.07905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gravity Falls: A Comparative Analysis of Domain-Generation Algorithm (DGA) Detection Methods for Mobile Device Spearphishing](https://arxiv.org/abs/2603.03270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Orchestrating GenAI for Interdisciplinary Research](https://arxiv.org/abs/2609.30588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ORDO: Operation-level Round-aware Dynamic Ordering for MIP Presolve](https://arxiv.org/abs/2610.11294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Orthogonalized Policy Optimization:Policy Optimization as Orthogonal Projection in Hilbert Space](https://arxiv.org/abs/2601.12415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OT on the Map: Quantifying Domain Shifts in Geographic Space](https://arxiv.org/abs/2604.16220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

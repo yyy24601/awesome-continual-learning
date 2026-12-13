@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A New Bi-Objective Model for Resource-Constrained Project Scheduling and Cash Flow Problems with Financial Constraints under Uncertainty: A Case Study](https://doi.org/10.1080/15623599.2026.2669833) | 2026 | International Journal of Construction Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A new dual-population constrained multi-objective evolutionary optimization algorithm with repair constraint handling for structural optimization](https://arxiv.org/abs/2607.12240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Interactive Evolutionary Multiobjective Optimization Algorithm Based on Interpretable Active Preference Learning](https://arxiv.org/abs/2610.35470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An LLM-Assisted Multi-Objective AutoML Framework for Efficient Network Intrusion Detection](https://arxiv.org/abs/2611.28312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An LLM-Enabled Frequency-Aware Flow Diffusion Model for Natural-Language-Guided Power System Scenario Generation](https://arxiv.org/abs/2602.19522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [FedMOA: Federated GRPO for Personalized Reasoning LLMs under Heterogeneous Rewards](https://arxiv.org/abs/2602.00453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedOUI: OUI-Guided Client Weighting for Federated Aggregation](https://arxiv.org/abs/2605.11571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedPF: Accurate Target Privacy Preserving Federated Learning Balancing Fairness and Utility](https://doi.org/10.1109/2575-8411.2026.00039) | 2026 | IEEE 46th International Conference on Distributed Computing Systems (ICDCS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FedSmoothLoRA: Toward Smoother and Faster Convergence in Federated Low-Rank Adaptation](https://arxiv.org/abs/2605.29460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedSurrogate: Backdoor Defense in Federated Learning via Layer Criticality and Surrogate Replacement](https://arxiv.org/abs/2605.11122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

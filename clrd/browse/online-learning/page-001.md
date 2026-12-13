@@ -49,6 +49,7 @@
 | [Towards Optimal Robustness in Learning-Augmented Paging](https://proceedings.mlr.press/v306/chen26gt.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [TTT3R: 3D Reconstruction as Test-Time Training](https://proceedings.iclr.cc/paper_files/paper/2026/hash/530eb593743559fa3c926a1fc1f520e9-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Ultrafast On-Chip Online Learning via Spline Locality in Kolmogorov-Arnold Networks](https://proceedings.mlr.press/v306/hoang26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Unified Meta-Representation and Feedback Calibration for General Disturbance Estimation](https://doi.org/10.1109/icra57385.2026.11696746) | 2026 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Universal Multiclass Transductive Online Learning](https://proceedings.mlr.press/v306/hanneke26b.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [vCache: Verified Semantic Prompt Caching](https://proceedings.iclr.cc/paper_files/paper/2026/hash/9559cd2116de7a8f5672eac3fcd232cc-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [What preferences can - and cannot - predict in multi-agent online learning](https://proceedings.mlr.press/v306/abbadi26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Truly No-Regret Learning in Constrained MDPs](https://proceedings.mlr.press/v235/muller24b.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Understanding Adam Optimizer via Online Learning of Updates: Adam is FTRL in Disguise](https://proceedings.mlr.press/v235/ahn24b.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [What Will My Model Forget? Forecasting Forgotten Examples in Language Model Refinement](https://proceedings.mlr.press/v235/jin24d.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Adversarial Attacks on Online Learning to Rank with Click Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/820e42f39773c6cbbd875553db45658f-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

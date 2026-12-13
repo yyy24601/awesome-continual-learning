@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi objective optimization of process variables using grey relational analysis for drilling of hybrid composites (LM6/B4C/fly ash)](https://doi.org/10.1016/j.matpr.2024.04.062) | 2026 | Materials Today: Proceedings | — | — | Metadata verified | metadata_api |
+| [Multi-objective optimization through NSGA-II of the functional resilience of seismically isolated hospitals](https://doi.org/10.1016/j.rcns.2026.12.001) | 2026 | Resilient Cities and Structures | — | — | Metadata verified | metadata_api |
 | [Multi-Objective Optimization Under Uncertainty of Part Quality in Fused Filament Fabrication](https://doi.org/10.1115/1.4053181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Optimization with Quantum-Annealing-Inspired Algorithms](https://arxiv.org/abs/2604.26477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-objective probabilistic forecast combination for inventory demand](https://arxiv.org/abs/2606.04900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -183,7 +185,6 @@
 | [Spectral Gradient Surgery for Domain-Generalizable Dataset Distillation](https://arxiv.org/abs/2605.18836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Speech Tokenizers are Vulnerable: Transferable Semantic Attack and Robust Tokenizer](https://arxiv.org/abs/2611.14929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Split-parameter federated learning for threat detection across heterogeneous security infrastructures](https://doi.org/10.1007/s43926-026-00520-6) | 2026 | Discover Internet of Things | — | — | Metadata verified | metadata_api |
-| [SRasP: Self-Reorientation Adversarial Style Perturbation for Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2603.05135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SSP-Bench: A Hybrid Data Generation Framework for Safety, Security, and Privacy Evaluation](https://arxiv.org/abs/2609.25352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stable and Budget-Feasible Coalition Formation for Clustered Federated Learning: A Hedonic Potential-Game Approach](https://arxiv.org/abs/2607.26788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Steering Diffusion Models via Class-Contrastive Influence for Few-Shot Medical Classification](https://arxiv.org/abs/2607.12464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Synthetic Network Packet Generation through Statistical Learning and Genetic Algorithms](https://arxiv.org/abs/2606.20864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [System-Level Design of Scalable Fluxonium Quantum Processors with Double-Transmon Couplers](https://arxiv.org/abs/2604.26373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tackling Failure Modes of PINNs and PIKANs Using Conflict-Free Gradients](https://arxiv.org/abs/2609.14841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tailoring Optimization Approaches with Domain Knowledge in Industry Process for Meta-heuristic Development](https://arxiv.org/abs/2611.13940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

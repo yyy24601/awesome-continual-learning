@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedX: Unsupervised Federated Learning with Cross Knowledge Distillation](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/3932_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Fine-tuning Global Model via Data-Free Knowledge Distillation for Non-IID Federated Learning](https://openaccess.thecvf.com/content/CVPR2022/html/Zhang_Fine-Tuning_Global_Model_via_Data-Free_Knowledge_Distillation_for_Non-IID_Federated_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Fishing for User Data in Large-Batch Federated Learning via Gradient Magnification](https://proceedings.mlr.press/v162/wen22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Generalized Federated Learning via Sharpness Aware Minimization](https://proceedings.mlr.press/v162/qu22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -83,6 +84,7 @@
 | [Hijack Vertical Federated Learning Models as One Party](https://doi.org/10.1109/tdsc.2024.3358081) | 2026 | IEEE Transactions on Dependable and Secure Computing | A | — | Metadata verified | metadata_api |
 | [SpecGradFilter: A Spectral Gradient Filtering Framework for Taming Federated Heterogeneity](https://doi.org/10.1109/tpami.2026.3747377) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unlocking In-Context Learning in Audio-Language Models from Decentralized Medical Audio](https://doi.org/10.21437/interspeech.2026-430) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Wireless Federated Multi-Task LLM Fine-Tuning via Sparse-and-Orthogonal LoRA](https://doi.org/10.1109/tmc.2026.3740159) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DeRelayL: Sustainable Decentralized Relay Learning](https://doi.org/10.1109/tmc.2025.3558544) | 2025 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Local Differential Privacy is Not Enough: A Sample Reconstruction Attack against Federated Learning with Local Differential Privacy](https://doi.org/10.1109/tifs.2024.3515793) | 2025 | IEEE Transactions on Information Forensics and Security | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Asymmetric Heterogeneous Federated Learning with Corrupted Clients](https://doi.org/10.1109/tpami.2025.3527137) | 2025 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [AirGC-CD: Gaussian-Circulant Precoding for Exactly Debiasable PAPR Reduction in Over-the-Air Federated Learning](https://arxiv.org/abs/2609.23084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AirPASS: Over-the-Air Federated Learning via Pinching Antenna Systems](https://arxiv.org/abs/2607.06768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Air-Plan: Query-Optimized Topology Selection for Over-the-Air Decentralized Federated Learning](https://arxiv.org/abs/2607.04254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AI Security Research Should Better Incentivize Defense Research](https://arxiv.org/abs/2605.23448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Large-Dimensional Analysis of Least-Squares Federated Learning via Generalized Total Variation Minimization](https://arxiv.org/abs/2610.20075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

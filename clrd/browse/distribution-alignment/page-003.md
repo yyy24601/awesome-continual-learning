@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Branched Optimal Transport Amortization](https://arxiv.org/abs/2609.15072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Branched Optimal Transport for Stimulus to Reaction Brain Mapping](https://arxiv.org/abs/2603.19751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Branching Pattern Modeling: A Geometric Measure Theory Approach](https://arxiv.org/abs/2611.13338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breakdown properties of optimal transport maps: general transportation costs](https://arxiv.org/abs/2603.16005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Brenier Isotonic Regression](https://arxiv.org/abs/2603.10452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [DetailAnywhere: Fashion Detail Generation via Cross-Modal Feature Alignment Distillation](https://arxiv.org/abs/2607.02220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [D-FROST: Decentralized Federated pRompt-tuning via Optimal tranSporT for Non-IID and Imbalanced Data](https://arxiv.org/abs/2609.01802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DFSAFNet: a dual-frequency domain and spatial feature cross-domain alignment fusion network for semantic segmentation](https://doi.org/10.1117/1.jrs.20.044511) | 2026 | Journal of Applied Remote Sensing | — | — | Metadata verified | metadata_api |
-| [DGCPath: Distribution-Aware Generative Contrastive Framework for Self-supervised Path Representation Learning -- Extended Version](https://arxiv.org/abs/2609.07316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diamond transports in quadratic-form and distorted optimal transport](https://arxiv.org/abs/2607.22589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
