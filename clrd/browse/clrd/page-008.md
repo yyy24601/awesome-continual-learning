@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generative vs. Discriminative: Rethinking The Meta-Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/b4e267d84075f66ebd967d95331fcc03-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Hyper-LifelongGAN: Scalable Lifelong Learning for Image Conditioned Generation](https://openaccess.thecvf.com/content/CVPR2021/html/Zhai_Hyper-LifelongGAN_Scalable_Lifelong_Learning_for_Image_Conditioned_Generation_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Image De-raining via Continual Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Zhou_Image_De-Raining_via_Continual_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Learning continual compatible representation for re-indexing free lifelong person re-identification](https://openaccess.thecvf.com/content/CVPR2024/papers/Cui_Learning_Continual_Compatible_Representation_for_Re-indexing_Free_Lifelong_Person_Re-identification_CVPR_2024_paper.pdf) | 2021 | CVPR | A | A&#42; | Conflict | curated_label |
 | [Lifelong and Continual Learning Dialogue Systems: Learning during Conversation](https://arxiv.org/abs/2211.06553) | 2021 | AAAI | A | A&#42; | Conflict | curated_label |
 | [Lifelong Domain Adaptation via Consolidated Internal Distribution](https://proceedings.neurips.cc/paper_files/paper/2021/hash/5caf41d62364d5b41a893adc1a9dd5d4-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Mitigating Forgetting in Online Continual Learning with Neuron Calibration](https://arxiv.org/abs/2211.05347) | 2021 | NeurIPS | A | A&#42; | Conflict | curated_label |
@@ -200,7 +204,3 @@
 | [Overcoming Catastrophic Forgetting with Hard Attention to the Task](https://proceedings.mlr.press/v80/serra18a.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [PackNet: Adding Multiple Tasks to a Single Network by Iterative Pruning](https://arxiv.org/abs/1711.05769) | 2018 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Piggyback: Adapting a Single Network to Multiple Tasks by Learning to Mask Weights](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Arun_Mallya_Piggyback_Adapting_a_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Reinforced Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2018/hash/cee631121c2ec9232f3a2f028ad5c89b-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Riemannian Walk for Incremental Learning: Understanding Forgetting and Intransigence](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Arslan_Chaudhry__Riemannian_Walk_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Selective Experience Replay for Lifelong Learning](https://arxiv.org/abs/1802.10269) | 2018 | AAAI | A | A&#42; | Metadata verified | curated_label |
-| [Variational continual learning](https://arxiv.org/abs/1710.10628) | 2018 | ICLR | A | A&#42; | Metadata verified | curated_label |

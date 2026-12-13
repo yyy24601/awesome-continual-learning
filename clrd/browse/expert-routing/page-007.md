@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [MoBiE: Efficient Inference of Mixture of Binary Experts under Post-Training Quantization](https://arxiv.org/abs/2604.06798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MobileMoE: Scaling On-Device Mixture of Experts](https://arxiv.org/abs/2605.27358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modality as Heterogeneity: Node Splitting and Graph Rewiring for Multimodal Graph Learning](https://arxiv.org/abs/2602.00067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modeling Cross-vision Synergy for Unified Large Vision Model](https://arxiv.org/abs/2603.03564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Merging in the Era of Large Language Models: Methods, Applications, and Future Directions](https://arxiv.org/abs/2603.09938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [PERA: Plug-in Experts for Robotic Actions in Continual Whole-Body Control](https://arxiv.org/abs/2611.16188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PerceptDrive: Perception Prior World-Action Modeling with Adaptive Expert Routing for End-to-End Autonomous Driving](https://arxiv.org/abs/2607.20175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Persistent Memory Through Triple-Loop Consolidation Under Stochastic Unit Turnover](https://arxiv.org/abs/2603.27188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Personalization Meets Safety:Mechanisms,Risks,and Mitigations in Personalized LLMs](https://arxiv.org/abs/2606.09038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Personalized federated learning for fault diagnosis with mixture of experts](https://doi.org/10.1016/j.inffus.2025.103439) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generative Replay Inspired by Hippocampal Memory Indexing for Continual Language Learning](https://aclanthology.org/2023.eacl-main.65/) | 2023 | EACL | — | A | Candidate | curated_label |
+| [Adversarial and Sequential Training for Cross-lingual Prosody Transfer TTS](https://doi.org/10.21437/interspeech.2022-865) | 2022 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [CIRCLE: Continual Repair across Programming Languages](https://arxiv.org/abs/2205.10956) | 2022 | ISSTA | A | A | Metadata verified | curated_label |
+| [Class-incremental continual learning into the extended derverse](https://doi.org/10.1109/tpami.2022.3206549) | 2022 | TPAMI | A | — | Metadata verified | curated_label |
+| [Class-incremental learning survey and performance evaluation on image classification](https://arxiv.org/abs/2010.15277) | 2022 | TPAMI | A | — | Conflict | curated_label |
 | [Communication-efficient federated continual learning for distributed learning system with Non-IID data](https://doi.org/10.1007/s11432-020-3419-4) | 2022 | Science China Information Sciences | A | — | Metadata verified | metadata_api |
 | [Continual Attentive Fusion for Incremental Learning in Semantic Segmentation](https://arxiv.org/abs/2202.00432) | 2022 | TMM | A | — | Metadata verified | curated_label |
 | [Continual Contrastive Learning for Image Classification](https://doi.org/10.1109/icme52920.2022.9859995) | 2022 | ICME | B | A | Metadata verified | curated_label |
@@ -77,6 +82,7 @@
 | [A Stabilized Hybrid Active Noise Control Algorithm of GFANC and FxNLMS with Online Clustering](https://doi.org/10.1109/icassp55912.2026.11460979) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Combating Knowledge Diversity and Catastrophic Forgetting in UAV-Assisted Collaborative Vehicular Learning: A Game-Theoretic Approach](https://doi.org/10.1145/3820769) | 2026 | ACM Transactions on Autonomous and Adaptive Systems | B | — | Metadata verified | metadata_api |
 | [Cross-Modal Knowledge Distillation for Speech Large Language Models](https://doi.org/10.1109/icassp55912.2026.11464272) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
+| [DELNet: Continuous All-in-One Weather Removal via Dynamic Expert Library](https://doi.org/10.1109/icassp55912.2026.11463538) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Geodesic-SVDD Latent Mixup for One-Shot Distributed Tabular Learning](https://doi.org/10.1109/ijcnn69854.2026.11728825) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Incremental mixture of experts: Continual learning for object detection in forestry scenarios](https://doi.org/10.1016/j.patcog.2025.113001) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Inverse-Hessian Regularization for Continual Learning in ASR](https://doi.org/10.1109/icassp55912.2026.11461503) | 2026 | ICASSP | B | — | Metadata verified | curated_label |
@@ -184,11 +190,13 @@
 | [A Self-Organising Network That Grows When Required](https://linkinghub.elsevier.com/retrieve/pii/S0893608002000783) | 2002 | Neural Networks | B | — | Candidate | curated_label |
 | [CHILD: A First Step Towards Continual Learning](https://doi.org/10.1023/a:1007331723572) | 1997 | Machine Learning | B | — | Metadata verified | metadata_api |
 | [Learning in the Presence of Concept Drift and Hidden Contexts](https://doi.org/10.1007/bf00116900) | 1996 | Machine Learning | B | — | Metadata verified | metadata_api |
+| [Decoupled and Distilled: Task-Adaptive LoRA-Teachers with Ensemble Knowledge Transfer for Few-Shot Class-Incremental Learning](https://doi.org/10.1016/j.neucom.2026.135200) | 2027 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Network Intrusion Detection Adaptability under Spurious Labels: A Noise-Aware Few-Shot Class-Incremental Learning Framework](https://doi.org/10.1109/tnsm.2026.3752751) | 2027 | IEEE Transactions on Network and Service Management | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Practical Guide to Streaming Continual Learning](https://doi.org/10.1016/j.neucom.2026.132951) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Causality-Adjusted Data Augmentation for Domain Continual Medical Image Segmentation](https://doi.org/10.1109/jbhi.2025.3584068) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Contrastive Adapter Training and Consensus Knowledge Distillation for Multi-Source-Free Domain Adaptation in Skin Cancer Diagnosis](https://doi.org/10.1016/j.artmed.2026.103465) | 2026 | Artificial Intelligence in Medicine | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Debiased Schmidt Projection for Continual Learning](https://openreview.net/forum?id=8t5kcXQoO3) | 2026 | ACML | C | C | Metadata verified | curated_label |
+| [DriftGuard: Mitigating Asynchronous Data Drift in Federated Learning](https://doi.org/10.1109/jiot.2026.3749783) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedCapD: Federated class-incremental learning via capsule distillation and diffusion replay](https://doi.org/10.1016/j.neucom.2026.133365) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [Federated continual learning: A comprehensive survey on lifelong and privacy-preserving learning over distributed and non-stationary data](https://doi.org/10.1016/j.neucom.2026.133929) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated continual learning for task-incremental and class-incremental problems: A survey](https://doi.org/10.1016/j.eswa.2025.129278) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
@@ -196,11 +204,3 @@
 | [Reducing catastrophic forgetting via gradient-based task organization in class-incremental learning](https://doi.org/10.1016/j.neucom.2026.134964) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [Robust emotion recognition via bi-level self-supervised continual learning](https://arxiv.org/abs/2505.10575) | 2026 | Neurocomputing | C | — | Metadata verified | curated_label |
 | [TKRL: Targeted Knowledge Rectification Learning Against Teacher-Originated Defects in Domain Continual Segmentation](https://doi.org/10.1109/jbhi.2026.3656447) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Towards Reliable Prediction: A Bayesian Continual Learning Approach for Clinical Time-Series Data](https://doi.org/10.1109/jbhi.2025.3598718) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
-| [Overcoming replay in Online Continual Self-Supervised Learning via multi-patch representations](https://www.sciencedirect.com/science/article/pii/S0262885626004002) | 2026 | Image and Vision Computing | C | — | Candidate | curated_label |
-| [Adaptive federated class-Incremental learning for reducing catastrophic forgetting](https://doi.org/10.1016/j.eswa.2025.128442) | 2025 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
-| [FCLLM-DT: Enpowering Federated Continual Learning With Large Language Models for Digital-Twin-Based Industrial IoT](https://doi.org/10.1109/jiot.2024.3510553) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
-| [Federated Class-Incremental Learning via Weighted Aggregation and Distillation](https://doi.org/10.1109/jiot.2025.3553901) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
-| [Federated Class-Incremental Learning with Prompting](https://doi.org/10.1016/j.eswa.2025.129416) | 2025 | ESWA | C | — | Metadata verified | curated_label |
-| [Federated Continual Learning Based on Weakly Supervised Diffusion Models for Disease Diagnosis](https://doi.org/10.1109/jiot.2025.3535628) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
-| [Federated Continual Learning: Concepts, Challenges, and Solutions](https://doi.org/10.1016/j.neucom.2025.130844) | 2025 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -6,7 +6,7 @@
 |---|---:|---|---|---|---|---|
 | [From pre-training to downstream performance: Does domain-specific pre-training make sense?](https://arxiv.org/abs/2605.08819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Reports to Ontologies: Ontology-Guided Representation Learning for 12-Lead ECG](https://arxiv.org/abs/2605.25883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Representation to Clusters: A Contrastive Learning Approach for Attributed Hypergraph Clustering](https://arxiv.org/abs/2603.09370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Representation to Clusters: A Contrastive Learning Approach for Attributed Hypergraph Clustering](https://doi.org/10.1145/3774904.3792432) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From RLVR to RLSVR: Task Transformation Induces Self-Verifiable Rewards for Open-Ended LLM Self-Improvement](https://arxiv.org/abs/2607.23802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Schema to Signal: Retrieval-Augmented Modeling for Relational Data Analytics](https://arxiv.org/abs/2605.14464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Semantics to Pixels: Coarse-to-Fine Masked Autoencoders for Hierarchical Visual Understanding](https://arxiv.org/abs/2603.09955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

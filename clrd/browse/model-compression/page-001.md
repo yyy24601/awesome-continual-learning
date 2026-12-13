@@ -92,6 +92,7 @@
 | [ARMOR: Robust and Efficient CNN-Based SAR ATR through Model-Hardware Co-Design](https://doi.org/10.1145/3839367) | 2026 | ACM Transactions on Reconfigurable Technology and Systems | B | — | Metadata verified | metadata_api |
 | [Attention-weighted Centered Kernel Alignment for Knowledge Distillation in Large Audio-Language Models Applied to Speech Emotion Recognition](https://doi.org/10.1109/icassp55912.2026.11464906) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Complementary Attention Head Pruning for Efficient Transformers](https://doi.org/10.1109/ijcnn69854.2026.11728979) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Efficient Few-Shot Learning for Edge AI via Knowledge Distillation on MobileViT](https://doi.org/10.1109/icassp55912.2026.11462745) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Remote Sensing Instance Segmentation with Linear-Time State Space Distilled Visual Foundation Models](https://doi.org/10.1109/tgrs.2026.3696104) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing deep learning models for time series classification via knowledge distillation](https://doi.org/10.1007/s10115-026-02818-x) | 2026 | Knowledge and Information Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Heterogeneous Knowledge Distillation Fostered Pre-training for remote sensing object detection](https://doi.org/10.1016/j.patcog.2026.114030) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [A Replicability Study of XTR](https://arxiv.org/abs/2605.00646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Reproducible, License-Aware Distillation Recipe for CPUDeployable Safety Classification](https://arxiv.org/abs/2608.21570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARIA: Adaptive Region-Based Importance Allocation for Conditional Diffusion Distillation](https://arxiv.org/abs/2606.23898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ARKD: Adaptive Reinforcement Learning-Guided Bidirectional KL Divergence Distillation for Text Generation](https://arxiv.org/abs/2606.29869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

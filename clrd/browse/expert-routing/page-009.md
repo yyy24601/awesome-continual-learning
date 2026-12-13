@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Scale Weight Decay and Train Better](https://arxiv.org/abs/2607.23777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling Continual Learning to 300+ Tasks with Bi-Level Routing Mixture-of-Experts](https://arxiv.org/abs/2602.03473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Scaling Embeddings Outperforms Scaling Experts in Language Models](https://arxiv.org/abs/2601.21204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Inference Prefill with High-Radix Photonic Interconnects](https://doi.org/10.1109/hoti70696.2026.00020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Interpretable Transformers with Parity Bottleneck Layers](https://arxiv.org/abs/2607.20652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [The Myth of Expert Specialization in MoEs: Why Routing Reflects Geometry, Not Necessarily Domain Expertise](https://arxiv.org/abs/2604.09780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Price of Fitting: Speed Bounds and Random-Token Benchmarks for LLMs on Consumer-Class Hardware](https://doi.org/10.5281/zenodo.25078629) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy in Mixture-of-Experts Inference](https://arxiv.org/abs/2612.10721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [The $qs$ Inequality: Quantifying the Double Penalty of Mixture-of-Experts at Inference](https://arxiv.org/abs/2603.08960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Therapeutic hybrid intelligence with neural and knowledge-based expert reasoning for SRS (THINKERS): a mixture-of-experts AI model for brain arteriovenous malformations](https://doi.org/10.1007/s10143-026-04656-5) | 2026 | Neurosurgical Review | — | — | Metadata verified | metadata_api |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cross-Domain Molecular Relational Learning: Leveraging Chemical Structure-Activity Analysis](https://arxiv.org/abs/2605.16799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Domain, Multi-Task Data-to-Text Generation without In-Domain Training Data](https://arxiv.org/abs/2608.23391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CrossEarth-SAR: A SAR-Centric and Billion-Scale Geospatial Foundation Model for Domain Generalizable Semantic Segmentation](https://arxiv.org/abs/2603.12008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossFlowDG: Bridging the Modality Gap with Cross-modal Flow Matching for Domain Generalization](https://arxiv.org/abs/2604.16892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossHallu: Do Hallucination Signals Generalize Across Languages and Domains in Large Language Model&#x27;s Internals?](https://arxiv.org/abs/2607.04029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossHGL: A Text-Free Foundation Model for Cross-Domain Heterogeneous Graph Learning](https://arxiv.org/abs/2603.27685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -40,7 +43,6 @@
 | [DetectRL-X: Towards Reliable Multilingual and Real-World LLM-Generated Text Detection](https://arxiv.org/abs/2605.15518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Development and Validation of a Faculty Artificial Intelligence Literacy and Competency (FALCON-AI) Scale for Higher Education](https://arxiv.org/abs/2603.20220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DexWorldModel: Causal Latent World Modeling towards Automated Learning of Embodied Tasks](https://arxiv.org/abs/2604.16484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DGS-MLDG: Domain Gradient Surgery Guided Meta-Learning for Domain Generalization in Speech Deepfake Detection](https://arxiv.org/abs/2609.33706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DINOv3 Meets YOLO26 for Weed Detection in Vegetable Crops](https://arxiv.org/abs/2603.00160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discovering Mechanistic Models of Neural Activity: System Identification in an in Silico Zebrafish](https://arxiv.org/abs/2602.04492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discrepancy Minimization Improves Cross-Hospital Robustness in Digital Pathology](https://arxiv.org/abs/2605.25175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -113,7 +115,6 @@
 | [Exploiting Neural Audio Codec Latents for Adversarial Audio Attacks](https://arxiv.org/abs/2606.20893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Noise Inseparability for Weakly-Supervised Discriminative Speech Denoising Using Noisy Targets](https://arxiv.org/abs/2606.02327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploration of Fast-Slow Latent Recurrence for Train-Short, Test-Long Generalization](https://arxiv.org/abs/2604.01577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Dualistic Meta-Learning to Enhance Domain Generalization in Open Set Scenarios](https://arxiv.org/abs/2606.23758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Fine-Tuning for In-Context Retrieval and Efficient KV-Caching in Long-Context Language Models](https://arxiv.org/abs/2601.18527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the Scale and Diversity of Speech Anti-spoofing Datasets: Experiments and Analysis](https://arxiv.org/abs/2606.08038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EXPOSE: Explainable and Domain-Robust Embeddings from Pathology Vision Foundation Models using Sparse Autoencoders](https://arxiv.org/abs/2608.28191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -168,7 +169,6 @@
 | [From Stochastic to Stable: Rank Stability and Structural Sufficiency in AI Visibility Measurement](https://arxiv.org/abs/2607.10341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Subspaces to Manifolds: Local Range-Null Decompositions for Domain Generalization](https://arxiv.org/abs/2612.01445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Surface to Depth: Towards Cognitive Appraisal Reasoning in Multimodal Emotion Understanding](https://arxiv.org/abs/2610.11918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fundamental Reasoning Paradigms Induce Out-of-Domain Generalization in Language Models](https://arxiv.org/abs/2602.08658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FunduSegmenter: Leveraging the RETFound Foundation Model for Joint Optic Disc and Optic Cup Segmentation in Retinal Fundus Images](https://doi.org/10.1167/tvst.15.5.14) | 2026 | Translational Vision Science &amp;amp; Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fundus Image-based Glaucoma Screening via Retinal Knowledge-Oriented Dynamic Multi-Level Feature Integration](https://arxiv.org/abs/2604.12351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [G0.7: Scaling Up a Fast World Action Model with Long Context](https://arxiv.org/abs/2611.31822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

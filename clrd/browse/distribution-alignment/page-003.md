@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Brenier Isotonic Regression](https://arxiv.org/abs/2603.10452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Brenier Meets Adversarial Training: Optimal Transport Geometry for Robust Learning](https://arxiv.org/abs/2609.31363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BridgeCodec: Mamba Enhanced Neural Audio Codec with Schrödinger Bridge at Low Bitrate](https://arxiv.org/abs/2610.15453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BridgeFlow: Fast and Robust SE(2)-Equivariant Motion Planning with Flow Matching](https://arxiv.org/abs/2607.14725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -153,7 +154,7 @@
 | [Cross-Domain Dead Tree Detection via Knowledge Distillation in Aerial Imagery](https://arxiv.org/abs/2606.02303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Lingual Representation Alignment by Token-Level Optimal Transport in a Language-Agnostic Space](https://arxiv.org/abs/2609.06381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Material Magnetic Core Loss Prediction via Operating-Condition Matching and Partial Optimal Transport](https://arxiv.org/abs/2610.14964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-modal learning for SAR target recognition using optical vision foundation models](https://doi.org/10.1117/12.3118995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-modal learning for SAR target recognition using optical vision foundation models](https://doi.org/10.1117/12.3118995) | 2026 | Artificial Intelligence for Security and Defence Applications IV | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CrossScale-GLIO: Topology-Preserving Vision-Language Alignment of MRI and Whole-Slide Histopathology for Diffuse Glioma](https://arxiv.org/abs/2609.28524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Subject Generalization for EEG Decoding: A Survey of Deep Learning Methods](https://doi.org/10.1088/2516-1091/ae65f0) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-view geo-localization, Image retrieval, Multiscale geometric modeling, Frequency domain enhancement](https://arxiv.org/abs/2603.02726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Diamond transports in quadratic-form and distorted optimal transport](https://arxiv.org/abs/2607.22589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiability and Convexity of the Solution Maps for Fully Non-linear Parabolic HJB Equations](https://arxiv.org/abs/2610.35476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiable Systematic Resampling for Variational Sequential Monte Carlo](https://arxiv.org/abs/2610.12094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Differentiating Bisimulation Metrics: A Framework for Parametric Markov Chain Fitting via Bicausal Optimal Transport](https://arxiv.org/abs/2609.37239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

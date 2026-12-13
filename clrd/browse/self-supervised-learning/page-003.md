@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Applying JEPA-Style Predictive Learning to JA4-Derived Network Fingerprints](https://arxiv.org/abs/2607.08465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ara-Best-RQ: Multi Dialectal Arabic SSL](https://arxiv.org/abs/2603.21900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Random Matrix Theory of Masked Self-Supervised Regression](https://arxiv.org/abs/2601.23208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ARC-CT: Anatomy-Routed Contrastive Vision-Language Learning for 3D Chest CT](https://arxiv.org/abs/2608.28455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Are ECG Foundation Models Always Better? A Study of Heart Failure Risk Prediction and Fairness](https://doi.org/10.5281/zenodo.21922075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Are Emotions Arranged in a Circle? Geometric Analysis of Emotion Representations via Hyperspherical Contrastive Learning](https://arxiv.org/abs/2601.06575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ARIMA: Reconstruction-Grounded Predictive Representation Learning for Symbolic Music](https://arxiv.org/abs/2607.10003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARMA-C3: A Contrastive ARMA Convolutional Framework for Unsupervised and Semi-supervised Classification](https://arxiv.org/abs/2605.25657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ArmSSL: Adversarial Robust Black-Box Watermarking for Self-Supervised Learning Pre-trained Encoders](https://arxiv.org/abs/2604.22550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Robust, Explainable, and Efficient Deep Metric for Speech and General Audio Quality](https://arxiv.org/abs/2610.35810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [CIM-Embed: Learning Instruction-Conditioned Multimodal Embeddings for Clustering](https://arxiv.org/abs/2610.21805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CL4D: Contrastive Language-4D Pretraining for Vision-Language Reasoning in Dynamic Scenes](https://arxiv.org/abs/2608.18734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Claim2Vec: Embedding Fact-Check Claims for Multilingual Similarity and Clustering](https://arxiv.org/abs/2604.09812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLAMP: Contrastive Learning for 3D Multi-View Action-Conditioned Robotic Manipulation Pretraining](https://arxiv.org/abs/2602.00937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLAP: Contrastive Latent Action Pretraining for Learning Vision-Language-Action Models from Human Videos](https://arxiv.org/abs/2601.04061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLAP: Contrastive Latent-space Prompt Optimization for End-to-end Autonomous Driving](https://arxiv.org/abs/2605.17284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLASH: Counterfactual Auditing of Lexical and Prosodic Reliance in Spoken Sarcasm Detection](https://arxiv.org/abs/2609.16582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Classifying Core-Collapse Supernova Gravitational Waves using Supervised Contrastive Learning](https://arxiv.org/abs/2601.01376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CL-DMDF:Dynamic Multimodal Data Fusion Model Based on Contrastive Learning](https://arxiv.org/abs/2606.02659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLEAR: A Contrastive-Masked Foundation Model for BESIII Event Understanding](https://arxiv.org/abs/2611.33223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

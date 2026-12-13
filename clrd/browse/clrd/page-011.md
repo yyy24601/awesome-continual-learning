@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Reliable Prediction: A Bayesian Continual Learning Approach for Clinical Time-Series Data](https://doi.org/10.1109/jbhi.2025.3598718) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
+| [Overcoming replay in Online Continual Self-Supervised Learning via multi-patch representations](https://www.sciencedirect.com/science/article/pii/S0262885626004002) | 2026 | Image and Vision Computing | C | — | Candidate | curated_label |
+| [Adaptive federated class-Incremental learning for reducing catastrophic forgetting](https://doi.org/10.1016/j.eswa.2025.128442) | 2025 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
+| [FCLLM-DT: Enpowering Federated Continual Learning With Large Language Models for Digital-Twin-Based Industrial IoT](https://doi.org/10.1109/jiot.2024.3510553) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
+| [Federated Class-Incremental Learning via Weighted Aggregation and Distillation](https://doi.org/10.1109/jiot.2025.3553901) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
+| [Federated Class-Incremental Learning with Prompting](https://doi.org/10.1016/j.eswa.2025.129416) | 2025 | ESWA | C | — | Metadata verified | curated_label |
+| [Federated Continual Learning Based on Weakly Supervised Diffusion Models for Disease Diagnosis](https://doi.org/10.1109/jiot.2025.3535628) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
+| [Federated Continual Learning: Concepts, Challenges, and Solutions](https://doi.org/10.1016/j.neucom.2025.130844) | 2025 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fed-GCC: Global classifier consensus for conventional/task-free federated class-incremental learning](https://doi.org/10.1016/j.knosys.2025.114131) | 2025 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
 | [Low-Resource Speech Recognition of Radiotelephony Communications Based on Continuous Learning of In-Domain and Out-of-Domain Knowledge](https://doi.org/10.1109/lsp.2025.3545955) | 2025 | IEEE Signal Processing Letters | C | — | Metadata verified | metadata_api |
 | [HiProIBM: unsupervised continual learning through hierarchical prototypical cross-level discrimination along with information bottleneck subnetwork masking](https://link.springer.com/article/10.1007/s10489-025-06362-z) | 2025 | Applied Intelligence | C | — | Candidate | curated_label |
@@ -196,11 +204,3 @@
 | [Attribution-Guided Continual Learning for Large Language Models](https://arxiv.org/abs/2605.05285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [At What Cost? Software Developers&#x27; Well-Being in the Age of GenAI](https://arxiv.org/abs/2605.22349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Audio-Visual Continual Test-Time Adaptation without Forgetting](https://doi.org/10.1007/978-3-032-37211-6_28) | 2026 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
-| [Audit Before You Distill: A Controlled Workflow for Reasoning Transfer into Compact Medical Language Models](https://arxiv.org/abs/2610.16713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Audit Before You Merge: Provenance, Probing, and Continual LoRA Composition](https://arxiv.org/abs/2611.10684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Augmenting Attention with Exponentially Decaying Memory Improves Query-Aware KV Sparsity](https://arxiv.org/abs/2605.28640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Augmenting Human Performance with an XR Agent Learning from Online Behavior and BCI Evidence](https://arxiv.org/abs/2608.30369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A unified foundational framework for knowledge injection and evaluation of Large Language Models in Combustion Science](https://arxiv.org/abs/2603.04452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AutoHebb: Self-Modifying Neural Networks that Zero-Shot Infer and Continually Learn](https://arxiv.org/abs/2610.40757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Automated In-the-Wild Data Collection for Continual AI Generated Image Detection](https://arxiv.org/abs/2605.02567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Autonomous Continual Learning and Knowledge Transfer via Cortex-Inspired Neural Assemblies](https://arxiv.org/abs/2611.11717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

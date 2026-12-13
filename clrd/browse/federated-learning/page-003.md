@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Methodology to Assess Power Modeling in Energy-Aware Federated Learning on Heterogeneous Mobile Devices](https://arxiv.org/abs/2605.27601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Momentum-Based Variance-Reduced Algorithm for Federated Multiobjective Optimization](https://arxiv.org/abs/2608.22945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Multi-Prototype-Guided Federated Knowledge Distillation Approach in AI-RAN Enabled Multi-Access Edge Computing System](https://arxiv.org/abs/2603.09727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Multi-Step Inertial ADMM Algorithm for Federated Learning](https://arxiv.org/abs/2610.24536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Accurate and Single-Communication Federated Inference Algorithm](https://arxiv.org/abs/2608.27063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Adaptive Differentially Private Federated Learning Framework](https://arxiv.org/abs/2602.06838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Adaptive Gradient Clipping and Noise Injection Mechanism for Differentially Private Federated Learning](https://arxiv.org/abs/2608.15153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks](https://arxiv.org/abs/2612.03245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Communication-Learning Co-Design for Pinching-Antenna-Assisted Federated Learning in Heterogeneous Wireless Networks](https://arxiv.org/abs/2611.13987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparative study of global pooling for pre-departure ship fuel consumption prediction: Advantages over per-ship and adaptation-based approaches](https://arxiv.org/abs/2611.03015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Complexity and Scale in AI-Assisted Workflow Management: A Federated Learning Case Study](https://arxiv.org/abs/2606.18425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Component-Aware Differential Privacy for Federated Multilingual Speech-LLMs](https://arxiv.org/abs/2609.11762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Composable Attestation: A Generalized Framework for Continuous and Incremental Trust in AI-Driven Distributed Systems](https://arxiv.org/abs/2603.02451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compressed Per-Player Local Methods for Multiplayer Federated Learning: Exact Convergence via Increment Sharing](https://arxiv.org/abs/2611.08686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compressed Proximal Federated Learning for Non-Convex Composite Optimization on Heterogeneous Data](https://arxiv.org/abs/2603.07654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compression Footprints as Security Signals for Model-Poisoning Defense in Federated Learning](https://arxiv.org/abs/2609.40312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

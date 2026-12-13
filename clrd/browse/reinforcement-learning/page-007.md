@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [FlowPortrait: Reinforcement Learning for Audio-Driven Portrait Video Generation](https://arxiv.org/abs/2603.00159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlowSE-GRPO: Training Flow Matching Speech Enhancement via Online Reinforcement Learning](https://arxiv.org/abs/2601.16483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlowSteer: Towards Agents Designing Agentic Workflows via Reinforced Progressive Canvas Editing](https://arxiv.org/abs/2602.01664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fluid-Agent Reinforcement Learning](https://doi.org/10.65109/taxb8518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -58,7 +57,7 @@
 | [Full-Stack Domain Enhancement for Combustion LLMs: Construction and Optimization](https://arxiv.org/abs/2603.19268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Future-as-Label: Scalable Supervision from Real-World Outcomes](https://arxiv.org/abs/2601.06336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Future-KL Regularized GRPO: Process-Level Credit Assignment from $f$-Divergence Regularization](https://arxiv.org/abs/2601.10201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Future Mining: Learning for Safety and Security](https://arxiv.org/abs/2602.11472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Future Mining: Learning for Safety and Security](https://doi.org/10.1109/comsnets67989.2026.11418131) | 2026 | 18th International Conference on COMmunication Systems and NETworks (COMSNETS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fuzzy Explainable Continual Hierarchical Reinforcement Learning for Robotic Navigation](https://arxiv.org/abs/2611.20427) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GAC: Stabilizing Asynchronous RL Training for LLMs via Gradient Alignment Control](https://arxiv.org/abs/2603.01501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gait Asymmetry from Unilateral Weakness and Improvement With Ankle Assistance: a Reinforcement Learning based Simulation Study](https://arxiv.org/abs/2602.18862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [IIB-LPO: Latent Policy Optimization via Iterative Information Bottleneck](https://arxiv.org/abs/2601.05870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Imagine a City: CityGenAgent for Procedural 3D City Generation](https://arxiv.org/abs/2602.05362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ImagineAgent: What if Agents Could Imagine? Reinforcing Open-Vocabulary HOI Comprehension through Generation](https://arxiv.org/abs/2602.11499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IMAGINE: Intelligent Multi-Agent Godot-based Indoor Networked Exploration](https://arxiv.org/abs/2602.02858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

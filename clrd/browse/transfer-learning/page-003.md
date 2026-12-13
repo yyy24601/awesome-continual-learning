@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Causal Transfer in Medical Image Analysis](https://arxiv.org/abs/2603.24388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CBAM-Enhanced DenseNet121 for Multi-Class Chest X-Ray Classification with Grad-CAM Explainability](https://arxiv.org/abs/2604.12305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CCMAN: Cognitive Instability-Aware Cross-Modal Attention Network for Interpretable Temporal Biomarkers of Verbal Fluency Speech](https://arxiv.org/abs/2609.14764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CF-LoRA: Decoupled Factor Aggregation and Adaptation-Aware Client Clustering for Federated LoRA Fine-Tuning](https://arxiv.org/abs/2609.36986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Channel-Free Human Activity Recognition via Inductive-Bias-Aware Fusion Design for Heterogeneous IoT Sensor Environments](https://arxiv.org/abs/2604.21369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chebyshev-Augmented One-Shot Transfer Learning for PINNs on Nonlinear Differential Equations](https://arxiv.org/abs/2605.01634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -27,7 +30,6 @@
 | [Comparative Evaluation of Machine Learning Algorithms for Affective State Recognition from Children&#x27;s Drawings](https://doi.org/10.18535/ijsrm/v14i01.ec02) | 2026 | International Journal of Scientific Research and Management (IJSRM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Complete Multi-Band Structural Characterization for 10 Million Galaxies in the Hyper Suprime-Cam Wide Survey using Deep Learning](https://arxiv.org/abs/2610.32913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Component Pooling Trained Across Orientations for Few-Shot Remote Sensing Scene Classification](https://arxiv.org/abs/2610.33518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compositional Meta-Learning for Mitigating Task Heterogeneity in Physics-Informed Neural Networks](https://doi.org/10.1016/j.patcog.2026.113797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compressing Vision Transformers in Geospatial Transfer Learning with Manifold-Constrained Optimization](https://arxiv.org/abs/2601.08882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conditioning on Control: A Latent World Model for Cross-Plant Anomaly Detection](https://arxiv.org/abs/2612.14630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Confessions of a Masked MDP](https://arxiv.org/abs/2610.28360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -39,7 +41,6 @@
 | [Consolidating RLVR Capabilities Across Domains: A Deep Dive into Fusion Paradigms](https://arxiv.org/abs/2608.27409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constrained Nonconvex Stochastic Optimization with One Projection](https://arxiv.org/abs/2609.34099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CONSTRAINER: Promptable Graph-Structured Optimization via Constraint Conditioning](https://arxiv.org/abs/2611.10627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constraint-Driven Warm-Freeze for Efficient Transfer Learning in Photovoltaic Systems](https://arxiv.org/abs/2604.05807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Context-Constrained Transfer Learning for Tabular Foundation Models via Data Distillation](https://arxiv.org/abs/2607.04809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Context-Continuous Preference Learning for Exoskeleton Personalization](https://arxiv.org/abs/2609.28427) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continuous Lower-Limb Joint-Angle Estimation from sEMG and IMU: The Conditional Value of Cross-Activity and Cross-Subject Data under Update-Matched Controls](https://arxiv.org/abs/2611.19238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -47,11 +48,10 @@
 | [Control-DINO: Feature Space Conditioning for Controllable Image-to-Video Diffusion](https://arxiv.org/abs/2604.01761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation](https://arxiv.org/abs/2612.06315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convergent Discovery of Critical Phenomena Mathematics Across Disciplines](https://arxiv.org/abs/2601.22389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CORAL: Scalable Multi-Task Robot Learning via LoRA Experts](https://arxiv.org/abs/2603.09298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cost-Aware Active Diagnosis and Trustworthy Causal Experience Reuse for Failure Recovery in CFD Agents](https://arxiv.org/abs/2612.16358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [COTTA: Context-Aware Transfer Adaptation for Trajectory Prediction in Autonomous Driving](https://arxiv.org/abs/2604.00402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coupling cellular trajectories and RNA kinetics on continuous expression manifolds with ManifoldVelo](https://arxiv.org/abs/2611.03056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CRC-SAM: SAM-Based Multi-Modal Segmentation and Quantification of Colorectal Cancer in CT, Colonoscopy, and Histology Images](https://arxiv.org/abs/2604.24793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CRC-SAM: SAM-Based Multi-Modal Segmentation and Quantification of Colorectal Cancer in CT, Colonoscopy, and Histology Images](https://doi.org/10.1109/isbi61048.2026.11515679) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Criterion-Activated Preference Synthesis: Attribution-Preserving Preference Data from Explicit Standards](https://arxiv.org/abs/2611.18663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRLoMTL: Conflict-Resolution through Low-rank matrices for Multi-Task Learning](https://arxiv.org/abs/2610.36337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Activity Transfer Learning for Wearable Heart Rate Forecasting During Loaded Marching](https://arxiv.org/abs/2612.02827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

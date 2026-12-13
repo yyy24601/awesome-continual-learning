@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Deep Clustering with Associative Memories](https://arxiv.org/abs/2601.00963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Distance Measurement Method for Unsupervised Multivariate Time Series Similarity Retrieval](https://doi.org/10.1109/icdmw69685.2025.00030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Doubly Debiased Longitudinal Effect Estimation with ICE G-Computation](https://arxiv.org/abs/2602.12379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deepfake and AI-Generated Image Detection: A Comparative Review of Convolutional Neural Network and Vision Transformer Approaches](https://doi.org/10.5281/zenodo.24992975) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Deep Image Clustering Based on Curriculum Learning and Density Information](https://arxiv.org/abs/2604.03306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Image Segmentation via Discriminant Feature Learning](https://arxiv.org/abs/2605.14609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning as Neural Low-Degree Filtering: A Spectral Theory of Hierarchical Feature Learning](https://arxiv.org/abs/2605.13612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -92,7 +96,6 @@
 | [Dual-Path Learning based on Frequency Structural Decoupling and Regional-Aware Fusion for Low-Light Image Super-Resolution](https://doi.org/10.1109/icme66108.2026.11791900) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DualPathOcc: Resolution-Aware BEV Encoding for Camera-Only 3D Occupancy Perception](https://doi.org/10.3390/electronics15245788) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [Dual-Prompt CLIP with Hybrid Visual Encoders for Occluded Person Re-Identification](https://arxiv.org/abs/2605.19527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DuMeta++: Spatiotemporal Dual Meta-Learning for Generalizable Few-Shot Brain Tissue Segmentation Across Diverse Ages](https://arxiv.org/abs/2602.07174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DuoFormer: Parallel Shared and Task-Specific Modeling for Industrial Multi-Task Recommendation](https://arxiv.org/abs/2611.35395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DuoWAM: Dual-Level Predictive Representation Learning for Robot Manipulation](https://arxiv.org/abs/2612.12636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DyMRL: Dynamic Multispace Representation Learning for Multimodal Event Forecasting in Knowledge Graph](https://arxiv.org/abs/2603.24636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -167,7 +170,6 @@
 | [EX-FIQA: Leveraging Intermediate Early eXit Representations from Vision Transformers for Face Image Quality Assessment](https://arxiv.org/abs/2604.22842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expectation and Acoustic Neural Network Representations Enhance Music Identification from Brain Activity](https://arxiv.org/abs/2603.03190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Experimental Analysis of Neural Network-Based Image Classification on the CIFAR-10 Dataset](https://arxiv.org/abs/2606.18565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainable Disentangled Representation Learning for Generalizable Authorship Attribution in the Era of Generative AI](https://arxiv.org/abs/2604.21300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Music Emotion Recognition for Stress-Relief-Oriented Music Recommendation Using Multi-Representation Learning](https://doi.org/10.32877/bt.v9i2.4329) | 2026 | bit-Tech | — | — | Metadata verified | metadata_api |
 | [Explicit Entropic Constructions for Coverage, Facility Location, and Graph Cuts](https://arxiv.org/abs/2601.12724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring cognitive levels in learning objectives: an analysis of CSM 2024 educational sessions](https://doi.org/10.1186/s12909-026-10859-7) | 2026 | BMC Medical Education | — | — | Metadata verified | metadata_api |
@@ -187,7 +189,6 @@
 | [Fast and principled equation discovery from chaos to climate](https://arxiv.org/abs/2604.11929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast undersampled dynamic MRI reconstruction using explicit representation learning with Gaussian splatting](https://arxiv.org/abs/2603.21980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FaultXformer: A Transformer-Encoder Based Fault Classification and Location Identification model in PMU-Integrated Active Electrical Distribution System](https://arxiv.org/abs/2602.24254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FCL-COD: Weakly Supervised Camouflaged Object Detection with Frequency-aware and Contrastive Learning](https://arxiv.org/abs/2603.22969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FDAM: A Frequency-Direction-Aware Multi-Task Framework for Pavement Crack Grid Localization](https://arxiv.org/abs/2611.19089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FDIF: Formula-Driven supervised Learning with Implicit Functions for 3D Medical Image Segmentation](https://arxiv.org/abs/2603.23199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FEAT: A Linear-Complexity Foundation Model for Extremely Large Structured Data](https://arxiv.org/abs/2603.16513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [FiLM-Coordinated Dual-Branch Transformer for Global-Local Dependency Modeling in Language Modeling](https://arxiv.org/abs/2606.21075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Financial Bond Similarity Search Using Representation Learning](https://arxiv.org/abs/2602.07020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FineSpeaker: Reliable Speaker Representation Learning at Fine Temporal Resolution](https://arxiv.org/abs/2611.15288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finetune-Informed Pretraining Boosts Downstream Performance](https://arxiv.org/abs/2601.20884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Lance: Unified Multimodal Modeling by Multi-Task Synergy](https://arxiv.org/abs/2605.18678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lara Mini Base: Language Diversity as a Resource, Not a Trade-off](https://arxiv.org/abs/2611.16956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Language Lobotomy: Jailbreaking Mixture-of-Experts via Expert Silencing](https://arxiv.org/abs/2602.08741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LAR-MoE: Latent-Aligned Routing for Mixture of Experts in Robotic Imitation Learning](https://arxiv.org/abs/2603.08476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU](https://arxiv.org/abs/2612.17137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +202,5 @@
 | [MME: Mixture of Mesh Experts with Random Walk Transformer Gating](https://arxiv.org/abs/2603.00828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MMPG: MoE-based Adaptive Multi-Perspective Graph Fusion for Protein Representation Learning](https://arxiv.org/abs/2601.10157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoASE++: Mixture of Activation Sparsity Experts with Domain-Adaptive On-policy Distillation for Continual Test Time Adaptation](https://arxiv.org/abs/2605.17743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MoBiE: Efficient Inference of Mixture of Binary Experts under Post-Training Quantization](https://arxiv.org/abs/2604.06798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MobileMoE: Scaling On-Device Mixture of Experts](https://arxiv.org/abs/2605.27358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

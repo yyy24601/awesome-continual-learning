@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Breaking Semantic Hegemony: Decoupling Principal and Residual Subspaces for Generalized OOD Detection](https://arxiv.org/abs/2602.05360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BRepCLIP: Contrastive Multimodal Pretraining on BRep Primitives for CAD Understanding](https://arxiv.org/abs/2606.05515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BrepGaussian: CAD reconstruction from Multi-View Images with Gaussian Splatting](https://arxiv.org/abs/2602.21105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BRepMAE: Self-Supervised Masked BRep Autoencoders for Machining Feature Recognition](https://arxiv.org/abs/2602.22701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Brewing Stronger Features: Dual-Teacher Distillation for Multispectral Earth Observation](https://arxiv.org/abs/2602.19863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Gap Between Natural Language and Market Dynamics via High-Dimensional Representation Learning](https://arxiv.org/abs/2605.30652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Visual-to-Physical Gap: Physically Aligned Representations for Fall Risk Analysis](https://arxiv.org/abs/2603.13410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Topology and Deep Representation Learning: A TDA-ViT Fusion Model for Four-Class Brain Tumor Classification](https://arxiv.org/abs/2606.00927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -115,7 +120,6 @@
 | [Confusion-Aware Spectral Regularizer for Long-Tailed Recognition](https://arxiv.org/abs/2603.16732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ConsisFormer: Compute-Efficient Transformer for Wireless Foundation Models Based on Channel Consistency](https://arxiv.org/abs/2606.19953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Consistency-Aware Text-Driven Representation Learning for Multimodal Vehicle Re-Identification](https://arxiv.org/abs/2612.08131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Consistency-Regularized GAN for Few-Shot SAR Target Recognition](https://arxiv.org/abs/2601.15681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constraints Matrix Diffusion based Generative Neural Solver for Vehicle Routing Problems](https://arxiv.org/abs/2603.07568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constructing Generalizable Parallel Algorithm Portfolios for Multi-Objective Binary Optimization via General-Purpose Instance Generation](https://arxiv.org/abs/2605.15729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation](https://arxiv.org/abs/2612.13773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -141,7 +145,7 @@
 | [CoralBay: A Self-Supervised CT Foundation Model](https://arxiv.org/abs/2606.03888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoRe-BT: A Multimodal Radiology-Pathology-Text Benchmark for Robust Brain Tumor Typing](https://arxiv.org/abs/2603.03618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoRe-ECG: Advancing Self-Supervised Representation Learning for 12-Lead ECG via Contrastive and Reconstructive Synergy](https://arxiv.org/abs/2604.11359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoRe: Joint Optimization with Contrastive Learning for Medical Image Registration](https://arxiv.org/abs/2603.23694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoRe: Joint Optimization with Contrastive Learning for Medical Image Registration](https://doi.org/10.3390/s26113425) | 2026 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Corner Reflector Array Jamming Discrimination Using Multi-Dimensional Micro-Motion Features with Frequency Agile Radar](https://arxiv.org/abs/2604.16008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CortiNet: A Physics-Perception Hybrid Cortical-Inspired Dual-Stream Network for Gallbladder Disease Diagnosis from Ultrasound](https://arxiv.org/abs/2602.01000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cosine-Normalized Attention for Hyperspectral Image Classification](https://arxiv.org/abs/2604.01763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Decoupled Motion Representation Learning for Moving Infrared Small Target Detection](https://arxiv.org/abs/2606.15286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupled Orthogonal Dynamics: Regularization for Deep Network Optimizers](https://arxiv.org/abs/2602.05136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupling Distance and Networks: Hybrid Graph Attention-Geostatistical Methods for Spatio-temporal Risk Mapping](https://doi.org/10.1016/j.spasta.2026.101069) | 2026 | Spatial Statistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Deep Clustering with Associative Memories](https://arxiv.org/abs/2601.00963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Distance Measurement Method for Unsupervised Multivariate Time Series Similarity Retrieval](https://doi.org/10.1109/icdmw69685.2025.00030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Doubly Debiased Longitudinal Effect Estimation with ICE G-Computation](https://arxiv.org/abs/2602.12379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deepfake and AI-Generated Image Detection: A Comparative Review of Convolutional Neural Network and Vision Transformer Approaches](https://doi.org/10.5281/zenodo.24992975) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

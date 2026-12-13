@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [GazeFormer-MoE: Context-Aware Gaze Estimation via CLIP and MoE Transformer](https://arxiv.org/abs/2601.12316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GazeMoE: Perception of Gaze Target with Mixture-of-Experts](https://arxiv.org/abs/2603.06256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GazeVLM: Active Vision via Internal Attention Control for Multimodal Reasoning](https://arxiv.org/abs/2605.07817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GC-ECO: Breaking the Latency Wall in Large-Scale MoE Decoding](https://arxiv.org/abs/2612.16465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [GC-MoE: Genomics-Guided Cell-Type-Specific Mixture of Experts for Histology-Based Single-Cell Spatial Transcriptomics](https://arxiv.org/abs/2606.02424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [LAER-MoE: Load-Adaptive Expert Re-layout for Efficient Mixture-of-Experts Training](https://doi.org/10.1145/3779212.3790180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lag-Induced Critical Transitions to Extinction in Replicating Systems](https://arxiv.org/abs/2603.02036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Laguna M.1/XS.2 Technical Report](https://arxiv.org/abs/2605.27605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lance: Unified Multimodal Modeling by Multi-Task Synergy](https://arxiv.org/abs/2605.18678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lara Mini Base: Language Diversity as a Resource, Not a Trade-off](https://arxiv.org/abs/2611.16956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

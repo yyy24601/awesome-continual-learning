@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [DriveFine: Refining-Augmented Masked Diffusion VLA for Precise and Robust Driving](https://arxiv.org/abs/2602.14577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Driving the Style: Velocity-Conditioned Whole-Body Control from Motion Demonstrations](https://arxiv.org/abs/2611.20888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DRL-based Power Allocation in LiDAL-Assisted RLNC-NOMA OWC Systems](https://doi.org/10.1038/s44459-026-00062-x) | 2026 | npj Wireless Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dr. MAS: Stable Reinforcement Learning for Multi-Agent LLM Systems](https://arxiv.org/abs/2602.08847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -172,7 +171,7 @@
 | [Faster and Better Alignment for Flow Matching Models via Step-aware Advantages](https://arxiv.org/abs/2602.01591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FaST: Factored Synthesis of Transitions for Offline Reinforcement Learning](https://arxiv.org/abs/2611.13013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast-Slow Thinking RM: Efficient Integration of Scalar and Generative Reward Models](https://arxiv.org/abs/2603.20212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FastStair: Learning to Run Up Stairs with Humanoid Robots](https://arxiv.org/abs/2601.10365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FastStair: Learning to Run Up Stairs with Humanoid Robots](https://doi.org/10.1109/lra.2026.3701575) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fatigue++: Spatial Resolution in Fatigue Models for Physics-Based Characters](https://doi.org/10.1145/3828647.3857305) | 2026 | ACM SIGGRAPH Conference on Motion, Interaction and Games (MIG) | — | — | Metadata verified | metadata_api |
 | [Fault Injection Attacks on Q-Learning: Analysis, Vulnerabilities, and Countermeasures](https://arxiv.org/abs/2611.16151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feasibility-Guided Planning over Multi-Specialized Locomotion Policies](https://arxiv.org/abs/2602.07932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [FlexMARL: Graph-Driven Rollout-Training Co-Design for LLM-Based Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2602.09578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow-Factory: A Unified Framework for Reinforcement Learning in Flow-Matching Models](https://arxiv.org/abs/2602.12529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow Matching for Offline Reinforcement Learning with Discrete Actions](https://arxiv.org/abs/2602.06138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FlowPortrait: Reinforcement Learning for Audio-Driven Portrait Video Generation](https://arxiv.org/abs/2603.00159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

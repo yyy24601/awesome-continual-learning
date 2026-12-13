@@ -106,7 +106,7 @@
 | [Deep Variational Cognitive Diagnosis: A Scalable and Monotonic Generative Framework for the Additive Log-Linear Generalized Diagnostic Model](https://doi.org/10.1017/psy.2026.10165) | 2026 | Psychometrika | — | — | Metadata verified | metadata_api |
 | [Deep Variational Inference Symbolic Regression](https://arxiv.org/abs/2605.01067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeGAS: Gradient-Based Optimization of Probabilistic Programs without Sampling](https://arxiv.org/abs/2601.15167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Demonstration of Adapt4Me: An Uncertainty-Aware Authoring Environment for Personalizing Automatic Speech Recognition to Non-normative Speech](https://arxiv.org/abs/2603.20112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Demonstration of Adapt4Me: An Uncertainty-Aware Authoring Environment for Personalizing Automatic Speech Recognition to Non-normative Speech](https://doi.org/10.1145/3816046.3816317) | 2026 | Proceedings of the 8th ACM Conference on Conversational User Interfaces | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Denoising Implicit Variational Inference](https://arxiv.org/abs/2610.24509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Density-Informed Pseudo-Counts for Calibrated Evidential Deep Learning](https://arxiv.org/abs/2602.01477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffeomorphic Markov Chain Monte Carlo: fast mixing for heavy-tailed distributions](https://arxiv.org/abs/2608.04284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

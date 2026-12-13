@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Benchmarking Open-Source Large Language Models for Persian in Zero-Shot and Few-Shot Learning](https://arxiv.org/abs/2510.12807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Vision-Language and Multimodal Large Language Models in Zero-shot and Few-shot Scenarios: A study on Christian Iconography](https://arxiv.org/abs/2509.18839) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Class Tokens: LLM-guided Dominant Property Mining for Few-shot Classification](https://arxiv.org/abs/2507.20511) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond CLIP Generalization: Against Forward&amp;Backward Forgetting Adapter for Continual Learning of Vision-Language Models](https://arxiv.org/abs/2505.07690) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Scale: Small Language Models are Comparable to GPT-4 in Mental Health Understanding](https://arxiv.org/abs/2507.08031) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -110,6 +108,7 @@
 | [Episode-specific Fine-tuning for Metric-based Few-shot Learners with Optimization-based Training](https://arxiv.org/abs/2506.17499) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ESDiff: Encoding Strategy-inspired Diffusion Model with Few-shot Learning for Color Image Inpainting](https://arxiv.org/abs/2504.17524) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating and Improving Graph to Text Generation with Large Language Models](https://arxiv.org/abs/2501.14497) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Large Language Models for Time Series Anomaly Detection in Aerospace Software](https://doi.org/10.1109/ase63991.2025.00291) | 2025 | 40th IEEE/ACM International Conference on Automated Software Engineering (ASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evaluating Large Language Models on Urdu Idioms](https://arxiv.org/abs/2510.17460) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluation of Few-Shot Learning Methods for Kidney Stone Type Recognition in Ureteroscopy](https://arxiv.org/abs/2505.17921) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluation of the Automated Labeling Method for Taxonomic Nomenclature Through Prompt-Optimized Large Language Model](https://arxiv.org/abs/2503.10662) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Improving Fungi Prototype Representations for Few-Shot Classification](https://arxiv.org/abs/2509.11020) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Instruct Models for Free: A Study on Partial Adaptation](https://arxiv.org/abs/2504.11626) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Context and Few-Shots Learning for Forecasting Time Series Data based on Large Language Models](https://arxiv.org/abs/2512.07705) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [In-Context Iterative Policy Improvement for Dynamic Manipulation](https://arxiv.org/abs/2508.15021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

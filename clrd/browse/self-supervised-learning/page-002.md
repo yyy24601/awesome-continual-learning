@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Contrastive Multiview Coding](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/1453_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Contrastive Multi-View Representation Learning on Graphs](https://proceedings.mlr.press/v119/hassani20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [COOT: Cooperative Hierarchical Transformer for Video-Text Representation Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/ff0abbcc0227c9124a804b084d161a2d-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [CURL: Contrastive Unsupervised Representations for Reinforcement Learning](https://proceedings.mlr.press/v119/laskin20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Cycle-Contrast for Self-Supervised Video Representation Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/5c9452254bccd24b8ad0bb1ab4408ad1-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Data-Efficient Image Recognition with Contrastive Predictive Coding](https://proceedings.mlr.press/v119/henaff20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -69,6 +72,10 @@
 | [Test-time Adaptation for Point Cloud Denoising under Unseen Noise](https://doi.org/10.1016/j.cad.2026.104182) | 2027 | Computer-Aided Design | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Advancing automatic speech recognition using feature fusion with self-supervised learning features: A case study on Fearless Steps Apollo corpus](https://doi.org/10.1016/j.specom.2026.103380) | 2026 | Speech Communication | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adversarially Balanced Multi-Relational Graph Clustering via Decoupled Contrastive Learning](https://doi.org/10.1145/3872844) | 2026 | ACM Transactions on Knowledge Discovery from Data | B | — | Metadata verified | metadata_api |
+| [Consistency-Regularized GAN for Few-Shot SAR Target Recognition](https://doi.org/10.1109/tgrs.2026.3657831) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CurConMix+: A Unified Spatio-Temporal Framework for Hierarchical Surgical Workflow Understanding](https://doi.org/10.1109/tmi.2026.3745403) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Feature Projection Learning for Better Vision-Language Reasoning](https://doi.org/10.1109/icassp55912.2026.11463230) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FedDBP: Enhancing Federated Prototype Learning with Dual-Branch Features and Personalized Global Fusion](https://doi.org/10.1109/icassp55912.2026.11464194) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GCB-MCDRP: Graph contrastive bilinear interactive attention framework for multi-omics cancer drug response prediction](https://doi.org/10.1371/journal.pcbi.1015009) | 2026 | PLoS Computational Biology | B | — | Metadata verified | metadata_api |
 | [Human-in-the-loop Adaptation in Group Activity Feature Learning for Team Sports Video Retrieval](https://doi.org/10.1016/j.cviu.2025.104577) | 2026 | Computer Vision and Image Understanding | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MALEFA: Multi-grAnularity Learning and Effective False Alarm Suppression for Zero-shot Keyword Spotting](https://doi.org/10.1109/icassp55912.2026.11463661) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -197,10 +204,3 @@
 | [AnyContrast: Representing Anything with General-Purpose Contrastive Supervision](https://arxiv.org/abs/2612.11604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aortic Valve Disease Screening from PPG via Physiology-Guided Self-Supervised Learning](https://arxiv.org/abs/2602.04266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Applicability and Generalization of Audio Fingerprinting Methods to Speech](https://doi.org/10.1007/978-3-032-37870-5_28) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Applying JEPA-Style Predictive Learning to JA4-Derived Network Fingerprints](https://arxiv.org/abs/2607.08465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ara-Best-RQ: Multi Dialectal Arabic SSL](https://arxiv.org/abs/2603.21900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Random Matrix Theory of Masked Self-Supervised Regression](https://arxiv.org/abs/2601.23208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ARC-CT: Anatomy-Routed Contrastive Vision-Language Learning for 3D Chest CT](https://arxiv.org/abs/2608.28455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Are ECG Foundation Models Always Better? A Study of Heart Failure Risk Prediction and Fairness](https://doi.org/10.5281/zenodo.21922075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Are Emotions Arranged in a Circle? Geometric Analysis of Emotion Representations via Hyperspherical Contrastive Learning](https://arxiv.org/abs/2601.06575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ARIMA: Reconstruction-Grounded Predictive Representation Learning for Symbolic Music](https://arxiv.org/abs/2607.10003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

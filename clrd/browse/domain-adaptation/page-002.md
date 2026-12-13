@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Source-Free Domain Adaptation with Vision-Language Prior](https://doi.org/10.1007/s11263-026-03023-7) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unknown-aware Dual-temperature Open-set Contrastive Graph Domain Adaptation](https://doi.org/10.1109/tpami.2026.3759479) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Batch Learning: Global Awareness Enhanced Domain Adaptation](https://doi.org/10.1109/tpami.2025.3541207) | 2025 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Consistent Assistant Domains Transformer for Source-free Domain Adaptation](https://doi.org/10.1109/tip.2025.3611799) | 2025 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -18,6 +19,7 @@
 | [Unsupervised Multi-Class Domain Adaptation: Theory, Algorithms, and Practice](https://doi.org/10.1109/tpami.2020.3036956) | 2022 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adversarial Network with Multiple Classifiers for Open Set Domain Adaptation](https://doi.org/10.1109/tmm.2020.3016126) | 2021 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FairMOT: On the Fairness of Detection and Re-Identification in Multiple Object Tracking](https://doi.org/10.1007/s11263-021-01513-4) | 2021 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Cross-Domain Few-Shot Learning for Hyperspectral Image Classification Based on Mixup Foundation Model](https://doi.org/10.1016/j.neunet.2026.109684) | 2027 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Video Object Segmentation under Aquatic Domain Shift: A Diagnostic Benchmark and Restoration Adapter](https://doi.org/10.1016/j.patcog.2026.115218) | 2027 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ARKG: Adversarially Residual Knowledge Generalization to Open-Set Domain Adaptation](https://doi.org/10.1109/tnnls.2026.3703349) | 2026 | TNNLS | B | — | Metadata verified | metadata_api |
 | [Attention Residual Fusion Network with Contrast for Source-free Domain Adaptation](https://doi.org/10.1109/tcsvt.2025.3626247) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [BCMDA: Bidirectional Correlation Maps Domain Adaptation for Mixed Domain Semi-Supervised Medical Image Segmentation](https://doi.org/10.1016/j.neunet.2026.108877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Before Words, Beyond Speech: Evaluating Nonverbal Social Reasoning in Early Childhood](https://arxiv.org/abs/2611.13213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Behind the &#91;MASK&#93;: Disentangling Representation and Faithfulness in DAPF-Based Dementia Detection](https://arxiv.org/abs/2608.25028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking and Domain Adaptation of Automatic Speech Recognition (ASR) for Adolescent Health Communication in Ghanaian Languages](https://arxiv.org/abs/2609.29798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Large Language Models for Safety Data Extraction](https://arxiv.org/abs/2606.11204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

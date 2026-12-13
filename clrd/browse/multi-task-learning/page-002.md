@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning](https://doi.org/10.21437/interspeech.2026-2567) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CORAL: Scalable Multi-Task Robot Learning via LoRA Experts](https://doi.org/10.1109/iros61738.2026.11777565) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Crab$^{+}$: A Scalable and Unified Audio-Visual Scene Understanding Model with Explicit Cooperation](https://doi.org/10.1109/tpami.2026.3759299) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Learning Feature Encoder with Synthetic Anomalies for Weakly Supervised Graph Anomaly Detection](https://doi.org/10.1109/tkde.2026.3656821) | 2026 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Survey on Mixture of Experts in Large Language Models](https://doi.org/10.1109/tkde.2025.3554028) | 2025 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -109,12 +111,10 @@
 | [Cold-Starting Podcast Ads and Promotions with Multi-Task Learning on Spotify](https://doi.org/10.1145/3773966.3779388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative reasoning with multimodal large models for predicting the risk of infection with multidrug-resistant organisms](https://doi.org/10.1007/s10791-026-10939-8) | 2026 | Discover Computing | — | — | Metadata verified | metadata_api |
 | [Color-based Emotion Representation for Speech Emotion Recognition](https://arxiv.org/abs/2602.16256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compositional Context Fine-Tuning Vision-Language Model for Complex Assembly Action Understanding from Videos](https://arxiv.org/abs/2607.10797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conflict-Aware Harmonized Rotational Gradient for Multiscale Kinetic Regimes](https://arxiv.org/abs/2604.24745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contaminated Multi-task Learning with Heterogeneity: Fundamental Limits and Optimal Algorithms](https://arxiv.org/abs/2607.02681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contextual Quantum Neural Networks for Stock Price Prediction](https://doi.org/10.1038/s41598-025-34413-5) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Contrastive and Multi-Task Learning on Noisy Brain Signals with Nonlinear Dynamical Signatures](https://arxiv.org/abs/2601.08549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CORAL: Scalable Multi-Task Robot Learning via LoRA Experts](https://arxiv.org/abs/2603.09298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Counterfactual Multi-task Learning for Delayed Conversion Modeling in E-commerce Sales Pre-Promotion](https://doi.org/10.1145/3805712.3809849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRLoMTL: Conflict-Resolution through Low-rank matrices for Multi-Task Learning](https://arxiv.org/abs/2610.36337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-talk based multi-task learning for fault classification of machine system influenced by multiple variables](https://arxiv.org/abs/2602.05146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

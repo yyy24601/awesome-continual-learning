@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mix-of-Show: Decentralized Low-Rank Adaptation for Multi-Concept Customization of Diffusion Models](https://proceedings.neurips.cc/paper_files/paper/2023/file/3340ee1e4a8bad8d32c35721712b4d0a-Paper-Conference.pdf) | 2023 (hint) | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
+| [Re-basin via implicit Sinkhorn differentiation](https://openaccess.thecvf.com/content/CVPR2023/papers/Pena_Re-Basin_via_Implicit_Sinkhorn_Differentiation_CVPR_2023_paper.pdf) | 2023 (hint) | CVPR | A | A&#42; | Candidate | publisher_url_hint |
 | [Robust fine-tuning of zero-shot models](https://openaccess.thecvf.com/content/CVPR2022/papers/Wortsman_Robust_Fine-Tuning_of_Zero-Shot_Models_CVPR_2022_paper.pdf) | 2022 (hint) | CVPR | A | A&#42; | Candidate | publisher_url_hint |
 | [Tangent model composition for ensembling and continual fine-tuning](https://openaccess.thecvf.com/content/ICCV2023/papers/Liu_Tangent_Model_Composition_for_Ensembling_and_Continual_Fine-tuning_ICCV_2023_paper.pdf) | 2023 (hint) | ICCV | A | A&#42; | Candidate | publisher_url_hint |
 | [Towards Performance Consistency in Multi-Level Model Collaboration](https://openaccess.thecvf.com/content/ICCV2025/papers/Li_Towards_Performance_Consistency_in_Multi-Level_Model_Collaboration_ICCV_2025_paper.pdf) | 2025 (hint) | ICCV | A | A&#42; | Candidate | publisher_url_hint |
@@ -77,7 +79,6 @@
 | [CLR-voyance: Reinforcing Open-Ended Reasoning for Inpatient Clinical Decision Support with Outcome-Aware Rubrics](https://arxiv.org/abs/2605.09584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoMerge: Conflict-Driven Preference Optimization for Multi-Task Model Merging](https://arxiv.org/abs/2609.02273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Personalized Adaptation via Federated-Local Model Merging](https://arxiv.org/abs/2602.18658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoMoL: Efficient Mixture of LoRA Experts via Dynamic Core Space Merging](https://arxiv.org/abs/2603.00573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Complete-Event Miss Probabilities and Selective Duration Truncation in a Cyclic Observation-Window Model](https://doi.org/10.5281/zenodo.25063529) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Conflict-Free Replicated Data Types for Neural Network Model Merging: A Two-Layer Architecture Enabling CRDT-Compliant Model Merging Across 26 Strategies](https://arxiv.org/abs/2605.19373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continual Model Merging with Test-Time Adaptation for Whole-Slide Image Analysis](https://arxiv.org/abs/2607.04755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -125,7 +126,6 @@
 | [Escaping Low-Dimensional Overlap: Multi-Task Model Merging via High-Dimensional Sparse Disentanglement](https://arxiv.org/abs/2608.25354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ES-Merging: Biological MLLM Merging via Embedding Space Signals](https://arxiv.org/abs/2603.14405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Essential Subspace Merging for Multi-Task Learning](https://arxiv.org/abs/2606.19164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolutionary Negative Module Pruning for Better LoRA Merging](https://arxiv.org/abs/2604.17753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Heterogeneous Model Merging Approach for Complex Knowledge Transfer](https://arxiv.org/abs/2609.39369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the potential and limitations of Model Merging for Multi-Domain Adaptation in ASR](https://arxiv.org/abs/2603.05354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Extrapolating the Instruct Task Vector of Qwen2.5-0.5B: Scaling λ Beyond 1 Under Validation-Selected Coefficients on ARC, HellaSwag, and WinoGrande](https://doi.org/10.6084/m9.figshare.35013988) | 2026 | Figshare | — | — | Metadata verified | metadata_api |

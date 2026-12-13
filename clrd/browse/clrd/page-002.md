@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Turning Adaptation into Assets: Cross-Domain Bridging for Online Vision-Language Navigation](https://proceedings.mlr.press/v306/hu26w.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Turning Back Without Forgetting: Selective Backward Refinement for Parameter-Efficient Continual Learning](https://proceedings.mlr.press/v306/tiwari26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Understanding Catastrophic Forgetting In LoRA via Mean-Field Attention Dynamics](https://proceedings.mlr.press/v306/koubbi26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Understanding Data Temporality Impact on Large Language Models Pre-training](https://proceedings.mlr.press/v306/fabre26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Understanding Generalization and Forgetting in In-Context Continual Learning](https://proceedings.mlr.press/v306/li26ag.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Unlearning Isn&#x27;t Deletion: Investigating Reversibility of Machine Unlearning in LLMs](https://proceedings.mlr.press/v306/xu26cd.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Unlocking the Potential of Continual Model Merging: An ODE Perspective](https://proceedings.mlr.press/v306/lin26o.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | [Federated Class-Incremental Learning: A Survey](https://doi.org/10.1109/icmlt65785.2025.11193246) | 2025 | ICML | A | A&#42; | Metadata verified | metadata_api |
 | [Federated Continual Graph Learning](https://arxiv.org/abs/2411.18919) | 2025 | KDD | — | A&#42; | Metadata verified | curated_label |
 | [Federated Continual Instruction Tuning](https://openaccess.thecvf.com/content/ICCV2025/html/Guo_Federated_Continual_Instruction_Tuning_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Federated Continual Learning Goes Online: Uncertainty-Aware Memory Management for Vision Tasks and Beyond](https://proceedings.iclr.cc/paper_files/paper/2025/hash/23c9c94227f937cfb50592a15e7fbb63-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Ferret: An Efficient Online Continual Learning Framework under Varying Memory Constraints](https://openaccess.thecvf.com/content/CVPR2025/html/Zhou_Ferret_An_Efficient_Online_Continual_Learning_Framework_under_Varying_Memory_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Few-Shot Audio-Visual Class-Incremental Learning with Temporal Prompting and Regularization](https://doi.org/10.1609/aaai.v39i15.33770) | 2025 | AAAI | A | A&#42; | Metadata verified | metadata_api |
-| [From Lazy to Rich: Exact Learning Dynamics in Deep Linear Networks](https://proceedings.iclr.cc/paper_files/paper/2025/hash/fde1a69a5b6e554b2f1f727197d2651d-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evaluating Federated Learning approaches for mammography under breast density heterogeneity](https://arxiv.org/abs/2605.09137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Federated Learning for Cross-Country Mood Inference from Smartphone Sensing Data](https://arxiv.org/abs/2602.15478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Federated Vision-Language and Vision-Only Models for Privacy-Aware Breast Cancer Imaging](https://arxiv.org/abs/2610.36379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Every Client Is an Environment: Federated De-confounding for Spatio-Temporal Forecasting](https://arxiv.org/abs/2607.24218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evidential Quantum Vertical Federated Learning](https://arxiv.org/abs/2603.21102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EvoCSFL: Surrogate-Assisted Evolutionary Client Selection for Efficient and Robust Federated Learning](https://arxiv.org/abs/2606.07702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -79,11 +82,10 @@
 | [FedCVESA: Taking Away Training Data in Federated Learning via Correlation Value Encoding and Segmented Aggregation](https://arxiv.org/abs/2607.07314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedCVU: Federated Learning for Cross-View Video Understanding](https://arxiv.org/abs/2603.21647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedDAP: Domain-Aware Prototype Learning for Federated Learning under Domain Shift](https://arxiv.org/abs/2604.06795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedDBP: Enhancing Federated Prototype Learning with Dual-Branch Features and Personalized Global Fusion](https://arxiv.org/abs/2603.29455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedDermaSeg: Federated Learning for Dermatological Image Segmentation](https://arxiv.org/abs/2610.08574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedDetox: Robust Federated SLM Alignment via On-Device Data Sanitization](https://arxiv.org/abs/2604.06833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedDis: A Causal Disentanglement Framework for Federated Traffic Prediction](https://arxiv.org/abs/2601.22578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fed-DLoRA: Efficient Wireless Federated Learning with Dynamic Low-Rank Adaptation](https://arxiv.org/abs/2604.24103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fed-DLoRA: Efficient Wireless Federated Learning with Dynamic Low-Rank Adaptation](https://doi.org/10.1109/tvt.2026.3688509) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedDOSE: Federated Learning Framework Decomposing Site Effects for Modeling Brain Dynamic Functional Connectivity](https://arxiv.org/abs/2608.07393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedDP-PALD: A Privacy-Preserving Federated Latent Diffusion Framework with Prototype Aggregation for Medical Data Synthesis](https://arxiv.org/abs/2607.16300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedDRAW: Federated Dual Reputation Annealing Weighting for Heterogeneous Multi-Institutional Chest Radiograph Classification](https://arxiv.org/abs/2609.05223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Federated Personal Knowledge Graph Completion with Lightweight Large Language Models for Personalized Recommendations](https://arxiv.org/abs/2603.13264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Physics-Informed Thermal Field Prediction Across Unseen Geometries in Distributed Additive Manufacturing](https://arxiv.org/abs/2611.17794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Policy Gradient for Dynamic Consensus: Gradient Dominance and Topological Bounds](https://arxiv.org/abs/2611.31804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Federated Prompt Learning: A Unified Framework, Empirical Analysis, and Future Directions](https://arxiv.org/abs/2608.13844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Proximal Optimization for Privacy-Preserving Heart Disease Prediction: A Controlled Simulation Study on Non-IID Clinical Data](https://arxiv.org/abs/2601.17183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

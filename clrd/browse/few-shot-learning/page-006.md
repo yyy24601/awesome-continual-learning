@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [TransNet: Transfer Knowledge for Few-shot Knowledge Graph Completion](https://arxiv.org/abs/2504.03720) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tratto: A Neuro-Symbolic Approach to Deriving Axiomatic Test Oracles](https://arxiv.org/abs/2504.04251) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TrumorGPT: Graph-Based Retrieval-Augmented Large Language Model for Fact-Checking](https://doi.org/10.1109/tai.2025.3567369) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TS-HINT: Enhancing Semiconductor Time Series Regression Using Attention Hints From Large Language Model Reasoning](https://arxiv.org/abs/2512.05419) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -168,6 +167,7 @@
 | [Dehazing Remote Sensing and UAV Imagery: A Review of Deep Learning, Prior-based, and Hybrid Approaches](https://arxiv.org/abs/2405.07520) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dental Severity Assessment through Few-shot Learning and SBERT Fine-tuning](https://arxiv.org/abs/2402.15755) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Derm-T2IM: Harnessing Synthetic Skin Lesion Data via Stable Diffusion Models for Enhanced Skin Disease Classification using ViT and CNN](https://doi.org/10.1109/embc53108.2024.10781852) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Design Environment of Quantization-Aware Edge AI Hardware for Few-Shot Learning](https://doi.org/10.1109/mwscas60917.2024.10658789) | 2024 | IEEE 67th International Midwest Symposium on Circuits and Systems (MWSCAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Designing Informative Metrics for Few-Shot Example Selection](https://arxiv.org/abs/2403.03861) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detecting Endangered Marine Species in Autonomous Underwater Vehicle Imagery Using Point Annotations and Few-Shot Learning](https://arxiv.org/abs/2406.01932) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detecting Statements in Text: A Domain-Agnostic Few-Shot Solution](https://arxiv.org/abs/2405.05705) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Differentiating Bisimulation Metrics: A Framework for Parametric Markov Chain Fitting via Bicausal Optimal Transport](https://arxiv.org/abs/2609.37239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion Approximations to Schrödinger Bridges and the Convergence of Entropic Potentials](https://arxiv.org/abs/2609.22595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion enabled Optimal Transport distances for graph matching](https://arxiv.org/abs/2607.06646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Digital Twin-Driven Adaptive Sim-to-Real Alignment via Reinforcement Learning for Vibration-Based Bearing Health Monitoring Under Data Scarcity](https://arxiv.org/abs/2606.24954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -34,7 +35,6 @@
 | [Distributionally-Verifiable Rewards for Human-Behavior Simulation](https://arxiv.org/abs/2611.28048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributional Process Reward Models: Calibrated Prediction of Future Rewards via Conditional Optimal Transport](https://arxiv.org/abs/2605.06785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributional Reward Calibration and Budget-Neutral Credit Assignment for Multimodal RLVR](https://arxiv.org/abs/2610.40250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distribution-Consistent Inference for Dynamic Sparse Mixture-of-Experts](https://arxiv.org/abs/2609.09241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distribution Steering via Sliced Optimal Transport Control](https://arxiv.org/abs/2608.12828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Divide-Prompt-Refine: a Training-Free, Structure-Aware Framework for Biomedical Abstract Generation](https://arxiv.org/abs/2605.20628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DMD-augmented Unpaired Neural Schrödinger Bridge for Ultra-Low Field MRI Enhancement](https://arxiv.org/abs/2603.03769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -180,7 +180,7 @@
 | [Finite-sample bounds for regularized optimal transport](https://arxiv.org/abs/2606.25947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FinStressTS: A Parametric Synthetic Benchmark for Time-Series Forecasting in Finance](https://doi.org/10.1145/3770855.3817578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [First-order $Γ$-expansion for entropic optimal transport with non-degenerate costs](https://arxiv.org/abs/2610.10257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FIS-OT: Feature-Induced Optimal Transport for Unsupervised Action Segmentation](https://arxiv.org/abs/2608.29980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FIS-OT: Feature-Induced Optimal Transport for Unsupervised Action Segmentation](https://doi.org/10.1109/icme66108.2026.11791691) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FlashSinkhorn 2: Block-Sparse Entropic Optimal Transport](https://arxiv.org/abs/2610.02395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flexible and Interpretable Accent Distance Measurements](https://arxiv.org/abs/2609.11458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flowette: Flow Matching with Graphette Priors for Graph Generation](https://arxiv.org/abs/2602.23566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

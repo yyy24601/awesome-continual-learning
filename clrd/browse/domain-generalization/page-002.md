@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards invariant and interpretable representations for domain generalization in time series classification](https://doi.org/10.1016/j.patcog.2026.114341) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [A Causal Learning-Based sEMG Disentanglement Framework for Multi-Posture Domain Generalization](https://doi.org/10.1109/jbhi.2025.3593783) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
+| [Adversarial Batch Representation Augmentation for Batch Correction in High-Content Cellular Screening](https://doi.org/10.1016/j.knosys.2026.115829) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Beyond Frame-Level Accuracy: Analyzing Video-Level Stability in Transformer-Based Deepfake Forensics](https://doi.org/10.1155/int/6801006) | 2026 | International Journal of Intelligent Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Data-driven algorithms for remaining useful life prediction of rolling bearings in rotating machinery: A review from intra-domain deep learning through domain adaptation to domain generalization](https://doi.org/10.1016/j.engappai.2026.116839) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | metadata_api |
 | [DPANet: Domain Pyramid Attention Network for Domain Generalization on Medical Image Segmentation in Connected Health](https://doi.org/10.1145/3777481) | 2026 | ACM Transactions on Computing for Healthcare | C | — | Metadata verified | metadata_api |
 | [ECTL-Net: Emotion-Cue Transfer Learning for multimodal behavioural intent detection](https://doi.org/10.1016/j.knosys.2026.117463) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
@@ -168,7 +172,6 @@
 | [Coarsely Proper Actions of Topological Groups](https://arxiv.org/abs/2607.18158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CodeSkill: Latent Skill Abstraction for Long-Horizon Code Agents](https://arxiv.org/abs/2609.33243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CO-EVO: Co-evolving Semantic Anchoring and Style Diversification for Federated DG-ReID](https://arxiv.org/abs/2604.26363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cognitively Decoupled Meta-Induction for Out-of-Distribution Generalization](https://arxiv.org/abs/2610.25749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative AI agents uncover compact symbolic patterns in human behaviour](https://arxiv.org/abs/2612.01742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative Temporal Feature Generation via Critic-Free Reinforcement Learning for Cross-User Sensor-Based Activity Recognition](https://arxiv.org/abs/2603.16043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Color Fundus Photography Analysis: Co-evolution of Data, Preprocessing, and Modeling toward Multimodal AI](https://arxiv.org/abs/2607.23972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Cross-Domain Generalization in Machine Unlearning via Label-Conditioned Energy Magnitude Regularization](https://arxiv.org/abs/2608.17942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Generalization in Optical Networks via Joint Contrastive and Classification Learning](https://arxiv.org/abs/2607.20666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Generalization Limits of Vision Foundation Models in Facial Deepfake Detection](https://arxiv.org/abs/2605.24965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Domain Molecular Relational Learning: Leveraging Chemical Structure-Activity Analysis](https://arxiv.org/abs/2605.16799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Domain, Multi-Task Data-to-Text Generation without In-Domain Training Data](https://arxiv.org/abs/2608.23391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CrossEarth-SAR: A SAR-Centric and Billion-Scale Geospatial Foundation Model for Domain Generalizable Semantic Segmentation](https://arxiv.org/abs/2603.12008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

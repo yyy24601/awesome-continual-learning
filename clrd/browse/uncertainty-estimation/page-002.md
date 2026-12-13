@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A multilayer network-based modelling framework for epizootic haemorrhagic disease virus transmission in France](https://arxiv.org/abs/2611.24620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multi-View and Confusion-Guided Ensemble Framework for Robust Synthetic Image Attribution](https://arxiv.org/abs/2609.11188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Account of Guardrail Validation via Conformal Prediction: What Works, What Does Not](https://arxiv.org/abs/2611.37059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analytic Planning under Uncertainty with Moment Closure](https://arxiv.org/abs/2608.02519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Calibration, Uncertainty Communication, and Deployment Readiness in CKD Risk Prediction: A Framework Evaluation Study](https://arxiv.org/abs/2605.21566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibration vs Decision Making: Revisiting the Reliability Paradox in Unlearned Language Models](https://arxiv.org/abs/2605.20915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CallScreenBench: Benchmarking Small Language Models as Phone Secretaries](https://arxiv.org/abs/2608.01033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CalPro: Prior-Aware Evidential--Conformal Prediction with Structure-Aware Guarantees for Protein Structures](https://arxiv.org/abs/2601.07201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

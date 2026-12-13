@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ANML: Attribution-Native Machine Learning with Guaranteed Robustness](https://arxiv.org/abs/2602.11690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Novel Explicit Filter for the Approximate Deconvolution in Large-Eddy Simulation on General Unstructured Grids: A posteriori tests on highly stretched grids](https://doi.org/10.1016/j.ijheatfluidflow.2026.110320) | 2026 | International Journal of Heat and Fluid Flow | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Overlay Multicast Routing Method Based on Network Situational Awareness and Hierarchical Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2602.13211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Unbounded Archive-based Transfer Strategy for Dynamic Multi-Objective Optimization with a Changing Number of Objectives](https://arxiv.org/abs/2609.27430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anysynth:Zero-Shot Instrument Cloning via In-Context Learning and Asymmetric Hierarchical Guidance](https://arxiv.org/abs/2607.11143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -100,7 +102,6 @@
 | [Convergence of high-index saddle dynamics for degenerate saddle points on critical manifolds](https://arxiv.org/abs/2602.01883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Co-Optimizing Renewable Accommodation and PEM Electrolyzer Degradation: A Health-Aware Adaptive Operational Strategy](https://doi.org/10.3390/app162412317) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [Coordinated Planning of Medium- and Low-Voltage Flexible Interconnections in AC/DC Distribution Networks Considering Generation and Load Complementarity](https://doi.org/10.3390/pr14244050) | 2026 | Processes | — | — | Metadata verified | metadata_api |
-| [CoRDE: Concept-Prior Routed Diffusion Experts for Structural Generalization in Robot Manipulation](https://arxiv.org/abs/2606.21935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cost-Aware Uplink MPQUIC Scheduling via Multi-Objective Bayesian Optimization](https://arxiv.org/abs/2607.18444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Counterfactual Reasoning for Robust Visual Question Answering](https://doi.org/10.1016/j.procs.2026.09.191) | 2026 | Procedia Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CRT-HMAR: Causal Requirement Tracing-Guided Hierarchical Multi-Agent Regulation for Open-Task-Aware Infrared-Visible Image Fusion](https://arxiv.org/abs/2610.09330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -126,7 +127,6 @@
 | [Design optimization of tendon-driven robots considering tendon wrapping and shortcut](https://doi.org/10.1080/01691864.2026.2723650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Design-Time Optimization of Deep Neural Networks for Intermittent Learning on Microcontrollers](https://arxiv.org/abs/2608.03589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deterministic State-Space Governance of LLMs via Multi-Objective Optimization Envelopes and Jacobian Steering](https://arxiv.org/abs/2612.08873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DGS-MLDG: Domain Gradient Surgery Guided Meta-Learning for Domain Generalization in Speech Deepfake Detection](https://arxiv.org/abs/2609.33706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dimension-Specific Imbalance and an Adaptive Hybrid Label Strategy for Multi-Task Affective State Recognition in Classroom Video](https://arxiv.org/abs/2609.31750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiReCT: Disentangled Regularization of Contrastive Trajectories for Physics-Refined Video Generation](https://arxiv.org/abs/2603.25931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling Shared and Task-Specific Representations from Multi-Modal Clinical Data](https://arxiv.org/abs/2605.03570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

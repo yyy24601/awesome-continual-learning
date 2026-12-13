@@ -19,7 +19,7 @@
 | [Explainable and CPU-Efficient Brain Tumor Classification from MRI Using Two-Phase EfficientNetB3 Fine-Tuning](https://arxiv.org/abs/2611.24440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable and Trustworthy AI for Liver Cancer Diagnosis Using Transfer Learning with Uncertainty, Fairness, and Robustness Evaluation](https://doi.org/10.22377/ajcsemds) | 2026 | Asian Journal of Computer Science Engineering | — | — | Metadata verified | metadata_api |
 | [Explainable Cross-Domain GPS Spoofing Detection in UAVs: A Comparative Study of Transfer Learning and DeepCORAL with Grad-CAM](https://doi.org/10.21203/rs.3.rs-11860497/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Explainable Diabetic Retinopathy Classification Using Vision Foundation Models](https://arxiv.org/abs/2608.28207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainable Diabetic Retinopathy Classification Using Vision Foundation Models](https://doi.org/10.1007/s44584-026-00015-8) | 2026 | Discover Computer Vision | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring Bad Minima in Transfer Learning](https://arxiv.org/abs/2610.41807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Learning Models for Topological Relationship Recognition from Image Data](https://arxiv.org/abs/2609.36172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Pre-training Benefits on Phoneme Addition through Fine-tuning in Speech Synthesis](https://arxiv.org/abs/2606.19792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -39,7 +39,7 @@
 | [FedCGR: Federated Cross-Domain Generative Recommendation](https://arxiv.org/abs/2608.10929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedeKD: Energy-Based Gating for Robust Federated Knowledge Distillation under Heterogeneous Settings](https://arxiv.org/abs/2605.05553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Transfer Learning for Medical Image Classification under Mixed Skew](https://arxiv.org/abs/2611.05035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedTransKD-IDS: Robust Federated Transfer Learning with Knowledge Distillation for Intrusion Detection in IoT](https://arxiv.org/abs/2608.06447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedTransKD-IDS: Robust Federated Transfer Learning with Knowledge Distillation for Intrusion Detection in IoT](https://doi.org/10.1109/icwr69602.2026.11513359) | 2026 | 12th International Conference on Web Research (ICWR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedWorld: Scope-Aware Federation of Agent World Models](https://arxiv.org/abs/2608.01561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Cross-Device Transfer for Quantum Noise Modeling on Real Hardware](https://arxiv.org/abs/2604.24397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FFDT: Sim-to-Real Domain Transfer Method for Far-Field Ground Penetrating Radar](https://arxiv.org/abs/2610.19265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -62,7 +62,7 @@
 | [Frequency-Corrupt Based Graph Self-Supervised Learning](https://arxiv.org/abs/2604.15699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency-Domain Multi-Modality Transportation Modeling](https://arxiv.org/abs/2607.08475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fringe Projection Based Vision Pipeline for Autonomous Hard Drive Disassembly](https://arxiv.org/abs/2604.17231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From drift to adaptation to the failed ml model: Transfer Learning in Industrial MLOps](https://arxiv.org/abs/2602.00957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From drift to adaptation to the failed ml model: Transfer Learning in Industrial MLOps](https://doi.org/10.69997/sct.170710) | 2026 | Systems and Control Transactions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Memory to Skills: Evidence-Grounded Co-Evolution Governance for Long-Horizon LLM Agents](https://arxiv.org/abs/2607.16621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Natural Images to Medical Scans: Transferability of Diffusion Models for Medical Image Generation](https://arxiv.org/abs/2611.05192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Passive Delegates to Strategic Negotiators: Reinforcing Social Reasoning in Small Language Models with SocialRL](https://arxiv.org/abs/2608.13787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

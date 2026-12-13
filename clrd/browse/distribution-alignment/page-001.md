@@ -25,6 +25,7 @@
 | [Distributional Alignment Games for Answer-Level Fine-Tuning](https://proceedings.mlr.press/v306/mohri26c.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Distribution Alignment for One-Shot Federated Learning via Optimal Transport](https://proceedings.mlr.press/v306/berardini26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Distributional Open-Ended Evaluation of LLM Cultural Value Alignment Based on Value Codebook](https://proceedings.mlr.press/v306/lee26bj.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Distribution-Consistent Inference for Dynamic Sparse Mixture-of-Experts](https://doi.org/10.18653/2026.findings-emnlp.2320) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DOT-MoE: Differentiable Optimal Transport for MoEfication](https://proceedings.mlr.press/v306/bamba26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [ELViS: Efficient Visual Similarity from Local Descriptors that Generalizes Across Domains](https://proceedings.iclr.cc/paper_files/paper/2026/hash/66178beae8f12fcd48699de95acc1152-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [EPSVec: Efficient and Private Synthetic Data Generation via Dataset Vectors](https://proceedings.mlr.press/v306/banayeeanzade26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [A Comparative Analysis of CT Degradation for LDCT Nodule Classification using Radiomics](https://arxiv.org/abs/2605.12164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Controllability Gramain Shaping with LMI Constraints under Bures--Wasserstein Distance](https://arxiv.org/abs/2608.19754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A convex numerical scheme for the Evans-Gangbo transport-density system, in one, two, and three dimensions](https://arxiv.org/abs/2609.29987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Acoustic Image Source Interpolation with Optimal Transport Barycenter](https://arxiv.org/abs/2609.15981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
