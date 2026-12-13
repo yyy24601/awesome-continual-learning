@@ -61,9 +61,10 @@ jobs:
           bash clrd/related/sync.sh 'Scheduled V2 related research maintenance'
       - name: Refresh cross-catalog audit and paper browser
         run: |
+          python clrd/related/publication_overlay.py --limit 3
           python clrd/related/quality_counts.py
           python clrd/related/build_browser.py
-          git add clrd/related/data/quality_counts.json clrd/browse
+          git add clrd/related/data/quality_counts.json clrd/related/data/publication_evidence.json clrd/related/data/publication_status.json clrd/browse
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh bibliographic identity report and browser'
             git fetch origin clrd-automation
