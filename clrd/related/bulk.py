@@ -98,7 +98,7 @@ def plan(state,today,providers):
                     enqueue(state,make_task(topic["id"],provider,start,end,"recent",term))
 def normalized_record(r):
     r=dict(r)
-    doi=r.get("doi","")
+    doi=r.get("doi") or ""
     if doi.startswith("10.48550/arxiv."):
         r.setdefault("arxiv_id",doi.split("arxiv.",1)[1]);r.pop("doi")
     return r
@@ -142,9 +142,9 @@ def run(args):
     done=0;events=[];blocked=set();deadline=time.monotonic()+args.seconds
     attempted=set()
     while done<args.pages and time.monotonic()<deadline:
-        choices=[(k,t) for k,t in state["tasks"].items() if t["provider"] in providers and t["provider"] not in blocked and (t["provider"]!="openalex" or os.getenv("OPENALEX_API_KEY") or not t.get("cursor")) and t["state"] in ("pending","partial","error") and k not in attempted and (not t.get("retry_after") or t["retry_after"]<=str(today))]
+        choices=[(k,t) for k,t in state["tasks"].items() if t["provider"] in providers and (args.library=="all" or lib.BY_TOPIC[t["topic"]]["library"]==args.library) and t["provider"] not in blocked and (t["provider"]!="openalex" or os.getenv("OPENALEX_API_KEY") or not t.get("cursor")) and t["state"] in ("pending","partial","error") and k not in attempted and (not t.get("retry_after") or t["retry_after"]<=str(today))]
         if not choices:break
-        k,t=min(choices,key=lambda pair:(counts[(pair[1]["topic"],pair[1]["provider"])],pair[1]["state"]=="error",pair[1]["mode"]!="recent",-day(pair[1]["end"]).toordinal(),pair[1]["pages"],lib.BY_TOPIC[pair[1]["topic"]]["priority"],pair[0]))
+        k,t=min(choices,key=lambda pair:(counts[(pair[1]["topic"],pair[1]["provider"])],pair[1]["state"]=="error",pair[1]["mode"]!=("history" if args.history_first else "recent"),-day(pair[1]["end"]).toordinal(),pair[1]["pages"],lib.BY_TOPIC[pair[1]["topic"]]["priority"],pair[0]))
         t["attempts"]+=1;done+=1
         try:
             # Existing page from interrupted state write is replayable by deterministic page name.
@@ -181,6 +181,6 @@ def run(args):
     save(STATUS,summary)
     print(json.dumps({k:v for k,v in summary.items() if k not in ("events","query_coverage")},indent=2))
 if __name__=="__main__":
-    p=argparse.ArgumentParser();p.add_argument("--pages",type=int,default=40);p.add_argument("--seconds",type=int,default=600);p.add_argument("--providers",default="arxiv,crossref,openalex");p.add_argument("--verify",type=int,default=0);p.add_argument("--crossref-verify",type=int,default=0);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--library",choices=["all","RRL","Mechanism"],default="all");p.add_argument("--history-first",action="store_true");p.add_argument("--pages",type=int,default=40);p.add_argument("--seconds",type=int,default=600);p.add_argument("--providers",default="arxiv,crossref,openalex");p.add_argument("--verify",type=int,default=0);p.add_argument("--crossref-verify",type=int,default=0);a=p.parse_args()
     if not 0<=a.pages<=200 or not 0<=a.seconds<=1800 or not 0<=a.verify<=2000 or not 0<=a.crossref_verify<=200:p.error("bounded run budget")
     run(a)
