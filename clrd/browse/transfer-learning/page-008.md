@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Valid Signals Fail: Regime Boundaries Between LLM Features and RL Trading Policies](https://arxiv.org/abs/2604.10996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Visual Adaptation Erodes Text Anchors: Cross-Model Anchor Sharing for Zero-Shot Anomaly Detection](https://arxiv.org/abs/2612.05319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Which Languages Transfer Best to Warlpiri? A Similarity-Based Study for Low-Resource ASR](https://arxiv.org/abs/2607.10256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling](https://arxiv.org/abs/2612.13892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Why Multimodal In-Context Learning Lags Behind? Unveiling the Inner Mechanisms and Bottlenecks](https://arxiv.org/abs/2604.13403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WiFuse: An Attention Mechanism for Human Activity Recognition using Fused CSI Amplitude and Delay-Doppler Channel Features](https://arxiv.org/abs/2608.00642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WiLoc: Massive Measured Dataset of Wi-Fi Channel State Information with Application to Machine-Learning Based Localization](https://arxiv.org/abs/2602.09115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Cross-Modal Transfer from Memes to Videos: Addressing Data Scarcity in Hateful Video Detection](https://doi.org/10.1145/3696410.3714534) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-platform Learning-based Fault Tolerant Surfacing Controller for Underwater Robots](https://doi.org/10.1109/icra55743.2025.11127355) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrosswalkNet: An Optimized Deep Learning Framework for Pedestrian Crosswalk Detection in Aerial Images with High-Performance Computing](https://arxiv.org/abs/2506.07885) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CSSSTN: A Class-sensitive Subject-to-subject Semantic Style Transfer Network for EEG Classification in RSVP Tasks](https://arxiv.org/abs/2502.17468) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CSTRL: Context-Driven Sequential Transfer Learning for Abstractive Radiology Report Summarization](https://doi.org/10.18653/v1/2025.findings-acl.1360) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cued Speech Generation Leveraging a Pre-trained Audiovisual Text-to-Speech Model](https://arxiv.org/abs/2501.04799) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Culture Matters in Toxic Language Detection in Persian](https://arxiv.org/abs/2506.03458) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

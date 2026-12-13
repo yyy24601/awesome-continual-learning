@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PressureMesh: 3D Human Mesh Estimation from Multi-Device Pressure Images](https://arxiv.org/abs/2608.09550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PRIME: Mitigating Subgroup Optimization Competition in Shared CTR Top Networks with Plug-in Residual Input-Conditioned Mixture of Expert](https://arxiv.org/abs/2608.30449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Priming: Hybrid State Space Models From Pre-trained Transformers](https://arxiv.org/abs/2605.08301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PRISM: Exposing and Resolving Spurious Isolation in Federated Multimodal Continual Learning](https://arxiv.org/abs/2605.01061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRISM: Synergizing Vision Foundation Models via Self-organized Expert Specialization](https://arxiv.org/abs/2606.03444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PROBE: Co-Balancing Computation and Communication in MoE Inference via Real-Time Predictive Prefetching](https://arxiv.org/abs/2602.00509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probing RLVR training instability through the lens of objective-level hacking](https://arxiv.org/abs/2602.01103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Semiparametric robust mixture of experts based on nonparametric maximum likelihood](https://arxiv.org/abs/2608.04561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SemJoin: Semantic Join Optimization](https://arxiv.org/abs/2606.29532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SemLT3D: Semantic-Guided Expert Distillation for Camera-only Long-Tailed 3D Object Detection](https://arxiv.org/abs/2604.18476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SenseNova-U1: Unifying Multimodal Understanding and Generation with NEO-unify Architecture](https://arxiv.org/abs/2605.12500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SeqMoE: Toward Full-Load Performance via Predictive and Graph-Compatible MoE Offloading](https://arxiv.org/abs/2609.12978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sequence-aware Large Language Models for Explainable Recommendation](https://arxiv.org/abs/2603.24136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning](https://arxiv.org/abs/2612.02448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

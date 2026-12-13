@@ -4,6 +4,24 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Overtaught, Underlearned: Learner-Centered Distillation from Multi-Agent Discussion](https://arxiv.org/abs/2610.16543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PAC-Bayesian Meta-Learning for Few-Shot Identification of Linear Dynamical Systems](https://arxiv.org/abs/2609.24117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PackLab: A Comprehensive Framework for Developing, Training, and Evaluating MLLMs in Robotic Bin Packing](https://arxiv.org/abs/2609.23784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Panorama: Unveiling Latent Dependencies for Microservice Autoscaling via Meta-learning](https://arxiv.org/abs/2612.13727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Efficient Domain Adaption for CSI Crowd-Counting via Self-Supervised Learning with Adapter Modules](https://arxiv.org/abs/2601.02203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter Impact Analysis and Prediction of Tropical Cyclone Intensity Using a Meta-Learning Approach](https://doi.org/10.1007/s12601-026-00321-6) | 2026 | Ocean Science Journal | — | — | Metadata verified | metadata_api |
+| [Parent-Guided Adaptive Reliability (PGAR): A Behavioural Meta-Learning Framework for Stable and Trustworthy AI](https://arxiv.org/abs/2601.06167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PASM: Population Adaptive Symbolic Mixture-of-Experts Model for Cross-location Hurricane Evacuation Decision Prediction](https://arxiv.org/abs/2604.00074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Path-Based Quantum Meta-Learning for Adaptive Optimization of Reconfigurable Intelligent Surfaces](https://arxiv.org/abs/2604.17690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PAWS: Preference Learning with Advantage-Weighted Segments](https://arxiv.org/abs/2606.11982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PDE-State Conditioning for Learned Optimization Using Physics-Informed Neural Networks](https://arxiv.org/abs/2611.25185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PEFT-MuTS: A Multivariate Parameter-Efficient Fine-Tuning Framework for Remaining Useful Life Prediction based on Cross-domain Time Series Representation Model](https://arxiv.org/abs/2601.22631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Personalized Federated Reinforcement Learning via Model-Agnostic Meta-Learning: Convergence of Exact and Hessian-Free Meta-Policy Gradients](https://arxiv.org/abs/2609.22833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Personalized Longitudinal Medical Report Generation via Temporally-Aware Federated Adaptation](https://arxiv.org/abs/2602.19668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Personalized Multi-Interest Modeling for Cross-Domain Recommendation to Cold-Start Users](https://doi.org/10.1109/icde65448.2025.00305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PhageMind: Generalized Strain-level Phage Host Range Prediction via Meta-learning](https://arxiv.org/abs/2601.15886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PHINN: Persistent Homology Inspired Neural Network for Rare-Event Time Series Generation](https://arxiv.org/abs/2606.15452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PhononScore: a phonon-aware scoring function for dynamical stability](https://arxiv.org/abs/2607.08518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PhyMRI-SR: Toward Physics-Aware MRI Image Super-Resolution](https://arxiv.org/abs/2607.06238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Aligned Spectral Mamba: Decoupling Semantics and Dynamics for Few-Shot Hyperspectral Target Detection](https://arxiv.org/abs/2604.05562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Inspired Optimizers beyond the Edge of Stability: Period-Two Orbits and Delayed Instability](https://arxiv.org/abs/2610.27321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -186,21 +204,3 @@
 | [Trust Region Continual Learning as an Implicit Meta-Learner](https://arxiv.org/abs/2602.02417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UCLIR: Unsupervised Continual Learning using Independent Representations](https://arxiv.org/abs/2611.24093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UME: A Unified Meta-Generalization Framework for Cross-Domain ETA](https://doi.org/10.1145/3770855.3818500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UNATE: UNsupervised ATomic Embedding for crystal structures property prediction](https://arxiv.org/abs/2605.25866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-aware Multi-fidelity Closure via Conditional Normalizing Flows](https://arxiv.org/abs/2606.09857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty Decomposition for Bayes-Filtered Transformers via Bayesian Predictive Inference](https://arxiv.org/abs/2602.04596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty Quantification in Pairwise Difference Learning for Classification](https://doi.org/10.1007/s10994-025-06949-0) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Understanding Generalization Requires Universal Induction](https://arxiv.org/abs/2609.34458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Understanding the Curse of Unrolling](https://arxiv.org/abs/2602.19733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unified Meta-Representation and Feedback Calibration for General Disturbance Estimation](https://arxiv.org/abs/2601.02762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Universal Adversarial Attacks against Closed-Source MLLMs via Target-View Routed Meta Optimization](https://arxiv.org/abs/2601.23179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Universal Algorithm-Implicit Learning](https://arxiv.org/abs/2602.14761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Learning of Efficient Exploration: Pre-training Adaptive Policies via Self-Imposed Goals](https://arxiv.org/abs/2601.19810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [User-Adaptive Meta-Learning for Cold-Start Medication Recommendation with Uncertainty Filtering](https://arxiv.org/abs/2601.22820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [US-VLA: An Ultrasound Vision-Language-Action Model for Embodied Abdomina](https://arxiv.org/abs/2608.16074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Value-Based Pre-Training With Downstream Feedback: Meta-Learn Your Pre-Training Objectives](https://arxiv.org/abs/2601.22108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational meta-learning inference for low dimensional neural system identification](https://arxiv.org/abs/2607.18965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Rectification Inference for Learning with Noisy Labels](https://doi.org/10.1007/s11263-024-02205-5) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VerilogCL: A Contrastive Learning Framework for Robust LLM-Based Verilog Generation](https://arxiv.org/abs/2604.18162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VersaCamVLA: Camera-Configurable VLA Policies for Robotic Manipulation](https://arxiv.org/abs/2610.12451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VLA-ACL: Action-Consistent Visual Token Pruning for Efficient Vision-Language-Action Models](https://arxiv.org/abs/2610.08133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

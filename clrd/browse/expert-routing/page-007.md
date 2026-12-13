@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Motif 3: Technical Report](https://arxiv.org/abs/2608.09119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MOVA: Towards Scalable and Synchronized Video-Audio Generation](https://arxiv.org/abs/2602.08794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Move on Muon : A Hamiltonian probability gradient flow perspective of Muon optimizer](https://arxiv.org/abs/2605.23871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Moving the Safety Barrier: Dynamic Routing Adaptive Alignment Against White-Box Attacks](https://arxiv.org/abs/2608.02674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mozart: Modularized and Efficient MoE Training on 3.5D Wafer-Scale Chiplet Architectures](https://arxiv.org/abs/2603.07006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MPerS: Dynamic MLLM MixExperts Perception-Guided Remote Sensing Scene Segmentation](https://arxiv.org/abs/2605.10769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MP-ISMoE: Mixed-Precision Interactive Side Mixture-of-Experts for Efficient Transfer Learning](https://arxiv.org/abs/2605.04058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Preserving Long-Tailed Expert Information in Mixture-of-Experts Tuning](https://arxiv.org/abs/2604.23036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Preserving Optimizer Updates When Experts Move in MoE Training](https://arxiv.org/abs/2612.01222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Preserving Pretrained Expert Routing for Paralinguistic-Aware ASR: A System Description for Track 1 of the NVVSpeech Challenge 2026](https://arxiv.org/abs/2611.35670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PressureMesh: 3D Human Mesh Estimation from Multi-Device Pressure Images](https://arxiv.org/abs/2608.09550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PRIME: Mitigating Subgroup Optimization Competition in Shared CTR Top Networks with Plug-in Residual Input-Conditioned Mixture of Expert](https://arxiv.org/abs/2608.30449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Priming: Hybrid State Space Models From Pre-trained Transformers](https://arxiv.org/abs/2605.08301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PRISM: Exposing and Resolving Spurious Isolation in Federated Multimodal Continual Learning](https://arxiv.org/abs/2605.01061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

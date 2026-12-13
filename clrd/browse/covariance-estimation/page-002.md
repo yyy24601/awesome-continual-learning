@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Geometry-Aware Virtual Fixtures From Sparse Demonstrations](https://arxiv.org/abs/2609.32958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Mixture Models via Efficient High-dimensional Sparse Fourier Transforms](https://arxiv.org/abs/2601.05157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Moment Maps for Continuous-Time Markov Chains under Monte Carlo Noise](https://arxiv.org/abs/2606.18409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Rate Selection for Generalized Posteriors via Infinitesimal-Jackknife Variance Matching](https://arxiv.org/abs/2610.39684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LE-GDA: Layer Ensemble Gaussian Discriminant Analysis for Training-Free Few-Shot CLIP Adaptation](https://arxiv.org/abs/2610.34901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Sparsity to Improve No-U-Turn Sampling Efficiency for Hierarchical Bayesian Models](https://arxiv.org/abs/2603.02437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low-Rank Matrix Recovery via Heavy-Tailed Quadratic Sampling](https://arxiv.org/abs/2607.08671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mahalanobis PatchCore: Covariance-Aware and Streaming-Compatible Industrial Anomaly Detection](https://arxiv.org/abs/2605.27748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MAPCast: A Convection Allowing MPAS Emulator for Ensemble-based Background Error Covariance Estimation Toward Multi-Scale Data Assimilation](https://arxiv.org/abs/2607.21917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MarketGANs: Multivariate financial time-series data augmentation using generative adversarial networks](https://arxiv.org/abs/2601.17773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Market Regime-Based Multi-Asset Portfolio Optimization Using Nested Clustered Optimization for Tactical Asset Allocation](https://arxiv.org/abs/2610.27751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Martingalized U-statistics-based sequential inference: a blessing of degeneracy](https://arxiv.org/abs/2611.00753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mean Spatial Frequency Decoupling for Learning-Based Uplink-to-Downlink Covariance Conversion in FDD Massive MIMO](https://arxiv.org/abs/2610.00596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring climate backlash in Twitter and Reddit archives: Lexical definitions, recorded responses and participant turnover](https://arxiv.org/abs/2610.07634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring climate credibility? Talk, emissions, and corporate debt composition](https://arxiv.org/abs/2611.25951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Median-of-Means as an Extremal Convex Estimator and a Nonconvex Route to the Trimmed Oracle](https://doi.org/10.1007/s10994-026-07101-2) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [Learning Shared and Source-specific Subspaces across Multiple Data Sources for Functional Data](https://arxiv.org/abs/2510.13010) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linear Dimensionality Reduction for Word Embeddings in Tabular Data Classification](https://arxiv.org/abs/2509.12346) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Interaction Autoregressive Model for High Dimension Time Series Data](https://arxiv.org/abs/2511.09542) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Matrix Moment and Concentration Inequalities for Martingales and Ergodic Markov Chains with Applications in Statistical Learning](https://arxiv.org/abs/2508.04327) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [M-estimation for Gaussian processes with time-inhomogeneous drifts from high-frequency data](https://arxiv.org/abs/2508.01164) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mitigating loss of variance in ensemble data assimilation: machine learning-based and distance-free localization](https://arxiv.org/abs/2506.13362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model Error Covariance Estimation for Weak Constraint Data Assimilation](https://arxiv.org/abs/2504.17900) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modewise Additive Factor Model for Matrix Time Series](https://arxiv.org/abs/2512.25025) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modular Robot and Landmark Localisation Using Relative Bearing Measurements](https://arxiv.org/abs/2507.18070) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multidimensional Distributional Neural Network Output Demonstrated in Super-Resolution of Surface Wind Speed](https://arxiv.org/abs/2508.16686) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nearly Optimal Robust Covariance and Scatter Matrix Estimation Beyond Gaussians](https://arxiv.org/abs/2502.06564) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Error Covariance Estimation for Precise LiDAR Localization](https://arxiv.org/abs/2501.02558) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Numerical study of high-dimensional covariance estimation and localization for data assimilation](https://arxiv.org/abs/2508.18299) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Corruption-Robustness in Performative Reinforcement Learning](https://arxiv.org/abs/2505.05609) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Covariance Estimation in Nonsmooth Stochastic Approximation](https://arxiv.org/abs/2502.05305) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Covariance Matrix Estimation in Sketched Newton Methods](https://arxiv.org/abs/2502.07114) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

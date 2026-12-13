@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Attention-Based Chaotic Self-Supervision for Medical Image Classification](https://arxiv.org/abs/2605.04985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attention Drift Regularization with Adaptive Initialization for Domain-Robust Visual Recognition](https://arxiv.org/abs/2611.26234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attention to Detail: Global-Local Attention for High-Resolution AI-Generated Image Detection](https://arxiv.org/abs/2601.00141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Two-Phase Transfer Learning Approach with Class Weight Balancing for ECG-Based Cardiac Condition Classification Using MobileNetV2](https://doi.org/10.25258/ijddt.16.79s.70) | 2026 | International Journal of Drug Delivery Technology | — | — | Conflict | metadata_api |
 | [Auditing Frozen-Encoder Anomaly Detection Across Mechanical Systems: Representation Provenance, Calibration, and Protocol Effects](https://arxiv.org/abs/2601.11415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Framework for the Detection and Classification of Fatty Pancreas in Ultrasound Images](https://arxiv.org/abs/2605.07466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AuraOS: Independent Multi-Kernel Validation of the Riemann Hypothesis and Generalized Riemann Hypothesis on Consumer Hardware, Indigenous Foundations of Cumulative Scientific Intelligence, and the Global Computational Commons](https://doi.org/10.5281/zenodo.25044304) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [Decoupled and Divergence-Conditioned Prompt for Multi-domain Dynamic Graph Foundation Models](https://arxiv.org/abs/2605.13540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupling Stability and Plasticity for Multi-Modal Test-Time Adaptation](https://arxiv.org/abs/2603.00574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepCORO-CLIP: A Multi-View Foundation Model for Comprehensive Coronary Angiography Video-Text Analysis and External Validation](https://arxiv.org/abs/2603.17675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deepfake Detection in Social Media: A Temporal Artifact Analysis Using 3D Convolutional Neural Networks](https://arxiv.org/abs/2605.17573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep-Learning Algorithm for Indeterminate Thyroid Nodules: Comparison and Combination with Molecular Testing](https://arxiv.org/abs/2611.05400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Learning Approaches to Quantum Error Mitigation](https://arxiv.org/abs/2601.14226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Learning-Assisted Multicast Subgrouping in Massive MIMO](https://arxiv.org/abs/2606.25725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

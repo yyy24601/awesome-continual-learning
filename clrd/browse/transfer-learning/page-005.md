@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MambAdapter: Lightweight Mamba-Based Adapters for Parameter-Efficient Transfer Learning in Speech and Audio](https://doi.org/10.21437/interspeech.2026-1522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MambaFormer: Token-Level Guided Routing Mixture-of-Experts for Accurate and Efficient Clinical Assistance](https://arxiv.org/abs/2601.01260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MAP4CS: A Multi-dimensional Data Pruning Framework for Efficient Code Retriever Fine-tuning](https://arxiv.org/abs/2610.11727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MarsCast: Transfer Learning of AI Weather Foundation Models to Planetary Atmospheres](https://arxiv.org/abs/2608.05054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mask-Guided Multi-Task Network for Face Attribute Recognition](https://doi.org/10.1007/s13042-025-02900-w) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Matched-Learning-Rate Analysis of Attention Drift and Transfer Retention in Fine-Tuned CLIP](https://arxiv.org/abs/2604.16410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Matched-View Cross-Domain Evaluation of WireGuard VPN Traffic Classification Using Early-Flow Fingerprints](https://arxiv.org/abs/2608.30000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Quantifying Explanation Consistency: The C-Score Metric for CAM-Based Explainability in Medical Image Classification](https://arxiv.org/abs/2604.08502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying Memorization and Privacy Risks in Genomic Language Models](https://arxiv.org/abs/2603.08913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying Prior Dominance in RAG Systems](https://arxiv.org/abs/2606.23695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantitative Evaluation of the Severity of Posttraumatic Stress Disorder through Transfer Learning from Specific Phobia Data](https://arxiv.org/abs/2605.25933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantized Machine Learning Models for Medical Imaging in Low-Resource Healthcare Settings](https://arxiv.org/abs/2605.19207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantizing Intent: Cross-Domain Semantic IDs from Organic Activity for Industrial Ranking](https://arxiv.org/abs/2606.01396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum-Enhanced Learning Framework for Intelligent and AI-Native 6G Wireless Networks](https://arxiv.org/abs/2609.06814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

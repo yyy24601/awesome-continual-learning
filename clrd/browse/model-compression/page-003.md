@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DLink: Distilling Layer-wise and Dominant Knowledge from EEG Foundation Models](https://arxiv.org/abs/2604.15016) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Counterfactually Fair Image Classifiers Satisfy Group Fairness? -- A Theoretical and Empirical Study](https://arxiv.org/abs/2607.06603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DocSeeker: Structured Visual Reasoning with Evidence Grounding for Long Document Understanding](https://arxiv.org/abs/2604.12812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does Compression Preserve Uncertainty? A Unified Benchmark for Quantized and Sparse LLMs via Conformal Prediction](https://arxiv.org/abs/2606.01850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Geometric Foundation Model Distillation for Efficient Lunar 3D Reconstruction](https://arxiv.org/abs/2607.01851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Knowledge-Assisted Federated Dual Knowledge Distillation Approach Towards Remote Sensing Satellite Imagery](https://arxiv.org/abs/2603.07774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Limits of Knowledge Distillation: A Minimum-Width Theorem via Superposition Theory](https://arxiv.org/abs/2604.04037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometry-Aware Distillation for Prompt Tuning Biomedical Vision-Language Models](https://arxiv.org/abs/2606.04922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

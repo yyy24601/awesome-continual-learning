@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CatchAll: Repository-Aware Exception Handling with Knowledge-Guided LLMs](https://arxiv.org/abs/2601.01271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Mechanism Reduction: Mechanism Replacement for Neural Network Pruning and Abstraction](https://arxiv.org/abs/2602.24266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CD-FKD: Cross-Domain Feature Knowledge Distillation for Robust Single-Domain Generalization in Object Detection](https://arxiv.org/abs/2603.16439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Certified Adversarial Patch Robustness under Model Compression: A Controlled Study of Quantization, Pruning and Knowledge Distillation](https://arxiv.org/abs/2612.10506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Distributionally Robust Recovery of Omitted Factors from Forecast Residuals with Application to Interest Rate Risk Management](https://arxiv.org/abs/2601.04608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diverse Image Priors for Black-box Data-free Knowledge Distillation](https://arxiv.org/abs/2604.25794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DKD-KAN: A Lightweight knowledge-distilled KAN intrusion detection framework, based on MLP and KAN](https://arxiv.org/abs/2603.03486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DLink: Distilling Layer-wise and Dominant Knowledge from EEG Foundation Models](https://arxiv.org/abs/2604.15016) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

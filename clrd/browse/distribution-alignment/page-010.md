@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Topological Reorganization and Coordination-Controlled Crossover in Synchronization Onset on Regular Lattices](https://arxiv.org/abs/2602.13070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topological summaries of fingerprint ridge patterns carry identity information](https://arxiv.org/abs/2606.22029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topology-Aware Data Movement for Disaggregated GPU Inference](https://arxiv.org/abs/2607.28633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topology Hub Optimal Transport: Eliminating Long Context Dilution at Flash Speed](https://arxiv.org/abs/2611.27951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TorchMorph: CUDA-accelerated Morphological Transforms](https://arxiv.org/abs/2608.24738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TORNADO: Adaptive Latent Stochastic Transport for Calibrated Probabilistic PDE Forecasting](https://arxiv.org/abs/2611.10251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Federated Multimodal Graph Foundation Models: A Topology-Aware Multimodal Alignment Framework](https://arxiv.org/abs/2607.15687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Multi-Domain and Long-Tailed Quantization via Feature Alignment and Scaling](https://arxiv.org/abs/2606.04920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Any-Quality Image Segmentation via Generative and Adaptive Latent Space Enhancement](https://arxiv.org/abs/2601.02018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -186,19 +192,13 @@
 | [Z-Loss Backward Geometry in Dense Output Heads and Sparse Routers](https://arxiv.org/abs/2609.16179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reflected Schrödinger Bridge for Constrained Generative Modeling](https://arxiv.org/abs/2401.03228) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analyzing and Improving Optimal-Transport-based Adversarial Networks](https://arxiv.org/abs/2310.02611) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building the Bridge of Schrödinger: A Continuous Entropic Optimal Transport Benchmark](https://arxiv.org/abs/2306.10161) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion Bridge Mixture Transports, Schrödinger Bridge Problems and Generative Modeling](https://arxiv.org/abs/2304.00917) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diffusion Schrödinger Bridge Matching](https://arxiv.org/abs/2303.16852) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Extremal Domain Translation with Neural Optimal Transport](https://arxiv.org/abs/2301.12874) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Formulating Discrete Probability Flow Through Optimal Transport](https://arxiv.org/abs/2311.03886) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Schrödinger Bridge Matching](https://arxiv.org/abs/2310.02233) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative Modeling through the Semi-dual Formulation of Unbalanced Optimal Transport](https://arxiv.org/abs/2305.14777) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving and generalizing flow-based generative models with minibatch optimal transport](https://arxiv.org/abs/2302.00482) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Light Schrödinger Bridge](https://arxiv.org/abs/2310.01174) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training-free Linear Image Inverses via Flows](https://arxiv.org/abs/2310.04432) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncovering Challenges of Solving the Continuous Gromov-Wasserstein Problem](https://arxiv.org/abs/2303.05978) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual Diffusion Implicit Bridges for Image-to-Image Translation](https://arxiv.org/abs/2203.08382) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Entropic Neural Optimal Transport via Diffusion Processes](https://arxiv.org/abs/2211.01156) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow Matching for Generative Modeling](https://arxiv.org/abs/2210.02747) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow](https://arxiv.org/abs/2209.03003) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Schrödinger Bridge between Gaussian Measures has a Closed Form](https://arxiv.org/abs/2202.05722) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

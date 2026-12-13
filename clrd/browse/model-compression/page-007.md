@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Selection Plateau and a Sparsity-Dependent Hierarchy of Pruning Features](https://arxiv.org/abs/2605.09345) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Selective Correlation Based Knowledge Distillation for Ground Reaction Force Estimation](https://doi.org/10.1016/j.measurement.2026.121510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Selective Transfer Learning of Cross-Modality Distillation for Monocular 3D Object Detection](https://arxiv.org/abs/2603.07464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Selective Transfer through Sequence Distillation: From Benchmark Knowledge to Backdoor Behaviour](https://arxiv.org/abs/2610.26311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [TinyNeRV: Compact Neural Video Representations via Capacity Scaling, Distillation, and Low-Precision Inference](https://doi.org/10.1109/access.2026.3735991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TIP: Token Importance in On-Policy Distillation](https://arxiv.org/abs/2604.14084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TKRL: Targeted Knowledge Rectification Learning Against Teacher-Originated Defects in Domain Continual Segmentation](https://doi.org/10.1109/jbhi.2026.3656447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TM-BSN: Triangular-Masked Blind-Spot Network for Real-World Self-Supervised Image Denoising](https://arxiv.org/abs/2604.04484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

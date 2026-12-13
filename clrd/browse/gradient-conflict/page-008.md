@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Newton Method for Hausdorff Approximations of the Pareto Front within Multi-objective Evolutionary Algorithms](https://arxiv.org/abs/2405.05721) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A review of feature selection strategies utilizing graph data structures and knowledge graphs](https://arxiv.org/abs/2406.14864) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Semi-Lagrangian Approach for Time and Energy Path Planning Optimization in Static Flow Fields](https://doi.org/10.1016/j.jfranklin.2025.107612) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Spark Optimizer for Adaptive, Fine-Grained Parameter Tuning](https://doi.org/10.14778/3681954.3682021) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Stochastic Incentive-based Demand Response Program for Virtual Power Plant with Solar, Battery, Electric Vehicles, and Controllable Loads](https://arxiv.org/abs/2406.00163) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey of Decomposition-Based Evolutionary Multi-Objective Optimization: Part I-Past and Future](https://arxiv.org/abs/2404.14571) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Tournament of Transformation Models: B-Spline-based vs. Mesh-based Multi-Objective Deformable Image Registration](https://arxiv.org/abs/2401.16867) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Tunneling Method for Nonlinear Multi-objective Optimization Problems](https://arxiv.org/abs/2407.04436) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Two-stage Evolutionary Framework For Multi-objective Optimization](https://arxiv.org/abs/2407.06536) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Autonomous Multi-Objective Optimization Using Large Language Model](https://arxiv.org/abs/2406.08987) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -13,13 +20,11 @@
 | [Beyond Profit: A Multi-Objective Framework for Electric Vehicle Charging Station Operations](https://arxiv.org/abs/2407.01536) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CASPER: Carbon-Aware Scheduling and Provisioning for Distributed Web Services](https://doi.org/10.1145/3634769.3634812) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CausalPrism: A Visual Analytics Approach for Subgroup-based Causal Heterogeneity Exploration](https://arxiv.org/abs/2407.01893) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CE-NAS: An End-to-End Carbon-Efficient Neural Architecture Search Framework](https://arxiv.org/abs/2406.01414) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [cmaes: A Simple yet Practical Python Library for CMA-ES](https://arxiv.org/abs/2402.01373) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coherent Collections of Rules Describing Exceptional Materials Identified with a Multi-Objective Optimization of Subgroups](https://arxiv.org/abs/2403.18437) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative Ground-Space Communications via Evolutionary Multi-objective Deep Reinforcement Learning](https://arxiv.org/abs/2404.07450) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative Pareto Set Learning in Multiple Multi-Objective Optimization Problems](https://arxiv.org/abs/2404.01224) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative Secret and Covert Communications for Multi-User Multi-Antenna Uplink UAV Systems: Design and Optimization](https://arxiv.org/abs/2407.05738) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoMERA: Computing- and Memory-Efficient Training via Rank-Adaptive Tensor Optimization](https://arxiv.org/abs/2405.14377) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compact Ka-Band Metalens Antenna Enabled by Physics Assisted Particle Swarm Optimization (PA-PSO) Algorithm](https://arxiv.org/abs/2402.10924) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conflict-Averse Gradient Aggregation for Constrained Multi-Objective Reinforcement Learning](https://arxiv.org/abs/2403.00282) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Consistency and Discrepancy-Based Contrastive Tripartite Graph Learning for Recommendations](https://doi.org/10.1145/3637528.3672056) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -42,7 +47,6 @@
 | [EmoDM: A Diffusion Model for Evolutionary Multi-objective Optimization](https://arxiv.org/abs/2401.15931) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy-based PINNs for solving coupled field problems: concepts and application to the multi-objective optimal design of an induction heater](https://arxiv.org/abs/2402.06261) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Decision-Making in Optimization through LLM-Assisted Inference: A Neural Networks Perspective](https://arxiv.org/abs/2405.07212) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Domain Adaptation through Prompt Gradient Alignment](https://arxiv.org/abs/2406.09353) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Molecular Property Prediction with Auxiliary Learning and Task-Specific Adaptation](https://arxiv.org/abs/2401.16299) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolutionary Alternating Direction Method of Multipliers for Constrained Multi-Objective Optimization with Unknown Constraints](https://arxiv.org/abs/2401.00978) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolutionary Multi-Objective Optimization of Large Language Model Prompts for Balancing Sentiments](https://arxiv.org/abs/2401.09862) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -61,8 +65,6 @@
 | [Fuzzy Mathematical Model For Optimizing Success Criteria Of Projects: A Project Management Application](https://arxiv.org/abs/2401.06822) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Optimization Modulo Theories](https://arxiv.org/abs/2404.16122) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Genetic Algorithm for Multi-Objective Optimization of Container Allocation in Cloud Architecture](https://doi.org/10.1007/s10723-017-9419-x) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GO4Align: Group Optimization for Multi-Task Alignment](https://arxiv.org/abs/2404.06486) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GoMatching: A Simple Baseline for Video Text Spotting via Long and Short Term Matching](https://arxiv.org/abs/2401.07080) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient-based algorithms for multi-objective bi-level optimization](https://doi.org/10.1007/s11425-023-2302-9) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Green Adaptation of Real-Time Web Services for Industrial CPS within a Cloud Environment](https://doi.org/10.1109/tii.2017.2693365) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GS-EMA: Integrating Gradient Surgery Exponential Moving Average with Boundary-Aware Contrastive Learning for Enhanced Domain Generalization in Aneurysm Segmentation](https://arxiv.org/abs/2402.15239) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -121,7 +123,6 @@
 | [OptLLM: Optimal Assignment of Queries to Large Language Models](https://arxiv.org/abs/2405.15130) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parametric-Task MAP-Elites](https://doi.org/10.1145/3638529.3653993) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pareto Front-Diverse Batch Multi-Objective Bayesian Optimization](https://doi.org/10.1609/aaai.v38i10.28951) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parrot: Pareto-optimal Multi-Reward Reinforcement Learning Framework for Text-to-Image Generation](https://arxiv.org/abs/2401.05675) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Peptide Vaccine Design by Evolutionary Multi-Objective Optimization](https://arxiv.org/abs/2406.05743) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-based reward driven image analysis in microscopy](https://arxiv.org/abs/2404.14146) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pretrained Visual Uncertainties](https://arxiv.org/abs/2402.16569) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -139,7 +140,6 @@
 | [Scalarization via utility functions in multi-objective optimization](https://arxiv.org/abs/2401.13831) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Secure and Energy-efficient Unmanned Aerial Vehicle-enabled Visible Light Communication via A Multi-objective Optimization Approach](https://arxiv.org/abs/2403.15410) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic Mirror Jailbreak: Genetic Algorithm Based Jailbreak Prompts Against Open-source LLMs](https://arxiv.org/abs/2402.14872) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ShiftAddLLM: Accelerating Pretrained LLMs via Post-Training Multiplication-Less Reparameterization](https://arxiv.org/abs/2406.05981) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SkyGrid: Energy-Flow Optimization at Harmonized Aerial Intersections](https://arxiv.org/abs/2406.13817) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Solving the Food-Energy-Water Nexus Problem via Intelligent Optimization Algorithms](https://arxiv.org/abs/2404.06769) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Solving Token Gradient Conflict in Mixture-of-Experts for Large Vision-Language Model](https://arxiv.org/abs/2406.19905) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

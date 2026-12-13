@@ -4,6 +4,27 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Punctuated Equilibria in Artificial Intelligence: The Institutional Scaling Law and the Speciation of Sovereign AI](https://arxiv.org/abs/2603.14664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PVminer: A Domain-Specific Tool to Detect the Patient Voice in Patient Generated Data](https://arxiv.org/abs/2602.21165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QD-PCQA: Quality-Aware Domain Adaptation for Point Cloud Quality Assessment](https://arxiv.org/abs/2603.03726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantifying geographic domain shift to decouple the geospatial transferability of human mobility flow generation models](https://doi.org/10.1080/24694452.2026.2733292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QU-NLP at QIAS 2026: Multi-Stage QLoRA Fine-Tuning for Arabic Islamic Inheritance Reasoning](https://arxiv.org/abs/2604.16396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RABC-Net: Reliability-Aware Annotation-Free Skin Lesion Segmentation for Low-Resource Dermoscopy](https://arxiv.org/abs/2604.05594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RACER: Residual-Adaptive Closed-Loop Estimation for Sampling-Based Planning in Wheeled-Quadruped Racing](https://arxiv.org/abs/2610.07409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RadDiff: Describing Differences in Radiology Image Sets with Natural Language](https://arxiv.org/abs/2601.03733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Radiology-Report Semantic Modelling and Host-Response Laboratory Biomarkers for Multimodal Survival Prediction in Lung Cancer](https://arxiv.org/abs/2606.13043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAD-TFM: Robust and Domain-Adapted Tabular Foundation Models](https://arxiv.org/abs/2611.10230) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data](https://arxiv.org/abs/2612.14150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAGent: Physics-Aware Agentic Reasoning for Training-Free mmWave Human Activity Recognition](https://arxiv.org/abs/2603.27571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAGU: A Multi-Step GraphRAG Engine with a Compact Domain-Adapted LLM](https://arxiv.org/abs/2607.11683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RaguTeam at SemEval-2026 Task 8: Meno and Friends in a Judge-Orchestrated LLM Ensemble for Faithful Multi-Turn Response Generation](https://arxiv.org/abs/2605.04523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs](https://arxiv.org/abs/2612.08801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RailSyn: Diagnosis-Guided Image Generation for Traceable Data Completion in Railway Foreign Object Detection](https://arxiv.org/abs/2608.30709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAN-JEPA: An Action-Conditioned World Model for Energy-efficient Mobile Network Control](https://arxiv.org/abs/2610.17584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ranking-Guided Semi-Supervised Domain Adaptation for Severity Classification](https://arxiv.org/abs/2604.01834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ranking-PE: Ranking-Aware Prompt Evolution for Clinical Vision-Language Models](https://arxiv.org/abs/2609.40361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reading Anxiety or Reading the Label? Comparing Fine-Tuned and Frontier Models for Anxiety Detection on Social Media](https://arxiv.org/abs/2609.20847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reasoning-Guided Grounding: Elevating Video Anomaly Detection through Multimodal Large Language Models](https://arxiv.org/abs/2605.02912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reasoning Supervision and Capability Retention in LoRA Domain Adaptation](https://arxiv.org/abs/2611.17072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RecGPT-Mobile-V2 Technical Report](https://arxiv.org/abs/2608.24295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reciprocal Co-Training (RCT): Coupling Gradient-Based and Non-Differentiable Models via Reinforcement Learning](https://arxiv.org/abs/2604.16378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -183,24 +204,3 @@
 | [The Effect of Quantization on Clinical Benchmarks: Accuracy and Safety Across Model Families](https://arxiv.org/abs/2609.22216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Finetuner&#x27;s Fallacy: When to Pretrain with Your Finetuning Data](https://arxiv.org/abs/2603.16177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Geometry of Sequential Learning: Lie-Bracket Prediction of Transfer Order](https://arxiv.org/abs/2606.24993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Hidden Adapter: Transductive Standardisation in Time Series Domain Adaptation](https://arxiv.org/abs/2612.03549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The In-Car Sign Language Corpus (ICSL): A Multi-Modal Resource for Constrained-Space Sign Language Recognition](https://arxiv.org/abs/2607.11341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Power of Light: Improving Synthetic-to-Real Domain Adaptation through Physically-Based Indirect Illumination](https://arxiv.org/abs/2606.22574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning](https://arxiv.org/abs/2611.37140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Thermal-Det: Language-Guided Cross-Modal Distillation for Open-Vocabulary Thermal Object Detection](https://arxiv.org/abs/2605.10130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Therm-FM: Foundation Model is ALL YOU NEED for 3D-ICs Thermal Simulation](https://arxiv.org/abs/2605.22663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Stability of Wasserstein Shadow Projection and its Application to Transfer Learning](https://arxiv.org/abs/2604.17711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Surprising Effectiveness of LLMs in BGP Security: Mining An Unprecedented Amount of Incidents and Boosting Anomaly Detection](https://arxiv.org/abs/2608.22812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [THETA: A Textual Hybrid Embedding-based Topic Analysis Framework and AI Scientist Agent for Scalable Computational Social Science](https://arxiv.org/abs/2603.05972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Word and the Way: Strategies for Domain-Specific BERT Pre-Training in German Medical NLP](https://doi.org/10.1186/s12911-026-03728-2) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Thomson: Continual Learning of Frontier Models for SovereignAI](https://arxiv.org/abs/2608.27147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Threat Modelling using Domain-Adapted Language Models: Empirical Evaluation and Insights](https://arxiv.org/abs/2605.10808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TILT: Target-induced loss tilting under covariate shift](https://arxiv.org/abs/2605.14280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Time-Domain Deep Learning for Pairwise Identification of Strongly Lensed Gravitational-Wave Candidates](https://arxiv.org/abs/2605.29510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [To Adapt or not to Adapt, Rethinking the Value of Medical Knowledge-Aware Large Language Models](https://arxiv.org/abs/2604.06854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TomaMMU: A Comprehensive Multimodal Understanding Benchmark for Tomato Leaf Diseases](https://arxiv.org/abs/2608.08727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tool-Augmented On-Policy Distillation for LLM Domain Adaptation in Sequence-Based Omics Tasks](https://arxiv.org/abs/2609.23435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-Aware Neighborhood Learning for Source-Free Cross-Scene Hyperspectral Image Classification](https://arxiv.org/abs/2608.05964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-Aware Skein Transformers for Branching Connectivity Inference and Occluded Tree Reconstruction from 3D Point Clouds](https://arxiv.org/abs/2612.14716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward domain-specific machine translation and quality estimation systems](https://doi.org/10.26116/tshd.47714582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Generalizable Deep Learning Based Peatland Fire Detection via Walsh Hadamard Transform and Domain Adaptation](https://arxiv.org/abs/2603.02465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

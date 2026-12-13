@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Self-Coupling Gaussian Extremal Inequality for Information-Constrained Optimal Transport with Applications to Rate-Distortion-Perception](https://arxiv.org/abs/2610.25041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Semi-Discrete Optimal Transport Scheme for the Semi-Geostrophic Slice Compressible Model](https://arxiv.org/abs/2603.08105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Separation Principle for Cooperative Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2611.09644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A sharp hypocoercive entropy decay estimate for underdamped Langevin dynamics](https://arxiv.org/abs/2605.01933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Sheaf-Theoretic and Topological Perspective on Complex Network Modeling and Attention Mechanisms in Graph Neural Models](https://arxiv.org/abs/2601.21207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A simple proof of the Slicing Theorem via Gaussian transport](https://arxiv.org/abs/2611.41211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A singular profile for the relativistic heat cost and the special Lagrangian curvature equation](https://arxiv.org/abs/2607.26970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASMa: Asymmetric Spatio-temporal Masking for Skeleton Action Representation Learning](https://arxiv.org/abs/2602.06251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Source Domain is All You Need: Source-Only Cross-OS Transfer Learning for APT Anomaly Detection via Semantic Alignment and Optimal Transport](https://arxiv.org/abs/2606.10216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Conditional Unbalanced Optimal Transport Maps: An Outlier-Robust Framework for Conditional Generative Modeling](https://arxiv.org/abs/2603.06972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Condition Errors Refinement in Autoregressive Image Generation with Diffusion Loss](https://arxiv.org/abs/2602.07022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conditioning Degenerate Diffusion Models](https://arxiv.org/abs/2609.04090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ConeSep: Cone-based Robust Noise-Unlearning Compositional Network for Composed Image Retrieval](https://arxiv.org/abs/2604.20358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformalized Signal Temporal Logic Inference under Covariate Shift](https://arxiv.org/abs/2603.27062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Prediction with Paraphrase-Aware Scoring for LLM Uncertainty Quantification](https://arxiv.org/abs/2610.04239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Confronting Uncertainty in Mechanism-AI Coupled Dynamical Systems via Optimal Transport and Information Geometry: Part I. Distribution Learning](https://arxiv.org/abs/2611.10563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Congestion Games with Heterogeneous Valuations: An Optimal Transport Approach](https://arxiv.org/abs/2607.03625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CONQUER: Context-Aware Representation with Query Enhancement for Text-Based Person Search](https://arxiv.org/abs/2601.18625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

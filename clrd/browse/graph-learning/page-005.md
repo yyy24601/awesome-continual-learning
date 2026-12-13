@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Ensemble Graph Neural Networks for Probabilistic Sea Surface Temperature Forecasting via Input Perturbations](https://doi.org/10.3390/electronics15081583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EnSol: an environment-aware graph neural network for molecular solubility prediction](https://arxiv.org/abs/2609.21151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EO-Agents: A Three-Agent LLM Pipeline for Earth Observation Hypothesis Generation](https://arxiv.org/abs/2607.01584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EpiDiffVO: Geometry-Aware Epipolar Diffusion for Robust Visual Odometry](https://arxiv.org/abs/2605.19556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Epipolar-Constrained Graph Representation Learning for Geometric Pose Estimation](https://arxiv.org/abs/2604.04554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EquiformerV3: Scaling Efficient, Expressive, and General SE(3)-Equivariant Graph Attention Transformers](https://arxiv.org/abs/2604.09130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Equivariant Graph Neural Networks Improve Optical Spectra Prediction for Materials Screening](https://arxiv.org/abs/2606.19133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Equivariant Many-body Message Passing Interatomic Potentials for Magnetic Materials](https://arxiv.org/abs/2604.08143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Equivariant Multi-agent Reinforcement Learning for Multimodal Vehicle-to-Infrastructure Systems](https://arxiv.org/abs/2604.06914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Generative Model-Based Parameterization and Geometry-Aware Surrogate Model for Fracture Network Inversion](https://arxiv.org/abs/2611.40168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Reconstruction of Full-Field Sensor States for Safety-Critical Digital Twins](https://arxiv.org/abs/2611.08499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Trajectory Forecasting and Relational Graph Reinforcement Learning for Scalable mmWave RIS Allocation](https://arxiv.org/abs/2612.10903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GeoFedGNN: Unifying Urban Graph Federation through Ownership-Conditioned Transfer](https://arxiv.org/abs/2612.13178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [GeoGNN: Time Series Geo-Localization using Two-Tower Graph Neural Networks](https://arxiv.org/abs/2606.08303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometrical fairness in graph neural networks](https://arxiv.org/abs/2606.17684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometric and Topological Deep Learning for Predicting Thermo-mechanical Performance in Cold Spray Deposition Process Modeling](https://arxiv.org/abs/2603.14478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometric Evolution Graph Convolutional Networks: Enhancing Graph Representation Learning via Ricci Flow](https://arxiv.org/abs/2603.26178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometric Fairness-Aware Routing for Federated Edge Networks](https://doi.org/10.1109/ton.2026.3699469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Data-Driven Glyph Positioning for Handwritten Music Synthesis](https://arxiv.org/abs/2610.28899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-Driven Graph Filters via Adaptive Spectral Shaping](https://arxiv.org/abs/2602.03698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-Driven Modeling and Control for Tethered Space Systems with Koopman-Informed Graphs](https://arxiv.org/abs/2606.29825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-driven Prediction of Ionic Conductivity in Solid-State Electrolytes with Machine Learning and Large Language Models](https://doi.org/10.1063/5.0307954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-Driven Spectral Prediction for Accelerating Large-Scale Electronic Structure Calculations](https://arxiv.org/abs/2606.00401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-Efficient AU-Graph Transfer Learning for Consumer-Camera Pain-Aware Sensing](https://doi.org/10.1109/mce.2026.3723599) | 2026 | IEEE Consumer Electronics Magazine | — | — | Metadata verified | metadata_api |
 | [Data-free neural PDE solvers based on Graph Neural Networks and weak forms](https://arxiv.org/abs/2607.27901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Model Co-Driven Continuous Channel Map Construction: A Perceptive Foundation for Embodied Intelligent Agents in 6G Networks](https://arxiv.org/abs/2604.01060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dataset Recommendation for Heterogeneous and Dynamic Scholarly Graphs via Multimodal Representation Learning](https://arxiv.org/abs/2611.05071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Enhancing speech representation learning with cross-modal knowledge transfer with HGNN under low resource settings: the case study of Yemba](https://arxiv.org/abs/2609.23194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Web Application Firewalls with BERT-GNN for SQL Injection Detection](https://arxiv.org/abs/2608.28882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EnsembleEGNN: Set-Based Graph Learning for Thermodynamic Ensembles of Cyclic Peptides](https://arxiv.org/abs/2607.21561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ensemble Graph Neural Networks for Probabilistic Sea Surface Temperature Forecasting via Input Perturbations](https://doi.org/10.3390/electronics15081583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EnSol: an environment-aware graph neural network for molecular solubility prediction](https://arxiv.org/abs/2609.21151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EO-Agents: A Three-Agent LLM Pipeline for Earth Observation Hypothesis Generation](https://arxiv.org/abs/2607.01584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EpiDiffVO: Geometry-Aware Epipolar Diffusion for Robust Visual Odometry](https://arxiv.org/abs/2605.19556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Epipolar-Constrained Graph Representation Learning for Geometric Pose Estimation](https://arxiv.org/abs/2604.04554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EquiformerV3: Scaling Efficient, Expressive, and General SE(3)-Equivariant Graph Attention Transformers](https://arxiv.org/abs/2604.09130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

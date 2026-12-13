@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models](https://arxiv.org/abs/2401.06066) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Mixture of Experts: An Auto-Tuning Approach for Efficient Transformer Models](https://arxiv.org/abs/2405.14297) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mixtral of Experts](https://arxiv.org/abs/2401.04088) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Sparse to Soft Mixtures of Experts](https://arxiv.org/abs/2308.00951) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging Experts into One: Improving Computational Efficiency of Mixture of Experts](https://arxiv.org/abs/2310.09832) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning](https://arxiv.org/abs/2201.12023) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Mixture-of-Expert Approach to RL-based Dialogue Management](https://arxiv.org/abs/2206.00059) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -16,14 +20,11 @@
 | [Mixture-of-experts VAEs can disregard variation in surjective multimodal data](https://arxiv.org/abs/2204.05229) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoEBERT: from BERT to Mixture-of-Experts via Importance-Guided Adaptation](https://arxiv.org/abs/2204.07675) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoEC: Mixture of Expert Clusters](https://arxiv.org/abs/2207.09094) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Contrastive Learning with LIMoE: the Language-Image Mixture of Experts](https://arxiv.org/abs/2206.02770) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Model, Multiple Modalities: A Sparsely Activated Approach for Text, Sound, Image, Video and Code](https://arxiv.org/abs/2205.06126) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Student Knows All Experts Know: From Sparse to Dense](https://arxiv.org/abs/2201.10890) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Representation Collapse of Sparse Mixture of Experts](https://arxiv.org/abs/2204.09179) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PAD-Net: An Efficient Framework for Dynamic Networks](https://arxiv.org/abs/2211.05528) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pathways: Asynchronous Distributed Dataflow for ML](https://arxiv.org/abs/2203.12533) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Mixers: Combining MoE and Mixing to build a more efficient BERT](https://arxiv.org/abs/2205.12399) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Spatial Mixture-of-Experts](https://arxiv.org/abs/2211.13491) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StableMoE: Stable Routing Strategy for Mixture of Experts](https://arxiv.org/abs/2204.08396) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ST-MoE: Designing Stable and Transferable Sparse Expert Models](https://arxiv.org/abs/2202.08906) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Building a great multi-lingual teacher with sparsely-gated mixture of experts for speech recognition](https://arxiv.org/abs/2112.05820) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -35,7 +36,6 @@
 | [M6-T: Exploring Sparse Expert Models and Beyond](https://arxiv.org/abs/2105.15082) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity](https://arxiv.org/abs/2101.03961) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Taming Sparsely Activated Transformer with Stochastic Experts](https://arxiv.org/abs/2110.04260) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VLMo: Unified Vision-Language Pre-Training with Mixture-of-Modality-Experts](https://arxiv.org/abs/2111.02358) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](https://arxiv.org/abs/1701.06538) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaMix: Mixture-of-Adapter for Parameter-efficient Tuning of Large Language Models](https://arxiv.org/abs/2205.12399) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Artificial Intelligence Review](https://link.springer.com/article/10.1007/s10462-012-9338-y) | Unknown | Unknown | — | — | Candidate | — |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Solving Max-Cut to Global Optimality via Feasibility-Preserving Graph Neural Networks](https://arxiv.org/abs/2605.07113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Space weather dependence of decameter-scale ionospheric irregularities spatial distribution](https://arxiv.org/abs/2610.29630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparse Array Programming Suite: OGB Graphs](https://doi.org/10.5281/zenodo.25024302) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Sparse Graph Learning from Sparse Data via Fiedler Number Maximization](https://arxiv.org/abs/2604.26132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SpaTeoGL: Spatiotemporal Graph Learning for Interpretable Seizure Onset Zone Analysis from Intracranial EEG](https://arxiv.org/abs/2602.11801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spatial Heuristic Strategy based Diffusion Reinforcement Learning for Online 3D Bin Packing](https://arxiv.org/abs/2610.32241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatial PDE-aware Selective State-space with Nested Memory for Mobile Traffic Grid Forecasting](https://arxiv.org/abs/2603.12353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatial Support Matters: Geometry-Aware Graph Fusion for Rainfall Field Reconstruction](https://arxiv.org/abs/2607.01621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatial-Temporal Learning-Based Distributed Routing for Dynamic LEO Satellite Networks](https://arxiv.org/abs/2605.02413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Topology-Aware Multiscale Mixture of Experts for Efficient Molecular Property Prediction](https://arxiv.org/abs/2601.12637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Aware PAC-Bayesian Generalization Analysis for Graph Neural Networks](https://arxiv.org/abs/2604.10553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Aware Query Selection for Surgical Instrument Instance Segmentation](https://arxiv.org/abs/2608.11607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-Aware Reasoning over Incomplete Knowledge Graph with Graph-Based Soft Prompting](https://arxiv.org/abs/2604.12503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-induced Operators Reveal Complementary Graph Representations without Training](https://arxiv.org/abs/2609.08152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TopoVST: Toward Topology-fidelitous Vessel Skeleton Tracking](https://arxiv.org/abs/2603.14909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward a Unified Statistical Theory of Multi-View Pretraining for Neural Knowledge Graph Learning](https://arxiv.org/abs/2607.26346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward a universal foundation model for graph-structured data](https://arxiv.org/abs/2604.06391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Enhanced Water Detection in SWOT Pixel Clouds using Dynamic Graph Neural Networks](https://arxiv.org/abs/2609.34954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

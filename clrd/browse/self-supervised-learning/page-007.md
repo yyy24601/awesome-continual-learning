@@ -4,6 +4,36 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LLM-Based Generative Retrieval for Snapchat Content Recommendation](https://arxiv.org/abs/2607.28895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLM-Enhanced Energy Contrastive Learning for Out-of-Distribution Detection in Text-Attributed Graphs](https://arxiv.org/abs/2603.20293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLM-Enhanced Multi-Hypergraph Diffusion Network for API Recommendation](https://arxiv.org/abs/2612.07840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLMs are Few-Shot Decision-Makers: Generalized Context-Aware Microgrid Frequency Control through Prompt Decision Transformer](https://arxiv.org/abs/2608.21858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLMSniffer: Detecting LLM-Generated Code via GraphCodeBERT and Supervised Contrastive Learning](https://arxiv.org/abs/2604.16058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LMPAN: A Lightweight Multi-Path Alignment Network for Joint Full-Duplex Acoustic Echo Cancellation and Noise Suppression](https://arxiv.org/abs/2607.02062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LoCA: Enabling Multi-Modality in Geospatial Location Encoders](https://arxiv.org/abs/2610.32894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LocaLeJEPA: Maximum Entropy Representations under Geometric Priors](https://arxiv.org/abs/2610.28458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Local-Global Multimodal Contrastive Learning for Molecular Property Prediction](https://arxiv.org/abs/2601.22610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Local Multimodal Music Alignment from Global Supervision](https://arxiv.org/abs/2607.10023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Location-Aware Fine-Grained Representation Learning for Medical Vision Foundation Models](https://arxiv.org/abs/2608.00976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Logic-Oriented Retriever Enhancement via Contrastive Learning](https://arxiv.org/abs/2602.01116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Logographic Character Visual Pretraining via Semantic-based Contrastive Learning](https://arxiv.org/abs/2608.00096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Longer Records, Broader Invariance: The Hidden Scaling Problem in Longitudinal Contrastive Learning](https://arxiv.org/abs/2609.36409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Long-Term FAU–Ewha Collaboration in Medical Imaging Research](https://doi.org/10.1007/978-3-032-43539-2_25) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
+| [Looking Beyond the Scale: Do Surgical Skill Models Learn Transferable Representations Across Assessment Rubrics?](https://arxiv.org/abs/2608.17519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Looking Farther with Confidence: Uncertainty-Guided Future Learning for Sequential Recommendation](https://arxiv.org/abs/2605.28493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LoRA Enhanced Contrastive Learning with SAS Vision Transformers](https://arxiv.org/abs/2609.21061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LoRe-MIM: Lost-or-Replaced Masked Image Modeling for Self-Supervised Representation Learning in Whole-Body PET/CT](https://arxiv.org/abs/2610.40284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lorentz symmetry in self-supervised representation learning](https://arxiv.org/abs/2611.31011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LUMIR: Decoupled Multimodal Representation Learning from Heterogeneous Data for Next-POI Recommendation](https://arxiv.org/abs/2611.14004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lung-SRAD: Spectral-Aware Regularized Audio DASS with Dual-Axis Patch-Mix Contrastive Learning for Respiratory Sound Classification](https://arxiv.org/abs/2606.11922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LWM-CDE: A Representation Space for Wireless Data Reasoning and Transferability](https://arxiv.org/abs/2605.24077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LWM-Spectro: A Foundation Model for Wireless Baseband Signal Spectrograms](https://arxiv.org/abs/2601.08780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lyman Break Galaxy selection and redshift measurement with supervised contrastive learning](https://arxiv.org/abs/2608.10080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [M3GCLR: Multi-View Mini-Max Infinite Skeleton-Data Game Contrastive Learning For Skeleton-Based Action Recognition](https://arxiv.org/abs/2603.09367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [M$^3$-Gen: Interpretable Multimodal Generation of Gene Expression Profiles Using Clinical and Imaging Data](https://arxiv.org/abs/2607.21343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine Learning Methods for Studying Latent Neural Activity Dynamics](https://arxiv.org/abs/2606.10530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MADJEPA: Enhanced Multi-Stage Joint-Embedding Predictive Architecture for Medical Anomaly Detection](https://arxiv.org/abs/2611.25194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MAE-Based Self-Supervised Pretraining for Data-Efficient Medical Image Segmentation Using nnFormer](https://arxiv.org/abs/2604.22854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAESIL: Masked Autoencoder for Enhanced Self-supervised Medical Image Learning](https://arxiv.org/abs/2604.00514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Making Sense of Touch from the Child&#x27;s View for Contrastive Learning](https://arxiv.org/abs/2606.31943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MALEFA: Multi-grAnularity Learning and Effective False Alarm Suppression for Zero-shot Keyword Spotting](https://arxiv.org/abs/2604.03689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -174,33 +204,3 @@
 | [Non-Contact Physiological Monitoring in Pediatric Intensive Care Units via Adaptive Masking and Self-Supervised Learning](https://arxiv.org/abs/2602.15967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NOSE: Neural Olfactory-Semantic Embedding with Tri-Modal Orthogonal Contrastive Learning](https://arxiv.org/abs/2604.10452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not All Pairs Align: Caption-Guided Audio-Visual Contrastive Learning](https://arxiv.org/abs/2611.32399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Not All Patches are Equal: Sampling Matters for Visible-Infrared Pre-Training](https://arxiv.org/abs/2607.20238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Not Only NTP: Extending Training Signal Coverage for Generative Recommendation](https://arxiv.org/abs/2607.12277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NumColBERT: Non-Intrusive Numeracy Injection for Late-Interaction Retrieval Models](https://arxiv.org/abs/2605.10109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Objects Before Words: Object-First Inductive Biases for Grounding Language in Child-View Video](https://arxiv.org/abs/2606.12985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OC-Distill: Ontology-aware Contrastive Learning with Cross-Modal Distillation for ICU Risk Prediction](https://arxiv.org/abs/2604.16878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OceanMAE: A Foundation Model for Ocean Remote Sensing](https://arxiv.org/abs/2604.08171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OceanSAR-2: A Universal Feature Extractor for SAR Ocean Observation](https://arxiv.org/abs/2601.07392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OctoSense: Self-Supervised Learning for Multimodal Robot Perception](https://arxiv.org/abs/2606.27317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OffNadirLoc: Benchmark and Framework for Challenging UAV-to-Satellite Geo-Localization under Large Off-Nadir Views](https://arxiv.org/abs/2607.19951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OliO: ODE-based Linear Transition Operator for Self-Supervised Time Series Forecasting](https://arxiv.org/abs/2610.23345) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Omni2Vec: From Omni-Modal Language Models to Unified Embeddings](https://arxiv.org/abs/2612.09747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmniAlign: A Unified Multilingual Aligner for Word and Sentence Alignment](https://arxiv.org/abs/2608.18474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmniCustom: Sync Audio-Video Customization Via Joint Audio-Video Generation Model](https://arxiv.org/abs/2602.12304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmniEarth: A Benchmark for Evaluating Vision-Language Models in Geospatial Tasks](https://arxiv.org/abs/2603.09471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Omni-Sleep: A Sleep Foundation Model via Hierarchical Contrastive Learning of CNS-ANS Dynamics](https://arxiv.org/abs/2607.07720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmniVideo-R1: Reinforcing Audio-visual Reasoning with Query Intention and Modality Attention](https://arxiv.org/abs/2602.05847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One for All: Generalist Foundation Model for Cross-Sensor Skeleton Representation Learning](https://arxiv.org/abs/2609.07078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Transit Is All You Need: Detecting Exoplanets Through Learned Stellar Behaviour with EXOVEIL](https://arxiv.org/abs/2606.02778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online3R: Online Learning for Consistent Sequential Reconstruction Based on Geometry Foundation Model](https://arxiv.org/abs/2604.09480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Versatile Incremental Learning: Towards Class and Domain-Agnostic Adaptation at Any Time](https://arxiv.org/abs/2609.36442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Distillation Loss Functions of Speech VAE for Unified Reconstruction, Understanding, and Generation](https://arxiv.org/abs/2604.12383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Effectiveness of Pretraining for Graph Combinatorial Optimization](https://arxiv.org/abs/2607.19072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Geometry of Multimodal Saturation: Riemannian VICReg](https://arxiv.org/abs/2610.06096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the modality gap and the contrastive loss in multi-modal representation learning](https://arxiv.org/abs/2607.10698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Properties of Feature Attribution for Supervised Contrastive Learning](https://arxiv.org/abs/2604.22540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Robustness of Audio Deepfake Detection under Audio Watermarking](https://arxiv.org/abs/2608.24159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Role of the Projector in Contrastive Self-Supervised Learning: Last-Layer Rank Dynamics Drive Representation Quality](https://arxiv.org/abs/2609.26334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering](https://arxiv.org/abs/2612.15629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights](https://arxiv.org/abs/2612.02432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OpenVision 3: A Family of Unified Visual Encoder for Both Understanding and Generation](https://arxiv.org/abs/2601.15369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

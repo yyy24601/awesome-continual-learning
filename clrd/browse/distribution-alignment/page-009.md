@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Small Cues, Big Consequences: Learning Pivotal Cues for Multimodal Meme Classification](https://arxiv.org/abs/2609.26907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Small noise limit for Entropic Variational Mean-Field Games](https://arxiv.org/abs/2611.27695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations](https://arxiv.org/abs/2612.00963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Smart Transfer: Leveraging Vision Foundation Model for Rapid Building Damage Mapping with Post-Earthquake VHR Imagery](https://arxiv.org/abs/2604.02627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Socialized Detector Learning: Trajectory-Guided and Reciprocal Distillation for Heterogeneous Object Detectors](https://arxiv.org/abs/2608.25836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SODA: Semi On-Policy Black-Box Distillation for Large Language Models](https://arxiv.org/abs/2604.03873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SoftJAX &amp; SoftTorch: Empowering Automatic Differentiation Libraries with Informative Gradients](https://arxiv.org/abs/2603.08824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Solution or Skeleton? Distributional Alignment and Mode Switching in Code Language Models](https://arxiv.org/abs/2611.39436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Solutions to Monge-Ampère Equations with Low Codimensional singularities](https://arxiv.org/abs/2605.19142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Token Reduction via Local and Global Contexts Optimization for Efficient Video Large Language Models](https://arxiv.org/abs/2603.01400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toll and No-Toll Equilibrium in Corridor Problems with Heterogeneous Preferred Arrival Times and Endogenous Residential Location](https://arxiv.org/abs/2612.07158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tool Life Prediction Using Swin-Fusion with Domain-Adversarial Transfer Learning](https://doi.org/10.3390/electronics15235733) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
-| [Topological Reorganization and Coordination-Controlled Crossover in Synchronization Onset on Regular Lattices](https://arxiv.org/abs/2602.13070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topological summaries of fingerprint ridge patterns carry identity information](https://arxiv.org/abs/2606.22029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-Aware Data Movement for Disaggregated GPU Inference](https://arxiv.org/abs/2607.28633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology Hub Optimal Transport: Eliminating Long Context Dilution at Flash Speed](https://arxiv.org/abs/2611.27951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TorchMorph: CUDA-accelerated Morphological Transforms](https://arxiv.org/abs/2608.24738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TORNADO: Adaptive Latent Stochastic Transport for Calibrated Probabilistic PDE Forecasting](https://arxiv.org/abs/2611.10251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

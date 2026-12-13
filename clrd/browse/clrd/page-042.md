@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RODEO: Replay for Online Object Detection](https://arxiv.org/abs/2008.06439) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Routing Networks with Co-training for Continual Learning](https://arxiv.org/abs/2009.04381) | 2020 | ICML Workshop | — | — | Metadata verified | curated_label |
+| [RSAC: Regularized Subspace Approximation Classifier for Lightweight Continuous Learning](https://arxiv.org/abs/2007.01480) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Sample Efficient Reinforcement Learning through Learning from Demonstrations in Minecraft](https://arxiv.org/abs/2003.06066) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Sampling Training Data for Continual Learning Between Robots and the Cloud](https://arxiv.org/abs/2012.06739) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Sea-level rise and continuous adaptation: residual damage rises faster than the protection costs](https://arxiv.org/abs/2010.07439) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -148,7 +151,6 @@
 | [Continual Multi-task Gaussian Processes](https://arxiv.org/abs/1911.00002) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Reinforcement Learning deployed in Real-life using Policy Distillation and Sim2Real Transfer](https://arxiv.org/abs/1906.04452) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Continual Reinforcement Learning with Diversity Exploration and Adversarial Self-Correction](https://arxiv.org/abs/1906.09205) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continuous Adaptation for Interactive Object Segmentation by Learning from Corrections](https://arxiv.org/abs/1911.12709) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continuous Learning for Large-scale Personalized Domain Classification](https://arxiv.org/abs/1905.00921) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Cross-Modal Subspace Learning with Scheduled Adaptive Margin Constraints](https://arxiv.org/abs/1909.13733) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CrowdOS: A Ubiquitous Operating System for Crowdsourcing and Mobile Crowd Sensing](https://arxiv.org/abs/1909.00805) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -190,7 +192,6 @@
 | [Improved Reinforcement Learning with Curriculum](https://arxiv.org/abs/1903.12328) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Improving and Understanding Variational Continual Learning](https://arxiv.org/abs/1905.02099) | 2019 | NeurIPS Workshop | — | — | Metadata verified | curated_label |
 | [Improving Grounded Natural Language Understanding through Human-Robot Dialog](https://arxiv.org/abs/1903.00122) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Improving Optical Flow on a Pyramid Level](https://arxiv.org/abs/1912.10739) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Class Discovery for Semantic Segmentation with RGBD Sensing](https://arxiv.org/abs/1907.10008) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Classifier Learning Based on PEDCC-Loss and Cosine Distance](https://arxiv.org/abs/1906.04734) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Concept Learning via Online Generative Memory Recall](https://arxiv.org/abs/1907.02788) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Incremental Learning with Maximum Entropy Regularization: Rethinking Forgetting and Intransigence](https://arxiv.org/abs/1902.00829) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incrementally Learned Mixture Models for GNSS Localization](https://arxiv.org/abs/1904.13279) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incrementally Learning Functions of the Return](https://arxiv.org/abs/1907.04651) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Incremental multi-domain learning with network latent tensor factorization](https://arxiv.org/abs/1904.06345) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

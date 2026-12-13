@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GraphSB: Boosting Imbalanced Node Classification on Graphs through Structural Balance](https://arxiv.org/abs/2601.19352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraphSearch: Agentic Search-Augmented Reasoning for Zero-Shot Graph Learning](https://arxiv.org/abs/2601.08621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Signal Diffusion Models for Wireless Resource Allocation](https://arxiv.org/abs/2604.05175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraphSVR: q-Space--Aware Graph-Based Slice-to-Volume Registration for Diffusion MRI](https://arxiv.org/abs/2609.24732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Symbolic Distillation: Decoding Graph Data into Interpretable Formulas across Materials and Chemistry](https://arxiv.org/abs/2611.07719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Tokenization for Bridging Graphs and Transformers](https://arxiv.org/abs/2603.11099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphToolbox: A Configurable Framework for Controlled Benchmarking of Graph Neural Network Forecasting](https://arxiv.org/abs/2609.24609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Topology Information Enhanced Heterogeneous Graph Representation Learning](https://arxiv.org/abs/2604.05732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Transfer Learning via Shared Latent Geometry: Theory and Applications](https://arxiv.org/abs/2606.00716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -198,9 +204,3 @@
 | [L2G-Net: Local to Global Spectral Graph Neural Networks via Cauchy Factorizations](https://arxiv.org/abs/2602.18837) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [L2IR: Revealing Latent Intent in Graph Fraud Detection](https://arxiv.org/abs/2605.26040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Label-Free Finite-Volume-Residual Training of Attention Graph Neural Networks for Coupled Thermo-Fluid Fields](https://arxiv.org/abs/2607.20321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LAGS: Low-Altitude Gaussian Splatting with Groupwise Heterogeneous Graph Learning](https://arxiv.org/abs/2604.16910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Laplacian Moment Features for Graph Neural Networks with Applications to Telecommunications Fraud Detection](https://arxiv.org/abs/2612.12686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Larch: Learned Query Optimization for Semantic Predicates](https://arxiv.org/abs/2606.07923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Large language model-enhanced graph ensemble learning for microbe–disease association prediction](https://doi.org/10.3389/fmicb.2026.2029039) | 2026 | Frontiers in Microbiology | — | — | Metadata verified | metadata_api |
-| [Latent Diffusion Pretraining for Crystal Property Prediction](https://arxiv.org/abs/2606.00776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Latent Dynamics Graph Convolutional Networks for model order reduction of parameterized time-dependent PDEs](https://doi.org/10.1016/j.jcp.2026.115150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

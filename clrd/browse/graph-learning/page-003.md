@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Vision-Language Models: Visual-Semantic Affect Graphs for Emotion Recognition in Artworks](https://arxiv.org/abs/2610.35244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bilevel Graph Structure Learning, Revisited: Inner-Channel Origins of the Reported Gain](https://arxiv.org/abs/2605.07577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Billion-Scale Graph Foundation Models](https://arxiv.org/abs/2602.04768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bipartite Cholesky Graph Networks for Many-Body Quantum Chemistry](https://arxiv.org/abs/2605.25268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BiTA: Bidirectional Gated Recurrent Unit-Transformer Aggregator in a Temporal Graph Network Framework for Alert Prediction in Computer Networks](https://arxiv.org/abs/2604.22781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Blackknife: Query-Free Black-Box Rewiring Attacks on Heterogeneous Graph Neural Networks](https://arxiv.org/abs/2606.29240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BLEG: LLM Functions as Powerful fMRI Graph-Enhancer for Brain Network Analysis](https://arxiv.org/abs/2604.07361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Blocked Gibbs meets Diffusion Transformers: Unsupervised Learning for Constraint Optimization](https://arxiv.org/abs/2605.25129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BoostFGL: Boosting Fairness in Federated Graph Learning](https://arxiv.org/abs/2601.16496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [DAPGNet: Dynamic Adaptive Physics-Guided Graph Diffusion Network for Hyperspectral Image Classification](https://arxiv.org/abs/2607.15128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data Centre Networking: A Review of Architectures, Traffic Optimization, Congestion Control, and AI-Based Management](https://doi.org/10.5281/zenodo.25078153) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Data-Driven Deep MIMO Detection:Network Architectures and Generalization Analysis](https://arxiv.org/abs/2602.20178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Driven Glyph Positioning for Handwritten Music Synthesis](https://arxiv.org/abs/2610.28899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Driven Graph Filters via Adaptive Spectral Shaping](https://arxiv.org/abs/2602.03698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Driven Modeling and Control for Tethered Space Systems with Koopman-Informed Graphs](https://arxiv.org/abs/2606.29825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-driven Prediction of Ionic Conductivity in Solid-State Electrolytes with Machine Learning and Large Language Models](https://doi.org/10.1063/5.0307954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Driven Spectral Prediction for Accelerating Large-Scale Electronic Structure Calculations](https://arxiv.org/abs/2606.00401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Efficient AU-Graph Transfer Learning for Consumer-Camera Pain-Aware Sensing](https://doi.org/10.1109/mce.2026.3723599) | 2026 | IEEE Consumer Electronics Magazine | — | — | Metadata verified | metadata_api |

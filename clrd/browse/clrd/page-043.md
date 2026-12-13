@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Incremental multi-domain learning with network latent tensor factorization](https://arxiv.org/abs/1904.06345) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental personalized E-mail spam filter using novel TFDCR feature selection with dynamic feature update](https://arxiv.org/abs/1904.12118) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Reading for Question Answering](https://arxiv.org/abs/1901.04936) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Reinforcement Learning --- a New Continuous Reinforcement Learning Frame Based on Stochastic Differential Equation methods](https://arxiv.org/abs/1908.02974) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -184,7 +185,6 @@
 | [Detection under One-Bit Messaging over Adaptive Networks](https://arxiv.org/abs/1803.06725) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Disentangling Aspect and Opinion Words in Target-based Sentiment Analysis using Lifelong Learning](https://arxiv.org/abs/1802.05818) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Distillation Techniques for Pseudo-rehearsal Based Incremental Learning](https://arxiv.org/abs/1807.02799) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Distractor-aware Siamese Networks for Visual Object Tracking](https://arxiv.org/abs/1808.06048) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Distributed Chernoff Test: Optimal decision systems over networks](https://arxiv.org/abs/1809.04587) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Don&#x27;t Forget, There Is More than Forgetting: New Metrics for Continual Learning](https://arxiv.org/abs/1810.13166) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DReAM: Dynamic Reconfigurable Architecture Modeling (full paper)](https://arxiv.org/abs/1805.03724) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

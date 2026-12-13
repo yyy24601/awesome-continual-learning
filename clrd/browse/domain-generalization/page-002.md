@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Uniform Local Isometry and Topology: FactoMap for Disentangled Representations](https://arxiv.org/abs/2608.24762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BhashaSutra: A Task-Centric Unified Survey of Indian NLP Datasets, Corpora, and Resources](https://arxiv.org/abs/2604.18423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bi-Level Optimization for Single Domain Generalization](https://arxiv.org/abs/2604.06349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [bi-modal textual prompt learning for vision-language models in remote sensing](https://arxiv.org/abs/2601.20675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BioDCASE 2026 Challenge Baseline for Cross-Domain Mosquito Species Classification](https://arxiv.org/abs/2603.20118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BioVLM: Routing Prompts, Not Parameters, for Cross-Modality Generalization in Biomedical VLMs](https://arxiv.org/abs/2604.17629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BiWA: Bi-Level Weight Adaptation for Federated Domain Generalization under Partial Class Coverage](https://arxiv.org/abs/2612.10753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bootstrap Your Own AV-Proxies: Adaptive Contrastive and Prototype Learning for Audio-Visual Segmentation](https://arxiv.org/abs/2611.09191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking Contextual Inertia: Reinforcement Learning with Single-Turn Anchors for Stable Multi-Turn Interaction](https://arxiv.org/abs/2603.04783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BreastMammo and DenseMammo: Benchmarks for Mammography Domain Generalization](https://arxiv.org/abs/2608.10271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BRIDGE and TCH-Net: Heterogeneous Benchmark and Multi-Branch Baseline for Cross-Domain IoT Botnet Detection](https://arxiv.org/abs/2604.11324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Explainability-Guided Defense: Attribution-Aware Model Refinement Against Adversarial Data Attacks](https://arxiv.org/abs/2601.00968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Deepfake Detection with RL Enhanced Self-Blended Images](https://arxiv.org/abs/2601.15624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Longitudinal Context in Clinician-Verified Interactive Lesion Tracking](https://arxiv.org/abs/2605.23118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploiting Neural Audio Codec Latents for Adversarial Audio Attacks](https://arxiv.org/abs/2606.20893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploiting Noise Inseparability for Weakly-Supervised Discriminative Speech Denoising Using Noisy Targets](https://arxiv.org/abs/2606.02327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploration of Fast-Slow Latent Recurrence for Train-Short, Test-Long Generalization](https://arxiv.org/abs/2604.01577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Dualistic Meta-Learning to Enhance Domain Generalization in Open Set Scenarios](https://arxiv.org/abs/2606.23758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Fine-Tuning for In-Context Retrieval and Efficient KV-Caching in Long-Context Language Models](https://arxiv.org/abs/2601.18527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring the Scale and Diversity of Speech Anti-spoofing Datasets: Experiments and Analysis](https://arxiv.org/abs/2606.08038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EXPOSE: Explainable and Domain-Robust Embeddings from Pathology Vision Foundation Models using Sparse Autoencoders](https://arxiv.org/abs/2608.28191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exposure-Conditioned Depth-Free Space-Variant Defocus Augmentation for Single Domain-Generalized Detection](https://arxiv.org/abs/2612.13333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Accelerating all-atom simulations and gaining mechanistic understanding of biophysical systems through State Predictive Information Bottleneck](https://arxiv.org/abs/2112.11201) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Class of Nonbinary Symmetric Information Bottleneck Problems](https://arxiv.org/abs/2110.00985) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Closer Look at the Adversarial Robustness of Information Bottleneck Models](https://arxiv.org/abs/2107.05712) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Critical Review of Information Bottleneck Theory and its Applications to Deep Learning](https://arxiv.org/abs/2105.04405) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -94,7 +95,6 @@
 | [Task-Oriented Communication for Multi-Device Cooperative Edge Inference](https://arxiv.org/abs/2109.00172) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tensor networks and efficient descriptions of classical data](https://doi.org/10.1103/physreva.111.032409) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The effect of algorithmic bias and network structure on coexistence, consensus, and polarization of opinions](https://doi.org/10.1103/physreve.104.044312) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tight Mutual Information Estimation With Contrastive Fenchel-Legendre Optimization](https://arxiv.org/abs/2107.01131) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards a Robust Differentiable Architecture Search under Label Noise](https://arxiv.org/abs/2110.12197) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Learning Generalizable Driving Policies from Restricted Latent Representations](https://arxiv.org/abs/2111.03688) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding Neural Networks with Logarithm Determinant Entropy Estimator](https://arxiv.org/abs/2105.03705) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

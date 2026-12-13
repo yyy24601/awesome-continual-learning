@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Empirical optimal transport potentials: fast rates and a functional central limit theorem](https://arxiv.org/abs/2608.00649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Empowering Heterogeneous Graph Foundation Models via Decoupled Relation Alignment](https://arxiv.org/abs/2605.00731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EMS Coreset: An Efficient Expectation-Maximization Algorithm for Sinkhorn Coreset](https://arxiv.org/abs/2608.16101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [End-to-end Feature Alignment: A Simple CNN with Intrinsic Class Attribution](https://arxiv.org/abs/2603.25798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy-Efficient Prediction in Textile Manufacturing: Enhancing Accuracy and Data Efficiency With Ensemble Deep Transfer Learning](https://doi.org/10.1109/access.2025.3551798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Indoor Occupancy Prediction via Sparse Query-Based Multi-Level Consistent Knowledge Distillation](https://arxiv.org/abs/2602.02318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing time-frequency resolution with optimal transport and barycentric fusion of multiple spectrogram](https://arxiv.org/abs/2604.15055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropic Martingale Optimal Transport with Wasserstein Relaxed Marginal Constraints](https://arxiv.org/abs/2611.08743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropic optimal transport need not select a zero-temperature limit](https://arxiv.org/abs/2607.16881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [GeoMVGen: Joint Appearance-Geometry Modeling for Multi-View Video Generation in Robotic Manipulation](https://arxiv.org/abs/2611.31689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeoReader: Learning Latent Geometry for Spatial Reasoning in Vision-Language Models](https://arxiv.org/abs/2610.18694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeoTTER: Leveraging Local Geometry of Optimal Transport for Zero-Shot Classification](https://arxiv.org/abs/2609.13518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GeoWorld-VLM: Geometry from World Models for Vision-Language Models](https://arxiv.org/abs/2605.16713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GFPL: Generative Federated Prototype Learning for Resource-Constrained and Data-Imbalanced Vision Task](https://arxiv.org/abs/2602.21873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GIBLy: Improving 3D Semantic Segmentation through an Architecture-Agnostic Lightweight Geometric Inductive Bias Layer](https://arxiv.org/abs/2605.24243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Give the Long-tail More SPACE: Promoting Provider Fairness in Next POI Recommendation](https://arxiv.org/abs/2608.07998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GLASS: Global Latent Aggregation with Slot-based Set Decoding for Scalable All-Atom Crystal Generation](https://arxiv.org/abs/2609.37158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GLF-Q: Global-Local Feature-based Quantization for Vision Transformers](https://arxiv.org/abs/2609.34564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

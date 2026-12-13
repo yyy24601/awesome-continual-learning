@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hierarchical Mixture-of-Experts model for unified code search](https://doi.org/10.1016/j.inffus.2025.103489) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
+| [Hierarchical Mixture-of-Experts with Two-Stage Optimization](https://arxiv.org/abs/2605.08292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical MoE for Multi-Modal ILD Diagnosis](https://arxiv.org/abs/2608.25261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Quantization with Domain-Adaptive Sparse Routing for Generative Cross-Domain Recommendation](https://arxiv.org/abs/2608.06997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HiFloat4 Format for Language Model Pre-training on Ascend NPUs](https://arxiv.org/abs/2604.08826) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HI-MoE: Hierarchical Instance-Conditioned Mixture-of-Experts for Object Detection](https://arxiv.org/abs/2604.04908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HiRS-Agent: A Hierarchical Multi-Agent System for Reliable Long-Horizon Remote Sensing Task Solving](https://arxiv.org/abs/2608.30672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [LoRe: Adaptive Interaction-Evaluation Routing with Per-Step Interaction Budgets for Iterative Graph Solvers](https://arxiv.org/abs/2605.29005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LORE: Learning to Omit Redundant Experts](https://arxiv.org/abs/2612.15200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lossless Compression of NVFP4 Expert Scales for Long-Context MoE Serving](https://doi.org/10.5281/zenodo.25015813) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Love Me, Love My Label: Rethinking the Role of Labels in Prompt Retrieval for Visual In-Context Learning](https://arxiv.org/abs/2604.03657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LP-NavOA: Integrated Local Navigation and Obstacle Avoidance for Humanoid Robots under Limited Perception](https://arxiv.org/abs/2606.23249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models](https://doi.org/10.5281/zenodo.25074813) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [LUMA: Benchmarking Segmentation via a Lightweight Universal Mask Adapter](https://arxiv.org/abs/2607.00687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

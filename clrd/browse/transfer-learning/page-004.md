@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GeoPT: Scaling Physics Simulation via Lifted Geometric Pre-Training](https://arxiv.org/abs/2602.20399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ghost Features and Spooky Transfer Learning for Hypercomplex-Valued Neural Networks](https://arxiv.org/abs/2608.07735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GLASS: Graph-Language Alignment with Spherical Scoring for Transferable Graph-Level Anomaly Detection](https://arxiv.org/abs/2609.05253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GMoT: Gated Motion-Aware Tokenization for Fine-Grained Micro-Gesture Video Reasoning with Multimodal LLMs](https://arxiv.org/abs/2607.16322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Goal-Oriented Learning at the Edge: Graph Neural Networks Over-the-Air for Blockage Prediction](https://arxiv.org/abs/2603.13094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient-Energy Guided Block-Wise Perturbations for Sharpness-Aware Minimization](https://arxiv.org/abs/2607.18306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRAFT: Auditing Graph Neural Networks via Global Feature Attribution](https://arxiv.org/abs/2605.03377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [MAD: A Multimodal and Multi-perspective Affective Dataset with Hierarchical Annotations](https://arxiv.org/abs/2603.06206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAGE: Meta-path Adaptive Graph Evidence for Transferable Multimodal Graph Learning](https://arxiv.org/abs/2611.20449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Magic Pen: Automatic Pen Mode Switching for Document Annotation](https://arxiv.org/abs/2610.11255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MambAdapter: Lightweight Mamba-Based Adapters for Parameter-Efficient Transfer Learning in Speech and Audio](https://doi.org/10.21437/interspeech.2026-1522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MambaFormer: Token-Level Guided Routing Mixture-of-Experts for Accurate and Efficient Clinical Assistance](https://arxiv.org/abs/2601.01260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MAP4CS: A Multi-dimensional Data Pruning Framework for Efficient Code Retriever Fine-tuning](https://arxiv.org/abs/2610.11727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MarsCast: Transfer Learning of AI Weather Foundation Models to Planetary Atmospheres](https://arxiv.org/abs/2608.05054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continuous Autonomous Refactoring: A Research Roadmap for AI-Driven Code Quality Maintenance](https://arxiv.org/abs/2609.01236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Continuous-Discrete Dual-Domain Co-Design for Optimized Digital Control of Power Converters](https://arxiv.org/abs/2611.05910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Influence Score for Improving Midtraining on Multimodal Understanding](https://arxiv.org/abs/2612.11048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convergence of high-index saddle dynamics for degenerate saddle points on critical manifolds](https://arxiv.org/abs/2602.01883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convex Dataset Valuation for Post-Training](https://arxiv.org/abs/2605.16704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Co-Optimizing Renewable Accommodation and PEM Electrolyzer Degradation: A Health-Aware Adaptive Operational Strategy](https://doi.org/10.3390/app162412317) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
+| [Coordinated Planning of Medium- and Low-Voltage Flexible Interconnections in AC/DC Distribution Networks Considering Generation and Load Complementarity](https://doi.org/10.3390/pr14244050) | 2026 | Processes | — | — | Metadata verified | metadata_api |
+| [CoRDE: Concept-Prior Routed Diffusion Experts for Structural Generalization in Robot Manipulation](https://arxiv.org/abs/2606.21935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cost-Aware Uplink MPQUIC Scheduling via Multi-Objective Bayesian Optimization](https://arxiv.org/abs/2607.18444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Counterfactual Reasoning for Robust Visual Question Answering](https://doi.org/10.1016/j.procs.2026.09.191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRPO: Character-centric Group Relative Policy Optimization for Role-aware Reasoning in Role-playing Agents](https://arxiv.org/abs/2605.25511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRT-HMAR: Causal Requirement Tracing-Guided Hierarchical Multi-Agent Regulation for Open-Task-Aware Infrared-Visible Image Fusion](https://arxiv.org/abs/2610.09330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Improving Quantum Multi-Objective Optimization with Archiving and Substitution](https://arxiv.org/abs/2602.10952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IMRouter: Imbalance-aware Temporal Pattern Routing for LLM-based Time Series Forecasting](https://arxiv.org/abs/2610.39246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Context Guidance: Learning Inter-Task Synergies via Numerical Foundational Models for Few-Shot Multitask Optimization](https://arxiv.org/abs/2609.25836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In-Context Preference-Conditioned Pareto Set Learning from Limited Offline Data](https://arxiv.org/abs/2610.21736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Influence of Routing and Speed Limits on Optimal Solutions in Traffic Emission Modeling](https://arxiv.org/abs/2607.00944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information-Theoretic Requirements for Gradient-Based Task Affinity Estimation in Multi-Task Learning](https://arxiv.org/abs/2604.07848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instantaneous Risk Minimization for Secure Integrated Sensing and Communication](https://arxiv.org/abs/2606.03372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instant Software Factories](https://arxiv.org/abs/2610.36254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrated Vessel-Truck Flow Optimization for Reliable and Low-Emission Port Freight Corridors](https://doi.org/10.21203/rs.3.rs-12048216/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Integrating Deep Learning Demand Forecasting with Multi-Objective Optimization for Circular Coffee Supply Chains: A Data-Driven Framework for Cost, Emissions, and Freshness Management](https://arxiv.org/abs/2606.08314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interest Entanglement: The Hidden Barrier to Blind Super-Resolution Optimization](https://arxiv.org/abs/2606.22353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interference-Aware Cross-Application Placement: A Multi-Objective Optimization Approach for Microservice Clusters](https://doi.org/10.1109/icsa66085.2026.00035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

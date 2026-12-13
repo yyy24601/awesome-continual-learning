@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Expert Pyramid Tuning: Efficient Parameter Fine-Tuning for Expertise-Driven Task Allocation](https://arxiv.org/abs/2603.12577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Expert Routing for Communication-Efficient MoE via Finite Expert Banks](https://arxiv.org/abs/2605.05278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Expert Selections In MoE Models Reveal (Almost) As Much As Text](https://arxiv.org/abs/2602.04105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Expert-Space Exploration in MoE Reinforcement Learning](https://arxiv.org/abs/2609.13058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expert Streaming: Accelerating Low-Batch MoE Inference via Multi-chiplet Architecture and Dynamic Expert Trajectory Scheduling](https://arxiv.org/abs/2603.27624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expert Threshold Routing for Autoregressive Language Modeling with Dynamic Computation Allocation and Load Balancing](https://arxiv.org/abs/2603.11535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation](https://arxiv.org/abs/2612.15161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -200,7 +204,3 @@
 | [HFedMoE: Resource-aware Heterogeneous Federated Learning with Mixture-of-Experts](https://arxiv.org/abs/2601.00583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Copula-Gumbel-Top-K Routing: Dependence Control and Capacity Limits for Frozen Mixture-of-Experts](https://arxiv.org/abs/2607.28670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchically Decoupled Mixture-of-Experts for Robust Traffic Sign Recognition in Complex Driving Scenarios](https://arxiv.org/abs/2606.01822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Mixture-of-Experts model for unified code search](https://doi.org/10.1016/j.inffus.2025.103489) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
-| [Hierarchical Mixture-of-Experts with Two-Stage Optimization](https://arxiv.org/abs/2605.08292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical MoE for Multi-Modal ILD Diagnosis](https://arxiv.org/abs/2608.25261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Quantization with Domain-Adaptive Sparse Routing for Generative Cross-Domain Recommendation](https://arxiv.org/abs/2608.06997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

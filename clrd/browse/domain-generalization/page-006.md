@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Video World Models Need Predictable Latents](https://arxiv.org/abs/2610.34663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViewDreamer: A Robot World Model beyond Fixed Camera Setups](https://arxiv.org/abs/2611.26981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision Foundation Models for Domain Generalisable Cross-View Localisation in Planetary Ground-Aerial Robotic Teams](https://doi.org/10.1109/isparo66239.2025.11437007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision-Language Models for Egocentric Video: From Hand-Object Interaction to Embodied AI](https://arxiv.org/abs/2608.18671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VISTA: Visually Inferred Spatial ConTact Attention for Contact-Rich Manipulation](https://arxiv.org/abs/2608.25872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [V-JEPA Policy: Building Effective World-Action Models on Predictive Visual Latents](https://arxiv.org/abs/2609.37250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VMSpec: A Decompiler-based Approach against Virtual Machine Obfuscation](https://arxiv.org/abs/2610.29566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VSRo-200: A Romanian Visual Speech Recognition Dataset for Studying Supervision and Multimodal Robustness](https://arxiv.org/abs/2607.08112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VTOS: Learning to Orchestrate Vision Tools by Co-Searching Solutions and Observers](https://arxiv.org/abs/2606.20728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Watching Movies Like a Human: Egocentric Emotion Understanding for Embodied Companions](https://arxiv.org/abs/2604.15823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wave2Body: Rethinking mmWave Human Pose Estimation as Radar-to-Body Token Translation](https://arxiv.org/abs/2607.18875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Decoupling Augmentation Bias in Prompt Learning for Vision-Language Models](https://arxiv.org/abs/2511.03367) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeltaFlow: An Efficient Multi-frame Scene Flow Estimation Method](https://arxiv.org/abs/2508.17054) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Delving into RL for Image Generation with CoT: A Study on DPO vs. GRPO](https://arxiv.org/abs/2505.17017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Depth-Sensitive Soft Suppression with RGB-D Inter-Modal Stylization Flow for Domain Generalization Semantic Segmentation](https://arxiv.org/abs/2505.07050) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Description and Discussion on DCASE 2025 Challenge Task 2: First-shot Unsupervised Anomalous Sound Detection for Machine Condition Monitoring](https://arxiv.org/abs/2506.10097) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DGAR: A Unified Domain Generalization Framework for RF-Based Human Activity Recognition](https://arxiv.org/abs/2503.17667) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DG-DETR: Toward Domain Generalized Detection Transformer](https://doi.org/10.1016/j.patrec.2025.11.023) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DGFamba: Learning Flow Factorized State Space for Visual Domain Generalization](https://arxiv.org/abs/2504.08019) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DG-MVP: 3D Domain Generalization via Multiple Views of Point Clouds for Classification](https://arxiv.org/abs/2504.12456) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DGSAM: Domain Generalization via Individual Sharpness-Aware Minimization](https://arxiv.org/abs/2503.23430) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DGSense: A Domain Generalization Framework for Wireless Sensing](https://arxiv.org/abs/2502.08155) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

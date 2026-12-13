@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AIMing for Standardised Explainability Evaluation in GNNs: A Framework and Case Study on Graph Kernel Networks](https://arxiv.org/abs/2605.14884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AISC deployment in dynamic UAV-assisted MEC network: a reinforcement learning method based on heterogeneous graph attention neural network](https://arxiv.org/abs/2606.05722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Joint Information-Theoretic and Graph Learning Framework for Sensor Placement and Macroscopic Traffic State Reconstruction](https://arxiv.org/abs/2609.13212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AlertGuardian: Intelligent Alert Life-Cycle Management for Large-scale Cloud Systems](https://arxiv.org/abs/2601.14912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Algorithms and Applications of Quota-Benefit $f$-Edge Cover Problem](https://arxiv.org/abs/2612.14137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Lightweight Universal Machine-Learning Interatomic Potential via Knowledge Distillation for Scalable Atomistic Simulations](https://arxiv.org/abs/2604.10887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning Heterogeneous DFT Datasets: A Graph Neural Network Approach to Cross-Functional Formation Energies](https://arxiv.org/abs/2607.24327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning Multimodal Patient Evidence with Biomedical Knowledge Graphs for Clinical LLMs](https://arxiv.org/abs/2610.06685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ALIGNN 2.0: A Unified Line-Graph Neural Network Framework for Materials Screening, Force Fields, Inverse Design, Spectroscopy, and Microscopy](https://arxiv.org/abs/2609.19487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Beyond the Graph: An Adaptive Meta-Learner Fuses Explainability, Weather, and Dynamics for Robust Bus ETA Prediction](https://arxiv.org/abs/2609.31667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Laplacian: Doubly Stochastic Matrices for Graph Neural Networks](https://arxiv.org/abs/2604.15069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Trained Models: Compiling GNNs for a Sound Explainer Benchmark](https://arxiv.org/abs/2610.03526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Vision-Language Models: Visual-Semantic Affect Graphs for Emotion Recognition in Artworks](https://arxiv.org/abs/2610.35244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bilevel Graph Structure Learning, Revisited: Inner-Channel Origins of the Reported Gain](https://arxiv.org/abs/2605.07577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Billion-Scale Graph Foundation Models](https://arxiv.org/abs/2602.04768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bipartite Cholesky Graph Networks for Many-Body Quantum Chemistry](https://arxiv.org/abs/2605.25268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BiTA: Bidirectional Gated Recurrent Unit-Transformer Aggregator in a Temporal Graph Network Framework for Alert Prediction in Computer Networks](https://arxiv.org/abs/2604.22781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Blackknife: Query-Free Black-Box Rewiring Attacks on Heterogeneous Graph Neural Networks](https://arxiv.org/abs/2606.29240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

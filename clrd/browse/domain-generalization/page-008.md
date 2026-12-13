@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [IMAGINE-E: Image Generation Intelligence Evaluation of State-of-the-art Text-to-Image Models](https://arxiv.org/abs/2501.13920) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [iMedic: Towards Smartphone-based Self-Auscultation Tool for AI-Powered Pediatric Respiratory Assessment](https://arxiv.org/abs/2504.15743) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Generalization in MRI-Based Deep Learning Models for Total Knee Replacement Prediction](https://doi.org/10.1109/icbme68496.2025.11392492) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Medical Reasoning with Curriculum-Aware Reinforcement Learning](https://arxiv.org/abs/2505.19213) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ImprovNet -- Generating Controllable Musical Improvisations with Iterative Corruption Refinement](https://arxiv.org/abs/2502.04522) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [In-Context Curiosity: Distilling Exploration for Decision-Pretrained Transformers on Bandit Tasks](https://arxiv.org/abs/2510.00347) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [In-Context Parametric Inference: Point or Distribution Estimators?](https://arxiv.org/abs/2502.11617) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information-Dense Reasoning for Efficient and Auditable Security Alert Triage](https://arxiv.org/abs/2512.08169) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Subtraction: Learning Representations for Conditional Entropy](https://arxiv.org/abs/2501.02012) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InstructFLIP: Exploring Unified Vision-Language Model for Face Anti-spoofing](https://doi.org/10.1145/3746027.3754939) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrated Structural Prompt Learning for Vision-Language Models](https://arxiv.org/abs/2507.05677) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -157,7 +165,6 @@
 | [Pan-Cancer mitotic figures detection and domain generalization: MIDOG 2025 Challenge](https://arxiv.org/abs/2509.02585) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Panoramic Out-of-Distribution Segmentation](https://arxiv.org/abs/2505.03539) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-efficient fine-tuning (PEFT) of Vision Foundation Models for Atypical Mitotic Figure Classification](https://arxiv.org/abs/2509.16935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Partial Transportability for Domain Generalization](https://arxiv.org/abs/2503.23605) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PatchDSU: Uncertainty Modeling for Out of Distribution Generalization in Keyword Spotting](https://arxiv.org/abs/2508.03190) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PatchEAD: Unifying Industrial Visual Prompting Frameworks for Patch-Exclusive Anomaly Detection](https://arxiv.org/abs/2509.25856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pathology Foundation Models are Scanner Sensitive: Benchmark and Mitigation with Contrastive ScanGen Loss](https://arxiv.org/abs/2507.22092) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Quantifying Distributional Invariance in Causal Subgraph for IRM-Free Graph Generalization](https://arxiv.org/abs/2510.20295) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RadioLLM: Introducing Large Language Model into Cognitive Radio via Hybrid Prompt and Token Reprogrammings](https://arxiv.org/abs/2501.17888) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RainShift: A Benchmark for Precipitation Downscaling Across Geographies](https://arxiv.org/abs/2507.04930) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RCCDA: Adaptive Model Updates in the Presence of Concept Drift under a Constrained Resource Budget](https://arxiv.org/abs/2505.24149) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReBaPL: Repulsive Bayesian Prompt Learning](https://arxiv.org/abs/2511.17339) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReBot: Scaling Robot Learning with Real-to-Sim-to-Real Robotic Video Synthesis](https://arxiv.org/abs/2503.14526) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RECALL: REpresentation-aligned Catastrophic-forgetting ALLeviation via Hierarchical Model Merging](https://arxiv.org/abs/2510.20479) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RecBase: Generative Foundation Model Pretraining for Zero-Shot Recommendation](https://arxiv.org/abs/2509.03131) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RecCocktail: A Generalizable and Efficient Framework for LLM-Based Recommendation](https://arxiv.org/abs/2502.08271) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReCoM: Realistic Co-Speech Motion Generation with Recurrent Embedded Transformer](https://arxiv.org/abs/2503.21847) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

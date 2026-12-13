@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Real-Time Lane Detection via Efficient Feature Alignment and Covariance Optimization for Low-Power Embedded Systems](https://arxiv.org/abs/2601.01696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [REAMP: A Stochastic Resonance Approach for Multi-Change Point Detection in High-Dimensional Data](https://arxiv.org/abs/2601.08084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReBA-Pred-Net: Weakly-Supervised Regional Brain Age Prediction on MRI](https://arxiv.org/abs/2602.12751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Recent progress in generalized Hamiltonian gradient flow: Singularities](https://arxiv.org/abs/2605.04658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RecGOAT: Graph Optimal Adaptive Transport for LLM-Enhanced Multimodal Recommendation with Dual Semantic Alignment](https://arxiv.org/abs/2602.00682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reciprocal Specific Relative Entropy between Continuous Martingales](https://arxiv.org/abs/2602.14776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recovering Counterfactual Distributions via Wasserstein GANs](https://arxiv.org/abs/2601.17296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recovering Expert Critic-Sourced Network Adjacency between Musical Artists from Acoustic Distributions: A Construct-Validity Approach](https://arxiv.org/abs/2608.27291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rectified Schrödinger Bridge Matching for Few-Step Visual Navigation](https://arxiv.org/abs/2604.05673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Sliced Wasserstein Steering between Gaussian Measures](https://arxiv.org/abs/2604.22807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sliding-Window Reordering with Overlap Averaging: A Simple Time-Domain Augmentation for Multivariate Forecasting](https://doi.org/10.1145/3799682.3840727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Slot-JEPA: Object-Structured Prediction Interfaces for Latent World Models](https://arxiv.org/abs/2610.28074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Small Cues, Big Consequences: Learning Pivotal Cues for Multimodal Meme Classification](https://arxiv.org/abs/2609.26907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Small noise limit for Entropic Variational Mean-Field Games](https://arxiv.org/abs/2611.27695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations](https://arxiv.org/abs/2612.00963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Smart Transfer: Leveraging Vision Foundation Model for Rapid Building Damage Mapping with Post-Earthquake VHR Imagery](https://arxiv.org/abs/2604.02627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Socialized Detector Learning: Trajectory-Guided and Reciprocal Distillation for Heterogeneous Object Detectors](https://arxiv.org/abs/2608.25836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SODA: Semi On-Policy Black-Box Distillation for Large Language Models](https://arxiv.org/abs/2604.03873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

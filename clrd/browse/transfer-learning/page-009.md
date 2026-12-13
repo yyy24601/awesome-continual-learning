@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CSSSTN: A Class-sensitive Subject-to-subject Semantic Style Transfer Network for EEG Classification in RSVP Tasks](https://arxiv.org/abs/2502.17468) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CSTRL: Context-Driven Sequential Transfer Learning for Abstractive Radiology Report Summarization](https://doi.org/10.18653/v1/2025.findings-acl.1360) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cued Speech Generation Leveraging a Pre-trained Audiovisual Text-to-Speech Model](https://arxiv.org/abs/2501.04799) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Culture Matters in Toxic Language Detection in Persian](https://arxiv.org/abs/2506.03458) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CycleGAN-Driven Transfer Learning for Electronics Response Emulation in High-Purity Germanium Detectors](https://doi.org/10.1088/2632-2153/ae3052) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Damba-ST: Domain-Adaptive Mamba for Efficient Urban Spatio-Temporal Prediction](https://arxiv.org/abs/2506.18939) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DanceTogether! Identity-Preserving Multi-Person Interactive Video Generation](https://arxiv.org/abs/2505.18078) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Inter-Subject Variance Transfer Learning for EMG Pattern Classification Based on Bayesian Inference](https://doi.org/10.1109/embc53108.2024.10782091) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IoT Firmware Version Identification Using Transfer Learning with Twin Neural Networks](https://doi.org/10.1145/3799713) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is Intelligence the Right Direction in New OS Scheduling for Multiple Resources in Cloud Environments?](https://arxiv.org/abs/2504.15021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is It Still Fair? Investigating Gender Fairness in Cross-Corpus Speech Emotion Recognition](https://arxiv.org/abs/2501.00995) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Iterative Auto-Annotation for Scientific Named Entity Recognition Using BERT-Based Models](https://arxiv.org/abs/2502.16312) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Johnny: Structuring Representation Space to Enhance Machine Abstract Reasoning Ability](https://arxiv.org/abs/2506.01970) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JurisCTC: Enhancing Legal Judgment Prediction via Cross-Domain Transfer and Contrastive Learning](https://arxiv.org/abs/2504.17264) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Transfer learning for predicting source terms of principal component transport in chemically reactive flow](https://doi.org/10.1017/dce.2024.50) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unleashing the power of Neural Collapse for Transferability Estimation](https://arxiv.org/abs/2310.05754) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Video and Synthetic MRI Pre-training of 3D Vision Architectures for Neuroimage Analysis](https://arxiv.org/abs/2309.04651) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision-based Multi-future Trajectory Prediction: A Survey](https://doi.org/10.1109/tnnls.2025.3550350) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WeditGAN: Few-Shot Image Generation via Latent Space Relocation](https://arxiv.org/abs/2305.06671) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [π-Tuning: Transferring Multimodal Foundation Models with Optimal Multi-task Interpolation](https://arxiv.org/abs/2304.14381) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Compendium of Control-Oriented Models of Gas Processing Equipment Components](https://arxiv.org/abs/2211.06813) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Federated Reinforcement Learning Method with Quantization for Cooperative Edge Caching in Fog Radio Access Networks](https://arxiv.org/abs/2206.11556) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agent-Specific Deontic Modality Detection in Legal Language](https://arxiv.org/abs/2211.12752) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Neural Network based Framework for Effective Laparoscopic Video Quality Assessment](https://doi.org/10.1016/j.compmedimag.2022.102121) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -37,14 +44,11 @@
 | [Forecasting new diseases in low-data settings using transfer learning](https://doi.org/10.1016/j.chaos.2022.112306) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FuDFEND: Fuzzy-domain for Multi-domain Fake News Detection](https://doi.org/10.1007/978-3-031-17189-5_4) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Category Discovery with Decoupled Prototypical Network](https://arxiv.org/abs/2211.15115) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How stable are Transferability Metrics evaluations?](https://arxiv.org/abs/2204.01403) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How to Backdoor HyperNetwork in Personalized Federated Learning?](https://arxiv.org/abs/2201.07063) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hub-Pathway: Transfer Learning from A Hub of Pre-trained Models](https://arxiv.org/abs/2206.03726) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Bot Response Contradiction Detection via Utterance Rewriting](https://arxiv.org/abs/2207.11862) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving ECG-based COVID-19 diagnosis and mortality predictions using pre-pandemic medical records at population-scale](https://arxiv.org/abs/2211.10431) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Low-Resource Cross-lingual Parsing with Expected Statistic Regularization](https://arxiv.org/abs/2210.09428) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Investigating the Properties of Neural Network Representations in Reinforcement Learning](https://arxiv.org/abs/2203.15955) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Unbiased Transferability for Domain Adaptation by Uncertainty Modeling](https://arxiv.org/abs/2206.01319) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learn-to-Race Challenge 2022: Benchmarking Safe Learning and Cross-domain Generalisation in Autonomous Racing](https://arxiv.org/abs/2205.02953) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Industry 4.0 -- Deep Learning, Surrogate Model and Transfer Learning with Uncertainty Quantification Incorporated into Digital Twin for Nuclear System](https://arxiv.org/abs/2210.00074) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Open Data and Task Augmentation to Automated Behavioral Coding of Psychotherapy Conversations in Low-Resource Scenarios](https://arxiv.org/abs/2210.14254) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -54,7 +58,6 @@
 | [MS-DCANet: A Novel Segmentation Network For Multi-Modality COVID-19 Medical Images](https://doi.org/10.2147/jmdh.s417068) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal analogs to infer humanities visualization requirements](https://arxiv.org/abs/2209.15029) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal hierarchical Variational AutoEncoders with Factor Analysis latent space](https://arxiv.org/abs/2207.09185) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Not All Models Are Equal: Predicting Model Transferability in a Self-challenging Fisher Space](https://arxiv.org/abs/2207.03036) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Intercultural Transferability and Calibration of Heterogeneous Shared Space Motion Models](https://arxiv.org/abs/2202.13419) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Limit of Explaining Black-box Temporal Graph Neural Networks](https://arxiv.org/abs/2212.00952) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Precise Derivations of Radiative Properties of Porous Media Using Renewal Theory](https://doi.org/10.1016/j.jqsrt.2023.108709) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -64,7 +67,6 @@
 | [Review learning: Real world validation of privacy preserving continual learning across medical institutions](https://doi.org/10.1016/j.compbiomed.2025.110239) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RobustAnalog: Fast Variation-Aware Analog Circuit Design Via Multi-task RL](https://arxiv.org/abs/2207.06412) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Selecting task with optimal transport self-supervised learning for few-shot classification](https://arxiv.org/abs/2204.00289) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Learning of Brain Dynamics from Broad Neuroimaging Data](https://arxiv.org/abs/2206.11417) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Pretraining on Satellite Imagery: a Case Study on Label-Efficient Vehicle Detection](https://arxiv.org/abs/2210.11815) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Similarity-Based Predictive Maintenance Framework for Rotating Machinery](https://arxiv.org/abs/2212.14550) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spectral Probing](https://arxiv.org/abs/2210.11860) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -79,11 +81,9 @@
 | [Transferability Estimation Based On Principal Gradient Expectation](https://arxiv.org/abs/2211.16299) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferable Adversarial Examples with Bayes Approach](https://arxiv.org/abs/2208.06538) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning for Scene Text Recognition in Indian Languages](https://doi.org/10.1007/978-3-030-86198-8_14) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer learning with affine model transformation](https://arxiv.org/abs/2210.09745) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TransMUSE: Transferable Traffic Prediction in MUlti-Service EdgeNetworks](https://arxiv.org/abs/2203.02083) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty prediction of built-up areas from global human settlement data in the United States based on landscape metrics](https://doi.org/10.1080/15481603.2022.2131192) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding Impacts of Task Similarity on Backdoor Attack and Detection](https://arxiv.org/abs/2210.06509) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViewFool: Evaluating the Robustness of Visual Recognition to Adversarial Viewpoints](https://arxiv.org/abs/2210.03895) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Warm-starting DARTS using meta-learning](https://arxiv.org/abs/2205.06355) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wasserstein Task Embedding for Measuring Task Similarities](https://arxiv.org/abs/2208.11726) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Watermarking Pre-trained Encoders in Contrastive Learning](https://arxiv.org/abs/2201.08217) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

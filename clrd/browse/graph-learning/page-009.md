@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MiCA: A Mobility-Informed Causal Adapter for Lightweight Epidemic Forecasting](https://arxiv.org/abs/2601.11089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Microseismic Source Localization via a Permutation-Invariant Set Network: Methodology and Sensitivity Analysis](https://doi.org/10.3390/pr14244042) | 2026 | Processes | — | — | Metadata verified | metadata_api |
+| [Middle-mile logistics through the lens of goal-conditioned reinforcement learning](https://arxiv.org/abs/2605.02461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MileStone: A Multi-Objective Compiler Phase Ordering Framework for Graph-based IR-Level Optimization](https://arxiv.org/abs/2605.23435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MINAR: Mechanistic Interpretability for Neural Algorithmic Reasoning](https://arxiv.org/abs/2602.21442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mini-Batch Class Composition Bias in Link Prediction](https://arxiv.org/abs/2604.25978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MINT: Mitigating Structural Inconsistency via Attentive Message Passing for Financial Anomaly Detection](https://arxiv.org/abs/2610.34950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MISApp: Multi-Hop Intent-Aware Session Graph Learning for Next App Prediction](https://arxiv.org/abs/2603.21653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Detector Ageing Effects with Graph-Based Multi-Modal Track Reconstruction at Belle II](https://arxiv.org/abs/2607.15361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Orthogonal Dual-Stalk White-Box Cellular Sheaf Networks for Joint IoT Emitter Authentication, Spoofing Defense, and Spatial Sensing](https://arxiv.org/abs/2612.12684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Oscillatory Neural Dynamics over Sheaves](https://arxiv.org/abs/2610.10018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Outage Detection in Self-Healing Smart Grids Using Reinforcement Learning with Spectral Graph Neural Networks](https://arxiv.org/abs/2606.07583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Out-of-Distribution Generalization in Graph Foundation Models](https://arxiv.org/abs/2601.21067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Out-of-Distribution Inverse Design of Elastic Networks with Differentiable Graph Neural Network Molecular Dynamics](https://arxiv.org/abs/2609.06655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Overcoming Shortcut Learning in Graph Neural Networks through Active Explanation Guidance](https://arxiv.org/abs/2608.14121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Overhead-Aware Multilayer Graph Learning for Network-Managed Multi-Attack Detection in RPL-Based Low-Power IoT Networks](https://arxiv.org/abs/2612.13702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [$P^2$GNN: Two Prototype Sets to boost GNN Performance](https://arxiv.org/abs/2603.09195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PAC-Bayesian Adversarially Robust Generalization for Message Passing Graph Neural Networks: A Sensitivity Analysis](https://arxiv.org/abs/2606.06293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

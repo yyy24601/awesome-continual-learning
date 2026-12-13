@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Quantitative Evaluation of the Severity of Posttraumatic Stress Disorder through Transfer Learning from Specific Phobia Data](https://arxiv.org/abs/2605.25933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantized Machine Learning Models for Medical Imaging in Low-Resource Healthcare Settings](https://arxiv.org/abs/2605.19207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantizing Intent: Cross-Domain Semantic IDs from Organic Activity for Industrial Ranking](https://arxiv.org/abs/2606.01396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum-Enhanced Learning Framework for Intelligent and AI-Native 6G Wireless Networks](https://arxiv.org/abs/2609.06814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum-enhanced satellite image classification](https://arxiv.org/abs/2602.18350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum machine learning interatomic potential: Application of variational quantum algorithm](https://arxiv.org/abs/2607.27841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Model Parallelism for MRI-Based Classification of Alzheimer&#x27;s Disease Stages](https://arxiv.org/abs/2602.00128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [TERS-ABNet: A Deep Learning Approach for Automated Single-Molecule Structure Reconstruction with Atomic Precision from TERS Mapping](https://arxiv.org/abs/2603.21579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tessellation Localized Transfer learning for nonparametric regression](https://arxiv.org/abs/2601.00987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Testing Conditional Distribution Equality Using Generative Models](https://arxiv.org/abs/2610.20447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TextGaze: Prompting Gaze Target Estimation with Textual Scene Cues](https://doi.org/10.24963/ijcai.2026/177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Assistance Dilemma: Learning to Teach via Multi-Turn Reinforcement Learning](https://arxiv.org/abs/2610.06446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Case Against Generation for Retrieval: Discriminative Language Models as Effective Retrievers](https://arxiv.org/abs/2607.25346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The comparison of density estimation for transfer learning in Banach, Hilbert, Euclidean spaces](https://arxiv.org/abs/2611.11382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

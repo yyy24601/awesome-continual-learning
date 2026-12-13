@@ -4,6 +4,26 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Prmpt2Adpt: Prompt-Based Zero-Shot Domain Adaptation for Resource-Constrained Environments](https://arxiv.org/abs/2506.16994) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Probabilistic Fusion and Calibration of Neural Speaker Diarization Models](https://arxiv.org/abs/2511.22696) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Probability Distribution Alignment and Low-Rank Weight Decomposition for Source-Free Domain Adaptive Brain Decoding](https://arxiv.org/abs/2504.09109) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Progressive Conditioned Scale-Shift Recalibration of Self-Attention for Online Test-time Adaptation](https://arxiv.org/abs/2512.12673) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Progressive Modality Cooperation for Multi-Modality Domain Adaptation](https://arxiv.org/abs/2506.19316) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Progressive Multi-Source Domain Adaptation for Personalized Facial Expression Recognition](https://arxiv.org/abs/2504.04252) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Promoting SAM for Camouflaged Object Detection via Selective Key Point-based Guidance](https://arxiv.org/abs/2505.09123) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prompt-DAS: Annotation-Efficient Prompt Learning for Domain Adaptive Semantic Segmentation of Electron Microscopy Images](https://arxiv.org/abs/2509.18973) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prompt-Driven Domain Adaptation for End-to-End Autonomous Driving via In-Context RL](https://arxiv.org/abs/2511.12755) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pronunciation-Lexicon Free Training for Phoneme-based Crosslingual ASR via Joint Stochastic Approximation](https://arxiv.org/abs/2507.06249) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ProofWala: A Framework for Multilingual Proof Data Synthesis and Theorem-Proving](https://arxiv.org/abs/2502.04671) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Propensity-driven Uncertainty Learning for Sample Exploration in Source-Free Active Domain Adaptation](https://arxiv.org/abs/2501.13517) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ProtoBeam: Generalizing Deep Beam Prediction to Unseen Antennas using Prototypical Networks](https://arxiv.org/abs/2501.03435) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prototype-Based Pseudo-Label Denoising for Source-Free Domain Adaptation in Remote Sensing Semantic Segmentation](https://arxiv.org/abs/2509.16942) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prototype-Based Semantic Consistency Alignment for Domain Adaptive Retrieval](https://arxiv.org/abs/2512.04524) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pruning by Block Benefit: Exploring the Properties of Vision Transformer Blocks during Domain Adaptation](https://arxiv.org/abs/2506.23675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pseudolabel guided pixels contrast for domain adaptive semantic segmentation](https://doi.org/10.1038/s41598-024-78404-4) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PTPP-Aware Adaptation Scaling Laws: Predicting Domain-Adaptation Performance at Unseen Pre-Training Budgets](https://arxiv.org/abs/2510.23198) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PyGDA: A Python Library for Graph Domain Adaptation](https://arxiv.org/abs/2503.10284) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [qa-FLoRA: Data-free query-adaptive Fusion of LoRAs for LLMs](https://arxiv.org/abs/2512.11366) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QCBench: Evaluating Large Language Models on Domain-Specific Quantitative Chemistry](https://doi.org/10.1021/acs.jcim.5c02033) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QGen Studio: An Adaptive Question-Answer Generation, Training and Evaluation Platform](https://doi.org/10.1609/aaai.v39i28.35362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QualitEye: Public and Privacy-preserving Gaze Data Quality Verification](https://arxiv.org/abs/2506.05908) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -184,23 +204,3 @@
 | [The Bayesian Approach to Continual Learning: An Overview](https://arxiv.org/abs/2507.08922) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Data Efficiency Frontier of Financial Foundation Models: Scaling Laws from Continued Pretraining](https://arxiv.org/abs/2512.12384) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Domain Adaptation problem in photometric redshift estimation: a solution applied to the HSC Survey](https://doi.org/10.1051/0004-6361/202557504) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Harder The Better: Maintaining Supervised Fine-tuning Generalization with Less but Harder Data](https://arxiv.org/abs/2510.13892) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Importance of Being Adaptable: An Exploration of the Power and Limitations of Domain Adaptation for Simulation-Based Inference with Galaxy Clusters](https://arxiv.org/abs/2510.09748) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Three-Way Open-Set Detection for Robust Autonomous Navigation](https://arxiv.org/abs/2511.15343) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TigerCoder: A Novel Suite of LLMs for Code Generation in Bangla](https://arxiv.org/abs/2509.09101) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Time Series Domain Adaptation via Latent Invariant Causal Mechanism](https://arxiv.org/abs/2502.16637) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [To Bias or Not to Bias: Detecting bias in News with bias-detector](https://arxiv.org/abs/2505.13010) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TopicVD: A Topic-Based Dataset of Video-Guided Multimodal Machine Translation for Documentaries](https://arxiv.org/abs/2505.05714) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topological Deep Learning for Speech Data](https://arxiv.org/abs/2505.21173) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-Aware Modeling for Unsupervised Simulation-to-Reality Point Cloud Recognition](https://arxiv.org/abs/2506.21165) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tourism Question Answer System in Indian Language using Domain-Adapted Foundation Models](https://arxiv.org/abs/2511.23235) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward General and Robust LLM-enhanced Text-attributed Graph Learning](https://doi.org/10.1145/3805622.3810684) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Low-Latency End-to-End Voice Agents for Telecommunications Using Streaming ASR, Quantized LLMs, and Real-Time TTS](https://arxiv.org/abs/2508.04721) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Real-World Table Agents: Capabilities, Workflows, and Design Principles for LLM-based Table Intelligence](https://arxiv.org/abs/2507.10281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards a Generalizable Speech Marker for Parkinson&#x27;s Disease Diagnosis](https://arxiv.org/abs/2501.03581) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards a Problem-Oriented Domain Adaptation Framework for Machine Learning](https://arxiv.org/abs/2501.04528) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Conditional Feature Alignment for Cross-Domain Counting](https://arxiv.org/abs/2506.17137) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Harnessing the Collaborative Power of Large and Small Models for Domain Tasks](https://arxiv.org/abs/2504.17421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Next-Generation Intelligent Maintenance: Collaborative Fusion of Large and Small Models](https://arxiv.org/abs/2506.05854) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Open-world Generalized Deepfake Detection: General Feature Extraction via Unsupervised Domain Adaptation](https://arxiv.org/abs/2505.12339) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Practical Emotion Recognition: An Unsupervised Source-Free Approach for EEG Domain Adaptation](https://doi.org/10.1109/taffc.2026.3713402) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

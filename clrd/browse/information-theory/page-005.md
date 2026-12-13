@@ -4,6 +4,31 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Boosting MLPs with a Coarsening Strategy for Long-Term Time Series Forecasting](https://arxiv.org/abs/2405.03199) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Breaching the Bottleneck: Evolutionary Transition from Reward-Driven Learning to Reward-Agnostic Domain-Adapted Learning in Neuromodulated Neural Nets](https://doi.org/10.1162/isal_a_00725) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Capture Artifacts via Progressive Disentangling and Purifying Blended Identities for Deepfake Detection](https://arxiv.org/abs/2410.10244) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Capturing Style in Author and Document Representation](https://arxiv.org/abs/2407.13358) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CATCH: Complementary Adaptive Token-level Contrastive Decoding to Mitigate Hallucinations in LVLMs](https://arxiv.org/abs/2411.12713) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cauchy-Schwarz Divergence Information Bottleneck for Regression](https://arxiv.org/abs/2404.17951) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cell Variational Information Bottleneck Network](https://arxiv.org/abs/2403.15082) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Challenging margin-based speaker embedding extractors by using the variational information bottleneck](https://arxiv.org/abs/2406.12622) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Channel-Aware Optimal Transport: A Theoretical Framework for Generative Communication](https://arxiv.org/abs/2412.19025) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clio: Real-time Task-Driven Open-Set 3D Scene Graphs](https://arxiv.org/abs/2404.13696) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comment on Deterministic Information Bottleneck](https://arxiv.org/abs/2407.01786) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Complementary Information Mutual Learning for Multimodality Medical Image Segmentation](https://arxiv.org/abs/2401.02717) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compression before Fusion: Broadcast Semantic Communication System for Heterogeneous Tasks](https://arxiv.org/abs/2401.17669) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conditional Hallucinations for Image Compression](https://arxiv.org/abs/2410.19493) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Graph Representation Learning with Adversarial Cross-view Reconstruction and Information Bottleneck](https://arxiv.org/abs/2408.00295) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Learning and Adversarial Disentanglement for Privacy-Aware Task-Oriented Semantic Communication](https://arxiv.org/abs/2410.22784) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CORE: Data Augmentation for Link Prediction via Information Bottleneck](https://arxiv.org/abs/2404.11032) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [D-CoRP: Differentiable Connectivity Refinement for Functional Brain Networks](https://arxiv.org/abs/2405.18658) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Debiasing Graph Representation Learning based on Information Bottleneck](https://arxiv.org/abs/2409.01367) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoding Continuous Character-based Language from Non-invasive Brain Recordings](https://arxiv.org/abs/2403.11183) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Delayed Bottlenecking: Alleviating Forgetting in Pre-trained Graph Neural Networks](https://arxiv.org/abs/2404.14941) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DELTA: Pre-train a Discriminative Encoder for Legal Case Retrieval via Structural Word Alignment](https://arxiv.org/abs/2403.18435) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DiffMAC: Diffusion Manifold Hallucination Correction for High Generalization Blind Face Restoration](https://arxiv.org/abs/2403.10098) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Diffusion Bridge AutoEncoders for Unsupervised Representation Learning](https://arxiv.org/abs/2405.17111) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discrete Curvature Graph Information Bottleneck](https://arxiv.org/abs/2412.19993) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangled Noisy Correspondence Learning](https://arxiv.org/abs/2408.05503) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DIVE: Subgraph Disagreement for Graph Out-of-Distribution Generalization](https://arxiv.org/abs/2408.04400) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do End-to-End Neural Diarization Attractors Need to Encode Speaker Characteristic Information?](https://arxiv.org/abs/2402.19325) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -20,10 +45,8 @@
 | [Exposing the Deception: Uncovering More Forgery Clues for Deepfake Detection](https://arxiv.org/abs/2403.01786) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [fastHDMI: Fast Mutual Information Estimation for High-Dimensional Data](https://arxiv.org/abs/2410.10082) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Graph Condensation with Information Bottleneck Principles](https://arxiv.org/abs/2405.03911) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-Shot Class Incremental Learning with Attention-Aware Self-Adaptive Prompt](https://arxiv.org/abs/2403.09857) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finite Alphabet Fast List Decoders for Polar Codes](https://arxiv.org/abs/2406.14237) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flexible Variational Information Bottleneck: Achieving Diverse Compression with a Single Training](https://doi.org/10.1016/j.neucom.2025.130198) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Free Lunch in Pathology Foundation Model: Task-specific Model Adaptation with Concept-Guided Feature Enhancement](https://arxiv.org/abs/2411.09894) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Blurry to Brilliant Detection: YOLO-Based Aerial Object Detection with Super Resolution](https://arxiv.org/abs/2401.14661) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Correlation to Causation: Max-Pooling-Based Multi-Instance Learning Leads to More Robust Whole Slide Image Classification](https://arxiv.org/abs/2408.09449) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Discrete to Continuous: Deep Fair Clustering With Transferable Representations](https://arxiv.org/abs/2403.16201) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -47,7 +70,6 @@
 | [InfoDisent: Explainability of Image Classification Models by Information Disentanglement](https://arxiv.org/abs/2409.10329) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Aggregation in Markets with Analysts, Experts, and Chatbots](https://arxiv.org/abs/2411.01938) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Plane Analysis Visualization in Deep Learning via Transfer Entropy](https://doi.org/10.1109/iv60283.2023.00055) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InfoRM: Mitigating Reward Hacking in RLHF via Information-Theoretic Reward Modeling](https://arxiv.org/abs/2402.09345) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intent-guided Heterogeneous Graph Contrastive Learning for Recommendation](https://arxiv.org/abs/2407.17234) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Invariant Graph Learning Meets Information Bottleneck for Out-of-Distribution Generalization](https://arxiv.org/abs/2408.01697) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Investigating Deep Watermark Security: An Adversarial Transferability Perspective](https://arxiv.org/abs/2402.16397) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -58,21 +80,17 @@
 | [Learning in PINNs: Phase transition, diffusion equilibrium, and generalization](https://doi.org/10.1016/j.neunet.2025.107983) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Intrinsic Dimension via Information Bottleneck for Explainable Aspect-based Sentiment Analysis](https://arxiv.org/abs/2402.18145) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Molecular Representation in a Cell](https://arxiv.org/abs/2406.12056) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Semantic Latent Directions for Accurate and Controllable Human Motion Prediction](https://arxiv.org/abs/2407.11494) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Compress: Local Rank and Information Compression in Deep Neural Networks](https://arxiv.org/abs/2410.07687) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Maximize Mutual Information for Chain-of-Thought Distillation](https://arxiv.org/abs/2403.03348) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Unsupervised Gaze Representation via Eye Mask Driven Information Bottleneck](https://arxiv.org/abs/2407.00315) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight Conceptual Dictionary Learning for Text Classification Using Information Compression](https://arxiv.org/abs/2405.01584) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LSCodec: Low-Bitrate and Speaker-Decoupled Discrete Speech Codec](https://arxiv.org/abs/2410.15764) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MacDiff: Unified Skeleton Modeling with Masked Conditional Diffusion](https://arxiv.org/abs/2409.10473) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAIN-VC: Lightweight Speech Representation Disentanglement for One-shot Voice Conversion](https://arxiv.org/abs/2405.00930) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedCLIP-SAMv2: Towards Universal Text-Driven Medical Image Segmentation](https://arxiv.org/abs/2409.19483) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Memory-Assisted Quantized LDPC Decoding](https://arxiv.org/abs/2408.07437) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Memory Complexity of Estimating Entropy and Mutual Information](https://arxiv.org/abs/2406.06312) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Minimum Description Length and Generalization Guarantees for Representation Learning](https://arxiv.org/abs/2402.03254) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-method Integration with Confidence-based Weighting for Zero-shot Image Classification](https://arxiv.org/abs/2405.02155) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Information Bottleneck for Deep Reinforcement Learning with Multiple Sensors](https://doi.org/10.1016/j.neunet.2024.106347) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mutual Information Estimation via Normalizing Flows](https://arxiv.org/abs/2403.02187) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Negative-Free Self-Supervised Gaussian Embedding of Graphs](https://doi.org/10.1016/j.neunet.2024.106846) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neuro-Inspired Information-Theoretic Hierarchical Perception for Multimodal Learning](https://arxiv.org/abs/2404.09403) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neuromorphic Wireless Device-Edge Co-Inference via the Directed Information Bottleneck](https://arxiv.org/abs/2404.01804) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -87,7 +105,6 @@
 | [Pre-training Graph Neural Networks on Molecules by Using Subgraph-Conditioned Graph Information Bottleneck](https://arxiv.org/abs/2412.15589) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prioritized Information Bottleneck Theoretic Framework with Distributed Online Learning for Edge Video Analytics](https://doi.org/10.1109/ton.2025.3526148) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Privacy for Fairness: Information Obfuscation for Fair Representation Learning with Local Differential Privacy](https://arxiv.org/abs/2402.10473) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Protecting Your LLMs with Information Bottleneck](https://arxiv.org/abs/2404.13968) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototypical Information Bottlenecking and Disentangling for Multimodal Cancer Survival Prediction](https://arxiv.org/abs/2401.01646) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pruning via Merging: Compressing LLMs via Manifold Alignment Based Layer Merging](https://arxiv.org/abs/2406.16330) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PVTransformer: Point-to-Voxel Transformer for Scalable 3D Object Detection](https://arxiv.org/abs/2405.02811) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -133,7 +150,6 @@
 | [VTrans: Accelerating Transformer Compression with Variational Information Bottleneck based Pruning](https://arxiv.org/abs/2406.05276) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weakly Supervised Bayesian Shape Modeling from Unsegmented Medical Images](https://arxiv.org/abs/2405.09697) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Which bits went where? Past and future transfer entropy decomposition with the information bottleneck](https://arxiv.org/abs/2411.04992) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [YOLOv9: Learning What You Want to Learn Using Programmable Gradient Information](https://arxiv.org/abs/2402.13616) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Your decision path does matter in pre-training industrial recommenders with multi-source behaviors](https://arxiv.org/abs/2405.17132) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$α$-TCVAE: On the relationship between Disentanglement and Diversity](https://arxiv.org/abs/2411.00588) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Achievable and Analytic Solution to Information Bottleneck for Gaussian Mixtures](https://arxiv.org/abs/2302.03549) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -143,10 +159,8 @@
 | [A Refining Underlying Information Framework for Monaural Speech Enhancement](https://arxiv.org/abs/2312.11201) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Framework of Graph Information Bottleneck for Robustness and Membership Privacy](https://arxiv.org/abs/2306.08604) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Renormalization](https://doi.org/10.1088/2632-2153/ad0102) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Normal: On the Evaluation of Mutual Information Estimators](https://arxiv.org/abs/2306.11078) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bi-fidelity Variational Auto-encoder for Uncertainty Quantification](https://doi.org/10.1016/j.cma.2024.116793) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Sim-to-Real Gap from the Information Bottleneck Perspective](https://arxiv.org/abs/2305.18464) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Combating Bilateral Edge Noise for Robust Link Prediction](https://arxiv.org/abs/2311.01196) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conditional Residual Coding: A Remedy for Bottleneck Problems in Conditional Inter Frame Coding](https://arxiv.org/abs/2307.12864) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive variational information bottleneck for aspect-based sentiment analysis](https://doi.org/10.1016/j.knosys.2023.111302) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coping with Change: Learning Invariant and Minimum Sufficient Representations for Fine-Grained Visual Categorization](https://arxiv.org/abs/2306.04893) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -174,7 +188,6 @@
 | [Expression Syntax Information Bottleneck for Math Word Problems](https://arxiv.org/abs/2310.15664) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Factorized Explainer for Graph Neural Networks](https://arxiv.org/abs/2312.05596) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feudal Graph Reinforcement Learning](https://arxiv.org/abs/2304.05099) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frequency-domain MLPs are More Effective Learners in Time Series Forecasting](https://arxiv.org/abs/2311.06184) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fully Bayesian VIB-DeepSSM](https://arxiv.org/abs/2305.05797) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gate Recurrent Unit Network based on Hilbert-Schmidt Independence Criterion for State-of-Health Estimation](https://arxiv.org/abs/2303.09497) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Information Bottleneck for Gaussian Variables](https://arxiv.org/abs/2303.17762) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [Infor-Coef: Information Bottleneck-based Dynamic Token Downsampling for Compact and Efficient language model](https://arxiv.org/abs/2305.12458) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Bottleneck Analysis of Deep Neural Networks via Lossy Compression](https://arxiv.org/abs/2305.08013) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Bottleneck in Peptide Conformation Determination by X-ray Absorption Spectroscopy](https://doi.org/10.1088/2399-6528/ad1f73) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information Bottleneck Revisited: Posterior Probability Perspective with Optimal Transport](https://arxiv.org/abs/2308.11296) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information decomposition in complex systems via machine learning](https://arxiv.org/abs/2307.04755) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information Screening whilst Exploiting! Multimodal Relation Extraction with Feature Denoising and Multimodal Topic Modeling](https://arxiv.org/abs/2305.11719) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InfoStyler: Disentanglement Information Bottleneck for Artistic Style Transfer](https://arxiv.org/abs/2307.16227) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intelligible Protocol Learning for Resource Allocation in 6G O-RAN Slicing](https://arxiv.org/abs/2312.07362) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpretable Prototype-based Graph Information Bottleneck](https://arxiv.org/abs/2310.19906) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Learning for Scattered Point Cloud Understanding with Hierarchical Self-Distillation](https://doi.org/10.1109/jsen.2024.3512496) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Justices for Information Bottleneck Theory](https://arxiv.org/abs/2305.11387) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Latent Representation and Simulation of Markov Processes via Time-Lagged Information Bottleneck](https://arxiv.org/abs/2309.07200) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Latent Space Energy-based Model for Fine-grained Open Set Recognition](https://arxiv.org/abs/2309.10711) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Channel Capacity with Neural Mutual Information Estimator Based on Message Importance Measure](https://arxiv.org/abs/2312.01546) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Cross-modality Information Bottleneck Representation for Heterogeneous Person Re-Identification](https://arxiv.org/abs/2308.15063) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Real-World Image De-Weathering with Imperfect Supervision](https://arxiv.org/abs/2310.14958) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

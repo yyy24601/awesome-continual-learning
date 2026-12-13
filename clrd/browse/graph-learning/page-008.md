@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LAGS: Low-Altitude Gaussian Splatting with Groupwise Heterogeneous Graph Learning](https://arxiv.org/abs/2604.16910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Laplacian Moment Features for Graph Neural Networks with Applications to Telecommunications Fraud Detection](https://arxiv.org/abs/2612.12686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Larch: Learned Query Optimization for Semantic Predicates](https://arxiv.org/abs/2606.07923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Large language model-enhanced graph ensemble learning for microbe–disease association prediction](https://doi.org/10.3389/fmicb.2026.2029039) | 2026 | Frontiers in Microbiology | — | — | Metadata verified | metadata_api |
+| [Latent Diffusion Pretraining for Crystal Property Prediction](https://arxiv.org/abs/2606.00776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Latent Dynamics Graph Convolutional Networks for model order reduction of parameterized time-dependent PDEs](https://doi.org/10.1016/j.jcp.2026.115150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LatentFlow: Visual Analytics for Latent Space Analysis in Molecular Graph Neural Networks](https://arxiv.org/abs/2607.21941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Latent patterns of urban mixing in mobility analysis across five global cities](https://arxiv.org/abs/2604.12202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Latent space design of interatomic potentials](https://arxiv.org/abs/2603.05655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [MGDiff: Multi-Interest Sequence Recommendation with Masking GNN-Guided Diffusion](https://arxiv.org/abs/2609.01619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MGKAN: Predicting Asymmetric Drug-Drug Interactions via a Multimodal Graph Kolmogorov-Arnold Network](https://arxiv.org/abs/2602.01751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [mHC-GNN: Manifold-Constrained Hyper-Connections for Graph Neural Networks](https://arxiv.org/abs/2601.02451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MiCA: A Mobility-Informed Causal Adapter for Lightweight Epidemic Forecasting](https://arxiv.org/abs/2601.11089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Microseismic Source Localization via a Permutation-Invariant Set Network: Methodology and Sensitivity Analysis](https://doi.org/10.3390/pr14244042) | 2026 | Processes | — | — | Metadata verified | metadata_api |
-| [Middle-mile logistics through the lens of goal-conditioned reinforcement learning](https://arxiv.org/abs/2605.02461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MileStone: A Multi-Objective Compiler Phase Ordering Framework for Graph-based IR-Level Optimization](https://arxiv.org/abs/2605.23435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MINAR: Mechanistic Interpretability for Neural Algorithmic Reasoning](https://arxiv.org/abs/2602.21442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mini-Batch Class Composition Bias in Link Prediction](https://arxiv.org/abs/2604.25978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

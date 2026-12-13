@@ -4,6 +4,56 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Switching to Dynamic Regret: A Simple Reduction via Unbiased Random Sequences](https://arxiv.org/abs/2609.20968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GaugeQuant: Online Learning of Quantization-Optimal Bases from LLM Symmetries](https://arxiv.org/abs/2607.20757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gaussian-Width Bounds for Offline-to-Online Linear Bandits](https://arxiv.org/abs/2610.12990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized Pinsker Inequality for Bregman Divergences of Negative Tsallis Entropies](https://arxiv.org/abs/2602.05744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized Prediction Set with Bandit Feedback](https://arxiv.org/abs/2611.20387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalizing a Highly Configurable Analytics Pipeline to Replicate and Support Educational Research Across Multiple Domains](https://arxiv.org/abs/2605.30303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GenVLA: Execution-Conditioned Parameter Generation for Vision-Language-Action Policies](https://arxiv.org/abs/2611.39395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GNN-based Online Beamforming Design for HAPS-Assisted NTN](https://arxiv.org/abs/2606.00244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GPU-Parallel Linearization Error Bounds for Real-Time Robust Optimal Control of Nonlinear and Neural Network Dynamics](https://arxiv.org/abs/2607.01203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient-Only Online Convex Optimization with a Single Quadratic Leader](https://arxiv.org/abs/2610.00190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient-Variation Regret Bounds for Unconstrained Online Learning](https://arxiv.org/abs/2604.11151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GRAFT: Grounded and Efficient Online Reinforcement Adaptation for Fine-Grained Robot Manipulation](https://arxiv.org/abs/2608.27079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Driven Cross-Industry Real-Time Monitoring Framework for Anti-Money Laundering Detection in Converged Mobility-Energy Supply Chain Networks](https://arxiv.org/abs/2605.18844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GrassmannMP: Grassmann Manifold Learning for Multi-follower Stackelberg Games](https://arxiv.org/abs/2612.05186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hardware-Enabled Fuzzy Inference: Architectures, Platforms, and Emerging Trends](https://arxiv.org/abs/2608.04031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HARTS: A Prefix-Sharing Training System for Agentic RL with Hybrid-Attention Models](https://arxiv.org/abs/2608.28158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HEAR, SEE, SPIKE ONCE: Highly Efficient NeuroAI Temporal Neural Networks for Low-Precision Multimodal Audio-Visual Classification and Online Learning](https://arxiv.org/abs/2611.31884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Heterogeneous SoC Integrating an Open-Source Recurrent SNN Accelerator for Neuromorphic Edge Computing on FPGA](https://doi.org/10.1007/978-3-032-25311-8_10) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Heteroskedastic Signals in Budgeted LLM Verification: Structural Heterogeneity Limits Optimization Gains](https://arxiv.org/abs/2606.15841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hey Chat, Can You Teach Me? Structuring Socratic Dialogue for Human Learning in the Wild](https://arxiv.org/abs/2606.11744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Latent Structure Learning through Online Inference](https://arxiv.org/abs/2603.19139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [High-dimensional online learning via asynchronous decomposition: Non-divergent results, dynamic regularization, and beyond](https://arxiv.org/abs/2603.20696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [High-Probability Minimax Adaptive Estimation in Besov Spaces via Online-to-Batch](https://arxiv.org/abs/2602.11747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [History-aware adaptive reduced-order models via incremental singular value decomposition](https://arxiv.org/abs/2605.28684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HOBA: Hierarchical On-Policy Bidding Agents for Adaptive Online Advertising](https://doi.org/10.1145/3770855.3818435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How to check in continually over 4,000 days on an online learning platform? An empirical experience and a practical solution](https://doi.org/10.1109/icdel65868.2025.11193488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [H-RADIS: An Adaptive Edge-Centric Lightweight Framework for Real-Time Multi-Stream Anomaly Detection in Smart Building IoT Systems](https://doi.org/10.53560/ppasa%2863-3%29720) | 2026 | Proceedings of Pakistan Academy of Sciences A Physical and Computational Sciences | — | — | Metadata verified | metadata_api |
+| [Human-in-the-Loop Contextual Bandits for Short-Term Rental Dynamic Pricing: Structural Equivalence of Historical Warm-Up and Approval-Gated Live Learning](https://arxiv.org/abs/2606.02595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid Active-Online Learning Framework for Label-Efficient Concept Drift Adaptation in Optical Network Failure Detection](https://arxiv.org/abs/2606.30322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid Feedback-Guided Optimal Learning for Wireless Interactive Panoramic Scene Delivery](https://arxiv.org/abs/2602.07273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid NEMO-FABM-ERSEM machine-learning reproducibility workflows](https://doi.org/10.5281/zenodo.23083707) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Implicit Midpoint Gradient Descent: Fast and Learning rate free convergence for Zero-Sum Games](https://arxiv.org/abs/2607.09950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Implicit Target Shift in Online Learning: Characterization and Correction](https://arxiv.org/abs/2605.07886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improved Approximate Regret for Decentralized Online Continuous Submodular Maximization via Reductions](https://arxiv.org/abs/2602.09502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improved Bounds for Reward-Agnostic and Reward-Free Exploration](https://arxiv.org/abs/2602.16363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improved Dimension Dependence for Bandit Convex Optimization with Gradient Variations](https://arxiv.org/abs/2602.04761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Online Reinforcement Learning via Bidirectional Behavior Prior Distillation](https://arxiv.org/abs/2609.20268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving scalable oversight with co-trained monitors](https://arxiv.org/abs/2609.36049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [In-Context Learning for Data-Driven Censored Inventory Control](https://arxiv.org/abs/2605.14840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Independent Multi-Agent Reinforcement Learning with Counterfactual Semantic-Social World Models](https://arxiv.org/abs/2610.07704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inference-Time Scaling for Joint Audio-Video Generation](https://arxiv.org/abs/2606.03183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information-Theoretic Generalization Bounds for Sequential Decision Making](https://arxiv.org/abs/2605.12190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [INNOVATIVE TECHNOLOGIES FOR INTEGRATING UZBEK AND BRITISH CULTURES INTO ENGLISH LANGUAGE TEACHING IN A DIGITAL EDUCATIONAL ENVIRONMENT](https://doi.org/10.5281/zenodo.25098093) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Input-Constrained Spatiotemporal Tubes for Safe Navigation of Unknown Euler-Lagrange Systems in Dynamic Environments](https://arxiv.org/abs/2607.08189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instance-Dependent Regret for CMDPs with Step-Wise Constraints](https://arxiv.org/abs/2610.02520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instantaneous Planning, Control and Safety for Navigation in Unknown Underwater Spaces](https://arxiv.org/abs/2604.05310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instructor-Created Custom GPTs as Pedagogical Partners Fostering Immersion in Online Higher Education: Two Case Studies](https://arxiv.org/abs/2604.16397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrating a one-dimensional convolutional neural network with nonlinear model predictive control for slug flow modeling and control](https://arxiv.org/abs/2611.28023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interactive Distributionally Robust Multi-Agent Learning with General Function Approximation](https://arxiv.org/abs/2609.32048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpretable Exercise Recommendation through Stochastic Control](https://arxiv.org/abs/2612.07250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Introduction](https://doi.org/10.4324/9781003623601-2) | 2026 | Routledge eBooks | — | — | Metadata verified | metadata_api |
 | [INTRODUCTION TO MACHINE LEARNING AND ITS APPLICATIONS](https://doi.org/10.58532/nbennuramls2b8p2c3) | 2026 | Iterative International Publishers eBooks | — | — | Metadata verified | metadata_api |
 | [IPD: Iterative-Prompt Distillation for Online Domain Adaptation](https://arxiv.org/abs/2612.10844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -154,53 +204,3 @@
 | [Online learning of neural state-space models](https://doi.org/10.1109/lcsys.2026.3745609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online learning of quantum states under structure](https://arxiv.org/abs/2608.05740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Robust Legged Odometry with Minimal Exteroceptive Supervision](https://arxiv.org/abs/2606.21669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Scale Parameters in Score-Driven Filters](https://arxiv.org/abs/2608.09218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online learning of smooth functions on $\mathbb{R}$](https://arxiv.org/abs/2604.03525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Strategic Defense against Ecological Adversaries under Partial Observability with Semi-Bandit Feedback](https://arxiv.org/abs/2603.11726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning on Hidden-Convex Losses via Algorithmic Equivalence: Optimal Regret, Geometric Barrier, and Bandit Feedback](https://arxiv.org/abs/2605.26373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning-to-Defer with Varying Experts](https://arxiv.org/abs/2605.12340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning via Learned Latent Bayesian Tracking](https://arxiv.org/abs/2609.31559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online learning with Erdős-Rényi side-observation graphs](https://arxiv.org/abs/2604.25271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning with Gradient-Variation Interval Regret](https://arxiv.org/abs/2606.03831) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning with Improving Agents: Multiclass, Budgeted Agents and Bandit Learners](https://arxiv.org/abs/2602.17103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning with Limited Information in the Sliding Window Model](https://arxiv.org/abs/2601.03533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning with LLM Experts from Limited Feedback](https://arxiv.org/abs/2609.05820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online learning with noisy side observations](https://arxiv.org/abs/2604.13740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning with Ordered Experts (via Two-point Feedback)](https://arxiv.org/abs/2611.07629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning with Recency: Algorithms for Sliding-window Streaming Multi-armed Bandits](https://arxiv.org/abs/2606.08977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online LLM Selection via Constrained Bandits with Time-Varying Demand](https://arxiv.org/abs/2606.17489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Localized Conformal Prediction](https://arxiv.org/abs/2605.05497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Market Making and the Value of Observing the Order Book](https://arxiv.org/abs/2605.19584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online monotone density estimation and log-optimal calibration](https://arxiv.org/abs/2602.08927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Nonstochastic Prediction: Logarithmic Regret via Predictive Online Least Squares](https://arxiv.org/abs/2605.04364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Optimization for Controlling HVAC Systems](https://arxiv.org/abs/2611.07777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Optimization of a Medium Voltage Dual Active Bridge](https://doi.org/10.5445/ir/1000200092) | 2026 | KITopen | — | — | Metadata verified | metadata_api |
-| [Online Optimization of Difference-of-Convex Compositions with Smooth Mappings](https://arxiv.org/abs/2607.19553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online optimization of nonlinear lattice using a data-driven chaos indicator](https://arxiv.org/abs/2604.16180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Optimization with Unknown Time-Varying Parameters Using Noisy Gradient Measurements](https://arxiv.org/abs/2605.22251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Policy Evaluation for MDPs with Dynamic UBSR Measures](https://arxiv.org/abs/2607.23030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Prediction System for Proactive Autoscaling](https://arxiv.org/abs/2611.33332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Quantile Regression for Nonparametric Additive Models](https://arxiv.org/abs/2604.08969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Realizable Regression and Applications for ReLU Networks](https://arxiv.org/abs/2602.19172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Regret-Minimizing Policy for Cooperative Task Outsourcing in Edge-IoT Networks](https://doi.org/10.23919/softcom70073.2026.11761716) | 2026 | International Conference on Software, Telecommunications and Computer Networks (SoftCOM) | — | — | Metadata verified | metadata_api |
-| [Online Scheduling for Throughput Maximization of Time-varying Markovian Channels with Unknown Statistics](https://arxiv.org/abs/2608.19398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Self-Calibration Against Hallucination in Vision-Language Models](https://arxiv.org/abs/2605.00323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online semi-supervised perception: Real-time learning without explicit feedback](https://doi.org/10.1109/cvprw.2010.5543877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Sharp-Calibrated Bayesian Optimization](https://arxiv.org/abs/2605.10572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Social Welfare Function-based Resource Allocation](https://arxiv.org/abs/2602.01400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Statistical Inference for Derivative-Free Constrained Stochastic Optimization](https://arxiv.org/abs/2611.31687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Survival Analysis: A Bandit Approach under Cox PH Model](https://arxiv.org/abs/2604.20296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OnlineWM: Causality-Aware Active Online Learning for Effective World Modeling](https://arxiv.org/abs/2609.23753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Randomized Algorithms in Online Strategic Classification](https://arxiv.org/abs/2602.06257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Solving Continuous-Discrete Projection Filters via Sum-of-Squares Relaxation](https://arxiv.org/abs/2608.28002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Complexity of Correlated Equilibria Beyond Normal-Form Games](https://arxiv.org/abs/2605.17665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Convergence of Adam, Revisited](https://arxiv.org/abs/2607.03519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Convergence of First-Order Methods in Signaling Games](https://arxiv.org/abs/2611.10619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Relation Between Interval Regret and Dynamic Regret](https://arxiv.org/abs/2609.34423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OpenClaw-RL: Train Any Agent Simply by Talking](https://arxiv.org/abs/2603.10165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OpenWoud: Vendor-Unlocked Scalable Adaptive Random Forest Accelerator](https://arxiv.org/abs/2611.32662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Operationalizing Stein&#x27;s Method for Online Linear Optimization: CLT-Based Optimal Tradeoffs](https://arxiv.org/abs/2602.06545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Operator Neural Jump ODEs: $L^2$-optimal prediction in function spaces](https://arxiv.org/abs/2607.23110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Operator Splitting Methods with Online Scaling](https://arxiv.org/abs/2609.10732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Alternating Regret for Online Learning and Games](https://arxiv.org/abs/2608.24731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Exploration of New Products under Assortment Decisions](https://arxiv.org/abs/2604.18800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

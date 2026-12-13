@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Rewards Disagree: Reward Weighting for Token-Efficient Video Reasoning](https://arxiv.org/abs/2604.04415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Safety Geometry Collapses: Fine-Tuning Vulnerabilities in Agentic Guard Models](https://arxiv.org/abs/2605.02914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Safety Routing Breaks: Understanding Alignment Fragility under Benign Fine-Tuning](https://arxiv.org/abs/2609.01455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When the implementation matters more than the algorithm: NSGA-II and other multi-objective optimizers in engineering design tools](https://arxiv.org/abs/2610.22397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Where to Split? A Pareto-Front Analysis of DNN Partitioning for Edge Inference](https://arxiv.org/abs/2601.08025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Which and When to Admit: Gradient Admission for Data-Centric Small Language Model Finetuning](https://arxiv.org/abs/2610.07553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Which Geometry on Which Layer? Measured Sign-Spectral Assignment in Mixed-Optimizer Training](https://arxiv.org/abs/2610.17285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Why Muon Outperforms Adam: A Curvature Perspective](https://arxiv.org/abs/2606.04662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WirelessAgent: A Unified Agent Design for General Wireless Resource Allocation Problem without Current Channel State Information](https://arxiv.org/abs/2604.17440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WuYuEval: A Multi-Level Benchmark for Large Language Models in Solid Waste Management](https://arxiv.org/abs/2608.07529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [YOLOE-26: Integrating YOLO26 with YOLOE for Real-Time Open-Vocabulary Instance Segmentation](https://arxiv.org/abs/2602.00168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-dimensional multi-physics-constrained parameter design and optimization for advanced quasi-isodynamic stellarators](https://arxiv.org/abs/2608.20652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Encouraging Good Processes Without the Need for Good Answers: Reinforcement Learning for LLM Agent Planning](https://arxiv.org/abs/2508.19598) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EndoARSS: Adapting Spatially-Aware Foundation Model for Efficient Activity Recognition and Semantic Segmentation in Endoscopic Surgery](https://arxiv.org/abs/2506.06830) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-end Deep Reinforcement Learning for Stochastic Multi-objective Optimization in C-VRPTW](https://arxiv.org/abs/2512.01518) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy Efficient Trajectory Control and Resource Allocation in Multi-UAV-assisted MEC via Deep Reinforcement Learning](https://arxiv.org/abs/2508.00261) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy Transfer and Data Collection from Batteryless Sensors in Low-altitude Wireless Networks](https://arxiv.org/abs/2507.07481) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced Data-driven Topology Design Methodology with Multi-level Mesh and Correlation-based Mutation for Stress-related Multi-objective Optimization](https://doi.org/10.1007/s00158-025-04029-4) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced Evolutionary Multi-Objective Deep Reinforcement Learning for Reliable and Efficient Wireless Rechargeable Sensor Networks](https://arxiv.org/abs/2510.21127) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced Ideal Objective Vector Estimation for Evolutionary Multi-Objective Optimization](https://arxiv.org/abs/2505.21903) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced SPS Velocity-adaptive Scheme: Access Fairness in 5G NR V2I Networks](https://arxiv.org/abs/2501.08037) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced Throughput and Seamless Handover Solutions for Urban 5G-Vehicle C-Band Integrated Satellite-Terrestrial Networks](https://doi.org/10.1109/tcomm.2025.3591162) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Diffusion Model Stability for Image Restoration via Gradient Management](https://doi.org/10.1145/3746027.3754582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ensuring Reliability via Hyperparameter Selection: Review and Advances](https://arxiv.org/abs/2502.04206) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

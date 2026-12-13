@@ -4,6 +4,24 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Emergent Communication between Heterogeneous Visual Agents through Decentralized Learning](https://arxiv.org/abs/2605.11695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Emergent Structure in the Marginal Attention Space of Language Models](https://arxiv.org/abs/2610.03109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [End-to-End Cell Detection via Instance-aware Graph Modeling](https://arxiv.org/abs/2609.15354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing SAE-based Steering via Neighbor Integrated Feature Selection](https://arxiv.org/abs/2608.28806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Epistemic Sybil Resistance: Multiplying AI Agents Without Multiplying Evidence](https://arxiv.org/abs/2609.01873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Erase at the Core: Representation Unlearning for Machine Unlearning](https://arxiv.org/abs/2602.05375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ES3D: Embedding Semantics into 3D Space for Component-Aware Editing](https://arxiv.org/abs/2608.15749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating the effects of NASA-TLX scale design characteristics on mental workload ratings](https://doi.org/10.1080/00140139.2026.2772599) | 2026 | Ergonomics | — | — | Metadata verified | metadata_api |
+| [Evaluation Resolution Confounds Learning-Rule Comparisons in Model-Brain RSA of Early Visual Cortex](https://arxiv.org/abs/2608.12408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Examining the Limits of Word2Vec with Toki Pona](https://doi.org/10.18653/v1/2026.scil-main.4) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainability of Complex AI Models with Correlation Impact Ratio](https://doi.org/10.1109/tai.2026.3732283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FAIRER: False-Negative Mining with Representation-based Classifiers and Raw-signal Priors for Multi-sensor Time Series Contrastive Learning](https://arxiv.org/abs/2612.15171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feature Encoding in VAE-based Audio Decoders: Effects of Input, Depth and Distribution](https://arxiv.org/abs/2610.07966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feature Geometry of LoRA Adapters: A Sparse Autoencoder Analysis of Representational Divergence in Fine-Tuned Language Models](https://arxiv.org/abs/2605.28896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedAFD: Multimodal Federated Learning via Adversarial Fusion and Distillation](https://arxiv.org/abs/2603.04890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedCKA: Representation-Guided Layer Personalization for Federated 3D Perception Across Driving Domains](https://arxiv.org/abs/2610.01510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated learning for unpaired multimodal data](https://arxiv.org/abs/2601.17986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Finetuning Vision-Language-Action Models Requires Fewer Layers Than You Think](https://arxiv.org/abs/2606.20246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fingerprinting Concepts in Data Streams with Supervised and Unsupervised Meta-Information](https://arxiv.org/abs/2603.11094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FIS-OT: Feature-Induced Optimal Transport for Unsupervised Action Segmentation](https://arxiv.org/abs/2608.29980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flag Varieties: A Geometric Framework for Deep Network Alignment](https://arxiv.org/abs/2605.09861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -186,21 +204,3 @@
 | [Segmenting Geometric Textures of 3D Meshes](https://arxiv.org/abs/2611.08897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Distillation as a Performance Recovery Mechanism for LLMs: Counteracting Compression and Catastrophic Forgetting](https://arxiv.org/abs/2604.15794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Dataset Distillation via Mutual Information Maximization](https://arxiv.org/abs/2611.31225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Learning of Local Predictive Directions as a Neural Computation](https://arxiv.org/abs/2611.07809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SemiSAM-O1: Pushing the Boundary of Annotation-Efficient Medical Image Segmentation with Generalist Knowledge Fusion](https://arxiv.org/abs/2604.24109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Separate Evaluation of Emotion Classification and Acoustic Descriptor Reconstruction in Speech Emotion Recognition](https://doi.org/10.3390/info17121267) | 2026 | Information | — | — | Metadata verified | metadata_api |
-| [Sepia: A Public Framework for Evaluating Pathology Foundation Models on Immunohistochemistry](https://arxiv.org/abs/2612.16520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation](https://arxiv.org/abs/2611.35591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SHAMISA: SHAped Modeling of Implicit Structural Associations for Self-supervised No-Reference Image Quality Assessment](https://doi.org/10.1109/tip.2026.3744700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shape-of-You: Fused Gromov-Wasserstein Optimal Transport for Semantic Correspondence in-the-Wild](https://arxiv.org/abs/2603.11618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shared Emotion Geometry Across Small Language Models: A Cross-Architecture Study of Representation, Behavior, and Methodological Confounds](https://arxiv.org/abs/2604.11050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sheaf-Theoretic Transport and Obstruction for Detecting Scientific Theory Shift in AI Agents](https://arxiv.org/abs/2605.14033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shell Petroleum Development Company (SPDC) Agricultural Corporate Social Responsibility (CSRs) and livelihood of Farmers in Rivers state, Nigeria: Canonical Analysis Approach](https://doi.org/10.56201/jhsp.v10.no3.2024.pg23.35) | 2026 | JOURNAL OF HUMANITIES AND SOCIAL POLICY | — | — | Metadata verified | metadata_api |
-| [SimDiff: Depth Pruning via Similarity and Difference](https://arxiv.org/abs/2604.19520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Similarity of Neural Network Representations in Superposition](https://arxiv.org/abs/2604.00208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SIMPLER: Efficient Foundation Model Adaptation via Similarity-Guided Layer Pruning for Earth Observation](https://arxiv.org/abs/2603.19873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SkyLink: A Large Vision-Language Model Driven Re-ranking Framework for Cross-View UAV geolocalization](https://arxiv.org/abs/2603.08063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SlideMix: Enhancing Whole Slide Image Analysis via Multimodal Shuffling](https://arxiv.org/abs/2609.00396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SlimFormer++: Token Mixing Where It Matters for Efficient 3D Medical Image Segmentation](https://arxiv.org/abs/2610.25488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sociodemographic and clinical factors associated with health-related quality of life among patients with endometrial cancer: a multicentre cross-sectional study](https://doi.org/10.1186/s12905-026-05082-x) | 2026 | BMC Women s Health | — | — | Metadata verified | metadata_api |
-| [Spatial Kernel Restricted Canonical Correlation Analysis: Population Targets, Identifiability, and Stability](https://arxiv.org/abs/2610.17830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Optimal-Transport-Based Cell Resampling for Negative and Pathological Event Weights](https://arxiv.org/abs/2607.08723) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal Transport-Based Decentralized Multi-Agent Distribution Matching](https://doi.org/10.1109/tac.2026.3668445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal Transport-based Permutation-Invariant Bayesian Optimization of Offshore Wind Farm Layouts](https://arxiv.org/abs/2606.00009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal Transport-based Semantic Alignment for LLM-based Audio-Visual Speech Recognition](https://arxiv.org/abs/2607.09001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal transport based theory for latent structured models](https://arxiv.org/abs/2601.11465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal transport between laws of random probability measures and the strict Monge problem](https://arxiv.org/abs/2605.01816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal-Transport Contrastive Learning for Centrality Determination in Heavy-Ion Collisions](https://arxiv.org/abs/2611.07465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Transport Dropout for Structured Predictive Uncertainty](https://arxiv.org/abs/2609.33377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Transport Flow Matching by Design](https://arxiv.org/abs/2606.04092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [RBMatch: Dual-Level Class Rebalancing for Semi-Supervised Building Footprint Extraction](https://arxiv.org/abs/2610.07698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RCI-M Suspect Screening - Application](https://doi.org/10.48546/workflowhub.workflow.2415.1) | 2026 | WorkflowHub | — | — | Metadata verified | metadata_api |
 | [Reactive Real-Time Flow Policies via Asynchronous Distribution Alignment](https://arxiv.org/abs/2609.36540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Real-Time Lane Detection via Efficient Feature Alignment and Covariance Optimization for Low-Power Embedded Systems](https://arxiv.org/abs/2601.01696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [REAMP: A Stochastic Resonance Approach for Multi-Change Point Detection in High-Dimensional Data](https://arxiv.org/abs/2601.08084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReBA-Pred-Net: Weakly-Supervised Regional Brain Age Prediction on MRI](https://arxiv.org/abs/2602.12751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recent progress in generalized Hamiltonian gradient flow: Singularities](https://arxiv.org/abs/2605.04658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RecGOAT: Graph Optimal Adaptive Transport for LLM-Enhanced Multimodal Recommendation with Dual Semantic Alignment](https://arxiv.org/abs/2602.00682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reciprocal Specific Relative Entropy between Continuous Martingales](https://arxiv.org/abs/2602.14776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

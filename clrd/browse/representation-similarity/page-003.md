@@ -4,6 +4,24 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Self-Supervised Learning of Local Predictive Directions as a Neural Computation](https://arxiv.org/abs/2611.07809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SemiSAM-O1: Pushing the Boundary of Annotation-Efficient Medical Image Segmentation with Generalist Knowledge Fusion](https://arxiv.org/abs/2604.24109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Separate Evaluation of Emotion Classification and Acoustic Descriptor Reconstruction in Speech Emotion Recognition](https://doi.org/10.3390/info17121267) | 2026 | Information | — | — | Metadata verified | metadata_api |
+| [Sepia: A Public Framework for Evaluating Pathology Foundation Models on Immunohistochemistry](https://arxiv.org/abs/2612.16520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation](https://arxiv.org/abs/2611.35591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SHAMISA: SHAped Modeling of Implicit Structural Associations for Self-supervised No-Reference Image Quality Assessment](https://doi.org/10.1109/tip.2026.3744700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shape-of-You: Fused Gromov-Wasserstein Optimal Transport for Semantic Correspondence in-the-Wild](https://arxiv.org/abs/2603.11618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shared Emotion Geometry Across Small Language Models: A Cross-Architecture Study of Representation, Behavior, and Methodological Confounds](https://arxiv.org/abs/2604.11050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sheaf-Theoretic Transport and Obstruction for Detecting Scientific Theory Shift in AI Agents](https://arxiv.org/abs/2605.14033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shell Petroleum Development Company (SPDC) Agricultural Corporate Social Responsibility (CSRs) and livelihood of Farmers in Rivers state, Nigeria: Canonical Analysis Approach](https://doi.org/10.56201/jhsp.v10.no3.2024.pg23.35) | 2026 | JOURNAL OF HUMANITIES AND SOCIAL POLICY | — | — | Metadata verified | metadata_api |
+| [SimDiff: Depth Pruning via Similarity and Difference](https://arxiv.org/abs/2604.19520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Similarity of Neural Network Representations in Superposition](https://arxiv.org/abs/2604.00208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SIMPLER: Efficient Foundation Model Adaptation via Similarity-Guided Layer Pruning for Earth Observation](https://arxiv.org/abs/2603.19873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SkyLink: A Large Vision-Language Model Driven Re-ranking Framework for Cross-View UAV geolocalization](https://arxiv.org/abs/2603.08063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SlideMix: Enhancing Whole Slide Image Analysis via Multimodal Shuffling](https://arxiv.org/abs/2609.00396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SlimFormer++: Token Mixing Where It Matters for Efficient 3D Medical Image Segmentation](https://arxiv.org/abs/2610.25488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sociodemographic and clinical factors associated with health-related quality of life among patients with endometrial cancer: a multicentre cross-sectional study](https://doi.org/10.1186/s12905-026-05082-x) | 2026 | BMC Women s Health | — | — | Metadata verified | metadata_api |
+| [Spatial Kernel Restricted Canonical Correlation Analysis: Population Targets, Identifiability, and Stability](https://arxiv.org/abs/2610.17830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatiotemporal Convolutions on EEG signal -- A Representation Learning Perspective on Efficient and Explainable EEG Classification with Convolutional Neural Nets](https://arxiv.org/abs/2605.03874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatiotemporal Graph Contrastive Learning with Dual-Graph Regularized Sparse Canonical Correlation Analysis for Longitudinal Imaging-Multi-Omics Integration in Early Mild Cognitive Impairment](https://arxiv.org/abs/2611.38058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spectral clustering of time-evolving networks using spatio-temporal random walks](https://doi.org/10.1088/2632-072x/aeb0fd) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -186,21 +204,3 @@
 | [Functional-Ordinal Canonical Correlation Analysis With Application to Data from Optical Sensors](https://arxiv.org/abs/2501.18317) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fused Partial Gromov-Wasserstein for Structured Objects](https://arxiv.org/abs/2502.09934) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GALA: Guided Attention with Language Alignment for Open Vocabulary Gaussian Splatting](https://arxiv.org/abs/2508.14278) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalized probabilistic canonical correlation analysis for multi-modal data integration with full or partial observations](https://arxiv.org/abs/2504.11610) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometry matters: insights from Ollivier Ricci Curvature and Ricci Flow into representational alignment through Ollivier-Ricci Curvature and Ricci Flow](https://arxiv.org/abs/2501.00919) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GNNs Getting ComFy: Community and Feature Similarity Guided Rewiring](https://arxiv.org/abs/2502.04891) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Attention Specialized Expert Fusion Model for Node Classification: Based on Cora and Pubmed Datasets](https://arxiv.org/abs/2507.15784) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph-based Molecular In-context Learning Grounded on Morgan Fingerprints](https://arxiv.org/abs/2502.05414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Canonical Correlation Analysis](https://arxiv.org/abs/2502.01780) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraphFusion3D: Dynamic Graph Attention Convolution with Adaptive Cross-Modal Transformer for 3D Object Detection](https://arxiv.org/abs/2512.02991) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph is a Natural Regularization: Revisiting Vector Quantization for Graph Representation Learning](https://arxiv.org/abs/2508.06588) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Your Own Prompt](https://arxiv.org/abs/2509.23373) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HiDe-LLaVA: Hierarchical Decoupling for Continual Instruction Tuning of Multimodal Large Language Model](https://arxiv.org/abs/2503.12941) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Abstraction Enables Human-Like 3D Object Recognition in Deep Learning Models](https://arxiv.org/abs/2507.09830) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Attention for Sparse Volumetric Anomaly Detection in Subclinical Keratoconus](https://arxiv.org/abs/2512.03346) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Frequency Tagging Probe (HFTP): A Unified Approach to Investigate Syntactic Structure Representations in Large Language Models and the Human Brain](https://arxiv.org/abs/2510.13255) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High Dimensional Sparse Canonical Correlation Analysis for Elliptical Symmetric Distributions](https://arxiv.org/abs/2504.13018) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How weak are weak factors? Uniform inference for signal strength in signal plus noise models](https://arxiv.org/abs/2507.18554) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HSCP: A Two-Stage Spectral Clustering Framework for Resource-Constrained UAV Identification](https://arxiv.org/abs/2512.08983) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Image Resolution Quality Metric (HIRQM):A Comprehensive Perceptual Image Quality Assessment Framework](https://arxiv.org/abs/2505.02001) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IAMAP: Unlocking Deep Learning in QGIS for non-coders and limited computing resources](https://arxiv.org/abs/2508.00627) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

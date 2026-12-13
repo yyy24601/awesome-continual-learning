@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Is It Still Fair? Investigating Gender Fairness in Cross-Corpus Speech Emotion Recognition](https://arxiv.org/abs/2501.00995) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Iterative Auto-Annotation for Scientific Named Entity Recognition Using BERT-Based Models](https://arxiv.org/abs/2502.16312) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Johnny: Structuring Representation Space to Enhance Machine Abstract Reasoning Ability](https://arxiv.org/abs/2506.01970) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [JurisCTC: Enhancing Legal Judgment Prediction via Cross-Domain Transfer and Contrastive Learning](https://arxiv.org/abs/2504.17264) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KAN-powered large-target detection for automotive radar](https://doi.org/10.1109/trs.2025.3584994) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [k-NN as a Simple and Effective Estimator of Transferability](https://arxiv.org/abs/2503.18528) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge-Informed Deep Learning for Irrigation Type Mapping from Remote Sensing](https://arxiv.org/abs/2505.08302) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Robust Evolutionary Multi-Objective Network Architecture Search for Reinforcement Learning (EMNAS-RL)](https://arxiv.org/abs/2506.08533) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Hybrid Classical-Quantum Transfer Learning Model for Text Classification Using GPT-Neo 125M with LoRA &amp; SMOTE Enhancement](https://doi.org/10.5281/zenodo.14649460) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Indoor Localization in Dynamic Environments: A Multi-source Unsupervised Domain Adaptation Framework](https://arxiv.org/abs/2502.07246) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Predictive Modeling Under Unseen Data Distribution Shifts: A Methodological Commentary](https://arxiv.org/abs/2503.03399) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Weight Imprinting: Insights from Neural Collapse and Proxy-Based Aggregation](https://arxiv.org/abs/2503.14572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RoHan: Robust Hand Detection in Operation Room](https://arxiv.org/abs/2501.08115) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Role of Mixup in Topological Persistence Based Knowledge Distillation for Wearable Sensor Data](https://doi.org/10.1109/jsen.2024.3517653) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Topology-Aware Reasoning over Incomplete Knowledge Graph with Graph-Based Soft Prompting](https://arxiv.org/abs/2604.12503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topology-induced Operators Reveal Complementary Graph Representations without Training](https://arxiv.org/abs/2609.08152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TopoVST: Toward Topology-fidelitous Vessel Skeleton Tracking](https://arxiv.org/abs/2603.14909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward a Unified Statistical Theory of Multi-View Pretraining for Neural Knowledge Graph Learning](https://arxiv.org/abs/2607.26346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward a universal foundation model for graph-structured data](https://arxiv.org/abs/2604.06391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Enhanced Water Detection in SWOT Pixel Clouds using Dynamic Graph Neural Networks](https://arxiv.org/abs/2609.34954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Equitable Low-Carbon Mobility: Fairness-Aware Demand Prediction for Expanding Bike-Sharing Systems](https://arxiv.org/abs/2608.26451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Federated Multimodal Graph Foundation Models: A Topology-Aware Multimodal Alignment Framework](https://arxiv.org/abs/2607.15687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Generalizable Graph Learning for 3D Engineering AI: Explainable Workflows for CAE Mode Shape Classification and CFD Field Prediction](https://arxiv.org/abs/2604.07781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +200,7 @@
 | [$α$-Graph: Attention-Infused Normalizing Flow Approach to Tractable Graph Modeling](https://arxiv.org/abs/2609.07961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Graph Information Bottleneck](https://arxiv.org/abs/2402.06716) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Graph Transformer with Correlated Spatial-Temporal Positional Encoding](https://arxiv.org/abs/2407.16959) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Large Language Models-guided Dynamic Adaptation for Temporal Knowledge Graph Reasoning](https://arxiv.org/abs/2405.14170) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Latent Conditional Diffusion-based Data Augmentation for Continuous-Time Dynamic Graph Model](https://arxiv.org/abs/2407.08500) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Feasibility of Simple Transformer for Dynamic Graph Modeling](https://arxiv.org/abs/2401.14009) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SLADE: Detecting Dynamic Anomalies in Edge Streams without Labels via Self-Supervised Learning](https://arxiv.org/abs/2402.11933) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral Invariant Learning for Dynamic Graphs under Distribution Shifts](https://arxiv.org/abs/2403.05026) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TASER: Temporal Adaptive Sampling for Fast and Accurate Dynamic Graph Representation Learning](https://arxiv.org/abs/2402.05396) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Adaptive Neighborhood for Advancing Temporal Interaction Graph Modeling](https://arxiv.org/abs/2406.11891) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Higher-Order Temporal H-Index for Evolving Networks](https://arxiv.org/abs/2305.16001) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Deep Nonnegative Matrix Factorization for Community Detection](https://arxiv.org/abs/2311.02357) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DistTGL: Distributed Memory-Based Temporal Graph Neural Network Training](https://arxiv.org/abs/2307.07649) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

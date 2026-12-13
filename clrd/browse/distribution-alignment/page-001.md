@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Building the Bridge of Schrödinger: A Continuous Entropic Optimal Transport Benchmark](https://proceedings.neurips.cc/paper_files/paper/2023/hash/3c4688b6a76f25f2311daa0d75a58f1a-Abstract-Datasets_and_Benchmarks.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Diffusion Schrödinger Bridge Matching](https://proceedings.neurips.cc/paper_files/paper/2023/hash/c428adf74782c2092d254329b6b02482-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Entropic Neural Optimal Transport via Diffusion Processes](https://proceedings.neurips.cc/paper_files/paper/2023/hash/eeac51414a11484d048432f614d5bb1b-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Extremal Domain Translation with Neural Optimal Transport](https://proceedings.neurips.cc/paper_files/paper/2023/hash/7eed2822411dc37b3768ae04561caafa-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Formulating Discrete Probability Flow Through Optimal Transport](https://proceedings.neurips.cc/paper_files/paper/2023/hash/e6e706454d72c18582b9c1ff70b11f7d-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Generative Modeling through the Semi-dual Formulation of Unbalanced Optimal Transport](https://proceedings.neurips.cc/paper_files/paper/2023/hash/84706cdfc192cd0351daf48f379847e6-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [On Kinetic Optimal Probability Paths for Generative Models](https://proceedings.mlr.press/v202/shaul23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [CVPR 2020&#93; Hierarchical Optimal Transport for Document Representation&#91;&#91;pdf](https://proceedings.neurips.cc/paper_files/paper/2019/file/8b5040a8a5baf3e0e67386c2e3a9b903-Paper.pdf) | Unknown | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [CVPR 2021&#93; A Generalized Loss Function for Crowd Counting and Localization &#91;&#91;pdf](https://openaccess.thecvf.com/content/CVPR2021/papers/Wan_A_Generalized_Loss_Function_for_Crowd_Counting_and_Localization_CVPR_2021_paper.pdf) | Unknown | CVPR | A | A&#42; | Candidate | publisher_url_hint |
@@ -198,9 +204,3 @@
 | [ArmSSL: Adversarial Robust Black-Box Watermarking for Self-Supervised Learning Pre-trained Encoders](https://arxiv.org/abs/2604.22550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Arnold--Nielsen Geometry for Complexity-Deformed Noncommutative Transport](https://arxiv.org/abs/2607.20388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Articulatory Source-Filter TTS: Physically Grounded Control through Vocal Tract Kinematics](https://arxiv.org/abs/2610.00735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Self-Coupling Gaussian Extremal Inequality for Information-Constrained Optimal Transport with Applications to Rate-Distortion-Perception](https://arxiv.org/abs/2610.25041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Semi-Discrete Optimal Transport Scheme for the Semi-Geostrophic Slice Compressible Model](https://arxiv.org/abs/2603.08105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Separation Principle for Cooperative Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2611.09644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A sharp hypocoercive entropy decay estimate for underdamped Langevin dynamics](https://arxiv.org/abs/2605.01933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Sheaf-Theoretic and Topological Perspective on Complex Network Modeling and Attention Mechanisms in Graph Neural Models](https://arxiv.org/abs/2601.21207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A simple proof of the Slicing Theorem via Gaussian transport](https://arxiv.org/abs/2611.41211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

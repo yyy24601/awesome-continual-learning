@@ -4,6 +4,24 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Contrastive Decoupled Representation Learning and Regularization for Speech-Preserving Facial Expression Manipulation](https://arxiv.org/abs/2504.05672) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convergence of regularized agent-state-based Q-learning in POMDPs](https://arxiv.org/abs/2508.21314) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convolutional Neural Networks Can (Meta-)Learn the Same-Different Relation](https://arxiv.org/abs/2503.23212) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coordinated Control of Deformation and Flight for Morphing Aircraft via Meta-Learning and Coupled State-Dependent Riccati Equations](https://doi.org/10.1109/taes.2025.3598801) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coordinated Multipoint Transmission in Pinching Antenna Systems](https://arxiv.org/abs/2510.23837) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Counterfactual Reasoning and Environment Design for Active Preference Learning](https://arxiv.org/abs/2507.05458) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Domain Diffusion with Progressive Alignment for Efficient Adaptive Retrieval](https://doi.org/10.1109/tip.2025.3547678) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-domain Few-shot Object Detection with Multi-modal Textual Enrichment](https://arxiv.org/abs/2502.16469) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Platform Learnable Fuzzy Gain-Scheduled Proportional-Integral-Derivative Controller Tuning via Physics-Constrained Meta-Learning and Reinforcement Learning Adaptation](https://doi.org/10.1017/s0263574726103518) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CroTad: A Contrastive Reinforcement Learning Framework for Online Trajectory Anomaly Detection](https://arxiv.org/abs/2511.16929) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CTRL Your Shift: Clustered Transfer Residual Learning for Many Small Datasets](https://arxiv.org/abs/2508.11144) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CTSAC: Curriculum-Based Transformer Soft Actor-Critic for Goal-Oriented Robot Exploration](https://arxiv.org/abs/2503.14254) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cyber-Physical Systems Security: A Comprehensive Review of Anomaly Detection Techniques](https://doi.org/10.1016/j.iot.2026.101938) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents](https://arxiv.org/abs/2505.22954) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DataRater: Meta-Learned Dataset Curation](https://arxiv.org/abs/2505.17895) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deciphering Trajectory-Aided LLM Reasoning: An Optimization Perspective](https://arxiv.org/abs/2505.19815) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Active Inference Agents for Delayed and Long-Horizon Environments](https://arxiv.org/abs/2505.19867) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeepBridge: A Unified and Production-Ready Framework for Multi-Dimensional Machine Learning Validation](https://arxiv.org/abs/2512.19744) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Reinforcement Learning-Assisted Component Auto-Configuration of Differential Evolution Algorithm for Constrained Optimization: A Foundation Model](https://arxiv.org/abs/2509.11016) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Unrolled Meta-Learning for Multi-Coil and Multi-Modality MRI with Adaptive Optimization](https://arxiv.org/abs/2505.11518) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detecting Actionable Requests and Offers on Social Media During Crises Using LLMs](https://arxiv.org/abs/2504.16144) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -86,7 +104,6 @@
 | [Federated Learning for Cross-Domain Data Privacy: A Distributed Approach to Secure Collaboration](https://arxiv.org/abs/2504.00282) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning: From Theory to Practice](https://doi.org/10.1007/978-981-95-1009-2) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning Inspired Fuzzy Systems: Decentralized Rule Updating for Privacy and Scalable Decision Making](https://arxiv.org/abs/2507.06652) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning via Meta-Variational Dropout](https://doi.org/10.5555/3666122.3666615) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Neural Architecture Search with Model-Agnostic Meta Learning](https://arxiv.org/abs/2504.06457) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Self-Supervised Learning for One-Shot Cross-Modal and Cross-Imaging Technique Segmentation](https://arxiv.org/abs/2503.23507) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedHC: A Hierarchical Clustered Federated Learning Framework for Satellite Networks](https://doi.org/10.1109/globecom59602.2025.11432605) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,20 +204,3 @@
 | [Kalman Bayesian Transformer](https://arxiv.org/abs/2509.10695) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Adaptation as Posterior Correction](https://arxiv.org/abs/2506.14262) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Latent Guided Sampling for Combinatorial Optimization](https://arxiv.org/abs/2506.03672) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Latent Representation Learning of Multi-scale Thermophysics: Application to Dynamics in Shocked Porous Energetic Material](https://arxiv.org/abs/2506.12996) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learnable Loss Geometries with Mirror Descent for Scalable and Convergent Meta-Learning](https://arxiv.org/abs/2509.02418) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learned Hallucination Detection in Black-Box LLMs using Token-level Entropy Production Rate](https://arxiv.org/abs/2509.04492) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning-Augmented Model-Based Multi-Robot Planning for Time-Critical Search and Inspection Under Uncertainty](https://arxiv.org/abs/2507.06129) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning a Unified Policy for Position and Force Control in Legged Loco-Manipulation](https://arxiv.org/abs/2505.20829) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning a Zeroth-Order Optimizer for Fine-Tuning LLMs](https://arxiv.org/abs/2510.00419) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Contextually-Adaptive Rewards via Calibrated Features](https://doi.org/10.1145/3757279.3788669) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Dynamics of Deep Learning -- Force Analysis of Deep Neural Networks](https://arxiv.org/abs/2509.19554) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Dynamics of Meta-Learning in Small Model Pretraining](https://arxiv.org/abs/2508.02189) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning, fast and slow: a two-fold data-based model adaptation algorithm for processes under varying operating conditions](https://arxiv.org/abs/2507.12187) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning from B Cell Evolution: Adaptive Multi-Expert Diffusion for Antibody Design via Online Optimization](https://arxiv.org/abs/2508.02834) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning from Oblivion: Predicting Knowledge Overflowed Weights via Retrodiction of Forgetting](https://arxiv.org/abs/2508.05059) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning functions, operators and dynamical systems with kernels](https://arxiv.org/abs/2509.18071) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Joint Graphical Model with Computational Efficiency, Dynamic Regularization, and Adaptation](https://doi.org/10.1109/tsp.2026.3739576) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Linear Regression with Low-Rank Tasks in-Context](https://arxiv.org/abs/2510.04548) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Low-Dimensional Embeddings for Black-Box Optimization](https://arxiv.org/abs/2505.01112) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Point Cloud Representations with Pose Continuity for Depth-Based Category-Level 6D Object Pose Estimation](https://arxiv.org/abs/2508.14358) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

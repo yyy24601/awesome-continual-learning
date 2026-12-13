@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Energy Efficient Trajectory Control and Resource Allocation in Multi-UAV-assisted MEC via Deep Reinforcement Learning](https://arxiv.org/abs/2508.00261) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy Transfer and Data Collection from Batteryless Sensors in Low-altitude Wireless Networks](https://arxiv.org/abs/2507.07481) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhanced Data-driven Topology Design Methodology with Multi-level Mesh and Correlation-based Mutation for Stress-related Multi-objective Optimization](https://doi.org/10.1007/s00158-025-04029-4) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhanced Evolutionary Multi-Objective Deep Reinforcement Learning for Reliable and Efficient Wireless Rechargeable Sensor Networks](https://arxiv.org/abs/2510.21127) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhanced Ideal Objective Vector Estimation for Evolutionary Multi-Objective Optimization](https://arxiv.org/abs/2505.21903) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhanced SPS Velocity-adaptive Scheme: Access Fairness in 5G NR V2I Networks](https://arxiv.org/abs/2501.08037) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhanced Throughput and Seamless Handover Solutions for Urban 5G-Vehicle C-Band Integrated Satellite-Terrestrial Networks](https://doi.org/10.1109/tcomm.2025.3591162) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Diffusion Model Stability for Image Restoration via Gradient Management](https://doi.org/10.1145/3746027.3754582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ensuring Reliability via Hyperparameter Selection: Review and Advances](https://arxiv.org/abs/2502.04206) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Loss Functions for Graph Neural Networks: Towards Pretraining and Generalization](https://arxiv.org/abs/2506.14114) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluation of Multi- and Single-objective Learning Algorithms for Imbalanced Data](https://arxiv.org/abs/2511.12191) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EvoIR: Towards All-in-One Image Restoration via Evolutionary Frequency Modulation](https://arxiv.org/abs/2512.05104) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [New approach for the quantification of uncertainties in reaction modeling via data-driven multi-objective optimization](https://arxiv.org/abs/2507.06370) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Next-Generation Event-Driven Architectures: Performance, Scalability, and Intelligent Orchestration Across Messaging Frameworks](https://arxiv.org/abs/2510.04404) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nexus: A Lightweight and Scalable Multi-Agent Framework for Complex Tasks Automation](https://arxiv.org/abs/2502.19091) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [nodeWSNsec: A hybrid metaheuristic approach for reliable security and node deployment in WSNs](https://arxiv.org/abs/2508.16619) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Non-linear Multi-objective Optimization with Probabilistic Branch and Bound](https://arxiv.org/abs/2506.04554) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nonmonotone Trust-Region Methods for Optimization of Set-Valued Mapping of Finite Cardinality](https://arxiv.org/abs/2509.14426) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Not Just for Archiving: Provable Benefits of Reusing the Archive in Evolutionary Multi-objective Optimization](https://arxiv.org/abs/2508.16993) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OASI: Objective-Aware Surrogate Initialization for Multi-Objective Bayesian Optimization in TinyML Keyword Spotting](https://doi.org/10.1109/les.2026.3710915) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Objective Soups: Multilingual Multi-Task Modeling for Speech Processing](https://arxiv.org/abs/2508.09228) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Offline Multi-Task Multi-Objective Data-Driven Evolutionary Algorithm with Language Surrogate Model and Implicit Q-Learning](https://arxiv.org/abs/2512.15149) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Goal, Many Challenges: Robust Preference Optimization Amid Content-Aware and Multi-Source Noise](https://arxiv.org/abs/2503.12301) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Model for All Tasks: Leveraging Efficient World Models in Multi-Task Planning](https://arxiv.org/abs/2509.07945) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

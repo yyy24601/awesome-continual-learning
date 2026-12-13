@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Zero-Shot and Few-Shot Video Question Answering with Multi-Modal Prompts](https://arxiv.org/abs/2309.15915) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Ziya2: Data-centric Learning is All LLMs Need](https://arxiv.org/abs/2311.03301) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [À-la-carte Prompt Tuning (APT): Combining Distinct Data Via Composable Prompting](https://arxiv.org/abs/2302.07994) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Simple Approach to Continual Learning by Transferring Skill Parameters](https://arxiv.org/abs/2304.09520) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [CLNeRF: Continual Learning Meets NeRFs](https://arxiv.org/abs/2308.14816) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Composing Diffusion Policies for Few-Shot Learning of Movement Trajectories (arXiv2023) ⚠️](https://arxiv.org/abs/2311.06534) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Confusion Mixup Regularized Multimodal Fusion Network for Continual Egocentric Activity Recognition](https://ieeexplore.ieee.org/document/10350836) | 2023 | ICCV Workshop | — | — | Candidate | curated_label |
+| [Continually Learning New Languages](https://arxiv.org/abs/2211.11703) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Continual Vision-based Reinforcement Learning with Group Symmetries](https://arxiv.org/abs/2310.11436) | 2023 | CoRL | — | — | Conflict | curated_label |
 | [Decouple Before Interact: Multi-Modal Prompt Learning for Continual Visual Question Answering](https://openaccess.thecvf.com/content/ICCV2023/papers/Qian_Decouple_Before_Interact_Multi-Modal_Prompt_Learning_for_Continual_Visual_Question_ICCV_2023_paper.pdf) | 2023 | Unknown | — | — | Candidate | — |
 | [Deep Class-Incremental Learning: A Survey](https://arxiv.org/abs/2302.03648) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
@@ -18,7 +26,6 @@
 | [A Comparative Study of Calibration Methods for Imbalanced Class Incremental Learning](https://doi.org/10.1007/s11042-020-10485-5) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Addressing Client Drift in Federated Continual Learning with Adaptive Optimization](https://arxiv.org/abs/2203.13321) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AF Adapter: Continual Pretraining for Building Chinese Biomedical Language Model](https://doi.org/10.1109/bibm58861.2023.10385733) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Aging with GRACE: Lifelong Model Editing with Discrete Key-Value Adaptors](https://arxiv.org/abs/2211.11031) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multi-Head Model for Continual Learning via Out-of-Distribution Replay](https://arxiv.org/abs/2208.09734) | 2022 | CoLLAs | — | — | Metadata verified | curated_label |
 | [An Introduction to Lifelong Supervised Learning](https://arxiv.org/abs/2207.04354) | 2022 | Janarthanan Janarthanan and Sarath Chandar | — | — | Metadata verified | curated_label |
 | [Architecture Matters in Continual Learning](https://arxiv.org/abs/2202.00275) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -146,7 +153,6 @@
 | [Class Incremental Online Streaming Learning](https://arxiv.org/abs/2110.10741) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CLeaR: An Adaptive Continual Learning Framework for Regression Tasks](https://arxiv.org/abs/2101.00926) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Cloud Failure Prediction with Hierarchical Temporal Memory: An Empirical Assessment](https://arxiv.org/abs/2110.03431) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Coarse-To-Fine Incremental Few-Shot Learning](https://arxiv.org/abs/2111.14806) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Cognitively Inspired Learning of Incremental Drifting Concepts](https://arxiv.org/abs/2110.04662) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CoLLIE: Continual Learning of Language Grounding from Language-Image Embeddings](https://arxiv.org/abs/2111.07993) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Complementary Calibration: Boosting General Continual Learning with Collaborative Distillation and Self-Supervision](https://arxiv.org/abs/2109.02426) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -198,9 +204,3 @@
 | [CoReD: Generalizing Fake Media Detection with Continual Representation using Distillation](https://arxiv.org/abs/2107.02408) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Cross-Attention is All You Need: Adapting Pretrained Transformers for Machine Translation](https://arxiv.org/abs/2104.08771) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CSG0: Continual Urban Scene Generation with Zero Forgetting](https://arxiv.org/abs/2112.03252) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Dataset Condensation with Distribution Matching](https://arxiv.org/abs/2110.04181) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Decision Rule Elicitation for Domain Adaptation](https://arxiv.org/abs/2102.11539) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Deep Bayesian Unsupervised Lifelong Learning](https://arxiv.org/abs/2106.07035) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Deep learning via message passing algorithms based on belief propagation](https://arxiv.org/abs/2110.14583) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Defeating Catastrophic Forgetting via Enhanced Orthogonal Weights Modification](https://arxiv.org/abs/2111.10078) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Dendritic Self-Organizing Maps for Continual Learning](https://arxiv.org/abs/2110.13611) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

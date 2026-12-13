@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Predicting Mergeability of Parameter-Efficient Fine-Tuning Updates](https://arxiv.org/abs/2606.19549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Preference-Agile Multi-Objective Optimization for Real-time Vehicle Dispatching](https://arxiv.org/abs/2604.10664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Preference-Conditioned Group-Relative Policy Optimization for Terminally Constrained Multi-Objective Control](https://arxiv.org/abs/2610.41884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Preference Conditioned Multi-Objective Reinforcement Learning: Decomposed, Diversity-Driven Policy Optimization](https://arxiv.org/abs/2602.07764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PreferRec: Learning and Transferring Pareto Preferences for Multi-objective Re-ranking](https://arxiv.org/abs/2603.22073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PreserveReward: Reliable Consistency Reward Modeling for Image Editing via Dual-Teacher On-Policy Self-Distillation](https://arxiv.org/abs/2611.34446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization](https://arxiv.org/abs/2612.15448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Primal--Dual Alternating Neural Learning for Timely Classification with Performance Guarantees](https://arxiv.org/abs/2608.23480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PriMoRetarget: Humanoid Motion Transfer Through Prioritized Motion Retargeting](https://arxiv.org/abs/2610.12642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Principal-timestep Restricted Init via Sparse Matrix-decomposition in Flow-matching](https://arxiv.org/abs/2609.15643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRISM: Exposing and Resolving Spurious Isolation in Federated Multimodal Continual Learning](https://arxiv.org/abs/2605.01061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prism-GRPO: Faster VLA Policy Optimization via Splitting Same-outcome Groups](https://arxiv.org/abs/2608.17423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [When Does Knowledge Distillation Hurt? Reliability-Aware Distillation for Low-Resource Language Summarization](https://arxiv.org/abs/2607.19956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Does Legacy Data Start to Help? Emergent Transfer in Cross-Configuration Robot Learning](https://arxiv.org/abs/2607.25593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When High Capacity Becomes Undeployable: Pore-Filling Constraints for Multi-Objective Optimization of Direct Air Capture Sorbents](https://arxiv.org/abs/2611.34154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Rewards Disagree: Reward Weighting for Token-Efficient Video Reasoning](https://arxiv.org/abs/2604.04415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Safety Geometry Collapses: Fine-Tuning Vulnerabilities in Agentic Guard Models](https://arxiv.org/abs/2605.02914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Safety Routing Breaks: Understanding Alignment Fragility under Benign Fine-Tuning](https://arxiv.org/abs/2609.01455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When the implementation matters more than the algorithm: NSGA-II and other multi-objective optimizers in engineering design tools](https://arxiv.org/abs/2610.22397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Where to Split? A Pareto-Front Analysis of DNN Partitioning for Edge Inference](https://arxiv.org/abs/2601.08025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Which and When to Admit: Gradient Admission for Data-Centric Small Language Model Finetuning](https://arxiv.org/abs/2610.07553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Which Geometry on Which Layer? Measured Sign-Spectral Assignment in Mixed-Optimizer Training](https://arxiv.org/abs/2610.17285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Why Muon Outperforms Adam: A Curvature Perspective](https://arxiv.org/abs/2606.04662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WirelessAgent: A Unified Agent Design for General Wireless Resource Allocation Problem without Current Channel State Information](https://arxiv.org/abs/2604.17440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

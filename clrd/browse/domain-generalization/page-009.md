@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RCCDA: Adaptive Model Updates in the Presence of Concept Drift under a Constrained Resource Budget](https://arxiv.org/abs/2505.24149) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReBaPL: Repulsive Bayesian Prompt Learning](https://arxiv.org/abs/2511.17339) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReBot: Scaling Robot Learning with Real-to-Sim-to-Real Robotic Video Synthesis](https://arxiv.org/abs/2503.14526) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RECALL: REpresentation-aligned Catastrophic-forgetting ALLeviation via Hierarchical Model Merging](https://arxiv.org/abs/2510.20479) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RecBase: Generative Foundation Model Pretraining for Zero-Shot Recommendation](https://arxiv.org/abs/2509.03131) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RecCocktail: A Generalizable and Efficient Framework for LLM-Based Recommendation](https://arxiv.org/abs/2502.08271) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReCoM: Realistic Co-Speech Motion Generation with Recurrent Embedded Transformer](https://arxiv.org/abs/2503.21847) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reflect3r: Single-View 3D Stereo Reconstruction Aided by Mirror Reflections](https://arxiv.org/abs/2509.20607) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rein++: Efficient Generalization and Adaptation for Semantic Segmentation with Vision Foundation Models](https://arxiv.org/abs/2508.01667) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning Driven Generalizable Feature Representation for Cross-User Activity Recognition](https://arxiv.org/abs/2509.01031) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +199,8 @@
 | [ViP$^2$-CLIP: Visual-Perception Prompting with Unified Alignment for Zero-Shot Anomaly Detection](https://arxiv.org/abs/2505.17692) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision and Language Integration for Domain Generalization](https://arxiv.org/abs/2504.12966) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision-Language Semantic Aggregation Leveraging Foundation Model for Generalizable Medical Image Segmentation](https://arxiv.org/abs/2509.08570) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision Transformer Neural Architecture Search for Out-of-Distribution Generalization: Benchmark and Insights](https://arxiv.org/abs/2501.03782) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Visual Bridge: Universal Visual Perception Representations Generating](https://arxiv.org/abs/2511.07877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VUDG: A Dataset for Video Understanding Domain Generalization](https://arxiv.org/abs/2505.24346) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weight Averaging for Out-of-Distribution Generalization and Few-Shot Domain Adaptation](https://arxiv.org/abs/2501.08361) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weight Weaving: Parameter Pooling for Data-Free Model Merging](https://arxiv.org/abs/2510.13921) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Makes You Unique? Attribute Prompt Composition for Object Re-Identification](https://arxiv.org/abs/2509.18715) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Claims Evolve: Evaluating and Enhancing the Robustness of Embedding Models Against Misinformation Edits](https://arxiv.org/abs/2503.03417) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Distributions Shifts: Causal Generalization for Low-Resource Languages](https://arxiv.org/abs/2510.27512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When is a System Discoverable from Data? Discovery Requires Chaos](https://arxiv.org/abs/2511.08860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When is Task Vector Provably Effective for Model Editing? A Generalization Analysis of Nonlinear Transformers](https://arxiv.org/abs/2504.10957) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Semantics Regulate: Rethinking Patch Shuffle and Internal Bias for Generated Image Detection with CLIP](https://arxiv.org/abs/2511.19126) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WHU-STree: A Multi-modal Benchmark Dataset for Street Tree Inventory](https://doi.org/10.1016/j.isprsjprs.2026.02.011) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

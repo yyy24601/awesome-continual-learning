@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Almost Cost-Free Communication in Federated Best Arm Identification](https://arxiv.org/abs/2208.09215) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Analysis of Error Feedback in Federated Non-Convex Optimization with Biased Compression](https://arxiv.org/abs/2211.14292) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Federated Neural Matching that Completes Full Information](https://arxiv.org/abs/2211.08010) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond ADMM: A Unified Client-variance-reduced Adaptive Federated Learning Framework](https://arxiv.org/abs/2212.01519) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models](https://arxiv.org/abs/2206.04615) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CodeGen: An Open Large Language Model for Code with Multi-Turn Program Synthesis](https://arxiv.org/abs/2203.13474) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Robust Federated Learning with Noisy Labels](https://doi.org/10.1145/3534678.3539328) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralized Event-Triggered Federated Learning with Heterogeneous Communication Thresholds](https://arxiv.org/abs/2204.03726) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Divergence-aware Federated Self-Supervised Learning](https://arxiv.org/abs/2204.04385) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -23,16 +29,12 @@
 | [Federated Learning on Non-IID Graphs via Structural Knowledge Sharing](https://arxiv.org/abs/2211.13009) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FederatedScope: A Flexible Federated Learning Platform for Heterogeneity](https://arxiv.org/abs/2204.05011) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FederatedScope-GNN: Towards a Unified, Comprehensive and Efficient Package for Federated Graph Learning](https://arxiv.org/abs/2204.05562) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Self-supervised Learning for Video Understanding](https://arxiv.org/abs/2207.01975) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Split BERT for Heterogeneous Text Classification](https://arxiv.org/abs/2205.13299) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Stochastic Approximation under Markov Noise and Heterogeneity: Applications in Reinforcement Learning](https://arxiv.org/abs/2206.10185) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedGS: Federated Graph-based Sampling with Arbitrary Client Availability](https://arxiv.org/abs/2211.13975) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedPrompt: Communication-Efficient and Privacy Preserving Prompt Tuning in Federated Learning](https://arxiv.org/abs/2208.12268) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedVLN: Privacy-preserving Federated Vision-and-Language Navigation](https://arxiv.org/abs/2203.14936) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedX: Unsupervised Federated Learning with Cross Knowledge Distillation](https://arxiv.org/abs/2207.09158) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLUTE: A Scalable, Extensible Framework for High-Performance Federated Learning Simulations](https://arxiv.org/abs/2203.13789) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Federated Learning Face Recognition via Privacy-Agnostic Clusters](https://arxiv.org/abs/2201.12467) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Generalization in Federated Learning by Seeking Flat Minima](https://arxiv.org/abs/2203.11834) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incentive-boosted Federated Crowdsourcing](https://arxiv.org/abs/2211.14439) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Language Models are Multilingual Chain-of-Thought Reasoners](https://arxiv.org/abs/2210.03057) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lila: A Unified Benchmark for Mathematical Reasoning](https://arxiv.org/abs/2210.17517) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -41,8 +43,6 @@
 | [Orchestra: Unsupervised Federated Learning via Globally Consistent Clustering](https://arxiv.org/abs/2205.11506) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Personalized Federated Learning With Graph](https://arxiv.org/abs/2203.00829) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Federated Recommendation via Joint Representation Learning, User Clustering, and Model Adaptation](https://arxiv.org/abs/2208.09375) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalizing Federated Medical Image Segmentation via Local Calibration](https://arxiv.org/abs/2207.04655) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pile of Law: Learning Responsible Data Filtering from the Law and a 256GB Open-Source Legal Dataset](https://arxiv.org/abs/2207.00220) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PromptFL: Let Federated Participants Cooperatively Learn Prompts Instead of Models -- Federated Learning in Age of Foundation Model](https://arxiv.org/abs/2208.11625) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recycling Model Updates in Federated Learning: Are Gradient Subspaces Low-Rank?](https://arxiv.org/abs/2202.00280) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reflection of Thought: Inversely Eliciting Numerical Reasoning in Language Models via Solving Linear Systems](https://arxiv.org/abs/2210.05075) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

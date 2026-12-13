@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Self-supervised Spatio-temporal Representation Learning for Videos by Predicting Motion and Appearance Statistics](https://arxiv.org/abs/1904.03597) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-supervised Visual Feature Learning with Deep Neural Networks: A Survey](https://arxiv.org/abs/1902.06162) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Visual Terrain Classification from Unsupervised Acoustic Feature Learning](https://arxiv.org/abs/1912.03227) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Training for End-to-End Speech Recognition](https://doi.org/10.1109/icassp40776.2020.9054295) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Missing Ingredient in Zero-Shot Neural Machine Translation](https://arxiv.org/abs/1903.07091) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Unsupervised Speech Recognition and Synthesis with Quantized Speech Representation Learning](https://arxiv.org/abs/1910.12729) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transferable Contrastive Network for Generalized Zero-Shot Learning](https://arxiv.org/abs/1908.05832) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding the Limitations of Variational Mutual Information Estimators](https://arxiv.org/abs/1910.06222) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unpaired Image Captioning via Scene Graph Alignments](https://arxiv.org/abs/1903.10658) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Embedding Learning via Invariant and Spreading Instance Feature](https://arxiv.org/abs/1904.03436) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Learning of Landmarks by Descriptor Vector Exchange](https://arxiv.org/abs/1908.06427) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -13,20 +21,15 @@
 | [VL-BERT: Pre-training of Generic Visual-Linguistic Representations](https://arxiv.org/abs/1908.08530) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [vq-wav2vec: Self-Supervised Learning of Discrete Speech Representations](https://arxiv.org/abs/1910.05453) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [wav2vec: Unsupervised Pre-training for Speech Recognition](https://arxiv.org/abs/1904.05862) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Audio-Visual Scene Analysis with Self-Supervised Multisensory Features](https://arxiv.org/abs/1804.03641) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Multimodal Clustering for Unsupervised Audiovisual Learning](https://arxiv.org/abs/1807.03094) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fighting Fake News: Image Splice Detection via Learned Self-Consistency](https://arxiv.org/abs/1805.04096) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Grasp2Vec: Learning Object Representations from Self-Supervised Grasping](https://arxiv.org/abs/1811.06964) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Spatiotemporal Self-Supervision by Deep Reinforcement Learning](https://arxiv.org/abs/1807.11293) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Invariant Information Clustering for Unsupervised Image Classification and Segmentation](https://arxiv.org/abs/1807.06653) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learnable PINs: Cross-Modal Embeddings for Person Identity](https://arxiv.org/abs/1805.00833) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Actionable Representations from Visual Observations](https://arxiv.org/abs/1808.00928) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning deep representations by mutual information estimation and maximization](https://arxiv.org/abs/1808.06670) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Image Representations by Completing Damaged Jigsaw Puzzles](https://arxiv.org/abs/1802.01880) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Long-Range Perception Using Self-Supervision from Short-Range Sensors and Odometry](https://arxiv.org/abs/1809.07207) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Synergies between Pushing and Grasping with Self-supervised Deep Reinforcement Learning](https://arxiv.org/abs/1803.09956) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Separate Object Sounds by Watching Unlabeled Video](https://arxiv.org/abs/1804.01665) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Making Sense of Vision and Touch: Self-Supervised Learning of Multimodal Representations for Contact-Rich Tasks](https://arxiv.org/abs/1810.10191) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Learning with Contrastive Predictive Coding](https://arxiv.org/abs/1807.03748) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robustness via Retrying: Closed-Loop Robotic Manipulation with Self-Supervised Learning](https://arxiv.org/abs/1810.03043) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -35,7 +38,6 @@
 | [Self-Supervised Model Adaptation for Multimodal Semantic Segmentation](https://doi.org/10.1007/s11263-019-01188-y) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Video Representation Learning with Space-Time Cubic Puzzles](https://arxiv.org/abs/1811.09795) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [State Representation Learning for Control: An Overview](https://doi.org/10.1016/j.neunet.2018.07.006) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Sound of Pixels](https://arxiv.org/abs/1804.03160) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Feature Learning via Non-Parametric Instance-level Discrimination](https://arxiv.org/abs/1805.01978) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CASSL: Curriculum Accelerated Self-Supervised Learning](https://arxiv.org/abs/1708.01354) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Colorization as a Proxy Task for Visual Understanding](https://arxiv.org/abs/1703.04044) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -48,12 +50,10 @@
 | [Look, Listen and Learn](https://arxiv.org/abs/1705.08168) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Machine Learning: A Survey and Taxonomy](https://arxiv.org/abs/1705.09406) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Self-Supervised Visual Learning](https://arxiv.org/abs/1708.07860) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Objects that Sound](https://arxiv.org/abs/1712.06651) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Learning by Learning to Count](https://arxiv.org/abs/1708.06734) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised Deep Reinforcement Learning with Generalized Computation Graphs for Robot Navigation](https://arxiv.org/abs/1709.10489) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised learning of visual features through embedding images into text topic spaces](https://arxiv.org/abs/1705.08631) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Visual Planning with Temporal Skip Connections](https://arxiv.org/abs/1710.05268) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ShapeCodes: Self-Supervised Feature Learning by Lifting Views to Viewgrids](https://arxiv.org/abs/1709.00505) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Time-Contrastive Networks: Self-Supervised Learning from Video](https://arxiv.org/abs/1704.06888) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transitive Invariance for Self-supervised Visual Representation Learning](https://arxiv.org/abs/1708.02901) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Learning of Depth and Ego-Motion from Video](https://arxiv.org/abs/1704.07813) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

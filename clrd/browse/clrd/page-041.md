@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Class Incremental Learning for CT Thoracic Segmentation](https://arxiv.org/abs/2008.05557) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Domain Adaptation for Machine Reading Comprehension](https://arxiv.org/abs/2008.10874) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Domain-Tuning for Pretrained Language Models](https://arxiv.org/abs/2004.02288) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning for Affective Computing](https://arxiv.org/abs/2006.06113) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Learning for Anomaly Detection in Surveillance Videos](https://arxiv.org/abs/2004.07941) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continual Learning for Domain Adaptation in Chest X-ray Classification](https://arxiv.org/abs/2001.05922) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Learning for Robotics: Definition, Framework, Learning Strategies, Opportunities and Challenges](https://arxiv.org/abs/1907.00182) | 2020 | Information Fusion | — | — | Metadata verified | curated_label |
@@ -135,7 +139,6 @@
 | [Lifelong Machine Learning with Deep Streaming Linear Discriminant Analysis](https://arxiv.org/abs/1909.01520) | 2020 | CVPR Workshop | — | — | Metadata verified | curated_label |
 | [Lifelong Object Detection](https://arxiv.org/abs/2009.01129) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Light-in-the-loop: using a photonics co-processor for scalable training of neural networks](https://arxiv.org/abs/2006.01475) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LIRA: Lifelong Image Restoration from Unknown Blended Distortions](https://arxiv.org/abs/2008.08242) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LISPR: An Options Framework for Policy Reuse with Reinforcement Learning](https://arxiv.org/abs/2012.14942) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Machine Learning in Event-Triggered Control: Recent Advances and Open Issues](https://arxiv.org/abs/2009.12783) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MADRaS : Multi Agent Driving Simulator](https://arxiv.org/abs/2010.00993) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -201,6 +204,3 @@
 | [Reinforcement Learning for Test Case Prioritization](https://arxiv.org/abs/2011.01834) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [River: machine learning for streaming data in Python](https://arxiv.org/abs/2012.04740) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Robotics Enabling the Workforce](https://arxiv.org/abs/2012.09309) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RODEO: Replay for Online Object Detection](https://arxiv.org/abs/2008.06439) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Routing Networks with Co-training for Continual Learning](https://arxiv.org/abs/2009.04381) | 2020 | ICML Workshop | — | — | Metadata verified | curated_label |
-| [RSAC: Regularized Subspace Approximation Classifier for Lightweight Continuous Learning](https://arxiv.org/abs/2007.01480) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

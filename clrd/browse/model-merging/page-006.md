@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Merging by Matching Models in Task Parameter Subspaces](https://arxiv.org/abs/2312.04339) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Merging Decision Transformers: Weight Averaging for Forming Multi-Task Policies](https://arxiv.org/abs/2303.07551) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Merging Experts into One: Improving Computational Efficiency of Mixture of Experts](https://arxiv.org/abs/2310.09832) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Merging Vision Transformers from Different Tasks and Domains](https://arxiv.org/abs/2312.16240) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mitigating the Alignment Tax of RLHF](https://arxiv.org/abs/2309.06256) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Merging by Uncertainty-Based Gradient Matching](https://arxiv.org/abs/2310.12808) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model soups to increase inference without increasing compute time](https://arxiv.org/abs/2301.10092) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Attention Merging for Improved Speech Recognition and Audio Event Classification](https://arxiv.org/abs/2312.14378) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -12,9 +17,7 @@
 | [Partial Fine-Tuning: A Successor to Full Fine-Tuning for Vision Transformers](https://arxiv.org/abs/2312.15681) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Soft Merging: A Flexible and Robust Soft Model Merging Approach for Enhanced Neural Network Performance](https://arxiv.org/abs/2309.12259) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Model Soups: A Recipe for Improved Pruning via Model Averaging](https://arxiv.org/abs/2306.16788) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models](https://arxiv.org/abs/2305.12827) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task Arithmetic with LoRA for Continual Learning](https://arxiv.org/abs/2311.02428) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [To Stay or Not to Stay in the Pre-train Basin: Insights on Ensembling in Transfer Learning](https://arxiv.org/abs/2303.03374) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Data Efficient Model Merging between Different Datasets without Performance Degradation](https://arxiv.org/abs/2306.05641) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UnIVAL: Unified Model for Image, Video, Audio and Language Tasks](https://arxiv.org/abs/2307.16184) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ZipIt! Merging Models from Different Tasks without Training](https://arxiv.org/abs/2305.03053) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -29,17 +32,14 @@
 | [GEMEL: Model Merging for Memory-Efficient, Real-Time Video Analytics at the Edge](https://arxiv.org/abs/2201.07705) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Git Re-Basin: Merging Models modulo Permutation Symmetries](https://arxiv.org/abs/2209.04836) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Human-in-the-loop into Swarm Learning for Decentralized Fake News Detection](https://arxiv.org/abs/2201.02048) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Head Adapter Routing for Cross-Task Generalization](https://arxiv.org/abs/2211.03831) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multiple Object Tracking Challenge Technical Report for Team MT_IoT](https://arxiv.org/abs/2212.03586) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Student Knows All Experts Know: From Sparse to Dense](https://arxiv.org/abs/2201.10890) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter Distributions of Binary Black Hole Mergers Near Supermassive Black Holes as Seen by Advanced Gravitational Wave Detectors](https://doi.org/10.1093/mnras/stac3612) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting adapters with adversarial training](https://arxiv.org/abs/2210.04886) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Elastic Training for Sparse Deep Learning on Heterogeneous Multi-GPU Servers](https://arxiv.org/abs/2110.07029) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emulating Sunyaev-Zeldovich Images of Galaxy Clusters using Auto-Encoders](https://doi.org/10.1093/mnras/stac438) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ensemble of averages: Improving model selection and boosting performance in domain generalization](https://arxiv.org/abs/2110.10832) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Reconnaissance: Efficient, Distributed, Class-Incremental Learning](https://arxiv.org/abs/2109.00150) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FGLP: A Federated Fine-Grained Location Prediction System for Mobile Users](https://arxiv.org/abs/2106.08946) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GAN Cocktail: mixing GANs without dataset access](https://doi.org/10.1007/978-3-031-20050-2_13) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Guide Field Effects on the Distribution of Plasmoids in Multiple Scale Reconnection](https://doi.org/10.1063/5.0059017) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Domain-Specific Edit Operations from Model Repositories with Frequent Subgraph Mining](https://arxiv.org/abs/2108.01001) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Cross-Layer Alignment for Model Fusion of Heterogeneous Neural Networks](https://arxiv.org/abs/2110.15538) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

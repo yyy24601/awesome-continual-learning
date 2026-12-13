@@ -4,6 +4,34 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Run-length certificates in quantum learning: sample complexity and noise thresholds](https://doi.org/10.1103/cn9t-dynd) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ruyi2.5 Technical Report](https://arxiv.org/abs/2603.17311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [S$^3$GNN: Efficient Global Mixing and Local Message Passing for Long-Range Graph Learning](https://arxiv.org/abs/2605.23467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SACHI: Structured Agent Coordination via Holistic Information Integration in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2605.08391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Safe Transformer: An Explicit Safety Bit For Interpretable And Controllable Alignment](https://arxiv.org/abs/2603.06727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Salient Knowledge Pathways: Sparse Cross-Modal Routing for Efficient Knowledge-Intensive Multimodal Question Answering](https://arxiv.org/abs/2607.25422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sample Complexity of Peer Prediction](https://arxiv.org/abs/2608.16838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scalable partial information decomposition for symptom networks via supervised embeddings](https://arxiv.org/abs/2609.13203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SCAN: Visual Explanations with Self-Confidence and Analysis Networks](https://doi.org/10.1109/tai.2026.3665492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Selective Attention-Based Network for Robust Infrared Small Target Detection](https://arxiv.org/abs/2605.00886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantic Belief-State World Model for 3D Human Motion Prediction](https://arxiv.org/abs/2601.03517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sensoformer: Robust Sim-to-Real Inference on Variable-Geometry Sensor Sets via Physics-Structured Randomization](https://arxiv.org/abs/2601.06320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SGWIB:Sliced Gromov-Wasserstein Information Bottleneck for Video Highlight Detection](https://arxiv.org/abs/2609.13966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ShadowTransfer: A Geographic Transfer Benchmark for Overhead Shadow Detection](https://arxiv.org/abs/2611.24904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SigMI: Sigmoid Contrastive Models Estimate Pointwise Mutual Information](https://arxiv.org/abs/2612.00292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Significance-Driven Semantic Communication](https://arxiv.org/abs/2608.28441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Similarity Is Not Validity: Defending LLM Semantic Caches Against Poisoning](https://arxiv.org/abs/2609.35908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Skill-CMIB: Multimodal Agent Skill for Consistent Action via Conditional Multimodal Information Bottleneck](https://arxiv.org/abs/2605.08526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SMILE: Self-Explainable Multimodal Information Bottleneck for Medical Diagnosis](https://arxiv.org/abs/2609.05174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Source Entropy-Guided Adaptive Transmission for Communication-Driven Multi-View Sensing](https://arxiv.org/abs/2609.19457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Source-Side Sufficiency for the Information Bottleneck: Exact Reduction and Finite-Block Equivalence](https://arxiv.org/abs/2604.26744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparse clustering via the Deterministic Information Bottleneck algorithm](https://arxiv.org/abs/2601.20628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Speaker-Invariant Representation Learning for Spoofing Detection via Gradient Reversal and A Variational Information Bottleneck](https://arxiv.org/abs/2606.08678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SPIBER: Reconstructing Free Energy Landscapes from Short, Unconverged Trajectories with Generative Flow Networks](https://arxiv.org/abs/2609.22663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [StableVLA: Towards Robust Vision-Language-Action Models without Extra Data](https://arxiv.org/abs/2605.18287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [STaR: Scalable Task-Conditioned Retrieval for Long-Horizon Multimodal Robot Memory](https://arxiv.org/abs/2602.09255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [State Compression in Two-Agent LLM Relays: A Closed-World Study of Constraint Preservation](https://arxiv.org/abs/2607.18265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistically valid post-training hyperparameter selection](https://doi.org/10.1108/ftsig-06-2026-0140) | 2026 | Foundations and Trends® in Signal Processing | — | — | Metadata verified | metadata_api |
 | [Steganalysis of Adaptive Covert Collusion in Tool-Using Agent Populations: A Black-Box, Cross-Principal Approach](https://arxiv.org/abs/2608.02698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Step-Level Sparse Autoencoder for Reasoning Process Interpretation](https://arxiv.org/abs/2603.03031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [STRIDE: Learnable Stepwise Language Feedback for LLM Reasoning](https://arxiv.org/abs/2605.18851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -176,31 +204,3 @@
 | [Feedback Descent: Open-Ended Text Optimization via Pairwise Comparison](https://arxiv.org/abs/2511.07919) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FINE: Factorized multimodal sentiment analysis via mutual INformation Estimation](https://arxiv.org/abs/2511.20167) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlowDistill: Scalable Traffic Flow Prediction via Distillation from LLMs](https://arxiv.org/abs/2504.02094) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FlowNIB: An Information Bottleneck Analysis of Bidirectional vs. Unidirectional Language Models](https://arxiv.org/abs/2506.00859) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FMIP: Joint Continuous-Integer Flow For Mixed-Integer Linear Programming](https://arxiv.org/abs/2507.23390) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FMMI: Flow Matching Mutual Information Estimation](https://arxiv.org/abs/2511.08552) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Tokens to Thoughts: How LLMs and Humans Trade Compression for Meaning](https://arxiv.org/abs/2505.17117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FTIN: Frequency-Time Integration Network for Inertial Odometry](https://arxiv.org/abs/2507.16120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalizable Speech Deepfake Detection via Information Bottleneck Enhanced Adversarial Alignment](https://arxiv.org/abs/2509.23618) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalization Capability for Imitation Learning](https://arxiv.org/abs/2504.18538) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalization Guarantees for Representation Learning via Data-Dependent Gaussian Mixture Priors](https://arxiv.org/abs/2502.15540) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalization or Memorization: Dynamic Decoding for Mode Steering](https://arxiv.org/abs/2510.22099) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometry as a Missing Axis of Representation Quality: The Variational Geometric Information Bottleneck under Data Scarcity](https://arxiv.org/abs/2511.02496) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Glocal Information Bottleneck for Time Series Imputation](https://arxiv.org/abs/2510.04910) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [gLSTM: Mitigating Over-Squashing by Increasing Storage Capacity](https://arxiv.org/abs/2510.08450) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Structure Learning with Temporal Graph Information Bottleneck for Inductive Representation Learning](https://arxiv.org/abs/2508.14859) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GUARDIAN: Safeguarding LLM Multi-Agent Collaborations with Temporal Graph Modeling](https://arxiv.org/abs/2505.19234) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Graph Information Bottleneck for Multi-Behavior Recommendation](https://doi.org/10.1145/3705328.3748073) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High-Fidelity Decoding Method for Acoustic Data Transmission and Reception of DIFAR Sonobuoy Using Autoencoder](https://doi.org/10.3390/jmse13122402) | 2025 | Journal of Marine Science and Engineering | — | — | Metadata verified | metadata_api |
-| [High-order Interactions Modeling for Interpretable Multi-Agent Q-Learning](https://arxiv.org/abs/2510.20218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hyper-VIB: A Hypernetwork-Enhanced Information Bottleneck Approach for Task-Oriented Communications](https://arxiv.org/abs/2511.15041) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [I$^3$-MRec: Invariant Learning with Information Bottleneck for Incomplete Modality Recommendation](https://doi.org/10.1145/3746027.3755410) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IBEX: Information-Bottleneck-EXplored Coarse-to-Fine Molecular Generation under Limited Data](https://arxiv.org/abs/2508.10775) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IB-GAN: Disentangled Representation Learning with Information Bottleneck Generative Adversarial Networks](https://doi.org/10.1609/aaai.v35i9.16967) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IBNorm: Information-Bottleneck Inspired Normalization for Representation Learning](https://arxiv.org/abs/2510.25262) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Identifying Surgical Instruments in Pedagogical Cataract Surgery Videos through an Optimized Aggregation Network](https://arxiv.org/abs/2501.02618) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inference-Driven Uplink for 6G: Architecture, Principles, and Challenges](https://arxiv.org/abs/2508.09348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InFeR: Informed Failure Resilience in Learned Visual Navigation Control](https://arxiv.org/abs/2510.24680) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InfMasking: Unleashing Synergistic Information by Contrastive Multimodal Interactions](https://arxiv.org/abs/2509.25270) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InfoBFR: Real-World Blind Face Restoration via Information Bottleneck](https://arxiv.org/abs/2501.15443) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InfoBridge: Mutual Information estimation via Bridge Matching](https://arxiv.org/abs/2502.01383) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

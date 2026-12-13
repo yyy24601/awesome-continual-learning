@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [In-Context Preference-Conditioned Pareto Set Learning from Limited Offline Data](https://arxiv.org/abs/2610.21736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Influence of Routing and Speed Limits on Optimal Solutions in Traffic Emission Modeling](https://arxiv.org/abs/2607.00944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information-Theoretic Requirements for Gradient-Based Task Affinity Estimation in Multi-Task Learning](https://arxiv.org/abs/2604.07848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instantaneous Risk Minimization for Secure Integrated Sensing and Communication](https://arxiv.org/abs/2606.03372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instant Software Factories](https://arxiv.org/abs/2610.36254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrated Vessel-Truck Flow Optimization for Reliable and Low-Emission Port Freight Corridors](https://doi.org/10.21203/rs.3.rs-12048216/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Integrating Deep Learning Demand Forecasting with Multi-Objective Optimization for Circular Coffee Supply Chains: A Data-Driven Framework for Cost, Emissions, and Freshness Management](https://arxiv.org/abs/2606.08314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interest Entanglement: The Hidden Barrier to Blind Super-Resolution Optimization](https://arxiv.org/abs/2606.22353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interference-Aware Cross-Application Placement: A Multi-Objective Optimization Approach for Microservice Clusters](https://doi.org/10.1109/icsa66085.2026.00035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intern-S2-Preview: Scientific Agentic Foundation Model](https://arxiv.org/abs/2608.13505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable and Fair Generalized Additive Neural Networks via Multi-objective Learning](https://doi.org/10.1016/j.neunet.2026.109520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Machine Learning for Bioink Design and Printability Prediction](https://doi.org/10.1002/adhm.72050) | 2026 | Advanced Healthcare Materials | — | — | Metadata verified | metadata_api |
@@ -195,12 +204,3 @@
 | [Population-Based Multi-Objective Training of Discriminators for Semi-Supervised GANs](https://arxiv.org/abs/2607.01907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Precision Switching Schedule for Efficient Control Implementations](https://arxiv.org/abs/2603.00616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PredErase: Training-Free Object-and-Effect Removal with Predictive Latent Guidance](https://arxiv.org/abs/2609.00956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predicting Mergeability of Parameter-Efficient Fine-Tuning Updates](https://arxiv.org/abs/2606.19549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Preference-Agile Multi-Objective Optimization for Real-time Vehicle Dispatching](https://arxiv.org/abs/2604.10664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Preference-Conditioned Group-Relative Policy Optimization for Terminally Constrained Multi-Objective Control](https://arxiv.org/abs/2610.41884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Preference Conditioned Multi-Objective Reinforcement Learning: Decomposed, Diversity-Driven Policy Optimization](https://arxiv.org/abs/2602.07764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PreferRec: Learning and Transferring Pareto Preferences for Multi-objective Re-ranking](https://arxiv.org/abs/2603.22073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PreserveReward: Reliable Consistency Reward Modeling for Image Editing via Dual-Teacher On-Policy Self-Distillation](https://arxiv.org/abs/2611.34446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization](https://arxiv.org/abs/2612.15448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Primal--Dual Alternating Neural Learning for Timely Classification with Performance Guarantees](https://arxiv.org/abs/2608.23480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PriMoRetarget: Humanoid Motion Transfer Through Prioritized Motion Retargeting](https://arxiv.org/abs/2610.12642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

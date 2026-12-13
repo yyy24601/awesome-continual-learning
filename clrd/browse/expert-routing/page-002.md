@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training](https://arxiv.org/abs/2612.02354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Autonomous Continual Learning and Knowledge Transfer via Cortex-Inspired Neural Assemblies](https://arxiv.org/abs/2611.11717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Verifier-Guided Explainable Reasoning Framework with Gold-Anchored QLoRA, Task-Aware Mixture-of-Experts, and Group-Relative RLVR](https://arxiv.org/abs/2609.05221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Awakening Dormant Experts:Counterfactual Routing to Mitigate MoE Hallucinations](https://arxiv.org/abs/2604.14246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Wireless World Model for AI-Native 6G Networks](https://arxiv.org/abs/2603.25216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AW-MoE: All-Weather Mixture of Experts for Robust Multi-Modal 3D Object Detection](https://arxiv.org/abs/2603.16261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A.X K1 Technical Report](https://arxiv.org/abs/2601.09200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [D$^3$-MoE:Dual Disentangled Diffusion Mixture-of-Experts for Style-Controllable End-to-End Autonomous Driving](https://arxiv.org/abs/2606.04884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAG-FM: A Foundation Model for Causal Discovery under Heterogeneous Causal Mechanisms](https://arxiv.org/abs/2607.11510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAG-MoE: From Simple Mixture to Structural Aggregation in Mixture-of-Experts](https://arxiv.org/abs/2606.01062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DAIN: Dynamic Agent-Based Interaction Network for Efficient and Collaborative Multimodal Reasoning](https://arxiv.org/abs/2606.30189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DALI: A Workload-Aware Offloading Framework for Efficient MoE Inference on Local PCs](https://arxiv.org/abs/2602.03495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DataCenterGym: A Physics-Grounded Simulator for Multi-Objective Data Center Scheduling](https://doi.org/10.1109/smartcomp69968.2026.00016) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data Scarcity and Model Sparsity: Mixtures-of-Experts Overfit More to Repeated Data](https://arxiv.org/abs/2609.11917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

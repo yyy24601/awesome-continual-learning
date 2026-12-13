@@ -4,13 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Claims Evolve: Evaluating and Enhancing the Robustness of Embedding Models Against Misinformation Edits](https://arxiv.org/abs/2503.03417) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Distributions Shifts: Causal Generalization for Low-Resource Languages](https://arxiv.org/abs/2510.27512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When is a System Discoverable from Data? Discovery Requires Chaos](https://arxiv.org/abs/2511.08860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When is Task Vector Provably Effective for Model Editing? A Generalization Analysis of Nonlinear Transformers](https://arxiv.org/abs/2504.10957) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Semantics Regulate: Rethinking Patch Shuffle and Internal Bias for Generated Image Detection with CLIP](https://arxiv.org/abs/2511.19126) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WHU-STree: A Multi-modal Benchmark Dataset for Street Tree Inventory](https://doi.org/10.1016/j.isprsjprs.2026.02.011) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Why Domain Generalization Fail? A View of Necessity and Sufficiency](https://arxiv.org/abs/2502.10716) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WiCo-MG: Wireless Channel Foundation Model for Multipath Generation via Synesthesia of Machines](https://arxiv.org/abs/2511.15026) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-shot Domain Generalization of Foundational Models for 3D Medical Image Segmentation: An Experimental Study](https://arxiv.org/abs/2503.22862) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Crafting Distribution Shifts for Validation and Training in Single Source Domain Generalization](https://arxiv.org/abs/2409.19774) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalisation via Risk Distribution Matching](https://arxiv.org/abs/2310.18598) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Inference via Style Transfer for Out-of-distribution Generalisation](https://doi.org/10.1145/3580305.3599270) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Domain Ensemble Distillation for Domain Generalization](https://arxiv.org/abs/2211.14058) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization via Contrastive Causal Learning](https://arxiv.org/abs/2210.02655) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-invariant Feature Exploration for Domain Generalization](https://arxiv.org/abs/2207.12020) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Global-Local Regularization Via Distributional Robustness](https://arxiv.org/abs/2203.00553) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -25,15 +30,12 @@
 | [Domain Generalization for Mammography Detection via Multi-style and Multi-view Contrastive Learning](https://arxiv.org/abs/2111.10827) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization under Conditional and Label Shifts via Variational Bayesian Inference](https://arxiv.org/abs/2107.10931) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Specific Bias Filtering for Single Labeled Domain Generalization](https://arxiv.org/abs/2110.00726) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ensemble of averages: Improving model selection and boosting performance in domain generalization](https://arxiv.org/abs/2110.10832) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Classification in Unseen Domains by Episodic Meta-Learning Across Visual Domains](https://arxiv.org/abs/2112.13539) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient Matching for Domain Generalization](https://arxiv.org/abs/2104.09937) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instrumental Variable-Driven Domain Generalization with Unobserved Confounders](https://arxiv.org/abs/2110.01438) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Invariant Information Bottleneck for Domain Generalization](https://arxiv.org/abs/2106.06333) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Iterative Feature Matching: Toward Provable Domain Generalization with Logarithmic Environments](https://arxiv.org/abs/2106.09913) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Representations that Support Robust Transfer of Predictors](https://arxiv.org/abs/2110.09940) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learned Feature Critics for Domain Generalized Semantic Segmentation](https://arxiv.org/abs/2112.13538) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MVDG: A Unified Multi-view Framework for Domain Generalization](https://arxiv.org/abs/2112.12329) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Representations for Covariate Shift](https://arxiv.org/abs/2201.00057) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAND-mask: An Enhanced Gradient Masking Strategy for the Discovery of Invariances in Domain Generalization](https://arxiv.org/abs/2106.02266) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scale Invariant Domain Generalization Image Recapture Detection](https://arxiv.org/abs/2110.03496) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -47,8 +49,6 @@
 | [Improve Unsupervised Domain Adaptation with Mixup Training](https://arxiv.org/abs/2001.00677) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In Search of Lost Domain Generalization](https://arxiv.org/abs/2007.01434) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning explanations that are hard to vary](https://arxiv.org/abs/2009.00329) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Generate Novel Domains for Domain Generalization](https://arxiv.org/abs/2007.03304) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Learn with Variational Information Bottleneck for Domain Generalization](https://arxiv.org/abs/2007.07645) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequential Learning for Domain Generalization](https://arxiv.org/abs/2004.01377) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shape-aware Meta-learning for Generalizing Prostate MRI Segmentation to Unseen Domains](https://arxiv.org/abs/2007.02035) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Risks of Invariant Risk Minimization](https://arxiv.org/abs/2010.05761) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

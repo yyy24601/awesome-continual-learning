@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Temporal Attentive Alignment for Large-Scale Video Domain Adaptation](https://arxiv.org/abs/1907.12743) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A DIRT-T Approach to Unsupervised Domain Adaptation](https://arxiv.org/abs/1802.08735) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Teacher-Student Learning for Unsupervised Domain Adaptation](https://doi.org/10.1109/icassp.2018.8461682) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Augmented Cyclic Adversarial Learning for Low Resource Domain Adaptation](https://arxiv.org/abs/1807.00374) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [A Unified Framework for Domain Adaptation using Metric Learning on Manifolds](https://arxiv.org/abs/1804.10834) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated discovery of characteristic features of phase transitions in many-body localization](https://doi.org/10.1103/physrevb.99.104106) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -13,12 +16,9 @@
 | [Everybody Dance Now](https://arxiv.org/abs/1808.07371) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LSTD: A Low-Shot Transfer Detector for Object Detection](https://arxiv.org/abs/1803.01529) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multidomain Document Layout Understanding using Few Shot Object Detection](https://arxiv.org/abs/1808.07330) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Unsupervised Image-to-Image Translation](https://arxiv.org/abs/1804.04732) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Transport for Multi-source Domain Adaptation under Target Shift](https://arxiv.org/abs/1803.04899) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Recycle-GAN: Unsupervised Video Retargeting](https://arxiv.org/abs/1808.05174) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semi-Supervised Monaural Singing Voice Separation With a Masking Network Trained on Synthetic Mixtures](https://arxiv.org/abs/1812.06087) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Taskonomy: Disentangling Task Transfer Learning](https://arxiv.org/abs/1804.08328) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero-Shot Object Detection](https://arxiv.org/abs/1804.04340) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Discriminative Domain Adaptation](https://arxiv.org/abs/1702.05464) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Associative Domain Adaptation](https://arxiv.org/abs/1708.00938) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoDIAL: Automatic Domain Alignment Layers](https://arxiv.org/abs/1704.08082) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

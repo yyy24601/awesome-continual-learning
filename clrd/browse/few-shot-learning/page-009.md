@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Are Large Language Models Robust Coreference Resolvers?](https://arxiv.org/abs/2305.14489) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey of Deep Visual Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2303.09253) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey on Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2304.08130) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey On Few-shot Knowledge Graph Completion with Structural and Commonsense Knowledge](https://arxiv.org/abs/2301.01172) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Systematic Evaluation and Benchmark for Embedding-Aware Generative Models: Features, Models, and Any-shot Scenarios](https://arxiv.org/abs/2302.04060) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Theory of Human-Like Few-Shot Learning](https://arxiv.org/abs/2301.01047) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AttenWalker: Unsupervised Long-Document Question Answering via Attention-based Graph Walking](https://arxiv.org/abs/2305.02235) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AugGPT: Leveraging ChatGPT for Text Data Augmentation](https://arxiv.org/abs/2302.13007) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Augmenting Iterative Trajectory for Bilevel Optimization: Methodology, Analysis and Extensions](https://arxiv.org/abs/2303.16397) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AuthentiSense: A Scalable Behavioral Biometrics Authentication Scheme using Few-Shot Learning for Mobile Platforms](https://arxiv.org/abs/2302.02740) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automated Few-shot Classification with Instruction-Finetuned Language Models](https://arxiv.org/abs/2305.12576) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AutoWS: Automated Weak Supervision Framework for Text Classification](https://arxiv.org/abs/2302.03297) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Weak Supervision Approach for Few-Shot Aspect Based Sentiment](https://arxiv.org/abs/2305.11979) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BeamSense: Rethinking Wireless Sensing with MU-MIMO Wi-Fi Beamforming Feedback](https://doi.org/10.1016/j.comnet.2024.111020) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CancerGPT: Few-shot Drug Pair Synergy Prediction using Large Pre-trained Language Models](https://arxiv.org/abs/2304.10946) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal Interventions-based Few-Shot Named Entity Recognition](https://arxiv.org/abs/2305.01914) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Channel Phase Processing in Wireless Networks for Human Activity Recognition](https://doi.org/10.1016/j.iot.2023.100960) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLIP-guided Prototype Modulating for Few-shot Action Recognition](https://arxiv.org/abs/2303.02982) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLR-GAM: Contrastive Point Cloud Learning with Guided Augmentation and Feature Mapping](https://arxiv.org/abs/2302.14306) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -63,7 +79,6 @@
 | [HMSN: Hyperbolic Self-Supervised Learning by Clustering with Ideal Prototypes](https://arxiv.org/abs/2305.10926) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Images in Language Space: Exploring the Suitability of Large Language Models for Vision &amp; Language Tasks](https://arxiv.org/abs/2305.13782) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Implicit Geometry and Interaction Embeddings Improve Few-Shot Molecular Property Prediction](https://arxiv.org/abs/2302.02055) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Few-Shot Generalization by Exploring and Exploiting Auxiliary Data](https://arxiv.org/abs/2302.00674) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Few-Shot Inductive Learning on Temporal Knowledge Graphs using Confidence-Augmented Reinforcement Learning](https://arxiv.org/abs/2304.00613) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Few-Shot Learning for Talking Face System with TTS Data Augmentation](https://arxiv.org/abs/2303.05322) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Large Language Models for Clinical Named Entity Recognition via Prompt Engineering](https://arxiv.org/abs/2303.16416) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -74,8 +89,6 @@
 | [KG-ECO: Knowledge Graph Enhanced Entity Correction for Query Rewriting](https://arxiv.org/abs/2302.10454) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge-augmented Few-shot Visual Relation Detection](https://arxiv.org/abs/2303.05342) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Language Models are Few-shot Learners for Prognostic Prediction](https://arxiv.org/abs/2302.12692) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Language Quantized AutoEncoders: Towards Unsupervised Text-Image Alignment](https://arxiv.org/abs/2302.00902) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Large Language Models Are Latent Variable Models: Explaining and Finding Good Demonstrations for In-Context Learning](https://arxiv.org/abs/2301.11916) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Layer Grafted Pre-training: Bridging Contrastive Learning And Masked Image Modeling For Label-Efficient Representations](https://arxiv.org/abs/2302.14138) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning More Discriminative Local Descriptors for Few-shot Learning](https://arxiv.org/abs/2305.08721) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to detect an animal sound from five examples](https://doi.org/10.1016/j.ecoinf.2023.102258) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -91,7 +104,6 @@
 | [MasakhaNEWS: News Topic Classification for African languages](https://arxiv.org/abs/2304.09972) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MaskDiff: Modeling Mask Distribution with Diffusion Probabilistic Model for Few-Shot Instance Segmentation](https://arxiv.org/abs/2303.05105) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mask-guided BERT for Few Shot Text Classification](https://doi.org/10.1016/j.neucom.2024.128576) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Album: Multi-domain Meta-Dataset for Few-Shot Image Classification](https://arxiv.org/abs/2302.08909) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-DM: Applications of Diffusion Models on Few-Shot Learning](https://arxiv.org/abs/2305.08092) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaGAD: Meta Representation Adaptation for Few-Shot Graph Anomaly Detection](https://arxiv.org/abs/2305.10668) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-learning approaches for few-shot learning: A survey of recent advances](https://arxiv.org/abs/2303.07502) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -101,12 +113,10 @@
 | [Meta-World Conditional Neural Processes](https://arxiv.org/abs/2302.10320) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MixPro: Simple yet Effective Data Augmentation for Prompt-based Learning](https://arxiv.org/abs/2304.09402) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture of Soft Prompts for Controllable Data Generation](https://arxiv.org/abs/2303.01580) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal C4: An Open, Billion-scale Corpus of Images Interleaved with Text](https://arxiv.org/abs/2304.06939) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-view Vision-Prompt Fusion Network: Can 2D Pre-trained Model Boost 3D Point Cloud Data-scarce Learning?](https://arxiv.org/abs/2304.10224) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Attention Memory](https://arxiv.org/abs/2302.09422) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ODOR: The ICPR2022 ODeuropa Challenge on Olfactory Object Recognition](https://doi.org/10.1109/icpr56361.2022.9956542) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Codex Prompt Engineering for OCL Generation: An Empirical Study](https://arxiv.org/abs/2303.16244) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Fits All:Power General Time Series Analysis by Pretrained LM](https://arxiv.org/abs/2302.11939) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Opportunities and Challenges of Foundation Models for Geospatial Artificial Intelligence](https://arxiv.org/abs/2304.06798) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Out-of-distribution Few-shot Learning For Edge Devices without Model Fine-tuning](https://arxiv.org/abs/2304.06309) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [P3DC-Shot: Prior-Driven Discrete Data Calibration for Nearest-Neighbor Few-Shot Classification](https://arxiv.org/abs/2301.00740) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -114,7 +124,6 @@
 | [Parameter-Efficient Cross-lingual Transfer of Vision and Language Models via Translation-based Alignment](https://arxiv.org/abs/2305.03510) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Plug-and-Play Multilingual Few-shot Spoken Words Recognition](https://arxiv.org/abs/2305.03058) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [point2vec for Self-Supervised Representation Learning on Point Clouds](https://arxiv.org/abs/2303.16570) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PointGPT: Auto-regressively Generative Pre-training from Point Clouds](https://arxiv.org/abs/2305.11487) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pre-Finetuning for Few-Shot Emotional Speech Recognition](https://doi.org/10.21437/interspeech.2023-136) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prismer: A Vision-Language Model with Multi-Task Experts](https://arxiv.org/abs/2303.02506) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototype Adaption and Projection for Few- and Zero-shot 3D Point Cloud Semantic Segmentation](https://doi.org/10.1109/tip.2023.3279660) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -161,17 +170,9 @@
 | [Breaking Immutable: Information-Coupled Prototype Elaboration for Few-Shot Object Detection](https://arxiv.org/abs/2211.14782) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangle and Remerge: Interventional Knowledge Distillation for Few-Shot Object Detection from A Conditional Causal Perspective](https://arxiv.org/abs/2208.12681) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-shot Fine-grained Image Classification via Multi-Frequency Neighborhood and Double-cross Modulation](https://arxiv.org/abs/2207.08547) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-shot Object Counting and Detection](https://arxiv.org/abs/2207.10988) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-Shot Object Detection by Knowledge Distillation Using Bag-of-Visual-Words Representations](https://arxiv.org/abs/2207.12049) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-grained Few-shot Recognition by Deep Object Parsing](https://arxiv.org/abs/2207.07110) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Cross-Image Object Semantic Relation in Transformer for Few-Shot Fine-Grained Image Classification](https://arxiv.org/abs/2207.00784) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Less than Few: Self-Shot Video Instance Segmentation](https://arxiv.org/abs/2204.08874) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Faceted Distillation of Base-Novel Commonality for Few-shot Object Detection](https://arxiv.org/abs/2207.11184) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Few-Shot Object Detection on a Multi-Domain Benchmark](https://arxiv.org/abs/2207.11169) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Time-rEversed diffusioN tEnsor Transformer: A new TENET of Few-Shot Object Detection](https://arxiv.org/abs/2210.16897) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VizWiz-FewShot: Locating Objects in Images Taken by People With Visual Impairments](https://arxiv.org/abs/2207.11810) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapting Language Models for Zero-shot Learning by Meta-tuning on Dataset and Prompt Collections](https://arxiv.org/abs/2104.04670) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AirDet: Few-Shot Detection without Fine-tuning for Autonomous Exploration](https://doi.org/10.1007/978-3-031-19842-7_25) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Empirical Survey of Data Augmentation for Limited Data Learning in NLP](https://arxiv.org/abs/2106.07499) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Deep Learning for Low-Shot Object Detection](https://arxiv.org/abs/2112.02814) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compositional Fine-Grained Low-Shot Learning](https://arxiv.org/abs/2105.10438) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -181,7 +182,6 @@
 | [Do Prompt-Based Models Really Understand the Meaning of their Prompts?](https://arxiv.org/abs/2109.01247) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entailment as Few-Shot Learner](https://arxiv.org/abs/2104.14690) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fantastically Ordered Prompts and Where to Find Them: Overcoming Few-Shot Prompt Order Sensitivity](https://arxiv.org/abs/2104.08786) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-Shot Video Object Detection](https://arxiv.org/abs/2104.14805) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Free Lunch for Few-shot Learning: Distribution Calibration](https://arxiv.org/abs/2101.06395) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generating Datasets with Pretrained Language Models](https://arxiv.org/abs/2104.07540) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GPT3Mix: Leveraging Large-scale Language Models for Text Augmentation](https://arxiv.org/abs/2104.08826) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

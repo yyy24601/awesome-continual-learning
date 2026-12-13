@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Matrix Moment and Concentration Inequalities for Martingales and Ergodic Markov Chains with Applications in Statistical Learning](https://arxiv.org/abs/2508.04327) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [M-estimation for Gaussian processes with time-inhomogeneous drifts from high-frequency data](https://arxiv.org/abs/2508.01164) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mitigating loss of variance in ensemble data assimilation: machine learning-based and distance-free localization](https://arxiv.org/abs/2506.13362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model Error Covariance Estimation for Weak Constraint Data Assimilation](https://arxiv.org/abs/2504.17900) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Modewise Additive Factor Model for Matrix Time Series](https://arxiv.org/abs/2512.25025) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Modular Robot and Landmark Localisation Using Relative Bearing Measurements](https://arxiv.org/abs/2507.18070) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multidimensional Distributional Neural Network Output Demonstrated in Super-Resolution of Surface Wind Speed](https://arxiv.org/abs/2508.16686) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Nearly Optimal Robust Covariance and Scatter Matrix Estimation Beyond Gaussians](https://arxiv.org/abs/2502.06564) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Error Covariance Estimation for Precise LiDAR Localization](https://arxiv.org/abs/2501.02558) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Numerical study of high-dimensional covariance estimation and localization for data assimilation](https://arxiv.org/abs/2508.18299) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Corruption-Robustness in Performative Reinforcement Learning](https://arxiv.org/abs/2505.05609) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Covariance Estimation in Nonsmooth Stochastic Approximation](https://arxiv.org/abs/2502.05305) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Covariance Matrix Estimation in Sketched Newton Methods](https://arxiv.org/abs/2502.07114) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Purely Private Covariance Estimation](https://arxiv.org/abs/2510.26717) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Estimation of Anisotropic Covariance Functions on Compact Two-Point Homogeneous Spaces](https://arxiv.org/abs/2507.03723) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Bounds for Tyler&#x27;s M-Estimator for Elliptical Distributions](https://arxiv.org/abs/2510.13751) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -120,7 +133,6 @@
 | [A Parameter-Free Two-Bit Covariance Estimator with Improved Operator Norm Error Rate](https://arxiv.org/abs/2308.16059) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Application of fused graphical lasso to statistical inference for multiple sparse precision matrices](https://arxiv.org/abs/2303.01326) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Simple Method for Predicting Covariance Matrices of Financial Returns](https://arxiv.org/abs/2305.19484) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Spectral Algorithm for List-Decodable Covariance Estimation in Relative Frobenius Norm](https://arxiv.org/abs/2305.00966) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Covariance Estimation for Multi-group Matrix-variate Data](https://arxiv.org/abs/2302.09211) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Better and Simpler Lower Bounds for Differentially Private Statistical Estimation](https://arxiv.org/abs/2310.06289) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Catoni: Sharper Rates for Heavy-Tailed and Robust Mean Estimation](https://arxiv.org/abs/2311.13010) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -144,7 +156,6 @@
 | [Efficient estimation of structural VARs with higher-order moments](https://arxiv.org/abs/2310.08173) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Electromagnetic Information Theory-Based Statistical Channel Model for Improved Channel Estimation](https://arxiv.org/abs/2310.12446) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ellipsoid fitting up to constant via empirical covariance estimation](https://arxiv.org/abs/2307.10941) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimating Noise Correlations Across Continuous Conditions With Wishart Processes](https://arxiv.org/abs/2308.11824) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Bayesian High-Dimensional Gaussian Graphical Model Estimation](https://arxiv.org/abs/2308.02713) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast, Sample-Efficient, Affine-Invariant Private Mean and Covariance Estimation for Subgaussian Distributions](https://arxiv.org/abs/2301.12250) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Functional Principal Component Analysis for Continuous non-Gaussian, Truncated, and Discrete Functional Data](https://arxiv.org/abs/2306.15084) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -158,12 +169,9 @@
 | [Model-Agnostic Covariate-Assisted Inference on Partially Identified Causal Effects](https://arxiv.org/abs/2310.08115) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model-assisted analysis of covariance estimators for stepped wedge cluster randomized experiments](https://doi.org/10.1111/sjos.12755) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multifidelity Covariance Estimation via Regression on the Manifold of Symmetric Positive Definite Matrices](https://arxiv.org/abs/2307.12438) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Near-Optimal Algorithms for Gaussians with Huber Contamination: Mean Estimation and Linear Regression](https://arxiv.org/abs/2312.01547) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Block Cholesky Decomposition for Sparse Inverse Covariance Estimation](https://arxiv.org/abs/2308.09256) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online covariance estimation for stochastic gradient descent under Markovian sampling](https://arxiv.org/abs/2308.01481) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Robust Mean Estimation](https://arxiv.org/abs/2310.15932) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Private and Robust Bandits](https://arxiv.org/abs/2302.02526) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Consistency of Maximum Likelihood Estimation of Probabilistic Principal Component Analysis](https://arxiv.org/abs/2311.05046) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Utility of Equal Batch Sizes for Inference in Stochastic Gradient Descent](https://arxiv.org/abs/2303.07706) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Unified Adaptive Black-Litterman Mean-Variance Portfolio Management](https://arxiv.org/abs/2307.03391) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimization of the Generalized Covariance Estimator in Noncausal Processes](https://arxiv.org/abs/2306.14653) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -171,10 +179,8 @@
 | [Privately Customizing Prefinetuning to Better Match User Data in Federated Learning](https://arxiv.org/abs/2302.09042) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Radar Clutter Covariance Estimation: A Nonlinear Spectral Shrinkage Approach](https://arxiv.org/abs/2302.02045) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Random matrix theory and nested clustered portfolios on Mexican markets](https://doi.org/10.1142/s0129183124500980) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust covariance estimation with missing values and cell-wise contamination](https://arxiv.org/abs/2306.00752) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust empirical risk minimization via Newton&#x27;s method](https://arxiv.org/abs/2301.13192) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust estimation of position-dependent anisotropic diffusivity tensors from stochastic trajectories](https://doi.org/10.1021/acs.jpcb.3c00670.) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Mean Estimation Without Moments for Symmetric Distributions](https://arxiv.org/abs/2302.10844) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust variance-regularized risk minimization with concomitant scaling](https://arxiv.org/abs/2301.11584) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RSSI-based Localization with Adaptive Noise Covariance Estimation for Resilient Multi-Agent Formations](https://arxiv.org/abs/2303.11800) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semi-Parametric Inference for Doubly Stochastic Spatial Point Processes: An Approximate Penalized Poisson Likelihood Approach](https://arxiv.org/abs/2306.06756) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [What is the super-sample covariance? A fresh perspective for second-order shear statistics](https://doi.org/10.1051/0004-6361/202346225) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accurate Cooperative Sensor Fusion by Parameterized Covariance Generation for Sensing and Localization Pipelines in CAVs](https://arxiv.org/abs/2209.03306) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Algorithmic Gaussianization through Sketching: Converting Data into Sub-gaussian Random Designs](https://arxiv.org/abs/2206.10291) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A roadmap to cosmological parameter analysis with third-order shear statistics II: Analytic covariance estimate](https://doi.org/10.1051/0004-6361/202245652) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bandits Corrupted by Nature: Lower Bounds on Regret and Robust Optimistic Algorithm](https://arxiv.org/abs/2203.03186) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Control Variates for optimal covariance estimation with pairs of simulations and surrogates](https://doi.org/10.1093/mnras/stac1837) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Byzantine-Robust Online and Offline Distributed Reinforcement Learning](https://arxiv.org/abs/2206.00165) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cluster-Robust Estimators for Bivariate Mixed-Effects Meta-Regression](https://arxiv.org/abs/2203.02234) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compositional Covariance Shrinkage and Regularised Partial Correlations](https://arxiv.org/abs/2212.00496) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

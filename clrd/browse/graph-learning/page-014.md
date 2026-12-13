@@ -4,12 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Adaptive Neighborhood for Advancing Temporal Interaction Graph Modeling](https://arxiv.org/abs/2406.11891) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Higher-Order Temporal H-Index for Evolving Networks](https://arxiv.org/abs/2305.16001) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Deep Nonnegative Matrix Factorization for Community Detection](https://arxiv.org/abs/2311.02357) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DistTGL: Distributed Memory-Based Temporal Graph Neural Network Training](https://arxiv.org/abs/2307.07649) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Neural Networks for temporal graphs: State of the art, open challenges, and opportunities](https://arxiv.org/abs/2302.01018) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HGWaveNet: A Hyperbolic Graph Neural Network for Temporal Link Prediction](https://doi.org/10.1145/3543507.3583455) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM4DyG: Can Large Language Models Solve Spatial-Temporal Problems on Dynamic Graphs?](https://arxiv.org/abs/2310.17110) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SUREL+: Moving from Walks to Sets for Scalable Subgraph-based Graph Representation Learning](https://doi.org/10.14778/3611479.3611499) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TIGER: Temporal Interaction Graph Embedding with Restarts](https://arxiv.org/abs/2302.06057) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Better Dynamic Graph Learning: New Architecture and Unified Library](https://arxiv.org/abs/2303.13047) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Using Motif Transitions for Temporal Graph Generation](https://doi.org/10.1145/3580305.3599540) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Self-supervised Riemannian GNN with Time Varying Curvature for Temporal Graph Learning](https://doi.org/10.1145/3511808.3557222) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Viral Marketing-Based Model For Opinion Dynamics in Online Social Networks](https://arxiv.org/abs/2202.03573) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -141,7 +144,6 @@
 | [Deep Multi-View Spatial-Temporal Network for Taxi Demand Prediction](https://arxiv.org/abs/1802.08714) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion Scattering Transforms on Graphs](https://arxiv.org/abs/1806.08829) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Graph CNN for Learning on Point Clouds](https://arxiv.org/abs/1801.07829) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Factorizable Net: An Efficient Subgraph-based Framework for Scene Graph Generation](https://arxiv.org/abs/1806.11538) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FastGCN: Fast Learning with Graph Convolutional Networks via Importance Sampling](https://arxiv.org/abs/1801.10247) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GaAN: Gated Attention Networks for Learning on Large and Spatiotemporal Graphs](https://arxiv.org/abs/1803.07294) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GAMENet: Graph Augmented MEmory Networks for Recommending Medication Combination](https://arxiv.org/abs/1809.01852) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -151,7 +153,6 @@
 | [Graph Convolutional Neural Networks for Web-Scale Recommender Systems](https://doi.org/10.1145/3219819.3219890) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Convolution over Pruned Dependency Trees Improves Relation Extraction](https://arxiv.org/abs/1809.10185) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Neural Networks: A Review of Methods and Applications](https://arxiv.org/abs/1812.08434) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph R-CNN for Scene Graph Generation](https://arxiv.org/abs/1808.00191) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-to-Sequence Learning using Gated Graph Neural Networks](https://arxiv.org/abs/1806.09835) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Powerful are Graph Neural Networks?](https://arxiv.org/abs/1810.00826) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperGCN: A New Method of Training Graph Convolutional Networks on Hypergraphs](https://arxiv.org/abs/1809.02589) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -161,7 +162,6 @@
 | [Jointly Multiple Events Extraction via Attention-based Graph Information Aggregation](https://doi.org/10.18653/v1/d18-1156) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large-Scale Learnable Graph Convolutional Networks](https://doi.org/10.1145/3219819.3219947) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Deep Generative Models of Graphs](https://arxiv.org/abs/1803.03324) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Human-Object Interactions by Graph Parsing Neural Networks](https://arxiv.org/abs/1808.07962) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MILE: A Multi-Level Framework for Scalable Graph Embedding](https://arxiv.org/abs/1802.09612) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modeling polypharmacy side effects with graph convolutional networks](https://doi.org/10.1093/bioinformatics/bty294) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MolGAN: An implicit generative model for small molecular graphs](https://arxiv.org/abs/1805.11973) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

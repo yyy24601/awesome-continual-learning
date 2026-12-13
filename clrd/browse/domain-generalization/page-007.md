@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Depth-Sensitive Soft Suppression with RGB-D Inter-Modal Stylization Flow for Domain Generalization Semantic Segmentation](https://arxiv.org/abs/2505.07050) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Description and Discussion on DCASE 2025 Challenge Task 2: First-shot Unsupervised Anomalous Sound Detection for Machine Condition Monitoring](https://arxiv.org/abs/2506.10097) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DGAR: A Unified Domain Generalization Framework for RF-Based Human Activity Recognition](https://arxiv.org/abs/2503.17667) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DG-DETR: Toward Domain Generalized Detection Transformer](https://doi.org/10.1016/j.patrec.2025.11.023) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DGFamba: Learning Flow Factorized State Space for Visual Domain Generalization](https://arxiv.org/abs/2504.08019) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DG-MVP: 3D Domain Generalization via Multiple Views of Point Clouds for Classification](https://arxiv.org/abs/2504.12456) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DGSAM: Domain Generalization via Individual Sharpness-Aware Minimization](https://arxiv.org/abs/2503.23430) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DGSense: A Domain Generalization Framework for Wireless Sensing](https://arxiv.org/abs/2502.08155) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DGS-Net: Distillation-Guided Gradient Surgery for CLIP Fine-Tuning in AI-Generated Image Detection](https://arxiv.org/abs/2511.13108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DGSSA: Domain generalization with structural and stylistic augmentation for retinal vessel segmentation](https://arxiv.org/abs/2501.03466) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diagnostic Performance of Universal-Learning Ultrasound AI Across Multiple Organs and Tasks: the UUSIC25 Challenge](https://arxiv.org/abs/2512.17279) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [HyperHELM: Hyperbolic Hierarchy Encoding for mRNA Language Modeling](https://arxiv.org/abs/2509.24655) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [iCLP: Large Language Model Reasoning with Implicit Cognition Latent Planning](https://arxiv.org/abs/2512.24014) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IELDG: Suppressing Domain-Specific Noise with Inverse Evolution Layers for Domain Generalized Semantic Segmentation](https://arxiv.org/abs/2508.19604) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IMAGINE-E: Image Generation Intelligence Evaluation of State-of-the-art Text-to-Image Models](https://arxiv.org/abs/2501.13920) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [iMedic: Towards Smartphone-based Self-Auscultation Tool for AI-Powered Pediatric Respiratory Assessment](https://arxiv.org/abs/2504.15743) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Generalization in MRI-Based Deep Learning Models for Total Knee Replacement Prediction](https://doi.org/10.1109/icbme68496.2025.11392492) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Medical Reasoning with Curriculum-Aware Reinforcement Learning](https://arxiv.org/abs/2505.19213) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ImprovNet -- Generating Controllable Musical Improvisations with Iterative Corruption Refinement](https://arxiv.org/abs/2502.04522) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In-Context Curiosity: Distilling Exploration for Decision-Pretrained Transformers on Bandit Tasks](https://arxiv.org/abs/2510.00347) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In-Context Parametric Inference: Point or Distribution Estimators?](https://arxiv.org/abs/2502.11617) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information-Dense Reasoning for Efficient and Auditable Security Alert Triage](https://arxiv.org/abs/2512.08169) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

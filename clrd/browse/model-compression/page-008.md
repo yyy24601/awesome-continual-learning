@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TM-BSN: Triangular-Masked Blind-Spot Network for Real-World Self-Supervised Image Denoising](https://arxiv.org/abs/2604.04484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ToaSt: Token Channel Selection and Structured Pruning for Efficient ViT](https://arxiv.org/abs/2602.15720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Token-level Response-visual Attention Guidance for Multimodal LLMs Knowledge Distillation](https://arxiv.org/abs/2607.02593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ToolFG: Towards Well-Grounded Fine-Grained Image Classification](https://arxiv.org/abs/2606.02518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -143,7 +144,6 @@
 | [Binarized Convolutional Neural Networks with Separable Filters for Efficient Hardware Acceleration](https://arxiv.org/abs/1707.04693) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CondenseNet: An Efficient DenseNet using Learned Group Convolutions](https://arxiv.org/abs/1711.09224) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DarkRank: Accelerating Deep Metric Learning via Cross Sample Similarities Transfer](https://arxiv.org/abs/1707.01220) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Driven Sparse Structure Selection for Deep Neural Networks](https://arxiv.org/abs/1707.01213) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Free Knowledge Distillation For Deep Neural Networks](https://arxiv.org/abs/1710.07535) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning with Low Precision by Half-wave Gaussian Quantization](https://arxiv.org/abs/1702.00953) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepRebirth: Accelerating Deep Neural Network Execution on Mobile Devices](https://arxiv.org/abs/1708.04728) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

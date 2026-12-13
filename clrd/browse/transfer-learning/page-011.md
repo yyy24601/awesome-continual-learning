@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Robust Predictive Modeling Under Unseen Data Distribution Shifts: A Methodological Commentary](https://arxiv.org/abs/2503.03399) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Weight Imprinting: Insights from Neural Collapse and Proxy-Based Aggregation](https://arxiv.org/abs/2503.14572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RoHan: Robust Hand Detection in Operation Room](https://arxiv.org/abs/2501.08115) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Role of Mixup in Topological Persistence Based Knowledge Distillation for Wearable Sensor Data](https://doi.org/10.1109/jsen.2024.3517653) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [R+R: Security Vulnerability Dataset Quality Is Critical](https://arxiv.org/abs/2503.06387) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RuCCoD: Towards Automated ICD Coding in Russian](https://arxiv.org/abs/2502.21263) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Russo-Ukrainian war disinformation detection in suspicious Telegram channels](https://arxiv.org/abs/2503.05707) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +198,9 @@
 | [Meta Self-Learning for Multi-Source Domain Adaptation: A Benchmark](https://arxiv.org/abs/2108.10840) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Cross-stained Segmentation from Renal Biopsy Images Using Multi-level Adversarial Learning](https://arxiv.org/abs/2002.08587) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Prediction-Time Batch Normalization for Robustness under Covariate Shift](https://arxiv.org/abs/2006.10963) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instance Adaptive Self-Training for Unsupervised Domain Adaptation](https://arxiv.org/abs/2008.12197) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rectifying Pseudo Label Learning via Uncertainty Estimation for Domain Adaptive Semantic Segmentation](https://arxiv.org/abs/2003.03773) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tent: Fully Test-time Adaptation by Entropy Minimization](https://arxiv.org/abs/2006.10726) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Transfer Learning with Graph Neural Networks for Short-Term Highway Traffic Forecasting](https://arxiv.org/abs/2004.08038) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Latent Space Translation Network](https://arxiv.org/abs/2003.09149) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Drop to Adapt: Learning Discriminative Features for Unsupervised Domain Adaptation](https://arxiv.org/abs/1910.05562) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Transfer Learning via Adversarial Domain Adaptation with Graph Convolution](https://arxiv.org/abs/1909.01541) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Attentive Alignment for Large-Scale Video Domain Adaptation](https://arxiv.org/abs/1907.12743) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A DIRT-T Approach to Unsupervised Domain Adaptation](https://arxiv.org/abs/1802.08735) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adversarial Teacher-Student Learning for Unsupervised Domain Adaptation](https://doi.org/10.1109/icassp.2018.8461682) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
