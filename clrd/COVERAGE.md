@@ -4,23 +4,23 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 
 | Metric | Count |
 |---|---:|
-| records | 8,427 |
-| metadata verified | 7,545 |
-| identity review | 261 |
+| records | 8,994 |
+| metadata verified | 8,133 |
+| identity review | 268 |
 | venue review | 85 |
-| venue unresolved | 247 |
-| year unknown | 138 |
-| arxiv id | 7,581 |
+| venue unresolved | 244 |
+| year unknown | 135 |
+| arxiv id | 8,171 |
 | doi | 351 |
-| paper url | 8,316 |
+| paper url | 8,886 |
 
 ## Venue labels (provisional)
 
 | Name | Count |
 |---|---:|
-| arXiv | 6282 |
+| arXiv | 6852 |
 | CVPR | 287 |
-| (unresolved) | 247 |
+| (unresolved) | 244 |
 | NeurIPS | 232 |
 | ICML | 213 |
 | ICLR | 199 |
@@ -308,37 +308,41 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | 1993 | 2 |
 | 1994 | 1 |
 | 1995 | 3 |
-| 1996 | 3 |
+| 1996 | 4 |
 | 1997 | 3 |
 | 1999 | 1 |
-| 2000 | 2 |
-| 2002 | 3 |
+| 2000 | 3 |
+| 2002 | 5 |
+| 2003 | 1 |
 | 2004 | 1 |
-| 2009 | 1 |
-| 2010 | 2 |
-| 2011 | 1 |
-| 2012 | 2 |
-| 2013 | 7 |
-| 2014 | 2 |
-| 2015 | 4 |
-| 2016 | 14 |
-| 2017 | 27 |
-| 2018 | 53 |
-| 2019 | 108 |
-| 2020 | 501 |
+| 2005 | 2 |
+| 2007 | 6 |
+| 2008 | 1 |
+| 2009 | 6 |
+| 2010 | 7 |
+| 2011 | 8 |
+| 2012 | 10 |
+| 2013 | 23 |
+| 2014 | 15 |
+| 2015 | 33 |
+| 2016 | 68 |
+| 2017 | 88 |
+| 2018 | 193 |
+| 2019 | 327 |
+| 2020 | 500 |
 | 2021 | 615 |
 | 2022 | 236 |
 | 2023 | 1100 |
 | 2024 | 1245 |
 | 2025 | 2018 |
 | 2026 | 2329 |
-| unknown | 138 |
+| unknown | 135 |
 
 ## Sources (overlapping)
 
 | Name | Count |
 |---|---:|
-| arXiv | 7445 |
+| arXiv | 8035 |
 | xialeiliu/Awesome-Incremental-Learning | 1005 |
 | yyy24601/awesome-continual-learning | 599 |
 | lywang3081/Awesome-Continual-Learning | 512 |
