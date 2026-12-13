@@ -1,0 +1,37 @@
+name: CLRD development branch refresh
+on:
+  push:
+    branches: [clrd-automation]
+    paths: ['clrd/refresh_request.json']
+permissions:
+  contents: read
+concurrency:
+  group: clrd-development-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'yyy24601/awesome-continual-learning' && github.ref == 'refs/heads/clrd-automation'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate catalog before update
+        run: python -m unittest discover -s clrd -p 'test_*.py' -v
+      - name: Import recent public metadata
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
+        run: |
+          python clrd/clrd.py refresh --sources arxiv,crossref,dblp,semantic,openreview,openalex,enrich --terms "continual learning|incremental learning|lifelong learning|catastrophic forgetting" --pages 2 --crossref 25 --budget-seconds 600
+          python -m unittest discover -s clrd -p 'test_*.py' -v
+      - name: Save verified metadata on development branch only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add clrd/data/catalog.jsonl clrd/data/status.json clrd/data/coverage_history.jsonl clrd/COVERAGE.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'Import bounded recent public bibliographic metadata'
+            git push origin HEAD:refs/heads/clrd-automation
+          fi
