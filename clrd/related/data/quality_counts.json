@@ -1,0 +1,35 @@
+{
+  "CLRD": {
+    "stored_records": 8994,
+    "provider_verified_records": 8206,
+    "identity_conflict_records": 290,
+    "verified_nonconflicting_records": 8061,
+    "verified_nonconflicting_title_groups": 8060,
+    "title_groups_with_arxiv_or_doi": 8058
+  },
+  "RRL": {
+    "stored_records": 25415,
+    "provider_verified_records": 24989,
+    "identity_conflict_records": 704,
+    "verified_nonconflicting_records": 24610,
+    "verified_nonconflicting_title_groups": 24610,
+    "title_groups_with_arxiv_or_doi": 24593
+  },
+  "Mechanism": {
+    "stored_records": 20383,
+    "provider_verified_records": 19847,
+    "identity_conflict_records": 253,
+    "verified_nonconflicting_records": 19756,
+    "verified_nonconflicting_title_groups": 19756,
+    "title_groups_with_arxiv_or_doi": 19725
+  },
+  "ALL": {
+    "stored_records": 52716,
+    "provider_verified_records": 50966,
+    "identity_conflict_records": 1224,
+    "verified_nonconflicting_records": 50374,
+    "verified_nonconflicting_title_groups": 49302,
+    "title_groups_with_arxiv_or_doi": 49252
+  },
+  "method": "ALL counts physical core + related catalog rows once. Per-library memberships overlap. Groups require provider metadata verification, nonempty normalized title, no existing identity flag or incompatible identifiers across both catalogs. Exact-title groups are a conservative proxy, not certified distinct or relevant works. Different titles without shared IDs may still duplicate."
+}
