@@ -1,41 +1,11 @@
 {
-  "arxiv_id": 1558,
-  "audit": {
-    "arxiv_pending": 0,
-    "ccf_rank_matches": 1578,
-    "checked_this_run": {
-      "Crossref": 100,
-      "arXiv": 1558
-    },
-    "crossref_pending": 2572,
-    "errors": {},
-    "explicit_exact_matches": 1510,
-    "icore_rank_matches": 1452,
-    "rank_note": "Provisional match against attributed 2026 transcription; not independently validated official ranking.",
-    "records": 2672,
-    "run_utc": "2026-12-13T01:56:06.732709+00:00",
-    "states": {
-      "Crossref": {
-        "matched": 97,
-        "not_found": 2,
-        "title_conflict": 1,
-        "unattempted": 2572
-      },
-      "arXiv": {
-        "matched": 1413,
-        "title_conflict": 145,
-        "unattempted": 1114
-      }
-    },
-    "warning": "Exact bibliographic matches are not full-text verification. Unresolved or conflicting records retained.",
-    "with_explicit_audit": 1658
-  },
+  "arxiv_id": 2497,
   "doi": 346,
-  "identity_review": 217,
-  "metadata_verified": 1534,
-  "paper_url": 2529,
+  "identity_review": 222,
+  "metadata_verified": 2472,
+  "paper_url": 3444,
   "raw_seed_records": 4245,
-  "records": 2672,
+  "records": 3587,
   "scope": "all venues, no rank filter",
   "source_counts": {
     "ContinualAI/continual-learning-papers": 329,
@@ -52,7 +22,7 @@
     "UConn-DSIS/Survey-of-Continual-Learning-on-Graphs": 10,
     "Wang-ML-Lab/llm-continual-learning-survey": 205,
     "YuyangSunshine/Awesome-Continual-learning-of-Vision-Language-Models": 96,
-    "arXiv": 1413,
+    "arXiv": 2352,
     "erfanMhi/awesome-continual-representation-learning": 3,
     "feifeiobama/Awesome-Continual-Learning": 324,
     "jhairgallardo/awesome-continual-self-supervised-learning": 117,
@@ -66,107 +36,37 @@
     "yyy24601/awesome-continual-learning": 599
   },
   "sources": {
-    "Crossref-enrichment": {
-      "checked": 25,
-      "complete": false,
-      "matched": 6,
-      "note": "bounded enrichment"
-    },
-    "OpenAlex": {
-      "complete": false,
-      "skipped": "no free API key configured"
-    },
     "arXiv": {
       "complete": false,
       "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 200
+      "parsed": 1000
     },
     "crossref:catastrophic forgetting": {
-      "complete": true,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 17
-    },
-    "crossref:continual learning": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 3
-    },
-    "crossref:incremental learning": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 2
-    },
-    "crossref:lifelong learning": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 0
-    },
-    "dblp:catastrophic forgetting": {
-      "complete": false,
-      "error_type": "JSONDecodeError",
-      "http_status": null
-    },
-    "dblp:continual learning": {
-      "complete": false,
-      "error_type": "JSONDecodeError",
-      "http_status": null
-    },
-    "dblp:incremental learning": {
-      "complete": false,
-      "error_type": "JSONDecodeError",
-      "http_status": null
-    },
-    "dblp:lifelong learning": {
-      "complete": false,
-      "error_type": "JSONDecodeError",
-      "http_status": null
-    },
-    "openreview:catastrophic forgetting": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 1
-    },
-    "openreview:continual learning": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 2
-    },
-    "openreview:incremental learning": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 0
-    },
-    "openreview:lifelong learning": {
-      "complete": false,
-      "note": "complete only within this query/page budget; not exhaustive literature coverage",
-      "parsed": 0
-    },
-    "semantic:catastrophic forgetting": {
       "complete": false,
       "skipped": "provider rate limit or time budget"
     },
-    "semantic:continual learning": {
+    "crossref:class incremental learning": {
+      "complete": false,
+      "skipped": "provider rate limit or time budget"
+    },
+    "crossref:continual learning": {
       "complete": false,
       "error_type": "HTTPError",
       "http_status": 429
     },
-    "semantic:incremental learning": {
-      "complete": false,
-      "skipped": "provider rate limit or time budget"
-    },
-    "semantic:lifelong learning": {
+    "crossref:lifelong learning": {
       "complete": false,
       "skipped": "provider rate limit or time budget"
     }
   },
   "terms": [
     "continual learning",
-    "incremental learning",
     "lifelong learning",
+    "class incremental learning",
     "catastrophic forgetting"
   ],
   "venue_counts": {
-    "(unresolved)": 320,
+    "(unresolved)": 318,
     "27th Conference of the Oriental COCOSDA International Committee for the Co-ordination and Standardisation of Speech Databases and Assessment Techniques (O-COCOSDA)": 2,
     "30th European Signal Processing Conference (EUSIPCO)": 1,
     "A preliminary version of this work was presented at the Federated L": 1,
@@ -187,7 +87,7 @@
     "Advanced Engineering Informatics": 1,
     "Alexander and Cem Karaoguz. Cognitive Computation": 1,
     "Anastasiia Usmanova, FranÃ§ois Portet, Philippe Lalanda and German V": 1,
-    "Andreas S. Tolias. arXiv": 2,
+    "Andreas S. Tolias. arXiv": 1,
     "Applications of Evolutionary Computation": 1,
     "Applied Intelligence": 1,
     "Applied Sciences": 1,
@@ -435,19 +335,18 @@
     "Zenodo preprint": 1,
     "and Christian Henning": 1,
     "and Eden Belouadah": 1,
-    "arXiv": 459,
+    "arXiv": 1377,
     "arXiv21": 1,
     "arXiv22": 3,
     "arXiv23": 7,
     "bioRxiv": 1
   },
   "venue_review": 85,
-  "venue_unresolved": 320,
-  "version": "3.0",
+  "venue_unresolved": 318,
   "warning": "Provisional candidates; no rank, venue, citation or open-access exclusion. Source coverage is not proof of exhaustiveness.",
   "window": [
-    "2026-11-08",
-    "2026-12-13"
+    "2026-01-01",
+    "2026-06-30"
   ],
   "year_counts": {
     "1980": 1,
@@ -474,14 +373,14 @@
     "2016": 14,
     "2017": 27,
     "2018": 53,
-    "2019": 109,
+    "2019": 108,
     "2020": 182,
     "2021": 195,
     "2022": 236,
     "2023": 285,
     "2024": 447,
     "2025": 414,
-    "2026": 487,
+    "2026": 1403,
     "unknown": 180
   },
   "year_unknown": 180

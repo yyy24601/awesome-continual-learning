@@ -4,22 +4,22 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 
 | Metric | Count |
 |---|---:|
-| records | 2,672 |
-| metadata verified | 1,534 |
-| identity review | 217 |
+| records | 3,587 |
+| metadata verified | 2,472 |
+| identity review | 222 |
 | venue review | 85 |
-| venue unresolved | 320 |
+| venue unresolved | 318 |
 | year unknown | 180 |
-| arxiv id | 1,558 |
+| arxiv id | 2,497 |
 | doi | 346 |
-| paper url | 2,529 |
+| paper url | 3,444 |
 
 ## Venue labels (provisional)
 
 | Name | Count |
 |---|---:|
-| arXiv | 459 |
-| (unresolved) | 320 |
+| arXiv | 1377 |
+| (unresolved) | 318 |
 | CVPR | 287 |
 | NeurIPS | 232 |
 | ICML | 213 |
@@ -96,7 +96,6 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | PRL | 2 |
 | IEEE Computational Intelligence Magazine | 2 |
 | Trends in Cognitive Sciences | 2 |
-| Andreas S. Tolias. arXiv | 2 |
 | ACM MM 22 | 2 |
 | Technical Report | 1 |
 | Advanced Engineering Informatics | 1 |
@@ -258,15 +257,19 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | ICMLW 19 | 1 |
 | Lecture Notes in Computer Science (Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) | 1 |
 | Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) | 1 |
+| Andreas S. Tolias. arXiv | 1 |
+| Yun Fu. arXiv | 1 |
 | Frontiers in Neurorobotics | 1 |
 | Synthesis Lectures on Artificial Intelligence and Machine Learning | 1 |
 | Jiwon Kim. arXiv | 1 |
 | Applications of Evolutionary Computation | 1 |
+| Yan Liu. arXiv | 1 |
 | PLoS ONE | 1 |
 | Frontiers of Computer Science | 1 |
 | PNAS | 1 |
 | Continual Learning and Deep Networks Workshop at the Neural Information Processing System Conference | 1 |
 | ACCV Workshop | 1 |
+| Jeff Dean. arXiv | 1 |
 | Conference on Biomimetic and Biohybrid Systems | 1 |
 | Frontiers in Psychology | 1 |
 | IEEE 55th International Midwest Symposium on Circuits and Systems (MWSCAS) | 1 |
@@ -286,10 +289,7 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | Alexander and Cem Karaoguz. Cognitive Computation | 1 |
 | David JC. Neural computation | 1 |
 | ACM MM2021 | 1 |
-| Yan Liu. arXiv | 1 |
-| Jeff Dean. arXiv | 1 |
 | ACM MM 23 | 1 |
-| Yun Fu. arXiv | 1 |
 | Laurent Itti. arXiv | 1 |
 | CVPRW 21 | 1 |
 
@@ -321,21 +321,21 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | 2016 | 14 |
 | 2017 | 27 |
 | 2018 | 53 |
-| 2019 | 109 |
+| 2019 | 108 |
 | 2020 | 182 |
 | 2021 | 195 |
 | 2022 | 236 |
 | 2023 | 285 |
 | 2024 | 447 |
 | 2025 | 414 |
-| 2026 | 487 |
+| 2026 | 1403 |
 | unknown | 180 |
 
 ## Sources (overlapping)
 
 | Name | Count |
 |---|---:|
-| arXiv | 1413 |
+| arXiv | 2352 |
 | xialeiliu/Awesome-Incremental-Learning | 1005 |
 | yyy24601/awesome-continual-learning | 599 |
 | lywang3081/Awesome-Continual-Learning | 512 |
@@ -363,16 +363,3 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | PepperJao/Survey-for-Continual-Learning-with-Domain-Shift | 3 |
 
 No venue is an exclusion criterion. Rank matches, where available, are provisional descriptive metadata; consult the original official directory.
-
-## Metadata audit (V3)
-
-| Metric | Count |
-|---|---:|
-| with explicit audit | 1658 |
-| explicit exact matches | 1510 |
-| arxiv pending | 0 |
-| crossref pending | 2572 |
-| ccf rank matches | 1578 |
-| icore rank matches | 1452 |
-
-Rank matches are provisional, derived from the attributed 2026 transcriptions. No ranking-based exclusions.
