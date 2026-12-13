@@ -1,1088 +1,548 @@
 {
   "events": [
     {
-      "provider": "arxiv",
-      "reported_total": 344,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "866bf3f90e482031329766c4",
-      "topic": "model-merging"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 385,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "892ce4a4ea89c70ca116dba1",
-      "topic": "information-theory"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 438,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "bc8a393924226e4fb7a92ec8",
-      "topic": "bayesian-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1868,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "c254c71142313cb11251534f",
-      "topic": "distribution-alignment"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 707,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "071d8441ce08e24c16661ab8",
-      "topic": "gradient-conflict"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 363,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "0fec2409f5d87a14b2448339",
-      "topic": "transferability-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 3240,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "27a7e6c6b02090638018a75c",
-      "topic": "representation-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 2233,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "34ad43b8bc5f9ff977c0ec4c",
-      "topic": "uncertainty-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 404,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "608e7a305f24be0a2bff4854",
-      "topic": "representation-similarity"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 258,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "9091f0678884197cf7cc647a",
-      "topic": "prototype-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 2385,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "b901194838599376ebd5616a",
-      "topic": "expert-routing"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 22,
-      "returned": 22,
-      "scanned": 22,
-      "state": "complete",
-      "task": "e13897241bc544834c6c700f",
-      "topic": "metric-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1581,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "e560b5efeb6eb7911225dd25",
-      "topic": "parameter-efficient-adaptation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 272,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "ed8477d5173341e7007435c0",
-      "topic": "covariance-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1480,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "fe83f94f9570d80bea5e8e90",
-      "topic": "model-compression"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 344,
-      "returned": 144,
-      "scanned": 144,
-      "state": "complete",
-      "task": "866bf3f90e482031329766c4",
-      "topic": "model-merging"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 385,
-      "returned": 185,
-      "scanned": 185,
-      "state": "complete",
-      "task": "892ce4a4ea89c70ca116dba1",
-      "topic": "information-theory"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 438,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "bc8a393924226e4fb7a92ec8",
-      "topic": "bayesian-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1868,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "c254c71142313cb11251534f",
-      "topic": "distribution-alignment"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 707,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "071d8441ce08e24c16661ab8",
-      "topic": "gradient-conflict"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 363,
-      "returned": 163,
-      "scanned": 163,
-      "state": "complete",
-      "task": "0fec2409f5d87a14b2448339",
-      "topic": "transferability-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 3240,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "27a7e6c6b02090638018a75c",
-      "topic": "representation-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 2233,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "34ad43b8bc5f9ff977c0ec4c",
-      "topic": "uncertainty-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 404,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "608e7a305f24be0a2bff4854",
-      "topic": "representation-similarity"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 258,
-      "returned": 58,
-      "scanned": 58,
-      "state": "complete",
-      "task": "9091f0678884197cf7cc647a",
-      "topic": "prototype-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 2385,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "b901194838599376ebd5616a",
-      "topic": "expert-routing"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1581,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "e560b5efeb6eb7911225dd25",
-      "topic": "parameter-efficient-adaptation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 272,
-      "returned": 72,
-      "scanned": 72,
-      "state": "complete",
-      "task": "ed8477d5173341e7007435c0",
-      "topic": "covariance-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1480,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "fe83f94f9570d80bea5e8e90",
-      "topic": "model-compression"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 438,
-      "returned": 38,
-      "scanned": 38,
-      "state": "complete",
-      "task": "bc8a393924226e4fb7a92ec8",
-      "topic": "bayesian-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1868,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "c254c71142313cb11251534f",
-      "topic": "distribution-alignment"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 25,
-      "returned": 25,
-      "scanned": 25,
-      "state": "complete",
-      "task": "f4beb261dcaaae8711576054",
-      "topic": "metric-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 263,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "e929bf7957457324c1f90a83",
-      "topic": "information-theory"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 296,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "f6ac886ce7e04da2d7adf0a1",
-      "topic": "model-merging"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 707,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "071d8441ce08e24c16661ab8",
-      "topic": "gradient-conflict"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 3240,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "27a7e6c6b02090638018a75c",
-      "topic": "representation-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 2233,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "34ad43b8bc5f9ff977c0ec4c",
-      "topic": "uncertainty-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 404,
-      "returned": 4,
-      "scanned": 4,
-      "state": "complete",
-      "task": "608e7a305f24be0a2bff4854",
-      "topic": "representation-similarity"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 2385,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "b901194838599376ebd5616a",
-      "topic": "expert-routing"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1581,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "e560b5efeb6eb7911225dd25",
-      "topic": "parameter-efficient-adaptation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1480,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "fe83f94f9570d80bea5e8e90",
-      "topic": "model-compression"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1868,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "c254c71142313cb11251534f",
-      "topic": "distribution-alignment"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 101,
-      "returned": 101,
-      "scanned": 101,
-      "state": "complete",
-      "task": "1b45782857aefb0e0a0794fe",
-      "topic": "covariance-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 158,
-      "returned": 158,
-      "scanned": 158,
-      "state": "complete",
-      "task": "2076ba19216941a3ea151457",
-      "topic": "transferability-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 197,
-      "returned": 197,
-      "scanned": 197,
-      "state": "complete",
-      "task": "2147ad079400f6aea86cf691",
-      "topic": "prototype-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 468,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "10ffd7d97fcf3ff1f1dd3358",
-      "topic": "bayesian-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 263,
-      "returned": 63,
-      "scanned": 63,
-      "state": "complete",
-      "task": "e929bf7957457324c1f90a83",
-      "topic": "information-theory"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 296,
-      "returned": 96,
-      "scanned": 96,
-      "state": "complete",
-      "task": "f6ac886ce7e04da2d7adf0a1",
-      "topic": "model-merging"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 40,
-      "returned": 40,
-      "scanned": 40,
-      "state": "complete",
-      "task": "0be40e0b074015664c693a3c",
-      "topic": "metric-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 707,
-      "returned": 107,
-      "scanned": 107,
-      "state": "complete",
-      "task": "071d8441ce08e24c16661ab8",
-      "topic": "gradient-conflict"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 3240,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "27a7e6c6b02090638018a75c",
-      "topic": "representation-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 2233,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "34ad43b8bc5f9ff977c0ec4c",
-      "topic": "uncertainty-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 2385,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "b901194838599376ebd5616a",
-      "topic": "expert-routing"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1581,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "e560b5efeb6eb7911225dd25",
-      "topic": "parameter-efficient-adaptation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1480,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "fe83f94f9570d80bea5e8e90",
-      "topic": "model-compression"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1868,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "c254c71142313cb11251534f",
-      "topic": "distribution-alignment"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 274,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "4f2f5ddd62867e7ff0e3a91c",
-      "topic": "representation-similarity"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 468,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "10ffd7d97fcf3ff1f1dd3358",
-      "topic": "bayesian-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 80,
-      "returned": 80,
-      "scanned": 80,
-      "state": "complete",
-      "task": "49deb23721489498a2d7b41e",
-      "topic": "covariance-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 190,
-      "returned": 190,
-      "scanned": 190,
-      "state": "complete",
-      "task": "77169fcd476f1d22278d867d",
-      "topic": "prototype-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 107,
-      "returned": 107,
-      "scanned": 107,
-      "state": "complete",
-      "task": "a2f0ec49f4c9ae7ad7c774a0",
-      "topic": "transferability-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 189,
-      "returned": 189,
-      "scanned": 189,
-      "state": "complete",
-      "task": "2d894f34dad42d48e64a085a",
-      "topic": "information-theory"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 174,
-      "returned": 174,
-      "scanned": 174,
-      "state": "complete",
-      "task": "33f3e994d855b15780abbc9e",
-      "topic": "model-merging"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 42,
-      "returned": 42,
-      "scanned": 42,
-      "state": "complete",
-      "task": "95b77b384032eb75fdf5c759",
-      "topic": "metric-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 3240,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "27a7e6c6b02090638018a75c",
-      "topic": "representation-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 2233,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "34ad43b8bc5f9ff977c0ec4c",
-      "topic": "uncertainty-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 2385,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "b901194838599376ebd5616a",
-      "topic": "expert-routing"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1581,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "e560b5efeb6eb7911225dd25",
-      "topic": "parameter-efficient-adaptation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1480,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "fe83f94f9570d80bea5e8e90",
-      "topic": "model-compression"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1868,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "c254c71142313cb11251534f",
-      "topic": "distribution-alignment"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 591,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "97195722ed74aa70cdcd65a2",
-      "topic": "gradient-conflict"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 274,
-      "returned": 74,
-      "scanned": 74,
-      "state": "complete",
-      "task": "4f2f5ddd62867e7ff0e3a91c",
-      "topic": "representation-similarity"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 468,
-      "returned": 68,
-      "scanned": 68,
-      "state": "complete",
-      "task": "10ffd7d97fcf3ff1f1dd3358",
-      "topic": "bayesian-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 157,
-      "returned": 157,
-      "scanned": 157,
-      "state": "complete",
-      "task": "9236a520b4d4baf1ed13e84a",
-      "topic": "prototype-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 86,
-      "returned": 86,
-      "scanned": 86,
-      "state": "complete",
-      "task": "be221993982d6e69abfaddbb",
-      "topic": "covariance-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 106,
-      "returned": 106,
-      "scanned": 106,
-      "state": "complete",
-      "task": "fff9f43711f481a558d29a0c",
-      "topic": "transferability-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 34,
-      "returned": 34,
-      "scanned": 34,
-      "state": "complete",
-      "task": "210b4d2c320b057f4b6536a0",
-      "topic": "model-merging"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 153,
-      "returned": 153,
-      "scanned": 153,
-      "state": "complete",
-      "task": "7aa2ffabf41cf69f1e945ce7",
-      "topic": "information-theory"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 73,
-      "returned": 73,
-      "scanned": 73,
-      "state": "complete",
-      "task": "1464595ebf322b83e133dcdf",
-      "topic": "metric-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 3240,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "27a7e6c6b02090638018a75c",
-      "topic": "representation-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 2233,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "34ad43b8bc5f9ff977c0ec4c",
-      "topic": "uncertainty-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 2385,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "b901194838599376ebd5616a",
-      "topic": "expert-routing"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1581,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "e560b5efeb6eb7911225dd25",
-      "topic": "parameter-efficient-adaptation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1480,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "fe83f94f9570d80bea5e8e90",
-      "topic": "model-compression"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1868,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "c254c71142313cb11251534f",
-      "topic": "distribution-alignment"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 591,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "97195722ed74aa70cdcd65a2",
-      "topic": "gradient-conflict"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 215,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "0586df71a13a97ea582debe3",
-      "topic": "representation-similarity"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 412,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "a1c46e8676f22f8a9772be6f",
-      "topic": "bayesian-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 123,
-      "returned": 123,
-      "scanned": 123,
-      "state": "complete",
-      "task": "1f38e7639ba65abe486e89be",
-      "topic": "prototype-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 65,
-      "returned": 65,
-      "scanned": 65,
-      "state": "complete",
-      "task": "23efb4d768185d1b932806d1",
-      "topic": "covariance-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 89,
-      "returned": 89,
-      "scanned": 89,
-      "state": "complete",
-      "task": "fe17216be0c207d7f93b3344",
-      "topic": "transferability-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 12,
-      "returned": 12,
-      "scanned": 12,
-      "state": "complete",
-      "task": "c5b75ed50fc3e92bcd0849b9",
-      "topic": "model-merging"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 135,
-      "returned": 135,
-      "scanned": 135,
-      "state": "complete",
-      "task": "da43d3b12be56d688aa12eca",
-      "topic": "information-theory"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 69,
-      "returned": 69,
-      "scanned": 69,
-      "state": "complete",
-      "task": "8aba5417a0965a3f7383cf7e",
-      "topic": "metric-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 3240,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "27a7e6c6b02090638018a75c",
-      "topic": "representation-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 2233,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "34ad43b8bc5f9ff977c0ec4c",
-      "topic": "uncertainty-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 2385,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "b901194838599376ebd5616a",
-      "topic": "expert-routing"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1581,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "e560b5efeb6eb7911225dd25",
-      "topic": "parameter-efficient-adaptation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1480,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "fe83f94f9570d80bea5e8e90",
-      "topic": "model-compression"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1868,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "c254c71142313cb11251534f",
-      "topic": "distribution-alignment"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 591,
-      "returned": 191,
-      "scanned": 191,
-      "state": "complete",
-      "task": "97195722ed74aa70cdcd65a2",
-      "topic": "gradient-conflict"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 215,
+      "provider": "openalex",
+      "reported_total": 19684,
       "returned": 15,
-      "scanned": 15,
-      "state": "complete",
-      "task": "0586df71a13a97ea582debe3",
-      "topic": "representation-similarity"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 412,
-      "returned": 200,
       "scanned": 200,
       "state": "partial",
-      "task": "a1c46e8676f22f8a9772be6f",
-      "topic": "bayesian-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 80,
-      "returned": 80,
-      "scanned": 80,
-      "state": "complete",
-      "task": "29adf11f274c52b20710aaf8",
-      "topic": "transferability-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 98,
-      "returned": 98,
-      "scanned": 98,
-      "state": "complete",
-      "task": "852113a15d1a958a8ff38225",
-      "topic": "prototype-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 72,
-      "returned": 72,
-      "scanned": 72,
-      "state": "complete",
-      "task": "f40c3dc67756390df943f117",
-      "topic": "covariance-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 7,
-      "returned": 7,
-      "scanned": 7,
-      "state": "complete",
-      "task": "5dbbccfe9b07bca88db7c5a6",
-      "topic": "model-merging"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 126,
-      "returned": 126,
-      "scanned": 126,
-      "state": "complete",
-      "task": "e60a60f590f6bc0ec4e579b6",
-      "topic": "information-theory"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 76,
-      "returned": 76,
-      "scanned": 76,
-      "state": "complete",
-      "task": "862d8954e8c34b3a0c3ff895",
-      "topic": "metric-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 3240,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "27a7e6c6b02090638018a75c",
-      "topic": "representation-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 2233,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "34ad43b8bc5f9ff977c0ec4c",
-      "topic": "uncertainty-estimation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 2385,
-      "returned": 200,
-      "scanned": 200,
-      "state": "partial",
-      "task": "b901194838599376ebd5616a",
-      "topic": "expert-routing"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1581,
-      "returned": 181,
-      "scanned": 181,
-      "state": "complete",
-      "task": "e560b5efeb6eb7911225dd25",
-      "topic": "parameter-efficient-adaptation"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 1480,
-      "returned": 80,
-      "scanned": 80,
-      "state": "complete",
-      "task": "fe83f94f9570d80bea5e8e90",
+      "task": "03490e4fd5d3b2fa0d0bd114",
       "topic": "model-compression"
     },
     {
-      "provider": "arxiv",
-      "reported_total": 1868,
-      "returned": 200,
+      "provider": "openalex",
+      "reported_total": 28727,
+      "returned": 26,
       "scanned": 200,
       "state": "partial",
-      "task": "c254c71142313cb11251534f",
-      "topic": "distribution-alignment"
+      "task": "08588608182ff54d4ee9e4ab",
+      "topic": "parameter-efficient-adaptation"
     },
     {
-      "provider": "arxiv",
-      "reported_total": 388,
-      "returned": 200,
+      "provider": "openalex",
+      "reported_total": 3238,
+      "returned": 4,
       "scanned": 200,
       "state": "partial",
-      "task": "480bfebdb85a084b8a06125c",
+      "task": "173c2d7a8af49ab2ed58ff67",
+      "topic": "prototype-learning"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 1244,
+      "returned": 6,
+      "scanned": 200,
+      "state": "partial",
+      "task": "2021dfd76bd53dd26bf23701",
       "topic": "gradient-conflict"
     },
     {
-      "provider": "arxiv",
-      "reported_total": 412,
-      "returned": 12,
-      "scanned": 12,
-      "state": "complete",
-      "task": "a1c46e8676f22f8a9772be6f",
-      "topic": "bayesian-learning"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 176,
-      "returned": 176,
-      "scanned": 176,
-      "state": "complete",
-      "task": "61c98c3b8800c4da52301c34",
-      "topic": "representation-similarity"
-    },
-    {
-      "provider": "arxiv",
-      "reported_total": 69,
-      "returned": 69,
-      "scanned": 69,
-      "state": "complete",
-      "task": "3dcf3f5240994ef331cbaf9b",
+      "provider": "openalex",
+      "reported_total": 205,
+      "returned": 25,
+      "scanned": 200,
+      "state": "partial",
+      "task": "2bb462b0df0931cc81849a7c",
       "topic": "covariance-estimation"
     },
     {
-      "provider": "arxiv",
-      "reported_total": 67,
-      "returned": 67,
-      "scanned": 67,
+      "provider": "openalex",
+      "reported_total": 1,
+      "returned": 0,
+      "scanned": 1,
       "state": "complete",
-      "task": "6b6dbbba3559360ebfe0687d",
+      "task": "2fc627c224104afdef3f61f1",
+      "topic": "representation-similarity"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 27654,
+      "returned": 18,
+      "scanned": 200,
+      "state": "partial",
+      "task": "39f077aedcdbde9f3ef55efc",
+      "topic": "uncertainty-estimation"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 21292,
+      "returned": 5,
+      "scanned": 200,
+      "state": "partial",
+      "task": "3cf71a158bb955fc60b280ab",
       "topic": "transferability-estimation"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 1138,
+      "returned": 4,
+      "scanned": 200,
+      "state": "partial",
+      "task": "e62ca53a21c20c00bbf3c1c5",
+      "topic": "metric-learning"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 6149,
+      "returned": 15,
+      "scanned": 200,
+      "state": "partial",
+      "task": "36ca5fc2a7f68961c0f07a00",
+      "topic": "distribution-alignment"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 4013,
+      "returned": 21,
+      "scanned": 200,
+      "state": "partial",
+      "task": "417eadd599a97b4cf907a87f",
+      "topic": "model-merging"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 923,
+      "returned": 19,
+      "scanned": 200,
+      "state": "partial",
+      "task": "4a7fde9d88caec0f6c9bdfe8",
+      "topic": "information-theory"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 6571,
+      "returned": 13,
+      "scanned": 200,
+      "state": "partial",
+      "task": "abbef4e33a8c700a17262243",
+      "topic": "bayesian-learning"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 4154,
+      "returned": 21,
+      "scanned": 200,
+      "state": "partial",
+      "task": "0cfcc98eedf15c5c089b52b3",
+      "topic": "expert-routing"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 175,
+      "returned": 16,
+      "scanned": 175,
+      "state": "complete",
+      "task": "1131867b28a9370843e7dbec",
+      "topic": "model-compression"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 12795,
+      "returned": 30,
+      "scanned": 200,
+      "state": "partial",
+      "task": "12cdd18e796e0b4562a7721a",
+      "topic": "parameter-efficient-adaptation"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 2337,
+      "returned": 17,
+      "scanned": 200,
+      "state": "partial",
+      "task": "3fbf4a64a1b31cf97b2446db",
+      "topic": "gradient-conflict"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 1859,
+      "returned": 8,
+      "scanned": 200,
+      "state": "partial",
+      "task": "552192e402a59d800dcb8bcc",
+      "topic": "uncertainty-estimation"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 3933,
+      "returned": 20,
+      "scanned": 200,
+      "state": "partial",
+      "task": "5af4c06d97757199fdf3ca2d",
+      "topic": "prototype-learning"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 5279,
+      "returned": 34,
+      "scanned": 200,
+      "state": "partial",
+      "task": "76c5eeea38f3e807f6cd2672",
+      "topic": "representation-similarity"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 412,
+      "returned": 23,
+      "scanned": 200,
+      "state": "partial",
+      "task": "841ed6f2c2a45d1aa2d85fb8",
+      "topic": "covariance-estimation"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 48138,
+      "returned": 32,
+      "scanned": 200,
+      "state": "partial",
+      "task": "8df4508d5345754695d00224",
+      "topic": "representation-learning"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 308,
+      "returned": 18,
+      "scanned": 200,
+      "state": "partial",
+      "task": "e3e0c663da99c23731b747fa",
+      "topic": "transferability-estimation"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 1988,
+      "returned": 7,
+      "scanned": 200,
+      "state": "partial",
+      "task": "fa2b1e93160d51995eb5df6a",
+      "topic": "metric-learning"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 18761,
+      "returned": 38,
+      "scanned": 200,
+      "state": "partial",
+      "task": "51544db1b49ceabf747314b6",
+      "topic": "distribution-alignment"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 1069,
+      "returned": 4,
+      "scanned": 200,
+      "state": "partial",
+      "task": "b049ad5560fecd1338a957e7",
+      "topic": "model-merging"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 10513,
+      "returned": 23,
+      "scanned": 200,
+      "state": "partial",
+      "task": "c7d032424cd7111e3de9b254",
+      "topic": "bayesian-learning"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 9004,
+      "returned": 25,
+      "scanned": 200,
+      "state": "partial",
+      "task": "ca2aa014a4fac086ec110ec1",
+      "topic": "information-theory"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 40888,
+      "returned": 2,
+      "scanned": 200,
+      "state": "partial",
+      "task": "004431c2d1716c108089908d",
+      "topic": "covariance-estimation"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 17816,
+      "returned": 3,
+      "scanned": 200,
+      "state": "partial",
+      "task": "09b4c0486d38b939d01cdc5a",
+      "topic": "model-compression"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 376397,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1ae32c1baf16707156c22900",
+      "topic": "prototype-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 29578,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1d98534a18dee8a052cc6748",
+      "topic": "representation-similarity"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 3533,
+      "returned": 15,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1f95339b0fda1f6a0cf614ce",
+      "topic": "expert-routing"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 97433,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "208512b204510c25412da922",
+      "topic": "uncertainty-estimation"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 8909,
+      "returned": 30,
+      "scanned": 200,
+      "state": "partial",
+      "task": "21fb0a18be7bdf2578584a70",
+      "topic": "expert-routing"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 1217,
+      "returned": 8,
+      "scanned": 200,
+      "state": "partial",
+      "task": "33e4d9a846d53aa4c44cbd13",
+      "topic": "model-compression"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 24176,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "3ab21887f7c37d8565921af5",
+      "topic": "transferability-estimation"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 108192,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "54055f5cb70ae1e961a950e6",
+      "topic": "parameter-efficient-adaptation"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 385706,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "563a1783441faad659aaa0cd",
+      "topic": "metric-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 296563,
+      "returned": 5,
+      "scanned": 200,
+      "state": "partial",
+      "task": "6c94ecc8f9d6582592e1c65d",
+      "topic": "gradient-conflict"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 233,
+      "returned": 22,
+      "scanned": 200,
+      "state": "partial",
+      "task": "6cdbc3ae6cc58d8fe2ee5554",
+      "topic": "prototype-learning"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 62312,
+      "returned": 44,
+      "scanned": 200,
+      "state": "partial",
+      "task": "71374aff3d7ad547586ab92a",
+      "topic": "gradient-conflict"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 8231,
+      "returned": 21,
+      "scanned": 200,
+      "state": "partial",
+      "task": "7bc040fc5c0c45bb5e044e7d",
+      "topic": "uncertainty-estimation"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 387733,
+      "returned": 2,
+      "scanned": 200,
+      "state": "partial",
+      "task": "a7e20255a2533bb759a915c8",
+      "topic": "representation-learning"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 28727,
+      "returned": 26,
+      "scanned": 200,
+      "state": "partial",
+      "task": "af42b70fb380cdc7ab50abaf",
+      "topic": "parameter-efficient-adaptation"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 1292,
+      "returned": 18,
+      "scanned": 200,
+      "state": "partial",
+      "task": "b54e88039d465c93c9f6b1e6",
+      "topic": "representation-similarity"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 97194,
+      "returned": 34,
+      "scanned": 200,
+      "state": "partial",
+      "task": "b8f0824e708a7e51c5eaf8cd",
+      "topic": "representation-learning"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 449,
+      "returned": 16,
+      "scanned": 200,
+      "state": "partial",
+      "task": "cc7d9f2994f236440c5d13af",
+      "topic": "covariance-estimation"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 1369,
+      "returned": 14,
+      "scanned": 200,
+      "state": "partial",
+      "task": "f37b84509050d2b163163b91",
+      "topic": "transferability-estimation"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 242974,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "2eababd3adf7865316055986",
+      "topic": "model-merging"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 64617,
+      "returned": 5,
+      "scanned": 200,
+      "state": "partial",
+      "task": "6252f70b65452121027d0992",
+      "topic": "distribution-alignment"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 204188,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "a15014ebe31629a498d33e2d",
+      "topic": "information-theory"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 168669,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "b96db45b646738dc10419102",
+      "topic": "bayesian-learning"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 13403,
+      "returned": 14,
+      "scanned": 200,
+      "state": "partial",
+      "task": "f7fa788d6b199a72e9f75cd9",
+      "topic": "distribution-alignment"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 1676,
+      "returned": 7,
+      "scanned": 200,
+      "state": "partial",
+      "task": "f94e4db4261e2a99b7150d18",
+      "topic": "model-merging"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 1999,
+      "returned": 20,
+      "scanned": 200,
+      "state": "partial",
+      "task": "346574614b2eb35e1659adfd",
+      "topic": "metric-learning"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 4438,
+      "returned": 25,
+      "scanned": 200,
+      "state": "partial",
+      "task": "1378658fc4e647fccf5a3a64",
+      "topic": "information-theory"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 5203,
+      "returned": 12,
+      "scanned": 200,
+      "state": "partial",
+      "task": "7c966dfd2deb08b347a9ed64",
+      "topic": "bayesian-learning"
+    },
+    {
+      "provider": "crossref",
+      "reported_total": 76330,
+      "returned": 0,
+      "scanned": 200,
+      "state": "partial",
+      "task": "0292f4727f53d0919b3c10cd",
+      "topic": "covariance-estimation"
+    },
+    {
+      "provider": "openalex",
+      "reported_total": 10463,
+      "returned": 23,
+      "scanned": 200,
+      "state": "partial",
+      "task": "2874515fbb8fe0a08dab0e5a",
+      "topic": "expert-routing"
     }
   ],
-  "mechanism_records": 19777,
-  "metadata_verified": 42096,
+  "mechanism_records": 20383,
+  "metadata_verified": 42760,
   "note": "Completion is per provider/query/date-window. Partial, split, capped and failed tasks are not counted as complete. This is not an estimate of total literature recall.",
   "query_coverage": {
     "bayesian-learning|arxiv": {
@@ -1100,9 +560,9 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 2,
-      "partial": 2,
-      "pending": 76,
+      "pages": 3,
+      "partial": 3,
+      "pending": 75,
       "planned": 78,
       "returned": 5,
       "split": 0
@@ -1111,11 +571,11 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 0,
-      "partial": 0,
-      "pending": 78,
+      "pages": 3,
+      "partial": 3,
+      "pending": 75,
       "planned": 78,
-      "returned": 0,
+      "returned": 48,
       "split": 0
     },
     "covariance-estimation|arxiv": {
@@ -1133,22 +593,22 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 2,
-      "partial": 2,
-      "pending": 193,
+      "pages": 4,
+      "partial": 4,
+      "pending": 191,
       "planned": 195,
-      "returned": 1,
+      "returned": 3,
       "split": 0
     },
     "covariance-estimation|openalex": {
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 0,
-      "partial": 0,
-      "pending": 195,
+      "pages": 3,
+      "partial": 3,
+      "pending": 192,
       "planned": 195,
-      "returned": 0,
+      "returned": 64,
       "split": 0
     },
     "distribution-alignment|arxiv": {
@@ -1166,22 +626,22 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 2,
-      "partial": 2,
-      "pending": 115,
+      "pages": 3,
+      "partial": 3,
+      "pending": 114,
       "planned": 117,
-      "returned": 7,
+      "returned": 12,
       "split": 0
     },
     "distribution-alignment|openalex": {
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 0,
-      "partial": 0,
-      "pending": 117,
+      "pages": 3,
+      "partial": 3,
+      "pending": 114,
       "planned": 117,
-      "returned": 0,
+      "returned": 67,
       "split": 0
     },
     "domain-adaptation|arxiv": {
@@ -1265,22 +725,22 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 2,
-      "partial": 2,
-      "pending": 193,
+      "pages": 3,
+      "partial": 3,
+      "pending": 192,
       "planned": 195,
-      "returned": 1,
+      "returned": 31,
       "split": 0
     },
     "expert-routing|openalex": {
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 1,
-      "partial": 1,
-      "pending": 194,
+      "pages": 4,
+      "partial": 4,
+      "pending": 191,
       "planned": 195,
-      "returned": 58,
+      "returned": 117,
       "split": 0
     },
     "federated-learning|arxiv": {
@@ -1364,22 +824,22 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 2,
-      "partial": 2,
-      "pending": 193,
+      "pages": 3,
+      "partial": 3,
+      "pending": 192,
       "planned": 195,
-      "returned": 5,
+      "returned": 10,
       "split": 0
     },
     "gradient-conflict|openalex": {
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 0,
-      "partial": 0,
-      "pending": 195,
+      "pages": 3,
+      "partial": 3,
+      "pending": 192,
       "planned": 195,
-      "returned": 0,
+      "returned": 67,
       "split": 0
     },
     "graph-learning|arxiv": {
@@ -1430,9 +890,9 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 2,
-      "partial": 2,
-      "pending": 76,
+      "pages": 3,
+      "partial": 3,
+      "pending": 75,
       "planned": 78,
       "returned": 1,
       "split": 0
@@ -1441,11 +901,11 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 0,
-      "partial": 0,
-      "pending": 78,
+      "pages": 3,
+      "partial": 3,
+      "pending": 75,
       "planned": 78,
-      "returned": 0,
+      "returned": 69,
       "split": 0
     },
     "meta-learning|arxiv": {
@@ -1496,9 +956,9 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 2,
-      "partial": 2,
-      "pending": 76,
+      "pages": 3,
+      "partial": 3,
+      "pending": 75,
       "planned": 78,
       "returned": 0,
       "split": 0
@@ -1507,11 +967,11 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 0,
-      "partial": 0,
-      "pending": 78,
+      "pages": 3,
+      "partial": 3,
+      "pending": 75,
       "planned": 78,
-      "returned": 0,
+      "returned": 31,
       "split": 0
     },
     "model-compression|arxiv": {
@@ -1529,22 +989,22 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 2,
-      "partial": 2,
-      "pending": 232,
+      "pages": 3,
+      "partial": 3,
+      "pending": 231,
       "planned": 234,
-      "returned": 17,
+      "returned": 20,
       "split": 0
     },
     "model-compression|openalex": {
       "capped": 0,
-      "complete": 0,
+      "complete": 1,
       "error": 0,
-      "pages": 0,
-      "partial": 0,
-      "pending": 234,
+      "pages": 3,
+      "partial": 2,
+      "pending": 231,
       "planned": 234,
-      "returned": 0,
+      "returned": 39,
       "split": 0
     },
     "model-merging|arxiv": {
@@ -1562,9 +1022,9 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 2,
-      "partial": 2,
-      "pending": 115,
+      "pages": 3,
+      "partial": 3,
+      "pending": 114,
       "planned": 117,
       "returned": 1,
       "split": 0
@@ -1573,11 +1033,11 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 0,
-      "partial": 0,
-      "pending": 117,
+      "pages": 3,
+      "partial": 3,
+      "pending": 114,
       "planned": 117,
-      "returned": 0,
+      "returned": 32,
       "split": 0
     },
     "multi-task-learning|arxiv": {
@@ -1661,9 +1121,9 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 2,
-      "partial": 2,
-      "pending": 193,
+      "pages": 3,
+      "partial": 3,
+      "pending": 192,
       "planned": 195,
       "returned": 4,
       "split": 0
@@ -1672,11 +1132,11 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 0,
-      "partial": 0,
-      "pending": 195,
+      "pages": 3,
+      "partial": 3,
+      "pending": 192,
       "planned": 195,
-      "returned": 0,
+      "returned": 82,
       "split": 0
     },
     "prototype-learning|arxiv": {
@@ -1694,9 +1154,9 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 2,
-      "partial": 2,
-      "pending": 271,
+      "pages": 3,
+      "partial": 3,
+      "pending": 270,
       "planned": 273,
       "returned": 0,
       "split": 0
@@ -1705,11 +1165,11 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 0,
-      "partial": 0,
-      "pending": 273,
+      "pages": 3,
+      "partial": 3,
+      "pending": 270,
       "planned": 273,
-      "returned": 0,
+      "returned": 46,
       "split": 0
     },
     "reinforcement-learning|arxiv": {
@@ -1760,22 +1220,22 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 2,
-      "partial": 2,
-      "pending": 115,
+      "pages": 3,
+      "partial": 3,
+      "pending": 114,
       "planned": 117,
-      "returned": 1,
+      "returned": 3,
       "split": 0
     },
     "representation-learning|openalex": {
       "capped": 0,
       "complete": 1,
       "error": 0,
-      "pages": 1,
-      "partial": 0,
-      "pending": 116,
+      "pages": 3,
+      "partial": 2,
+      "pending": 114,
       "planned": 117,
-      "returned": 9,
+      "returned": 75,
       "split": 0
     },
     "representation-similarity|arxiv": {
@@ -1793,22 +1253,22 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 2,
-      "partial": 2,
-      "pending": 193,
+      "pages": 3,
+      "partial": 3,
+      "pending": 192,
       "planned": 195,
       "returned": 0,
       "split": 0
     },
     "representation-similarity|openalex": {
       "capped": 0,
-      "complete": 0,
+      "complete": 1,
       "error": 0,
-      "pages": 0,
-      "partial": 0,
-      "pending": 195,
+      "pages": 3,
+      "partial": 2,
+      "pending": 192,
       "planned": 195,
-      "returned": 0,
+      "returned": 52,
       "split": 0
     },
     "self-supervised-learning|arxiv": {
@@ -1892,9 +1352,9 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 2,
-      "partial": 2,
-      "pending": 115,
+      "pages": 3,
+      "partial": 3,
+      "pending": 114,
       "planned": 117,
       "returned": 0,
       "split": 0
@@ -1903,11 +1363,11 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 0,
-      "partial": 0,
-      "pending": 117,
+      "pages": 3,
+      "partial": 3,
+      "pending": 114,
       "planned": 117,
-      "returned": 0,
+      "returned": 37,
       "split": 0
     },
     "uncertainty-estimation|arxiv": {
@@ -1925,9 +1385,9 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 2,
-      "partial": 2,
-      "pending": 193,
+      "pages": 3,
+      "partial": 3,
+      "pending": 192,
       "planned": 195,
       "returned": 3,
       "split": 0
@@ -1936,17 +1396,17 @@
       "capped": 0,
       "complete": 0,
       "error": 0,
-      "pages": 0,
-      "partial": 0,
-      "pending": 195,
+      "pages": 3,
+      "partial": 3,
+      "pending": 192,
       "planned": 195,
-      "returned": 0,
+      "returned": 47,
       "split": 0
     }
   },
-  "records": 43135,
-  "requests_attempted": 120,
+  "records": 43722,
+  "requests_attempted": 60,
   "rrl_records": 25415,
-  "run_utc": "2026-12-13T03:49:48.197992+00:00",
+  "run_utc": "2026-12-13T03:52:20.349812+00:00",
   "version": "2.0"
 }
