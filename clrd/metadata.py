@@ -39,7 +39,10 @@ VENUES=[
 SHORT=r"CVPR|ICCV|ECCV|ICML|ICLR|NeurIPS|NIPS|AAAI|IJCAI|ACL|EMNLP|WACV|AISTATS|TPAMI|TNNLS|CoLLAs|arXiv|ICPR|IJCNN|BMVC|KDD|SIGIR|PAKDD|NAACL|TMLR|ICRA|IROS"
 def normalize_venue(v):
     if not v: return None
-    v=re.sub(r"^(\w+?)((?:19|20)\d{2})$",r"\1 \2",str(v).strip())
+    v=str(v).strip()
+    # arXiv comments and project notes are not publication venues.
+    if re.search(r"^\d+\s*(?:pages?|figures?|tables?)\b|^(?:accepted|submitted|under review|to appear|extended version|preliminary version|\[|//)",v,re.I): return None
+    v=re.sub(r"^(\w+?)((?:19|20)\d{2})$",r"\1 \2",v)
     v=re.sub(r"\b(?:19|20)\d{2}\b","",v).strip(" ,.-")
     v=re.sub(r"^("+SHORT+r")\s+\d{2}$",r"\1",v,flags=re.I)
     w=re.match(r"^(CVPR|ICCV|ECCV|ICML|ICLR|NeurIPS)W$",v,re.I)
@@ -89,7 +92,7 @@ def venue_fields(r):
                 r["venue_normalized"]="NeurIPS"; r["venue_evidence"]="publisher_url_hint"; break
             if "icml.cc/virtual/" in url:
                 r["venue_normalized"]="ICML"; r["venue_evidence"]="venue_url_hint"; break
-    r["venue_review"]=len(candidates)>1 and not bool(verified and verified!="arXiv")
+    r["venue_review"]=bool(r.get("verified_venue_conflicts")) or (len(candidates)>1 and not bool(verified and verified!="arXiv"))
     r.setdefault("ccf_rank",None); r.setdefault("icore_rank",None)
     r.setdefault("relevance_status","candidate")
     return r
@@ -117,5 +120,5 @@ def markdown(report):
         lines.extend(["","## "+heading,"","| Name | Count |","|---|---:|"])
         for name,count in report[key].items():
             lines.append("| "+str(name).replace("|","/")+" | "+str(count)+" |")
-    lines.extend(["","No venue is an exclusion criterion. ICORE/CCF ranking fields are null until separately matched and verified.",""])
+    lines.extend(["","No venue is an exclusion criterion. Rank matches, where available, are provisional descriptive metadata; consult the original official directory.",""])
     return "\n".join(lines)
