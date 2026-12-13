@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BatStyler: Advancing Multi-category Style Generation for Source-free Domain Generalization](https://arxiv.org/abs/2501.01109) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Ophthalmology Foundation Models for Clinically Significant Age Macular Degeneration Detection](https://arxiv.org/abs/2505.05291) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking the Generality of Vision-Language-Action Models](https://arxiv.org/abs/2512.11315) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Transferability: A Framework for Fair and Robust Evaluation](https://arxiv.org/abs/2504.20121) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Best of Sim and Real: Decoupled Visuomotor Manipulation via Learning Control in Simulation and Perception in Real](https://arxiv.org/abs/2509.25747) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Pointwise Scores: Decomposed Criteria-Based Evaluation of LLM Responses](https://arxiv.org/abs/2509.16093) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bio-Inspired Plastic Neural Networks for Zero-Shot Out-of-Distribution Generalization in Complex Animal-Inspired Robots](https://arxiv.org/abs/2503.12406) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BMIP: Bi-directional Modality Interaction Prompt Learning for VLM](https://arxiv.org/abs/2501.07769) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Single-domain Generalized Object Detection via Vision-Language Knowledge Interaction](https://arxiv.org/abs/2504.19086) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -36,7 +42,6 @@
 | [Class-Invariant Test-Time Augmentation for Domain Generalization](https://arxiv.org/abs/2509.14420) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLEP-DG: Contrastive Learning for Speech Emotion Domain Generalization via Soft Prompt Tuning](https://arxiv.org/abs/2507.04048) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clinician-Friendly Foundation Models for Ophthalmic Image Diagnostics without Fine-Tuning or Technical Barriers](https://arxiv.org/abs/2504.15928) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLIP-aware Domain-Adaptive Super-Resolution](https://arxiv.org/abs/2505.12391) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLIP-Powered Domain Generalization and Domain Adaptation: A Comprehensive Survey](https://doi.org/10.1109/tpami.2026.3651700) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLPO: Curriculum Learning meets Policy Optimization for LLM Reasoning](https://arxiv.org/abs/2509.25004) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CODA: Coordinating the Cerebrum and Cerebellum for a Dual-Brain Computer Use Agent with Decoupled Reinforcement Learning](https://arxiv.org/abs/2508.20096) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -87,7 +92,6 @@
 | [DGSense: A Domain Generalization Framework for Wireless Sensing](https://arxiv.org/abs/2502.08155) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DGSSA: Domain generalization with structural and stylistic augmentation for retinal vessel segmentation](https://arxiv.org/abs/2501.03466) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diagnostic Performance of Universal-Learning Ultrasound AI Across Multiple Organs and Tasks: the UUSIC25 Challenge](https://arxiv.org/abs/2512.17279) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DiSa: Directional Saliency-Aware Prompt Learning for Generalizable Vision-Language Models](https://arxiv.org/abs/2505.19373) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discovering Generalizable Governing Equations for Graph Dynamical Systems with Interpretable Neural Networks](https://arxiv.org/abs/2508.18173) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discovering Hierarchy-Grounded Domains with Adaptive Granularity for Clinical Domain Generalization](https://doi.org/10.1145/3799682.3840625) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distance Transform Guided Mixup for Alzheimer&#x27;s Detection](https://arxiv.org/abs/2505.22434) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -116,7 +120,6 @@
 | [Do We Need Perfect Data? Leveraging Noise for Domain Generalized Segmentation](https://arxiv.org/abs/2511.22948) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DRAGON: Domain-specific Robust Automatic Data Generation for RAG Optimization](https://arxiv.org/abs/2505.10989) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DRIVE: Disfluency-Rich Synthetic Dialog Data Generation Framework for Intelligent Vehicle Environments](https://arxiv.org/abs/2507.19867) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dropout Prompt Learning: Towards Robust and Adaptive Vision-Language Models](https://arxiv.org/abs/2512.07234) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Axis RCCL: Representation-Complete Convergent Learning for Organic Chemical Space](https://arxiv.org/abs/2512.14418) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual form Complementary Masking for Domain-Adaptive Image Segmentation](https://arxiv.org/abs/2507.12008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DualGazeNet: A Biologically Inspired Dual-Gaze Query Network for Salient Object Detection](https://arxiv.org/abs/2511.18865) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [From Stimuli to Minds: Enhancing Psychological Reasoning in LLMs via Bilateral Reinforcement Learning](https://arxiv.org/abs/2508.02458) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frontier LLMs Still Struggle with Simple Reasoning Tasks](https://arxiv.org/abs/2507.07313) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fully Automated SAM for Single-source Domain Generalization in Medical Image Segmentation](https://arxiv.org/abs/2507.17281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fusion of Modulation Spectrogram and SSL with Multi-head Attention for Fake Speech Detection](https://arxiv.org/abs/2508.01034) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GaussVideoDreamer: 3D Scene Generation with Video Diffusion and Inconsistency-Aware Gaussian Splatting](https://arxiv.org/abs/2504.10001) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GDO:Gradual Domain Osmosis](https://arxiv.org/abs/2501.19159) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

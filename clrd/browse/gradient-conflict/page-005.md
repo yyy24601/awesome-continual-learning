@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Synthesizing Best Abstract Transformers via Parallel Bit-Vector Optimization](https://arxiv.org/abs/2606.16229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synthetic Network Packet Generation through Statistical Learning and Genetic Algorithms](https://arxiv.org/abs/2606.20864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [System-Level Design of Scalable Fluxonium Quantum Processors with Double-Transmon Couplers](https://arxiv.org/abs/2604.26373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tackling Failure Modes of PINNs and PIKANs Using Conflict-Free Gradients](https://arxiv.org/abs/2609.14841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tailoring Optimization Approaches with Domain Knowledge in Industry Process for Meta-heuristic Development](https://arxiv.org/abs/2611.13940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Targeting integrated daylighting comfort in deep office by multi-objective optimization using partial vertical deployment of adaptive corrugated shadings](https://doi.org/10.1016/j.enbenv.2026.02.006) | 2026 | Energy and Built Environment | — | — | Metadata verified | metadata_api |
 | [Task-Centric Policy Optimization from Misaligned Motion Priors](https://arxiv.org/abs/2601.19411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -139,7 +143,6 @@
 | [A Nonmonotone Front Descent Method for Bound-Constrained Multi-Objective Optimization](https://arxiv.org/abs/2509.02409) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AP-BMM: Approximating Capability-Cost Pareto Sets of LLMs via Asynchronous Prior-Guided Bayesian Model Merging](https://arxiv.org/abs/2512.09972) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [APFEx: Adaptive Pareto Front Explorer for Intersectional Fairness](https://arxiv.org/abs/2509.13908) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Applications of Machine Learning in Polymer Materials: Property Prediction, Material Design, and Systematic Processes](https://arxiv.org/abs/2510.26100) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Approximating Signed Distance Fields With Sparse Ellipsoidal Radial Basis Function Networks: A Dynamic Multi-Objective Optimization Strategy](https://arxiv.org/abs/2505.02350) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Approximation of Box Decomposition Algorithm for Fast Hypervolume-Based Multi-Objective Optimization](https://arxiv.org/abs/2512.05825) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Practical Guide to Optimizing Industrial Thermal Spraying through Comparative Multi-Objective Optimization](https://arxiv.org/abs/2504.18357) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -172,7 +175,6 @@
 | [Beyond Quality: Unlocking Diversity in Ad Headline Generation with Large Language Models](https://arxiv.org/abs/2508.18739) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiFair: A Fairness-aware Training Framework for LLM-enhanced Recommender Systems via Bi-level Optimization](https://arxiv.org/abs/2507.04294) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bilevel Data Curation for LLM Fine-tuning: Offline Selection and Online Self-Refining Generation](https://arxiv.org/abs/2511.21056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bi-Level Optimization for Generative Recommendation: Bridging Tokenization and Generation](https://doi.org/10.1145/3805712.3809632) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BINGO! Simple Optimizers Win Big if Problems Collapse to a Few Buckets](https://arxiv.org/abs/2506.04509) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bio-Inspired Neuron Synapse Optimization for Adaptive Learning and Smart Decision-Making](https://arxiv.org/abs/2511.00042) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BoKDiff: Best-of-K Diffusion Alignment for Target-Specific 3D Molecule Generation](https://arxiv.org/abs/2501.15631) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Composite Indicator-Guided Infilling Sampling for Expensive Multi-Objective Optimization](https://arxiv.org/abs/2503.22224) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compressing Multi-Task Model for Autonomous Driving via Pruning and Knowledge Distillation](https://arxiv.org/abs/2511.05557) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Computational Intelligence based Land-use Allocation Approaches for Mixed Use Areas](https://arxiv.org/abs/2508.15240) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CONGRAD:Conflicting Gradient Filtering for Multilingual Preference Alignment](https://arxiv.org/abs/2503.23777) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constraining Nuclear Mass Models Using r-process Observables with Multi-objective Optimization](https://arxiv.org/abs/2506.06464) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

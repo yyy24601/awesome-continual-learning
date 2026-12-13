@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [End-to-End Incremental Learning](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Francisco_M._Castro_End-to-End_Incremental_Learning_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Fearnet: Brain-inspired model for incremental learning](https://arxiv.org/abs/1711.10563) | 2018 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Few-Shot Self Reminder to Overcome Catastrophic Forgetting](https://arxiv.org/abs/1812.00543) | 2018 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
+| [Generalisation in humans and deep neural networks](https://proceedings.neurips.cc/paper_files/paper/2018/hash/0937fb5864ed06ffb59ae5f9b5ed67a9-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [HOUDINI: Lifelong Learning as Program Synthesis](https://proceedings.neurips.cc/paper_files/paper/2018/hash/edc27f139c3b4e4bb29d1cdbc45663f9-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Life-Long Disentangled Representation Learning with Cross-Domain Latent Homologies](https://proceedings.neurips.cc/paper_files/paper/2018/hash/a0afdf1ac166b8652ffe9dee6eac779e-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Low-shot Learning via Covariance-Preserving Adversarial Augmentation Networks](https://proceedings.neurips.cc/paper_files/paper/2018/hash/81448138f5f163ccdba4acc69819f280-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Measuring Catastrophic Forgetting in Neural Networks](https://arxiv.org/abs/1708.02072) | 2018 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [Memory Aware Synapses: Learning what (not) to forget](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Rahaf_Aljundi_Memory_Aware_Synapses_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -198,9 +204,3 @@
 | [Plasticity-Optimized Complementary Networks for Unsupervised Continual](https://arxiv.org/abs/2309.06086) | 2024 | WACV | — | A | Conflict | curated_label |
 | [Adapter-Based Extension of Multi-Speaker Text-to-Speech Model for New Speakers](https://doi.org/10.21437/interspeech.2023-2313) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Adapter Incremental Continual Learning of Efficient Audio Spectrogram Transformers](https://doi.org/10.21437/interspeech.2023-1189) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
-| [An Investigation of the Combination of Rehearsal and Knowledge Distillation in Continual Learning for Spoken Language Understanding](https://doi.org/10.21437/interspeech.2023-198) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
-| [CLRL-Tuning: A Novel Continual Learning Approach for Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2023-503) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
-| [Continual Learning for Generative Retrieval over Dynamic Corpora](https://arxiv.org/abs/2308.14968) | 2023 | CIKM | B | A | Metadata verified | curated_label |
-| [DeCoR: Defy Knowledge Forgetting by Predicting Earlier Audio Codes](https://doi.org/10.21437/interspeech.2023-2297) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
-| [Dual-Memory Multi-Modal Learning for Continual Spoken Keyword Spotting with Confidence Selection and Diversity Enhancement](https://doi.org/10.21437/interspeech.2023-613) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
-| [Few-Shot Class-incremental Audio Classification Using Adaptively-refined Prototypes](https://doi.org/10.21437/interspeech.2023-1380) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |

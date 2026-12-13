@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Kelix Technical Report](https://arxiv.org/abs/2602.09843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KinEMbed: Decoding Kinematics from Electromyography via Cross-Modal Contrastive Learning](https://arxiv.org/abs/2607.04820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowing When Not to Predict: Self Supervised Learning and Abstention for Safer DR Screening](https://arxiv.org/abs/2605.19133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation During Mid-Training Favors Reasoning over Factual Recall](https://arxiv.org/abs/2609.01532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Modeling Human Perspectives with Socio-Demographic Representations](https://arxiv.org/abs/2604.18069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modeling Multi-band Active Galactic Nuclei Lightcurves Using a Self-supervised Attentive Neural Process Network](https://arxiv.org/abs/2610.24195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modelling daily activity patterns from mobile phone location data via deep representation learning](https://arxiv.org/abs/2609.22121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modular Foundation Models for Time-Series Perception in Digital Twins](https://arxiv.org/abs/2607.03585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

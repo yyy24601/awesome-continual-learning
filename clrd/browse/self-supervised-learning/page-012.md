@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms](https://arxiv.org/abs/2612.15175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VMF-GOS: Geometry-guided virtual Outlier Synthesis for Long-Tailed OOD Detection](https://arxiv.org/abs/2602.05415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VOICE: A Vision-Omics Foundation Model Integrating Direct and Retrieval-Based Prediction of In-situ Single-Cell Gene Expression](https://arxiv.org/abs/2608.08366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Voices, Faces, and Feelings: Multi-modal Emotion-Cognition Captioning for Mental Health Understanding](https://arxiv.org/abs/2603.01816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -171,7 +172,6 @@
 | [Hypergraph Diffusion for High-Order Recommender Systems](https://arxiv.org/abs/2501.16722) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying Critical Tokens for Accurate Predictions in Transformer-based Medical Imaging Models](https://doi.org/10.1007/978-3-031-73290-4_17) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Cross-Lingual Phonetic Representation of Low-Resource Languages Through Language Similarity Analysis](https://arxiv.org/abs/2501.06810) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Multi-Label Contrastive Learning by Leveraging Label Distribution](https://arxiv.org/abs/2501.19145) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving vision-language alignment with graph spiking hybrid Networks](https://arxiv.org/abs/2501.19069) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incomplete Data Multi-Source Static Computed Tomography Reconstruction with Diffusion Priors and Implicit Neural Representation](https://arxiv.org/abs/2501.01013) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Maximized Soft Variable Discretization for Self-Supervised Image Representation Learning](https://arxiv.org/abs/2501.03469) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

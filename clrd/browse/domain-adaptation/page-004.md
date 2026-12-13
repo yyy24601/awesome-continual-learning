@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Device Invariance using Domain Adaptation on Acoustic Scene Classification](https://arxiv.org/abs/2607.25887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DIB-OD: Preserving the Invariant Core for Robust Heterogeneous Graph Adaptation via Decoupled Information Bottleneck and Online Distillation](https://arxiv.org/abs/2604.10882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DiffuSAM: Diffusion-Based Prompt-Free SAM2 for Few-Shot and Source-Free Medical Image Segmentation](https://arxiv.org/abs/2604.24719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Digital Twin-Conditioned RSS-Fingerprint Localization in Cell-Free Millimeter-Wave Networks](https://arxiv.org/abs/2610.20933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Digital Twin-Driven Adaptive Sim-to-Real Alignment via Reinforcement Learning for Vibration-Based Bearing Health Monitoring Under Data Scarcity](https://arxiv.org/abs/2606.24954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Directional Dual-Head Supervision for Real-Time Source-Free Polyp Segmentation](https://arxiv.org/abs/2611.00238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Directional Routing in Transformers](https://arxiv.org/abs/2603.14923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Direct Regression and Geometric Recovery for Event-based Spacecraft Pose Estimation](https://arxiv.org/abs/2611.09717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DisasterVLG: Vision-Language Grounding and Evidence-Based Reasoning for Disaster Scene Understanding](https://arxiv.org/abs/2611.12144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discrepancy Minimization Improves Cross-Hospital Robustness in Digital Pathology](https://arxiv.org/abs/2605.25175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discriminator-free adversarial domain adaptation for robust speech classification](https://arxiv.org/abs/2611.12119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discriminator-Guided Adaptive Diffusion for Source-Free Test-Time Adaptation under Image Corruptions](https://arxiv.org/abs/2604.23636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DisRFM: Polar Riemannian Flow Matching for Structure-Preserving Graph Domain Adaptation](https://arxiv.org/abs/2602.00656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DisSR: Disentangling Speech Representation for Degradation-Prior Guided Cross-Domain Speech Restoration](https://arxiv.org/abs/2602.12701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [GUIDED Network-Agnostic Feature Initialization for Spatial Transferability in GNN-based Models](https://arxiv.org/abs/2607.19270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gumbel-BEARD: Automatic Layer Selection for Self-Supervised Adaptation of Whisper in Low-Resource Domains](https://arxiv.org/abs/2606.11429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [H2LooP Telecom Model v1: From Telecom Comprehension to Autonomous Issue and PR Resolution](https://arxiv.org/abs/2609.22241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HADUA: Hierarchical Attention and Dynamic Uniform Alignment for Robust Cross-Subject Emotion Recognition](https://arxiv.org/abs/2601.21488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Haiku to Opus in Just 10 bits: LLMs Unlock Large Compression Gains](https://arxiv.org/abs/2604.02343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hallucinations and Truth: A Comprehensive Accuracy Evaluation of RAG, LoRA and DoRA](https://doi.org/10.1109/flics70075.2026.11621926) | 2026 | 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [HaloFlow II: Robust Galaxy Halo Mass Inference with Domain Adaptation](https://arxiv.org/abs/2603.12380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HankelKANet: Lightweight Path Loss Estimation via Physics-Inspired Hankel Convolution](https://arxiv.org/abs/2610.19524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Harrison.Rad 1.5 Technical Report: A radiology foundation model that can draft reports from images, priors and clinical context](https://arxiv.org/abs/2607.05880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HazeSpikeMamba: Coupling Spiking-Inspired and State-Space Features for Self-Supervised Real-World Dehazing](https://arxiv.org/abs/2608.06886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HellingerIEP: Stable Domain Adaptation under Contaminated Covariate Shift](https://arxiv.org/abs/2612.15735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HeRDA: Healthy-Reference Domain Adaptation for Plant Disease Diagnosis](https://arxiv.org/abs/2612.01158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HERIT: Enabling Global Access to Hanja-to-English Historical Translation by Mitigating Temporal Bias](https://doi.org/10.18653/2026.findings-emnlp.2326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Heterogeneous Dependency Graph-Guided Attentionfor Patent Representation Learning](https://arxiv.org/abs/2605.10073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

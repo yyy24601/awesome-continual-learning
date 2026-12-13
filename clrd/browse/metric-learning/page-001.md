@@ -5,6 +5,7 @@
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
 | [Scarce samples learning in traffic object detection based on improved YOLOv8s](https://doi.org/10.1117/12.3126085) | 2026 | ICCV | A | A&#42; | Metadata verified | metadata_api |
+| [GRAML: Goal Recognition As Metric Learning](https://doi.org/10.24963/ijcai.2025/959) | 2025 | IJCAI | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Potential Field Based Deep Metric Learning](https://openaccess.thecvf.com/content/CVPR2025/html/Bhatnagar_Potential_Field_Based_Deep_Metric_Learning_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Bringing Multimodality to Amazon Visual Search System](https://doi.org/10.1145/3637528.3671640) | 2024 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Collapse-Aware Triplet Decoupling for Adversarially Robust Image Retrieval](https://proceedings.mlr.press/v235/tian24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -81,6 +82,7 @@
 | [Beyond Euclidean: A Conceptual Review of Distance Metrics and Dissimilarity Measures in Contemporary Machine Learning](https://doi.org/10.30958/ajs.13-4-4) | 2026 | Athens Journal of Sciences | — | — | Metadata verified | metadata_api |
 | [BLENDER: Blended Text Embeddings and Diffusion Residuals for Intra-Class Image Synthesis in Deep Metric Learning](https://arxiv.org/abs/2601.20246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Channel-Informed Neural Network for Physical Layer Key Generation](https://doi.org/10.1109/milcom67113.2026.11820169) | 2026 | MILCOM  -  IEEE Military Communications Conference (MILCOM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Cluster Purge Loss: Structuring Transformer Embeddings for Equivalent Mutants Detection](https://doi.org/10.5220/0014451700004052) | 2026 | Proceedings of the 18th International Conference on Agents and Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CouCE: A Unified Causal Framework for Debiased Deep Metric Learning](https://arxiv.org/abs/2606.30365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coupled Tensor-Tensor Completion Method with Applications in Drug Repurposing](https://arxiv.org/abs/2609.03190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Metric Learning with Differentiable Feature Selection for Automated Visual-Layout Quality Assessment and Editorial Triage](https://doi.org/10.5281/zenodo.25080679) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -105,7 +107,6 @@
 | [Are encoders able to learn landmarkers for warm-starting of Hyperparameter Optimization?](https://arxiv.org/abs/2507.12604) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Review on Riemannian Metric Learning: Closer to You than You Imagine](https://arxiv.org/abs/2503.05321) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Deep Metric Losses for Pneumonia Detection in Data-Constrained Settings](https://doi.org/10.1109/ocit66168.2025.11400059) | 2025 | OITS International Conference on Information Technology (OCIT) | — | — | Metadata verified | metadata_api |
-| [Cluster Purge Loss: Structuring Transformer Embeddings for Equivalent Mutants Detection](https://arxiv.org/abs/2507.20078) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CodeFormer++: Blind Face Restoration Using Deformable Registration and Deep Metric Learning](https://arxiv.org/abs/2510.04410) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Combined Hyperbolic and Euclidean Soft Triple Loss Beyond the Single Space Deep Metric Learning](https://arxiv.org/abs/2510.05643) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparing Contrastive and Triplet Loss: Variance Analysis and Optimization Behavior](https://arxiv.org/abs/2510.02161) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -113,18 +114,17 @@
 | [Deep Learning Framework for Adversarial Malware Generation and Detection](https://doi.org/10.12732/ijam.v38i12s.1586) | 2025 | International Journal of Apllied Mathematics | — | — | Metadata verified | metadata_api |
 | [DynaECG-Net: Dynamic Margin Metric Learning for Arrhythmia Classification using Single-Lead Electrocardiogram](https://doi.org/10.22489/cinc.2025.226) | 2025 | Computing in cardiology | — | — | Metadata verified | metadata_api |
 | [FrameEOL: Semantic Frame Induction using Causal Language Models](https://arxiv.org/abs/2510.09097) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GRAML: Goal Recognition As Metric Learning](https://arxiv.org/abs/2505.03941) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Group Collaborative Unsupervised Deep Metric Learning for Feature Embedding](https://doi.org/10.26599/tst.2024.9010228) | 2025 | Tsinghua Science &amp; Technology | — | — | Metadata verified | metadata_api |
 | [KGER: A Knowledge-Grounded Endoscopic Retrieval Framework with a Fused Bi-Encoder and Gemini Re-ranking Pipeline](https://doi.org/10.1109/rivf68649.2025.11365229) | 2025 | RIVF International Conference on Computing and Communication Technologies (RIVF) | — | — | Metadata verified | metadata_api |
 | [Major Depressive Disorder Diagnosis Using Time–Frequency Embeddings Based on Deep Metric Learning and Neuro-Fuzzy from EEG Signals](https://doi.org/10.3390/app16010324) | 2025 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [MonoCon: A general framework for learning ultra-compact high-fidelity representations using monotonicity constraints](https://arxiv.org/abs/2509.22931) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Opportunistic screening of type 2 diabetes with deep metric learning using electronic health records](https://doi.org/10.1038/s41598-025-25759-x) | 2025 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Optimistic Online Learning in Symmetric Cone Games](https://arxiv.org/abs/2504.03592) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PD-Loss: Proxy-Decidability for Efficient Metric Learning](https://doi.org/10.1109/sibgrapi67909.2025.11223414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PD-Loss: Proxy-Decidability for Efficient Metric Learning](https://doi.org/10.1109/sibgrapi67909.2025.11223414) | 2025 | 38th SIBGRAPI Conference on Graphics, Patterns and Images (SIBGRAPI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PEFT-DML: Parameter-Efficient Fine-Tuning Deep Metric Learning for Robust Multi-Modal 3D Object Detection in Autonomous Driving](https://arxiv.org/abs/2512.00060) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Phylogenetic tree-aware positive-unlabeled deep metric learning for phage–host interaction identification](https://doi.org/10.64898/2025.12.31.696981) | 2025 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
 | [Proxy-Anchor and EVT-Driven Continual Learning Method for Generalized Category Discovery](https://arxiv.org/abs/2504.08550) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Radar Pulse Deinterleaving with Transformer Based Deep Metric Learning](https://arxiv.org/abs/2503.13476) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Radar Pulse Deinterleaving with Transformer Based Deep Metric Learning](https://doi.org/10.1109/radar52380.2025.11031799) | 2025 | IEEE International Radar Conference (RADAR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Research on Uncrewed Aerial Vehicle Rotor Fault Diagnosis Method Based on Ordered Quadruplet Loss](https://doi.org/10.1109/jsen.2025.3627265) | 2025 | IEEE Sensors Journal | — | — | Metadata verified | metadata_api |
 | [Spatial Attention-Guided Feature Refinement in Quality-Adaptive Face Recognition against Occlusion](https://doi.org/10.1109/icsintesa68165.2025.11413694) | 2025 | International Conference of Science and Information Technology in Smart Administration (ICSINTESA) | — | — | Metadata verified | metadata_api |
 | [Study on n/γ Discrimination Method Based on Deep Metric Learning](https://doi.org/10.57760/sciencedb.hjs.00579) | 2025 | ScienceDB | — | — | Metadata verified | metadata_api |

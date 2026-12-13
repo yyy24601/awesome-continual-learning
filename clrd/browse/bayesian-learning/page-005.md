@@ -39,7 +39,7 @@
 | [J-HERTz: J-PLUS Heritage Exploration of Radio Targets at z $&lt;$ 5](https://doi.org/10.3847/1538-4365/ae2016) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Channel Estimation and Localization in Pinching-Antenna OFDM Systems: The Blessing of Multipath](https://arxiv.org/abs/2512.09432) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Sparse Graph for Enhanced MIMO-AFDM Receiver Design](https://arxiv.org/abs/2503.19143) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Kalman Bayesian Transformer](https://arxiv.org/abs/2509.10695) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Kalman Bayesian Transformer](https://doi.org/10.1109/cdc57313.2025.11312278) | 2025 | IEEE 64th Conference on Decision and Control (CDC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Kernel Variational Inference Flow for Nonlinear Filtering Problem](https://arxiv.org/abs/2509.18589) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Koopman-Equivariant Gaussian Processes](https://arxiv.org/abs/2502.06645) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Laplace Approximation For Tensor Train Kernel Machines In System Identification](https://arxiv.org/abs/2512.02532) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

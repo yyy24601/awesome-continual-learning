@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Planning Smooth and Safe Control Laws for a Unicycle Robot Among Obstacles](https://arxiv.org/abs/2604.17212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PMSM speed regulation system based on model predictive control (MPC)](https://doi.org/10.1117/12.3132259) | 2026 | Unknown | — | — | Metadata verified | — |
+| [POLAR: Online Learning for LoRA Adapter Caching and Routing in Edge LLM Serving](https://arxiv.org/abs/2604.16583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Policy of Thoughts: Scaling Test-Time Training for LLM Reasoning via Online Policy Evolution](https://arxiv.org/abs/2601.20379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Policy Optimization and Statistical Inference for Online Contextual Matrix Games](https://arxiv.org/abs/2608.17173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Policy Plasticity Matters in Offline-to-Online Reinforcement Learning: Refitting Offline Policies for Online Adaptation](https://arxiv.org/abs/2609.33127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Policy Regret for Embedding Model Routing: Contextual Bandits with Low-Rank Experts](https://arxiv.org/abs/2606.14929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Polyhedral Instability Governs Regret in Online Learning](https://arxiv.org/abs/2605.13692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Update the Unseen Only: Minimizing AoI for Collaborative Perception through Online Learning](https://arxiv.org/abs/2607.20967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Verify to Amplify: Improving Reasoning via Learned Chain-of-Thought Verification](https://arxiv.org/abs/2603.03538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Versatile On-device Adaptation at the Edge by Unifying Few-shot, Zero-shot, Continual, and In-context Learning](https://arxiv.org/abs/2607.29353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VESPER: Online Learning of Free Energies with a Multi-Tempered Variational Objective](https://arxiv.org/abs/2611.00401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViBA: Implicit Bundle Adjustment with Geometric and Temporal Consistency for Robust Visual Matching](https://arxiv.org/abs/2604.03377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision-Augmented On-Track System Identification for Autonomous Racing via Attention-Based Priors and Iterative Neural Correction](https://arxiv.org/abs/2603.09399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VLMs are Good Teachers for Video Reasoning via Adaptive Test-Time Optimization](https://arxiv.org/abs/2606.02564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WAM-RL: World-Action Model Reinforcement Learning with Reconstruction Rewards and Online Video SFT](https://arxiv.org/abs/2606.17906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -37,6 +37,7 @@
 | [Not All Directions Matter: Towards Structured and Task-Aware Low-Rank Model Adaptation](https://doi.org/10.18653/v1/2026.acl-long.97) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Mechanisms of Collaborative Learning in VAE Recommenders](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a102d6cb996be3482c059c1e18bbe523-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [ReCoG: Relational and Compact Context Graph Learning for Few-shot Molecular Property Prediction](https://proceedings.mlr.press/v306/wang26li.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Representational Alignment with Chemical Induced Fit for Molecular Relational Learning](https://doi.org/10.1145/3770855.3818850) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Representation Unlearning: Forgetting through Information Compression](https://proceedings.mlr.press/v306/almudevar26b.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Rethinking KV Cache Eviction via a Unified Information-Theoretic Objective](https://proceedings.mlr.press/v306/yang26bv.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [RobuQ: Pushing DiTs to W1.58A2 via Robust Activation Quantization](https://proceedings.mlr.press/v306/yang26dm.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Aligned Information Bottleneck for Multimodal Social Sentiment Analysis](https://doi.org/10.1109/tcss.2026.3686434) | 2026 | IEEE Transactions on Computational Social Systems | C | — | Metadata verified | metadata_api |
 | [Conditional disentangled information bottleneck for multi-view molecular graph representation learning](https://doi.org/10.1016/j.eswa.2026.133312) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Federated Domain‐Invariant Meta‐Hypernetworks for Zero‐Shot Cross‐Domain Spatiotemporal Forecasting](https://doi.org/10.1111/exsy.70526) | 2026 | Expert Systems | C | — | Metadata verified | metadata_api |
-| [IBCapsNet: Information Bottleneck Capsule Network for Noise-Robust Representation Learning](https://doi.org/10.1109/lsp.2026.3675909) | 2026 | IEEE Signal Processing Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

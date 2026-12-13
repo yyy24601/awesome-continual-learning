@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Alignment to Prediction: A Study of Self-Supervised Learning and Predictive Representation Learning](https://arxiv.org/abs/2604.13518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From buildings to blocks: Graph contrastive learning for integrated urban architectural morphology classification](https://doi.org/10.1016/j.foar.2025.11.004) | 2026 | Frontiers of Architectural Research | — | — | Metadata verified | metadata_api |
 | [From Codebase to Culprit (C2C): Reducing the Search Space for Bugs with Semantic Retrieval and Hierarchical Reinforcement Learning](https://arxiv.org/abs/2609.38402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Common Information to Canonical Correlation Analysis and Beyond: Bridging Information Theory, Signal Processing, and Machine Learning](https://doi.org/10.3390/e28101161) | 2026 | Entropy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [KairosHope: A Next-Generation Time-Series Foundation Model for Specialized Classification via Dual-Memory Architecture](https://arxiv.org/abs/2605.18657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KanAdapter: A Kolmogorov-Arnold Network-based Plug-and-Play Module for Efficient Fine-tuning of Foundation Speech Models](https://arxiv.org/abs/2609.05281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KEEG-CL: large vision–language model knowledge-enhanced contrastive fusion for seizure and harmful brain activity EEG classification](https://doi.org/10.3389/fninf.2026.1971044) | 2026 | Frontiers in Neuroinformatics | — | — | Metadata verified | metadata_api |
-| [Kelix Technical Report](https://arxiv.org/abs/2602.09843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

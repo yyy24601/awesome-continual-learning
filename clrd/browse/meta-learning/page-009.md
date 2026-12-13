@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Towards the Next-generation Bayesian Network Classifiers](https://arxiv.org/abs/2508.11145) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Transparent Stance Detection: A Zero-Shot Approach Using Implicit and Explicit Interpretability](https://arxiv.org/abs/2511.03635) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TradingGroup: A Multi-Agent Trading System with Self-Reflection and Data-Synthesis](https://arxiv.org/abs/2508.17565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferring Graph Neural Networks for Soft Sensor Modeling using Process Topologies](https://arxiv.org/abs/2502.06826) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TransMatch: A Transfer-Learning Framework for Defect Detection in Laser Powder Bed Fusion Additive Manufacturing](https://arxiv.org/abs/2509.01754) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -68,6 +66,7 @@
 | [Automated Privacy-Preserving Techniques via Meta-Learning](https://arxiv.org/abs/2406.16456) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automatic Combination of Sample Selection Strategies for Few-Shot Learning](https://arxiv.org/abs/2402.03038) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Awesome Multi-modal Object Tracking](https://arxiv.org/abs/2405.14200) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Portfolio Optimization by Predictive Synthesis](https://doi.org/10.1109/iiai-aai63651.2024.00100) | 2024 | 16th IIAI International Congress on Advanced Applied Informatics (IIAI-AAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmarking and Improving Compositional Generalization of Multi-aspect Controllable Text Generation](https://arxiv.org/abs/2404.04232) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Expectations: Learning with Stochastic Dominance Made Practical](https://arxiv.org/abs/2402.02698) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Traditional Single Object Tracking: A Survey](https://arxiv.org/abs/2405.10439) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Machine learning-enabled exploration of mesoscale architectures in amphiphilic-molecule self-assembly](https://arxiv.org/abs/2402.19019) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAcPNN: Mutual Assisted Learning on Data Streams with Temporal Dependence](https://doi.org/10.1109/bigdata62323.2024.10825150) | 2024 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Make Prompts Adaptable: Bayesian Modeling for Vision-Language Prompt Learning with Data-Dependent Prior](https://arxiv.org/abs/2401.06799) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MAML MOT: Multiple Object Tracking based on Meta-Learning](https://arxiv.org/abs/2405.07272) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

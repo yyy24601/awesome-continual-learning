@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [English-to-Prakrit Machine Translation via Multilingual Transfer Learning](https://arxiv.org/abs/2606.06038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhanced English-Sanskrit Translation using Multilingual NMT Approach](https://arxiv.org/abs/2611.18605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning](https://arxiv.org/abs/2612.17175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Enhanced Seam Segmentation for Automated Welding Robot in Construction Through Transfer Learning: Addressing Limitations of Bilateral Segmentation Network](https://arxiv.org/abs/2607.06150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Sentiment Classification on Small Datasets through Data Augmentation and Transfer Learning](https://doi.org/10.1007/s44163-025-00813-9) | 2026 | Discover Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing Shrimp Disease Detection via Deep Learning and Data Refinement for Resilient Aquaculture](https://arxiv.org/abs/2609.23397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Zero-Shot Domain Transfer in Low-Resource Sentiment Analysis: A Case Study in Marathi](https://arxiv.org/abs/2610.15757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Initialization matters in few-shot adaptation of vision-language models for histopathological image classification](https://arxiv.org/abs/2602.18766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instability-Avoiding Active Learning for Cluster Expansions in Complex Multielement Materials](https://arxiv.org/abs/2607.16486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instrumental Transfer Learning for Solution Operators](https://arxiv.org/abs/2610.41262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instrumental Variable Analysis in Underrepresented Subpopulations Powered by Knowledge Transfer](https://arxiv.org/abs/2610.05680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intelligent Domain Adaptation for Power System Transient Stability Assessment Under Varying Operating Scenarios](https://arxiv.org/abs/2606.14291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intelligent Waste Detection Using Illumination-Enhanced Deep Learning From Trashnet Master Images](https://doi.org/10.4018/979-8-3373-9828-0.ch007) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
-| [Intensity-based Segmentation of Tissue Images Using a U-Net with a Pretrained ResNet-34 Encoder: Application to Mueller Microscopy](https://arxiv.org/abs/2602.09787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

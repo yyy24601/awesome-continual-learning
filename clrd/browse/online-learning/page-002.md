@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [What Will My Model Forget? Forecasting Forgotten Examples in Language Model Refinement](https://proceedings.mlr.press/v235/jin24d.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Adversarial Attacks on Online Learning to Rank with Click Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/820e42f39773c6cbbd875553db45658f-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Attacks on Online Learners: a Teacher-Student Analysis](https://proceedings.neurips.cc/paper_files/paper/2023/hash/46e37aeccafc3b4b697b17b8a36f3b30-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Banker Online Mirror Descent: A Universal Approach for Delayed Online Bandit Learning](https://proceedings.mlr.press/v202/huang23e.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -35,6 +36,7 @@
 | [A Complete Recipe for Stochastic Gradient MCMC](https://proceedings.neurips.cc/paper_files/paper/2015/hash/9a4400501febb2a95e79248486a5f6d3-Abstract.html) | 2015 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Adaptive Regularization of Weight Vectors](https://papers.nips.cc/paper/3848-adaptive-regularization-of-weight-vectors.pdf) | Unknown | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [The Relaxed Online Maximum Margin Algorithm](https://papers.nips.cc/paper/1727-the-relaxed-online-maximum-margin-algorithm.pdf) | Unknown | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
+| [Multimodal Online Federated Learning with Modality Missing in Internet of Things](https://doi.org/10.1109/tmc.2025.3608269) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Online Optimization-Based Trajectory Planning Approach for Cooperative Landing Tasks](https://doi.org/10.1109/iros60139.2025.11245920) | 2025 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Continuous Learning for Children&#x27;s ASR: Overcoming Catastrophic Forgetting with Elastic Weight Consolidation and Synaptic Intelligence](https://doi.org/10.21437/interspeech.2025-2393) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Digital Twin Construction via Distributed Sensing: A Game-Theoretic Online Optimization with Overlapping Coalitions](https://doi.org/10.1109/tmc.2025.3582755) | 2025 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -42,6 +44,7 @@
 | [Quantile Online Learning for Semiconductor Failure Analysis](https://doi.org/10.1109/icassp49357.2023.10097116) | 2023 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Knowledge-Based Multi-Agent Framework for Security Control Recommendation](https://doi.org/10.1016/j.knosys.2026.116558) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
 | [An Online Machine Learning Multi-resolution Optimization Framework for Energy System Design Limit of Performance Analysis](https://doi.org/10.1016/j.engappai.2026.116080) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | metadata_api |
+| [Online Learning Extreme Learning Machine with Low-Complexity Predictive Plasticity Rule and FPGA Implementation](https://doi.org/10.1016/j.neucom.2026.135019) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-Supervised Online Robot-Agnostic Traversability Estimation for Open-World Environments](https://doi.org/10.1109/lra.2026.3753831) | 2027 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ABC: Advantage-Based Control Variates for Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2609.36058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Benchmark Suite for Online Learning of Non-Stationary User Preferences in Recommender Systems](https://arxiv.org/abs/2612.10421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Cross-Presentation Generalization and Deployment Reliability in Early Academic Risk Prediction: A Time-Forward Evaluation on OULAD](https://doi.org/10.3390/app162412264) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [CS3: Efficient Online Capability Synergy for Two-Tower Recommendation](https://arxiv.org/abs/2604.22761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [CS3: Efficient Online Capability Synergy for Two-Tower Recommendation](https://arxiv.org/abs/2604.19269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [CUDA MPC: A GPU-Native Solver for Model Predictive Control](https://arxiv.org/abs/2608.03051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Curriculum-Guided Acquisition of Hierarchical Task Knowledge from LLM-Generated Experience](https://arxiv.org/abs/2610.34677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Curvature-Independent Regret Bounds for Distributed Online Optimization on Hadamard Manifolds](https://arxiv.org/abs/2609.13646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

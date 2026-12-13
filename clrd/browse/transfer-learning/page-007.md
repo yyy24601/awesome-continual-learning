@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Similarity-Aware Personalized Federated Learning in Heterogeneous Environments](https://arxiv.org/abs/2609.02241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sim-MSTNet: sim2real based Multi-task SpatioTemporal Network Traffic Forecasting](https://arxiv.org/abs/2601.21384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simulation-Supervised Foundation Models for Retention Time Prediction in High-Performance Liquid Chromatography beyond Experimental Data Coverage](https://arxiv.org/abs/2609.07531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simulation-to-real transfer learning for infrared spectroscopic chemical sensing and analysis from molecules to complex samples](https://arxiv.org/abs/2608.13341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SinAE: A Single-Architecture Flow-Matching Autoencoder for Cross-Domain Atomic Systems](https://arxiv.org/abs/2607.12380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single-cell and spatial transcriptomic atlas of skin pathological niches](https://doi.org/10.1038/s41591-026-04738-3) | 2026 | Nature Medicine | — | — | Metadata verified | metadata_api |
 | [Situational Accent Anxiety and Affective Filter in L2 Pronunciation Feedback: Pedagogical Insights for Chinese Dialect-Speaking College Students](https://doi.org/10.54254/2753-7064/2026.ht39915) | 2026 | Communications in Humanities Research | — | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [TransFIRA+: Transfer Learning for Biometric Recognizability Assessment](https://arxiv.org/abs/2611.23442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TransHands: Repurposing Human Pose Encoders as Hand Pose Encoders](https://arxiv.org/abs/2608.22341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Triangular Consistency as a Universal Constraint for Learning Optical Flow](https://arxiv.org/abs/2606.19938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TriDeliver: Cooperative Air-Ground Instant Delivery with UAVs, Couriers, and Crowdsourced Ground Vehicles](https://arxiv.org/abs/2604.09049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tri-Efficient Transfer Learning for Point Cloud Videos](https://arxiv.org/abs/2606.24175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TRN-R1-Zero: Text-rich Network Reasoning via LLMs with Reinforcement Learning Only](https://arxiv.org/abs/2604.19070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TRUST: Efficient Abdominal Trauma Recognition via Image-to-Ultrasound-Video Transfer Learning](https://arxiv.org/abs/2606.27777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

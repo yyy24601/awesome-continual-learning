@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hold On! Is My Feedback Useful? Evaluating the Usefulness of Code Review Comments](https://doi.org/10.1007/s10664-025-10617-1) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Can Multimodal Remote Sensing Datasets Transform Classification via SpatialNet-ViT?](https://doi.org/10.1109/igarss55030.2025.11243935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Weight Resampling and Optimizers Shape the Dynamics of Continual Learning and Forgetting in Neural Networks](https://arxiv.org/abs/2507.01559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human Fall Detection using Transfer Learning-based 3D CNN](https://doi.org/10.1007/978-3-031-81935-3_9) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -90,7 +91,7 @@
 | [Mechanics Informatics: A paradigm for efficiently learning constitutive models](https://doi.org/10.1016/j.jmps.2025.106239) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedicalBERT: enhancing biomedical natural language processing using pretrained BERT-based model](https://doi.org/10.11591/ijai.v14.i3.pp2367-2378) | 2025 | IAES International Journal of Artificial Intelligence (IJ-AI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MedNNS: Supernet-based Medical Task-Adaptive Neural Network Search](https://arxiv.org/abs/2504.15865) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MetaDSE: A Few-shot Meta-learning Framework for Cross-workload CPU Design Space Exploration](https://arxiv.org/abs/2504.13568) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaDSE: A Few-shot Meta-learning Framework for Cross-workload CPU Design Space Exploration](https://doi.org/10.1109/dac63849.2025.11132668) | 2025 | 62nd ACM/IEEE Design Automation Conference (DAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MetaXCR: Reinforcement-Based Meta-Transfer Learning for Cross-Lingual Commonsense Reasoning](https://arxiv.org/abs/2503.06531) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mining Hidden Thoughts from Texts: Evaluating Continual Pretraining with Synthetic Data for LLM Reasoning](https://arxiv.org/abs/2505.10182) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mining Intraday Risk Factor Collections via Hierarchical Reinforcement Learning based on Transferred Options](https://arxiv.org/abs/2501.07274) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -136,7 +137,6 @@
 | [Neurosymbolic Artificial Intelligence for Robust Network Intrusion Detection: From Scratch to Transfer Learning](https://arxiv.org/abs/2506.04454) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nonhuman Primate Brain Tissue Segmentation Using a Transfer Learning Approach](https://arxiv.org/abs/2503.22829) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nonparametric inference for ratios of densities via uniformly valid and powerful permutation tests](https://arxiv.org/abs/2505.24529) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NSF-MAP: Neurosymbolic Multimodal Fusion for Robust and Interpretable Anomaly Prediction in Assembly Pipelines](https://arxiv.org/abs/2505.06333) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Numerical simulation of transient heat conduction with moving heat source using Physics Informed Neural Networks](https://doi.org/10.1002/msd2.70031) | 2025 | International Journal of Mechanical System Dynamics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Offensive Language Detection on Social Media Using XLNet](https://arxiv.org/abs/2506.21795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Offline-to-online hyperparameter transfer for stochastic bandits](https://arxiv.org/abs/2501.02926) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -169,7 +169,7 @@
 | [Physics-Informed Machine Learning Regulated by Finite Element Analysis for Simulation Acceleration of Melt Pool Dynamics in Laser Powder Bed Fusion](https://arxiv.org/abs/2506.20537) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pitch Contour Exploration Across Audio Domains: A Vision-Based Transfer Learning Approach](https://arxiv.org/abs/2503.19161) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PIV-FlowDiffuser:Transfer-learning-based denoising diffusion models for PIV](https://arxiv.org/abs/2504.14952) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PNN: A Novel Progressive Neural Network for Fault Classification in Rotating Machinery under Small Dataset Constraint](https://arxiv.org/abs/2503.18263) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PNN: A Novel Progressive Neural Network for Fault Classification in Rotating Machinery under Small Dataset Constraint](https://doi.org/10.1016/j.rineng.2025.106032) | 2025 | Results in Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Post-Transfer Learning Statistical Inference in High-Dimensional Regression](https://arxiv.org/abs/2504.18212) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PreAdaptFWI: Pretrained-Based Adaptive Residual Learning for Full-Waveform Inversion Without Dataset Dependency](https://arxiv.org/abs/2502.11913) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting concentration levels of air pollutants by transfer learning and recurrent neural network](https://arxiv.org/abs/2502.01654) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

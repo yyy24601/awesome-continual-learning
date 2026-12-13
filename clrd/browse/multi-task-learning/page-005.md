@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Emotion-Enhanced Multi-Task Learning with LLMs for Aspect Category Sentiment Analysis](https://arxiv.org/abs/2511.19122) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empirical Bayesian Multi-Bandit Learning](https://arxiv.org/abs/2510.26284) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EndoARSS: Adapting Spatially-Aware Foundation Model for Efficient Activity Recognition and Semantic Segmentation in Endoscopic Surgery](https://arxiv.org/abs/2506.06830) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-end Acoustic-linguistic Emotion and Intent Recognition Enhanced by Semi-supervised Learning](https://arxiv.org/abs/2507.07806) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -59,7 +60,7 @@
 | [GRank: Towards Target-Aware and Streamlined Industrial Retrieval with a Generate-Rank Framework](https://doi.org/10.1145/3774904.3792810) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Aggregated Prototype Learning for Remote Sensing Semantic Change Detection](https://arxiv.org/abs/2507.10938) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Coloring for Multi-Task Learning](https://arxiv.org/abs/2509.16959) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Neural Networks in Modern AI-aided Drug Discovery](https://arxiv.org/abs/2506.06915) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Neural Networks in Modern AI-aided Drug Discovery](https://doi.org/10.1021/acs.chemrev.5c00461) | 2025 | Chemical Reviews | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Guided Manifold Alignment with Geometry-Regularized Twin Autoencoders](https://arxiv.org/abs/2509.22913) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HadaSmileNet: Hadamard fusion of handcrafted and deep-learning features for enhancing facial emotion recognition of genuine smiles](https://arxiv.org/abs/2509.18550) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Harnessing RLHF for Robust Unanswerability Recognition and Trustworthy Response Generation in LLMs](https://arxiv.org/abs/2507.16951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +200,7 @@
 | [Multi-task Learning with Active Learning for Arabic Offensive Speech Detection](https://arxiv.org/abs/2506.02753) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning with Covariate-Overlap Regularization](https://arxiv.org/abs/2505.24281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Learning with Extended Temporal Shift Module for Temporal Action Localization](https://arxiv.org/abs/2512.11189) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning with Feature-Similarity Laplacian Graphs for Predicting Alzheimer&#x27;s Disease Progression](https://arxiv.org/abs/2510.10433) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multitask Learning with Learned Task Relationships](https://arxiv.org/abs/2510.10570) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning with Feature-Similarity Laplacian Graphs for Predicting Alzheimer&#x27;s Disease Progression](https://doi.org/10.1109/bibm66473.2025.11357078) | 2025 | IEEE International Conference on Bioinformatics and Biomedicine (BIBM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Task Learning with Multi-Annotation Triplet Loss for Improved Object Detection](https://doi.org/10.1109/igarss55030.2025.11242980.) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multitask LSTM for Arboviral Outbreak Prediction Using Public Health Data](https://arxiv.org/abs/2505.04566) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Multi-Agent Reinforcement Learning via Skill Graphs](https://arxiv.org/abs/2507.06690) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Incremental Learning in Semantic Segmentation from Image Labels](https://openaccess.thecvf.com/content/CVPR2022/html/Cermelli_Incremental_Learning_in_Semantic_Segmentation_From_Image_Labels_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Incremental task learning with incremental rank updates](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/5778_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Incremental Transformer Structure Enhanced Image Inpainting with Masking Positional Encoding](https://openaccess.thecvf.com/content/CVPR2022/html/Dong_Incremental_Transformer_Structure_Enhanced_Image_Inpainting_With_Masking_Positional_Encoding_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Information-theoretic Online Memory Selection for Continual Learning](https://arxiv.org/abs/2204.04763) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Learngene: From Open-World to Your Learning Task](https://arxiv.org/abs/2106.06788) | 2022 | AAAI | A | A&#42; | Metadata verified | curated_label |
+| [Learning Bayesian Sparse Networks With Full Experience Replay for Continual Learning](https://openaccess.thecvf.com/content/CVPR2022/html/Yan_Learning_Bayesian_Sparse_Networks_With_Full_Experience_Replay_for_Continual_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning curves for continual learning in neural networks: Self-knowledge transfer and forgetting](https://arxiv.org/abs/2112.01653) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Learning Fast, Learning Slow: A General Continual Learning Method based on Complementary Learning System](https://arxiv.org/abs/2201.12604) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Learning from Students: Online Contrastive Distillation Network for General Continual Learning](https://doi.org/10.24963/ijcai.2022/446) | 2022 | IJCAI | B | A&#42; | Metadata verified | metadata_api |
@@ -198,9 +204,3 @@
 | [Trgp: Trust region gradient projection for continual learning](https://arxiv.org/abs/2202.02931) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Unsupervised Model Adaptation for Continual Semantic Segmentation](https://arxiv.org/abs/2009.12518) | 2021 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [Using hindsight to anchor past knowledge in continual learning](https://arxiv.org/abs/2002.08165) | 2021 | AAAI | A | A&#42; | Metadata verified | curated_label |
-| [Video Transformer for Deepfake Detection with Incremental Learning](https://arxiv.org/abs/2108.05307) | 2021 | ACM MM | A | A&#42; | Metadata verified | curated_label |
-| [Wanderlust: Online Continual Object Detection in the Real World](https://openaccess.thecvf.com/content/ICCV2021/html/Wang_Wanderlust_Online_Continual_Object_Detection_in_the_Real_World_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Bayesian structural adaptation for continual learning](https://arxiv.org/abs/1912.03624) | 2021 | ICML | A | A&#42; | Conflict | curated_label |
-| [Bns: Building network structures dynamically for continual learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/ac64504cc249b070772848642cffe6ff-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Class-Incremental Learning via Dual Augmentation](https://proceedings.neurips.cc/paper_files/paper/2021/hash/77ee3bc58ce560b86c2b59363281e914-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Contextual Transformation Networks for Online Continual Learning](https://openreview.net/forum?id=zx:uX-BO7CH) | 2021 | ICLR | A | A&#42; | Candidate | curated_label |

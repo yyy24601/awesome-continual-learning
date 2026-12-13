@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Modular Foundation Models for Time-Series Perception in Digital Twins](https://arxiv.org/abs/2607.03585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modulation Consistency-based Contrastive Learning for Self-Supervised Automatic Modulation Classification](https://arxiv.org/abs/2605.11875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoEMB: Scaling Universal Multimodal Embeddings with Efficient Mixture-of-Experts Models](https://arxiv.org/abs/2609.08663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOMENTA: Mixture-of-Experts Over Multimodal Embeddings with Neural Temporal Aggregation for Misinformation Detection](https://arxiv.org/abs/2604.16172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Positive Pair Geometry Matters: Optimal Transport for Contrastive Learning of Visual Representations](https://arxiv.org/abs/2609.24125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Post-Operative Glioma Segmentation via Loss Stabilization, Normalization and Subspace Attention](https://arxiv.org/abs/2607.22749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PPG-LM: A Photoplethysmography-Language Model with Multi-Level Clinical Alignment](https://arxiv.org/abs/2609.33516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predicting Cognitive Tasks from Single-Channel EEG through Task-Semantic Alignment](https://arxiv.org/abs/2610.15104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

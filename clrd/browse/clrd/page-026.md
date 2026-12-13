@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mapping Human-Agent Co-Learning and Co-Adaptation: A Scoping Review](https://arxiv.org/abs/2506.06324) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Margin Adaptive DPO: Leveraging Reward Model for Granular Control in Preference Optimization](https://arxiv.org/abs/2510.05342) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Market Making Strategies with Reinforcement Learning](https://arxiv.org/abs/2507.18680) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MARK: Memory Augmented Refinement of Knowledge](https://arxiv.org/abs/2505.05177) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -52,7 +53,7 @@
 | [Mining Hidden Thoughts from Texts: Evaluating Continual Pretraining with Synthetic Data for LLM Reasoning](https://arxiv.org/abs/2505.10182) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Mining Legal Arguments to Study Judicial Formalism](https://arxiv.org/abs/2512.11374) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Minion Gated Recurrent Unit for Continual Learning](https://arxiv.org/abs/2503.06175) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MISE: Meta-knowledge Inheritance for Social Media-Based Stressor Estimation](https://arxiv.org/abs/2505.03827) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [MISE: Meta-knowledge Inheritance for Social Media-Based Stressor Estimation](https://doi.org/10.1145/3696410.3714901) | 2025 | Proceedings of the ACM on Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mitigating Catastrophic Forgetting and Mode Collapse in Text-to-Image Diffusion via Latent Replay](https://arxiv.org/abs/2509.10529) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Mitigating Catastrophic Forgetting in Continual Learning through Model Growth](https://arxiv.org/abs/2509.01213) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Mitigating Catastrophic Forgetting in Large Language Models with Forgetting-aware Pruning](https://arxiv.org/abs/2509.08255) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -169,7 +170,6 @@
 | [Open Horizons: Evaluating Deep Models in the Wild](https://arxiv.org/abs/2512.12146) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OpenJAI-v1.0: An Open Thai Large Language Model](https://arxiv.org/abs/2510.06847) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OpenOneRec Technical Report](https://arxiv.org/abs/2512.24762) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Open-world Point Cloud Semantic Segmentation: A Human-in-the-loop Framework](https://arxiv.org/abs/2508.04962) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OPLoRA: Orthogonal Projection LoRA Prevents Catastrophic Forgetting during Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2510.13003) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [⭐ Optimal Brain Iterative Merging: Mitigating Interference in LLM Merging](https://arxiv.org/abs/2502.12217) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Interactive Learning on the Job via Facility Location Planning](https://arxiv.org/abs/2505.00490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

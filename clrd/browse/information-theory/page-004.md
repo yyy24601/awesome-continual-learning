@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Generalized Information Bottleneck Theory of Deep Learning](https://arxiv.org/abs/2509.26327) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AIF-SFDA: Autonomous Information Filter-driven Source-Free Domain Adaptation for Medical Image Segmentation](https://arxiv.org/abs/2501.03074) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning Task- and Reconstruction-Oriented Communications for Edge Intelligence](https://arxiv.org/abs/2502.15472) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Neural Difference-of-Entropies Estimator for Mutual Information](https://arxiv.org/abs/2502.13085) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -150,7 +151,6 @@
 | [ReaSon: Reinforced Causal Search with Information Bottleneck for Video Understanding](https://arxiv.org/abs/2511.12530) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Refined Causal Graph Structure Learning via Curvature for Brain Disease Classification](https://doi.org/10.1007/s10462-025-11231-9) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relevance Isn&#x27;t All You Need: Scaling RAG Systems With Inference-Time Compute Via Multi-Criteria Reranking](https://arxiv.org/abs/2504.07104) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representational Alignment with Chemical Induced Fit for Molecular Relational Learning](https://arxiv.org/abs/2502.07027) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Funnel Transformers for Modern LLM Architectures with Comprehensive Ablations in Training and Inference Configurations](https://arxiv.org/abs/2504.02877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting LLM Reasoning via Information Bottleneck](https://arxiv.org/abs/2507.18391) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Multivariate Time Series Forecasting with Missing Values](https://arxiv.org/abs/2509.23494) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

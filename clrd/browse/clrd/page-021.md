@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Useful Learning Experiences: A Qualitative Study of Corporate Training in Brazilian Software Engineering](https://arxiv.org/abs/2604.05209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training](https://arxiv.org/abs/2612.05507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Value-Based Pre-Training With Downstream Feedback: Meta-Learn Your Pre-Training Objectives](https://arxiv.org/abs/2601.22108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Value Mirror Descent for Reinforcement Learning](https://arxiv.org/abs/2604.06039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Variance Restoration over Covariance Rank: Memory-Budgeted Analytic Continual Learning](https://arxiv.org/abs/2611.23040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [VBGS-SLAM: Variational Bayesian Gaussian Splatting Simultaneous Localization and Mapping](https://arxiv.org/abs/2604.02696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Vector-Quantized World Model: Latent Feedback Motion Planning for Robot Manipulation](https://arxiv.org/abs/2610.25600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Venus-DefakerOne2: A Vision-Forensics Foundation Model with Broader Coverage](https://arxiv.org/abs/2610.37918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [VERDICT: Verifiable Evolving Reasoning with Directive-Informed Collegial Teams for Legal Judgment Prediction](https://arxiv.org/abs/2603.19306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Verify Less, Evolve More: Training Idea-Level Critics for Verification-Efficient ML Evolving Agents](https://arxiv.org/abs/2610.08993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Versatile On-device Adaptation at the Edge by Unifying Few-shot, Zero-shot, Continual, and In-context Learning](https://arxiv.org/abs/2607.29353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [VFA: Empowering Multilingual MLLMs via Vision-Free Adaptation](https://arxiv.org/abs/2608.26155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Video Prediction Policy 2: Predict Better, Act Better](https://arxiv.org/abs/2610.10270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [VIGIL: Verifier-Informed Gated Improvement Loop for Spreadsheet Question Answering](https://arxiv.org/abs/2610.04287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -192,15 +203,4 @@
 | [Analyzing and Internalizing Complex Policy Documents for LLM Agents](https://arxiv.org/abs/2510.11588) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Arbitration Control for an Ensemble of Diversified DQN variants in Continual Reinforcement Learning](https://arxiv.org/abs/2509.04815) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Attention-based Feature Memory Design for Energy-Efficient Continual Learning](https://arxiv.org/abs/2510.04660) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [An Autonomous Network Orchestration Framework Integrating Large Language Models with Continual Reinforcement Learning](https://arxiv.org/abs/2502.16198) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Ancestral Mamba: Enhancing Selective Discriminant Space Model with Online Visual Prototype Learning for Efficient and Robust Discriminant Approach](https://arxiv.org/abs/2503.22729) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [An Efficient Continual Learning Framework for Multivariate Time Series Prediction Tasks with Application to Vehicle State Estimation](https://arxiv.org/abs/2503.01669) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [An efficient forgetting-aware fine-tuning framework for pretrained universal machine-learning interatomic potentials](https://arxiv.org/abs/2506.15223) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [An Efficient Privacy-preserving Intrusion Detection Scheme for UAV Swarm Networks](https://arxiv.org/abs/2511.22791) | 2025 | This paper has been accepted for publication in the Proceedings of | — | — | Metadata verified | curated_label |
-| [An Efficient Variant of One-Class SVM with Lifelong Online Learning Guarantees](https://arxiv.org/abs/2512.11052) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [An Empirical Study on Decision-Making Aspects in Responsible Software Engineering for AI](https://arxiv.org/abs/2501.15691) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [An energy-efficient spiking neural network with continuous learning for self-adaptive brain-machine interface](https://arxiv.org/abs/2511.22108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [An Ensembled Penalized Federated Learning Framework for Falling People Detection](https://arxiv.org/abs/2510.20960) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Neural Network Model of Complementary Learning Systems: Pattern Separation and Completion for Continual Learning](https://arxiv.org/abs/2507.11393) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A new wave of vehicle insurance fraud fueled by generative AI](https://arxiv.org/abs/2510.19957) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [An experimental approach on Few Shot Class Incremental Learning](https://arxiv.org/abs/2503.11349) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [An Autonomous Network Orchestration Framework Integrating Large Language Models with Continual Reinforcement Learning](https://doi.org/10.1109/mcom.001.2400526) | 2025 | IEEE Communications Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

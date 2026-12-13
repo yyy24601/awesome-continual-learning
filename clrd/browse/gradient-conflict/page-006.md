@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CONGRAD:Conflicting Gradient Filtering for Multilingual Preference Alignment](https://arxiv.org/abs/2503.23777) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Constraining Nuclear Mass Models Using r-process Observables with Multi-objective Optimization](https://arxiv.org/abs/2506.06464) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Controllable Machine Unlearning via Gradient Pivoting](https://arxiv.org/abs/2510.19226) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Controllable Pareto Trade-off between Fairness and Accuracy](https://arxiv.org/abs/2509.13651) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convergence and Sketching-Based Efficient Computation of Neural Tangent Kernel Weights in Physics-Based Loss](https://arxiv.org/abs/2511.15530) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -91,7 +93,6 @@
 | [From Automation to Autonomy in Smart Manufacturing: A Bayesian Optimization Framework for Modeling Multi-Objective Experimentation and Sequential Decision Making](https://doi.org/10.1007/s00170-025-15407-z) | 2025 | The International Journal of Advanced Manufacturing Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Parameter to Representation: A Closed-Form Approach for Controllable Model Merging](https://arxiv.org/abs/2511.10943) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Supervision to Exploration: What Does Protein Language Model Learn During Reinforcement Learning?](https://arxiv.org/abs/2510.01571) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gated X-TFC: Soft Domain Decomposition for Forward and Inverse Problems in Sharp-Gradient PDEs](https://doi.org/10.1016/j.neucom.2026.133090) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GaussianPSL: Soft partitioning for complex PSL problem](https://arxiv.org/abs/2509.17889) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized and Personalized Federated Learning with Black-Box Foundation Models via Orthogonal Transformations](https://arxiv.org/abs/2505.19888) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generator Sets for the Minkowski Sum Problem -- Theory and Insights](https://arxiv.org/abs/2501.18420) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -183,7 +184,6 @@
 | [MEGA: Second-Order Gradient Alignment for Catastrophic Forgetting Mitigation in GFSCIL](https://arxiv.org/abs/2504.13691) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MEL: Multi-level Ensemble Learning for Resource-Constrained Environments](https://arxiv.org/abs/2506.20094) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Memorization-Compression Cycles Improve Generalization](https://arxiv.org/abs/2505.08727) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MetaBox-v2: A Unified Benchmark Platform for Meta-Black-Box Optimization](https://arxiv.org/abs/2505.17745) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-heuristic design of a light-weight homologous backup structure of the primary reflector for the Large Submillimeter Telescope](https://arxiv.org/abs/2506.02191) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Methods for Multi-objective Optimization PID Controller for quadrotor UAVs](https://arxiv.org/abs/2509.17423) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Metronome: Efficient Scheduling for Periodic Traffic Jobs with Network and Priority Awareness](https://arxiv.org/abs/2510.12274) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-level latent-diffusion adaptation for cross-region point cloud segmentation of ancient terraces](https://arxiv.org/abs/2611.18033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Ambivalence/Hesitancy Recognition in Videos for Personalized Digital Health Interventions](https://arxiv.org/abs/2604.11730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Analysis of State-Funded News Coverage of the Israel-Hamas War on YouTube Shorts](https://arxiv.org/abs/2604.00994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal domain adaptation under label shift and blockwise missing modalities](https://arxiv.org/abs/2608.01282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Fusion and Vision-Language Models: A Survey for Robot Vision](https://doi.org/10.1016/j.inffus.2025.103652) | 2026 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Modal Guided Multi-Source Domain Adaptation for Object Detection](https://arxiv.org/abs/2605.13140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Urban Tree Detection from Satellite and Street-Level Imagery via Annotation-Efficient Deep Learning Strategies](https://arxiv.org/abs/2604.03505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Objective Optimization for Synthetic-to-Real Style Transfer](https://arxiv.org/abs/2602.03625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-output Classification using a Cross-talk Architecture for Compound Fault Diagnosis of Motors in Partially Labeled Condition](https://doi.org/10.1016/j.ymssp.2025.113786) | 2026 | Mechanical Systems and Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Pass, Multi-View Blended Learning for High-Fidelity Volumetric CT Synthesis from Chest X-Rays](https://arxiv.org/abs/2609.09920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Scale Temporal Domain Alignment for Federated Video Domain Adaptation](https://arxiv.org/abs/2608.29186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Source Domain Adaptation for Dependency Parsing via In-Depth Feature Transfer](https://doi.org/10.1109/taslpro.2025.3572796) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | metadata_api |
 | [Multi-Source Domain Adaptation via Alignment-Guided Distributionally Robust Learning](https://arxiv.org/abs/2612.14326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Multi-Source Multi-View Graph Domain Adaptation with Hyperbolic Residual Encoding for Cross-Site MDD Identification from rs-fMRI](https://arxiv.org/abs/2607.29531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -15,6 +26,7 @@
 | [NCP-ArchPreview Technical Report: Moving towards Latent Space Language Models through Next Concept Prediction](https://arxiv.org/abs/2609.10715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neighbourhood Transformer: Switchable Attention for Monophily-Aware Graph Learning](https://arxiv.org/abs/2604.08980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval](https://arxiv.org/abs/2612.02850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Network-Level Vehicle Delay Estimation at Heterogeneous Signalized Intersections](https://doi.org/10.1177/03611981261465426) | 2026 | Transportation Research Record: Journal of the Transportation Research Board | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neural Aided Adaptive Innovation-Based Invariant Kalman Filter](https://arxiv.org/abs/2603.26709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Machine Translation for Low-Resource Tangkhul--English](https://arxiv.org/abs/2606.25365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Organ Transplantation (NOT): Checkpoint-Based Modular Adaptation for Transformer Models](https://arxiv.org/abs/2601.13580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [sebis at CRF Filling 2026: A Two-Stage Local LLM Pipeline for Medical CRF Filling](https://arxiv.org/abs/2606.13082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Securing the Dark Matter: A Semantic-Enhanced Neuro-Symbolic Framework for Supply Chain Analysis of Opaque Industrial Software](https://arxiv.org/abs/2605.07737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SED-FOD: Scattering-Aware Expert Decomposition for Few-Shot Cross-Sensor SAR Object Detection](https://arxiv.org/abs/2608.18755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Seeing Beyond: Extrapolative Domain Adaptive Panoramic Segmentation](https://arxiv.org/abs/2603.15475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [See it, Say it, Sorted: Mechanistic Diagnosis and Parameter-Space Mitigation of Emergent Misalignment in LLMs](https://arxiv.org/abs/2609.34970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Selective Prediction Forgetting for Adaptation of Weakly Supervised Localization of Histology Images](https://arxiv.org/abs/2603.12468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Selectivity Matters: Source Node Influence Pruning for Unsupervised Graph Domain Adaptation](https://arxiv.org/abs/2607.17668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-supervised Domain Adaptation for Visual 3D Pose Estimation of Nano-drone Racing Gates by Enforcing Geometric Consistency](https://arxiv.org/abs/2603.02936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Image Super-Resolution Quality Assessment based on Content-Free Multi-Model Oriented Representation Learning](https://arxiv.org/abs/2602.10744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Learning of Plant Image Representations](https://arxiv.org/abs/2604.27538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Multi-Stage Domain Unlearning for White-Matter Lesion Segmentation](https://arxiv.org/abs/2603.13328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Pretext Tasks for Infant Cry Analysis: A Controlled Comparison and a Cautionary Result on Donateacry](https://arxiv.org/abs/2608.30456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-supervised Pretraining of Cell Segmentation Models](https://arxiv.org/abs/2604.10609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Uncalibrated Multi-View Video Anonymization in the Operating Room](https://arxiv.org/abs/2602.02850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Train, Then Buy: Budgeted Adaptation of Hate-Speech Classifiers under Cross-Dataset Shift](https://arxiv.org/abs/2611.37244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

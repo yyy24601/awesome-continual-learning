@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GenesisFunc: Multi-Agent Data Generation for Accurate and Generalizable Function-Calling](https://arxiv.org/abs/2605.28835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geographic Diversity Beats Data Volume for Cross-Domain Generalization in Zero-Label JEPA Driving World Models](https://arxiv.org/abs/2607.04500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometric Subspace Learning for Domain Generalization](https://arxiv.org/abs/2612.01377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Getting to the Point: Pointing Improves LVLMs at Counting](https://arxiv.org/abs/2603.21746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ghost in the Kernel: In-Context Learning with Efficient Transformers via Domain Generalization](https://arxiv.org/abs/2607.00479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GIFT: Representation Geometry Matters for Single-Domain Generalized Object Detection](https://arxiv.org/abs/2610.35374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GNSS Anomaly Detection in Urban Canyons: A Comprehensive Survey of Multimodal Visibility Inference](https://doi.org/10.1109/maes.2026.3746915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GPR-ProvenanceBench: Provenance-Aware Evaluation and Deconfounded Cross-Domain Generalization Suite for Ground-Penetrating Radar Recognition](https://doi.org/10.5281/zenodo.24967286) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [GPT-4o Lacks Core Features of Theory of Mind](https://arxiv.org/abs/2602.12150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GPU-Accelerated Astrodynamics World Models for Spacecraft Rendezvous and Proximity Operations](https://arxiv.org/abs/2609.03067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection](https://arxiv.org/abs/2612.16458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Granular Ball Guided Stable Latent Domain Discovery for Domain-General Crowd Counting](https://arxiv.org/abs/2603.24106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphThink: Graph-Enhanced LLM Thinking for Long-Horizon Embodied Task Planning](https://arxiv.org/abs/2608.07905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live IOS Apps](https://arxiv.org/abs/2610.39264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Effectiveness of Adaptation Strategies for VLM-Based Federated Learning in Remote Sensing](https://doi.org/10.1117/12.3116724) | 2026 | Artificial Intelligence and Image and Signal Processing for Remote Sensing XXXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Generalization Gap in LLM Planning: Tests and Verifier-Reward RL](https://arxiv.org/abs/2601.14456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the post-hoc Evaluation of PDE Discovery: A Multifaceted Challenge of Scientific Advancement](https://arxiv.org/abs/2607.23753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OOD-GraphLLM: Graph Large Language Model for Out-of-Distribution Generalized Drug Synergy Prediction](https://arxiv.org/abs/2605.30247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OpenHEART: Opening Heterogeneous Articulated Objects with a Legged Manipulator](https://arxiv.org/abs/2603.05830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Open-Vocabulary Domain Generalization in Urban-Scene Segmentation](https://arxiv.org/abs/2602.18853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining](https://arxiv.org/abs/2609.07398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OptiGeo: Efficient Monocular Geometry for Embodied Perception in Optically Challenging Scenes](https://arxiv.org/abs/2608.29881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OptSkills: Learning Generalizable Optimization Skills from Problem Archetypes via Cluster-Based Distillation](https://arxiv.org/abs/2605.29829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Orchestrating GenAI for Interdisciplinary Research](https://arxiv.org/abs/2609.30588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ORDO: Operation-level Round-aware Dynamic Ordering for MIP Presolve](https://arxiv.org/abs/2610.11294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Orthogonalized Policy Optimization:Policy Optimization as Orthogonal Projection in Hilbert Space](https://arxiv.org/abs/2601.12415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

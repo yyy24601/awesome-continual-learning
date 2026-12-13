@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Automated Textbook Auditing with Multi-Agent LLM Systems](https://arxiv.org/abs/2607.11276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automatic In-Domain Exemplar Construction and LLM-Based Refinement of Multi-LLM Expansions for Query Expansion](https://arxiv.org/abs/2602.08917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Availability-Adaptive Scheduling for Collaborative Edge Domain Adaptation under Intermittent Participation](https://arxiv.org/abs/2612.13278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AVSRBench: A Multi-Condition AVSR Benchmark](https://arxiv.org/abs/2609.10366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Back to Source: Open-Set Continual Test-Time Adaptation via Domain Compensation](https://arxiv.org/abs/2604.21772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BAGCNN: A lightweight end-to-end graph neural network for EEG emotion recognition with insights into trial-to-trial variability](https://doi.org/10.1371/journal.pone.0363209) | 2026 | PLoS ONE | — | — | Metadata verified | metadata_api |
+| [Balancing Foundation Models and Trait-Specific Learning for Forehead-Crease Recognition](https://arxiv.org/abs/2610.29495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BananaVLM: A Domain-Adapted Vision Language Model for Banana Crop Disease Diagnosis](https://arxiv.org/abs/2609.25040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BanglishDepYT: Depression Detection in Native Bengali Social Media with Emotion-Preserving Preprocessing and Domain-Adaptive Pretraining](https://arxiv.org/abs/2611.01633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BatchBench: Benchmarking AI Robustness to Batch Effects and Domain Shift in Biomedical Images - A JUMP Cell Painting Leaderboard](https://arxiv.org/abs/2610.30104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Optimization for Design Parameters of 3D Image Data Analysis](https://arxiv.org/abs/2602.15660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian-Optimized Multi-Source Domain Adaptation for Post-Earthquake Damage Assessment](https://arxiv.org/abs/2606.28602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BCMDA: Bidirectional Correlation Maps Domain Adaptation for Mixed Domain Semi-Supervised Medical Image Segmentation](https://doi.org/10.1016/j.neunet.2026.108877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -182,6 +192,7 @@
 | [Decoupling Vision and Language: Codebook Anchored Visual Adaptation](https://arxiv.org/abs/2602.19449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Barycentric Regression for Optimal Transport Map Estimation and Its Statistical Optimality](https://arxiv.org/abs/2609.06598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Fusion Memory: A Chunk-Level Parametric Memory for Large Language Models](https://arxiv.org/abs/2610.25100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Generative Models in Condition and Structural Health Monitoring: Opportunities, Limitations and Future Outlook](https://doi.org/10.1016/j.ymssp.2026.114277) | 2026 | Mechanical Systems and Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DeepJEB++: Foundation Model-Driven Large-Scale 3D Engineering Dataset via 2D Latent Space Augmentation](https://arxiv.org/abs/2606.12994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis](https://doi.org/10.1038/s41746-026-03516-2) | 2026 | npj Digital Medicine | — | — | Metadata verified | metadata_api |
 | [DeFed-GMM-DaDiL: A Decentralized Federated Framework for Domain Adaptation](https://arxiv.org/abs/2605.04324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [DE-Transformer: Multimodal Electroencephalography-Based Emotion Recognition via Differential Entropy and Learned Fusion](https://doi.org/10.34133/icomputing.1836) | 2026 | Intelligent Computing | — | — | Metadata verified | metadata_api |
 | [Development and multi-center evaluation of domain-adapted speech recognition for human-AI teaming in real-world gastrointestinal endoscopy](https://arxiv.org/abs/2604.01705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Development-Aware Unsupervised Domain Adaptation for 3D Whole-Brain Fetal MRI Segmentation with Transient Structures](https://doi.org/10.64898/2026.12.01.26369453) | 2026 | medRxiv | — | — | Metadata verified | metadata_api |
-| [Device Invariance using Domain Adaptation on Acoustic Scene Classification](https://arxiv.org/abs/2607.25887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DIB-OD: Preserving the Invariant Core for Robust Heterogeneous Graph Adaptation via Decoupled Information Bottleneck and Online Distillation](https://arxiv.org/abs/2604.10882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DiffuSAM: Diffusion-Based Prompt-Free SAM2 for Few-Shot and Source-Free Medical Image Segmentation](https://arxiv.org/abs/2604.24719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Digital Twin-Conditioned RSS-Fingerprint Localization in Cell-Free Millimeter-Wave Networks](https://arxiv.org/abs/2610.20933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Digital Twin-Driven Adaptive Sim-to-Real Alignment via Reinforcement Learning for Vibration-Based Bearing Health Monitoring Under Data Scarcity](https://arxiv.org/abs/2606.24954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Directional Dual-Head Supervision for Real-Time Source-Free Polyp Segmentation](https://arxiv.org/abs/2611.00238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Directional Routing in Transformers](https://arxiv.org/abs/2603.14923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Direct Regression and Geometric Recovery for Event-based Spacecraft Pose Estimation](https://arxiv.org/abs/2611.09717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DisasterVLG: Vision-Language Grounding and Evidence-Based Reasoning for Disaster Scene Understanding](https://arxiv.org/abs/2611.12144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discrepancy Minimization Improves Cross-Hospital Robustness in Digital Pathology](https://arxiv.org/abs/2605.25175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discriminator-free adversarial domain adaptation for robust speech classification](https://arxiv.org/abs/2611.12119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

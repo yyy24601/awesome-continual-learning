@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OT Score: An OT based Confidence Score for Prototype-Assisted Source Free Unsupervised Domain Adaptation](https://arxiv.org/abs/2505.11669) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Out-of-Context Misinformation Detection via Variational Domain-Invariant Learning with Test-Time Training](https://arxiv.org/abs/2511.10213) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Overlap-Aware Feature Learning for Robust Unsupervised Domain Adaptation for 3D Semantic Segmentation](https://arxiv.org/abs/2504.01668) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PACF: Prototype Augmented Compact Features for Improving Domain Adaptive Object Detection](https://arxiv.org/abs/2501.08605) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PAGen: Phase-guided Amplitude Generation for Domain-adaptive Object Detection](https://arxiv.org/abs/2511.22029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -39,7 +41,6 @@
 | [Pre-trained Models Succeed in Medical Imaging with Representation Similarity Degradation](https://arxiv.org/abs/2503.07958) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Preventing Robotic Jailbreaking via Multimodal Domain Adaptation](https://arxiv.org/abs/2509.23281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PricingLogic: Evaluating LLMs Reasoning on Complex Tourism Pricing Tasks](https://arxiv.org/abs/2510.12409) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PrivilegedDreamer: Explicit Imagination of Privileged Information for Rapid Adaptation of Learned Policies](https://arxiv.org/abs/2502.11377) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prmpt2Adpt: Prompt-Based Zero-Shot Domain Adaptation for Resource-Constrained Environments](https://arxiv.org/abs/2506.16994) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probabilistic Fusion and Calibration of Neural Speaker Diarization Models](https://arxiv.org/abs/2511.22696) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probability Distribution Alignment and Low-Rank Weight Decomposition for Source-Free Domain Adaptive Brain Decoding](https://arxiv.org/abs/2504.09109) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -53,9 +54,7 @@
 | [ProofWala: A Framework for Multilingual Proof Data Synthesis and Theorem-Proving](https://arxiv.org/abs/2502.04671) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Propeller Damage Detection: Adapting Models to Diverse UAV Sizes](https://doi.org/10.1109/icuas65942.2025.11007793) | 2025 | International Conference on Unmanned Aircraft Systems (ICUAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Propensity-driven Uncertainty Learning for Sample Exploration in Source-Free Active Domain Adaptation](https://arxiv.org/abs/2501.13517) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProtoBeam: Generalizing Deep Beam Prediction to Unseen Antennas using Prototypical Networks](https://arxiv.org/abs/2501.03435) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototype-Based Pseudo-Label Denoising for Source-Free Domain Adaptation in Remote Sensing Semantic Segmentation](https://arxiv.org/abs/2509.16942) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototype-Based Semantic Consistency Alignment for Domain Adaptive Retrieval](https://arxiv.org/abs/2512.04524) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pruning by Block Benefit: Exploring the Properties of Vision Transformer Blocks during Domain Adaptation](https://arxiv.org/abs/2506.23675) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PTPP-Aware Adaptation Scaling Laws: Predicting Domain-Adaptation Performance at Unseen Pre-Training Budgets](https://arxiv.org/abs/2510.23198) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PyGDA: A Python Library for Graph Domain Adaptation](https://arxiv.org/abs/2503.10284) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [SWAT: Sliding Window Adversarial Training for Gradual Domain Adaptation](https://arxiv.org/abs/2501.19155) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SynDoc: A Hybrid Discriminative-Generative Framework for Enhancing Synthetic Domain-Adaptive Document Key Information Extraction](https://arxiv.org/abs/2509.23273) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synthetic Data for Robust Runway Detection](https://doi.org/10.1007/978-3-032-04968-1_25) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synthetic Data Matters: Re-training with Geo-typical Synthetic Labels for Building Detection](https://arxiv.org/abs/2507.16657) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

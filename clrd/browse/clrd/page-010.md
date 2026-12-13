@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An Investigation of the Combination of Rehearsal and Knowledge Distillation in Continual Learning for Spoken Language Understanding](https://doi.org/10.21437/interspeech.2023-198) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [CLRL-Tuning: A Novel Continual Learning Approach for Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2023-503) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Continual Learning for Generative Retrieval over Dynamic Corpora](https://arxiv.org/abs/2308.14968) | 2023 | CIKM | B | A | Metadata verified | curated_label |
+| [DeCoR: Defy Knowledge Forgetting by Predicting Earlier Audio Codes](https://doi.org/10.21437/interspeech.2023-2297) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Dual-Memory Multi-Modal Learning for Continual Spoken Keyword Spotting with Confidence Selection and Diversity Enhancement](https://doi.org/10.21437/interspeech.2023-613) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Few-Shot Class-incremental Audio Classification Using Adaptively-refined Prototypes](https://doi.org/10.21437/interspeech.2023-1380) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Few-Shot Class-incremental Audio Classification Using Stochastic Classifier](https://doi.org/10.21437/interspeech.2023-1610) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [L2R: Lifelong Learning for First-stage Retrieval with Backward-Compatible Representations](https://arxiv.org/abs/2308.11512) | 2023 | CIKM | B | A | Metadata verified | curated_label |
 | [Mitigating Catastrophic Forgetting for Few-Shot Spoken Word Classification Through Meta-Learning](https://doi.org/10.21437/interspeech.2023-385) | 2023 | INTERSPEECH | B | A | Metadata verified | curated_label |
@@ -93,15 +99,18 @@
 | [Analytic Incremental Learning for Sound Source Localization with Imbalance Rectification](https://doi.org/10.1109/icassp55912.2026.11461645) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
 | [A Stabilized Hybrid Active Noise Control Algorithm of GFANC and FxNLMS with Online Clustering](https://doi.org/10.1109/icassp55912.2026.11460979) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Combating Knowledge Diversity and Catastrophic Forgetting in UAV-Assisted Collaborative Vehicular Learning: A Game-Theoretic Approach](https://doi.org/10.1145/3820769) | 2026 | ACM Transactions on Autonomous and Adaptive Systems | B | — | Metadata verified | metadata_api |
+| [Complementary Subspace Low-Rank Adaptation of Vision-Language Models for Few-Shot Classification](https://doi.org/10.1109/icassp55912.2026.11461843) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Modal Knowledge Distillation for Speech Large Language Models](https://doi.org/10.1109/icassp55912.2026.11464272) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
 | [DELNet: Continuous All-in-One Weather Removal via Dynamic Expert Library](https://doi.org/10.1109/icassp55912.2026.11463538) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Geodesic-SVDD Latent Mixup for One-Shot Distributed Tabular Learning](https://doi.org/10.1109/ijcnn69854.2026.11728825) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Incremental mixture of experts: Continual learning for object detection in forestry scenarios](https://doi.org/10.1016/j.patcog.2025.113001) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Inverse-Hessian Regularization for Continual Learning in ASR](https://doi.org/10.1109/icassp55912.2026.11461503) | 2026 | ICASSP | B | — | Metadata verified | curated_label |
 | [Key-Value Pair-Free Continual Learner via Task-Specific Prompt-Prototype](https://doi.org/10.1016/j.neunet.2026.108576) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [LeapVAD: A Leap in Autonomous Driving via Cognitive Perception and Dual-Process Thinking](https://doi.org/10.1109/tnnls.2025.3626711) | 2026 | TNNLS | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Lifelong Learning of Scheduling Rules with Surrogate-assisted Genetic Programming for Dynamic Flexible Job Shop Scheduling](https://doi.org/10.1109/tevc.2026.3752395) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MiLorE-SSL: Scaling Multilingual Capabilities in Self-Supervised Models without Forgetting](https://doi.org/10.1109/icassp55912.2026.11461310) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MoTiC: Momentum Tightness and Contrast for Few-Shot Class-Incremental Learning](https://doi.org/10.1016/j.patcog.2025.112753) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Open-world Point Cloud Semantic Segmentation: A Human-in-the-loop Framework](https://doi.org/10.1109/tcsvt.2025.3596238) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SONAR: Self-Distilled Continual Pre-training for Domain Adaptive Audio Representation](https://doi.org/10.1109/icassp55912.2026.11465067) | 2026 | ICASSP | B | — | Metadata verified | curated_label |
 | [SSVD-O: Parameter-Efficient Fine-Tuning with Structured SVD for Speech Recognition](https://doi.org/10.1109/icassp55912.2026.11462142) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Understanding Textual Capability Degradation in Speech LLMs via Parameter Importance Analysis](https://doi.org/10.1109/icassp55912.2026.11461684) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
@@ -195,12 +204,3 @@
 | [Adversarial Feature Alignment: Avoid Catastrophic Forgetting in Incremental Task Lifelong Learning](https://doi.org/10.1162/neco_a_01232) | 2019 | Neural Computation | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Many-Objective Evolutionary Algorithm With Two Interacting Processes: Cascade Clustering and Reference Point Incremental Learning](https://doi.org/10.1109/tevc.2018.2874465) | 2019 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Continuous Learning in Single-Incremental-Task Scenarios](https://arxiv.org/abs/1806.08568) | 2019 | Neural Networks | B | — | Metadata verified | curated_label |
-| [Towards Training Recurrent Neural Networks for Lifelong Learning](https://arxiv.org/abs/1811.07017) | 2019 | Neural Computation | B | — | Metadata verified | curated_label |
-| [Generative Models from the Perspective of Continual Learning](https://arxiv.org/abs/1812.09111) | 2018 | IJCNN | C | B | Metadata verified | curated_label |
-| [Rotate your Networks: Better Weight Consolidation and Less Catastrophic Forgetting](https://arxiv.org/abs/1802.02950) | 2018 | ICPR | C | B | Conflict | curated_label |
-| [Born to Learn: The Inspiration, Progress, and Future of Evolved Plastic Artificial Neural Networks](https://www.sciencedirect.com/science/article/pii/S0893608018302120) | 2018 | Neural Networks | B | — | Candidate | curated_label |
-| [Rotate your Networks: Better Weight Consolidation and Less Catastrophic Forgetting (R-EWC)](https://arxiv.org/abs/1802.02950) | 2018 | ICPR | C | B | Conflict | curated_label |
-| [Lifelong Machine Learning: A Paradigm for Continuous Learning](https://doi.org/10.1007/s11704-016-6903-6) | 2017 | Frontiers of Computer Science | B | — | Metadata verified | metadata_api |
-| [Neurogenesis Deep Learning](https://arxiv.org/abs/1612.03770) | 2017 | IJCNN | C | B | Metadata verified | curated_label |
-| [Continuous Online Sequence Learning with an Unsupervised Neural Network Model](https://doi.org/10.1162/neco_a_00893) | 2016 | Neural Computation | B | — | Metadata verified | metadata_api |
-| [Semi-Supervised Tuning from Temporal Coherence](https://ieeexplore.ieee.org/document/7900013) | 2016 | ICPR | C | B | Candidate | curated_label |

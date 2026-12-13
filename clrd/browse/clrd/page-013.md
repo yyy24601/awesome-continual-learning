@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Compactly supported radial basis functions as probability density functions](https://arxiv.org/abs/2607.26759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Comparing Socio-technical Design Principles with Guidelines for Human-centered AI](https://arxiv.org/abs/2607.10331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [COMPASS: COntinual Multilingual PEFT with Adaptive Semantic Sampling](https://arxiv.org/abs/2604.20720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Compatibility-Conditioned Policy Preservation for Continual Vision-Language-Action Learning](https://arxiv.org/abs/2611.38725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Compatibility Matters: A Framework for Token-Level Teacher Selection in On-Policy Distillation](https://arxiv.org/abs/2610.21234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Compatible Multimodal Continual Learning Across Model Upgrades](https://arxiv.org/abs/2612.05233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Compensating Visual Insufficiency with Stratified Language Guidance for Long-Tail Class Incremental Learning](https://arxiv.org/abs/2603.21708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Composer 2 Technical Report](https://arxiv.org/abs/2603.24477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Compositional Concepts Erasing: Disentangling Object-Style via Domain Manifold Unlearning](https://arxiv.org/abs/2610.14514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Comprehensive AI governance requires addressing non-model gains](https://arxiv.org/abs/2606.00047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Compressible Representations: Functional Spines in Deep Neural Networks](https://arxiv.org/abs/2611.31817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CoNav-UAV: Cooperative Dual-Altitude Aerial Navigation via Stackelberg Learning](https://arxiv.org/abs/2608.01802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -195,12 +204,3 @@
 | [Direct Discrepancy Replay: Distribution-Discrepancy Condensation and Manifold-Consistent Replay for Continual Face Forgery Detection](https://arxiv.org/abs/2604.12941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DiReCT: Disentangled Regularization of Contrastive Trajectories for Physics-Refined Video Generation](https://arxiv.org/abs/2603.25931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Disaster Question Answering with LoRA Efficiency and Accurate End Position](https://arxiv.org/abs/2602.21212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Disentangled Learning Improves Implicit Neural Representations for Medical Reconstruction](https://arxiv.org/abs/2605.04234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Dissipative Learning: A Framework for Viable Adaptive Systems](https://arxiv.org/abs/2601.17933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Distilled Roads: Generalisable Road Network Extraction Across Sensors, Resolutions, and Region](https://arxiv.org/abs/2608.03407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Distilling Image Prototypes for Guided Test-Time Adaptation](https://arxiv.org/abs/2609.09737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [DistilMOS: Layer-Wise Self-Distillation For Self-Supervised Learning Model-Based MOS Prediction](https://arxiv.org/abs/2601.13700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Distribution-Conditioned Task Routing for Class-Incremental Learning](https://arxiv.org/abs/2609.34503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Divide and Conquer: Static-Dynamic Collaboration for Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2601.08448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [DLB: Distributed Load Balancing at Scale for Generative AI Inference](https://arxiv.org/abs/2609.21079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [DLER: Dual-Logit Experience Replay for Online Continual Learning](https://arxiv.org/abs/2611.04885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Depth-Wise Representation Development Under Blockwise Self-Supervised Learning for Video Vision Transformers](https://arxiv.org/abs/2601.09040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detection and Identification of Penguins Using Appearance and Motion Features](https://arxiv.org/abs/2603.03603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DGCPath: Distribution-Aware Generative Contrastive Framework for Self-supervised Path Representation Learning -- Extended Version](https://arxiv.org/abs/2609.07316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DIA-CLIP: a universal representation learning framework for zero-shot DIA proteomics](https://arxiv.org/abs/2602.01772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Frequency-Aware Self-Supervised Music Representation Learning](https://arxiv.org/abs/2606.25713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency-Corrupt Based Graph Self-Supervised Learning](https://arxiv.org/abs/2604.15699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From 2.1M Hours of Raw Broadcast Audio to Finnish Speech SSL: Confidence Filtering and Architectural Analysis at Scale](https://arxiv.org/abs/2610.13102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Alignment to Prediction: A Study of Self-Supervised Learning and Predictive Representation Learning](https://arxiv.org/abs/2604.13518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

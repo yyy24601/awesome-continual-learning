@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [xCoT: Cross-lingual Instruction Tuning for Cross-lingual Chain-of-Thought Reasoning](https://arxiv.org/abs/2401.07037) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Shot Cross-Lingual Document-Level Event Causality Identification with Heterogeneous Graph Contrastive Transfer Learning](https://arxiv.org/abs/2403.02893) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating Neural Self-Improvement via Bootstrapping](https://arxiv.org/abs/2305.01547) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active Learning Principles for In-Context Learning with Large Language Models](https://arxiv.org/abs/2305.14264) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -131,6 +130,7 @@
 | [Plug-and-Play Multilingual Few-shot Spoken Words Recognition](https://arxiv.org/abs/2305.03058) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [point2vec for Self-Supervised Representation Learning on Point Clouds](https://arxiv.org/abs/2303.16570) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prismer: A Vision-Language Model with Multi-Task Experts](https://arxiv.org/abs/2303.02506) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prompt-Based Approach for Czech Sentiment Analysis](https://doi.org/10.26615/978-954-452-092-2_118) | 2023 | Proceedings of the Conference Recent Advances in Natural Language Processing - Large Language Models for Natural Language Processings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Prototype Adaption and Projection for Few- and Zero-shot 3D Point Cloud Semantic Segmentation](https://doi.org/10.1109/tip.2023.3279660) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAMario: Experimental Approach to Reptile Algorithm -- Reinforcement Learning for Mario](https://arxiv.org/abs/2305.09655) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Remote Task-oriented Grasp Area Teaching By Non-Experts through Interactive Segmentation and Few-Shot Learning](https://arxiv.org/abs/2303.10195) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

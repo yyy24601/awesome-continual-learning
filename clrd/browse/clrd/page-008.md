@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Video Transformer for Deepfake Detection with Incremental Learning](https://arxiv.org/abs/2108.05307) | 2021 | ACM MM | A | A&#42; | Metadata verified | curated_label |
+| [Wanderlust: Online Continual Object Detection in the Real World](https://openaccess.thecvf.com/content/ICCV2021/html/Wang_Wanderlust_Online_Continual_Object_Detection_in_the_Real_World_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Bayesian structural adaptation for continual learning](https://arxiv.org/abs/1912.03624) | 2021 | ICML | A | A&#42; | Conflict | curated_label |
+| [Bns: Building network structures dynamically for continual learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/ac64504cc249b070772848642cffe6ff-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Class-Incremental Learning via Dual Augmentation](https://proceedings.neurips.cc/paper_files/paper/2021/hash/77ee3bc58ce560b86c2b59363281e914-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Contextual Transformation Networks for Online Continual Learning](https://openreview.net/forum?id=zx:uX-BO7CH) | 2021 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Continual Few-Shot Learning for Text Classification](https://aclanthology.org/2021.emnlp-main.460/) | 2021 | EMNLP | B | A&#42; | Candidate | curated_label |
 | [Continual learning for named entity recognition](https://www.amazon.science/publications/continual-learning-for-named-entity-recognition) | 2021 | AAAI | A | A&#42; | Candidate | curated_label |
 | [Continual learning with filter atom swapping](https://openreview.net/pdf?id=metRpM4Zrcb) | 2021 | ICLR | A | A&#42; | Candidate | curated_label |
@@ -198,9 +204,3 @@
 | [Distractor-aware Siamese Networks for Visual Object Tracking](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Zheng_Zhu_Distractor-aware_Siamese_Networks_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Distributed Weight Consolidation: A Brain Segmentation Case Study](https://proceedings.neurips.cc/paper_files/paper/2018/hash/093b60fd0557804c8ba0cbf1453da22f-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Dynamic Few-Shot Visual Learning Without Forgetting](https://arxiv.org/abs/1804.09458) | 2018 | CVPR | A | A&#42; | Metadata verified | curated_label |
-| [End-to-End Incremental Learning](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Francisco_M._Castro_End-to-End_Incremental_Learning_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Fearnet: Brain-inspired model for incremental learning](https://arxiv.org/abs/1711.10563) | 2018 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Few-Shot Self Reminder to Overcome Catastrophic Forgetting](https://arxiv.org/abs/1812.00543) | 2018 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
-| [Generalisation in humans and deep neural networks](https://proceedings.neurips.cc/paper_files/paper/2018/hash/0937fb5864ed06ffb59ae5f9b5ed67a9-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [HOUDINI: Lifelong Learning as Program Synthesis](https://proceedings.neurips.cc/paper_files/paper/2018/hash/edc27f139c3b4e4bb29d1cdbc45663f9-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Life-Long Disentangled Representation Learning with Cross-Domain Latent Homologies](https://proceedings.neurips.cc/paper_files/paper/2018/hash/a0afdf1ac166b8652ffe9dee6eac779e-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

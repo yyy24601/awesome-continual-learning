@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generative Evolutionary Design of Voxel-Based Soft Robots with Provable Optimality](https://arxiv.org/abs/2609.29491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeoFormer: A Lightweight Swin Transformer for Joint Building Height and Footprint Estimation from Sentinel Imagery](https://arxiv.org/abs/2602.09932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Glass Surface Detection Grounded in 3D Visual Geometry](https://arxiv.org/abs/2608.26752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GMF-EDPS: Emotion-Guided Decision Prediction from Physiological Signals via Gated Multimodal Fusion](https://doi.org/10.21203/rs.3.rs-11469010/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [The Bell Boundary of Shared Representations](https://arxiv.org/abs/2610.16828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Geometry of Multitask Learning: Sharp Rates for Shared Subspace Estimation](https://arxiv.org/abs/2610.40713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Information-Theoretic Benefit of Shared Representations under Orthogonality Constraints](https://arxiv.org/abs/2606.16028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The role of spatial context and multitask learning in the detection of organic and conventional farming systems based on Sentinel-2 time series](https://arxiv.org/abs/2603.24552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

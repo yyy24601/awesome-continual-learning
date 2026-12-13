@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CUDA MPC: A GPU-Native Solver for Model Predictive Control](https://arxiv.org/abs/2608.03051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Curriculum-Guided Acquisition of Hierarchical Task Knowledge from LLM-Generated Experience](https://arxiv.org/abs/2610.34677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Curvature-Independent Regret Bounds for Distributed Online Optimization on Hadamard Manifolds](https://arxiv.org/abs/2609.13646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Custom Keep-Alive Cache Policies](https://arxiv.org/abs/2603.03091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Dependent Probability Estimation via Sample Amplification](https://arxiv.org/abs/2611.28399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven online control for real-time optimal economic dispatch and temperature regulation in district heating systems](https://arxiv.org/abs/2603.23748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +198,9 @@
 | [Learning Beyond the Gaussian Data: Learning Dynamics of Neural Networks on an Expressive and Cumulant-Controllable Data Model](https://arxiv.org/abs/2602.02153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Depth-3 Circuits with Polynomial Savings](https://arxiv.org/abs/2609.18166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Engagement in Online Continuing Education Among Clinical Nurses: A Network Analysis of Associated Factors](https://doi.org/10.21203/rs.3.rs-11760592/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Learning From Limited Data and Feedback for Cell Culture Process Monitoring: A Comparative Study](https://doi.org/10.1016/j.cej.2026.175264) | 2026 | Chemical Engineering Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning from Yesterday&#x27;s Error: An Efficient Online Learning Method for Traffic Demand Prediction](https://arxiv.org/abs/2602.21757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Hierarchical Skill Policies with Offline Quality-Diversity Reinforcement Learning](https://arxiv.org/abs/2608.19684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning inadequacy of Bayesian neural operators for PDE-constrained inference and design](https://arxiv.org/abs/2611.19115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Programming in Informal Spaces: Using Emotion as a Lens to Understand Novice Struggles on r/learnprogramming](https://doi.org/10.1145/3786580.3786946) | 2026 | Proceedings of the IEEE/ACM 48th International Conference on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Safely Without Knowing the World:COMPASS-Hedge](https://arxiv.org/abs/2603.22348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning the NMPC with Stability Guarantees](https://arxiv.org/abs/2611.11163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Absorb Corrections: Critic-Weighted Residual Flow for Vision-Based Insertion](https://arxiv.org/abs/2610.29117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Bid in FCR Markets: A Best-of-Both-Worlds Approach](https://arxiv.org/abs/2605.31070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Bid with Unknown Private Values in Budget-Constrained First-Price Auctions](https://arxiv.org/abs/2605.09448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

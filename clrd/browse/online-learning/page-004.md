@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning the NMPC with Stability Guarantees](https://arxiv.org/abs/2611.11163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Absorb Corrections: Critic-Weighted Residual Flow for Vision-Based Insertion](https://arxiv.org/abs/2610.29117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Bid in FCR Markets: A Best-of-Both-Worlds Approach](https://arxiv.org/abs/2605.31070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Bid with Unknown Private Values in Budget-Constrained First-Price Auctions](https://arxiv.org/abs/2605.09448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Grade Efficiently: A Bandit-Driven Prompt-Selection Framework for Low-Cost LLM Essay Scoring](https://arxiv.org/abs/2608.23814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Price: Interpretable Attribute-Level Models for Dynamic Markets](https://doi.org/10.65109/fjua8337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to target with network interference](https://arxiv.org/abs/2605.27794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -41,6 +45,7 @@
 | [Mind the Student: Behavioral and Contextual Cues for Automated Engagement Prediction in Online Learning](https://doi.org/10.1145/3776574.3832485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimax Optimal Regret Bound for Adversarial MDPs with Unknown Transitions](https://arxiv.org/abs/2611.36511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mistake gating leads to energy and memory efficient continual learning](https://arxiv.org/abs/2604.14336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mitigating Modality Quantity and Quality Imbalance in Multimodal Online Federated Learning](https://doi.org/10.1109/tsp.2026.3712709) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mixed-signal implementation of feedback-control optimizer for single-layer Spiking Neural Networks](https://arxiv.org/abs/2603.24113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model-free online optimization of power de-rating for two-turbine wake mitigation](https://doi.org/10.1016/j.renene.2026.126791) | 2026 | Renewable Energy | — | — | Metadata verified | metadata_api |
 | [Modeling Learner-Technology Interaction Through Multilevel Gaze Transition Dynamics to Inform Usability in Online Learning](https://arxiv.org/abs/2611.25294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [PhysMani: Physics-principled 3D World Model for Dynamic Object Manipulation](https://arxiv.org/abs/2607.01938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PILOT: Policy-Informed Learned Optimization for Adaptive Deep Network Training](https://arxiv.org/abs/2605.24570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PIVOT: Perception-aware Independent Viewpoint Online Optimization](https://arxiv.org/abs/2609.19510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Planning Smooth and Safe Control Laws for a Unicycle Robot Among Obstacles](https://arxiv.org/abs/2604.17212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PMSM speed regulation system based on model predictive control (MPC)](https://doi.org/10.1117/12.3132259) | 2026 | Unknown | — | — | Metadata verified | — |
-| [POLAR: Online Learning for LoRA Adapter Caching and Routing in Edge LLM Serving](https://arxiv.org/abs/2604.16583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Policy of Thoughts: Scaling Test-Time Training for LLM Reasoning via Online Policy Evolution](https://arxiv.org/abs/2601.20379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Policy Optimization and Statistical Inference for Online Contextual Matrix Games](https://arxiv.org/abs/2608.17173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

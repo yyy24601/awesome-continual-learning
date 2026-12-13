@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VESPER: Online Learning of Free Energies with a Multi-Tempered Variational Objective](https://arxiv.org/abs/2611.00401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViBA: Implicit Bundle Adjustment with Geometric and Temporal Consistency for Robust Visual Matching](https://arxiv.org/abs/2604.03377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision-Augmented On-Track System Identification for Autonomous Racing via Attention-Based Priors and Iterative Neural Correction](https://arxiv.org/abs/2603.09399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VLMs are Good Teachers for Video Reasoning via Adaptive Test-Time Optimization](https://arxiv.org/abs/2606.02564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WAM-RL: World-Action Model Reinforcement Learning with Reconstruction Rewards and Online Video SFT](https://arxiv.org/abs/2606.17906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wasserstein Distributionally Robust Online Learning](https://arxiv.org/abs/2602.20403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WaveLander: A Generalizable Hierarchical Control Framework for UAV Landing on Wave-Disturbed Platforms via Reinforcement Learning](https://arxiv.org/abs/2607.01281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Web-Enabled Adaptive AI Systems for Individualized Music Aesthetic Teaching](https://doi.org/10.4018/ijwltt.430435) | 2026 | International Journal of Web-Based Learning and Teaching Technologies | — | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [FeatInsight: An Online ML Feature Management System on 4Paradigm Sage-Studio Platform](https://arxiv.org/abs/2504.00786) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Online Learning for Heterogeneous Multisource Streaming Data](https://arxiv.org/abs/2508.06652) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedRAIN-Lite: Federated Reinforcement Algorithms for Improving Idealised Numerical Weather and Climate Models](https://arxiv.org/abs/2508.14315) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Free-Order Online Selection for k-Systems](https://arxiv.org/abs/2511.04390) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frequency-Varying Optimization: A Control Framework for New Dynamic Frequency Response Services](https://doi.org/10.1109/tpwrs.2025.3611641) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Best Responses to Learning: Investment Efficiency in Dynamic Environment](https://arxiv.org/abs/2511.01157) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From learnable objects to learnable random objects](https://arxiv.org/abs/2504.00847) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Target Tracking to Targeting Track -- Part III: Stochastic Process Modeling and Online Learning](https://doi.org/10.1109/tsp.2025.3633496) | 2025 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

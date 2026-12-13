@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The role of spatial context and multitask learning in the detection of organic and conventional farming systems based on Sentinel-2 time series](https://arxiv.org/abs/2603.24552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Three-Dimensional Passive Localization with a Deep-Sea Horizontal Line Array Using Cross-Branch Residual Mapping](https://doi.org/10.3390/jmse14242399) | 2026 | Journal of Marine Science and Engineering | — | — | Metadata verified | metadata_api |
 | [Token-Level Cross-Modal Transformer with Contrastive Multi-Task Learning for Breast Cancer Subtype Classification and Survival Prediction](https://arxiv.org/abs/2607.16233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward an Integrated Cross-Urban Accident Prevention System: A Multi-Task Spatial-Temporal Learning Framework for Urban Safety Management](https://arxiv.org/abs/2601.05521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [EGSA-PT:Edge-Guided Spatial Attention with Progressive Training for Monocular Depth Estimation and Segmentation of Transparent Objects](https://arxiv.org/abs/2511.14970) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EMind: A Foundation Model for Multi-task Electromagnetic Signals Understanding](https://arxiv.org/abs/2508.18785) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EmoPerso: Enhancing Personality Detection with Self-Supervised Emotion-Aware Modelling](https://arxiv.org/abs/2509.02450) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Emotion-Enhanced Multi-Task Learning with LLMs for Aspect Category Sentiment Analysis](https://arxiv.org/abs/2511.19122) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

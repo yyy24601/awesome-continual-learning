@@ -4,9 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Transforming Multimodal Models into Action Models for Radiotherapy](https://arxiv.org/abs/2502.04408) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TransMatch: A Transfer-Learning Framework for Defect Detection in Laser Powder Bed Fusion Additive Manufacturing](https://arxiv.org/abs/2509.01754) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TransNet: Transfer Knowledge for Few-shot Knowledge Graph Completion](https://arxiv.org/abs/2504.03720) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tratto: A Neuro-Symbolic Approach to Deriving Axiomatic Test Oracles](https://arxiv.org/abs/2504.04251) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TrumorGPT: Graph-Based Retrieval-Augmented Large Language Model for Fact-Checking](https://doi.org/10.1109/tai.2025.3567369) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TS-HINT: Enhancing Semiconductor Time Series Regression Using Attention Hints From Large Language Model Reasoning](https://arxiv.org/abs/2512.05419) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -133,6 +130,7 @@
 | [Communication-Efficient and Privacy-Preserving Decentralized Meta-Learning](https://arxiv.org/abs/2406.13183) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparative Analysis of Resource-Efficient CNN Architectures for Brain Tumor Classification](https://arxiv.org/abs/2411.15596) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Composing Diffusion Policies for Few-shot Learning of Movement Trajectories](https://arxiv.org/abs/2410.17479) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comprehensive Modeling and Question Answering of Cancer Clinical Practice Guidelines using LLMs](https://doi.org/10.1109/cibcb58642.2024.10702112) | 2024 | IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Compressing Lengthy Context With UltraGist](https://arxiv.org/abs/2405.16635) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ConceptSearch: Towards Efficient Program Search Using LLMs for Abstraction and Reasoning Corpus (ARC)](https://arxiv.org/abs/2412.07322) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conditional Prototype Rectification Prompt Learning](https://arxiv.org/abs/2404.09872) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [Enhancing Code Translation in Language Models with Few-Shot Learning via Retrieval-Augmented Generation](https://arxiv.org/abs/2407.19619) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Few-Shot Classification without Forgetting through Multi-Level Contrastive Constraints](https://arxiv.org/abs/2409.11286) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Few-Shot Image Classification through Learnable Multi-Scale Embedding and Attention Mechanisms](https://doi.org/10.1016/j.neunet.2025.107339) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Few-Shot Learning with Integrated Data and GAN Model Approaches](https://arxiv.org/abs/2411.16567) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Image Retrieval : A Comprehensive Study on Photo Search using the CLIP Mode](https://arxiv.org/abs/2401.13613) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

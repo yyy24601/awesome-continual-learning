@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Seeing Beyond: Extrapolative Domain Adaptive Panoramic Segmentation](https://arxiv.org/abs/2603.15475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [See it, Say it, Sorted: Mechanistic Diagnosis and Parameter-Space Mitigation of Emergent Misalignment in LLMs](https://arxiv.org/abs/2609.34970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Selective Prediction Forgetting for Adaptation of Weakly Supervised Localization of Histology Images](https://arxiv.org/abs/2603.12468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Selectivity Matters: Source Node Influence Pruning for Unsupervised Graph Domain Adaptation](https://arxiv.org/abs/2607.17668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-supervised Domain Adaptation for Visual 3D Pose Estimation of Nano-drone Racing Gates by Enforcing Geometric Consistency](https://arxiv.org/abs/2603.02936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Image Super-Resolution Quality Assessment based on Content-Free Multi-Model Oriented Representation Learning](https://arxiv.org/abs/2602.10744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Learning of Plant Image Representations](https://arxiv.org/abs/2604.27538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Multi-Stage Domain Unlearning for White-Matter Lesion Segmentation](https://arxiv.org/abs/2603.13328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Pretext Tasks for Infant Cry Analysis: A Controlled Comparison and a Cautionary Result on Donateacry](https://arxiv.org/abs/2608.30456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-supervised Pretraining of Cell Segmentation Models](https://arxiv.org/abs/2604.10609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Uncalibrated Multi-View Video Anonymization in the Operating Room](https://arxiv.org/abs/2602.02850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Train, Then Buy: Budgeted Adaptation of Hate-Speech Classifiers under Cross-Dataset Shift](https://arxiv.org/abs/2611.37244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantically Compatible Knowledge Distillation for Cross-Domain Object Detection with Vision Foundation Models](https://arxiv.org/abs/2608.20916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic-guided dual-space adversarial graph neural network for unsupervised domain adaptation on heterogeneous graphs](https://doi.org/10.1016/j.asoc.2026.116973) | 2026 | Applied Soft Computing | — | — | Metadata verified | metadata_api |
 | [Semantic Prism: Generative Segmentation with an Explicit Semantic-Image Interface](https://arxiv.org/abs/2608.11537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Unsupervised Domain Adaptation for Symbol Spotting in Historical Encrypted Manuscripts](https://arxiv.org/abs/2609.07159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Domain Adaptation with SAM-RefiSeR for Enhanced Brain Tumor Segmentation](https://arxiv.org/abs/2601.06882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Domain Adaptation With Source Data for Estimating Occupancy and Recognizing Activities in Smart Buildings](https://doi.org/10.1109/tai.2025.3569517) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | metadata_api |
-| [Unsupervised Domain Adaptation with Target-Only Margin Disparity Discrepancy](https://arxiv.org/abs/2603.09932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Upcycling Language Models for Multiple Specialized Domains](https://arxiv.org/abs/2610.40091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UPDA: Unsupervised Progressive Domain Adaptation for No-Reference Point Cloud Quality Assessment](https://arxiv.org/abs/2602.11969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [USBD: Universal Structural Basis Distillation for Source-Free Graph Domain Adaptation](https://arxiv.org/abs/2602.08431) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Using Legacy Polysomnography Data to Train a Radar System to Quantify Sleep in Older Adults and People living with Dementia](https://arxiv.org/abs/2601.04057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Using Unsupervised Domain Adaptation Semantic Segmentation for Pulmonary Embolism Detection in Computed Tomography Pulmonary Angiogram (CTPA) Images](https://arxiv.org/abs/2602.19891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [U-TTT: Towards Generalizable PET Image Denoising via Test-Time Training](https://arxiv.org/abs/2606.11032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variance-reduced Domain Adaptation using Paired Sampling](https://arxiv.org/abs/2607.20367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Autoencoder Domain Adaptation for Cross-System Generalization in ML-Based SOP Monitoring](https://arxiv.org/abs/2604.18035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VBFDD-Agent for Electric Vehicle Battery Fault Detection and Diagnosis: Descriptive Text Modeling of Battery Digital Signals](https://arxiv.org/abs/2605.20742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VCG: A Multimodal Retrieval Framework for E-Commerce Video Feeds under Extreme Cold-Start Conditions](https://arxiv.org/abs/2606.19627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VesselGDA: Hierarchical Structural Adaptation with Graph-Based Topology Reasoning for Source-Free Cross-Domain Vessel Segmentation](https://arxiv.org/abs/2612.02073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

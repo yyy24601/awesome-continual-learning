@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Bring Adaptive Binding Prototypes to Generalized Referring Expression Segmentation](https://arxiv.org/abs/2405.15169) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibration of CMB Telescopes with PROTOCALC](https://arxiv.org/abs/2407.13941) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CDAD-Net: Bridging Domain Gaps in Generalized Category Discovery](https://arxiv.org/abs/2404.05366) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cephalometric Landmark Detection across Ages with Prototypical Network](https://arxiv.org/abs/2406.12577) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoLaNET -- A Spiking Neural Network with Columnar Layered Architecture for Classification](https://arxiv.org/abs/2409.01230) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -43,6 +41,7 @@
 | [Federated Domain Generalization via Prompt Learning and Aggregation](https://arxiv.org/abs/2411.10063) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedMLP: Federated Multi-Label Medical Image Classification under Task Heterogeneity](https://arxiv.org/abs/2406.18995) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedRFQ: Prototype-Based Federated Learning with Reduced Redundancy, Minimal Failure, and Enhanced Quality](https://doi.org/10.1109/tc.2024.3353455) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-Shot Classification and Anatomical Localization of Tissues in SPECT Imaging](https://doi.org/10.1109/nss/mic/rtsd57108.2024.10656015) | 2024 | IEEE Nuclear Science Symposium (NSS), Medical Imaging Conference (MIC) and Room Temperature Semiconductor Detector Conference (RTSD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Few-Shot Learning Approach on Tuberculosis Classification Based on Chest X-Ray Images](https://arxiv.org/abs/2409.11644) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Learning: Expanding ID Cards Presentation Attack Detection to Unknown ID Countries](https://doi.org/10.1109/ijcb62174.2024.10744501) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Medical Image Segmentation with High-Fidelity Prototypes](https://arxiv.org/abs/2406.18074) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -103,6 +102,7 @@
 | [ProFe: Communication-Efficient Decentralized Federated Learning via Distillation and Prototypes](https://arxiv.org/abs/2412.11207) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Progressive Conservative Adaptation for Evolving Target Domains](https://arxiv.org/abs/2402.04573) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prompt-Driven Feature Diffusion for Open-World Semi-Supervised Learning](https://arxiv.org/abs/2404.11795) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ProtoBeam: Generalizing Deep Beam Prediction to Unseen Antennas using Prototypical Networks](https://doi.org/10.1109/globecom52923.2024.10901744) | 2024 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ProtoGMM: Multi-prototype Gaussian-Mixture-based Domain Adaptation Model for Semantic Segmentation](https://arxiv.org/abs/2406.19225) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoOcc: Accurate, Efficient 3D Occupancy Prediction Using Dual Branch Encoder-Prototype Query Decoder](https://arxiv.org/abs/2412.08774) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoSAM: One-Shot Medical Image Segmentation With Foundational Models](https://arxiv.org/abs/2407.07042) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

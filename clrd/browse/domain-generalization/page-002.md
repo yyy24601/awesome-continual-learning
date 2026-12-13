@@ -4,8 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Seen Bounds: Class-Centric Polarization for Single-Domain Generalized Deep Metric Learning](https://doi.org/10.1016/j.patcog.2026.114746) | 2027 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Advancing federated domain generalization in ophthalmology: Vision enhancement and consistency assurance for multicenter fundus image segmentation](https://doi.org/10.1016/j.patcog.2025.111993) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [A hybrid dual-augmentation constraint framework for single-source domain generalization in medical image segmentation](https://doi.org/10.1016/j.patcog.2025.112082) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [Cross-modal domain generalization for intelligent fault diagnosis across heterogeneously instrumented machines](https://doi.org/10.1016/j.aei.2026.105501) | 2026 | Advanced Engineering Informatics | B | — | Metadata verified | metadata_api |
+| [Domain-generalizable Face Anti-Spoofing with Patch-based Multi-tasking and Artifact Pattern Conversion](https://doi.org/10.1016/j.patcog.2026.113640) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Generalizable speech deepfake detection via meta-learned LoRA](https://doi.org/10.1109/icassp55912.2026.11463170) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GeoDINO: A Unified Geometry-Aware Framework for Multimodal Remote Sensing Semantic Segmentation Across Domains](https://doi.org/10.1109/tgrs.2026.3755058) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [iFuzz-Meta: An Interpretable Fuzzy Learning Framework Bridging Top-Down and Bottom-Up Knowledge Integration](https://doi.org/10.1109/tfuzz.2026.3683688) | 2026 | IEEE Transactions on Fuzzy Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving domain generalization via enhanced style transfer incorporating PCA](https://doi.org/10.1016/j.patcog.2025.112171) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [Learning Domain- and Class-Disentangled Prototypes for Domain-Generalized EEG Emotion Recognition](https://doi.org/10.1109/taffc.2026.3738597) | 2026 | IEEE Transactions on Affective Computing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [REVELIO: Multimodal Task Load Estimation for Cross-Domain Generalization](https://doi.org/10.1080/10447318.2026.2766765) | 2026 | International Journal of Human-Computer Interaction | B | — | Conflict | metadata_api |
 | [Text domain generalization via domain fuzzification and fuzzy relation-aware contrastive learning](https://doi.org/10.1016/j.patcog.2026.114327) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Towards invariant and interpretable representations for domain generalization in time series classification](https://doi.org/10.1016/j.patcog.2026.114341) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
@@ -20,6 +28,7 @@
 | [Multi-view multi-scale adapter squeeze excitation network with domain generalization for cross-subject emotion recognition](https://doi.org/10.1016/j.eswa.2025.129222) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Out-of-distribution generalization on molecular graphs via causal-spurious subgraph decoupling and counterfactual generation](https://doi.org/10.1016/j.eswa.2026.133354) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Semi-Supervised Domain Adaptation with Latent Diffusion for Pathology Image Classification](https://doi.org/10.1109/jbhi.2026.3727978) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CLIP-aware Domain-Adaptive Super-Resolution](https://doi.org/10.1007/s00530-025-01849-8) | 2025 | Multimedia Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Twelve Leads to Single: Cross-Lead Knowledge Distillation for Domain-Generalized Atrial Fibrillation Detection](https://doi.org/10.1016/j.bspc.2026.111520) | 2027 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [3rd Place Solution to Human Motion Challenges in Real-World and Clinical Settings (MoCha) @ECCV2026: Language-Aligned Motion Representations for Domain-Generalizable UPDRS-Gait Severity Estimation](https://arxiv.org/abs/2609.10187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Abduction-Deduction Entanglement: Domain Generalization via Representation Transplants](https://arxiv.org/abs/2605.25156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -113,6 +122,7 @@
 | [Balancing Fidelity, Utility, and Privacy in Synthetic Cardiac MRI Generation: A Comparative Study](https://arxiv.org/abs/2603.04340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Multimodal Domain Generalization via Gradient Modulation and Projection](https://arxiv.org/abs/2603.14175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BamiBERT: A New BERT-based Language Model for Vietnamese](https://arxiv.org/abs/2607.02259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BanglaSentNet: An Explainable Hybrid Deep Learning Framework for Multi-Aspect Sentiment Analysis with Cross-Domain Transfer Learning](https://doi.org/10.1007/s42979-026-05053-x) | 2026 | SN Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmark-Based Comparative Assessment of Publicly Benchmarked Indian Foundation Models: A Capability and Evaluation-Maturity Framework](https://arxiv.org/abs/2608.11891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking bandgap prediction in semiconductors under experimental and realistic evaluation settings](https://arxiv.org/abs/2604.25568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Computational Pathology Foundation Models For Semantic Segmentation](https://arxiv.org/abs/2602.18747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Conditional Diffusion Guided Knowledge Transfer for Multi-Domain Knowledge Graph Completion](https://doi.org/10.1145/3774904.3792252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conflict-Aware Meta-Learning for Generalizable Speech Deepfake Detection](https://arxiv.org/abs/2611.08758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Conformal Recovery-Deadline Certificates for Runtime Assurance of Adapting Controllers](https://arxiv.org/abs/2606.25371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Connect the Dots: Training LLMs for Long-Lifecycle Agents with Cross-Domain Generalization Via Reinforcement Learning](https://arxiv.org/abs/2606.20002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constella:Learning What Goes Where through Configurational Binding in Vision-Language Models](https://arxiv.org/abs/2611.36163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Context is All You Need](https://arxiv.org/abs/2604.04364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Continual Distillation of Teachers from Different Domains](https://arxiv.org/abs/2605.04059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contour: Extensible Mapping Surfaces for Agentic Accelerator Kernel Generation](https://arxiv.org/abs/2608.00894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Domain Generalization for Cross-Instrument Molecular Identification in Mass Spectrometry](https://arxiv.org/abs/2602.00547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoRe-DA: Contrastive Regression for Unsupervised Domain Adaptation in Surgical Skill Assessment](https://arxiv.org/abs/2603.29666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CorteXforge: Scenario-Based RF Dataset Generation on Real Testbeds](https://arxiv.org/abs/2610.26999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coupled Cluster con MōLe: Molecular Orbital Learning for Neural Wavefunctions](https://arxiv.org/abs/2602.20232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CPR for LLMs: Critical-Point Routing against Catastrophic Forgetting in Domain Adaptation](https://arxiv.org/abs/2608.30158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

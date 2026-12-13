@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TabNSA: Native Sparse Attention for Efficient Tabular Data Learning](https://doi.org/10.1016/j.neucom.2026.132928) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Tackling Small Sample Survival Analysis via Transfer Learning: A Study of Colorectal Cancer Prognosis](https://doi.org/10.1016/j.artmed.2026.103426) | 2026 | Artificial Intelligence in Medicine | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Universal Embedding Function for Traffic Classification via QUIC Domain Recognition Pretraining: A Transfer Learning Success](https://doi.org/10.1109/tnsm.2025.3642984) | 2026 | IEEE Transactions on Network and Service Management | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Advanced Deep Learning and Large Language Models: Comprehensive Insights for Cancer Detection](https://doi.org/10.1016/j.imavis.2025.105495) | 2025 | Image and Vision Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Contactless Estimation of Respiratory Frequency Using 3D-CNN on Thermal Images](https://doi.org/10.1109/jbhi.2025.3567141) | 2025 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Robust Deep Networks based Multi-Object MultiCamera Tracking System for City Scale Traffic](https://doi.org/10.1007/s11042-023-16243-7) | 2023 | Multimedia Tools and Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Visual Domain Adaptation: A Survey](https://doi.org/10.1016/j.neucom.2018.05.083) | 2018 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Budget-Xfer: Budget-Constrained Source Language Selection for Cross-Lingual Transfer to African Languages](https://arxiv.org/abs/2603.27651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building2Building: A Large Scale Benchmark for Generalizable Real-World Reinforcement Learning](https://arxiv.org/abs/2607.16534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BuilDyn: Excitation-Driven Data Generation for Building Thermal Dynamics Modeling and Control](https://arxiv.org/abs/2605.29849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [C2W-Tune: Cavity-to -Wall Transfer Learning for Thin Atrial Wall Segmentation in 3D LGE-MRI](https://arxiv.org/abs/2603.24992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CADENT: Gated Hybrid Distillation for Sample-Efficient Transfer in Reinforcement Learning](https://arxiv.org/abs/2602.02532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibrated Transfer Learning for Survival Prediction and Treatment Inference](https://arxiv.org/abs/2610.21677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can end-to-end learning from raw electronic structure explain magnetic anisotropy?](https://arxiv.org/abs/2610.11742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

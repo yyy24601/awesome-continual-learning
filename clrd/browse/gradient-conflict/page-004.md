@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-objective optimization of friction stir spot welded Al 6061-T6 incorporated with silicon carbide using hybrid Grey Rational Analysis-Taguchi technique](https://doi.org/10.1016/j.matpr.2022.12.086) | 2026 | Materials Today: Proceedings | — | — | Metadata verified | metadata_api |
+| [Multi-objective optimization of gradient obstacle channels for enhanced electrochemical performance of solid oxide fuel cells](https://doi.org/10.1007/s11581-026-07675-w) | 2026 | Ionics | — | — | Metadata verified | metadata_api |
+| [Multi-objective Optimization of Hybrid Photovoltaic-Wind Microgrids under Sahelian Climatic Conditions: Application to the Tafaghatt Mini-Grid, Niger](https://doi.org/10.9734/psij/2026/v30i61013) | 2026 | Physical Science International Journal | — | — | Metadata verified | metadata_api |
+| [Multi-objective optimization of machining parameters for drilling LM5/ZrO2/Gr composites by grey relational analysis](https://doi.org/10.1186/s40712-026-00663-y) | 2026 | Journal of Materials Science Materials in Engineering | — | — | Metadata verified | metadata_api |
 | [Multi objective optimization of process variables using grey relational analysis for drilling of hybrid composites (LM6/B4C/fly ash)](https://doi.org/10.1016/j.matpr.2024.04.062) | 2026 | Materials Today: Proceedings | — | — | Metadata verified | metadata_api |
 | [Multi-objective optimization through NSGA-II of the functional resilience of seismically isolated hospitals](https://doi.org/10.1016/j.rcns.2026.12.001) | 2026 | Resilient Cities and Structures | — | — | Metadata verified | metadata_api |
 | [Multi-Objective Optimization Under Uncertainty of Part Quality in Fused Filament Fabrication](https://doi.org/10.1115/1.4053181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Suspicious Alignment of SGD: A Fine-Grained Step Size Condition Analysis](https://arxiv.org/abs/2601.11789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sustained Gradient Alignment Mediates Subliminal Learning in a Multi-Step Setting: Evidence from MNIST Auxiliary Logit Distillation Experiment](https://arxiv.org/abs/2604.25779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Symbiotic-MoE: Unlocking the Synergy between Generation and Understanding](https://arxiv.org/abs/2604.07753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Synthesizing Best Abstract Transformers via Parallel Bit-Vector Optimization](https://arxiv.org/abs/2606.16229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Synthetic Network Packet Generation through Statistical Learning and Genetic Algorithms](https://arxiv.org/abs/2606.20864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [System-Level Design of Scalable Fluxonium Quantum Processors with Double-Transmon Couplers](https://arxiv.org/abs/2604.26373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tackling Failure Modes of PINNs and PIKANs Using Conflict-Free Gradients](https://arxiv.org/abs/2609.14841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

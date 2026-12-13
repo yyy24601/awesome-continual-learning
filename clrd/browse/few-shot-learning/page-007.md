@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Enhancing Few-Shot Learning with Integrated Data and GAN Model Approaches](https://arxiv.org/abs/2411.16567) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Image Retrieval : A Comprehensive Study on Photo Search using the CLIP Mode](https://arxiv.org/abs/2401.13613) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Information Maximization with Distance-Aware Contrastive Learning for Source-Free Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2403.01966) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing LLM-Based Text Classification in Political Science: Automatic Prompt Optimization and Dynamic Exemplar Selection for Few-Shot Learning](https://arxiv.org/abs/2409.01466) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Masked Time-Series Modeling via Dropping Patches](https://arxiv.org/abs/2412.15315) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -47,6 +45,7 @@
 | [Few and Fewer: Learning Better from Few Examples Using Fewer Base Classes](https://arxiv.org/abs/2401.15834) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Airway-Tree Modeling using Data-Driven Sparse Priors](https://doi.org/10.1109/isbi56570.2024.10635527) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Causal Representation Learning for Out-of-Distribution Generalization on Heterogeneous Graphs](https://arxiv.org/abs/2401.03597) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-Shot Classification and Anatomical Localization of Tissues in SPECT Imaging](https://doi.org/10.1109/nss/mic/rtsd57108.2024.10656015) | 2024 | IEEE Nuclear Science Symposium (NSS), Medical Imaging Conference (MIC) and Room Temperature Semiconductor Detector Conference (RTSD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Few-Shot Classification of Interactive Activities of Daily Living (InteractADL)](https://arxiv.org/abs/2406.01662) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Class-Incremental Learning with Non-IID Decentralized Data](https://arxiv.org/abs/2409.11657) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-shot fault diagnosis based on multi-scale graph convolution filtering for industry](https://arxiv.org/abs/2405.19642) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Model X-Ray: Detection of Hidden Malware in AI Model Weights using Few Shot Learning](https://doi.org/10.1016/j.jisa.2026.104517) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modularized Networks for Few-shot Hateful Meme Detection](https://arxiv.org/abs/2402.11845) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [More than the Sum of Its Parts: Ensembling Backbone Networks for Few-Shot Segmentation](https://arxiv.org/abs/2402.06581) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [mOSCAR: A Large-scale Multilingual and Multimodal Document-level Corpus](https://arxiv.org/abs/2406.08707) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

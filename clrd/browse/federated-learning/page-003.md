@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AI, IoT, Digital Twins, and Edge Computing in Transportation: A Comparative Bibliometric and Science-Mapping Analysis](https://doi.org/10.3390/info17121278) | 2026 | Information | — | — | Metadata verified | metadata_api |
+| [AI-Native Closed-Loop Security for 6G-Enabled Cyber-Physical Systems: From Edge Detection to Network-Wide Mitigation](https://arxiv.org/abs/2606.08173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AirGC-CD: Gaussian-Circulant Precoding for Exactly Debiasable PAPR Reduction in Over-the-Air Federated Learning](https://arxiv.org/abs/2609.23084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AirPASS: Over-the-Air Federated Learning via Pinching Antenna Systems](https://arxiv.org/abs/2607.06768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Air-Plan: Query-Optimized Topology Selection for Over-the-Air Decentralized Federated Learning](https://arxiv.org/abs/2607.04254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI Security Research Should Better Incentivize Defense Research](https://arxiv.org/abs/2605.23448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Large-Dimensional Analysis of Least-Squares Federated Learning via Generalized Total Variation Minimization](https://arxiv.org/abs/2610.20075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Lifecycle Cost Analysis of Smart-Contract-Coordinated Federated Learning Marketplaces](https://arxiv.org/abs/2609.13170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -54,6 +59,7 @@
 | [A Survey on AI for 6G: Challenges and Opportunities](https://doi.org/10.1109/ojcoms.2026.3677293) | 2026 | IEEE Open Journal of the Communications Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Survey on Federated Causal Discovery and Inference](https://arxiv.org/abs/2606.23741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey on Foundation Models for Personalized Federated Intelligence](https://doi.org/10.1145/3844947) | 2026 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Survey on Wi-Fi Sensing Generalizability: Taxonomy, Techniques, Datasets, and Future Research Prospects](https://doi.org/10.1109/comst.2026.3670854) | 2026 | IEEE Communications Surveys &amp;amp; Tutorials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Asynchronous Decentralized Federated Learning over Lossy Wireless Links via Reception- and Age-Aware Aggregation](https://arxiv.org/abs/2606.10774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asynchronous Federated Unlearning with Invariance Calibration for Medical Imaging](https://arxiv.org/abs/2604.26809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asynchronous Probability Ensembling for Federated Disaster Detection](https://arxiv.org/abs/2604.14450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Commons-Governed Artificial Intelligence: A Taxonomy of Collective Governance](https://arxiv.org/abs/2606.15466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Agnostic Federated Learning via Faster Convergence and Compression](https://arxiv.org/abs/2609.36610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient and Privacy-Adaptable Mechanism -- a Federated Learning Scheme with Convergence Analysis](https://arxiv.org/abs/2601.10701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient and Robust Multi-Modal Federated Learning via Latent-Space Consensus](https://arxiv.org/abs/2603.19067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient Clustered Federated Learning in Non-IID Wireless Networks](https://arxiv.org/abs/2610.38970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient Distributionally Robust Federated Averaging with Multi-Source Data](https://arxiv.org/abs/2611.20060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient Federated AUC Maximization with Cyclic Client Participation](https://arxiv.org/abs/2601.01649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient Federated Domain Generalization in Edge Networks via Dynamic Prototype Regulation](https://arxiv.org/abs/2610.25810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient Federated Learning by Exploiting Spatio-Temporal Correlations of Gradients](https://arxiv.org/abs/2601.10491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

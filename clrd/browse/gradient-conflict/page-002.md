@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An Educated Guess: Deriving Statistically Aligned Gradient Estimates for Zeroth-Order Optimisation](https://arxiv.org/abs/2611.08712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Efficient Evolutionary Algorithm for Few-for-Many Optimization](https://doi.org/10.1109/jas.2026.125852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Evolutionary Algorithm with Probabilistic Annealing for Large-scale Sparse Multi-objective Optimization](https://arxiv.org/abs/2603.11874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A New Bi-Objective Model for Resource-Constrained Project Scheduling and Cash Flow Problems with Financial Constraints under Uncertainty: A Case Study](https://doi.org/10.1080/15623599.2026.2669833) | 2026 | International Journal of Construction Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A new dual-population constrained multi-objective evolutionary optimization algorithm with repair constraint handling for structural optimization](https://arxiv.org/abs/2607.12240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Interactive Evolutionary Multiobjective Optimization Algorithm Based on Interpretable Active Preference Learning](https://arxiv.org/abs/2610.35470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -19,6 +22,7 @@
 | [A phenotype-driven and evidence-governed framework for knowledge graph enrichment and hypotheses discovery in population data](https://arxiv.org/abs/2604.16982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Application of Algorithms in Energy-Efficient Design Platforms for Green Building](https://arxiv.org/abs/2606.01229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Application of log-Chebyshev approximation and tropical algebra to multicriteria problems of pairwise comparisons](https://arxiv.org/abs/2601.17999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Applications of Machine Learning in Polymer Materials: Property Prediction, Material Design, and Systematic Processes](https://doi.org/10.32604/cmc.2026.076492) | 2026 | Computers, Materials &amp;amp; Continua | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Approximating Pareto Frontiers in Stochastic Multi-Objective Optimization via Hashing and Randomization](https://arxiv.org/abs/2604.01098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Architecture-Agnostic Feature Synergy for Universal Defense Against Heterogeneous Generative Threats](https://arxiv.org/abs/2603.14860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Architecture--Optimization Co-Design for Physics-Informed Neural Networks via Layer-wise Coordinate Adaptation and Gradient Conflict Resolution](https://arxiv.org/abs/2601.12971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Feasibility Restoration under Conflicting STL Specifications with Pareto-Optimal Refinement](https://arxiv.org/abs/2603.06947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FederatedFactory: Generative One-Shot Learning for Extremely Non-IID Distributed Scenarios](https://arxiv.org/abs/2603.16370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedeRICo: Federated Region-Influenced Coupling for Traffic Flow Prediction](https://arxiv.org/abs/2609.20026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedHV: Low-Overhead Hypervolume Weighting for Federated Multi-Objective Optimization](https://arxiv.org/abs/2609.32790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedMOA: Federated GRPO for Personalized Reasoning LLMs under Heterogeneous Rewards](https://arxiv.org/abs/2602.00453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedOUI: OUI-Guided Client Weighting for Federated Aggregation](https://arxiv.org/abs/2605.11571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedPF: Accurate Target Privacy Preserving Federated Learning Balancing Fairness and Utility](https://doi.org/10.1109/2575-8411.2026.00039) | 2026 | IEEE 46th International Conference on Distributed Computing Systems (ICDCS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

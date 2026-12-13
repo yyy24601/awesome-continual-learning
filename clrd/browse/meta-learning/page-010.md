@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [MAML MOT: Multiple Object Tracking based on Meta-Learning](https://arxiv.org/abs/2405.07272) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Marginal Debiased Network for Fair Visual Recognition](https://arxiv.org/abs/2401.02150) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meet JEANIE: a Similarity Measure for 3D Skeleton Sequences via Temporal-Viewpoint Alignment](https://arxiv.org/abs/2402.04599) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MESA: Cooperative Meta-Exploration in Multi-Agent Learning through Exploiting State-Action Space Structure](https://arxiv.org/abs/2405.00902) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -40,6 +39,7 @@
 | [MetaSD: A Unified Framework for Scalable Downscaling of Meteorological Variables in Diverse Situations](https://arxiv.org/abs/2404.17611) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaSeg: Content-Aware Meta-Net for Omni-Supervised Semantic Segmentation](https://arxiv.org/abs/2401.11738) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaSplit: Meta-Split Network for Limited-Stock Product Recommendation](https://arxiv.org/abs/2403.06747) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaSTNet: Multimodal Meta-learning for Cellular Traffic Conformal Prediction](https://doi.org/10.1109/tnse.2023.3335626) | 2024 | IEEE Transactions on Network Science and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Meta-Task: A Method-Agnostic Framework for Learning to Regularize in Few-Shot Learning](https://arxiv.org/abs/2402.18599) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaTra: Meta-Learning for Generalized Trajectory Prediction in Unseen Domain](https://arxiv.org/abs/2402.08221) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MIMO Channel as a Neural Function: Implicit Neural Representations for Extreme CSI Compression in Massive MIMO Systems](https://arxiv.org/abs/2403.13615) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
