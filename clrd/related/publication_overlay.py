@@ -54,8 +54,12 @@ def parse(raw,url,venue,year):
     return found
 def all_rows():return clrd.load(clrd.CAT)+lib.catalog_rows()
 def compatible(r,e):
+    # An explicitly verified paper-page anchor with the same exact title and arXiv ID can
+    # attach publication evidence even when a separate legacy alias creates an identity flag.
+    # The identity flag itself is deliberately retained.
+    if e.get("arxiv_id") and r.get("arxiv_id"):
+        return canon(r["title"])==canon(e["title"]) and r["arxiv_id"].lower()==e["arxiv_id"].lower()
     if r.get("identity_review") or r.get("core_identity_review"):return False
-    if e.get("arxiv_id") and r.get("arxiv_id"):return r["arxiv_id"].lower()==e["arxiv_id"].lower()
     y=r.get("year")
     return isinstance(y,int) and abs(y-e["year"])<=2
 def apply(rows,data):
@@ -71,6 +75,8 @@ def apply(rows,data):
             changes["existing_venue_conflict"]+=1;continue
         if r.get("venue_review"):
             changes["existing_venue_conflict"]+=1;continue
+        if r.get("identity_review") or r.get("core_identity_review"):
+            changes["anchor_with_identity_flag_retained"]+=1
         r["verified_venue"]=e["venue"];r["verified_year"]=e["year"]
         r["publication_evidence"]=e
         r["formal_paper_url"]=e["url"]
