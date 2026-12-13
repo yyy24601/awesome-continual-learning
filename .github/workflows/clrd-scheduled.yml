@@ -12,7 +12,7 @@ jobs:
   maintain:
     if: github.repository == 'yyy24601/awesome-continual-learning' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     permissions:
       contents: write
     steps:
@@ -46,5 +46,16 @@ jobs:
           done
           if ! git diff --cached --quiet; then
             git commit -m 'Scheduled CLRD bibliographic maintenance'
+            git push origin HEAD:refs/heads/clrd-automation
+          fi
+      - name: Discover and audit cross-domain research
+        run: |
+          python -m unittest discover -s clrd/related -p 'test_*.py' -v
+          python clrd/related/library.py refresh --discover --arxiv-limit 150 --crossref-limit 25
+      - name: Sync related library generated files only
+        run: |
+          git add clrd/related/data/catalog.jsonl clrd/related/data/status.json clrd/related/data/discovery_state.json clrd/related/data/discovery_history.jsonl clrd/related/COVERAGE.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'Scheduled related research maintenance'
             git push origin HEAD:refs/heads/clrd-automation
           fi
