@@ -16,6 +16,14 @@ BY_TOPIC={x["id"]:x for x in TOPICS}
 SEEDS=["rrl_seed.jsonl","mechanism_seed.jsonl","anchor_seed.jsonl"]
 def load(path):
     return clrd.load(path)
+def catalog_rows():
+    index=DATA/"catalog_index.json"
+    if index.exists():
+        manifest=json.loads(index.read_text())
+        rows=[r for s in manifest["shards"] for r in load(DATA/"catalog_shards"/(s+".jsonl"))]
+        if len(rows)!=manifest["records"]:raise ValueError("incomplete sharded catalog")
+        return rows
+    return load(CAT)
 def save_json(path,obj):
     clrd.save(path,json.dumps(obj,ensure_ascii=False,sort_keys=True,indent=2)+"\n")
 def canon(s):
@@ -132,6 +140,7 @@ def report(rows,raw_count,checked,errors,discovery):
     clrd.save(HERE/"COVERAGE.md","\n".join(lines))
     return s
 def refresh(args):
+    if (DATA/"catalog_index.json").exists():raise SystemExit("Use bulk.py for V2 maintenance")
     seeds=[r for p in SEEDS for r in load(DATA/p)]
     rows=merge(load(CAT)+seeds)
     state_path=DATA/"discovery_state.json"
@@ -180,7 +189,7 @@ def refresh(args):
     print(json.dumps({k:v for k,v in s.items() if k!="topics"},indent=2))
 def search(args):
     words=re.findall(r"\w+",args.query.casefold())
-    rows=load(CAT);core=load(clrd.CAT)
+    rows=catalog_rows();core=load(clrd.CAT)
     results=[]
     for library,items in (("CLRD",core),("Related",rows)):
         for r in items:
