@@ -9,6 +9,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 DATA=ROOT/"data"
 SEED=DATA/"legacy_seed.jsonl"
+UPSTREAM_SEED=DATA/"upstream_seed.jsonl"
 CAT=DATA/"catalog.jsonl"
 UPSTREAM=["xialeiliu/Awesome-Incremental-Learning","lywang3081/Awesome-Continual-Learning",
 "ContinualAI/continual-learning-papers","feifeiobama/Awesome-Continual-Learning",
@@ -55,8 +56,16 @@ def parse_md(raw,repo):
         codes=[v for k,v in links if k.lower() in {"code","github","repo"} and "github.com" in v]
         prefix=re.match(r"^(?:\*\*)?[\[(](?:\d{4}\s+)?(?:CVPR|ICCV|ECCV|ICML|ICLR|NeurIPS|NIPS|AAAI|IJCAI|ACM|IEEE|TPAMI|TNNLS|arxiv|ACL|EMNLP|WACV|AISTATS|CoRL|UAI|JMLR|CVPRW|ICMLW|ICCVW)\b[^)\]]*[)\]](?:\*\*)?",s,re.I)
         # ContinualAI uses [Title](URL) by Authors. *Venue*, YEAR.
-        if repo=="ContinualAI/continual-learning-papers":
+        if repo in {"ContinualAI/continual-learning-papers","xjwangsjtu/Continual-Learning-Papers"}:
             m=re.match(r"^\[([^\]]+)\]\((https?://[^)]+)\)\s+by\s+(.+?)\.\s+(.*)",s)
+            if not m and repo=="xjwangsjtu/Continual-Learning-Papers":
+                simple=re.match(r"^\[([^\]]+)\]\((https?://[^)]+)\)\s+by\s*(.*)",s)
+                if simple:
+                    title,link,tail=simple.groups()
+                    years=re.findall(r"\b(19\d\d|20[0-2]\d)\b",tail)
+                    rows.append(dict(title=title,year=int(years[-1]) if years else None,paper_urls=[link],
+                      **ids([link]),status="unverified",sources=[dict(repo=repo,path="README.md",line=i,sha256=digest,section=section)]))
+                    continue
             if m:
                 title,link,authors,tail=m.groups()
                 links=re.findall(r"https?://\S+",link)
@@ -155,7 +164,7 @@ def derive(rows):
         for k in ("research_problem","fundamental_assumptions","core_innovation","mechanism","limitations","datasets","metrics","backbone","learning_setting"): r.setdefault(k,None)
     return sorted(rows,key=lambda r:(-(r.get("year") or 0),norm(r["title"]),r.get("doi") or "",r.get("arxiv_id") or ""))
 def refresh(args):
-    rows=add([],load(CAT) or load(SEED))
+    rows=add([],load(CAT) or (load(SEED)+load(UPSTREAM_SEED)))
     now=dt.datetime.now(dt.timezone.utc).date(); end=args.end or now.isoformat(); start=args.start or (now-dt.timedelta(days=35)).isoformat()
     report={"window":[start,end],"sources":{}}
     def ingest(label,fn):
@@ -186,7 +195,7 @@ def refresh(args):
 def search(args):
     db=sqlite3.connect(":memory:")
     db.execute("CREATE VIRTUAL TABLE papers USING fts5(title,tags,venue,body UNINDEXED)")
-    rows=load(CAT) or derive(load(SEED))
+    rows=load(CAT) or derive(add([],load(SEED)+load(UPSTREAM_SEED)))
     db.executemany("INSERT INTO papers VALUES (?,?,?,?)",[(r["title"]," ".join(r.get("tags",[])),r.get("venue") or "",json.dumps(r,ensure_ascii=False)) for r in rows])
     words=re.findall(r"\w+",args.query)
     if not words: raise SystemExit("Enter searchable words")
