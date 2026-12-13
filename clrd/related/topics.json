@@ -5,7 +5,9 @@
     "priority": 0,
     "queries": [
       "multi-task learning",
-      "multitask learning"
+      "multitask learning",
+      "multi task learning",
+      "multi-task neural networks"
     ],
     "problems": [
       "task sharing",
@@ -18,7 +20,10 @@
     "priority": 0,
     "queries": [
       "few-shot classification",
-      "few-shot learning"
+      "few-shot learning",
+      "few shot learning",
+      "one-shot learning",
+      "low-shot learning"
     ],
     "problems": [
       "limited examples",
@@ -31,7 +36,8 @@
     "priority": 0,
     "queries": [
       "transfer learning",
-      "negative transfer"
+      "negative transfer",
+      "domain transfer"
     ],
     "problems": [
       "source selection",
@@ -44,7 +50,8 @@
     "priority": 0,
     "queries": [
       "meta-learning",
-      "learning to learn"
+      "learning to learn",
+      "meta learning"
     ],
     "problems": [
       "fast adaptation",
@@ -57,7 +64,7 @@
     "priority": 1,
     "queries": [
       "domain adaptation",
-      "domain generalization"
+      "unsupervised domain adaptation"
     ],
     "problems": [
       "distribution shift",
@@ -70,7 +77,9 @@
     "priority": 1,
     "queries": [
       "personalized federated learning",
-      "federated optimization"
+      "federated optimization",
+      "federated learning",
+      "federated machine learning"
     ],
     "problems": [
       "heterogeneous clients",
@@ -83,7 +92,8 @@
     "priority": 1,
     "queries": [
       "online learning",
-      "online optimization"
+      "online optimization",
+      "online machine learning"
     ],
     "problems": [
       "streaming data",
@@ -96,7 +106,8 @@
     "priority": 1,
     "queries": [
       "self-supervised learning",
-      "contrastive learning"
+      "contrastive learning",
+      "self supervised learning"
     ],
     "problems": [
       "representation stability"
@@ -108,7 +119,9 @@
     "priority": 2,
     "queries": [
       "transfer reinforcement learning",
-      "multi-task reinforcement learning"
+      "multi-task reinforcement learning",
+      "reinforcement learning",
+      "deep reinforcement learning"
     ],
     "problems": [
       "policy transfer"
@@ -120,7 +133,9 @@
     "priority": 2,
     "queries": [
       "graph representation learning",
-      "graph transfer learning"
+      "graph transfer learning",
+      "graph neural networks",
+      "graph learning"
     ],
     "problems": [
       "structural knowledge"
@@ -147,7 +162,9 @@
     "queries": [
       "parameter efficient fine tuning",
       "low rank adaptation",
-      "adapter tuning"
+      "adapter tuning",
+      "parameter-efficient fine-tuning",
+      "low-rank adaptation"
     ],
     "problems": [
       "parameter sharing",
@@ -175,7 +192,10 @@
       "prototype learning",
       "prototypical networks",
       "class prototypes",
-      "prototype calibration"
+      "prototype calibration",
+      "prototype-based classification",
+      "nearest class mean",
+      "prototype estimation"
     ],
     "problems": [
       "class representation",
@@ -189,7 +209,9 @@
     "queries": [
       "mixture of experts",
       "expert routing",
-      "dynamic routing"
+      "dynamic routing",
+      "mixture-of-experts",
+      "conditional computation"
     ],
     "problems": [
       "conditional computation",
@@ -203,7 +225,10 @@
     "queries": [
       "structured pruning",
       "neural network compression",
-      "network sparsification"
+      "network sparsification",
+      "model compression",
+      "network pruning",
+      "knowledge distillation"
     ],
     "problems": [
       "resource efficiency",
@@ -217,7 +242,9 @@
     "queries": [
       "predictive uncertainty",
       "confidence calibration",
-      "conformal prediction"
+      "conformal prediction",
+      "uncertainty estimation",
+      "predictive calibration"
     ],
     "problems": [
       "reliable decisions",
@@ -231,7 +258,9 @@
     "queries": [
       "representation similarity",
       "centered kernel alignment",
-      "neural network representation alignment"
+      "neural network representation alignment",
+      "canonical correlation analysis",
+      "feature similarity"
     ],
     "problems": [
       "feature comparison",
@@ -245,7 +274,9 @@
     "queries": [
       "gradient conflict",
       "gradient surgery",
-      "multi-objective optimization"
+      "multi-objective optimization",
+      "gradient alignment",
+      "multi-task optimization"
     ],
     "problems": [
       "optimization interference",
@@ -272,7 +303,9 @@
     "queries": [
       "covariance estimation",
       "covariance shrinkage",
-      "robust mean estimation"
+      "robust mean estimation",
+      "shrinkage covariance",
+      "robust covariance estimation"
     ],
     "problems": [
       "statistical estimation",
@@ -331,6 +364,20 @@
     "problems": [
       "feature geometry",
       "invariance"
+    ]
+  },
+  {
+    "id": "domain-generalization",
+    "library": "RRL",
+    "priority": 0,
+    "queries": [
+      "domain generalization",
+      "domain generalisation",
+      "out-of-distribution generalization"
+    ],
+    "problems": [
+      "unseen domains",
+      "distribution shift"
     ]
   }
 ]
