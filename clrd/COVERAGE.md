@@ -4,23 +4,23 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 
 | Metric | Count |
 |---|---:|
-| records | 7,706 |
-| metadata verified | 6,776 |
-| identity review | 249 |
+| records | 8,427 |
+| metadata verified | 7,545 |
+| identity review | 261 |
 | venue review | 85 |
-| venue unresolved | 256 |
-| year unknown | 156 |
-| arxiv id | 6,811 |
+| venue unresolved | 247 |
+| year unknown | 138 |
+| arxiv id | 7,581 |
 | doi | 351 |
-| paper url | 7,582 |
+| paper url | 8,316 |
 
 ## Venue labels (provisional)
 
 | Name | Count |
 |---|---:|
-| arXiv | 5552 |
+| arXiv | 6282 |
 | CVPR | 287 |
-| (unresolved) | 256 |
+| (unresolved) | 247 |
 | NeurIPS | 232 |
 | ICML | 213 |
 | ICLR | 199 |
@@ -232,6 +232,7 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | IEEE Trans. Cogn. Dev. Syst | 1 |
 | Current Opinion in Neurobiology | 1 |
 | IEEE Trans. Multim | 1 |
+| CVPRW 21 | 1 |
 | DAC | 1 |
 | International Conference on AI for People (CAIP) | 1 |
 | Nature Communications | 1 |
@@ -294,7 +295,6 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | ACM MM2021 | 1 |
 | ACM MM 23 | 1 |
 | Laurent Itti. arXiv | 1 |
-| CVPRW 21 | 1 |
 
 ## Publication years (provisional)
 
@@ -325,20 +325,20 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | 2017 | 27 |
 | 2018 | 53 |
 | 2019 | 108 |
-| 2020 | 182 |
-| 2021 | 195 |
+| 2020 | 501 |
+| 2021 | 615 |
 | 2022 | 236 |
 | 2023 | 1100 |
 | 2024 | 1245 |
 | 2025 | 2018 |
 | 2026 | 2329 |
-| unknown | 156 |
+| unknown | 138 |
 
 ## Sources (overlapping)
 
 | Name | Count |
 |---|---:|
-| arXiv | 6672 |
+| arXiv | 7445 |
 | xialeiliu/Awesome-Incremental-Learning | 1005 |
 | yyy24601/awesome-continual-learning | 599 |
 | lywang3081/Awesome-Continual-Learning | 512 |

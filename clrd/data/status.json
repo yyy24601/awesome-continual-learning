@@ -1,11 +1,11 @@
 {
-  "arxiv_id": 6811,
+  "arxiv_id": 7581,
   "doi": 351,
-  "identity_review": 249,
-  "metadata_verified": 6776,
-  "paper_url": 7582,
+  "identity_review": 261,
+  "metadata_verified": 7545,
+  "paper_url": 8316,
   "raw_seed_records": 4245,
-  "records": 7706,
+  "records": 8427,
   "scope": "all venues, no rank filter",
   "source_counts": {
     "ContinualAI/continual-learning-papers": 329,
@@ -22,7 +22,7 @@
     "UConn-DSIS/Survey-of-Continual-Learning-on-Graphs": 10,
     "Wang-ML-Lab/llm-continual-learning-survey": 205,
     "YuyangSunshine/Awesome-Continual-learning-of-Vision-Language-Models": 96,
-    "arXiv": 6672,
+    "arXiv": 7445,
     "erfanMhi/awesome-continual-representation-learning": 3,
     "feifeiobama/Awesome-Continual-Learning": 324,
     "jhairgallardo/awesome-continual-self-supervised-learning": 117,
@@ -66,7 +66,7 @@
     "catastrophic forgetting"
   ],
   "venue_counts": {
-    "(unresolved)": 256,
+    "(unresolved)": 247,
     "27th Conference of the Oriental COCOSDA International Committee for the Co-ordination and Standardisation of Speech Databases and Assessment Techniques (O-COCOSDA)": 2,
     "30th European Signal Processing Conference (EUSIPCO)": 1,
     "A preliminary version of this work was presented at the Federated L": 1,
@@ -338,18 +338,18 @@
     "Zenodo preprint": 1,
     "and Christian Henning": 1,
     "and Eden Belouadah": 1,
-    "arXiv": 5552,
+    "arXiv": 6282,
     "arXiv21": 1,
     "arXiv22": 3,
     "arXiv23": 7,
     "bioRxiv": 1
   },
   "venue_review": 85,
-  "venue_unresolved": 256,
+  "venue_unresolved": 247,
   "warning": "Provisional candidates; no rank, venue, citation or open-access exclusion. Source coverage is not proof of exhaustiveness.",
   "window": [
-    "2023-01-01",
-    "2023-12-31"
+    "2020-01-01",
+    "2022-12-31"
   ],
   "year_counts": {
     "1980": 1,
@@ -377,14 +377,14 @@
     "2017": 27,
     "2018": 53,
     "2019": 108,
-    "2020": 182,
-    "2021": 195,
+    "2020": 501,
+    "2021": 615,
     "2022": 236,
     "2023": 1100,
     "2024": 1245,
     "2025": 2018,
     "2026": 2329,
-    "unknown": 156
+    "unknown": 138
   },
-  "year_unknown": 156
+  "year_unknown": 138
 }
