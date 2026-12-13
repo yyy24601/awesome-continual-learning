@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Overfitting by design: neural network density functionals for water](https://arxiv.org/abs/2605.10266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Paired Geometric Supervision for Generalizable Deepfake Detection](https://arxiv.org/abs/2611.14851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Panda Diplomacy: Sensor-level Representation Learning across High-Energy and Nuclear Physics](https://arxiv.org/abs/2609.00611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ParaMETA: Towards Learning Disentangled Paralinguistic Speaking Styles Representations from Speech](https://arxiv.org/abs/2601.12289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Adaptation of Pretrained Language Models for Time-Series Forecasting](https://arxiv.org/abs/2609.15344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Multi-Task Fine-Tuning in Code-Related Tasks](https://arxiv.org/abs/2601.15094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Subspace Decoupling ViT for Mitigating Multi-Task Negative Transfer in Histological Scoring](https://arxiv.org/abs/2605.29852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Small LLMs for Biomedical Claim Verification: Cost-Effective Fine-Tuning, Structural Dataset Shortcuts, and Cross-Domain Generalization](https://arxiv.org/abs/2606.12854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Smart AI Emergency Response System: Linking CNN-Based Accident Detection to Automated Ambulance Dispatch](https://doi.org/10.48175/ijarsct-41776) | 2026 | International Journal of Advanced Research in Science Communication and Technology | — | — | Metadata verified | metadata_api |
 | [SMART: A Spectral Transfer Approach to Multi-Task Learning](https://arxiv.org/abs/2604.20161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Smart Diagnosis and Early Intervention in PCOS: A Deep Learning Approach to Women&#x27;s Reproductive Health](https://arxiv.org/abs/2602.04944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SMART Fine-tuning Factor Augmented Neural Lasso](https://arxiv.org/abs/2604.12288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Soft Posterior Speaker Injection for Multi-Talker Speech Recognition](https://arxiv.org/abs/2609.01287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Soft Sensor for Bottom-Hole Pressure Estimation in Petroleum Wells Using Long Short-Term Memory and Transfer Learning](https://arxiv.org/abs/2602.03737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CrossFlowDG: Bridging the Modality Gap with Cross-modal Flow Matching for Domain Generalization](https://arxiv.org/abs/2604.16892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossHallu: Do Hallucination Signals Generalize Across Languages and Domains in Large Language Model&#x27;s Internals?](https://arxiv.org/abs/2607.04029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossHGL: A Text-Free Foundation Model for Cross-Domain Heterogeneous Graph Learning](https://arxiv.org/abs/2603.27685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Modal-Domain Generalization Through Semantically Aligned Discrete Representations](https://arxiv.org/abs/2605.12145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Group-Marginalized Self-Rewarding RL Drives Zero-Label Self-Evolving](https://arxiv.org/abs/2609.36750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Guess the Unified Model: How Much Can We Recover from Generated Images?](https://arxiv.org/abs/2605.25254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Habitat-GS: A High-Fidelity Navigation Simulator with Dynamic Gaussian Splatting](https://arxiv.org/abs/2604.12626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HALT: Hallucination Assessment via Log-probs as Time series](https://arxiv.org/abs/2602.02888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

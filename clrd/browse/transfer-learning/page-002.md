@@ -4,13 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A comparative analysis of automated techniques for security bug report identification](https://arxiv.org/abs/2607.27893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comparative Study of Custom CNNs, Pre-trained Models, and Transfer Learning Across Multiple Visual Datasets](https://arxiv.org/abs/2601.02246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comparative Transfer-Learning Study of CNN Backbones for Partial Face Recognition on the SoF Dataset](https://arxiv.org/abs/2609.31677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A comparison of CNN architectures for Alzheimer&#x27;s disease detection in single-view MRI scans](https://arxiv.org/abs/2608.11762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Controlled Study of Double DQN and Dueling DQN Under Cross-Environment Transfer](https://arxiv.org/abs/2602.09810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A convolutional neural network surrogate for hierarchical homogenization: fast elastic moduli prediction of digital rocks](https://arxiv.org/abs/2606.25275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A critical review of neural network methods for aero-engine performance prediction](https://doi.org/10.1017/aer.2026.10289) | 2026 | The Aeronautical Journal | — | — | Metadata verified | metadata_api |
 | [Active Transfer Bagging: A New Approach for Accelerated Active Learning Acquisition of Data by Combined Transfer Learning and Bagging Based Models](https://arxiv.org/abs/2602.02415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapting Automotive Aerodynamics Surrogates to New Vehicle Families via Transfer Learning](https://arxiv.org/abs/2605.27968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapting TrOCR for Printed Tigrinya Text Recognition: Word-Aware Loss Weighting for Cross-Script Transfer Learning](https://arxiv.org/abs/2604.20813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Bayesian Partner Selection for Federated Clinical Centers](https://arxiv.org/abs/2609.16446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Hebbian Memory Routing in Vision Transformers for Few-Shot Learning](https://arxiv.org/abs/2606.24756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Machine Learning Framework for UAV Trajectory Optimization in O-RAN](https://doi.org/10.1109/tvt.2026.3704712) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive modular transfer learning for model predictive control in robust building operations](https://doi.org/10.1016/j.apenergy.2026.129493) | 2026 | Applied Energy | — | — | Metadata verified | metadata_api |
 | [Adaptive State Estimation Under Topological Uncertainty in Unobservable Primary Distribution Systems Using Strategically Placed Sensors](https://arxiv.org/abs/2609.28830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -137,7 +141,7 @@
 | [Bayesian transfer for offline Q-learning with multi-task Gaussian processes](https://arxiv.org/abs/2611.10965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BBOmix: A Tabular Benchmark for Hyperparameter Optimization of Unsupervised Biological Representation Learning](https://arxiv.org/abs/2606.05139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [B-CALM: Bias-Limited Bayesian Borrowing for RCT-Anchored Treatment Effects under Covariate Mismatch](https://arxiv.org/abs/2607.04036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beat-ssl: Capturing Local ECG Morphology through Heartbeat-level Contrastive Learning with Soft Targets](https://arxiv.org/abs/2601.16147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beat-ssl: Capturing Local ECG Morphology through Heartbeat-level Contrastive Learning with Soft Targets](https://doi.org/10.1109/isbi61048.2026.11515777) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bee Detection and Tracking at Hive Entrance using YOLO11 and ByteTrack](https://arxiv.org/abs/2608.23213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Deep Learning and Vision Foundation Models for Atypical vs. Normal Mitosis Classification with Cross-Dataset Evaluation](https://doi.org/10.59275/j.melba.2026-6c1g) | 2026 | Machine Learning for Biomedical Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmarking Few-shot Transferability of Pre-trained Models with Improved Evaluation Protocols](https://arxiv.org/abs/2603.00478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Causal Transfer in Medical Image Analysis](https://arxiv.org/abs/2603.24388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CBAM-Enhanced DenseNet121 for Multi-Class Chest X-Ray Classification with Grad-CAM Explainability](https://arxiv.org/abs/2604.12305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CCMAN: Cognitive Instability-Aware Cross-Modal Attention Network for Interpretable Temporal Biomarkers of Verbal Fluency Speech](https://arxiv.org/abs/2609.14764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CF-LoRA: Decoupled Factor Aggregation and Adaptation-Aware Client Clustering for Federated LoRA Fine-Tuning](https://arxiv.org/abs/2609.36986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Channel-Free Human Activity Recognition via Inductive-Bias-Aware Fusion Design for Heterogeneous IoT Sensor Environments](https://arxiv.org/abs/2604.21369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Chebyshev-Augmented One-Shot Transfer Learning for PINNs on Nonlinear Differential Equations](https://arxiv.org/abs/2605.01634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CIWI-CKT: Chaos-Informed Wave Interference Feature Fusion and Cross-City Knowledge Transfer for Traffic Flow Forecasting](https://arxiv.org/abs/2606.15642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Weight Averaging for Out-of-Distribution Generalization and Few-Shot Domain Adaptation](https://arxiv.org/abs/2501.08361) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weight Weaving: Parameter Pooling for Data-Free Model Merging](https://arxiv.org/abs/2510.13921) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Makes You Unique? Attribute Prompt Composition for Object Re-Identification](https://arxiv.org/abs/2509.18715) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Claims Evolve: Evaluating and Enhancing the Robustness of Embedding Models Against Misinformation Edits](https://arxiv.org/abs/2503.03417) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -15,7 +16,6 @@
 | [Zero-shot Domain Generalization of Foundational Models for 3D Medical Image Segmentation: An Experimental Study](https://arxiv.org/abs/2503.22862) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Crafting Distribution Shifts for Validation and Training in Single Source Domain Generalization](https://arxiv.org/abs/2409.19774) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalisation via Risk Distribution Matching](https://arxiv.org/abs/2310.18598) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Inference via Style Transfer for Out-of-distribution Generalisation](https://doi.org/10.1145/3580305.3599270) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization via Contrastive Causal Learning](https://arxiv.org/abs/2210.02655) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-invariant Feature Exploration for Domain Generalization](https://arxiv.org/abs/2207.12020) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Global-Local Regularization Via Distributional Robustness](https://arxiv.org/abs/2203.00553) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

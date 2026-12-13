@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HALT: Hallucination Assessment via Log-probs as Time series](https://arxiv.org/abs/2602.02888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HeartBeatAI: An Interpretable and Robust Deep Learning Framework for Multi-Label ECG Arrhythmia Detection](https://arxiv.org/abs/2605.24588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Domain Generalization](https://arxiv.org/abs/2607.16528) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Personalized Federated Learning for Fine-Grained Intrusion Detection: A Multi-Class Analysis in Heterogeneous Attack Environments](https://arxiv.org/abs/2611.21970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Out-of-Distribution Generalization for Neural Physics Solvers](https://arxiv.org/abs/2601.19091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Out-of-Distribution Generalization in Graph Foundation Models](https://arxiv.org/abs/2601.21067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Out-of-Distribution Generalization in Time Series: A Survey](https://doi.org/10.1016/j.inffus.2026.104336) | 2026 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Out-of-distribution generalization of deep-learning surrogates for 2D PDE-generated dynamics in the small-data regime](https://arxiv.org/abs/2601.08404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

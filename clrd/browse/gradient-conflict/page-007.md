@@ -17,6 +17,8 @@
 | [Multi-Objective Optimization-Based Anonymization of Structured Data for Machine Learning Application](https://arxiv.org/abs/2501.01002) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-objective optimization by quantum annealing](https://arxiv.org/abs/2511.01762) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Optimization for Privacy-Utility Balance in Differentially Private Federated Learning](https://arxiv.org/abs/2503.21159) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-objective optimization for targeted self-assembly among competing polymorphs](https://doi.org/10.1103/physrevx.15.011075) | 2025 | Physical Review X | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-objective optimization of the magnetic wiping process in dip-coating](https://doi.org/10.1007/s10665-025-10426-x) | 2025 | Journal of Engineering Mathematics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Objective Optimization of Water Resource Allocation for Groundwater Recharge and Surface Runoff Management in Watershed Systems](https://arxiv.org/abs/2502.15953) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Optimizations of High Gradient C-band Photoinjector for High Bunch Charge Applications](https://arxiv.org/abs/2509.11014) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Optimization with Desirability and Morris-Mitchell Criterion](https://arxiv.org/abs/2512.21989) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [YINYANG-ALIGN: Benchmarking Contradictory Objectives and Proposing Multi-Objective Optimization based DPO for Text-to-Image Alignment](https://arxiv.org/abs/2502.03512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [($θ_l, θ_u$)-Parametric Multi-Task Optimization: Joint Search in Solution and Infinite Task Spaces](https://doi.org/10.1109/tevc.2025.3598333) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [A Block-Coordinate Descent EMO Algorithm: Theoretical and Empirical Analysis](https://doi.org/10.1145/3638529.3654169) | 2024 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | metadata_api |
-| [Accelerated Multi-Objective Alloy Discovery through Efficient Bayesian Methods: Application to the FCC Alloy Space](https://arxiv.org/abs/2405.08900) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Accelerate Solving Expensive Scheduling by Leveraging Economical Auxiliary Tasks](https://arxiv.org/abs/2404.01018) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

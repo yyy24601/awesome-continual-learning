@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Consequences of Slow Neural Dynamics for Incremental Learning](https://arxiv.org/abs/2012.06694) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Consolidation via Policy Information Regularization in Deep RL for Multi-Agent Games](https://arxiv.org/abs/2011.11517) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Contextual Bandits for adapting to changing User preferences over time](https://arxiv.org/abs/2009.10073) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Adaptation for Deep Stereo](https://arxiv.org/abs/2007.05233) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual BERT: Continual Learning for Adaptive Extractive Summarization of COVID-19 Literature](https://arxiv.org/abs/2007.03405) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Class Incremental Learning for CT Thoracic Segmentation](https://arxiv.org/abs/2008.05557) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Domain Adaptation for Machine Reading Comprehension](https://arxiv.org/abs/2008.10874) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Domain-Tuning for Pretrained Language Models](https://arxiv.org/abs/2004.02288) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -199,8 +204,3 @@
 | [Reducing catastrophic forgetting with learning on synthetic data](https://arxiv.org/abs/2004.14046) | 2020 | CVPR Workshop | — | — | Metadata verified | curated_label |
 | [Reducing Gender Bias in Neural Machine Translation as a Domain Adaptation Problem](https://arxiv.org/abs/2004.04498) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Regional now- and forecasting for data reported with delay: Towards surveillance of COVID-19 infections](https://arxiv.org/abs/2007.16058) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Regularization Shortcomings for Continual Learning](https://arxiv.org/abs/1912.03049) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Rehearsal-Free Continual Learning over Small Non-I.I.D. Batches](https://arxiv.org/abs/1907.03799) | 2020 | CVPR Workshop | — | — | Metadata verified | curated_label |
-| [Reinforcement Learning for Test Case Prioritization](https://arxiv.org/abs/2011.01834) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [River: machine learning for streaming data in Python](https://arxiv.org/abs/2012.04740) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Robotics Enabling the Workforce](https://arxiv.org/abs/2012.09309) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

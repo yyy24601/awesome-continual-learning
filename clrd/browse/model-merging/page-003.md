@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Merging of zonal flows in gyrofluid resistive drift-wave turbulence](https://arxiv.org/abs/2602.23007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging RLVR-Trained Experts via Policy-Shift-Guided Spectral Alignment](https://arxiv.org/abs/2612.03299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Merging the Knowledge of LLMs for Automatic Speech Recognition](https://arxiv.org/abs/2609.15743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging Triggers, Breaking Backdoors: Defensive Poisoning for Instruction-Tuned Language Models](https://arxiv.org/abs/2601.04448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Beyond ‘Aha!’: Toward Systematic Meta-Abilities Alignment in Large Reasoning Models](https://arxiv.org/abs/2505.10554) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bi-level Personalization for Federated Foundation Models: A Task-vector Aggregation Approach](https://arxiv.org/abs/2509.12697) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BILLY: Steering Large Language Models via Merging Persona Vectors for Creative Generation](https://arxiv.org/abs/2510.10157) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Black-box Model Merging for Language-Model-as-a-Service with Massive Model Repositories](https://arxiv.org/abs/2509.12951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

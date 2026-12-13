@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Articulated-Body Dynamics Network: Dynamics-Grounded Prior for Robot Learning](https://arxiv.org/abs/2603.19078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ArtifactLinker: Linking Scientific Artifacts for Automatic State-of-the-Art Discovery](https://arxiv.org/abs/2605.16902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Artificial intelligence-driven personalized cancer therapeutics: from biomarker discovery to precision drug design](https://doi.org/10.3389/fonc.2026.1971509) | 2026 | Frontiers in Oncology | — | — | Metadata verified | metadata_api |
+| [Artificial Intelligence for Spatially Reconfigurable Antennas: Movable, Fluid, and Pinching Antenna Systems](https://arxiv.org/abs/2608.00255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Scalable Information System for Personalized Rural Tourism Route Recommendation Integrating Knowledge Graphs and Graph Neural Networks](https://doi.org/10.21203/rs.3.rs-11462740/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Ascend-SpMM: Accelerating Sparse Matrix-Dense Matrix Multiplication on Ascend NPUs](https://arxiv.org/abs/2611.01936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Secure and Private Distributed Bayesian Federated Learning Design](https://arxiv.org/abs/2602.20003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -141,7 +145,6 @@
 | [Breaking Symmetry Bottlenecks in GNN Readouts](https://arxiv.org/abs/2602.05950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BRIDGE: Biological Evidence Refinement and Heterogeneous Dynamic Gating for Gene Regulatory Networks](https://arxiv.org/abs/2606.14734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridge the Gaps: Heterogeneous Attributed Graph Clustering via Quaternion Representation Learning](https://doi.org/10.1109/tetci.2026.3716781) | 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Bridging Attribution and Open-Set Detection using Graph-Augmented Instance Learning in Synthetic Speech](https://arxiv.org/abs/2601.07064) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging CAD and Data-Driven Design: Attributed Feature Graphs for Engineering Design](https://arxiv.org/abs/2606.06405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Cognitive Neuroscience and Graph Intelligence: Hippocampus-Inspired Multi-View Hypergraph Learning for Web Finance Fraud](https://arxiv.org/abs/2601.11073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Distance and Spectral Positional Encodings via Anchor-Based Diffusion Geometry Approximation](https://doi.org/10.18653/v1/2026.acl-long.596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [ChemWind-GNN: A Physics-Informed Graph Neural Network for Joint PM2.5 and O3 Forecasting](https://arxiv.org/abs/2612.15849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chimaera: A Mixture-of-Graph-Experts Architecture for Cross-Task and Cross-Dataset Graph Learning](https://arxiv.org/abs/2609.08709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Choosing models for network-wide freeway speed estimation and forecasting from sparse fixed sensors](https://arxiv.org/abs/2610.22630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChronoSheaf: Joint Spatio-Temporal Spectral Filtering on Cellular Sheaves](https://arxiv.org/abs/2610.21958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChronoSpike: An Adaptive Spiking Graph Neural Network for Dynamic Graphs](https://arxiv.org/abs/2602.01124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CIExplainer++: Generating Causal and Interpretable Explanations for Graph Neural Networks](https://arxiv.org/abs/2606.20747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Data Reuse in Non-Stationary Learning](https://arxiv.org/abs/2610.10340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DBU-OFDM: A Structurally Constrained Deep Block-Unitary Waveform for Integrated Sensing and Communication](https://arxiv.org/abs/2604.10296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dec-BFTRL: Squre-Root Regret for Decentralized Online Upper-Linearizable Optimization under Separation Access with Application to Continuous Submodular Maximization](https://arxiv.org/abs/2608.30271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralized Online Riemannian Optimization for Strongly Geodesically Convex Functions](https://arxiv.org/abs/2607.20316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralized Parameter-Free Online Learning with Compressed Gossip](https://arxiv.org/abs/2605.27831) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decision Support under Prediction-Induced Censoring](https://arxiv.org/abs/2602.18031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Learning to target with network interference](https://arxiv.org/abs/2605.27794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Transmit: Volatility-Aware Predictive Communication for Energy-Efficient IoT Networks](https://arxiv.org/abs/2607.19590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Transferable Topology Priors for Multi-Agent LLM Collaboration Across Domains](https://arxiv.org/abs/2605.17359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LearnMate^2: Design and Evaluation of an LLM-powered Personalized and Adaptive Support System for Online Learning](https://doi.org/10.1145/3800645.3812972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LePlanner: An Iterative Amortized Controller For World Models](https://arxiv.org/abs/2609.13845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging Similarities in Multi-Armed Bandits](https://arxiv.org/abs/2606.23414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

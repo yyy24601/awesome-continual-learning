@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Uncertainty Quantification in CNN Through the Bootstrap of Convex Neural Networks](https://doi.org/10.1609/aaai.v35i13.17434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding Task Aggregation for Generalizable Ultrasound Foundation Models](https://arxiv.org/abs/2603.18123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniCRSS-75: A Human-Curated Remote Sensing Scene Classification Dataset (75 Classes, 200,183 Images)](https://doi.org/10.17632/db7w6zrs8v) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
+| [UniCSI Towards a Universal Wi-Fi CSI Encoder for Ubiquitous Human Sensing](https://arxiv.org/abs/2610.09559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UNICS: Multilingual Code Search via Unified Pseudocode and Contrastive Transfer Learning](https://doi.org/10.1145/3797067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Heterogeneous Feature Interaction via Effective-Rank Scaling for Recommender Systems](https://arxiv.org/abs/2610.35318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Optimization of Source Weights and Transfer Quantities in Multi-Source Transfer Learning: An Asymptotic Framework](https://arxiv.org/abs/2601.10779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Building Efficient Lightweight CNN Models](https://arxiv.org/abs/2501.15547) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CACTUS: An Open Dataset and Framework for Automated Cardiac Assessment and Classification of Ultrasound Images Using Deep Transfer Learning](https://arxiv.org/abs/2503.05604) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrated and Robust Foundation Models for Vision-Language and Medical Image Tasks Under Distribution Shift](https://arxiv.org/abs/2507.09222) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can one size fit all?: Measuring Failure in Multi-Document Summarization Domain Transfer](https://arxiv.org/abs/2503.15768) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Inference based Transfer Learning with LLMs: An Efficient Framework for Industrial RUL Prediction](https://arxiv.org/abs/2503.17686) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CDC: Causal Domain Clustering for Multi-Domain Recommendation](https://arxiv.org/abs/2507.06877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cellular Network Design for UAV Corridors via Data-driven High-dimensional Bayesian Optimization](https://arxiv.org/abs/2504.05176) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

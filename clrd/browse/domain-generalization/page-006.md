@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Cross-Domain Generalization Cost of Offensive Language Detection](https://arxiv.org/abs/2607.23512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Data Hydration Gap: A Formal Model of Underinvestment in General-Purpose Data Products Under Decentralized Governance](https://arxiv.org/abs/2604.00218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [THE DEFAULT-ABSENCE PROJECTION ASYMMETRY THEORY (DAPAT)](https://doi.org/10.5281/zenodo.25102901) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Devil is in the Spectrum Bias: Spectrum-Balanced Feature Matching for Robust Representation Distillation](https://arxiv.org/abs/2609.34106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Boosting Single-domain Generalized Object Detection via Vision-Language Knowledge Interaction](https://arxiv.org/abs/2504.19086) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bottom-up Domain-specific Superintelligence: A Reliable Knowledge Graph is What We Need](https://arxiv.org/abs/2507.13966) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Branch Learning in MRI: More Data, More Models, More Training](https://arxiv.org/abs/2512.20330) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Breaking It Down: Domain-Aware Semantic Segmentation for Retrieval Augmented Generation](https://arxiv.org/abs/2512.00367) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection](https://arxiv.org/abs/2611.41910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Guided Unsupervised Contrastive Learning for Extreme Zero-Shot Text Classification](https://arxiv.org/abs/2612.12803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-learned representation-guided latent diffusion model for breast cancer classification in deep ultraviolet whole surface images](https://arxiv.org/abs/2601.10917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Bio-Inspired Robotic Trajectory Planning with Obstacle Avoidance](https://arxiv.org/abs/2607.20743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Combinatorial Optimization with Constraints via Frank-Wolfe](https://arxiv.org/abs/2609.25728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Contrastive Learning for Cardiac MR Sequence Classification](https://arxiv.org/abs/2605.24789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Dataset Distillation via Mutual Information Maximization](https://arxiv.org/abs/2611.31225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Diffusion Models for Handwritten Signature Verification via Ruin Reconstruction](https://arxiv.org/abs/2611.07810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised DXA representations encode multi-system disease risk, biological aging and heritability](https://arxiv.org/abs/2608.02208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [TeMo: Temperature Modulation for Multimodal Contrastive Learning](https://arxiv.org/abs/2609.07540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporal Action Representation Learning for Tactical Resource Control and Subsequent Maneuver Generation](https://arxiv.org/abs/2602.18716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporal Consistency Improves Generalization in Contextual Offline Meta Reinforcement Learning](https://arxiv.org/abs/2603.02935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Prototyping and Hierarchical Alignment for Unsupervised Video-based Visible-Infrared Person Re-Identification](https://arxiv.org/abs/2604.21324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Regularized Learning: Self-Supervised Learning Local in Space and Time](https://arxiv.org/abs/2611.17019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tensor-DTI: Enhancing Biomolecular Interaction Prediction with Contrastive Embedding Learning](https://arxiv.org/abs/2601.05792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Test-time Adaptation of Pelvic Bone Segmentation Models via Dynamic Reliability-Guided](https://arxiv.org/abs/2608.00510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos](https://arxiv.org/abs/2612.03722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TEX-MEX: Similarity-Guided Temporal Contrastive Learning for Time Series](https://arxiv.org/abs/2610.19557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rethinking the Role of Operating Conditions for Learning-based Multi-condition Fault Diagnosis](https://arxiv.org/abs/2506.17740) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revealing economic facts: LLMs know more than they say](https://arxiv.org/abs/2505.08662) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting Euclidean Alignment for Transfer Learning in EEG-Based Brain-Computer Interfaces](https://doi.org/10.1088/1741-2552/addd49) | 2025 | Journal of Neural Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Revisiting Self-attention for Cross-domain Sequential Recommendation](https://arxiv.org/abs/2505.21811) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rice Leaf Disease Detection: A Comparative Study Between CNN, Transformer and Non-neural Network Architectures](https://arxiv.org/abs/2501.06740) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RiemannGFM: Learning a Graph Foundation Model from Riemannian Geometry](https://arxiv.org/abs/2502.03251) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robot Policy Transfer with Online Demonstrations: An Active Reinforcement Learning Approach](https://arxiv.org/abs/2503.12993) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -179,6 +183,7 @@
 | [Automatic Speech Recognition for Sanskrit with Transfer Learning](https://doi.org/10.1109/c3it60531.2024.10829416) | 2024 | 4th International Conference on Computer, Communication, Control &amp;amp;amp; Information Technology (C3IT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedTR: Federated Learning Framework with Transfer Learning for Industrial Visual Inspection](https://doi.org/10.1145/3649476.3658768) | 2024 | Proceedings of the Great Lakes Symposium on VLSI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Graph Attention Convolutional U-NET: A Semantic Segmentation Model for Identifying Flooded Areas](https://doi.org/10.1109/iecon55916.2024.10905482) | 2024 | IECON  - 50th Annual Conference of the IEEE Industrial Electronics Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GraphControl: Adding Conditional Control to Universal Graph Pre-trained Models for Graph Domain Transfer Learning](https://doi.org/10.1145/3589334.3645439) | 2024 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [How and why does deep ensemble coupled with transfer learning increase performance in bipolar disorder and schizophrenia classification?](https://doi.org/10.1109/isbi56570.2024.10635777) | 2024 | IEEE International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving Pretrained YAMNet for Enhanced Speech Command Detection via Transfer Learning](https://doi.org/10.1109/ictis62692.2024.10894266) | 2024 | International Conference on Telecommunications and Intelligent Systems (ICTIS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Leveraging systems&#x27; non-linearity to tackle the scarcity of data in the design of Intelligent Fault Diagnosis Systems](https://doi.org/10.1007/s11071-024-09864-6) | 2024 | Nonlinear Dynamics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -189,7 +194,6 @@
 | [Banana Ripeness Level Classification using a Simple CNN Model Trained with Real and Synthetic Datasets](https://doi.org/10.5220/0011654600003417) | 2023 | Proceedings of the 18th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evolutionary Algorithms Approach For Search Based On Semantic Document Similarity](https://doi.org/10.1145/3617733.3617753) | 2023 | Proceedings of the  11th International Conference on Computer and Communications Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring the Use of Contrastive Language-Image Pre-Training for Human Posture Classification: Insights from Yoga Pose Analysis](https://doi.org/10.3390/math12010076) | 2023 | Mathematics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [GraphControl: Adding Conditional Control to Universal Graph Pre-trained Models for Graph Domain Transfer Learning](https://doi.org/10.1145/3589334.3645439) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Pretraining for Recommendation via Task Hypergraphs](https://arxiv.org/abs/2310.13286) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Graph Anomaly Detection via Anomaly-aware Contrastive Alignment](https://arxiv.org/abs/2212.01096) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finding Diverse and Predictable Subgraphs for Graph Domain Generalization](https://arxiv.org/abs/2206.09345) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Evaluating Prediction-Time Batch Normalization for Robustness under Covariate Shift](https://arxiv.org/abs/2006.10963) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rectifying Pseudo Label Learning via Uncertainty Estimation for Domain Adaptive Semantic Segmentation](https://arxiv.org/abs/2003.03773) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tent: Fully Test-time Adaptation by Entropy Minimization](https://arxiv.org/abs/2006.10726) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Transfer Learning with Graph Neural Networks for Short-Term Highway Traffic Forecasting](https://arxiv.org/abs/2004.08038) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Latent Space Translation Network](https://arxiv.org/abs/2003.09149) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Drop to Adapt: Learning Discriminative Features for Unsupervised Domain Adaptation](https://arxiv.org/abs/1910.05562) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Transfer Learning via Adversarial Domain Adaptation with Graph Convolution](https://arxiv.org/abs/1909.01541) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

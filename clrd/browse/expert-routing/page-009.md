@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Scalable Training of Mixture-of-Experts Models with Megatron Core](https://arxiv.org/abs/2603.07685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scale, Timing, and Structure Outside the Experts: Auditing Expert Specialisation in a Financial Mixture-of-Experts](https://arxiv.org/abs/2612.08821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scale Weight Decay and Train Better](https://arxiv.org/abs/2607.23777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Continual Learning to 300+ Tasks with Bi-Level Routing Mixture-of-Experts](https://arxiv.org/abs/2602.03473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Scaling Embeddings Outperforms Scaling Experts in Language Models](https://arxiv.org/abs/2601.21204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [The Limits of Speculation: Bounding Speculative Decoding in Mixture-of-Experts](https://arxiv.org/abs/2609.22156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence](https://arxiv.org/abs/2605.26494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Myth of Expert Specialization in MoEs: Why Routing Reflects Geometry, Not Necessarily Domain Expertise](https://arxiv.org/abs/2604.09780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Price of Fitting: Speed Bounds and Random-Token Benchmarks for LLMs on Consumer-Class Hardware](https://doi.org/10.5281/zenodo.25078629) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy in Mixture-of-Experts Inference](https://arxiv.org/abs/2612.10721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

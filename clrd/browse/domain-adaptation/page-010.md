@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DVS-PedX: Synthetic-and-Real Event-Based Pedestrian Dataset](https://arxiv.org/abs/2509.04117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Domain Adaptation-Driven Physics-Informed Graph Representation Learning for AC-OPF](https://arxiv.org/abs/2506.00478) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Expert Specialization: Towards Catastrophic Forgetting-Free Multi-Domain MoE Adaptation](https://arxiv.org/abs/2509.16882) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Prompt Fusion for Multi-Task and Cross-Domain Adaptation in LLMs](https://arxiv.org/abs/2509.18113) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [eARCO: Efficient Automated Root Cause Analysis with Prompt Optimization](https://arxiv.org/abs/2504.11505) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Early Detection and Reduction of Memorisation for Domain Adaptation and Instruction Tuning](https://arxiv.org/abs/2510.11372) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Earth-Adapter: Bridge the Geospatial Domain Gaps with Mixture of Frequency Adaptation](https://arxiv.org/abs/2504.06220) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ECG-LLM -- training and evaluation of domain-specific large language models for electrocardiography](https://arxiv.org/abs/2510.18339) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EDAPT: Towards Calibration-Free BCIs with Continual Online Adaptation](https://arxiv.org/abs/2508.10474) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EduFlow: Advancing MLLMs&#x27; Problem-Solving Proficiency through Multi-Stage, Multi-Perspective Critique](https://arxiv.org/abs/2507.09374) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EEG-based Graph-guided Domain Adaptation for Robust Cross-Session Emotion Recognition](https://arxiv.org/abs/2512.23526) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [INDOOR-LiDAR: Bridging Simulation and Reality for Robot-Centric 360 degree Indoor LiDAR Perception -- A Robot-Centric Hybrid Dataset](https://arxiv.org/abs/2512.12377) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference-Time Scaling of Diffusion Models for Infrared Data Generation](https://arxiv.org/abs/2511.07362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Infusing fine-grained visual knowledge to Vision-Language Models](https://arxiv.org/abs/2508.12137) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In-N-On: Scaling Egocentric Manipulation with in-the-wild and on-task Data](https://arxiv.org/abs/2511.15704) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instance-Aware Pseudo-Labeling and Class-Focused Contrastive Learning for Weakly Supervised Domain Adaptive Segmentation of Electron Microscopy](https://arxiv.org/abs/2510.16450) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instruction-Guided Lesion Segmentation for Chest X-rays with Automatically Generated Large-Scale Dataset](https://arxiv.org/abs/2511.15186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instruction-Tuning Data Synthesis from Scratch via Web Reconstruction](https://arxiv.org/abs/2504.15573) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integration of Old and New Knowledge for Generalized Intent Discovery: A Consistency-driven Prototype-Prompting Framework](https://arxiv.org/abs/2506.08490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interactive Video Generation via Domain Adaptation](https://arxiv.org/abs/2505.24253) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intermediate Domain-guided Adaptation for Unsupervised Chorioallantoic Membrane Vessel Segmentation](https://arxiv.org/abs/2503.03546) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpretability Analysis of Domain Adapted Dense Retrievers](https://arxiv.org/abs/2501.14459) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

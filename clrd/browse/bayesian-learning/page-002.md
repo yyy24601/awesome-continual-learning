@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Uncertainty-Aware Modeling and Stochastic Radial Basis Function Predictive Control for Personalized Fluid Resuscitation](https://arxiv.org/abs/2609.21821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A deep learning approach to member identification and mass estimation in galaxy clusters](https://arxiv.org/abs/2610.39546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Differentiable Bayesian Relaxation for Latent Partial-Order Inference](https://arxiv.org/abs/2605.06976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advancing Optimal Subset Oracle via Learning Relaxation of Neural Set Functions](https://arxiv.org/abs/2607.11555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Investigating Batch Inference in a Sequential Monte Carlo Framework for Neural Networks](https://arxiv.org/abs/2601.21983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Iterative HOMER with uncertainties](https://doi.org/10.21468/scipostphys.20.2.042) | 2026 | SciPost Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IV-ICL: Bounding Causal Effects with Instrumental Variables via In-Context Learning](https://arxiv.org/abs/2605.12924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Causal Structure and Cluster Discovery Using Variational Inference](https://arxiv.org/abs/2608.22212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

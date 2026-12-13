@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [QuRL: Efficient Reinforcement Learning with Quantized Rollout](https://arxiv.org/abs/2602.13953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Qwen3-Coder-Next Technical Report](https://arxiv.org/abs/2603.00729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [R$^2$PO: Decoupling Rollout and Inference Policies for LLM Reasoning](https://arxiv.org/abs/2601.11960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [R$^3$L: Reflect-then-Retry Reinforcement Learning with Language-Guided Exploration, Pivotal Credit, and Positive Amplification](https://arxiv.org/abs/2601.03715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [R^3: Replay, Reflection, and Ranking Rewards for LLM Reinforcement Learning](https://arxiv.org/abs/2601.19620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [RTL-Interact: Training EDA-Interactive Models for Multi-Task RTL Design](https://arxiv.org/abs/2610.41225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [RubricHub: A Comprehensive and Highly Discriminative Rubric Dataset via Automated Coarse-to-Fine Generation](https://arxiv.org/abs/2601.08430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RUMAD: Reinforcement-Unifying Multi-Agent Debate](https://arxiv.org/abs/2602.23864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RVN-Bench: A Benchmark for Reactive Visual Navigation](https://arxiv.org/abs/2603.03953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Safe Adaptive Feedback Control via Barrier States](https://arxiv.org/abs/2601.00476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

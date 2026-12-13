@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Reinforcement Learning for Efficient Mobile Crowdsensing under Incomplete Information](https://arxiv.org/abs/2605.02705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Rule Ensemble Method in Medical Data](https://arxiv.org/abs/2604.17956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Short-Term Trajectory Forecasting for Data-Sparse Vessels in New York Harbor](https://arxiv.org/abs/2612.09035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FederatedSkill: Federated Learning for Agentic Skill Evolution](https://arxiv.org/abs/2606.03143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Soft Clustering via Generalized Total Variation Minimization](https://doi.org/10.5281/zenodo.22791733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Subspace Guided Vision-Language-Action Policy Distillation for Non-IID Multi-Robot Manipulation](https://arxiv.org/abs/2609.32239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Survival Analysis in Healthcare: A Multi-Model Evaluation on Cross-Institutional Heterogeneous Breast Cancer Data](https://arxiv.org/abs/2606.23871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Targeted Maximum Likelihood Estimation](https://arxiv.org/abs/2609.30503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated training performs as well as centralized for 3D Latent Diffusion for Diagnosis-Conditioned Brain MRI Synthesis](https://arxiv.org/abs/2611.08771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Transfer Learning for Medical Image Classification under Mixed Skew](https://arxiv.org/abs/2611.05035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Transformer-GNN for Privacy-Preserving Brain Tumor Localization with Modality-Level Explainability](https://arxiv.org/abs/2601.15042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Unlearning in Edge Networks: A Survey of Fundamentals, Challenges, Practical Applications and Future Directions](https://arxiv.org/abs/2601.09978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Gradient Inversion through Linear and Affine Subspace Constraints](https://arxiv.org/abs/2611.13976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Based Dynamic Expert Selection for Personalized Federated Learning](https://arxiv.org/abs/2603.28006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphDLG: Exploring Deep Leakage from Gradients in Federated Graph Learning](https://arxiv.org/abs/2601.19745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Federated Unlearning for Privacy Preservation](https://arxiv.org/abs/2605.02297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Representation Learning Augmented Model Manipulation on Federated Fine-Tuning of LLMs](https://arxiv.org/abs/2605.07961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GreenFLag: A Green Agentic Approach for Energy-Efficient Federated Learning](https://doi.org/10.1109/wowmom69805.2026.00024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Guarding the Middle: Protecting Intermediate Representations in Federated Split Learning](https://arxiv.org/abs/2602.17614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GuidaPA: Privacy-Preserving Chatbot for Public Administration via Federated Learning](https://arxiv.org/abs/2606.01386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HADES: Privacy-Preserving Federated Learning via Selective Feature Encryption and Hybrid Model Fusion](https://arxiv.org/abs/2606.22928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Handling Covariate Mismatch in Collaborative Linear Prediction](https://arxiv.org/abs/2602.02083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HantaWatch: Federated Learning for Hantavirus Genomic Surveillance](https://arxiv.org/abs/2607.16234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hardware-Aware Federated Learning for Speech Emotion Recognition](https://arxiv.org/abs/2605.24712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

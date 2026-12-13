@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Communication-efficient federated continual learning for distributed learning system with Non-IID data](https://doi.org/10.1007/s11432-020-3419-4) | 2022 | Science China Information Sciences | A | — | Metadata verified | metadata_api |
+| [Continual Attentive Fusion for Incremental Learning in Semantic Segmentation](https://arxiv.org/abs/2202.00432) | 2022 | TMM | A | — | Metadata verified | curated_label |
+| [Continual Contrastive Learning for Image Classification](https://doi.org/10.1109/icme52920.2022.9859995) | 2022 | ICME | B | A | Metadata verified | curated_label |
+| [CTRL: Continual Representation Learning to Transfer Information of Pre-trained for WAV2VEC 2.0](https://doi.org/10.21437/interspeech.2022-10063) | 2022 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Dataset Knowledge Transfer for Class-Incremental Learning without Memory](https://doi.org/10.1109/wacv51458.2022.00337) | 2022 | WACV | — | A | Metadata verified | curated_label |
+| [Dealing with Unknowns in Continual Learning for End-to-end Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2022-11139) | 2022 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [DEMix Layers: Disentangling Domains for Modular Language Modeling](https://arxiv.org/abs/2108.05036) | 2022 | NAACL | B | A | Metadata verified | curated_label |
 | [FeTrIL: Feature Translation for Exemplar-Free Class-Incremental Learning](https://arxiv.org/abs/2211.13131) | 2022 | WACV | — | A | Metadata verified | curated_label |
 | [Few-Shot Class-Incremental Learning by Sampling Multi-Phase Tasks](https://arxiv.org/abs/2203.17030) | 2022 | TPAMI | A | — | Metadata verified | curated_label |
@@ -57,6 +63,7 @@
 | [Continual Rare-Class Recognition with Emerging Novel Subclasses](https://arxiv.org/abs/1906.12218) | 2019 | ECML PKDD | B | A | Metadata verified | curated_label |
 | [An End-to-End Architecture for Class-Incremental Object Detection with Knowledge Distillation](https://ieeexplore.ieee.org/document/8784755/) | 2019 | ICME | B | A | Candidate | curated_label |
 | [Overcoming Catastrophic Forgetting During Domain Adaptation of Neural Machine Translation](https://www.aclweb.org/anthology/N19-1209) | 2019 | NAACL | B | A | Candidate | curated_label |
+| [A Functional Regression approach to Facial Landmark Tracking](https://doi.org/10.1109/tpami.2017.2745568) | 2018 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exemplar-Supported Generative Reproduction for Class Incremental Learning](https://ieeexplore.ieee.org/document/9034001) | 2018 | BMVC | C | A | Candidate | curated_label |
 | [A Lifelong Learning Perspective for Mobile Robot Control](http://www.sciencedirect.com/science/article/pii/B9780444822505500153) | 1995 | IROS | C | A | Candidate | curated_label |
 | Adaptive Progressive Continual Learning | Unknown | TPAMI | A | — | Candidate | curated_label |
@@ -161,6 +168,7 @@
 | [A Two-phase Prototypical Network Model for Incremental Few-shot Relation Classification](https://aclanthology.org/2020.coling-main.142/) | 2020 | COLING | B | B | Candidate | curated_label |
 | [Distill and Replay for Continual Language Learning](https://aclanthology.org/2020.coling-main.318/) | 2020 | COLING | B | B | Candidate | curated_label |
 | [Two-Stage Textual Knowledge Distillation for End-to-End Spoken Language Understanding](https://doi.org/10.1109/icassp39728.2021.9414619) | 2020 | ICASSP | B | — | Candidate | curated_label |
+| [A Many-Objective Evolutionary Algorithm With Two Interacting Processes: Cascade Clustering and Reference Point Incremental Learning](https://doi.org/10.1109/tevc.2018.2874465) | 2019 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Continuous Learning in Single-Incremental-Task Scenarios](https://arxiv.org/abs/1806.08568) | 2019 | Neural Networks | B | — | Metadata verified | curated_label |
 | [Towards Training Recurrent Neural Networks for Lifelong Learning](https://arxiv.org/abs/1811.07017) | 2019 | Neural Computation | B | — | Metadata verified | curated_label |
 | [Toward Training Recurrent Neural Networks for Lifelong Learning](https://doi.org/10.1162/neco_a_01246) | 2019 | Neural Computation | B | — | Candidate | curated_label |
@@ -196,11 +204,3 @@
 | [Federated Class-Incremental Learning with Prompting](https://doi.org/10.1016/j.eswa.2025.129416) | 2025 | ESWA | C | — | Metadata verified | curated_label |
 | [Federated Continual Learning Based on Weakly Supervised Diffusion Models for Disease Diagnosis](https://doi.org/10.1109/jiot.2025.3535628) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
 | [Federated Continual Learning: Concepts, Challenges, and Solutions](https://doi.org/10.1016/j.neucom.2025.130844) | 2025 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Fed-GCC: Global classifier consensus for conventional/task-free federated class-incremental learning](https://doi.org/10.1016/j.knosys.2025.114131) | 2025 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
-| [Low-Resource Speech Recognition of Radiotelephony Communications Based on Continuous Learning of In-Domain and Out-of-Domain Knowledge](https://doi.org/10.1109/lsp.2025.3545955) | 2025 | IEEE Signal Processing Letters | C | — | Metadata verified | metadata_api |
-| [HiProIBM: unsupervised continual learning through hierarchical prototypical cross-level discrimination along with information bottleneck subnetwork masking](https://link.springer.com/article/10.1007/s10489-025-06362-z) | 2025 | Applied Intelligence | C | — | Candidate | curated_label |
-| [Boosting Knowledge Diversity, Accuracy, and Stability via Tri-Enhanced Distillation for Domain Continual Medical Image Segmentation](https://doi.org/10.1016/j.media.2024.103112) | 2024 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient knowledge management for heterogeneous federated continual learning on resource-constrained edge devices](https://doi.org/10.1016/j.future.2024.02.018) | 2024 | Future Generation Computer Systems | C | — | Metadata verified | metadata_api |
-| [Facing spatiotemporal heterogeneity: A unified federated continual learning framework with self-challenge rehearsal for industrial monitoring tasks](https://doi.org/10.1016/j.knosys.2024.111491) | 2024 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
-| [Federated continual representation learning for evolutionary distributed intrusion detection in Industrial Internet of Things](https://doi.org/10.1016/j.engappai.2024.108826) | 2024 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | metadata_api |
-| [FedViT: Federated continual learning of vision transformer at edge](https://doi.org/10.1016/j.future.2023.11.038) | 2024 | Future Generation Computer Systems | C | — | Metadata verified | metadata_api |

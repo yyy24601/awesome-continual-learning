@@ -4,12 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Bayesian Cross-Modal Alignment Learning for Few-Shot Out-of-Distribution Generalization](https://arxiv.org/abs/2504.09448) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Open-Source Large Language Models for Persian in Zero-Shot and Few-Shot Learning](https://arxiv.org/abs/2510.12807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Vision-Language and Multimodal Large Language Models in Zero-shot and Few-shot Scenarios: A study on Christian Iconography](https://arxiv.org/abs/2509.18839) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Class Tokens: LLM-guided Dominant Property Mining for Few-shot Classification](https://arxiv.org/abs/2507.20511) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond CLIP Generalization: Against Forward&amp;Backward Forgetting Adapter for Continual Learning of Vision-Language Models](https://arxiv.org/abs/2505.07690) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Scale: Small Language Models are Comparable to GPT-4 in Mental Health Understanding](https://arxiv.org/abs/2507.08031) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bit-Width-Aware Design Environment for Few-Shot Learning on Edge AI Hardware](https://doi.org/10.1109/iscas56072.2025.11044227) | 2025 | IEEE International Symposium on Circuits and Systems (ISCAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BoostStep: Boosting mathematical capability of Large Language Models via improved single-step reasoning](https://arxiv.org/abs/2501.03226) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Generalization and Personalization in Human Activity Recognition via On-Device Few-Shot Learning](https://arxiv.org/abs/2508.15413) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Molecular Graphs and Large Language Models](https://arxiv.org/abs/2503.03135) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

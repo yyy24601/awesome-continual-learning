@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Skin-Restricted Reinhard Transform:Uniqueness under a Lightness-Preserving Constraint](https://arxiv.org/abs/2609.28424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Stability of Wasserstein Shadow Projection and its Application to Transfer Learning](https://arxiv.org/abs/2604.17711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Wasserstein--Ebin Metric: A Geometric Lift of Unbalanced Optimal Transport to the space of Riemannian metrics](https://arxiv.org/abs/2605.27086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Think Like a World Model, Act Like a VLA: Distilling World-Model Representations into Compact Robot Policies](https://arxiv.org/abs/2609.24682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow](https://arxiv.org/abs/2209.03003) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Schrödinger Bridge between Gaussian Measures has a Closed Form](https://arxiv.org/abs/2202.05722) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Free Lunch for Few-shot Learning: Distribution Calibration](https://arxiv.org/abs/2101.06395) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OT-Flow: Fast and Accurate Continuous Normalizing Flows via Optimal Transport](https://arxiv.org/abs/2006.00104) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Bandwidth-Efficient Multi-Agent Communication through Information Bottleneck and Vector Quantization](https://arxiv.org/abs/2602.02035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BAPO: Boundary-Aware Policy Optimization for Reliable Agentic Search](https://arxiv.org/abs/2601.11037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BAP-SRL: Bayesian Adaptive Priority Safe Reinforcement Learning for Vehicle Motion Planning at Mixed Traffic Intersections](https://arxiv.org/abs/2601.21679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BatCoder: Self-Supervised Bidirectional Code-Documentation Learning via Back-Translation](https://arxiv.org/abs/2602.02554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -110,7 +109,7 @@
 | [CCCaption: Dual-Reward Reinforcement Learning for Complete and Correct Image Captioning](https://arxiv.org/abs/2602.21655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CDRL: A Reinforcement Learning Framework Inspired by Cerebellar Circuits and Dendritic Computational Strategies](https://arxiv.org/abs/2602.15367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cell-Free Massive MIMO-Assisted SWIPT Using Stacked Intelligent Metasurfaces](https://arxiv.org/abs/2602.20983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cells on Autopilot: Adaptive Cell (Re)Selection via Reinforcement Learning](https://arxiv.org/abs/2601.04083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cells on Autopilot: Adaptive Cell (Re)Selection via Reinforcement Learning](https://doi.org/10.23919/wiopt71098.2026.11568224) | 2026 | 24th International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (WiOpt) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CE-RM: A Pointwise Generative Reward Model Optimized via Two-Stage Rollout and Unified Criteria](https://arxiv.org/abs/2601.20327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Certified Nash Equilibrium Learning for Nonzero-Sum Jump-Diffusion Games: Policy Iteration and Off-Policy Q-Learning](https://arxiv.org/abs/2611.21272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Certified Policy Updates for Evolving Agents: Bounding Behaviour Change Before Training in Continual Learning](https://arxiv.org/abs/2611.11979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -141,7 +140,6 @@
 | [Closing the Reality Gap: Zero-Shot Sim-to-Real Deployment for Dexterous Force-Based Grasping and Manipulation](https://arxiv.org/abs/2601.02778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLOT: Closed-Loop Global Motion Tracking for Whole-Body Humanoid Teleoperation](https://arxiv.org/abs/2602.15060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CM2: Reinforcement Learning with Checklist Rewards for Multi-Turn and Multi-Step Agentic Tool Use](https://arxiv.org/abs/2602.12268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CMoE: Contrastive Mixture of Experts for Motion Control and Terrain Adaptation of Humanoid Robots](https://arxiv.org/abs/2603.03067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CMR: Contractive Mapping Embeddings for Robust Humanoid Locomotion on Unstructured Terrains](https://arxiv.org/abs/2602.03511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Co2PO: Coordinated Constrained Policy Optimization for Multi-Agent RL](https://arxiv.org/abs/2602.02970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COBALT: Contextual Bandit Learning with Offline Trajectories for Multi-Turn Code Generation](https://arxiv.org/abs/2602.03806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [ContextEvolve: Multi-Agent Context Compression for Systems Code Optimization](https://arxiv.org/abs/2602.02597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contextual Intelligence The Next Leap for Reinforcement Learning](https://arxiv.org/abs/2604.02348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continual Policy Consolidation for Lifelong Robot Learning](https://arxiv.org/abs/2601.22475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Continual Uncertainty Learning for Robust Control of Nonlinear Systems with Multiple Heterogeneous Uncertainties](https://arxiv.org/abs/2602.17174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Continuous-time q-learning for Markov regime switching system under Tsallis entropy](https://arxiv.org/abs/2601.19299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

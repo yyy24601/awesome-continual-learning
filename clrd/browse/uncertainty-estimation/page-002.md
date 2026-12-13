@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Multi-View and Confusion-Guided Ensemble Framework for Robust Synthetic Image Attribution](https://arxiv.org/abs/2609.11188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Account of Guardrail Validation via Conformal Prediction: What Works, What Does Not](https://arxiv.org/abs/2611.37059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analytic Planning under Uncertainty with Moment Closure](https://arxiv.org/abs/2608.02519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Analytic Two-Dimensional Benchmark for Integrated Autocorrelation Times in Branching Monte Carlo Part I: Transport Spectra and Branching Theory](https://arxiv.org/abs/2611.18863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -122,7 +123,6 @@
 | [Bayesian Sampling of Structural Ensembles: The Role of Ensemble-Counting Measures](https://arxiv.org/abs/2606.18495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Scattering: A Principled Baseline for Uncertainty on Image Data](https://arxiv.org/abs/2603.20908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Semiparametric Regression for Count Data Using Zero Altered Moment Models](https://arxiv.org/abs/2611.17518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Sparse Low-Rank Adaptation for Large Language Model Uncertainty Estimation](https://arxiv.org/abs/2607.02182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian-Symbolic Integration for Uncertainty-Aware Parking Prediction](https://arxiv.org/abs/2603.27119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Transformer for Probabilistic Load Forecasting in Smart Grids](https://arxiv.org/abs/2603.07899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian uncertainty estimation improves clinical decision making in medical AI agents](https://arxiv.org/abs/2607.20582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -184,7 +184,7 @@
 | [BVFLMSP : Bayesian Vertical Federated Learning for Multimodal Survival with Privacy](https://arxiv.org/abs/2604.02248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [C2RM-Seg: Causal Counterfactual Reasoning with Structural-Semantic Priors for Weakly Supervised Histopathological Tissue Segmentation](https://arxiv.org/abs/2606.25508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAAL: Confidence-Aware Active Learning for Heteroscedastic Atmospheric Regression](https://arxiv.org/abs/2602.11825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CADS: Conformal Adaptive Decision System for Cost-Efficient Image Classification](https://arxiv.org/abs/2605.16401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CADS: Conformal Adaptive Decision System for Cost-Efficient Image Classification](https://doi.org/10.1109/icip61757.2026.11629907) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CalibHAI: Uncertainty-Enhanced Human-AI Aggregation with Adaptive Calibration](https://arxiv.org/abs/2612.10274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Calibrated Adaptation: Bayesian Stiefel Manifold Priors for Reliable Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2602.17809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrated Alzheimer&#x27;s Conversion Risk in Mild Cognitive Impairment: Persistent Homology of Clinical Trajectories with Conformal Guarantees](https://arxiv.org/abs/2607.17442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

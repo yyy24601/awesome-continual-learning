@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Sequence Modeling for Progressive Emergency Medical Service Protocol Prediction Under Streaming Information](https://arxiv.org/abs/2611.38357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Texture-aware Masking for Self-Supervised Learning in 3D Dental CBCT Analysis](https://arxiv.org/abs/2605.01741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A data- and compute-efficient chest X-ray foundation model beyond aggressive scaling](https://arxiv.org/abs/2602.22843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaTok: Self-Budgeting Image Tokenization with Quality-Preserving Dynamic Tokens](https://arxiv.org/abs/2606.07185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A deep learning framework for jointly solving transient Fokker-Planck equations with arbitrary parameters and initial distributions](https://arxiv.org/abs/2604.06001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -41,7 +43,7 @@
 | [ALADIN:Attribute-Language Distillation Network for Person Re-Identification](https://arxiv.org/abs/2603.21482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Alcmean&#x27;s: Unsupervised community detection using local Laplacian, automatic detection of the number of centers](https://doi.org/10.22103/jmmr.2026.25756.1849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Lightweight Library for Energy-Based Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2602.03604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Align and Adapt: Multimodal Multiview Human Activity Recognition under Arbitrary View Combinations](https://doi.org/10.1109/jsen.2026.3718255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Align and Adapt: Multimodal Multiview Human Activity Recognition under Arbitrary View Combinations](https://doi.org/10.1109/jsen.2026.3718255) | 2026 | IEEE Sensors Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Aligning Implied Statements for Implicit Hate Speech Generalizability with Context-Bounded Semi-hard Negative Mining](https://arxiv.org/abs/2606.18852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning the Unseen in Attributed Graphs: Interplay between Graph Geometry and Node Attributes Manifold](https://arxiv.org/abs/2601.22806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Machine Learning-Based Framework for Discovering Huntington&#x27;s Disease Stages: Integrating Graph Representation Learning and clustering to Uncover Progression Dynamics in Longitudinal Enroll-HD Dataset](https://arxiv.org/abs/2606.06196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [BrepGaussian: CAD reconstruction from Multi-View Images with Gaussian Splatting](https://arxiv.org/abs/2602.21105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BRepMAE: Self-Supervised Masked BRep Autoencoders for Machining Feature Recognition](https://arxiv.org/abs/2602.22701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Brewing Stronger Features: Dual-Teacher Distillation for Multispectral Earth Observation](https://arxiv.org/abs/2602.19863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging Day and Night: Unsupervised Cross-Domain Re-Identification with Synergistic Prompt and Prototype Learning](https://arxiv.org/abs/2606.12258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging the Gap Between Natural Language and Market Dynamics via High-Dimensional Representation Learning](https://arxiv.org/abs/2605.30652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

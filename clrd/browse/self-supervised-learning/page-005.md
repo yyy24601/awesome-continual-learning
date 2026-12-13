@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Diffusion Reconstruction towards Generalizable Audio Deepfake Detection](https://arxiv.org/abs/2604.26465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DINOspec: Efficient Multimodal Alignment of Vision and Spectral Foundation Models for Astronomy](https://arxiv.org/abs/2608.30503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DINOv3 Meets YOLO26 for Weed Detection in Vegetable Crops](https://arxiv.org/abs/2603.00160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DINOv3 Visual Representations for Blueberry Perception Toward Robotic Harvesting](https://arxiv.org/abs/2603.02419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [dIon: Fragmentation-Based Invariance for Self-Supervised Learning of Tandem Mass Spectra](https://arxiv.org/abs/2610.06282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DIRCR: Dual-Inference Rule-Contrastive Reasoning for Solving RAVENs](https://arxiv.org/abs/2604.17584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiReCT: Disentangled Regularization of Contrastive Trajectories for Physics-Refined Video Generation](https://arxiv.org/abs/2603.25931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disc-Centric Contrastive Learning for Lumbar Spine Severity Grading](https://arxiv.org/abs/2602.05738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DisCo-FLoc: Semantic-Free Floorplan Localization via $SE(2)$-Aware Contrastive Disambiguation](https://arxiv.org/abs/2601.01822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [From Phase to Phenomenon: Self-Supervised Learning of Subsurface Scattering with Minimal Phase-shift Inputs](https://arxiv.org/abs/2606.29461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Physics to Representation: Audio Learning with Synthetic Pre-training via Procedural Generation](https://doi.org/10.1145/3805622.3810789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Pixels, Without Pre-training: Joint Generative and Self-Supervised Representation Learning in One Model](https://arxiv.org/abs/2610.05711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From pre-training to downstream performance: Does domain-specific pre-training make sense?](https://arxiv.org/abs/2605.08819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Reports to Ontologies: Ontology-Guided Representation Learning for 12-Lead ECG](https://arxiv.org/abs/2605.25883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Representation to Clusters: A Contrastive Learning Approach for Attributed Hypergraph Clustering](https://arxiv.org/abs/2603.09370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From RLVR to RLSVR: Task Transformation Induces Self-Verifiable Rewards for Open-Ended LLM Self-Improvement](https://arxiv.org/abs/2607.23802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Schema to Signal: Retrieval-Augmented Modeling for Relational Data Analytics](https://arxiv.org/abs/2605.14464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Semantics to Pixels: Coarse-to-Fine Masked Autoencoders for Hierarchical Visual Understanding](https://arxiv.org/abs/2603.09955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

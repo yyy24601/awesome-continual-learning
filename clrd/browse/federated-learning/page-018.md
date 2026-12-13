@@ -4,11 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Comprehensive Privacy Analysis of Deep Learning: Passive and Active White-box Inference Attacks against Centralized and Federated Learning](https://doi.org/10.1109/sp.2019.00065) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Cooperative SGD: A unified Framework for the Design and Analysis of Communication-Efficient SGD Algorithms](https://arxiv.org/abs/1808.07576) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dancing in the Dark: Private Multi-Party Machine Learning in an Untrusted Setting](https://arxiv.org/abs/1811.09712) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Differentially Private Data Generative Models](https://arxiv.org/abs/1812.02274) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributed Federated Learning for Ultra-Reliable Low-Latency Vehicular Communications](https://doi.org/10.1109/tcomm.2019.2956472) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Don’t Use Large Mini-Batches, Use Local SGD](https://arxiv.org/abs/1808.07217) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DÏoT: A Federated Self-learning Anomaly Detection System for IoT](https://arxiv.org/abs/1804.07474) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entity Resolution and Federated Learning get a Federated Resolution](https://arxiv.org/abs/1803.04035) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expanding the Reach of Federated Learning by Reducing Client Resource Requirements](https://arxiv.org/abs/1812.07210) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Unintended Feature Leakage in Collaborative Learning](https://arxiv.org/abs/1805.04049) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -26,7 +27,6 @@
 | [Functional Federated Learning in Erlang (ffl-erl)](https://doi.org/10.1007/978-3-030-16202-3_10) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient-Leaks: Understanding and Controlling Deanonymization in Federated Learning](https://arxiv.org/abs/1805.05838) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [How To Backdoor Federated Learning](https://arxiv.org/abs/1807.00459) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [In-Edge AI: Intelligentizing Mobile Edge Computing, Caching and Communication by Federated Learning](https://doi.org/10.1109/mnet.2019.1800286) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Service Pricing and Cooperative Relay Communication for Federated Learning](https://arxiv.org/abs/1811.12082) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LEAF: A Benchmark for Federated Settings](https://arxiv.org/abs/1812.01097) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Private Neural Language Modeling with Attentive Aggregation](https://doi.org/10.1109/ijcnn.2019.8852464) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

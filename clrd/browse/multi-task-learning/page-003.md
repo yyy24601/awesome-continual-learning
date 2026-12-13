@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Heuristic Style Transfer for Real-Time, Efficient Weather Attribute Detection](https://arxiv.org/abs/2604.13947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Multi-Task Learning with Liquidity-Aware Signals for Stock Forecasting](https://arxiv.org/abs/2609.25617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Sparse Bayesian Multitask Learning for Disease Prediction in Pooled Microbiome Studies](https://doi.org/10.1186/s13040-026-00600-x) | 2026 | BioData Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hierarchical Wasserstein Merging for Multi-Domain Multi-Task Learning: From Specialists to a Generalist](https://arxiv.org/abs/2609.06406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HiTxSE: a hierarchical two-stage framework integrating protein language models and multi-task learning for bacterial effector protein prediction](https://doi.org/10.3389/fcimb.2026.1989037) | 2026 | Frontiers in Cellular and Infection Microbiology | — | — | Metadata verified | metadata_api |
+| [HiVe: Beyond Static Prompts for Multitask Learning via Hierarchy-based Vertical Mixture-of-Experts](https://arxiv.org/abs/2608.29790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HSEmotion Team at the 11th ABAW Challenge: Multi-Task Learning and Ambivalence/Hesitancy Video Recognition](https://arxiv.org/abs/2607.12774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HUMAID-NER: A Disaster Tweet Dataset for Joint Named Entity Recognition and Event Classification via Uncertainty-Weighted Multitask Learning](https://doi.org/10.62019/zabvxd97) | 2026 | The Asian Bulletin of Big Data Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.41337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hydra: Towards Transferable Multi-Task Learning on Temporal Graphs](https://arxiv.org/abs/2611.11520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HyperCT: Low-Rank Hypernet for Unified Chest CT Analysis](https://arxiv.org/abs/2604.03224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Access to Essential Medicines via Decision-Aware Machine Learning](https://doi.org/10.1038/s41586-026-10433-7) | 2026 | Nature | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Information-Theoretic Requirements for Gradient-Based Task Affinity Estimation in Multi-Task Learning](https://arxiv.org/abs/2604.07848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Local Detail and Global Context: A Dual-Input Multi-Task Learning Framework for Bone Tumor Diagnosis](https://arxiv.org/abs/2609.28732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interactive Pareto navigation for deep multi-task learning](https://arxiv.org/abs/2606.19521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Multitask Machine Learning for the Simultaneous Screening of Diabetes, Chronic Kidney Disease, and Cardiovascular Disease Using Routinely Available Clinical Data: Temporal Validation in a Nationally Representative U.S. Population](https://doi.org/10.3390/diseases14120481) | 2026 | Diseases | — | — | Metadata verified | metadata_api |
@@ -191,16 +204,3 @@
 | [Token-Level Cross-Modal Transformer with Contrastive Multi-Task Learning for Breast Cancer Subtype Classification and Survival Prediction](https://arxiv.org/abs/2607.16233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward an Integrated Cross-Urban Accident Prevention System: A Multi-Task Spatial-Temporal Learning Framework for Urban Safety Management](https://arxiv.org/abs/2601.05521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Compact Autonomous Driving Perception with Balanced Learning and Multi-sensor Fusion](https://doi.org/10.1109/tits.2022.3149370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Explainable Adjudicative Variance: Quantifying Judicial Discretion via Gated Multi-Task Learning](https://arxiv.org/abs/2606.27069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Global AI-Driven Cervical Cancer Screening](https://arxiv.org/abs/2606.15019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Grounded GI Endoscopy VQA via Multi-Task Learning on Small VLMs](https://arxiv.org/abs/2607.27122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Label-Free Single-Cell Phenotyping Using Multi-Task Learning](https://arxiv.org/abs/2605.14717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Long-Lived Robots: Continual Learning VLA Models via Reinforcement Fine-Tuning](https://arxiv.org/abs/2602.10503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards noise-robust speech inversion through multi-task learning with speech enhancement](https://arxiv.org/abs/2601.14516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TRACE: Expert-Aligned ECG Representation Learning with Rigorous Benchmarking and Real-World Validation in Acute Cardiac Care](https://arxiv.org/abs/2609.34088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tracking Large-scale Shared Bikes with Inertial Motion Learning in GNSS Blocked Environments](https://arxiv.org/abs/2605.07412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trade-offs in Ensembling, Merging and Routing Among Parameter-Efficient Experts](https://arxiv.org/abs/2603.03535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transformer-based Multisensor Data Fusion of Ultrasonic Guided Wave and FBG-based Strain Measurements for Multitask Aerospace Structural Health Monitoring](https://arxiv.org/abs/2607.02545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TriDifNet: A Unified Three-Task Diffusion Network for End-to-End RGB-T Perception](https://arxiv.org/abs/2610.37097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [T-SANDHI: Tone Sandhi-aware Adaptive Network with Decoupled Hybrid Injection for Low-resource Taiwanese Hokkien Speech Recognition](https://arxiv.org/abs/2609.18194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TTLab at StanceEval-2026: A Cloze-Style Prompting Approach for Arabic-Language Stance Detection (CLASP-Ar)](https://doi.org/10.18653/v1/2026.arabicnlp-sharedtasks.66) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

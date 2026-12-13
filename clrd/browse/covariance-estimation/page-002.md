@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Information-Geometric First-Passage Monitoring of Distributional Stability in Stochastic Systems](https://arxiv.org/abs/2604.24083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Theoretic Bounds for Sparse Covariance Estimation in the Vertical-Split Distributed Model](https://arxiv.org/abs/2606.07124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intrinsic Riemannian Cross-covariance for Manifold-valued Random Objects](https://arxiv.org/abs/2606.10212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InvarOrd: Self-Supervised Ordinal Knowledge Distillation with Rank-Invariant Alignment for Label-Efficient Cross-Species Hyperspectral Fish Freshness Assessment](https://arxiv.org/abs/2611.19472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -32,6 +33,7 @@
 | [Mens: Nonlinear shrinkage estimation in nonparanormal models for financial applications](https://arxiv.org/abs/2607.19825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimax Robust Mean Estimation under Anisotropic Gaussian Noise and Star-Shaped Constraints](https://arxiv.org/abs/2612.01712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Minimax Robust Mean Estimation under Anisotropic Gaussian Noise and Star-Shaped Constraints: Sharp rates on Euclidean balls and known subspaces](https://hal.science/hal-05886156v1) | 2026 | HAL | — | — | Metadata verified | metadata_api |
+| [Mitigating Overconfidence in Nonlinear Kalman Filters via Covariance Recalibration](https://doi.org/10.1016/j.automatica.2026.113295) | 2026 | Automatica | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Model Collapse Is Avoidable Even as Real Data Vanishes: A Sharp Criterion for Iterative Gaussian Estimation](https://arxiv.org/abs/2611.00259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Merging via Data-Free Covariance Estimation](https://arxiv.org/abs/2604.01329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MomentBA: Second-order Spatial Moments for Anisotropic Correspondence Uncertainty in Differentiable Bundle Adjustment](https://arxiv.org/abs/2609.13691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -110,6 +112,7 @@
 | [Settling Pure Differentially Private Covariance Estimation](https://arxiv.org/abs/2612.11336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shrinkage Estimators for Mean and Covariance: Evidence on Portfolio Efficiency Across Market Dimensions](https://arxiv.org/abs/2601.20643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single-pass Possibilistic Clustering with Damped Window Footprints](https://arxiv.org/abs/2603.06889) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparse Covariance Neural Networks](https://doi.org/10.1109/tsp.2026.3714283) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sparse Longitudinal Functional Principal Component Analysis for Episodic Ambulatory Behavioral Assessments](https://arxiv.org/abs/2606.08261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Separable Factor Analysis in the Complex Domain with an Application to Local Field Potential Data](https://arxiv.org/abs/2608.21551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Sufficient Dimension Reduction for Block-Missing Multimodal Data](https://arxiv.org/abs/2611.38670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -181,6 +184,7 @@
 | [Diffusion-based mass map reconstruction from weak lensing data](https://arxiv.org/abs/2502.04158) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dimension-free Bounds for Covariance Estimation with Tensor-Train Structure](https://arxiv.org/abs/2510.08174) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributionally Robust Adaptive Beamforming](https://doi.org/10.1109/tsp.2025.3587521) | 2025 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Distributionally robust Kalman filtering with volatility uncertainty](https://doi.org/10.1109/tac.2024.3522192) | 2025 | IEEE Transactions on Automatic Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Covariance Estimation for Sparsified Functional Data](https://arxiv.org/abs/2511.18237) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Learning of Balanced Signed Graphs via Sparse Linear Programming](https://arxiv.org/abs/2506.01826) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Eigengap Sparsity for Covariance Parsimony](https://doi.org/10.1007/978-3-032-03921-7_6) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Hierarchical Forecast Reconciliation on Networks: A Network Flow Optimization Formulation](https://arxiv.org/abs/2505.03955) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High dimensional convergence rates for sparse precision estimators for matrix-variate data](https://arxiv.org/abs/2507.01741) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Impact of Simulation Box Size for Weak Lensing: Replication and Super-Sample Effects](https://arxiv.org/abs/2511.20423) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improved Concentration for Mean Estimators via Shrinkage](https://arxiv.org/abs/2512.12750) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Indoor Fusion Positioning Based on &quot;IMU-Ultrasonic-UWB&quot; and Factor Graph Optimization Method](https://arxiv.org/abs/2503.12726) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inference in pseudo-observation-based regression using (biased) covariance estimation and naive bootstrapping](https://arxiv.org/abs/2510.06815) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inference on covariance structure in high-dimensional multi-view data](https://arxiv.org/abs/2509.02772) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

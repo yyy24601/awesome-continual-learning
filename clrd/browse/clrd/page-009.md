@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| Incremental Learning Framework for Indoor Scene Recognition | 2018 | AAAI | A | A&#42; | Candidate | curated_label |
+| [Less-Forgetful Learning for Domain Expansion in Deep Neural Networks](https://www.aaai.org/ocs/index.php/AAAI/AAAI18/paper/view/17073) | 2018 | AAAI | A | A&#42; | Candidate | curated_label |
+| [Lifelong Inverse Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2018/hash/2d969e2cee8cfa07ce7ca0bb13c7a36d-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Lifelong learning via progressive distillation and retrospection](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Saihui_Hou_Progressive_Lifelong_Learning_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Memory replay gans: Learning to generate new categories without forgetting](https://proceedings.neurips.cc/paper_files/paper/2018/hash/a57e8915461b83adefb011530b711704-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Overcoming Catastrophic Interference Using Conceptor-Aided Backpropagation](https://openreview.net/pdf?id=B1al7jg0b) | 2018 | ICLR | A | A&#42; | Candidate | curated_label |
 | [SLAYER: Spike Layer Error Reassignment in Time](https://proceedings.neurips.cc/paper_files/paper/2018/hash/82f2b308c3b01637c607ce05f52a2fed-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [A deep hierarchical approach to lifelong learning in minecraft](https://arxiv.org/abs/1604.07255) | 2017 | AAAI | A | A&#42; | Metadata verified | curated_label |
@@ -115,6 +120,7 @@
 | Two-stage LLM Fine-tuning with Less Specialization and More Generalization | Unknown | ICLR | A | A&#42; | Candidate | curated_label |
 | UC-OWOD: Unknown-Classified Open World Object Detection | Unknown | ECCV | B | A&#42; | Candidate | curated_label |
 | [&#96;WA&#96;: Maintaining Discrimination and Fairness in Class Incremental Learning. CVPR2020](https://arxiv.org/abs/1911.07053) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
+| [Adapting Text LLMs to Speech via Multimodal Depth Up-Scaling](https://doi.org/10.21437/interspeech.2026-2099) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Stationary (and Therefore Compatible) Representation is All You Need](https://doi.org/10.1109/tpami.2026.3692279) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Data-Free Class-Incremental Gesture Recognition with Prototype-Guided Pseudo Feature Replay](https://doi.org/10.1109/tip.2026.3671627) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Reasoning Segmentation for Open-World MLLMs without Catastrophic Forgetting](https://doi.org/10.1007/s11263-026-03118-1) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | metadata_api |
@@ -198,9 +204,3 @@
 | [CIRCLE: Continual Repair across Programming Languages](https://arxiv.org/abs/2205.10956) | 2022 | ISSTA | A | A | Metadata verified | curated_label |
 | [Class-incremental continual learning into the extended derverse](https://doi.org/10.1109/tpami.2022.3206549) | 2022 | TPAMI | A | — | Metadata verified | curated_label |
 | [Class-incremental learning survey and performance evaluation on image classification](https://arxiv.org/abs/2010.15277) | 2022 | TPAMI | A | — | Conflict | curated_label |
-| [Communication-efficient federated continual learning for distributed learning system with Non-IID data](https://doi.org/10.1007/s11432-020-3419-4) | 2022 | Science China Information Sciences | A | — | Metadata verified | metadata_api |
-| [Continual Attentive Fusion for Incremental Learning in Semantic Segmentation](https://arxiv.org/abs/2202.00432) | 2022 | TMM | A | — | Metadata verified | curated_label |
-| [Continual Contrastive Learning for Image Classification](https://doi.org/10.1109/icme52920.2022.9859995) | 2022 | ICME | B | A | Metadata verified | curated_label |
-| [CTRL: Continual Representation Learning to Transfer Information of Pre-trained for WAV2VEC 2.0](https://doi.org/10.21437/interspeech.2022-10063) | 2022 | INTERSPEECH | B | A | Metadata verified | metadata_api |
-| [Dataset Knowledge Transfer for Class-Incremental Learning without Memory](https://doi.org/10.1109/wacv51458.2022.00337) | 2022 | WACV | — | A | Metadata verified | curated_label |
-| [Dealing with Unknowns in Continual Learning for End-to-end Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2022-11139) | 2022 | INTERSPEECH | B | A | Metadata verified | metadata_api |

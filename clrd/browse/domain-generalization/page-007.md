@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Breaking It Down: Domain-Aware Semantic Segmentation for Retrieval Augmented Generation](https://arxiv.org/abs/2512.00367) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Reasoning to Learning: Unmasking Illusions using Complexity Out of Distribution Generalization](https://arxiv.org/abs/2510.06274) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Inter-Domain Gap through Low-Level Features for Cross-Modal Medical Image Segmentation](https://arxiv.org/abs/2505.11909) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Reasoning Gap: Small LLMs Can Plan with Generalised Strategies](https://arxiv.org/abs/2501.18817) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Generalizable speech deepfake detection via meta-learned LoRA](https://arxiv.org/abs/2502.10838) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalization Evaluation of Deep Stereo Matching Methods for UAV-Based Forestry Applications](https://arxiv.org/abs/2512.03427) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Adaptive Transfer Network: Enhancing Transfer Learning in Reinforcement Learning Across Domains](https://arxiv.org/abs/2507.03026) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalized Trajectory Scoring for End-to-end Multimodal Planning](https://arxiv.org/abs/2506.06664) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

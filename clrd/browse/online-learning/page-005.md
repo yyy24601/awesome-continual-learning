@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Prediction with Expert Advice: Anytime Regret with Many Experts Matches the Fixed-Time Constant](https://arxiv.org/abs/2609.27206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Predictive Bayesian Arbitration: A Scalable Noisy-OR Model with Service Criticality Awareness](https://arxiv.org/abs/2604.11989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Predictive maintenance in manufacturing: The operational value of continual machine learning](https://arxiv.org/abs/2611.18636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predictive Repair Management Using a Multi-Head Attention Transformer and Online Learning](https://arxiv.org/abs/2606.21364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predictive Rule-Based Energy Management Strategy for Stationary BESS in DC Trolleybus Networks](https://doi.org/10.3390/en19235824) | 2026 | Energies | — | — | Metadata verified | metadata_api |
 | [PREFER: Personalized Review Summarization with Online Preference Learning](https://arxiv.org/abs/2605.05911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -171,6 +174,7 @@
 | [Towards Online Malware Detection using Process Resource Utilization Metrics](https://arxiv.org/abs/2601.10164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tracking in a Pneumatic Soft Robot with Learned Koopman Controllers: An Experimental Comparison](https://arxiv.org/abs/2612.09952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Training with (Swap) Regret Loss in a Single-Layer Self-Attention Model: A Case Study on the Probability Simplex](https://arxiv.org/abs/2607.23333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trajectory Optimization for Unknown Maneuvering Target Tracking with Bearing-only Measurements](https://doi.org/10.1016/j.oceaneng.2025.123308) | 2026 | Ocean Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Trajectory-Triggered Sparse Collaborative Decoding](https://arxiv.org/abs/2610.23613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning Approach to Predicting Operating Conditions During Wind Tunnel Tests](https://doi.org/10.2514/1.j066225) | 2026 | AIAA Journal | — | — | Metadata verified | metadata_api |
 | [TRIAGE: Three-level Routing and Intelligent Agent Guidance for Efficient Execution](https://arxiv.org/abs/2609.01428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [What Are LLM Agents Actually Learning on Low-Budget Molecular Optimization Benchmarks?](https://arxiv.org/abs/2611.08522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Does It Take For A Generalist Robot Policy To Adapt Using Minimal Data?](https://arxiv.org/abs/2608.11363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Don&#x27;t You Understand? Using Large Language Models to Identify and Characterize Student Misconceptions About Challenging Topics](https://doi.org/10.1007/s10639-026-13902-8) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What you reward is what you learn: Comparing rewards for online speech policy optimization in public HRI](https://arxiv.org/abs/2601.01969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When AI Agents Meet MEV: Cross-Chain Arbitrage in the Agentic Economy](https://arxiv.org/abs/2609.17897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Attention Guardrails Become Barriers to Learning: Towards the Tipping Point](https://arxiv.org/abs/2609.39023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Classic Cache Policies Fail: Learning-Augmented Replacement for Semantic Retrieval Buffers](https://arxiv.org/abs/2607.00394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

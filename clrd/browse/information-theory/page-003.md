@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MIND: Lightweight and Effective Memory Injection Defense for LLM Agents via Intent-Aware Information Bottleneck](https://arxiv.org/abs/2607.28103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mitigating Representation Gaps in Amortized Bayesian Inference with Auxiliary Supervision](https://arxiv.org/abs/2609.39525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mixed-Precision Information Bottlenecks for On-Device Trait-State Disentanglement in Bipolar Agitation Detection](https://arxiv.org/abs/2605.03039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MLGIB: Multi-Label Graph Information Bottleneck for Expressive and Robust Message Passing](https://arxiv.org/abs/2605.13126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Modeling Higher-Order Brain Interactions via a Multi-View Information Bottleneck Framework for fMRI-based Psychiatric Diagnosis](https://arxiv.org/abs/2604.17713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [More Interactions Make Communications More Efficient: A Directed Information Bottleneck Approach to Task-Oriented Communication](https://arxiv.org/abs/2610.16328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Moving Beyond More Views: Redundancy-Aware Ego-Exo Fusion for Proficiency Estimation](https://arxiv.org/abs/2608.25736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Information Interactions Bottleneck for Multimodal Self-Supervised Learning](https://arxiv.org/abs/2611.07718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Learning for Psychophysiological Insights in Physical Activity and Sports with Applications in Basketball](https://doi.org/10.5281/zenodo.24923347) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Multi-Perspective Feature Merging for Strip Steel Surface Defect Detection](https://doi.org/10.3390/ma19235217) | 2026 | Materials | — | — | Metadata verified | metadata_api |
+| [Multi-view Semantic-aware Resource Allocation for Edge AI](https://arxiv.org/abs/2610.34532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mutual information and task-relevant latent dimensionality](https://arxiv.org/abs/2602.08105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mutual Information Constrained Chernoff Bottleneck](https://arxiv.org/abs/2609.37994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mutual Information Estimation via Triangular Transport Maps: Finite Sample Guarantees and Sample Allocation](https://arxiv.org/abs/2611.00471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Neural Visual Decoding via Cognitive guided Adaptive Blurring and Information Constrained Alignment](https://arxiv.org/abs/2605.16418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [AIF-SFDA: Autonomous Information Filter-driven Source-Free Domain Adaptation for Medical Image Segmentation](https://arxiv.org/abs/2501.03074) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning Task- and Reconstruction-Oriented Communications for Edge Intelligence](https://arxiv.org/abs/2502.15472) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Neural Difference-of-Entropies Estimator for Mutual Information](https://arxiv.org/abs/2502.13085) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Information Bottleneck Asset Pricing Model](https://arxiv.org/abs/2507.23218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Information-Theoretic Framework for Feature Construction in Out-of-Distribution Detection](https://arxiv.org/abs/2506.14194) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Information-Theoretic Framework for Robust Large Language Model Editing](https://arxiv.org/abs/2512.16227) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Non-Monotonic Relationship: An Empirical Analysis of Hybrid Quantum Classifiers for Unseen Ransomware Detection](https://arxiv.org/abs/2509.07924) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Pluggable Multi-Task Learning Framework for Sentiment-Aware Financial Relation Extraction](https://arxiv.org/abs/2506.12452) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Two-Phase Perspective on Deep Learning Dynamics](https://doi.org/10.1103/3l3p-vkf2) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Variational Approach for Mitigating Entity Bias in Relation Extraction](https://arxiv.org/abs/2506.11381) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Balancing Fidelity and Plasticity: Aligning Mixed-Precision Fine-Tuning with Linguistic Hierarchies](https://arxiv.org/abs/2505.03802) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BiVM: Accurate Binarized Neural Network for Efficient Video Matting](https://arxiv.org/abs/2507.04456) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BMFM-RNA: whole-cell expression decoding improves transcriptomic foundation models](https://arxiv.org/abs/2506.14861) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boomda: Balanced Multi-objective Optimization for Multimodal Domain Adaptation](https://arxiv.org/abs/2511.08152) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boosting Action-Information via a Variational Bottleneck on Unlabelled Robot Videos](https://arxiv.org/abs/2508.08743) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

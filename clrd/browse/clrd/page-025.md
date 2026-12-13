@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hyperbolic Coarse-to-Fine Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2509.18504) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Hyperbolic Dual Feature Augmentation for Open-Environment](https://arxiv.org/abs/2506.08906) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Hypergraph Tversky-Aware Domain Incremental Learning for Brain Tumor Segmentation with Missing Modalities](https://arxiv.org/abs/2505.16809) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [HYPEROFA: Expanding LLM Vocabulary to New Languages via Hypernetwork-Based Embedding Initialization](https://arxiv.org/abs/2504.21018) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [IAP: Improving Continual Learning of Vision-Language Models via Instance-Aware Prompting](https://arxiv.org/abs/2503.20612) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [IA-TIGRIS: An Incremental and Adaptive Sampling-Based Planner for Online Informative Path Planning](https://arxiv.org/abs/2502.15961) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [ICARE: cross-domain text classification with incremental class-aware representation and distillation learning](https://doi.org/10.1007/s13042-025-02572-6) | 2025 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ICM-Fusion: In-Context Meta-Optimized LoRA Fusion for Multi-Task Adaptation](https://arxiv.org/abs/2508.04153) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [iCNN-LSTM: A batch-based incremental ransomware detection system using Sysmon](https://arxiv.org/abs/2501.01083) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [If an LLM Were a Character, Would It Know Its Own Story? Evaluating Lifelong Learning in LLMs](https://arxiv.org/abs/2503.23514) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [IKnow: Instruction-Knowledge-Aware Continual Pretraining for Effective Domain Adaptation](https://arxiv.org/abs/2510.20377) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Illuminating the Black Box: Real-Time Monitoring of Backdoor Unlearning in CNNs via Explainable AI](https://arxiv.org/abs/2511.21291) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [IMAGE-ALCHEMY: Advancing subject fidelity in personalised text-to-image generation](https://arxiv.org/abs/2505.10743) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ImagineBench: Evaluating Reinforcement Learning with Large Language Model Rollouts](https://arxiv.org/abs/2505.10010) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -193,14 +204,3 @@
 | [Max-Informative Unlabeled Sample Replay for Semi-Supervised Class-Incremental Learning in Audio Classification](https://doi.org/10.1109/jcc67032.2025.00019) | 2025 | IEEE International Conference on Joint Cloud Computing (JCC) | — | — | Metadata verified | metadata_api |
 | [maxVSTAR: Maximally Adaptive Vision-Guided CSI Sensing with Closed-Loop Edge Model Adaptation for Robust Human Activity Recognition](https://arxiv.org/abs/2510.26146) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MCIGLE: Multimodal Exemplar-Free Class-Incremental Graph Learning](https://arxiv.org/abs/2509.06219) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MCITlib: Multimodal Continual Instruction Tuning Library and Benchmark](https://arxiv.org/abs/2508.07307) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [Measurement Plasticity: Sensor-Level Adaptation for Vision-Language Models](https://arxiv.org/abs/2512.12571) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MECAD: A multi-expert architecture for continual anomaly detection](https://arxiv.org/abs/2512.15323) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MedGUIDE: Benchmarking Clinical Decision-Making in Large Language Models](https://arxiv.org/abs/2505.11613) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MediTools -- Medical Education Powered by LLMs](https://arxiv.org/abs/2503.22769) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MedPEFT-CL: Dual-Phase Parameter-Efficient Continual Learning with Medical Semantic Adapter and Bidirectional Memory Consolidation](https://arxiv.org/abs/2511.17668) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MEGA: Second-Order Gradient Alignment for Catastrophic Forgetting Mitigation in GFSCIL](https://arxiv.org/abs/2504.13691) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MEGG: Replay via Maximally Extreme GGscore in Incremental Learning for Neural Recommendation Models](https://arxiv.org/abs/2509.07319) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Memento 2: Learning by Stateful Reflective Memory](https://arxiv.org/abs/2512.22716) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Memento: Fine-tuning LLM Agents without Fine-tuning LLMs](https://arxiv.org/abs/2508.16153) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Memorisation and forgetting in a learning Hopfield neural network: bifurcation mechanisms, attractors and basins](https://arxiv.org/abs/2508.10765) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

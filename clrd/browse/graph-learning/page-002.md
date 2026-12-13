@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [How Embeddings Shape Graph Neural Networks: Classical vs Quantum-Oriented Node Representations](https://doi.org/10.1109/ijcnn69854.2026.11728756) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [KARAMEL: Knowledge-Aware Ranking for Multimodal Entity Linking in the Arts via Heterogeneous Graphs](https://doi.org/10.1007/s10994-026-07172-1) | 2026 | Machine Learning | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Scalable GNN-Based Power Allocation for Rate-Splitting Cell-Free Massive MIMO Systems](https://doi.org/10.1109/tcomm.2026.3714303) | 2026 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Speeding Up Temporal Interaction Graph Representation Learning through Graph Partitioning](https://doi.org/10.1007/s41019-026-00375-5) | 2026 | Data Science and Engineering | B | — | Metadata verified | metadata_api |
+| [TGFormer: Towards Temporal Graph Transformer with Auto-Correlation Mechanism](https://doi.org/10.1016/j.patcog.2025.112053) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ERGo: Energy-Efficient Hybrid Graph Neural Network Training on Processing-In-Memory Architectures](https://doi.org/10.1145/3760402) | 2025 | ACM Transactions on Embedded Computing Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Comprehensive Survey on Graph Neural Networks](https://doi.org/10.1109/tnnls.2020.2978386) | 2021 | TNNLS | B | — | Metadata verified | metadata_api |
 | [A Depth-Aware Comparative Study of Euclidean and Hyperbolic Graph Neural Networks on Bitcoin Transaction Systems](https://doi.org/10.1109/tcss.2026.3754700) | 2026 | IEEE Transactions on Computational Social Systems | C | — | Metadata verified | metadata_api |
@@ -76,7 +81,6 @@
 | [A Dual Cross-Attention Graph Learning Framework For Multimodal MRI-Based Major Depressive Disorder Detection](https://arxiv.org/abs/2604.10116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advances in Low-Energy Particle Track Reconstruction with Interaction Graph Neural Networks at the PANDA Experiment](https://doi.org/10.5281/zenodo.20695130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advancing Edge Classification through High-Dimensional Causal Modeling of Node-Edge Interplay](https://arxiv.org/abs/2605.00374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Advancing Graph Few-Shot Learning via In-Context Learning](https://doi.org/10.1145/3770855.3817797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Attacks on Locally Private Graph Neural Networks](https://arxiv.org/abs/2603.20746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Graph Neural Network Benchmarks: Towards Practical and Fair Evaluation](https://arxiv.org/abs/2605.05534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Water-Filling: Theory, Algorithms, and a Domain-Specific Wireless Foundation Model](https://doi.org/10.1109/jstsp.2026.3753083) | 2026 | IEEE Journal of Selected Topics in Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [ARMARecon: An ARMA Convolutional Filter based Graph Neural Network for Neurodegenerative Dementias Classification](https://arxiv.org/abs/2601.12067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Robust Watermark-based Fingerprint Framework for GNNs Ownership Verification](https://arxiv.org/abs/2609.04772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artemis: Anatomy-Resolved inTervention for Eliminating Multimodal NeuroImage confounderS](https://arxiv.org/abs/2606.18287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Articulated-Body Dynamics Network: Dynamics-Grounded Prior for Robot Learning](https://arxiv.org/abs/2603.19078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ArtifactLinker: Linking Scientific Artifacts for Automatic State-of-the-Art Discovery](https://arxiv.org/abs/2605.16902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Artificial intelligence-driven personalized cancer therapeutics: from biomarker discovery to precision drug design](https://doi.org/10.3389/fonc.2026.1971509) | 2026 | Frontiers in Oncology | — | — | Metadata verified | metadata_api |
-| [Artificial Intelligence for Spatially Reconfigurable Antennas: Movable, Fluid, and Pinching Antenna Systems](https://arxiv.org/abs/2608.00255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

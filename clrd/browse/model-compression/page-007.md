@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RT-VLA: Real-Time Vision-Language-Action Models via Knowledge Distillation](https://arxiv.org/abs/2606.14010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Runtime Burden Allocation for Structured LLM Routing in Agentic Expert Systems: A Full-Factorial Cross-Backend Methodology](https://arxiv.org/abs/2604.01235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [S$^3$Geo: Structure-Semantic Synergistic Learning for Cross-View Geo-Localization](https://arxiv.org/abs/2610.11608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAD-LoRA: Spectral Alignment for Low-Rank Knowledge Distillation](https://arxiv.org/abs/2607.04306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [TinyCNN: A 193K-Parameter Network for On-Device Plant Disease Detection, with a Cross-Dataset Robustness Diagnosis](https://arxiv.org/abs/2609.20290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TinyGLASS: Real-Time Self-Supervised In-Sensor Anomaly Detection](https://arxiv.org/abs/2603.16451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tiny ML and Edge AI for Next-Generation Environmental Sensing Networks](https://doi.org/10.1201/9781003756033-7) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
-| [TinyML-Enabled Edge Processing for Multilingual Voice-Based Legal Advisory Systems](https://doi.org/10.1201/9781003756033-13) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Black-box Model Merging for Language-Model-as-a-Service with Massive Model Repositories](https://arxiv.org/abs/2509.12951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bone Soups: A Seek-and-Soup Model Merging Approach for Controllable Multi-Objective Generation](https://arxiv.org/abs/2502.10762) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breach in the Shield: Unveiling the Vulnerabilities of Large Language Models](https://arxiv.org/abs/2504.03714) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking Language Barriers in Visual Language Models via Multilingual Textual Regularization](https://arxiv.org/abs/2503.22577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -133,6 +134,7 @@
 | [Model Unmerging: Making Your Models Unmergeable for Secure Model Sharing](https://arxiv.org/abs/2509.01548) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modular Customization of Diffusion Models via Blockwise-Parameterized Low-Rank Adaptation](https://arxiv.org/abs/2503.08575) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Modular Delta Merging with Orthogonal Constraints: A Scalable Framework for Continual and Reversible Model Composition](https://arxiv.org/abs/2507.20997) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Grid Graph Neural Networks with Self-Attention for Computational Mechanics](https://doi.org/10.1063/5.0281590) | 2025 | Physics of Fluids | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Level Collaboration in Model Merging](https://arxiv.org/abs/2503.01268) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NAN: A Training-Free Solution to Coefficient Estimation in Model Merging](https://arxiv.org/abs/2505.16148) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nature-Inspired Population-Based Evolution of Large Language Models](https://arxiv.org/abs/2503.01155) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [T3: Test-Time Model Merging in VLMs for Zero-Shot Medical Imaging Analysis](https://arxiv.org/abs/2510.27265) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task Addition and Weight Disentanglement in Closed-Vocabulary Models](https://arxiv.org/abs/2511.14569) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task Arithmetic in Trust Region: A Training-Free Model Merging Approach to Navigate Knowledge Conflicts](https://arxiv.org/abs/2501.15065) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task Vector Bases: A Unified and Scalable Framework for Compressed Task Arithmetic](https://arxiv.org/abs/2502.01015) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Temporal Information Retrieval via Time-Specifier Model Merging](https://arxiv.org/abs/2507.06782) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [LexiSafe: Offline Safe Reinforcement Learning with Lexicographic Safety-Reward Hierarchy](https://arxiv.org/abs/2602.17312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LightSim: A Lightweight Cell Transmission Model Simulator for Traffic Signal Control Research](https://arxiv.org/abs/2602.21852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight Anomaly Detection for Smart Home IOT Traffic Using Decision Trees and Random Forests](https://doi.org/10.55041/ijcope.ngtdac.070) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Metadata verified | metadata_api |
 | [Lightweight Yet Secure: Secure Scripting Language Generation via Lightweight LLMs](https://arxiv.org/abs/2601.06419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Likelihood-Based Reward Designs for General LLM Reasoning](https://arxiv.org/abs/2602.03979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [Omni-JEV: Text and Dual-Stream Speech Decisions](https://arxiv.org/abs/2611.13777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On a PDE model for Learning in Stochastic Market Entry Games](https://arxiv.org/abs/2603.06514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On-Device Deep Reinforcement Learning for Decentralized Task Offloading Performance trade-offs in the training process](https://arxiv.org/abs/2601.03976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OneMall: One Architecture, More Scenarios -- End-to-End Generative Recommender Family at Kuaishou E-Commerce](https://arxiv.org/abs/2601.21770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One Model, All Roles: Multi-Turn, Multi-Agent Self-Play Reinforcement Learning for Conversational Social Intelligence](https://arxiv.org/abs/2602.03109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Deep DeePC: Data-enabled predictive control with low or no online optimization using deep learning](https://arxiv.org/abs/2408.16338) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Index Policy for Multi-Resource Restless Matching Bandit and Its Application in Multi-Channel Scheduling](https://arxiv.org/abs/2408.07205) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Reinforcement Learning for Online Optimal Execution Strategies](https://arxiv.org/abs/2410.13493) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeFi&#x27;s Concentrated Liquidity From Scratch](https://arxiv.org/abs/2407.02496) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Delayed Feedback in Online Non-Convex Optimization: A Non-Stationary Approach with Applications](https://arxiv.org/abs/2412.14506) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dense Dynamics-Aware Reward Synthesis: Integrating Prior Experience with Demonstrations](https://arxiv.org/abs/2412.01114) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Designing Problems for Improved Instruction and Learning -- Linear Algebra](https://arxiv.org/abs/2402.06648) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting Student Disengagement in Online Classes Using Deep Learning: A Review](https://arxiv.org/abs/2411.10464) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Developmental Predictive Coding Model for Early Infancy Mono and Bilingual Vocal Continual Learning](https://doi.org/10.1007/978-3-031-72350-6_2) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Development of a 3D virtual world tool for sustainable energy education](https://arxiv.org/abs/2410.10586) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentially Private Active Learning: Balancing Effective Data Selection and Privacy](https://arxiv.org/abs/2410.00542) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentially Private Distributed Inference for Multicenter Clinical Studies](https://arxiv.org/abs/2402.08156) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -124,7 +133,6 @@
 | [Limitations of Agents Simulated by Predictive Models](https://arxiv.org/abs/2402.05829) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linear Noise Approximation Assisted Bayesian Inference on Mechanistic Model of Partially Observed Stochastic Reaction Network](https://arxiv.org/abs/2405.02783) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LOLA: LLM-Assisted Online Learning Algorithm for Content Experiments](https://arxiv.org/abs/2406.02611) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Long-Term Energy Management for Microgrid with Hybrid Hydrogen-Battery Energy Storage: A Prediction-Free Coordinated Optimization Framework](https://doi.org/10.1016/j.apenergy.2024.124485) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Long-term Fairness For Real-time Decision Making: A Constrained Online Optimization Approach](https://arxiv.org/abs/2401.02552) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Loss-tolerant neural video codec aware congestion control for real time video communication](https://arxiv.org/abs/2411.06742) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lower Bounds for Differential Privacy Under Continual Observation and Online Threshold Queries](https://arxiv.org/abs/2403.00028) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -148,7 +156,7 @@
 | [Nested replicator dynamics, nested logit choice, and similarity-based learning](https://arxiv.org/abs/2407.17815) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Network Optimization in Dynamic Systems: Fast Adaptation via Zero-Shot Lagrangian Update](https://arxiv.org/abs/2412.07865) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Active Learning Meets the Partial Monitoring Framework](https://arxiv.org/abs/2405.08921) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Horizon Model Predictive Control -- Increasing Computational Efficiency with Neural Networks](https://doi.org/10.23919/acc60939.2024.10644452) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Horizon Model Predictive Control -- Increasing Computational Efficiency with Neural Networks](https://doi.org/10.23919/acc60939.2024.10644452) | 2024 | American Control Conference (ACC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [NeurLZ: An Online Neural Learning-Based Method to Enhance Scientific Lossy Compression](https://arxiv.org/abs/2409.05785) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neuro-mimetic Task-free Unsupervised Online Learning with Continual Self-Organizing Maps](https://arxiv.org/abs/2402.12465) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neuromorphic dreaming: A pathway to efficient learning in artificial agents](https://arxiv.org/abs/2405.15616) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -178,6 +186,7 @@
 | [Online Foundation Model Selection in Robotics](https://arxiv.org/abs/2402.08570) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Graph Filtering Over Expanding Graphs](https://arxiv.org/abs/2409.07204) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Identification of Time-Varying Systems Using Excitation Sets and Change Point Detection](https://arxiv.org/abs/2406.10349) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning and Control for Data-Augmented Quadrotor Model](https://doi.org/10.1016/j.ifacol.2024.08.532) | 2024 | IFAC-PapersOnLine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online Learning and Control Synthesis for Reachable Paths of Unknown Nonlinear Systems](https://arxiv.org/abs/2403.03413) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning and Information Exponents: On The Importance of Batch size, and Time/Complexity Tradeoffs](https://arxiv.org/abs/2406.02157) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning Approach for Survival Analysis](https://arxiv.org/abs/2402.05145) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +199,8 @@
 | [Online learning in bifurcating dynamic systems via SINDy and Kalman filtering](https://arxiv.org/abs/2411.04842) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online learning in idealized ocean gyres](https://doi.org/10.1029/2024ms004883) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online learning in motion modeling for intra-interventional image sequences](https://doi.org/10.1007/978-3-031-72069-7_66) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online learning of a panoply of quantum objects](https://doi.org/10.1007/s42484-025-00300-5) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Continuous Signed Distance Fields Using Piecewise Polynomials](https://arxiv.org/abs/2401.07698) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Decision Trees with Thompson Sampling](https://arxiv.org/abs/2404.06403) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online learning of eddy-viscosity and backscattering closures for geophysical turbulence using ensemble Kalman inversion](https://arxiv.org/abs/2409.04985) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning Of Expanding Graphs](https://arxiv.org/abs/2409.08660) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Halfspaces with Massart Noise](https://arxiv.org/abs/2405.12958) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Human Constraints from Feedback in Shared Autonomy](https://arxiv.org/abs/2403.02974) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Interaction Dynamics with Dual Model Predictive Control for Multi-Agent Systems Using Gaussian Processes](https://doi.org/10.23919/acc63710.2025.11107883) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Joint-Muscle Mapping Using Vision in Tendon-driven Musculoskeletal Humanoids](https://doi.org/10.1109/lra.2018.2789849) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online learning of Koopman operator using streaming data from different dynamical regimes](https://doi.org/10.1016/j.ifacol.2024.12.016) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Multiple Tasks and Their Relationships : Testing on Spam Email Data and EEG Signals Recorded in Construction Fields](https://arxiv.org/abs/2406.18311) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online learning of quadratic manifolds from streaming data for nonlinear dimensionality reduction and nonlinear model reduction](https://arxiv.org/abs/2409.02703) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online learning of quantum processes](https://arxiv.org/abs/2406.04250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Temporal Dependencies for Sustainable Foraging Problem](https://arxiv.org/abs/2407.01501) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

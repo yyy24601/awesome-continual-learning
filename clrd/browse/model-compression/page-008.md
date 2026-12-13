@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TinyML-Enabled Edge Processing for Multilingual Voice-Based Legal Advisory Systems](https://doi.org/10.1201/9781003756033-13) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
 | [TinyNeRV: Compact Neural Video Representations via Capacity Scaling, Distillation, and Low-Precision Inference](https://doi.org/10.1109/access.2026.3735991) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TIP: Token Importance in On-Policy Distillation](https://arxiv.org/abs/2604.14084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TM-BSN: Triangular-Masked Blind-Spot Network for Real-World Self-Supervised Image Denoising](https://arxiv.org/abs/2604.04484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -138,7 +139,6 @@
 | [Optimizing LSTM Neural Networks for Resource-Constrained Retail Sales Forecasting: A Model Compression Study](https://doi.org/10.1109/icuis67429.2025.11380599) | 2025 | 5th International Conference on Ubiquitous Computing and Intelligent Information Systems (ICUIS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EvoLP: Self-Evolving Latency Predictor for Model Compression in Real-Time Edge Systems](https://doi.org/10.1109/les.2023.3321599) | 2024 | IEEE Embedded Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Deep Learning: A Survey on Making Deep Learning Models Smaller, Faster, and Better](https://doi.org/10.1145/3578938) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MobileNetV2: Inverted Residuals and Linear Bottlenecks](https://arxiv.org/abs/1801.04381) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks](https://arxiv.org/abs/1803.03635) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Model Compression and Acceleration for Deep Neural Networks](https://arxiv.org/abs/1710.09282) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Binarized Convolutional Neural Networks with Separable Filters for Efficient Hardware Acceleration](https://arxiv.org/abs/1707.04693) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Data-driven algorithms for remaining useful life prediction of rolling bearings in rotating machinery: A review from intra-domain deep learning through domain adaptation to domain generalization](https://doi.org/10.1016/j.engappai.2026.116839) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | metadata_api |
+| [DPANet: Domain Pyramid Attention Network for Domain Generalization on Medical Image Segmentation in Connected Health](https://doi.org/10.1145/3777481) | 2026 | ACM Transactions on Computing for Healthcare | C | — | Metadata verified | metadata_api |
 | [ECTL-Net: Emotion-Cue Transfer Learning for multimodal behavioural intent detection](https://doi.org/10.1016/j.knosys.2026.117463) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
 | [Generative domain expansion-driven contrastive adversarial learning for single-source domain generalization in motor imagery classification](https://doi.org/10.1016/j.eswa.2026.133338) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Harmonize discriminability and invariance for domain generalization](https://doi.org/10.1007/s11227-026-08994-5) | 2026 | The Journal of Supercomputing | C | — | Metadata verified | metadata_api |
@@ -109,7 +111,6 @@
 | [Beyond Anatomy: Interpreting Graph-Based ASD Classification Across ABIDE Settings](https://arxiv.org/abs/2603.02518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Physical Labels: Redefining Domains for Robust WiFi-based Gesture Recognition](https://arxiv.org/abs/2601.03825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Post-Hoc Temperature Scaling: Bilevel Optimization for LLM Calibration](https://arxiv.org/abs/2608.07419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Seen Bounds: Class-Centric Polarization for Single-Domain Generalized Deep Metric Learning](https://arxiv.org/abs/2601.09121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Shortcut Learning: Hierarchical Spatial Prototype Regularization for Face Forgery Detection](https://arxiv.org/abs/2610.29442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Solution-Centric Search: Adaptive Inquiry and Knowledge Revision for Autonomous ML Engineering](https://arxiv.org/abs/2608.02143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Sparse Rewards: A New Benchmark and Structure-Aware Graph Alignment for Micro-Drama Understanding](https://arxiv.org/abs/2609.07107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Cross-Domain Molecular Relational Learning: Leveraging Chemical Structure-Activity Analysis](https://arxiv.org/abs/2605.16799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain, Multi-Task Data-to-Text Generation without In-Domain Training Data](https://arxiv.org/abs/2608.23391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossEarth-SAR: A SAR-Centric and Billion-Scale Geospatial Foundation Model for Domain Generalizable Semantic Segmentation](https://arxiv.org/abs/2603.12008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CrossFlowDG: Bridging the Modality Gap with Cross-modal Flow Matching for Domain Generalization](https://arxiv.org/abs/2604.16892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

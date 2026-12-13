@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Every Client Is an Environment: Federated De-confounding for Spatio-Temporal Forecasting](https://arxiv.org/abs/2607.24218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evidential Quantum Vertical Federated Learning](https://arxiv.org/abs/2603.21102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EvoCSFL: Surrogate-Assisted Evolutionary Client Selection for Efficient and Robust Federated Learning](https://arxiv.org/abs/2606.07702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evolving Federated Density Peak Clustering with Shuffler-Based Anonymization](https://doi.org/10.1007/s12530-026-09884-0) | 2026 | Evolving Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Expected Gain-based Escalation in Vertical Federated Learning](https://arxiv.org/abs/2606.31331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Experience Constrained Hierarchical Federated Reinforcement Learning for Large-scale UAV Teams in Hazardous Environments](https://arxiv.org/abs/2605.02165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Experimentally validated quantum-secure federated learning over a multi-user quantum network](https://doi.org/10.34133/research.1299) | 2026 | Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Explainable AI for Chronic Kidney Disease Prediction Using Simulated Federated Learning](https://arxiv.org/abs/2607.25348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explanation-Guided Federated Deep Reinforcement Learning for Joint Resource Allocation and Scheduling in 6G in-X Subnetworks](https://arxiv.org/abs/2609.24102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Correlations in Federated Learning: Opportunities and Practical Limitations](https://arxiv.org/abs/2604.14751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Layer-Specific Vulnerabilities to Backdoor Attack in Federated Learning](https://arxiv.org/abs/2602.15161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Test-Time Augmentation in Federated Learning for Brain Tumor MRI Classification](https://arxiv.org/abs/2601.12671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Federated Policy Gradient for Dynamic Consensus: Gradient Dominance and Topological Bounds](https://arxiv.org/abs/2611.31804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Federated Prompt Learning: A Unified Framework, Empirical Analysis, and Future Directions](https://arxiv.org/abs/2608.13844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Proximal Optimization for Privacy-Preserving Heart Disease Prediction: A Controlled Simulation Study on Non-IID Clinical Data](https://arxiv.org/abs/2601.17183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Reinforcement Learning for Efficient Mobile Crowdsensing under Incomplete Information](https://arxiv.org/abs/2605.02705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Rule Ensemble Method in Medical Data](https://arxiv.org/abs/2604.17956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Short-Term Trajectory Forecasting for Data-Sparse Vessels in New York Harbor](https://arxiv.org/abs/2612.09035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FederatedSkill: Federated Learning for Agentic Skill Evolution](https://arxiv.org/abs/2606.03143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Soft Clustering via Generalized Total Variation Minimization](https://doi.org/10.5281/zenodo.22791733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Subspace Guided Vision-Language-Action Policy Distillation for Non-IID Multi-Robot Manipulation](https://arxiv.org/abs/2609.32239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Survival Analysis in Healthcare: A Multi-Model Evaluation on Cross-Institutional Heterogeneous Breast Cancer Data](https://arxiv.org/abs/2606.23871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Targeted Maximum Likelihood Estimation](https://arxiv.org/abs/2609.30503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated training performs as well as centralized for 3D Latent Diffusion for Diagnosis-Conditioned Brain MRI Synthesis](https://arxiv.org/abs/2611.08771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

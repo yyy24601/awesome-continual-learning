@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing Adversarial Transferability via Information Bottleneck Constraints](https://doi.org/10.1109/lsp.2024.3383797) | 2024 | IEEE Signal Processing Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-resolution training-enhanced Kolmogorov-Arnold networks for physics-informed learning of PDEs with multi-scale features](https://doi.org/10.1016/j.apm.2026.117344) | 2027 | Applied Mathematical Modelling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [3D-IDE: 3D Implicit Depth Emergent](https://arxiv.org/abs/2604.03296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ablate-to-Validate: Are Vision-Language Models Really Using Continuous Thought Tokens?](https://arxiv.org/abs/2605.21642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Cognitively Grounded Bayesian Framework for Misinformation Susceptibility](https://arxiv.org/abs/2605.09483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Active Sensing for RIS-Aided Tracking and Power Control: A Hybrid Neuroevolution and Supervised Learning Approach](https://arxiv.org/abs/2607.00056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Vulnerability Transcends Computational Paradigms: Feature Engineering Provides No Defense Against Neural Adversarial Transfer](https://arxiv.org/abs/2601.21323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Generalized Information Bottleneck Method: A Decision-Theoretic Perspective](https://arxiv.org/abs/2602.18405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agent-based imitation dynamics can yield efficiently compressed population-level vocabularies](https://arxiv.org/abs/2603.15903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AI-Generated Image Detectors Exploit Global Artifacts: Evidence from Inpainting Exchange](https://arxiv.org/abs/2602.00192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ALICE: In-context, Zero-shot, Mutual Information Estimation](https://arxiv.org/abs/2609.34962) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AMDRRec: Adaptive Meta-Path Routing and Dual-Reconstruction Recommendation Model Based on Heterogeneous Graphs](https://doi.org/10.3390/sym18122030) | 2026 | Symmetry | — | — | Metadata verified | metadata_api |
 | [An Alphabet-Size Bound for the Information Bottleneck Function](https://doi.org/10.1109/isit44484.2020.9174416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A neuromorphic vision system for open-world visual intelligence](https://arxiv.org/abs/2607.10066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Information Bottleneck for Post-hoc Memorization Mitigation in LLMs](https://arxiv.org/abs/2611.07669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [MemCoRe: Recovering Evidence from Progressively Compressed Factual Knowledge for Agent Memory](https://arxiv.org/abs/2602.07885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MemNovo: Look Back at the Spectrum for Balanced De Novo Peptide Sequencing from Mass Spectrometry](https://doi.org/10.1145/3770855.3818848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaSteer: Context-Conditioned, nonlinear Steering via Attention-Projection Adaptation](https://arxiv.org/abs/2609.38718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MIND: Lightweight and Effective Memory Injection Defense for LLM Agents via Intent-Aware Information Bottleneck](https://arxiv.org/abs/2607.28103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mitigating Representation Gaps in Amortized Bayesian Inference with Auxiliary Supervision](https://arxiv.org/abs/2609.39525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mixed-Precision Information Bottlenecks for On-Device Trait-State Disentanglement in Bipolar Agitation Detection](https://arxiv.org/abs/2605.03039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MLGIB: Multi-Label Graph Information Bottleneck for Expressive and Robust Message Passing](https://arxiv.org/abs/2605.13126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modeling Higher-Order Brain Interactions via a Multi-View Information Bottleneck Framework for fMRI-based Psychiatric Diagnosis](https://arxiv.org/abs/2604.17713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [More Interactions Make Communications More Efficient: A Directed Information Bottleneck Approach to Task-Oriented Communication](https://arxiv.org/abs/2610.16328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Moving Beyond More Views: Redundancy-Aware Ego-Exo Fusion for Proficiency Estimation](https://arxiv.org/abs/2608.25736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Information Interactions Bottleneck for Multimodal Self-Supervised Learning](https://arxiv.org/abs/2611.07718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Learning for Psychophysiological Insights in Physical Activity and Sports with Applications in Basketball](https://doi.org/10.5281/zenodo.24923347) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Multi-Perspective Feature Merging for Strip Steel Surface Defect Detection](https://doi.org/10.3390/ma19235217) | 2026 | Materials | — | — | Metadata verified | metadata_api |
-| [Multi-view Semantic-aware Resource Allocation for Edge AI](https://arxiv.org/abs/2610.34532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mutual information and task-relevant latent dimensionality](https://arxiv.org/abs/2602.08105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -40,7 +40,7 @@
 | [Emulating Sunyaev-Zeldovich Images of Galaxy Clusters using Auto-Encoders](https://doi.org/10.1093/mnras/stac438) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Reconnaissance: Efficient, Distributed, Class-Incremental Learning](https://arxiv.org/abs/2109.00150) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FGLP: A Federated Fine-Grained Location Prediction System for Mobile Users](https://arxiv.org/abs/2106.08946) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Guide Field Effects on the Distribution of Plasmoids in Multiple Scale Reconnection](https://doi.org/10.1063/5.0059017) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Guide Field Effects on the Distribution of Plasmoids in Multiple Scale Reconnection](https://doi.org/10.1063/5.0059017) | 2021 | Physics of Plasmas | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Domain-Specific Edit Operations from Model Repositories with Frequent Subgraph Mining](https://arxiv.org/abs/2108.01001) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Cross-Layer Alignment for Model Fusion of Heterogeneous Neural Networks](https://arxiv.org/abs/2110.15538) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning with Matched Averaging](https://arxiv.org/abs/2002.06440) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

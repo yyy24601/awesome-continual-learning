@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Lifelong and Continual Learning Dialogue Systems: Learning during Conversation](https://arxiv.org/abs/2211.06553) | 2021 | AAAI | A | A&#42; | Conflict | curated_label |
+| [Lifelong Domain Adaptation via Consolidated Internal Distribution](https://proceedings.neurips.cc/paper_files/paper/2021/hash/5caf41d62364d5b41a893adc1a9dd5d4-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Mitigating Forgetting in Online Continual Learning with Neuron Calibration](https://arxiv.org/abs/2211.05347) | 2021 | NeurIPS | A | A&#42; | Conflict | curated_label |
+| [Prototype Augmentation and Self-Supervision for Incremental Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Zhu_Prototype_Augmentation_and_Self-Supervision_for_Incremental_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Remember and Reuse: Cross-Task Blind Image Quality Assessment via Relevance-aware Incremental Learning](https://doi.org/10.1145/3474085.3475642) | 2021 | ACM MM | A | A&#42; | Conflict | curated_label |
 | [Striking a Balance between Stability and Plasticity for Class-Incremental Learning](https://openaccess.thecvf.com/content/ICCV2021/html/Wu_Striking_a_Balance_Between_Stability_and_Plasticity_for_Class-Incremental_Learning_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Synthesized Feature based Few-Shot Class-Incremental Learning on a Mixture of Subspaces](https://openaccess.thecvf.com/content/ICCV2021/html/Cheraghian_Synthesized_Feature_Based_Few-Shot_Class-Incremental_Learning_on_a_Mixture_of_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -113,6 +117,7 @@
 | [Topology-Preserving Class-Incremental Learning](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3190_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [What is being transferred in transfer learning?](https://proceedings.neurips.cc/paper_files/paper/2020/hash/0607f4c705595b911a4f3e7a127b44e0-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [A comprehensive, application-oriented study of catastrophic forgetting in DNNs](https://arxiv.org/abs/1905.08101) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [A multi-label, dual-output deep neural network for automated bug triaging](https://doi.org/10.1109/icmla.2019.00161) | 2019 | ICML | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Progressive Model to Enable Continual Learning for Semantic Slot Filling](https://doi.org/10.18653/v1/d19-1126) | 2019 | EMNLP | B | A&#42; | Metadata verified | metadata_api |
 | [Backpropamine: Training Self-Modifying Neural Networks with Differentiable Neuromodulated Plasticity](https://arxiv.org/abs/2002.10585) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Compacting, Picking and Growing for Unforgetting Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2019/hash/3b220b436e5f3d917a1e649a0dc0281c-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -199,8 +204,3 @@
 | [Riemannian Walk for Incremental Learning: Understanding Forgetting and Intransigence](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Arslan_Chaudhry__Riemannian_Walk_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Selective Experience Replay for Lifelong Learning](https://arxiv.org/abs/1802.10269) | 2018 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [Variational continual learning](https://arxiv.org/abs/1710.10628) | 2018 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| Incremental Learning Framework for Indoor Scene Recognition | 2018 | AAAI | A | A&#42; | Candidate | curated_label |
-| [Less-Forgetful Learning for Domain Expansion in Deep Neural Networks](https://www.aaai.org/ocs/index.php/AAAI/AAAI18/paper/view/17073) | 2018 | AAAI | A | A&#42; | Candidate | curated_label |
-| [Lifelong Inverse Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2018/hash/2d969e2cee8cfa07ce7ca0bb13c7a36d-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Lifelong learning via progressive distillation and retrospection](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Saihui_Hou_Progressive_Lifelong_Learning_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Memory replay gans: Learning to generate new categories without forgetting](https://proceedings.neurips.cc/paper_files/paper/2018/hash/a57e8915461b83adefb011530b711704-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |

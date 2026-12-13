@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Understanding the Trade-offs in Accuracy and Uncertainty Quantification: Architecture and Inference Choices in Bayesian Neural Networks](https://arxiv.org/abs/2503.11808) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unicorn: A Universal and Collaborative Reinforcement Learning Approach Towards Generalizable Network-Wide Traffic Signal Control](https://arxiv.org/abs/2503.11488) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unifying and extending Diffusion Models through PDEs for solving Inverse Problems](https://arxiv.org/abs/2504.07437) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unlearning in Diffusion models under Data Constraints: A Variational Inference Approach](https://arxiv.org/abs/2510.04058) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unreliable Uncertainty Estimates with Monte Carlo Dropout](https://arxiv.org/abs/2512.14851) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Variational Acoustic Clustering](https://arxiv.org/abs/2503.18579) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unveiling the Power of Uncertainty: A Journey into Bayesian Neural Networks for Stellar dating](https://arxiv.org/abs/2503.21153) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -24,6 +28,7 @@
 | [Variational Inference for Count Response Semiparametric Regression: A Convex Solution](https://arxiv.org/abs/2510.12356) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference for Fully Bayesian Hierarchical Linear Models](https://arxiv.org/abs/2512.12857) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference for Latent Variable Models in High Dimensions](https://arxiv.org/abs/2506.01893) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational inference for pile-up removal at hadron colliders with diffusion models](https://doi.org/10.1103/physrevd.111.116010) | 2025 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Variational inference for steady-state BVARs](https://arxiv.org/abs/2506.09271) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference Optimized Using the Curved Geometry of Coupled Free Energy](https://arxiv.org/abs/2506.09091) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Kolmogorov-Arnold Network](https://arxiv.org/abs/2507.02466) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Latent mixed-effect models for high-dimensional longitudinal data](https://arxiv.org/abs/2409.11008) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LazyDINO: Fast, scalable, and efficiently amortized Bayesian inversion via structure-exploiting and surrogate-driven measure transport](https://arxiv.org/abs/2411.12726) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learned harmonic mean estimation of the Bayesian evidence with normalizing flows](https://doi.org/10.33232/001c.146026) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Optimal Filters Using Variational Inference](https://arxiv.org/abs/2406.18066) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Set Functions with Implicit Differentiation](https://arxiv.org/abs/2412.11239) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Solutions of Stochastic Optimization Problems with Bayesian Neural Networks](https://arxiv.org/abs/2406.03082) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Forget: Bayesian Time Series Forecasting using Recurrent Sparse Spectrum Signature Gaussian Processes](https://arxiv.org/abs/2412.19727) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning with Importance Weighted Variational Inference](https://arxiv.org/abs/2410.12035) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

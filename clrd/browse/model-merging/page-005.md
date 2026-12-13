@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Task Vector Bases: A Unified and Scalable Framework for Compressed Task Arithmetic](https://arxiv.org/abs/2502.01015) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Temporal Information Retrieval via Time-Specifier Model Merging](https://arxiv.org/abs/2507.06782) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ThanoRA: Task Heterogeneity-Aware Multi-Task Low-Rank Adaptation](https://arxiv.org/abs/2505.18640) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Synergy Dilemma of Long-CoT SFT and RL: Investigating Post-Training Techniques for Reasoning VLMs](https://arxiv.org/abs/2507.07562) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Thinking Spectrum: An Empirical Study of Tunable Reasoning in LLMs through Model Merging](https://arxiv.org/abs/2509.22034) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -110,7 +112,6 @@
 | [Less for More: Enhanced Feedback-aligned Mixed LLMs for Molecule Caption Generation and Fine-Grained NLI Evaluation](https://arxiv.org/abs/2405.13984) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoBAM: LoRA-Based Backdoor Attack on Model Merging](https://arxiv.org/abs/2411.16746) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Localize-and-Stitch: Efficient Model Merging via Sparse Task Arithmetic](https://arxiv.org/abs/2408.13656) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LoRA-Composer: Leveraging Low-Rank Adaptation for Multi-Concept Customization in Training-Free Diffusion Models](https://doi.org/10.1109/tip.2025.3633153) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoRA-Flow: Dynamic LoRA Fusion for Large Language Models in Generative Tasks](https://arxiv.org/abs/2402.11455) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoraRetriever: Input-Aware LoRA Retrieval and Composition for Mixed Tasks in the Wild](https://arxiv.org/abs/2402.09997) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoRA Soups: Merging LoRAs for Practical Skill Composition Tasks](https://arxiv.org/abs/2410.13025) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -139,7 +140,6 @@
 | [MOMA: Masked Orthogonal Matrix Alignment for Zero-Additional-Parameter Model Merging](https://arxiv.org/abs/2412.13526) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Multi-Behavior Collaborative Filtering with Partial Order Graph Convolutional Networks](https://arxiv.org/abs/2402.07659) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-concept Model Immunization through Differentiable Model Merging](https://arxiv.org/abs/2412.15320) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Grid Graph Neural Networks with Self-Attention for Computational Mechanics](https://doi.org/10.1063/5.0281590) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-LoRA Composition for Image Generation](https://arxiv.org/abs/2402.16843) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Model Merging via Adaptive Weight Disentanglement](https://arxiv.org/abs/2411.18729) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-turn Response Selection with Commonsense-enhanced Language Models](https://arxiv.org/abs/2407.18479) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

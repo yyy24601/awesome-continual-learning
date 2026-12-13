@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Dopamine: Brain Modes, Not Brains](https://arxiv.org/abs/2602.11726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DOPD: Dual On-policy Distillation](https://arxiv.org/abs/2606.30626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DORS: Dynamic Attention Routing for Diffusion-based Object Removal in Dense Scenes](https://arxiv.org/abs/2607.16656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DoZero: Tiny Portuguese Embedding Models Trained from Scratch](https://arxiv.org/abs/2612.13444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DP-DeGauss: Dynamic Probabilistic Gaussian Decomposition for Egocentric 4D Scene Reconstruction](https://arxiv.org/abs/2604.07986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [FUSED: Forensic-Semantic Mixture-of-Experts for AI Inpainting Detection and Localization](https://arxiv.org/abs/2608.28302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation](https://arxiv.org/abs/2612.09674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fuzzy-MoE: Interpretable Regime-Conditioned Expert Routing for Non-Stationary Multivariate Time Series Forecasting](https://arxiv.org/abs/2608.20761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GaMMA: Towards Joint Global-Temporal Music Understanding in Large Multimodal Models](https://arxiv.org/abs/2605.00371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gate the Filter, Not the Message: Node-Channel Mixtures for Pre-Propagation GNNs](https://arxiv.org/abs/2606.01660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

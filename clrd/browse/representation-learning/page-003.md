@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bridging the Gap Between Natural Language and Market Dynamics via High-Dimensional Representation Learning](https://arxiv.org/abs/2605.30652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Visual-to-Physical Gap: Physically Aligned Representations for Fall Risk Analysis](https://arxiv.org/abs/2603.13410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Topology and Deep Representation Learning: A TDA-ViT Fusion Model for Four-Class Brain Tumor Classification](https://arxiv.org/abs/2606.00927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Transferability and Discriminability via Positive-Unlabeled Domain Adaptation for Building Damage Mapping Across Disaster Events](https://arxiv.org/abs/2611.33790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -12,7 +13,7 @@
 | [BSViT: A Burst Spiking Vision Transformer for Expressive and Efficient Visual Representation Learning](https://arxiv.org/abs/2604.23165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building The Ph(ysical)AI Layer Of Machine Intelligence](https://arxiv.org/abs/2606.04106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building World Models from Intrinsic Motivation](https://arxiv.org/abs/2611.13113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [C$^2$MOE: Consistency and Complementarity-guided Mixture of Experts for Incomplete Multimodal Emotion Learning](https://arxiv.org/abs/2608.04013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [C$^2$MOE: Consistency and Complementarity-guided Mixture of Experts for Incomplete Multimodal Emotion Learning](https://doi.org/10.1145/3805622.3810726) | 2026 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CABrain: A Correlation-Aware Brain Foundation Model for EEG Decoding](https://arxiv.org/abs/2611.11782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAETC: Causal Autoencoding and Treatment Conditioning for Counterfactual Estimation over Time](https://arxiv.org/abs/2603.11565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAIRO: Decoupling Order from Scale in Regression](https://arxiv.org/abs/2602.14440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -75,7 +76,6 @@
 | [Clinical-Injection Transformer with Domain-Adapted MAE for Lupus Nephritis Prognosis Prediction](https://arxiv.org/abs/2603.05535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clinically-Grounded Counterfactual Reasoning for Medical Video Diagnosis](https://arxiv.org/abs/2605.26483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clinically-Informed Modeling for Pediatric Brain Tumor Classification from Whole-Slide Histopathology Images](https://arxiv.org/abs/2604.21060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLIP-Guided Adaptable Self-Supervised Learning for Human-Centric Visual Tasks](https://arxiv.org/abs/2601.13133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [C-LiTE: A Lightweight Foundation Model for Cellular feature learning in Histopathology](https://arxiv.org/abs/2611.26316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closing the Alignment-Maturity Gap in Federated Prototype Learning](https://arxiv.org/abs/2606.02172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cluster-Aware Neural Collapse Prompt Tuning for Long-Tailed Generalization of Vision-Language Models](https://arxiv.org/abs/2605.11939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

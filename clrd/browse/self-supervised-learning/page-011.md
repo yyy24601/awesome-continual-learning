@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Temporal Prototyping and Hierarchical Alignment for Unsupervised Video-based Visible-Infrared Person Re-Identification](https://arxiv.org/abs/2604.21324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Regularized Learning: Self-Supervised Learning Local in Space and Time](https://arxiv.org/abs/2611.17019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tensor-DTI: Enhancing Biomolecular Interaction Prediction with Contrastive Embedding Learning](https://arxiv.org/abs/2601.05792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Test-time Adaptation of Pelvic Bone Segmentation Models via Dynamic Reliability-Guided](https://arxiv.org/abs/2608.00510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos](https://arxiv.org/abs/2612.03722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TEX-MEX: Similarity-Guided Temporal Contrastive Learning for Time Series](https://arxiv.org/abs/2610.19557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Text-Prompted CLAP: Learning Text-Conditioned Audio Representations via Contrastive Learning](https://arxiv.org/abs/2607.25085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TextSLIP: Text Self-Supervised CLIP for Medical Report Generation](https://arxiv.org/abs/2607.21970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Texture-Aware Self-Supervised Vision Transformer for Surface Roughness Classification of Hastelloy C-276 Machined Under Sustainable C/L Conditions](https://doi.org/10.3390/jmmp10120572) | 2026 | Journal of Manufacturing and Materials Processing | — | — | Metadata verified | metadata_api |
@@ -198,9 +204,3 @@
 | [Weakly Supervised Contrastive Learning for Histopathology Patch Embeddings](https://arxiv.org/abs/2602.09477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weakly Supervised Patch Annotation for Improved Screening of Diabetic Retinopathy](https://arxiv.org/abs/2603.03991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WebFAQ 2.0: A Multilingual QA Dataset with Mined Hard Negatives for Dense Retrieval](https://arxiv.org/abs/2602.17327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Webly Supervised Multi-Label Recognition: Evaluation Benchmark and Dual-Branch Multi-Label Contrastive Learning](https://arxiv.org/abs/2607.20874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Actually Makes Correlation-Based SSL Distillation Noise-Robust? A Mechanistic Correction](https://arxiv.org/abs/2610.02823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What and Where: Side-Decoupled Language-Image Pre-Training](https://arxiv.org/abs/2612.02243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Does the Brain See? Multiview Neural Representations to Demystify the Brain-Visual Alignment](https://arxiv.org/abs/2606.25718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Do Neurons Listen To? A Neuron-level Dissection of a General-purpose Audio Model](https://arxiv.org/abs/2602.15307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Downstream Scores Miss in Point-Cloud Self-Supervised Learning](https://arxiv.org/abs/2612.08992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

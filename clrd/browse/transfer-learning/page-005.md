@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [IViT: A Novel Interpretable Visual Transformer for Skin Disease Detection](https://arxiv.org/abs/2606.22892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](https://arxiv.org/abs/2611.40844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint-Sparse Transfer Learning for High-Dimensional Multi-Output Regression](https://arxiv.org/abs/2609.30879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [JoyAI-RA 0.5: Scaling Robot Manipulation Learning via Dual Action Alignment](https://arxiv.org/abs/2608.05674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [J-PAS: Semi-Supervised Sim-to-Obs Transfer for Robust Star--Galaxy--Quasar Classification](https://arxiv.org/abs/2602.13902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Just-in-Time Physics Adaptation: Regime-Adaptive PINNs](https://arxiv.org/abs/2612.07495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [KAD-Net: Kinematics-Aware Decoupled Learning for Robust 3D Hand Pose Estimation from a Single Depth Image](https://arxiv.org/abs/2609.12559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [OT on the Map: Quantifying Domain Shifts in Geographic Space](https://arxiv.org/abs/2604.16220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Out-of-Distribution Object Detection in Street Scenes via Synthetic Outlier Exposure and Transfer Learning](https://arxiv.org/abs/2603.16122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OV3D-Bench: A Diagnostic Benchmark for Open-Vocabulary Monocular 3D Detection](https://arxiv.org/abs/2608.17110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Overfitting by design: neural network density functionals for water](https://arxiv.org/abs/2605.10266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Paired Geometric Supervision for Generalizable Deepfake Detection](https://arxiv.org/abs/2611.14851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Panda Diplomacy: Sensor-level Representation Learning across High-Energy and Nuclear Physics](https://arxiv.org/abs/2609.00611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ParaMETA: Towards Learning Disentangled Paralinguistic Speaking Styles Representations from Speech](https://arxiv.org/abs/2601.12289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [QUATRO: Query-Adaptive Trust Region Policy Optimization for LLM Fine-tuning](https://proceedings.mlr.press/v306/lee26au.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Rate or Fate? RLV$^\varepsilon$R: Reinforcement Learning with Verifiable Noisy Rewards](https://proceedings.mlr.press/v306/rad26b.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Rationality Measurement and Theory for Reinforcement Learning Agents](https://proceedings.mlr.press/v306/qian26f.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Real-Time Aligned Reward Model beyond Semantics](https://proceedings.mlr.press/v306/huang26bo.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Reasoning Boosts Opinion Alignment in LLMs](https://proceedings.iclr.cc/paper_files/paper/2026/hash/1641eac3ec65ca38ac7b89547264b929-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Reasoning Cache: Continual Improvement Over Long Horizons via Short-Horizon RL](https://proceedings.mlr.press/v306/wu26as.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -183,7 +186,6 @@
 | [A Cognitive Framework for Autonomous Agents: Toward Human-Inspired Design](https://arxiv.org/abs/2601.16648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Collaborative Safety Shield for Safe and Efficient CAV Lane Changes in Congested On-Ramp Merging](https://arxiv.org/abs/2602.10007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Comparison of Heuristic, Human-Sensitive, and Self-Play DRL Policies in Human-Agent Teaming](https://arxiv.org/abs/2611.23747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Constrained RL Approach for Cost-Efficient Delivery of Latency-Sensitive Applications](https://arxiv.org/abs/2603.04353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Controlled Study of Double DQN and Dueling DQN Under Cross-Environment Transfer](https://arxiv.org/abs/2602.09810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Acquiring Human-Like Data-Efficient Mechanics Prediction from Deep Reinforcement Learning](https://doi.org/10.1016/j.jmps.2026.106897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Action-Graph Policies: Learning Action Co-dependencies in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2602.17009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Adaptive combustion optimization control for high-altitude industrial boilers integrating LMM and transfer reinforcement learning](https://doi.org/10.1049/icp.2026.3046) | 2026 | IET Conference Proceedings | — | — | Metadata verified | metadata_api |
 | [Adaptive Control in Autonomous Driving via Real-Time Recurrent RL](https://arxiv.org/abs/2602.02236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Correlation-Weighted Intrinsic Rewards for Reinforcement Learning](https://arxiv.org/abs/2602.24081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Entropy-Sparing for Efficient Reasoning](https://arxiv.org/abs/2611.11901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Hamiltonian Identification via Quantum Reinforcement Learning under Non-Stationary Dynamics](https://arxiv.org/abs/2611.26241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

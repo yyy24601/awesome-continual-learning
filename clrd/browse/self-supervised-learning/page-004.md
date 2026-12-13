@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CLEAR: Context Augmentation from Contrastive Learning of Experience via Agentic Reflection](https://arxiv.org/abs/2604.07487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLEAR: Cross-Lingual Enhancement in Alignment via Reverse-training](https://arxiv.org/abs/2604.05821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLIFO: A clinically guided foundation model for multi-level analysis of retinal optical coherence tomography](https://arxiv.org/abs/2612.05558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLIMB: Centroid-Based Hierarchical Memory for Online Continual Self-Supervised Learning](https://arxiv.org/abs/2606.31275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clinically-Informed Modeling for Pediatric Brain Tumor Classification from Whole-Slide Histopathology Images](https://arxiv.org/abs/2604.21060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLIP Architecture for Abdominal CT Image-Text Alignment and Zero-Shot Learning: Investigating Batch Composition and Data Scaling](https://arxiv.org/abs/2604.13561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLIP Is Shortsighted: Paying Attention Beyond the First Sentence](https://arxiv.org/abs/2602.22419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLIPO: Contrastive Learning in Policy Optimization Generalizes RLVR](https://arxiv.org/abs/2603.10101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CliPPER: Contextual Video-Language Pretraining on Long-form Intraoperative Surgical Procedures for Event Recognition](https://arxiv.org/abs/2603.24539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLLAP: Contrastive Learning-based LiDAR-Augmented Pretraining for Enhanced Radar-Camera Fusion](https://arxiv.org/abs/2604.24044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -14,7 +21,6 @@
 | [CMDR: Contextual Multimodal Document Retrieval](https://arxiv.org/abs/2607.05927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CMHANet: A Cross-Modal Hybrid Attention Network for Point Cloud Registration](https://arxiv.org/abs/2603.12721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CM-MAE: A Physics-Guided Cross-Modal Self-Supervised Learning Framework for Vision-Wireless Applications](https://arxiv.org/abs/2608.15972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CMoE: Contrastive Mixture of Experts for Motion Control and Terrain Adaptation of Humanoid Robots](https://arxiv.org/abs/2603.03067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CMRVision: A Foundation Model for Cardiac MR Image Analysis](https://arxiv.org/abs/2609.01308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Co-adaptive Rule Routing and Constraining for Structured Knowledge Retrieval](https://arxiv.org/abs/2610.14465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoCoT-EEG: Contrastive-Pretrained Multiscale Convolutional Transformer for EEG Decoding](https://arxiv.org/abs/2607.09543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Diffusion-Pretrained Dense and Contextual Embeddings](https://arxiv.org/abs/2602.11151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiffusionPrint: Learning Generative Fingerprints for Diffusion-Based Inpainting Localization](https://arxiv.org/abs/2604.12443) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiffusionQC: Artifact Detection in Histopathology via Diffusion Model](https://arxiv.org/abs/2601.12233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diffusion Reconstruction towards Generalizable Audio Deepfake Detection](https://arxiv.org/abs/2604.26465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DINOspec: Efficient Multimodal Alignment of Vision and Spectral Foundation Models for Astronomy](https://arxiv.org/abs/2608.30503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DINOv3 Meets YOLO26 for Weed Detection in Vegetable Crops](https://arxiv.org/abs/2603.00160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DINOv3 Visual Representations for Blueberry Perception Toward Robotic Harvesting](https://arxiv.org/abs/2603.02419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [dIon: Fragmentation-Based Invariance for Self-Supervised Learning of Tandem Mass Spectra](https://arxiv.org/abs/2610.06282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DIRCR: Dual-Inference Rule-Contrastive Reasoning for Solving RAVENs](https://arxiv.org/abs/2604.17584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

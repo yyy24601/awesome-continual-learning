@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Graph Federated Unlearning for Privacy Preservation](https://arxiv.org/abs/2605.02297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Representation Learning Augmented Model Manipulation on Federated Fine-Tuning of LLMs](https://arxiv.org/abs/2605.07961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GreenFLag: A Green Agentic Approach for Energy-Efficient Federated Learning](https://doi.org/10.1109/wowmom69805.2026.00024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Guarding the Middle: Protecting Intermediate Representations in Federated Split Learning](https://arxiv.org/abs/2602.17614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GuidaPA: Privacy-Preserving Chatbot for Public Administration via Federated Learning](https://arxiv.org/abs/2606.01386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HADES: Privacy-Preserving Federated Learning via Selective Feature Encryption and Hybrid Model Fusion](https://arxiv.org/abs/2606.22928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Handling Covariate Mismatch in Collaborative Linear Prediction](https://arxiv.org/abs/2602.02083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HantaWatch: Federated Learning for Hantavirus Genomic Surveillance](https://arxiv.org/abs/2607.16234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hardware-Aware Federated Learning for Speech Emotion Recognition](https://arxiv.org/abs/2605.24712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HARMONY: Bridging the Personalization-Generalization Gap by Mitigating Representation Skew in Heterogeneous Split Federated Learning](https://arxiv.org/abs/2605.07211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Harnessing Vision-Language Models for Federated Unsupervised Visual Recognition](https://arxiv.org/abs/2611.12187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HASA: Subnet Allocation for Compute-Constrained Model-Heterogeneous Federated Learning](https://arxiv.org/abs/2606.07621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [On the Shoulders of Giants: Slimmable Graph Condensation through Second-Order Influence Maximization](https://arxiv.org/abs/2612.00633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Vulnerabilities and Data-Free Removal of Watermarks in Batch Normalization Layers](https://arxiv.org/abs/2610.28076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenCLAW-Nexus: A Self-Reinforcing Trust Framework for Byzantine-Resilient Decentralized Federated Learning](https://arxiv.org/abs/2605.04091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OPFL: Optimistic Verification of Federated Learning via Empirical Boundary](https://arxiv.org/abs/2609.37011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Opinion Dynamics-based Coalition Formation for Federated Learning in Heterogeneous IoT Systems](https://arxiv.org/abs/2609.19695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Byzantine-resilient Federated Learning with User-level Differential Privacy](https://arxiv.org/abs/2611.10898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Communication for Distributed Sparse Histogram Aggregation](https://arxiv.org/abs/2611.04285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Communication Rate of Secure Aggregation over Ring Networks with Pairwise Keys](https://arxiv.org/abs/2605.01849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Hydra: Model Heterogeneous Federated Learning for LLMs using Data-Informed Hydra-Nets](https://arxiv.org/abs/2610.20753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Routing for Federated Learning over Dynamic Satellite Networks: Tractable or Not?](https://arxiv.org/abs/2604.19399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimization Trade-offs in Asynchronous Federated Learning: A Stochastic Networks Approach](https://arxiv.org/abs/2603.26231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimized Federated Knowledge Distillation with Distributed Neural Architecture Search](https://arxiv.org/abs/2605.21322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

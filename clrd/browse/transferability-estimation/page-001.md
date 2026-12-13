@@ -4,7 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Instruction Composition for Automated LLM Red-Teaming](https://doi.org/10.18653/v1/2026.acl-long.2174) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Are Deep Speech Denoising Models Robust to Adversarial Noise?](https://proceedings.iclr.cc/paper_files/paper/2026/hash/09e19e00f3e39e6e1c02252bbefe7c3a-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Beyond Static Rules: Automated Discovery of Latent Vulnerabilities in Text-to-SQL](https://doi.org/10.18653/v1/2026.findings-acl.842) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Breaking Barriers: Do Reinforcement Post Training Gains Transfer To Unseen Domains?](https://proceedings.iclr.cc/paper_files/paper/2026/hash/27958faec4498a113bf356eb3b3692eb-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Collaborative and Efficient Fine-tuning: Leveraging Task Similarity](https://proceedings.mlr.press/v306/magakyan26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Feature Resemblance: Towards a Theoretical Understanding of Analogical Reasoning in Transformers](https://proceedings.mlr.press/v306/xu26bu.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -134,13 +136,12 @@
 | [A Review of Graph-Powered Data Quality Applications for IoT Monitoring Sensor Networks](https://doi.org/10.1016/j.jnca.2025.104116) | 2025 | Journal of Network and Computer Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Practical Approach towards Causality Mining in Clinical Text using Active Transfer Learning](https://doi.org/10.1016/j.jbi.2021.103932) | 2021 | Journal of Biomedical Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-diffusion in CO$_2$ as a quality criterion for molecular dynamics trajectories](https://doi.org/10.1016/j.cplett.2026.143148) | 2027 | Chemical Physics Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Acoda: Adversarial Code Obfuscation for Defending against LLM-based Analysis](https://arxiv.org/abs/2606.11755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Acoda: Adversarial Code Obfuscation for Defending against LLM-based Analysis](https://doi.org/10.1145/3774748.3793624) | 2026 | Proceedings of the  IEEE/ACM 48th International Conference on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Common Language for Dynamic Graphs: Interaction Tokenization Enables Foundation Models](https://arxiv.org/abs/2611.03246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaBoosting Text Prompts for Vision-Language Models](https://arxiv.org/abs/2607.00684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapted Wasserstein Distance for Credit Risk: Rating Information and Model-Transfer Hedging](https://arxiv.org/abs/2611.18677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapting Diffusion-Based Music Synthesis to Speech and Singing Voice Conversion](https://arxiv.org/abs/2607.13278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Federated Class-Incremental Learning for Privacy-Preserving Edge Intelligence](https://doi.org/10.1109/tnse.2026.3752413) | 2026 | IEEE Transactions on Network Science and Engineering | — | — | Metadata verified | metadata_api |
-| [Adaptive Instruction Composition for Automated LLM Red-Teaming](https://arxiv.org/abs/2604.21159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ADL-MotorPrint: Stage-Aware Channel Attribution of Functional Primitive Representations in Post-Stroke Upper-Limb Activities](https://doi.org/10.1088/1873-4030/aec883) | 2026 | Medical Engineering &amp; Physics | — | — | Metadata verified | metadata_api |
 | [AdversaBench: Automated LLM Red-Teaming with Multi-Judge Confirmation and Cross-Model Transferability](https://arxiv.org/abs/2606.24589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Camouflage](https://arxiv.org/abs/2603.21867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -176,7 +177,7 @@
 | [Autoregressive Drillhole Modelling Under Distribution Shift](https://arxiv.org/abs/2610.01204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Viscous Cascade Construction of Nonunique Leray--Hopf Solutions to the Unforced 3D Navier--Stokes Equations](https://arxiv.org/abs/2611.06117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backbone-Specific LoRA Geometry: Orthogonality, Superposition, and Provenance](https://arxiv.org/abs/2611.27201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Backdoor Attacks on Speech Emotion Recognition via TTS-Generated Poisoning](https://arxiv.org/abs/2606.21052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Backdoor Attacks on Speech Emotion Recognition via TTS-Generated Poisoning](https://doi.org/10.1109/cyber-ai70573.2026.11755181) | 2026 | International Conference on Cybersecurity and AI-Based Systems (Cyber-AI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BAPLe++: Cross-Model Transferability and Prompt-Level Defense of Backdoors in Medical Foundation Models](https://arxiv.org/abs/2611.10764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Behind-the-Meter Photovoltaic Visibility from Net Smart Meters: Deployment Regimes and Operational Insights](https://arxiv.org/abs/2610.12527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Geospatial Foundation Models for Agriculture Applications](https://arxiv.org/abs/2606.29664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -185,7 +186,6 @@
 | [Benchmarking Transfer Learning: From Simple Baselines to Combined Scorers for Transferability Estimation](https://openreview.net/forum?id=3i2ZRk8GDN) | 2026 | TMLR | — | — | Metadata verified | metadata_api |
 | [Beyond Math, Code, and Logic: Do Reasoning Models Transfer to Scientific Argumentation?](https://arxiv.org/abs/2611.27722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond sensitivity: mechanism-resolved error budgets for designing quantum sensors](https://arxiv.org/abs/2608.28519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Static Rules: Automated Discovery of Latent Vulnerabilities in Text-to-SQL](https://arxiv.org/abs/2607.03833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BINO: Encoder Centric Self Supervised Stereo With Native Pair Input](https://arxiv.org/abs/2603.27904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Biodiversity intactness maps depend on reference choice and model transferability](https://doi.org/10.22541/authorea.15013826/v1) | 2026 | Authorea | — | — | Metadata verified | metadata_api |
 | [Breaking MCP with Function Hijacking Attacks: Novel Threats for Function Calling and Agentic Models](https://arxiv.org/abs/2604.20994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

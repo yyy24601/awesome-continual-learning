@@ -4,10 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Self-Supervised Learning of 3D Human Pose using Multi-view Geometry](https://arxiv.org/abs/1903.02330) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Learning of Pretext-Invariant Representations](https://arxiv.org/abs/1912.01991) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Learning via Conditional Motion Propagation](https://arxiv.org/abs/1903.11412) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised Spatio-temporal Representation Learning for Videos by Predicting Motion and Appearance Statistics](https://arxiv.org/abs/1904.03597) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised Visual Feature Learning with Deep Neural Networks: A Survey](https://arxiv.org/abs/1902.06162) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Visual Terrain Classification from Unsupervised Acoustic Feature Learning](https://arxiv.org/abs/1912.03227) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Training for End-to-End Speech Recognition](https://doi.org/10.1109/icassp40776.2020.9054295) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Missing Ingredient in Zero-Shot Neural Machine Translation](https://arxiv.org/abs/1903.07091) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Unsupervised Speech Recognition and Synthesis with Quantized Speech Representation Learning](https://arxiv.org/abs/1910.12729) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -36,7 +37,6 @@
 | [Robustness via Retrying: Closed-Loop Robotic Manipulation with Self-Supervised Learning](https://arxiv.org/abs/1810.03043) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Feature Learning by Learning to Spot Artifacts](https://arxiv.org/abs/1806.05024) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised Learning of Geometrically Stable Features Through Probabilistic Introspection](https://arxiv.org/abs/1804.01552) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Model Adaptation for Multimodal Semantic Segmentation](https://doi.org/10.1007/s11263-019-01188-y) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Video Representation Learning with Space-Time Cubic Puzzles](https://arxiv.org/abs/1811.09795) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [State Representation Learning for Control: An Overview](https://doi.org/10.1016/j.neunet.2018.07.006) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Feature Learning via Non-Parametric Instance-level Discrimination](https://arxiv.org/abs/1805.01978) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

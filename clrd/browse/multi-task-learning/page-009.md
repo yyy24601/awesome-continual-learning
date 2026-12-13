@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SpinMultiNet: Neural Network Potential Incorporating Spin Degrees of Freedom with Multi-Task Learning](https://arxiv.org/abs/2409.03253) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spoofing-Aware Speaker Verification Robust Against Domain and Channel Mismatches](https://arxiv.org/abs/2409.06327) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Star+: A New Multi-Domain Model for CTR Prediction](https://arxiv.org/abs/2406.16568) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Static for Dynamic: Towards a Deeper Understanding of Dynamic Facial Expressions Using Static Expression Data](https://doi.org/10.1109/taffc.2025.3623135) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Inference on High Dimensional Gaussian Graphical Regression Models](https://arxiv.org/abs/2411.01588) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Streamlined Transmission: A Semantic-Aware XR Deployment Framework Enhanced by Generative AI](https://arxiv.org/abs/2404.06182) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StreamSpeech: Simultaneous Speech-to-Speech Translation with Multi-task Learning](https://arxiv.org/abs/2406.03049) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structure-aware Fine-tuning for Code Pre-trained Models](https://arxiv.org/abs/2404.07471) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -14,7 +19,6 @@
 | [Survey on Large Language Model-Enhanced Reinforcement Learning: Concept, Taxonomy, and Methods](https://doi.org/10.1109/tnnls.2024.3497992) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SwinMTL: A Shared Architecture for Simultaneous Depth Estimation and Semantic Segmentation from Monocular Camera Images](https://arxiv.org/abs/2403.10662) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SYNCS: Synthetic Data and Contrastive Self-Supervised Training for Central Sulcus Segmentation](https://arxiv.org/abs/2403.15121) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Synergistic Learning with Multi-Task DeepONet for Efficient PDE Problem Solving](https://doi.org/10.1016/j.neunet.2024.107113) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synergistic pathways of modulation enable robust task packing within neural dynamics](https://arxiv.org/abs/2408.01316) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Table Transformers for Imputing Textual Attributes](https://arxiv.org/abs/2408.02128) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task Addition in Multi-Task Learning by Geometrical Alignment](https://arxiv.org/abs/2409.16645) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -36,14 +40,12 @@
 | [Theoretical Insights into Overparameterized Models in Multi-Task and Replay-Based Continual Learning](https://arxiv.org/abs/2408.16939) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Perfect Blend: Redefining RLHF with Mixture of Judges](https://arxiv.org/abs/2409.20370) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Power of Active Multi-Task Learning in Reinforcement Learning from Human Feedback](https://arxiv.org/abs/2405.11226) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Thermal Comfort in Sight: Thermal Affordance and its Visual Assessment for Sustainable Streetscape Design](https://doi.org/10.1016/j.buildenv.2025.112569) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TIMIT Speaker Profiling: A Comparison of Multi-task learning and Single-task learning Approaches](https://arxiv.org/abs/2404.12077) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tissue Concepts: supervised foundation models in computational pathology](https://doi.org/10.1016/j.compbiomed.2024.109621) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Together We Can: Multilingual Automatic Post-Editing for Low-Resource Languages](https://arxiv.org/abs/2410.17973) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Touch the Core: Exploring Task Dependence Among Hybrid Targets for Recommendation](https://arxiv.org/abs/2403.17442) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards a Multimodal Large Language Model with Pixel-Level Insight for Biomedicine](https://arxiv.org/abs/2412.09278) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards a Real-Time Simulation of Elastoplastic Deformation Using Multi-Task Neural Networks](https://arxiv.org/abs/2411.05575) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Better Multi-task Learning: A Framework for Optimizing Dataset Combinations in Large Language Models](https://arxiv.org/abs/2412.11455) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Efficient Pareto Set Approximation via Mixture of Experts Based Model Fusion](https://arxiv.org/abs/2406.09770) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Holistic Disease Risk Prediction using Small Language Models](https://arxiv.org/abs/2408.06943) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Multi-Modal Mastery: A 4.5B Parameter Truly Multi-Modal Small Language Model](https://arxiv.org/abs/2411.05903) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -96,11 +98,12 @@
 | [Label Budget Allocation in Multi-Task Learning](https://arxiv.org/abs/2308.12949) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lossless Adaptation of Pretrained Vision Models For Robotic Manipulation](https://arxiv.org/abs/2304.06600) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaMorphosis: Task-oriented Privacy Cognizant Feature Generation for Multi-task Learning](https://doi.org/10.1145/3576842.3582372) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter-efficient Multi-Task and Multi-Domain Learning using Factorized Tensor Networks](https://doi.org/10.1109/ojsp.2025.3613142) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning for Arousal and Sleep Stage Detection Using Fully Convolutional Networks](https://doi.org/10.1088/1741-2552/acfe3a) | 2023 | Journal of Neural Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PolyMaX: General Dense Prediction with Mask Transformer](https://arxiv.org/abs/2311.05770) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prompt Guided Transformer for Multi-Task Dense Prediction](https://arxiv.org/abs/2307.15362) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sample-Level Weighting for Multi-Task Learning with Auxiliary Tasks](https://arxiv.org/abs/2306.04519) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalarization for Multi-Task and Multi-Domain Learning at Scale](https://arxiv.org/abs/2310.08910) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Scale-specific auxiliary multi-task contrastive learning for deep liver vessel segmentation](https://doi.org/10.1109/isbi53787.2023.10230364) | 2023 | IEEE 20th International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [tasksource: A Dataset Harmonization Framework for Streamlined NLP Multi-Task Learning and Evaluation](https://arxiv.org/abs/2301.05948) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [WAY: Estimation of Vessel Destination in Worldwide AIS Trajectory](https://doi.org/10.1109/taes.2023.3269729) | 2023 | IEEE Transactions on Aerospace and Electronic Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Generalist Agent](https://arxiv.org/abs/2205.06175) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -136,7 +139,6 @@
 | [See Yourself in Others: Attending Multiple Tasks for Own Failure Detection](https://arxiv.org/abs/2110.02549) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Power of Scale for Parameter-Efficient Prompt Tuning](https://arxiv.org/abs/2104.08691) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards a Unified View of Parameter-Efficient Transfer Learning](https://arxiv.org/abs/2110.04366) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [AdapterFusion: Non-Destructive Task Composition for Transfer Learning](https://arxiv.org/abs/2005.00247) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdapterHub: A Framework for Adapting Transformers](https://arxiv.org/abs/2007.07779) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Universal Representation Transformer Layer for Few-Shot Image Classification](https://arxiv.org/abs/2006.11702) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated Search for Resource-Efficient Branched Multi-Task Networks](https://arxiv.org/abs/2008.10292) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -145,7 +147,6 @@
 | [Knowledge Distillation for Multi-task Learning](https://arxiv.org/abs/2007.06889) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Masking as an Efficient Alternative to Finetuning for Pretrained Language Models](https://arxiv.org/abs/2004.12406) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring and Harnessing Transference in Multi-Task Learning](https://arxiv.org/abs/2010.15413) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [MTL-NAS: Task-Agnostic Neural Architecture Search towards General-Purpose Multi-Task Learning](https://arxiv.org/abs/2003.14058) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-path Neural Networks for On-device Multi-domain Visual Classification](https://arxiv.org/abs/2010.04904) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Adversarial Attack](https://arxiv.org/abs/2011.09824) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning for Dense Prediction Tasks: A Survey](https://doi.org/10.1109/tpami.2021.3054719) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -180,7 +181,6 @@
 | [End-to-end multi-task learning with attention](https://arxiv.org/abs/1803.10704) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Evolutionary architecture search for deep multitask networks](https://arxiv.org/abs/1803.03745) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient Adversarial Training of Neural Networks](https://arxiv.org/abs/1806.08028) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NDDR-CNN: Layerwise Feature Fusing in Multi-Task CNNs by Neural Discriminative Dimensionality Reduction](https://arxiv.org/abs/1801.08297) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PAD-Net: Multi-tasks Guided Prediction-and-Distillation Network for Simultaneous Depth Estimation and Scene Parsing](https://arxiv.org/abs/1805.04409) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Taskonomy: Disentangling Task Transfer Learning](https://arxiv.org/abs/1804.08328) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unifying and Merging Well-trained Deep Neural Networks for Inference Stage](https://arxiv.org/abs/1805.04980) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Structure-based RNA Design by Step-wise Optimization of Latent Diffusion Model](https://arxiv.org/abs/2601.19232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structured Reasoning for Large Language Models](https://arxiv.org/abs/2601.07180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structuring Value Representations via Geometric Coherence in Markov Decision Processes](https://arxiv.org/abs/2602.02978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SubstratumGraphEnv: Reinforcement Learning Environment (RLE) for Modeling System Attack Paths](https://arxiv.org/abs/2603.01340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SuperGlance: Driving at a Glance with a Vision-Language Model](https://arxiv.org/abs/2611.19138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [UAV-Assisted Joint Data Collection and Wireless Power Transfer for Batteryless Sensor Networks](https://arxiv.org/abs/2601.16533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UAV Trajectory Optimization via Improved Noisy Deep Q-Network](https://arxiv.org/abs/2602.05644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UI-Mem: Self-Evolving Experience Memory for Online Reinforcement Learning in Mobile GUI Agents](https://arxiv.org/abs/2602.05832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UI-Venus-1.5 Technical Report](https://arxiv.org/abs/2602.09082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UltraLogic: Enhancing LLM Reasoning through Large-Scale Data Synthesis and Bipolar Float Reward](https://arxiv.org/abs/2601.03205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

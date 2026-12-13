@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Variational Inference for Bird&#x27;s Eye View Segmentation in Autonomous Driving](https://arxiv.org/abs/2607.14710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Inference for Evidential Deep Learning](https://arxiv.org/abs/2605.26477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference for Functional Data Clustering via Dirichlet Process Mixtures with Correlated Errors](https://arxiv.org/abs/2609.04853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational inference for hierarchical models with conditional scale and skewness corrections](https://doi.org/10.1080/10618600.2025.2609645) | 2026 | Journal of Computational and Graphical Statistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Variational Inference for Lévy Process-Driven SDEs via Neural Tilting](https://arxiv.org/abs/2605.10934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [From Overfitting to Reliability: Introducing the Hierarchical Approximate Bayesian Neural Network](https://arxiv.org/abs/2512.13111) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Tail Universality to Bernstein-von Mises: A Unified Statistical Theory of Semi-Implicit Variational Inference](https://arxiv.org/abs/2512.06107) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Full-waveform variational inference with full common-image gathers and diffusion network](https://arxiv.org/abs/2504.15289) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gaussian Process Tilted Nonparametric Density Estimation using Fisher Divergence Score Matching](https://arxiv.org/abs/2504.03485) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gaussian Variational Inference with Non-Gaussian Factors for State Estimation: A UWB Localization Case Study](https://doi.org/10.1109/lra.2026.3653370) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

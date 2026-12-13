@@ -21,8 +21,8 @@
 | [Backpropagation of Hebbian Plasticity for Continual Learning](https://c38663e3-a-62cb3a1a-s-sites.googlegroups.com/site/cldlnips2016/CLDL-2016_paper_2.pdf?attachauth=ANoY7cpkpkdHxt2kA42TazATZVrBcNkcKZBbB_QkYQ2MQDe-Hz-inAnoBcb2Rl-6VCBWzWbjKjULT3tkSAtt1hdk66nh4Gy28ObAg7jKgLXNMzPTOYyB_roYB1nPaDNNkfQQhJJGXUdSexlxXDBUU0S) | 2016 | NeurIPS Workshop | — | — | Candidate | curated_label |
 | [Continual Learning through Evolvable Neural Turing Machines](https://core.ac.uk/reader/84859350) | 2016 | NeurIPS Workshop | — | — | Candidate | curated_label |
 | [Fine-Tuning Deep Neural Networks in Continuous Learning Scenarios](http://link.springer.com/10.1007/978-3-319-54526-4_43) | 2016 | ACCV Workshop | — | — | Candidate | curated_label |
-| [Accelerating the convergence of replica exchange simulations using Gibbs sampling and adaptive temperature sets](https://doi.org/10.1016/j.phpro.2015.07.121) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A cognitive neural architecture able to learn and communicate through natural language](https://doi.org/10.1371/journal.pone.0140866) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Accelerating the convergence of replica exchange simulations using Gibbs sampling and adaptive temperature sets](https://doi.org/10.1016/j.phpro.2015.07.121) | 2015 | Physics Procedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A cognitive neural architecture able to learn and communicate through natural language](https://doi.org/10.1371/journal.pone.0140866) | 2015 | PLOS ONE | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Fast Incremental Gaussian Mixture Model](https://doi.org/10.1371/journal.pone.0139931) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Empirical Investigation of Catastrophic Forgetting in Gradient-Based Neural Networks](https://arxiv.org/abs/1312.6211) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Asynchronous adaptive networks](https://arxiv.org/abs/1511.09180) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -101,7 +101,7 @@
 | [Incremental Learning with Accuracy Prediction of Social and Individual Properties from Mobile-Phone Data](https://arxiv.org/abs/1111.4645) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Online Sum-Radii Clustering](https://arxiv.org/abs/1109.5325) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Teraflop-scale Incremental Machine Learning](https://arxiv.org/abs/1103.1003) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Dirichlet process characterization of a class of reflected diffusions](https://doi.org/10.1214/09-aop487) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Dirichlet process characterization of a class of reflected diffusions](https://doi.org/10.1214/09-aop487) | 2010 | The Annals of Probability | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A GMM-Based Robust Incremental Adaptation with a Forgetting Factor for Speaker Verification](https://doi.org/10.1007/978-3-642-14932-0_24) | 2010 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
 | [A Learning Algorithm based on High School Teaching Wisdom](https://arxiv.org/abs/1008.1643) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Growth-induced mass flows in fungal networks](https://arxiv.org/abs/1005.5305) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

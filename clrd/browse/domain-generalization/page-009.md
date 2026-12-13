@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PINN-MG: A physics-informed neural network for mesh generation](https://arxiv.org/abs/2503.00814) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PISA: Prioritized Invariant Subgraph Aggregation for Out-of-Distribution Generalization on Graphs](https://arxiv.org/abs/2511.22435) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PlugTrack: Multi-Perceptive Motion Analysis for Adaptive Fusion in Multi-Object Tracking](https://arxiv.org/abs/2511.13105) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PointDGRWKV: Generalizing RWKV-like Architecture to Unseen Domains for Point Cloud Classification](https://arxiv.org/abs/2508.20835) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Vision and Language Integration for Domain Generalization](https://arxiv.org/abs/2504.12966) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision-Language Semantic Aggregation Leveraging Foundation Model for Generalizable Medical Image Segmentation](https://arxiv.org/abs/2509.08570) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Visual Bridge: Universal Visual Perception Representations Generating](https://arxiv.org/abs/2511.07877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Weight Averaging for Out-of-Distribution Generalization and Few-Shot Domain Adaptation](https://arxiv.org/abs/2501.08361) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

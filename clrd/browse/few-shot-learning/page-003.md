@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [MPA: Multimodal Prototype Augmentation for Few-Shot Learning](https://arxiv.org/abs/2602.10143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MQAdapter: Multi-Modal Quantum Adapter for Coarse-to-Fine VLM Fine-tuning](https://arxiv.org/abs/2607.12418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MuellerPT: Decomposition Driven Pretraining for Dense Learning in Mueller Polarimetry](https://arxiv.org/abs/2605.23840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Agent Cooperative Learning for Robust Vision-Language Alignment under OOD Concepts](https://arxiv.org/abs/2601.09746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MultiModal Fine-tuning with Synthetic Captions](https://arxiv.org/abs/2601.21426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [Balancing Signal and Variance: Adaptive Offline RL Post-Training for VLA Flow Models](https://arxiv.org/abs/2509.04063) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BanglaSentNet: An Explainable Hybrid Deep Learning Framework for Multi-Aspect Sentiment Analysis with Cross-Domain Transfer Learning](https://arxiv.org/abs/2511.23264) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BATR-FST: Bi-Level Adaptive Token Refinement for Few-Shot Transformers](https://doi.org/10.1109/ijcnn64981.2025.11227827) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Cross-Modal Alignment Learning for Few-Shot Out-of-Distribution Generalization](https://arxiv.org/abs/2504.09448) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Large Language Models for Biomedical Relation Extraction](https://doi.org/10.1016/j.procs.2025.09.178) | 2025 | Procedia Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

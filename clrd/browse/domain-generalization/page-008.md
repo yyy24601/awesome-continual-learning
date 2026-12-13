@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generalized Trajectory Scoring for End-to-end Multimodal Planning](https://arxiv.org/abs/2506.06664) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeneralizeFormer: Layer-Adaptive Model Generation across Test-Time Distribution Shifts](https://arxiv.org/abs/2502.12195) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalizing Vision-Language Models with Dedicated Prompt Guidance](https://arxiv.org/abs/2512.02421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [General vector auxiliary differential equation finite-difference time-domain method for rotationally symmetric vector wave propagation in nonlinear optics](https://doi.org/10.1364/oe.571406) | 2025 | Optics Express | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Physics-Guided Image Dehazing Diffusion](https://arxiv.org/abs/2504.21385) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Informed Neural Networks and Neural Operators for Parametric PDEs](https://arxiv.org/abs/2511.04576) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics Steering: Causal Control of Cross-Domain Concepts in a Physics Foundation Model](https://arxiv.org/abs/2511.20798) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PINN-MG: A physics-informed neural network for mesh generation](https://arxiv.org/abs/2503.00814) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

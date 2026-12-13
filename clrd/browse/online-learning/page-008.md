@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Quantum Learning Theory Beyond Batch Binary Classification](https://doi.org/10.22331/q-2025-07-29-1813) | 2025 | Quantum | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [RALLY: Role-Adaptive LLM-Driven Yoked Navigation for Agentic UAV Swarms](https://arxiv.org/abs/2507.01378) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAMBO: RL-Augmented Model-Based Whole-Body Control for Loco-Manipulation](https://arxiv.org/abs/2504.06662) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAMCT: Novel Region-adaptive Multi-channel Tracker with Iterative Tikhonov Regularization for Thermal Infrared Tracking](https://arxiv.org/abs/2504.14278) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ready, Bid, Go! On-Demand Delivery Using Fleets of Drones with Unknown, Heterogeneous Energy Storage Constraints](https://arxiv.org/abs/2504.08585) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Realizing Hardware-Optimized General Tree-Based Data Structures for Heterogeneous System Classes](https://arxiv.org/abs/2501.17434) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Real-Time Peer-to-Peer Energy Trading for Multi-Microgrids: Improved Double Auction Mechanism and Prediction-Free Online Trading Approach](https://arxiv.org/abs/2510.02985) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Real-Time Performance Analysis of Multi-Fidelity Residual Physics-Informed Neural Process-Based State Estimation for Robotic Systems](https://arxiv.org/abs/2511.08231) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Recursive Inference for Heterogeneous Multi-Output GP State-Space Models with Arbitrary Moment Matching](https://arxiv.org/abs/2510.15390) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regret Analysis: a control perspective](https://arxiv.org/abs/2501.04572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regret Minimization for Piecewise Linear Rewards: Contracts, Auctions, and Beyond](https://arxiv.org/abs/2503.01701) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning-Driven Edge Management for Reliable Multi-view 3D Reconstruction](https://arxiv.org/abs/2510.08839) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Cost-Aware Distributed Online Learning with Strict Rejection Behavior against Adversarial Agents](https://arxiv.org/abs/2412.01524) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralized Event-Triggered Online Learning for Safe Consensus of Multi-Agent Systems with Gaussian Process Regression](https://arxiv.org/abs/2402.03174) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralized Online Learning in General-Sum Stackelberg Games](https://arxiv.org/abs/2405.03158) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep DeePC: Data-enabled predictive control with low or no online optimization using deep learning](https://arxiv.org/abs/2408.16338) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Index Policy for Multi-Resource Restless Matching Bandit and Its Application in Multi-Channel Scheduling](https://arxiv.org/abs/2408.07205) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Reinforcement Learning for Online Optimal Execution Strategies](https://arxiv.org/abs/2410.13493) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeFi&#x27;s Concentrated Liquidity From Scratch](https://arxiv.org/abs/2407.02496) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Delayed Feedback in Online Non-Convex Optimization: A Non-Stationary Approach with Applications](https://arxiv.org/abs/2412.14506) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dense Dynamics-Aware Reward Synthesis: Integrating Prior Experience with Demonstrations](https://arxiv.org/abs/2412.01114) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Designing Problems for Improved Instruction and Learning -- Linear Algebra](https://arxiv.org/abs/2402.06648) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detecting Student Disengagement in Online Classes Using Deep Learning: A Review](https://arxiv.org/abs/2411.10464) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Developmental Predictive Coding Model for Early Infancy Mono and Bilingual Vocal Continual Learning](https://doi.org/10.1007/978-3-031-72350-6_2) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

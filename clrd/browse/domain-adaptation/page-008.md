@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VLA-REPLICA: A Low-Cost, Reproducible Benchmark for Real-World Evaluation of Vision-Language-Action Models](https://arxiv.org/abs/2605.20774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VT-DUDA: Visual Token Conditioning for Diffusion-guided Unsupervised Domain Adaptation](https://arxiv.org/abs/2606.21700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VTF900: A 900-Subject Visible-Thermal Face Recognition Dataset and Benchmark](https://arxiv.org/abs/2610.24832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wasserstein Parallel Transport for Predicting the Dynamics of Statistical Systems](https://arxiv.org/abs/2603.23736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wave-Domain Semantic Equalization Using a Practical Dynamic Metasurface Antenna with Strong Mutual Coupling](https://arxiv.org/abs/2609.33729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weakly Supervised Adaptation of Scientific Embeddings for Exploratory Literature Mapping](https://arxiv.org/abs/2610.25413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weather-Aware Domain Adaptation for Street-View Weather Recognition](https://doi.org/10.1109/sustech67720.2026.11536286) | 2026 | IEEE Conference on Technologies for Sustainability (SusTech) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Weeding Out Bad Seeds: Initial-Noise-Robust Unlearning for Text-to-Image Diffusion Models](https://arxiv.org/abs/2609.37537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weighted Conformal Prediction for Lab-to-Track Thermal Transfer in EV Motorsport Powertrains](https://arxiv.org/abs/2607.02722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Do Medical Vision-Language Models Learn in Radiology? Transfer, Alignment, and Source-Proxy Leakage Under Distribution Shift](https://arxiv.org/abs/2608.25251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What&#x27;s Hidden Matters: Identifying Planning-Critical Occluded Agents using Vision-Language Models](https://arxiv.org/abs/2607.00283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Bridging Synthetic and Real-World Domains: A Human-in-the-Loop Weakly-Supervised Framework for Industrial Toxic Emission Segmentation](https://arxiv.org/abs/2507.22002) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Synthetic-to-Real Gaps: Frequency-Aware Perturbation and Selection for Single-shot Multi-Parametric Mapping Reconstruction](https://arxiv.org/abs/2503.03475) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Domain Gap in Equation Distillation with Reinforcement Feedback](https://arxiv.org/abs/2505.15572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging the Lab-to-Field gap in plant disease diagnosis through unsupervised domain adaptation enhanced by background recomposition](https://doi.org/10.1016/j.ecoinf.2025.103579) | 2025 | Ecological Informatics | — | — | Metadata verified | metadata_api |
-| [Bridging the Synthetic-Real Gap: Supervised Domain Adaptation for Robust Spacecraft 6-DoF Pose Estimation](https://arxiv.org/abs/2509.13792) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building Domain-Specific Small Language Models via Guided Data Generation](https://arxiv.org/abs/2511.21748) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building Foundations for Natural Language Processing of Historical Turkish: Resources and Models](https://arxiv.org/abs/2501.04828) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BUT System for the MLC-SLM Challenge](https://arxiv.org/abs/2506.13414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAHC:A General Conflict-Aware Heuristic Caching Framework for Multi-Agent Path Finding](https://arxiv.org/abs/2512.12243) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAM-Seg: A Continuous-valued Embedding Approach for Semantic Image Generation](https://arxiv.org/abs/2503.15617) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can Diffusion Models Bridge the Domain Gap in Cardiac MR Imaging?](https://arxiv.org/abs/2508.06327) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

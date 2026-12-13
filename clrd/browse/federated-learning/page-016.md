@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Local Training for Better Initialization of Federated Models](https://doi.org/10.1109/icip40778.2020.9190968) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Convergence of Update Aware Device Scheduling for Federated Learning at the Wireless Edge](https://arxiv.org/abs/2001.10402) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convergence Time Optimization for Federated Learning over Wireless Networks](https://arxiv.org/abs/2001.07845) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cooperative Learning via Federated Distillation over Fading Channels](https://arxiv.org/abs/2002.01337) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [DarkneTZ: Towards Model Privacy at the Edge using Trusted Execution Environments](https://doi.org/10.1145/3386901.3388946) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data Poisoning Attacks on Federated Machine Learning](https://arxiv.org/abs/2004.10020) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Decentralised Learning from Independent Multi-Domain Labels for Person Re-Identification](https://arxiv.org/abs/2006.04150) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -77,7 +81,7 @@
 | [Federated Residual Learning](https://arxiv.org/abs/2003.12880) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Federated Semi-Supervised Learning with Inter-Client Consistency &amp; Disjoint Learning](https://arxiv.org/abs/2006.12097) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Federated Survival Analysis with Discrete-Time Cox Models](https://arxiv.org/abs/2006.08997) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Federated Transfer Learning for EEG Signal Classification](https://doi.org/10.1109/embc44109.2020.9175344) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Transfer Learning for EEG Signal Classification](https://doi.org/10.1109/embc44109.2020.9175344) | 2020 | 42nd Annual International Conference of the IEEE Engineering in Medicine &amp;amp; Biology Society (EMBC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Unsupervised Representation Learning](https://arxiv.org/abs/2010.08982) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Visual Classification with Real-World Data Distribution](https://arxiv.org/abs/2003.08082) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Federating Recommendations Using Differentially Private Prototypes](https://arxiv.org/abs/2003.00602) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -104,6 +108,7 @@
 | [HFEL: Joint Edge Association and Resource Allocation for Cost-Efficient Hierarchical Federated Edge Learning](https://arxiv.org/abs/2002.11343) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchically Fair Federated Learning](https://arxiv.org/abs/2004.10386) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HierTrain: Fast Hierarchical Edge AI Learning With Hybrid Parallelism in Mobile-Edge-Cloud Computing](https://arxiv.org/abs/2003.09876) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid-FL for Wireless Networks: Cooperative Learning Mechanism Using Non-IID Data](https://doi.org/10.1109/icc40277.2020.9149323) | 2020 | ICC  -  IEEE International Conference on Communications (ICC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IBM Federated Learning: an Enterprise Framework White Paper V0.1](https://arxiv.org/abs/2007.10987) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [iDLG: Improved Deep Leakage from Gradients](https://arxiv.org/abs/2001.02610) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Improving Federated Relational Data Modeling via Basis Alignment and Weight Penalty](https://arxiv.org/abs/2011.11369) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +201,6 @@
 | [Towards Utilizing Unlabeled Data in Federated Learning: A Survey and Prospective](https://arxiv.org/abs/2002.11545) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Understanding the Influence of Individual Clients in Federated Learning](https://arxiv.org/abs/2012.10936) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training Keyword Spotting Models on Non-IID Data with Federated Learning](https://arxiv.org/abs/2005.10406) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Training Speech Recognition Models with Federated Learning: A Quality/Cost Framework](https://doi.org/10.1109/icassp39728.2021.9413397) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Turbo-Aggregate: Breaking the Quadratic Aggregation Barrier in Secure Federated Learning](https://arxiv.org/abs/2002.04156) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty Principle for Communication Compression in Distributed and Federated Learning and the Search for an Optimal Compressor](https://doi.org/10.1093/imaiai/iaab006) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding Unintended Memorization in Federated Learning](https://arxiv.org/abs/2006.07490) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [User-Level Privacy-Preserving Federated Learning: Analysis and Performance Optimization](https://arxiv.org/abs/2003.00229) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [UVeQFed: Universal Vector Quantization for Federated Learning](https://doi.org/10.1109/tsp.2020.3046971) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VAFL: a Method of Vertical Asynchronous Federated Learning](https://arxiv.org/abs/2007.06081) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Vertically Federated Graph Neural Network for Privacy-Preserving Node Classification](https://arxiv.org/abs/2005.11903) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

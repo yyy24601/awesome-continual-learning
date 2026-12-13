@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bridging the Lab-to-Field gap in plant disease diagnosis through unsupervised domain adaptation enhanced by background recomposition](https://doi.org/10.1016/j.ecoinf.2025.103579) | 2025 | Ecological Informatics | — | — | Metadata verified | metadata_api |
+| [Bridging the Synthetic-Real Gap: Supervised Domain Adaptation for Robust Spacecraft 6-DoF Pose Estimation](https://arxiv.org/abs/2509.13792) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Building Domain-Specific Small Language Models via Guided Data Generation](https://arxiv.org/abs/2511.21748) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Building Foundations for Natural Language Processing of Historical Turkish: Resources and Models](https://arxiv.org/abs/2501.04828) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BUT System for the MLC-SLM Challenge](https://arxiv.org/abs/2506.13414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAHC:A General Conflict-Aware Heuristic Caching Framework for Multi-Agent Path Finding](https://arxiv.org/abs/2512.12243) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAM-Seg: A Continuous-valued Embedding Approach for Semantic Image Generation](https://arxiv.org/abs/2503.15617) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Diffusion Models Bridge the Domain Gap in Cardiac MR Imaging?](https://arxiv.org/abs/2508.06327) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Smaller LLMs do better? Unlocking Cross-Domain Potential through Parameter-Efficient Fine-Tuning for Text Summarization](https://arxiv.org/abs/2509.01314) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CARE-PD: A Multi-Site Anonymized Clinical Dataset for Parkinson&#x27;s Disease Gait Assessment](https://arxiv.org/abs/2510.04312) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Case-based Reasoning Augmented Large Language Model Framework for Decision Making in Realistic Safety-Critical Driving Scenarios](https://arxiv.org/abs/2506.20531) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Dual form Complementary Masking for Domain-Adaptive Image Segmentation](https://arxiv.org/abs/2507.12008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DUDA: Distilled Unsupervised Domain Adaptation for Lightweight Semantic Segmentation](https://arxiv.org/abs/2504.09814) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DUDE: deep unsupervised domain adaptation using variable nEighbors for physiological time series analysis](https://doi.org/10.1088/1361-6579/ae2231) | 2025 | Physiological Measurement | — | — | Metadata verified | metadata_api |
-| [DVS-PedX: Synthetic-and-Real Event-Based Pedestrian Dataset](https://arxiv.org/abs/2509.04117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Domain Adaptation-Driven Physics-Informed Graph Representation Learning for AC-OPF](https://arxiv.org/abs/2506.00478) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Expert Specialization: Towards Catastrophic Forgetting-Free Multi-Domain MoE Adaptation](https://arxiv.org/abs/2509.16882) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Prompt Fusion for Multi-Task and Cross-Domain Adaptation in LLMs](https://arxiv.org/abs/2509.18113) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [eARCO: Efficient Automated Root Cause Analysis with Prompt Optimization](https://arxiv.org/abs/2504.11505) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Early Detection and Reduction of Memorisation for Domain Adaptation and Instruction Tuning](https://arxiv.org/abs/2510.11372) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Earth-Adapter: Bridge the Geospatial Domain Gaps with Mixture of Frequency Adaptation](https://arxiv.org/abs/2504.06220) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ECG-LLM -- training and evaluation of domain-specific large language models for electrocardiography](https://arxiv.org/abs/2510.18339) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

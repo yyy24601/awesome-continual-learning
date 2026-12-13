@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Explainable Adjudicative Variance: Quantifying Judicial Discretion via Gated Multi-Task Learning](https://arxiv.org/abs/2606.27069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Global AI-Driven Cervical Cancer Screening](https://arxiv.org/abs/2606.15019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Grounded GI Endoscopy VQA via Multi-Task Learning on Small VLMs](https://arxiv.org/abs/2607.27122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Label-Free Single-Cell Phenotyping Using Multi-Task Learning](https://arxiv.org/abs/2605.14717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Long-Lived Robots: Continual Learning VLA Models via Reinforcement Fine-Tuning](https://arxiv.org/abs/2602.10503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards noise-robust speech inversion through multi-task learning with speech enhancement](https://arxiv.org/abs/2601.14516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TRACE: Expert-Aligned ECG Representation Learning with Rigorous Benchmarking and Real-World Validation in Acute Cardiac Care](https://arxiv.org/abs/2609.34088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tracking Large-scale Shared Bikes with Inertial Motion Learning in GNSS Blocked Environments](https://arxiv.org/abs/2605.07412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trade-offs in Ensembling, Merging and Routing Among Parameter-Efficient Experts](https://arxiv.org/abs/2603.03535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transformer-based Multisensor Data Fusion of Ultrasonic Guided Wave and FBG-based Strain Measurements for Multitask Aerospace Structural Health Monitoring](https://arxiv.org/abs/2607.02545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TriDifNet: A Unified Three-Task Diffusion Network for End-to-End RGB-T Perception](https://arxiv.org/abs/2610.37097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [T-SANDHI: Tone Sandhi-aware Adaptive Network with Decoupled Hybrid Injection for Low-resource Taiwanese Hokkien Speech Recognition](https://arxiv.org/abs/2609.18194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TTLab at StanceEval-2026: A Cloze-Style Prompting Approach for Arabic-Language Stance Detection (CLASP-Ar)](https://doi.org/10.18653/v1/2026.arabicnlp-sharedtasks.66) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TTNet: Multi-Task Deep Learning for Table Tennis Player Analysis with Smart Racket](https://arxiv.org/abs/2610.07823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TwoHead-SwinFPN: A Unified DL Architecture for Synthetic Manipulation, Detection and Localization in Identity Documents](https://arxiv.org/abs/2601.12895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UGD: An Unsupervised Geometric Distance for Evaluating Real-world Noisy Point Cloud Denoising](https://doi.org/10.1109/tvcg.2026.3685664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [EndoARSS: Adapting Spatially-Aware Foundation Model for Efficient Activity Recognition and Semantic Segmentation in Endoscopic Surgery](https://arxiv.org/abs/2506.06830) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-end Acoustic-linguistic Emotion and Intent Recognition Enhanced by Semi-supervised Learning](https://arxiv.org/abs/2507.07806) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-End Multi-Task Policy Learning from NMPC for Quadruped Locomotion](https://arxiv.org/abs/2505.08574) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy Injection Identification enabled Disaggregation with Deep Multi-Task Learning](https://doi.org/10.1145/3744255.3798113) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Entity Aware Machine Translation with Multi-task Learning](https://arxiv.org/abs/2506.18318) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Learning Path Recommendation via Multi-task Learning](https://arxiv.org/abs/2507.05295) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Multi-task Learning Capability of Medical Generalist Foundation Model via Image-centric Multi-annotation Data](https://arxiv.org/abs/2504.09967) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Speech Emotion Recognition with Multi-Task Learning and Dynamic Feature Fusion](https://arxiv.org/abs/2508.17878) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Talent Search Ranking with Role-Aware Expert Mixtures and LLM-based Fine-Grained Job Descriptions](https://arxiv.org/abs/2512.00004) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Visual Forced Alignment with Local Context-Aware Feature Extraction and Multi-Task Learning](https://arxiv.org/abs/2503.03286) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Entropy-Driven Curriculum for Multi-Task Training in Human Mobility Prediction](https://doi.org/10.1109/bigdata66926.2025.11401749) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Epistemic Errors of Imperfect Multitask Learners When Distributions Shift](https://arxiv.org/abs/2505.23496) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimation of Fireproof Structure Class and Construction Year for Disaster Risk Assessment](https://doi.org/10.1145/3769748.3773355) | 2025 | Proceedings of the 7th ACM International Conference on Multimedia in Asia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Evaluating Learned Query Performance Prediction Models at LinkedIn: Challenges, Opportunities, and Findings](https://arxiv.org/abs/2504.17181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EVCC: Enhanced Vision Transformer-ConvNeXt-CoAtNet Fusion for Classification](https://arxiv.org/abs/2511.18691) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EvHand-FPV: Efficient Event-Based 3D Hand Tracking from First-Person View](https://arxiv.org/abs/2509.13883) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

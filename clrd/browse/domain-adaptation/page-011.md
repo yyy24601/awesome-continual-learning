@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [In-N-On: Scaling Egocentric Manipulation with in-the-wild and on-task Data](https://arxiv.org/abs/2511.15704) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instance-Aware Pseudo-Labeling and Class-Focused Contrastive Learning for Weakly Supervised Domain Adaptive Segmentation of Electron Microscopy](https://arxiv.org/abs/2510.16450) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instruction-Guided Lesion Segmentation for Chest X-rays with Automatically Generated Large-Scale Dataset](https://arxiv.org/abs/2511.15186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instruction-Tuning Data Synthesis from Scratch via Web Reconstruction](https://arxiv.org/abs/2504.15573) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integration of Old and New Knowledge for Generalized Intent Discovery: A Consistency-driven Prototype-Prompting Framework](https://arxiv.org/abs/2506.08490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interactive Video Generation via Domain Adaptation](https://arxiv.org/abs/2505.24253) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Intermediate Domain-guided Adaptation for Unsupervised Chorioallantoic Membrane Vessel Segmentation](https://arxiv.org/abs/2503.03546) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpretability Analysis of Domain Adapted Dense Retrievers](https://arxiv.org/abs/2501.14459) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IntrinsicReal: Adapting IntrinsicAnything from Synthetic to Real Objects](https://arxiv.org/abs/2509.00777) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intrusion Detection in Heterogeneous Networks with Domain-Adaptive Multi-Modal Learning](https://arxiv.org/abs/2508.03517) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inverse Surrogate Model of a Soft X-Ray Spectrometer using Domain Adaptation](https://doi.org/10.1088/1742-6596/3010/1/012131) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Panopticon: Advancing Any-Sensor Foundation Models for Earth Observation](https://arxiv.org/abs/2503.10845) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ParaGate: Parasitic-Driven Domain Adaptation Transfer Learning for Netlist Performance Prediction](https://arxiv.org/abs/2511.23340) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter Importance-Driven Continual Learning for Foundation Models](https://arxiv.org/abs/2511.15375) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parametric Retrieval Augmented Generation](https://arxiv.org/abs/2501.15915) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Partial Distribution Alignment via Adaptive Optimal Transport](https://arxiv.org/abs/2503.05087) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Partial domain adaptation enables cross domain cell type annotation between scRNA-seq and snRNA-seq](https://arxiv.org/abs/2511.08996) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Partial Domain Adaptation via Importance Sampling-based Shift Correction](https://arxiv.org/abs/2507.20191) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Patent Language Model Pretraining with ModernBERT](https://arxiv.org/abs/2509.14926) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PatentLMM: Large Multimodal Model for Generating Descriptions for Patent Figures](https://arxiv.org/abs/2501.15074) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PathSeqSAM: Sequential Modeling for Pathology Image Segmentation with SAM2](https://arxiv.org/abs/2504.10526) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pave Your Own Path: Graph Gradual Domain Adaptation on Fused Gromov-Wasserstein Geodesics](https://arxiv.org/abs/2505.12709) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

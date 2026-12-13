@@ -4,16 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Transfer Learning with Graph Neural Networks for Short-Term Highway Traffic Forecasting](https://arxiv.org/abs/2004.08038) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Latent Space Translation Network](https://arxiv.org/abs/2003.09149) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automated discovery of characteristic features of phase transitions in many-body localization](https://doi.org/10.1103/physrevb.99.104106) | 2019 | Physical Review B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Drop to Adapt: Learning Discriminative Features for Unsupervised Domain Adaptation](https://arxiv.org/abs/1910.05562) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Transfer Learning via Adversarial Domain Adaptation with Graph Convolution](https://arxiv.org/abs/1909.01541) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporal Attentive Alignment for Large-Scale Video Domain Adaptation](https://arxiv.org/abs/1907.12743) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A DIRT-T Approach to Unsupervised Domain Adaptation](https://arxiv.org/abs/1802.08735) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adversarial Teacher-Student Learning for Unsupervised Domain Adaptation](https://doi.org/10.1109/icassp.2018.8461682) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Augmented Cyclic Adversarial Learning for Low Resource Domain Adaptation](https://arxiv.org/abs/1807.00374) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [A Unified Framework for Domain Adaptation using Metric Learning on Manifolds](https://arxiv.org/abs/1804.10834) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automated discovery of characteristic features of phase transitions in many-body localization](https://doi.org/10.1103/physrevb.99.104106) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepJDOT: Deep Joint distribution optimal transport for unsupervised domain adaptation](https://arxiv.org/abs/1803.10081) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Deep Visual Domain Adaptation: A Survey](https://doi.org/10.1016/j.neucom.2018.05.083) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Better ImageNet Models Transfer Better?](https://arxiv.org/abs/1805.08974) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Everybody Dance Now](https://arxiv.org/abs/1808.07371) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Identifying Quantum Phase Transitions with Adversarial Neural Networks](https://doi.org/10.1103/physrevb.97.134109) | 2018 | Physical Review B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LSTD: A Low-Shot Transfer Detector for Object Detection](https://arxiv.org/abs/1803.01529) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multidomain Document Layout Understanding using Few Shot Object Detection](https://arxiv.org/abs/1808.07330) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Transport for Multi-source Domain Adaptation under Target Shift](https://arxiv.org/abs/1803.04899) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -23,21 +26,18 @@
 | [Associative Domain Adaptation](https://arxiv.org/abs/1708.00938) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoDIAL: Automatic Domain Alignment Layers](https://arxiv.org/abs/1704.08082) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ComboGAN: Unrestrained Scalability for Image Domain Translation](https://arxiv.org/abs/1712.06909) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Convolutional Neural Networks for Medical Image Analysis: Full Training or Fine Tuning?](https://doi.org/10.1109/tmi.2016.2535302) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Correlation Alignment by Riemannian Metric for Domain Adaptation](https://arxiv.org/abs/1705.08180) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation for Visual Applications: A Comprehensive Survey](https://arxiv.org/abs/1702.05374) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DualGAN: Unsupervised Dual Learning for Image-to-Image Translation](https://arxiv.org/abs/1704.02510) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From source to target and back: symmetric bi-directional adaptive GAN](https://arxiv.org/abs/1705.08824) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generate To Adapt: Aligning Domains using Generative Adversarial Networks](https://arxiv.org/abs/1704.01705) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Resolution Image Synthesis and Semantic Manipulation with Conditional GANs](https://arxiv.org/abs/1711.11585) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Identifying Quantum Phase Transitions with Adversarial Neural Networks](https://doi.org/10.1103/physrevb.97.134109) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Image to Image Translation for Domain Adaptation](https://arxiv.org/abs/1712.00479) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint distribution optimal transportation for domain adaptation](https://arxiv.org/abs/1705.08848) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Label Efficient Learning of Transferable Representations across Domains and Tasks](https://arxiv.org/abs/1712.00123) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Scale Optimal Transport and Mapping Estimation](https://arxiv.org/abs/1711.02283) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multiple Source Domain Adaptation with Adversarial Training of Neural Networks](https://arxiv.org/abs/1705.09684) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Self-ensembling for visual domain adaptation](https://arxiv.org/abs/1706.05208) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [StarGAN: Unified Generative Adversarial Networks for Multi-Domain Image-to-Image Translation](https://arxiv.org/abs/1711.09020) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Deep Supervised Domain Adaptation and Generalization](https://arxiv.org/abs/1709.10190) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks](https://arxiv.org/abs/1703.10593) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Domain Adaptation for Face Recognition in Unlabeled Videos](https://arxiv.org/abs/1708.02191) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

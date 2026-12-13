@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Actor-Critic with Active Importance Sampling](https://arxiv.org/abs/2605.07094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A c-transform optimal transport method for high-contrast freeform reflector design](https://arxiv.org/abs/2609.19663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapted Optimal Transport between Filtered Gaussian Processes](https://arxiv.org/abs/2604.22159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapted Wasserstein Barycenters of Gaussian Processes](https://arxiv.org/abs/2604.22453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapted Wasserstein Distance for Credit Risk: Rating Information and Model-Transfer Hedging](https://arxiv.org/abs/2611.18677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -40,7 +42,6 @@
 | [Aligning Human Sense: Calibrated Distributional Reward Learning for Video Generation](https://arxiv.org/abs/2608.21425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning One-Step Generative Models with Reward-Weighted Transport Distillation](https://arxiv.org/abs/2609.30840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning Sentence Embeddings to Human Concepts via Sparse Autoencoders](https://arxiv.org/abs/2607.00023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AlignMamba-2: Enhancing Multimodal Fusion and Sentiment Analysis with Modality-Aware Mamba](https://arxiv.org/abs/2603.18462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Alignment Dynamics in LLM Fine-Tuning](https://arxiv.org/abs/2605.18309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Alignment Matters Inside and Out in Equivariant Graph Flow Matching](https://arxiv.org/abs/2608.26961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AlignMorph: Tuning-Free Diffusion Image Morphing via Explicit Semantic Transport](https://arxiv.org/abs/2609.24330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Branching Pattern Modeling: A Geometric Measure Theory Approach](https://arxiv.org/abs/2611.13338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breakdown properties of optimal transport maps: general transportation costs](https://arxiv.org/abs/2603.16005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Brenier Isotonic Regression](https://arxiv.org/abs/2603.10452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Brenier Meets Adversarial Training: Optimal Transport Geometry for Robust Learning](https://arxiv.org/abs/2609.31363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

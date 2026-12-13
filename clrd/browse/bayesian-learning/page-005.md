@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Gaussian Process Tilted Nonparametric Density Estimation using Fisher Divergence Score Matching](https://arxiv.org/abs/2504.03485) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gaussian Variational Inference with Non-Gaussian Factors for State Estimation: A UWB Localization Case Study](https://doi.org/10.1109/lra.2026.3653370) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Guarantees for Variational Inference in the Presence of Even and Elliptical Symmetry](https://arxiv.org/abs/2511.01064) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Flow Networks: Theory and Applications to Structure Learning](https://arxiv.org/abs/2501.05498) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Modeling of Clinical Time Series via Latent Stochastic Differential Equations](https://arxiv.org/abs/2511.16427) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -95,6 +97,7 @@
 | [Outlier-Robust Multi-Output Gaussian Processes](https://arxiv.org/abs/2510.26401) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Out-of-Distribution Detection from Small Training Sets using Bayesian Neural Network Classifiers](https://arxiv.org/abs/2510.06025) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PAC-Bayesian risk bounds for fully connected deep neural network with Gaussian priors](https://arxiv.org/abs/2505.04341) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameterizations for Large-Scale Variational System Identification Using Unconstrained Optimization](https://doi.org/10.1016/j.automatica.2024.112086) | 2025 | Automatica | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Partially Observable Gaussian Process Network and Doubly Stochastic Variational Inference](https://arxiv.org/abs/2502.13905) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Partial Trace-Class Bayesian Neural Networks](https://arxiv.org/abs/2511.01628) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Paths and Ambient Spaces in Neural Loss Landscapes](https://arxiv.org/abs/2503.03382) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -143,6 +146,7 @@
 | [Semi-Implicit Variational Inference via Kernelized Path Gradient Descent](https://arxiv.org/abs/2506.05088) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequential Bayesian parameter-state estimation in dynamical systems with noisy and incomplete observations via a variational framework](https://arxiv.org/abs/2512.25056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequential Function-Space Variational Inference via Gaussian Mixture Approximation](https://arxiv.org/abs/2503.07114) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shell quenching in nuclear charge radii based on Monte Carlo dropout Bayesian neural network](https://doi.org/10.1016/j.physletb.2025.139662) | 2025 | Physics Letters B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SIMBA: Scalable Image Modeling using a Bayesian Approach, A Consistent Framework for Including Spatial Dependencies in fMRI Studies](https://arxiv.org/abs/2511.12825) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simple Yet Effective Selective Imputation for Incomplete Multi-view Clustering](https://arxiv.org/abs/2512.10327) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simultaneous global and local clustering in multiplex networks with covariate information](https://doi.org/10.1093/comnet/cnaf056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Uncertainty-Preserving QBNNs: Multi-Level Quantization of SVI-Based Bayesian Neural Networks for Image Classification](https://arxiv.org/abs/2512.10602) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty quantification for mixed membership in multilayer networks with degree heterogeneity using Gaussian variational inference](https://arxiv.org/abs/2512.08146) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty quantification of neural network models of evolving processes via Langevin sampling](https://arxiv.org/abs/2504.14854) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Understanding the Trade-offs in Accuracy and Uncertainty Quantification: Architecture and Inference Choices in Bayesian Neural Networks](https://arxiv.org/abs/2503.11808) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unicorn: A Universal and Collaborative Reinforcement Learning Approach Towards Generalizable Network-Wide Traffic Signal Control](https://arxiv.org/abs/2503.11488) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unifying and extending Diffusion Models through PDEs for solving Inverse Problems](https://arxiv.org/abs/2504.07437) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unlearning in Diffusion models under Data Constraints: A Variational Inference Approach](https://arxiv.org/abs/2510.04058) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

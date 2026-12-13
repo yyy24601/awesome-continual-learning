@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [UI-Venus-1.5 Technical Report](https://arxiv.org/abs/2602.09082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UltraLogic: Enhancing LLM Reasoning through Large-Scale Data Synthesis and Bipolar Float Reward](https://arxiv.org/abs/2601.03205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ULTRA: Unified Multimodal Control for Autonomous Humanoid Whole-Body Loco-Manipulation](https://arxiv.org/abs/2603.03279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Hybrid Offline Reinforcement Learning with Online Action Selection Enabled by Sparse Gaussian-Process Critics](https://arxiv.org/abs/2611.14374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Non-Prehensile Manipulation with Mobile Manipulators under Object-Induced Occlusion](https://arxiv.org/abs/2602.01731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -153,8 +151,10 @@
 | [$κ$-Explorer: Minimax Active Model Estimation in MDPs](https://arxiv.org/abs/2602.20404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$π$-StepNFT: Wider Space Needs Finer Steps in Online RL for Flow-based VLAs](https://arxiv.org/abs/2603.02083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [φTD: Distributional Reinforcement Learning using Characteristic Functions](https://arxiv.org/abs/2611.25208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Constrained RL Approach for Cost-Efficient Delivery of Latency-Sensitive Applications](https://doi.org/10.1109/ieeeconf67917.2025.11443757) | 2025 | 59th Asilomar Conference on Signals, Systems, and Computers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Underwater Acoustic Communications with Limited Feedback: An AoI-Aware Hierarchical Bandit Approach](https://doi.org/10.1109/globecom59602.2025.11432193) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Autonomous Discovery of the Ising Model&#x27;s Critical Parameters with Reinforcement Learning](https://doi.org/10.1088/1742-5468/ae22ea) | 2025 | Journal of Statistical Mechanics: Theory and Experiment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Autonomous Threat Detection and Response in Cloud Security: A Comprehensive Survey of AI-Driven Strategies](https://doi.org/10.63282/3050-922x.ijeret-v6i4p114) | 2025 | International Journal of Emerging Research in Engineering and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Boosting Deep Reinforcement Learning with Semantic Knowledge for Robotic Manipulators](https://doi.org/10.3390/robotics14070086) | 2025 | Robotics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Quadrupedal Locomotion for a Heavy Hydraulic Robot Using an Actuator Model](https://doi.org/10.1109/lra.2025.3623024) | 2025 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mobile Edge Deployment and Resource Management for Maritime Wireless Networks](https://doi.org/10.1109/tvt.2024.3521393) | 2025 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

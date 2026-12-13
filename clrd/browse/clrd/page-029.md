@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Wav2DF-TSL: Two-stage Learning with Efficient Pre-training and Hierarchical Experts Fusion for Robust Audio Deepfake Detection](https://arxiv.org/abs/2509.04161) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [WAVE++: Capturing Within-Task Variance for Continual Relation Extraction with Adaptive Prompting](https://arxiv.org/abs/2505.13944) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [WebCoach: Self-Evolving Web Agents with Cross-Session Memory Guidance](https://arxiv.org/abs/2511.12997) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [WECAR: An End-Edge Collaborative Inference and Training Framework for WiFi-Based Continuous Human Activity Recognition](https://arxiv.org/abs/2503.07669) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Weightless Neural Networks for Continuously Trainable Personalized Recommendation Systems](https://arxiv.org/abs/2511.05499) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Weights-Rotated Preference Optimization for Large Language Models](https://arxiv.org/abs/2508.17637) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Weight Weaving: Parameter Pooling for Data-Free Model Merging](https://arxiv.org/abs/2510.13921) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Welcome New Doctor: Continual Learning with Expert Consultation and Autoregressive Inference for Whole Slide Image Analysis](https://arxiv.org/abs/2508.02220) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [WeMMU: Enhanced Bridging of Vision-Language Models and Diffusion Models via Noisy Query Tokens](https://arxiv.org/abs/2512.02536) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [WeMusic-Agent: Efficient Conversational Music Recommendation via Knowledge Internalization and Agentic Boundary Learning](https://arxiv.org/abs/2512.16108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [What Can Grokking Teach Us About Learning Under Nonstationarity?](https://arxiv.org/abs/2507.20057) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [What Causes Knowledge Loss in Multilingual Language Models?](https://arxiv.org/abs/2504.20356) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [What is the role of memorization in Continual Learning?](https://arxiv.org/abs/2505.17664) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [What Neuroscience Can Teach AI About Learning in Continuously Changing Environments](https://arxiv.org/abs/2507.02103) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [What&#x27;s the next frontier for Data-centric AI? Data Savvy Agents](https://arxiv.org/abs/2511.01015) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -49,6 +61,7 @@
 | [A Bag of Tricks for Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2403.14392) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Belief Propagation Algorithm for Multipath-based SLAM with Multiple Map Features: A mmWave MIMO Application](https://arxiv.org/abs/2403.10095) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Benchmark Grocery Dataset of Realworld Point Clouds From Single View](https://arxiv.org/abs/2402.07819) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Brief Review of Hypernetworks in Deep Learning](https://doi.org/10.1007/s10462-024-10862-8) | 2024 | Artificial Intelligence Review | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Classifier-Free Incremental Learning Framework for Scalable Medical Image Segmentation](https://arxiv.org/abs/2405.16328) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Continual and Incremental Learning Approach for TinyML On-device Training Using Dataset Distillation and Model Size Adaption](https://doi.org/10.1109/icps59941.2024.10639989) | 2024 | IEEE 7th International Conference on Industrial Cyber-Physical Systems (ICPS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Continued Pretrained LLM Approach for Automatic Medical Note Generation](https://arxiv.org/abs/2403.09057) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -191,16 +204,3 @@
 | [Center-Sensitive Kernel Optimization for Efficient On-Device Incremental Learning](https://arxiv.org/abs/2406.08830) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Certified Continual Learning for Neural Network Regression](https://arxiv.org/abs/2407.06697) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CF-KAN: Kolmogorov-Arnold Network-based Collaborative Filtering to Mitigate Catastrophic Forgetting in Recommender Systems](https://arxiv.org/abs/2409.05878) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Channel-Selective Normalization for Label-Shift Robust Test-Time Adaptation](https://arxiv.org/abs/2402.04958) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Characterizing Continual Learning Scenarios and Strategies for Audio Analysis](https://arxiv.org/abs/2407.00465) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ChatGLM-RLHF: Practices of Aligning Large Language Models with Human Feedback](https://arxiv.org/abs/2404.00934) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CHIRPs: Change-Induced Regret Proxy metrics for Lifelong Reinforcement Learning](https://arxiv.org/abs/2409.03577) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Choice of PEFT Technique in Continual Learning: Prompt Tuning is Not All You Need](https://arxiv.org/abs/2406.03216) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ChronosLex: Time-aware Incremental Training for Temporal Generalization of Legal Classification Tasks](https://arxiv.org/abs/2405.14211) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ChuXin: 1.6B Technical Report](https://arxiv.org/abs/2405.04828) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Class-incremental Learning for Time Series: Benchmark and Evaluation](https://arxiv.org/abs/2402.12035) | 2024 | KDD24 | — | — | Metadata verified | curated_label |
-| [Class incremental learning with probability dampening and cascaded gated classifier](https://arxiv.org/abs/2402.01262) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CLASSP: a Biologically-Inspired Approach to Continual Learning through Adjustment Suppression and Sparsity Promotion](https://arxiv.org/abs/2405.09637) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Class Similarity Transition: Decoupling Class Similarities and Imbalance from Generalized Few-shot Segmentation](https://arxiv.org/abs/2404.05111) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ClimateGPT: Towards AI Synthesizing Interdisciplinary Research on Climate Change](https://arxiv.org/abs/2401.09646) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLIP model is an Efficient Online Lifelong Learner](https://arxiv.org/abs/2405.15155) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

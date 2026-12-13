@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Parametric Retrieval Augmented Generation](https://arxiv.org/abs/2501.15915) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Partial Distribution Alignment via Adaptive Optimal Transport](https://arxiv.org/abs/2503.05087) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Partial domain adaptation enables cross domain cell type annotation between scRNA-seq and snRNA-seq](https://arxiv.org/abs/2511.08996) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Partial Domain Adaptation via Importance Sampling-based Shift Correction](https://arxiv.org/abs/2507.20191) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Patent Language Model Pretraining with ModernBERT](https://arxiv.org/abs/2509.14926) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PatentLMM: Large Multimodal Model for Generating Descriptions for Patent Figures](https://arxiv.org/abs/2501.15074) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PathSeqSAM: Sequential Modeling for Pathology Image Segmentation with SAM2](https://arxiv.org/abs/2504.10526) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pave Your Own Path: Graph Gradual Domain Adaptation on Fused Gromov-Wasserstein Geodesics](https://arxiv.org/abs/2505.12709) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PCA for Enhanced Cross-Dataset Generalizability in Breast Ultrasound Tumor Segmentation](https://arxiv.org/abs/2505.23587) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PCaM: A Progressive Focus Attention-Based Information Fusion Method for Improving Vision Transformer Domain Adaptation](https://arxiv.org/abs/2506.17232) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PEFT A2Z: Parameter-Efficient Fine-Tuning Survey for Large Language and Vision Models](https://arxiv.org/abs/2504.14117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Tailoring deep learning for real-time brain-computer interfaces: From offline models to calibration-free online decoding](https://arxiv.org/abs/2507.06779) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Talk2Ref: A Dataset for Reference Prediction from Scientific Talks](https://arxiv.org/abs/2510.24478) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TARD: Test-time Domain Adaptation for Robust Fault Detection under Evolving Operating Conditions](https://arxiv.org/abs/2507.16354) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Target Semantics Clustering via Text Representations for Robust Universal Domain Adaptation](https://arxiv.org/abs/2506.03521) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TASAM: Terrain-and-Aware Segment Anything Model for Temporal-Scale Remote Sensing Segmentation](https://arxiv.org/abs/2509.15795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Teaching in adverse scenes: a statistically feedback-driven threshold and mask adjustment teacher-student framework for object detection in UAV images under adverse scenes](https://arxiv.org/abs/2506.11175) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Team RAS in 9th ABAW Competition: Multimodal Compound Expression Recognition Approach](https://arxiv.org/abs/2507.02205) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Restoration and Spatial Rewiring for Source-Free Multivariate Time Series Domain Adaptation](https://arxiv.org/abs/2505.21525) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Test Time Adaptation Using Adaptive Quantile Recalibration](https://arxiv.org/abs/2511.03148) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Test-Time Optimization for Domain Adaptive Open Vocabulary Segmentation](https://arxiv.org/abs/2501.04696) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Test Time Training for 4D Medical Image Interpolation](https://arxiv.org/abs/2502.02341) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

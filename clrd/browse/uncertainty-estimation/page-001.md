@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A$_3$B$_2$: Adaptive Asymmetric Adapter for Alleviating Branch Bias in Vision-Language Image Classification with Few-Shot Learning](https://doi.org/10.24963/ijcai.2026/238) | 2026 | IJCAI | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ActiveUltraFeedback: Efficient Preference Data Generation using Active Learning](https://proceedings.mlr.press/v306/melikidze26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Adaptive Conformal Anomaly Detection with Time Series Foundation Models for Signal Monitoring](https://proceedings.iclr.cc/paper_files/paper/2026/hash/f54c9fc57aa6e1c72400cc127917fcf8-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Adaptive Debiasing Tsallis Entropy for Test-Time Adaptation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/50729453d56ecf6a8b7be78998776472-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -12,6 +13,7 @@
 | [A Judge-Aware Ranking Framework for Evaluating Large Language Models without Ground Truth](https://proceedings.mlr.press/v306/xu26ay.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Anti-Backdoor Coreset Selection via Cumulative Entropy](https://proceedings.mlr.press/v306/zhao26ba.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Asymmetric conformal prediction with penalized kernel sum-of-squares](https://proceedings.mlr.press/v306/allain26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Bayesian Sparse Low-Rank Adaptation for Large Language Model Uncertainty Estimation](https://doi.org/10.18653/2026.emnlp-main.328) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Procedure: Substantive Fairness in Conformal Prediction](https://proceedings.mlr.press/v306/liu26fp.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [BiG-SURE - Bipartite Graph for Semantic Uncertainty and Reliability Estimation of LLMs](https://doi.org/10.18653/2026.emnlp-main.1075) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CAOS: Conformal Aggregation of One-Shot Predictors](https://proceedings.mlr.press/v306/waldron26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -98,7 +100,6 @@
 | [Radiomics-Driven Diffusion Model and Monte Carlo Compression Sampling for Reliable Medical Image Synthesis](https://doi.org/10.1109/jbhi.2025.3602674) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Calibrated uncertainty quantification for prosumer flexibility aggregation in ancillary service markets](https://doi.org/10.1016/j.apenergy.2026.129059) | 2027 | Applied Energy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [$2B$ or Not $2B$: A Tale of Three Algorithms for Streaming: Covariance Estimation after Welford and Chan-Golub-LeVeque](https://arxiv.org/abs/2605.00247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A$_3$B$_2$: Adaptive Asymmetric Adapter for Alleviating Branch Bias in Vision-Language Image Classification with Few-Shot Learning](https://arxiv.org/abs/2605.13161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Bayesian framework for the uncanny valley in humanoid robot design](https://arxiv.org/abs/2607.13060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Bayesian Information-Theoretic Approach to Data Attribution](https://arxiv.org/abs/2604.03858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Bayesian Mechanistic Model of Spatiotemporal Dynamics in Invasive Tree Species](https://arxiv.org/abs/2611.28432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [A Multi-Agent Framework for Medical AI: Leveraging Fine-Tuned GPT, LLaMA, and DeepSeek R1 for Evidence-Based and Bias-Aware Clinical Query Processing](https://arxiv.org/abs/2602.14158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multi-Agent System for Motor Design Optimization via an FEA-AI Hybrid Approach](https://arxiv.org/abs/2606.09037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A multilayer network-based modelling framework for epizootic haemorrhagic disease virus transmission in France](https://arxiv.org/abs/2611.24620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Multi-View and Confusion-Guided Ensemble Framework for Robust Synthetic Image Attribution](https://arxiv.org/abs/2609.11188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [A Mixture of Experts Gating Network for Enhanced Surrogate Modeling in External Aerodynamics](https://arxiv.org/abs/2508.21249) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A model-agnostic active learning approach for animal detection from camera traps](https://arxiv.org/abs/2507.06537) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A multi-model approach using XAI and anomaly detection to predict asteroid hazards](https://arxiv.org/abs/2503.15901) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analytic Personalized Federated Meta-Learning](https://doi.org/10.1016/j.patcog.2026.113512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An experimental survey and Perspective View on Meta-Learning for Automated Algorithms Selection and Parametrization](https://arxiv.org/abs/2504.06207) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -35,11 +33,13 @@
 | [A Unified Information-Theoretic Framework for Meta-Learning Generalization](https://arxiv.org/abs/2501.15559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Model for Human Mobility Generation in Natural Disasters](https://arxiv.org/abs/2511.01928) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Universal Banach--Bregman Framework for Stochastic Iterations: Unifying Stochastic Mirror Descent, Learning and LLM Training](https://arxiv.org/abs/2509.14216) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AutoCluster, AutoTopicModeling, AutoTrendAnalysis: A Complete AutoML Pipeline for Predicting Emerging Trends](https://doi.org/10.1109/icca66035.2025.11430858) | 2025 | International Conference on Computer and Applications (ICCA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Automated Grading of Students&#x27; Handwritten Graphs: A Comparison of Meta-Learning and Vision-Large Language Models](https://arxiv.org/abs/2507.03056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated Machine Learning for Unsupervised Tabular Tasks](https://arxiv.org/abs/2510.07569) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated Motion Artifact Check for MRI (AutoMAC-MRI): An Interpretable Framework for Motion Artifact Detection and Severity Assessment](https://arxiv.org/abs/2512.15315) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoML for Multi-Class Anomaly Compensation of Sensor Drift](https://arxiv.org/abs/2502.19180) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Autonomous state-space segmentation for Deep-RL sparse reward scenarios](https://arxiv.org/abs/2504.03420) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Autonomous Threat Detection and Response in Cloud Security: A Comprehensive Survey of AI-Driven Strategies](https://doi.org/10.63282/3050-922x.ijeret-v6i4p114) | 2025 | International Journal of Emerging Research in Engineering and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AutoSynth: Automated Workflow Optimization for High-Quality Synthetic Dataset Generation via Monte Carlo Tree Search](https://arxiv.org/abs/2511.09488) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Sparse RNNs with Hyperparameterization Benefiting Meta-Learning](https://arxiv.org/abs/2509.15057) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Banach neural operator for Navier-Stokes equations](https://doi.org/10.1063/5.0284818) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Vision-Based Manipulators Need to Also See from Their Hands](https://arxiv.org/abs/2203.12677) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Visualizing Information Bottleneck through Variational Inference](https://arxiv.org/abs/2212.12667) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Visual Perturbation-aware Collaborative Learning for Overcoming the Language Prior Problem](https://arxiv.org/abs/2207.11850) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [$β$-CapsNet: Learning Disentangled Representation for CapsNet by Information Bottleneck](https://arxiv.org/abs/2209.05239) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating all-atom simulations and gaining mechanistic understanding of biophysical systems through State Predictive Information Bottleneck](https://arxiv.org/abs/2112.11201) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Class of Nonbinary Symmetric Information Bottleneck Problems](https://arxiv.org/abs/2110.00985) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Closer Look at the Adversarial Robustness of Information Bottleneck Models](https://arxiv.org/abs/2107.05712) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -19,15 +23,14 @@
 | [Blocked and Hierarchical Disentangled Representation From Information Theory Perspective](https://arxiv.org/abs/2101.08408) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridge Networks: Relating Inputs through Vector-Symbolic Manipulations](https://arxiv.org/abs/2106.08446) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Effect Estimation using Variational Information Bottleneck](https://arxiv.org/abs/2110.13705) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Order Identification to Address Confounding: Binary Variables](https://arxiv.org/abs/2108.04947) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal Order Identification to Address Confounding: Binary Variables](https://doi.org/10.1007/s41237-021-00149-5) | 2021 | Behaviormetrika | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CGIBNet: Bandwidth-constrained Communication with Graph Information Bottleneck in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2112.10374) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Critical Slowing Down Near Topological Transitions in Rate-Distortion Problems](https://doi.org/10.1109/isit45174.2021.9517956) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Critical Slowing Down Near Topological Transitions in Rate-Distortion Problems](https://doi.org/10.1109/isit45174.2021.9517956) | 2021 | IEEE International Symposium on Information Theory (ISIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CycleFlow: Purify Information Factors by Cycle Loss](https://arxiv.org/abs/2110.09928) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Driven Representations for Testing Independence: Modeling, Analysis and Connection with Mutual Information Estimation](https://doi.org/10.1109/tsp.2021.3135689) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decoding Photons: Physics in the Latent Space of a BIB-AE Generative Network](https://doi.org/10.1051/epjconf/202125103003) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoding Photons: Physics in the Latent Space of a BIB-AE Generative Network](https://doi.org/10.1051/epjconf/202125103003) | 2021 | EPJ Web of Conferences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Decoupling Speaker-Independent Emotions for Voice Conversion Via Source-Filter Networks](https://arxiv.org/abs/2110.01164) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Deterministic Information Bottleneck with Matrix-based Entropy Functional](https://arxiv.org/abs/2102.00533) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Measurement Updates for Bayes Filters](https://doi.org/10.1109/lra.2021.3128687) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Representation Learning with an Information-theoretic Loss](https://arxiv.org/abs/2111.12950) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Variational Autoencoder with Shallow Parallel Path for Top-N Recommendation (VASP)](https://arxiv.org/abs/2102.05774) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DEFT: Distilling Entangled Factors by Preventing Information Diffusion](https://doi.org/10.1007/s10994-022-06134-7) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -65,17 +68,14 @@
 | [Information-Theoretic Analysis of Epistemic Uncertainty in Bayesian Meta-learning](https://arxiv.org/abs/2106.00252) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Invariant Information Bottleneck for Domain Generalization](https://arxiv.org/abs/2106.06333) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Conditional Invariance through Cycle Consistency](https://doi.org/10.1007/978-3-030-92659-5_24) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning disentangled representation for classical models](https://doi.org/10.1103/physrevb.105.245149) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Invariant Representations using Inverse Contrastive Loss](https://arxiv.org/abs/2102.08343) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Robust Variational Information Bottleneck with Reference](https://arxiv.org/abs/2104.14379) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Task-Oriented Communication for Edge Inference: An Information Bottleneck Approach](https://arxiv.org/abs/2102.04170) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Information Bottleneck for Scientific Document Summarization](https://arxiv.org/abs/2110.01280) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low-complexity Voronoi shaping for the Gaussian channel](https://doi.org/10.1109/tcomm.2021.3130286) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MIND: Inductive Mutual Information Estimation, A Convex Maximum-Entropy Copula Approach](https://arxiv.org/abs/2102.13182) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Representation Learning via Maximization of Local Mutual Information](https://doi.org/10.1007/978-3-030-87196-3_26) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Capacity Estimators: How Reliable Are They?](https://arxiv.org/abs/2111.07401) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neuron Campaign for Initialization Guided by Information Bottleneck Theory](https://doi.org/10.1145/3459637.3482153) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Novelty Detection via Contrastive Learning with Negative Data Augmentation](https://arxiv.org/abs/2106.09958) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Study of Mutual Information and its Estimation Methods](https://arxiv.org/abs/2106.14646) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PAC-Bayes Information Bottleneck](https://arxiv.org/abs/2109.14509) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PEAF: Learnable Power Efficient Analog Acoustic Features for Audio Recognition](https://arxiv.org/abs/2110.03715) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
