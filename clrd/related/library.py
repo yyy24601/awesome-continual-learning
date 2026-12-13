@@ -7,7 +7,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE.parent))
-import clrd, audit, metadata as md
+import clrd, audit, metadata as md, index_sources as ix
 DATA=HERE/"data"
 CAT=DATA/"catalog.jsonl"
 STATUS=DATA/"status.json"
@@ -34,7 +34,8 @@ def merge(rows):
         key=canon(r["title"])
         if not key: continue
         compatible=[p for p in titles[key] if all(not (p.get(k) and r.get(k) and p[k]!=r[k]) for k in ("arxiv_id","doi"))]
-        p=compatible[0] if len(compatible)==1 else None
+        exact=[p for p in compatible if ident(p)==ident(r)]
+        p=exact[0] if len(exact)==1 else compatible[0] if len(compatible)==1 else None
         if p is None:
             p=r
             p.setdefault("record_id",hashlib.sha256((key+"|"+str(ident(r))).encode()).hexdigest()[:24])
@@ -155,7 +156,13 @@ def refresh(args):
                 try:
                     added,meta=discover(t,start,end);rows=merge(rows+added)
                     log.append(dict(topic=t["id"],kind=kind,start=str(start),end=str(end),**meta))
-                    if kind=="historical":advanced=True
+                    if kind=="historical":advanced=True  # attempted, not a claim of completeness
+                    try:
+                        cr,complete=ix.crossref_search(t["queries"][0],str(start),str(end),1)
+                        for item in cr: item["topics"]=[t["id"]]
+                        rows=merge(rows+cr)
+                        log.append(dict(topic=t["id"],kind=kind,provider="Crossref",start=str(start),end=str(end),returned=len(cr),complete=complete))
+                    except Exception as e:log.append(dict(topic=t["id"],kind=kind,provider="Crossref",error=type(e).__name__,http_status=getattr(e,"code",None),complete=False))
                 except Exception as e:log.append({"topic":t["id"],"kind":kind,"start":str(start),"end":str(end),"error":type(e).__name__,"http_status":getattr(e,"code",None),"complete":False})
                 time.sleep(3.2)
             if advanced or len(windows)==1:
