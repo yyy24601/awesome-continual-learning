@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedGEM: Federated Gradient-Energy Guided Multi-metric Aggregation for Federated Few-Shot Learning](https://arxiv.org/abs/2611.38641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSSMCoOp: SSM Encoders for light-weight Federated Prompt Learning for Few-shot Classification](https://arxiv.org/abs/2610.09907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few Can Be More: Few-Shot Learning for 3D Point Cloud Recognition Based on Adaptive Constraint Reduction in Feature Structure](https://doi.org/10.3390/jimaging12120638) | 2026 | Journal of Imaging | — | — | Metadata verified | metadata_api |
 | [FewMMBench: A Benchmark for Multimodal Few-Shot Learning](https://arxiv.org/abs/2602.21854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-shot learning-based rapid classification of optical defects in substation equipment](https://doi.org/10.1117/12.3138030) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Few-Shot Learning for Dynamic Operations of Automated Electric Taxi Fleets under Evolving Charging Infrastructure: A Meta-Deep Reinforcement Learning Approach](https://arxiv.org/abs/2601.21312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Vision-Language Model-Based Phase-OTDR Event Classification](https://arxiv.org/abs/2611.20841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViT-K: A Few-Shot Learning Model for Coupled Fluid-Porous Media Flows with Interface Conditions](https://arxiv.org/abs/2605.13912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Voxel-CKM: Voxelized Radio Frequency Radiance Fields for Fast and Few-Shot CKM Construction](https://arxiv.org/abs/2606.03531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VulKey: Automated Vulnerability Repair Guided by Domain-Specific Repair Patterns](https://arxiv.org/abs/2605.01769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Does Embedding Magnitude Matter? A Cross-Task Functional-Symmetry Framework](https://arxiv.org/abs/2602.09229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Does Few-Shot Learning Beat Supervised Learning? A Data-Efficiency Study on Omniglot and CIFAR-FS](https://doi.org/10.5281/zenodo.24563448) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

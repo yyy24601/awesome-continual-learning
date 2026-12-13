@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FlamePINN-1D: Physics-informed neural networks to solve forward and inverse problems of 1D laminar flames](https://arxiv.org/abs/2406.09071) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flatness Improves Backbone Generalisation in Few-shot Classification](https://arxiv.org/abs/2404.07696) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FLEURS-R: A Restored Multilingual Speech Corpus for Generation Tasks](https://arxiv.org/abs/2408.06227) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flexibly Scaling Large Language Models Contexts Through Extensible Tokenization](https://arxiv.org/abs/2401.07793) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLIER: Few-shot Language Image Models Embedded with Latent Representations](https://arxiv.org/abs/2410.07648) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FORML: A Riemannian Hessian-free Method for Meta-learning on Stiefel Manifolds](https://arxiv.org/abs/2402.18605) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Packet Inspection Transformer: A Self-Supervised Journey to Unseen Malware Detection with Few Samples](https://arxiv.org/abs/2409.18219) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PALM: Few-Shot Prompt Learning for Audio Language Models](https://arxiv.org/abs/2409.19806) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-efficient Prompt Learning for 3D Point Cloud Understanding](https://arxiv.org/abs/2402.15823) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PCToolkit: A Unified Plug-and-Play Prompt Compression Toolkit of Large Language Models](https://arxiv.org/abs/2403.17411) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PeerArg: Argumentative Peer Review with LLMs](https://arxiv.org/abs/2409.16813) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PEFSL: A deployment Pipeline for Embedded Few-Shot Learning on a FPGA SoC](https://arxiv.org/abs/2404.19354) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

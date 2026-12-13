@@ -71,9 +71,12 @@
 | [One-shot Imitation in a Non-Stationary Environment via Multi-Modal Skill](https://proceedings.mlr.press/v202/shin23d.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Task2Vec: Task Embedding for Meta-Learning](https://doi.org/10.1109/iccv.2019.00653) | 2019 | ICCV | A | A&#42; | Metadata verified | metadata_api |
 | [Gradient-Based Meta-Learning with Learned Layerwise Metric and Subspace](https://proceedings.mlr.press/v80/lee18a.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Learning to Compare: Relation Network for Few-Shot Learning](https://doi.org/10.1109/cvpr.2018.00131) | 2018 | CVPR | A | A&#42; | Conflict | metadata_api |
+| [Learning to Compare: Relation Network for Few-Shot Learning](https://openaccess.thecvf.com/content_cvpr_2018/papers/Sung_Learning_to_Compare_CVPR_2018_paper.pdf) | 2018 | CVPR | A | A&#42; | Conflict | official_paper_page |
 | [Learned Optimizers that Scale and Generalize](https://proceedings.mlr.press/v70/wichrowska17a.html) | 2017 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks](https://proceedings.mlr.press/v70/finn17a.html) | 2017 | ICML | A | A&#42; | Conflict | official_paper_page |
+| [Prototypical Networks for Few-shot Learning](https://proceedings.neurips.cc/paper_files/paper/2017/hash/cb8da6767461f2812ae4290eac7cbc42-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Conflict | official_paper_page |
 | [Learning to learn by gradient descent by gradient descent](https://proceedings.neurips.cc/paper_files/paper/2016/hash/fb87582825f9d28a8d42c5e5e5e8b23d-Abstract.html) | 2016 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Matching Networks for One Shot Learning](https://proceedings.neurips.cc/paper/2016/hash/90e1357833654983612fb05e3ec9148c-Abstract.html) | 2016 | NeurIPS | A | A&#42; | Conflict | official_paper_page |
 | [MetaGAN: An Adversarial Approach to Few-Shot Learning](http://papers.nips.cc/paper/7504-metagan-an-adversarial-approach-to-few-shot-learning) | Unknown | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [3D-Learning: Diffusion-Augmented Distributionally Robust Decision-Focused Learning](https://arxiv.org/abs/2602.02943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3DRealHead: Few-Shot Detailed Head Avatar](https://arxiv.org/abs/2604.13171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [ConeSep: Cone-based Robust Noise-Unlearning Compositional Network for Composed Image Retrieval](https://arxiv.org/abs/2604.20358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conflict-Aware Meta-Learning for Generalizable Speech Deepfake Detection](https://arxiv.org/abs/2611.08758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Conflict Management in Autonomous Radio Access Networks: A Lifecycle Perspective from SON to AI-Native 6G](https://arxiv.org/abs/2611.38917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Changepoint Localization and Root Cause Analysis with Corrupted Observations](https://arxiv.org/abs/2607.26481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Consolidating Reasoning with Test-Time Training](https://arxiv.org/abs/2611.02104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constructing stage-storage curves for data-scarce small and medium-sized reservoirs by integrating high-resolution remote sensing and meta-learning](https://doi.org/10.1016/j.jhydrol.2026.136948) | 2026 | Journal of Hydrology | — | — | Metadata verified | metadata_api |

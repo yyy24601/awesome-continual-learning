@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VLX-VR: An Agentic-Aware Video Reasoning Model](https://arxiv.org/abs/2609.09985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Warm Starting State-Space Models with Automata Learning](https://arxiv.org/abs/2603.05694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Watanabe&#x27;s Learning Coefficients in Item Response Theory](https://arxiv.org/abs/2610.23102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weak-Link Optimization for Multi-Agent Reasoning and Collaboration](https://arxiv.org/abs/2604.15972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weight-Space Mixture-of-Experts for Implicit Neural Representation Classification](https://arxiv.org/abs/2607.29463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Are Twenty Balanced Labels per Class Worth in Long-Tailed Recognition?](https://arxiv.org/abs/2612.15422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Deciphering Trajectory-Aided LLM Reasoning: An Optimization Perspective](https://arxiv.org/abs/2505.19815) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Active Inference Agents for Delayed and Long-Horizon Environments](https://arxiv.org/abs/2505.19867) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepBridge: A Unified and Production-Ready Framework for Multi-Dimensional Machine Learning Validation](https://arxiv.org/abs/2512.19744) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Reinforcement Learning-Assisted Component Auto-Configuration of Differential Evolution Algorithm for Constrained Optimization: A Foundation Model](https://arxiv.org/abs/2509.11016) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Unrolled Meta-Learning for Multi-Coil and Multi-Modality MRI with Adaptive Optimization](https://arxiv.org/abs/2505.11518) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detecting Actionable Requests and Offers on Social Media During Crises Using LLMs](https://arxiv.org/abs/2504.16144) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

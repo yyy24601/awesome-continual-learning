@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Unified Manifold Similarity Measure Enhancing Few-Shot, Transfer, and Reinforcement Learning in Manifold-Distributed Datasets](https://arxiv.org/abs/2408.07095) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Auto-Demo Prompting: Leveraging Generated Outputs as Demonstrations for Enhanced Batch Prompting](https://arxiv.org/abs/2410.01724) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automate Knowledge Concept Tagging on Math Questions with LLMs](https://arxiv.org/abs/2403.17281) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automatic Categorization of GitHub Actions with Transformers and Few-shot Learning](https://arxiv.org/abs/2407.16946) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automatic Combination of Sample Selection Strategies for Few-Shot Learning](https://arxiv.org/abs/2402.03038) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automatic Generation of Fashion Images using Prompting in Generative Machine Learning Models](https://arxiv.org/abs/2407.14944) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Fine-Tuning and Prompt Engineering for Large Language Models-based Code Review Automation](https://arxiv.org/abs/2402.00905) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FirePower: Towards a Foundation with Generalizable Knowledge for Architecture-Level Power Modeling](https://arxiv.org/abs/2410.17789) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [First Train to Generate, then Generate to Train: UnitedSynT5 for Few-Shot NLI](https://arxiv.org/abs/2412.09263) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FlamePINN-1D: Physics-informed neural networks to solve forward and inverse problems of 1D laminar flames](https://arxiv.org/abs/2406.09071) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flatness Improves Backbone Generalisation in Few-shot Classification](https://arxiv.org/abs/2404.07696) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FLEURS-R: A Restored Multilingual Speech Corpus for Generation Tasks](https://arxiv.org/abs/2408.06227) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

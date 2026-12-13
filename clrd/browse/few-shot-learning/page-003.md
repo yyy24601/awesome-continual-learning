@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VulKey: Automated Vulnerability Repair Guided by Domain-Specific Repair Patterns](https://arxiv.org/abs/2605.01769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Does Embedding Magnitude Matter? A Cross-Task Functional-Symmetry Framework](https://arxiv.org/abs/2602.09229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Does Few-Shot Learning Beat Supervised Learning? A Data-Efficiency Study on Omniglot and CIFAR-FS](https://doi.org/10.5281/zenodo.24563448) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [When Semantics Saturate or Emerge: Adaptation-Conditional Semantic Utility in Source-Free Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2608.06673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Sensing Varies with Contexts: Context Probing for Tactile Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2603.25115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Why Agent Caching Fails and How to Fix It: Structured Intent Canonicalization with Few-Shot Learning](https://arxiv.org/abs/2602.18922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Evaluating and Improving Graph to Text Generation with Large Language Models](https://arxiv.org/abs/2501.14497) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Data Influence in Meta Learning](https://arxiv.org/abs/2501.15963) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Large Language Models on Urdu Idioms](https://arxiv.org/abs/2510.17460) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluation of Few-Shot Learning Methods for Kidney Stone Type Recognition in Ureteroscopy](https://arxiv.org/abs/2505.17921) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluation of the Automated Labeling Method for Taxonomic Nomenclature Through Prompt-Optimized Large Language Model](https://arxiv.org/abs/2503.10662) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolution imposes an inductive bias that alters and accelerates learning dynamics](https://arxiv.org/abs/2505.10651) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

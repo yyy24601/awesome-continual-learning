@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedRFQ: Prototype-Based Federated Learning with Reduced Redundancy, Minimal Failure, and Enhanced Quality](https://doi.org/10.1109/tc.2024.3353455) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Learning Approach on Tuberculosis Classification Based on Chest X-Ray Images](https://arxiv.org/abs/2409.11644) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Learning: Expanding ID Cards Presentation Attack Detection to Unknown ID Countries](https://doi.org/10.1109/ijcb62174.2024.10744501) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Medical Image Segmentation with High-Fidelity Prototypes](https://arxiv.org/abs/2406.18074) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Proto-CLIP: Vision-Language Prototypical Network for Few-Shot Learning](https://arxiv.org/abs/2307.03073) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoDiff: Learning to Learn Prototypical Networks by Task-Guided Diffusion](https://arxiv.org/abs/2306.14770) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoDiffusion: Classifier-Free Diffusion Guidance with Prototype Learning](https://arxiv.org/abs/2307.01924) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProtoExplorer: Interpretable Forensic Analysis of Deepfake Videos using Prototype Exploration and Refinement](https://arxiv.org/abs/2309.11155) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

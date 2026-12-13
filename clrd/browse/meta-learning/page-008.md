@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Practical machine learning is learning on small samples](https://arxiv.org/abs/2501.01836) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Predicting kernel regression learning curves from only raw data statistics](https://arxiv.org/abs/2510.14878) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Privacy-Preserving Methods for Bug Severity Prediction](https://arxiv.org/abs/2506.22752) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Privacy Preserving Ordinal-Meta Learning with VLMs for Fine-Grained Fruit Quality Prediction](https://arxiv.org/abs/2511.01449) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PrivilegedDreamer: Explicit Imagination of Privileged Information for Rapid Adaptation of Learned Policies](https://arxiv.org/abs/2502.11377) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probabilistic Hash Embeddings for Online Learning of Categorical Features](https://arxiv.org/abs/2511.20893) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [A Lightweight Randomized Nonlinear Dictionary Learning Method using Random Vector Functional Link](https://arxiv.org/abs/2402.03833) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [All in One: Multi-Task Prompting for Graph Neural Networks (Extended Abstract)](https://arxiv.org/abs/2403.07040) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Alzheimer&#x27;s Magnetic Resonance Imaging Classification Using Deep and Meta-Learning Models](https://arxiv.org/abs/2405.12126) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Moreau Envelope Approach for LQR Meta-Policy Estimation](https://arxiv.org/abs/2403.17364) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Empirical Investigation of Value-Based Multi-objective Reinforcement Learning for Stochastic Environments](https://arxiv.org/abs/2401.03163) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AnomalyDINO: Boosting Patch-based Few-shot Anomaly Detection with DINOv2](https://arxiv.org/abs/2405.14529) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

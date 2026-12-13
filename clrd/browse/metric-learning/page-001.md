@@ -28,7 +28,9 @@
 | [Fewer is More: A Deep Graph Metric Learning Perspective Using Fewer Proxies](https://proceedings.neurips.cc/paper_files/paper/2020/hash/ce016f59ecc2366a43e1c96a4774d167-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Revisiting Training Strategies and Generalization Performance in Deep Metric Learning](https://proceedings.mlr.press/v119/roth20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Unsupervised Learning of Visual Features by Contrasting Cluster Assignments](https://proceedings.neurips.cc/paper_files/paper/2020/hash/70feb62b69f16e0238f741fab228fec2-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Learning to Compare: Relation Network for Few-Shot Learning](https://doi.org/10.1109/cvpr.2018.00131) | 2018 | CVPR | A | A&#42; | Conflict | metadata_api |
+| [Learning to Compare: Relation Network for Few-Shot Learning](https://openaccess.thecvf.com/content_cvpr_2018/papers/Sung_Learning_to_Compare_CVPR_2018_paper.pdf) | 2018 | CVPR | A | A&#42; | Conflict | official_paper_page |
+| [Prototypical Networks for Few-shot Learning](https://proceedings.neurips.cc/paper_files/paper/2017/hash/cb8da6767461f2812ae4290eac7cbc42-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Conflict | official_paper_page |
+| [Matching Networks for One Shot Learning](https://proceedings.neurips.cc/paper/2016/hash/90e1357833654983612fb05e3ec9148c-Abstract.html) | 2016 | NeurIPS | A | A&#42; | Conflict | official_paper_page |
 | [Datasets: Car-333, Flower-610](https://papers.nips.cc/paper/2016/hash/6b180037abbebea991d8b1232f8a8ca9-Abstract.html) | 2016 (hint) | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [Datasets: CUB-200-2011, Cars196, Stanford Online Products](https://arxiv.org/abs/2002.10857) | 2021 (hint) | CVPR | A | A&#42; | Conflict | publisher_url_hint |
 | [Datasets: CUB-200-2011, Cars196, Stanford Online Products](http://proceedings.mlr.press/v119/chu20a.html) | 2020 (hint) | NeurIPS | A | A&#42; | Conflict | publisher_url_hint |
@@ -202,5 +204,3 @@
 | [Coded Residual Transform for Generalizable Deep Metric Learning](https://arxiv.org/abs/2210.04180) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ConceptBeam: Concept Driven Target Speech Extraction](https://doi.org/10.1145/3503161.3548397) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Bayesian Analysis for Deep Metric Learning](https://arxiv.org/abs/2210.04402) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross Vision-RF Gait Re-identification with Low-cost RGB-D Cameras and mmWave Radars](https://arxiv.org/abs/2207.07896) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DAS: Densely-Anchored Sampling for Deep Metric Learning](https://arxiv.org/abs/2208.00119) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

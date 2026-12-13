@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PCToolkit: A Unified Plug-and-Play Prompt Compression Toolkit of Large Language Models](https://arxiv.org/abs/2403.17411) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PeerArg: Argumentative Peer Review with LLMs](https://arxiv.org/abs/2409.16813) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PEFSL: A deployment Pipeline for Embedded Few-Shot Learning on a FPGA SoC](https://arxiv.org/abs/2404.19354) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Perturbing the Gradient for Alleviating Meta Overfitting](https://arxiv.org/abs/2405.12299) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PETapter: Leveraging PET-style classification heads for modular few-shot parameter-efficient fine-tuning](https://arxiv.org/abs/2412.04975) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PEVA-Net: Prompt-Enhanced View Aggregation Network for Zero/Few-Shot Multi-View 3D Shape Recognition](https://arxiv.org/abs/2404.19168) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [BeamSense: Rethinking Wireless Sensing with MU-MIMO Wi-Fi Beamforming Feedback](https://doi.org/10.1016/j.comnet.2024.111020) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CancerGPT: Few-shot Drug Pair Synergy Prediction using Large Pre-trained Language Models](https://arxiv.org/abs/2304.10946) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Interventions-based Few-Shot Named Entity Recognition](https://arxiv.org/abs/2305.01914) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Channel Phase Processing in Wireless Networks for Human Activity Recognition](https://doi.org/10.1016/j.iot.2023.100960) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLIP-guided Prototype Modulating for Few-shot Action Recognition](https://arxiv.org/abs/2303.02982) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLR-GAM: Contrastive Point Cloud Learning with Guided Augmentation and Feature Mapping](https://arxiv.org/abs/2302.14306) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

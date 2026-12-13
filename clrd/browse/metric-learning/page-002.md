@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cross Vision-RF Gait Re-identification with Low-cost RGB-D Cameras and mmWave Radars](https://arxiv.org/abs/2207.07896) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DAS: Densely-Anchored Sampling for Deep Metric Learning](https://arxiv.org/abs/2208.00119) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Metric Learning-Based Semi-Supervised Regression With Alternate Learning](https://doi.org/10.1109/icip46576.2022.9897939) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Metric Learning with Chance Constraints](https://arxiv.org/abs/2209.09060) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Denoising Multi-Similarity Formulation: A Self-paced Curriculum-Driven Approach for Robust Metric Learning](https://arxiv.org/abs/2211.11751) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,10 +195,8 @@
 | [Weakly Supervised Temporal Action Localization Using Deep Metric Learning](https://arxiv.org/abs/2001.07793) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepFashion2: A Versatile Benchmark for Detection, Pose Estimation, Segmentation and Re-Identification of Clothing Images](https://arxiv.org/abs/1901.07973) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automatic Spatially-aware Fashion Concept Discovery](https://arxiv.org/abs/1708.01311) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototypical Networks for Few-shot Learning](https://arxiv.org/abs/1703.05175) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [The iNaturalist Species Classification and Detection Dataset](https://arxiv.org/abs/1707.06642) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VGGFace2: A dataset for recognising faces across pose and age](https://arxiv.org/abs/1710.08092) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Matching Networks for One Shot Learning](https://arxiv.org/abs/1606.04080) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Datasets: CUB-200-2011, Cars196](https://openaccess.thecvf.com/content_CVPR_2019/papers/Do_A_Theoretically_Sound_Upper_Bound_on_the_Triplet_Loss_for_CVPR_2019_paper.pdf) | 2019 (hint) | Unknown | — | — | Candidate | — |
 | [Datasets: CUB-200-2011, Cars196, Holidays, Oxford buildings](https://arxiv.org/abs/1604.04994) | 2017 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Datasets: CUB-200-2011, Cars196, In-Shop Clothes](https://link.springer.com/content/pdf/10.1007%2F978-3-030-58583-9_23.pdf) | 2020 (hint) | Unknown | — | — | Candidate | — |

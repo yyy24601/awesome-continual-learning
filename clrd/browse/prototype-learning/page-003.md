@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing Dual Network Based Semi-Supervised Medical Image Segmentation with Uncertainty-Guided Pseudo-Labeling](https://doi.org/10.1016/j.knosys.2025.114454) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Early Alzheimer Disease Detection through Big Data and Ensemble Few-Shot Learning](https://arxiv.org/abs/2510.19282) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Few-Shot Classification of Benchmark and Disaster Imagery with ABHFA-Net](https://arxiv.org/abs/2510.18326) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Job Salary Prediction with Disentangled Composition Effect Modeling: A Neural Prototyping Approach](https://doi.org/10.1007/s11704-025-50421-0) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Federated Domain Generalization via Prompt Learning and Aggregation](https://arxiv.org/abs/2411.10063) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedHide: Federated Learning by Hiding in the Neighbors](https://arxiv.org/abs/2409.07808) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedMLP: Federated Multi-Label Medical Image Classification under Task Heterogeneity](https://arxiv.org/abs/2406.18995) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedRFQ: Prototype-Based Federated Learning with Reduced Redundancy, Minimal Failure, and Enhanced Quality](https://doi.org/10.1109/tc.2024.3353455) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

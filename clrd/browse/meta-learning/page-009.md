@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Moreau Envelope Approach for LQR Meta-Policy Estimation](https://arxiv.org/abs/2403.17364) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Empirical Investigation of Value-Based Multi-objective Reinforcement Learning for Stochastic Environments](https://arxiv.org/abs/2401.03163) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AnomalyDINO: Boosting Patch-based Few-shot Anomaly Detection with DINOv2](https://arxiv.org/abs/2405.14529) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Novel Benchmark for Few-Shot Semantic Segmentation in the Era of Foundation Models](https://arxiv.org/abs/2401.11311) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Any-Way Meta Learning](https://arxiv.org/abs/2401.05097) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Phone-based Distributed Ambient Temperature Measurement System with An Efficient Label-free Automated Training Strategy](https://doi.org/10.1109/tmc.2024.3399843) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Meta-Learning Based Optimization for Large Scale Wireless Systems](https://arxiv.org/abs/2407.01823) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning for Fast Adaptation in Intent Inferral on a Robotic Hand Orthosis for Stroke](https://arxiv.org/abs/2403.13147) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning for Neural Network-based Temporal Point Processes](https://arxiv.org/abs/2401.15846) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-learning for Positive-unlabeled Classification](https://arxiv.org/abs/2406.03680) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Learning for Resource Allocation in Uplink Multi-Active STAR-RIS-aided NOMA System](https://arxiv.org/abs/2401.07100) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta Learning in Bandits within Shared Affine Subspaces](https://arxiv.org/abs/2404.00688) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

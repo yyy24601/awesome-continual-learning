@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Meta-learning for Positive-unlabeled Classification](https://arxiv.org/abs/2406.03680) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning for Resource Allocation in Uplink Multi-Active STAR-RIS-aided NOMA System](https://arxiv.org/abs/2401.07100) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta Learning in Bandits within Shared Affine Subspaces](https://arxiv.org/abs/2404.00688) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning Linear Quadratic Regulators: A Policy Gradient MAML Approach for Model-free LQR](https://arxiv.org/abs/2401.14534) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning Loss Functions for Deep Neural Networks](https://arxiv.org/abs/2406.09713) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning Neural Procedural Biases](https://arxiv.org/abs/2406.07983) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -172,10 +175,7 @@
 | [A Simple Neural Attentive Meta-Learner](https://arxiv.org/abs/1707.03141) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Few-Shot Image Recognition by Predicting Parameters from Activations](https://arxiv.org/abs/1706.03466) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Meta-SGD: Learning to Learn Quickly for Few-Shot Learning](https://arxiv.org/abs/1707.09835) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks](https://arxiv.org/abs/1703.03400) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Prototypical Networks for Few-shot Learning](https://arxiv.org/abs/1703.05175) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Learning to Optimize](https://arxiv.org/abs/1606.01885) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Matching Networks for One Shot Learning](https://arxiv.org/abs/1606.04080) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [CAML: Fast Context Adaptation via Meta-Learning](https://arxiv.org/abs/1810.03642) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Learned optimizers that outperform SGD on wall-clock and validation loss](https://arxiv.org/abs/1810.10180) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Learning to Learn without Gradient Descent by Gradient Descent](http://proceedings.mlr.press/v70/chen17e/chen17e.pdf) | Unknown | Unknown | — | — | Candidate | — |

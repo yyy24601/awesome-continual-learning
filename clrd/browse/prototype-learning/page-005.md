@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ProtoExplorer: Interpretable Forensic Analysis of Deepfake Videos using Prototype Exploration and Refinement](https://arxiv.org/abs/2309.11155) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoKD: Learning from Extremely Scarce Data for Parasite Ova Recognition](https://arxiv.org/abs/2309.10210) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Proto-lm: A Prototypical Network-Based Framework for Built-in Interpretability in Large Language Models](https://arxiv.org/abs/2311.01732) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoNER: Few shot Incremental Learning for Named Entity Recognition using Prototypical Networks](https://arxiv.org/abs/2310.02372) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Exploring Feature Representation Learning for Semi-supervised Medical Image Segmentation](https://doi.org/10.1109/tnnls.2023.3296652) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature and Label Embedding Spaces Matter in Addressing Image Classifier Bias](https://arxiv.org/abs/2110.14336) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Reconnaissance: Efficient, Distributed, Class-Incremental Learning](https://arxiv.org/abs/2109.00150) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedProto: Federated Prototype Learning across Heterogeneous Clients](https://arxiv.org/abs/2105.00243) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

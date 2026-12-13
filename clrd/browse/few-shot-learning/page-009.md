@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Channel Phase Processing in Wireless Networks for Human Activity Recognition](https://doi.org/10.1016/j.iot.2023.100960) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLIP-guided Prototype Modulating for Few-shot Action Recognition](https://arxiv.org/abs/2303.02982) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLR-GAM: Contrastive Point Cloud Learning with Guided Augmentation and Feature Mapping](https://arxiv.org/abs/2302.14306) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clustered-patch Element Connection for Few-shot Learning](https://arxiv.org/abs/2304.10093) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CodeIE: Large Code Generation Models are Better Few-Shot Information Extractors](https://arxiv.org/abs/2305.05711) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Concept Discovery for Fast Adapatation](https://arxiv.org/abs/2301.07850) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [The Power of Scale for Parameter-Efficient Prompt Tuning](https://arxiv.org/abs/2104.08691) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Want To Reduce Labeling Cost? GPT-3 Can Help](https://arxiv.org/abs/2108.13487) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Shot Controlled Generation with Encoder-Decoder Transformers](https://arxiv.org/abs/2106.06411) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Closer Look at Few-Shot Crosslingual Transfer: The Choice of Shots Matters](https://arxiv.org/abs/2012.15682) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey on Machine Learning from Few Samples](https://arxiv.org/abs/2009.02653) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-Shot Event Detection with Prototypical Amortized Conditional Random Field](https://arxiv.org/abs/2012.02353) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

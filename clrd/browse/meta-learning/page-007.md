@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Regularizers: Learning Optimizers that can Regularize](https://arxiv.org/abs/2510.08968) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning the Geometric Mechanics of Robot Motion Using Gaussian Mixtures](https://arxiv.org/abs/2502.05309) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to control inexact Benders decomposition via reinforcement learning](https://arxiv.org/abs/2508.06700) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning To Defer To A Population With Limited Demonstrations](https://arxiv.org/abs/2510.19351) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to learn skill assessment for fetal ultrasound scanning](https://arxiv.org/abs/2512.23920) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Learn the Macroscopic Fundamental Diagram using Physics-Informed and meta Machine Learning techniques](https://doi.org/10.1016/j.trc.2026.105707) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [PlatMetaX: An Integrated MATLAB platform for Meta-Black-Box Optimization](https://arxiv.org/abs/2503.22722) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PointMAC: Meta-Learned Adaptation for Robust Test-Time Point Cloud Completion](https://arxiv.org/abs/2510.10365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [POLARIS: Is Multi-Agentic Reasoning the Next Wave in Engineering Self-Adaptive Systems?](https://arxiv.org/abs/2512.04702) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Practical machine learning is learning on small samples](https://arxiv.org/abs/2501.01836) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Predicting kernel regression learning curves from only raw data statistics](https://arxiv.org/abs/2510.14878) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Privacy-Preserving Methods for Bug Severity Prediction](https://arxiv.org/abs/2506.22752) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

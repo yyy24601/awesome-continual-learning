@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evaluation of Few-Shot Learning Methods for Kidney Stone Type Recognition in Ureteroscopy](https://arxiv.org/abs/2505.17921) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluation of the Automated Labeling Method for Taxonomic Nomenclature Through Prompt-Optimized Large Language Model](https://arxiv.org/abs/2503.10662) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evolution imposes an inductive bias that alters and accelerates learning dynamics](https://arxiv.org/abs/2505.10651) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expanding Relevance Judgments for Medical Case-based Retrieval Task with Multimodal LLMs](https://arxiv.org/abs/2506.17782) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ExpertGenQA: Open-ended QA generation in Specialized Domains](https://arxiv.org/abs/2503.02948) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expert-Guided Explainable Few-Shot Learning for Medical Image Diagnosis](https://arxiv.org/abs/2509.08007) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Online Meta-Learning Channel Autoencoder for Dynamic End-to-end Physical Layer Optimization](https://arxiv.org/abs/2501.01608) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Dataless Training of Neural Networks](https://arxiv.org/abs/2510.25962) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On The Impact of Merge Request Deviations on Code Review Practices](https://arxiv.org/abs/2506.08860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimized Weight Initialization on the Stiefel Manifold for Deep ReLU Neural Networks](https://arxiv.org/abs/2509.00362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing Large Language Models for Detecting Symptoms of Comorbid Depression or Anxiety in Chronic Diseases: Insights from Patient Messages](https://arxiv.org/abs/2503.11384) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ORPP: Self-Optimizing Role-playing Prompts to Enhance Language Model Capabilities](https://arxiv.org/abs/2506.02480) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

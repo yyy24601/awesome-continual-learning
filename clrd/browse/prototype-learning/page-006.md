@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedProto: Federated Prototype Learning across Heterogeneous Clients](https://arxiv.org/abs/2105.00243) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Emotion Recognition in Conversation with Sequential Prototypical Networks](https://arxiv.org/abs/2109.09366) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Lifelong Learning](https://arxiv.org/abs/2103.00991) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot NLU with Vector Projection Distance and Abstract Triangular CRF](https://doi.org/10.1007/978-3-030-88480-2_40) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -59,4 +60,3 @@
 | [Zero-shot Node Classification with Decomposed Graph Prototype Network](https://doi.org/10.1145/3447548.3467230) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prevalence of Neural Collapse during the Terminal Phase of Deep Learning Training](https://doi.org/10.1073/pnas.2015509117) | 2020 | Proceedings of the National Academy of Sciences | — | — | Metadata verified | metadata_api |
 | [A Closer Look at Few-shot Classification](https://arxiv.org/abs/1904.04232) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototypical Networks for Few-shot Learning](https://arxiv.org/abs/1703.05175) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

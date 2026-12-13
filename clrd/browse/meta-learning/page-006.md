@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Deep Reinforcement Learning-Assisted Component Auto-Configuration of Differential Evolution Algorithm for Constrained Optimization: A Foundation Model](https://arxiv.org/abs/2509.11016) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Unrolled Meta-Learning for Multi-Coil and Multi-Modality MRI with Adaptive Optimization](https://arxiv.org/abs/2505.11518) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting Actionable Requests and Offers on Social Media During Crises Using LLMs](https://arxiv.org/abs/2504.16144) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detecting Sockpuppetry on Wikipedia Using Meta-Learning](https://doi.org/10.18653/v1/2025.acl-long.1083) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiffCoord: Differentiable Coordination for Distributed Multi-Agent Trajectory Optimization](https://arxiv.org/abs/2509.01630) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiable Semantic Meta-Learning Framework for Long-Tail Motion Forecasting in Autonomous Driving](https://arxiv.org/abs/2511.06649) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Learning Linear Regression with Low-Rank Tasks in-Context](https://arxiv.org/abs/2510.04548) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Low-Dimensional Embeddings for Black-Box Optimization](https://arxiv.org/abs/2505.01112) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Point Cloud Representations with Pose Continuity for Depth-Based Category-Level 6D Object Pose Estimation](https://arxiv.org/abs/2508.14358) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Regularizers: Learning Optimizers that can Regularize](https://arxiv.org/abs/2510.08968) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning the Geometric Mechanics of Robot Motion Using Gaussian Mixtures](https://arxiv.org/abs/2502.05309) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to control inexact Benders decomposition via reinforcement learning](https://arxiv.org/abs/2508.06700) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

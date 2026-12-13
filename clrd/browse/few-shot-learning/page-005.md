@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Optimized Weight Initialization on the Stiefel Manifold for Deep ReLU Neural Networks](https://arxiv.org/abs/2509.00362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimizing Large Language Models for Detecting Symptoms of Comorbid Depression or Anxiety in Chronic Diseases: Insights from Patient Messages](https://arxiv.org/abs/2503.11384) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ORPP: Self-Optimizing Role-playing Prompts to Enhance Language Model Capabilities](https://arxiv.org/abs/2506.02480) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Overcoming Labelled Data Scarcity for Defect Classification in Scanning Tunneling Microscopy](https://arxiv.org/abs/2506.01678) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Patch-based Memory Gate Model in Time Series Foundation Model](https://arxiv.org/abs/2509.18751) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Patent Figure Classification using Large Vision-language Models](https://arxiv.org/abs/2501.12751) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [A Strong Baseline for Molecular Few-Shot Learning](https://arxiv.org/abs/2404.02314) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Few-Shot Learning for Biomedical Time Series](https://arxiv.org/abs/2405.02485) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Few-Shot Learning on Graphs: from Meta-Learning to Pre-Training and Prompt Learning](https://arxiv.org/abs/2402.01440) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Unified Manifold Similarity Measure Enhancing Few-Shot, Transfer, and Reinforcement Learning in Manifold-Distributed Datasets](https://arxiv.org/abs/2408.07095) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Auto-Demo Prompting: Leveraging Generated Outputs as Demonstrations for Enhanced Batch Prompting](https://arxiv.org/abs/2410.01724) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automate Knowledge Concept Tagging on Math Questions with LLMs](https://arxiv.org/abs/2403.17281) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
