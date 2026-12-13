@@ -4,10 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [&quot;OK Aura, Be Fair With Me&quot;: Demographics-Agnostic Training for Bias Mitigation in Wake-up Word Detection](https://arxiv.org/abs/2604.05830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OneComp: One-Line Revolution for Generative AI Model Compression](https://arxiv.org/abs/2603.28845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Prior, Every Encoder: Distilling Where to Look into Histopathology MIL](https://arxiv.org/abs/2611.39859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One-shot federated unsupervised domain adaptation with Smoothed Knowledge Distillation and teacher refinement](https://doi.org/10.1016/j.engappai.2026.113946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OneTrans-V2: Unifying Retrieval, Pre-rank, and Fine-rank with One Transformer in Industrial Recommender](https://arxiv.org/abs/2609.28589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Hardware-Aware Design and Optimization of Edge Intelligence](https://doi.org/10.1109/mdat.2023.3307558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Mitigation of Subliminal Learning in Large Language Models](https://arxiv.org/abs/2609.22215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +200,7 @@
 | [S$^3$Geo: Structure-Semantic Synergistic Learning for Cross-View Geo-Localization](https://arxiv.org/abs/2610.11608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAD-LoRA: Spectral Alignment for Low-Rank Knowledge Distillation](https://arxiv.org/abs/2607.04306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safeguarding Text-to-Image Generative Models Against Unauthorized Knowledge Distillation](https://arxiv.org/abs/2605.22060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAFE-KD: Risk-Controlled Early-Exit Distillation for Vision Backbones](https://arxiv.org/abs/2602.03043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAFE-SVD: Sensitivity-Aware Fidelity-Enforcing SVD for Physics Foundation Models](https://arxiv.org/abs/2605.17985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Safety-Potential Pruning for Enhancing Safety Prompts Against VLM Jailbreaking Without Retraining](https://arxiv.org/abs/2603.14219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAGE: Efficient Protected Vision-Language Inference on Smart Glasses](https://arxiv.org/abs/2610.14089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

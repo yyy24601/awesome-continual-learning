@@ -4,11 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Machine-State Embeddings as an Operational Coordinate System for Accelerator Operation](https://doi.org/10.1103/d1b7-qdcm) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MacroNet minimal source release](https://doi.org/10.5281/zenodo.24965024) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [MAEM: Mitigating Recency Bias via a Replay-Free, Capacity-Controlled Dynamic Mixture of Experts for Class-Incremental Graph Learning](https://arxiv.org/abs/2610.20238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MAGE: Meta-path Adaptive Graph Evidence for Transferable Multimodal Graph Learning](https://arxiv.org/abs/2611.20449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Magic-Informed Quantum Architecture Search](https://arxiv.org/abs/2605.03932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Magnetic crystal generation with site-resolved magnetic moments via Gaussian-mixture retargeting and finite-budget yield prediction](https://arxiv.org/abs/2610.37222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAGPrompt: Message-Adaptive Graph Prompt Tuning for Graph Neural Networks](https://arxiv.org/abs/2602.05567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MailRail: Mitigating Incast Congestion with User-Space, Node-Based Flow Control](https://arxiv.org/abs/2610.22890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +199,8 @@
 | [One Rule to Bring Them All: Investigating Transport Connectivity in Public Transport Route Generation for Equitable Access](https://arxiv.org/abs/2602.15053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-Shot Federated Graph Learning via High-Fidelity Proxies and Transferability-Guided Collaboration](https://arxiv.org/abs/2611.12131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Halting vs Converging in Recurrent Graph Neural Networks](https://arxiv.org/abs/2604.25551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Improving Graph Neural Networks for QSAR by Pre-training on Extended-Connectivity Fingerprints](https://arxiv.org/abs/2605.10722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Bayesian Node Classification on Inductive Graphs under Distribution Shift](https://arxiv.org/abs/2609.13655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On-Meter Graph Machine Learning: A Case Study of PV Power Forecasting for Grid Edge Intelligence](https://arxiv.org/abs/2604.19800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Preserving Geometrical Invariance for Superpixel Image Classification using Graph Transformer](https://arxiv.org/abs/2607.04262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Sparse Graph Limits for Neural Combinatorial Optimization](https://arxiv.org/abs/2611.01069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

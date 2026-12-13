@@ -4,10 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [OneQuery: Unified Sequence-to-Structure Generation for Multilingual E-commerce Query Understanding](https://arxiv.org/abs/2611.33653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [One Ring to Rule Them All: Unifying Group-Based RL via Dynamic Power-Mean Geometry](https://arxiv.org/abs/2601.22521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Sample to Rule Them All: Extreme Data Efficiency in Multidiscipline Reasoning with Reinforcement Learning](https://arxiv.org/abs/2601.03111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One-Step Bellman Alignment Enables Provably Efficient Transfer in Online RL](https://arxiv.org/abs/2601.21924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Action-Stacking Improves Reinforcement Learning Performance for Air Traffic Control](https://doi.org/10.2514/6.2026-2746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Adaptive Reinforcement Learning with Echo State Networks for Non-Stationary Dynamics](https://arxiv.org/abs/2602.06326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Causal Kalman Filtering for Stable and Effective Policy Optimization](https://arxiv.org/abs/2602.10609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +200,7 @@
 | [Quantum Nonlinearity for Optical Neural Computing](https://arxiv.org/abs/2601.01690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum reinforcement learning-based active flow control](https://arxiv.org/abs/2601.17801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Reinforcement Learning with Transformers for the Capacitated Vehicle Routing Problem](https://arxiv.org/abs/2602.05920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quark Medical Alignment: A Holistic Multi-Dimensional Alignment and Collaborative Optimization Paradigm](https://arxiv.org/abs/2602.11661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quenching Speculation in Quantum Markets via Entangled Neural Traders](https://arxiv.org/abs/2602.06367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QuRL: Efficient Reinforcement Learning with Quantized Rollout](https://arxiv.org/abs/2602.13953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Qwen3-Coder-Next Technical Report](https://arxiv.org/abs/2603.00729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

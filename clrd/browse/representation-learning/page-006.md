@@ -4,9 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Integrating Color Histogram Analysis and Convolutional Neural Network for Skin Lesion Classification](https://doi.org/10.1016/j.compbiomed.2024.109250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating Latent Block Models into Variational Autoencoders for Disentangled Representation Learning](https://arxiv.org/abs/2611.20253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inter-domain Inference for Gaussian Process Variational Autoencoders](https://arxiv.org/abs/2612.15755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable and Sparse Linear Attention with Decoupled Membership-Subspace Modeling via MCR2 Objective](https://arxiv.org/abs/2601.17042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Cross-Network Attention for Resting-State fMRI Representation Learning](https://arxiv.org/abs/2603.00786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable generative graph attention for representation learning and reconstruction of multimodal neuroimaging data](https://arxiv.org/abs/2612.02691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +201,6 @@
 | [Mind the Privileged-to-Camera Gap: Actor-Centric Sidecar Supervision for Camera-First Open-Loop Waypoint Prediction](https://arxiv.org/abs/2606.20772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimal Sufficient Representations for Self-interpretable Deep Neural Networks](https://arxiv.org/abs/2603.24041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mining Electronic Health Records to Investigate Effectiveness of Ensemble Deep Clustering](https://arxiv.org/abs/2604.07085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MIPIC: Matryoshka Representation Learning via Self-Distilled Intra-Relational and Progressive Information Chaining](https://arxiv.org/abs/2604.24374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Missing-by-Design: Certifiable Modality Deletion for Revocable Multimodal Sentiment Analysis](https://arxiv.org/abs/2602.16144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Missing No More: Dictionary-Guided Cross-Modal Image Fusion under Missing Infrared](https://arxiv.org/abs/2603.08018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

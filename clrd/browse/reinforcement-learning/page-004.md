@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bellman Residual Minimization for Control: Geometry, Stationarity, and Convergence](https://arxiv.org/abs/2601.18840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarks Don&#x27;t Talk Back: Learning Through Self-Disagreement](https://arxiv.org/abs/2611.17563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Better Rankers, Worse Retrievers: The Hidden Cost of RL Post-Training in Generative Recommendation](https://arxiv.org/abs/2611.22838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Accuracy: Evaluating Visual Grounding In Multimodal Medical Reasoning](https://arxiv.org/abs/2603.03437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Affinity: A Benchmark of 1D, 2D, and 3D Methods Reveals Critical Trade-offs in Structure-Based Drug Design](https://arxiv.org/abs/2601.14283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Alignment: Expanding Reasoning Capacity via Manifold-Reshaping Policy Optimization](https://arxiv.org/abs/2602.02545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Binary: Turning Partial Success into Dense Verifiable Rewards for Reinforcement Learning in Code Generation](https://arxiv.org/abs/2601.03525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -45,7 +49,6 @@
 | [Bookkeeping Is Not Judgement: EJBench, an Engineering Judgement Benchmark Built from a Conjugate Heat Transfer Design Campaign](https://arxiv.org/abs/2611.21707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting ASR Robustness via Test-Time Reinforcement Learning with Audio-Text Semantic Rewards](https://arxiv.org/abs/2603.05231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting deep Reinforcement Learning using pretraining with Logical Options](https://arxiv.org/abs/2603.06565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boosting Deep Reinforcement Learning with Semantic Knowledge for Robotic Manipulators](https://doi.org/10.3390/robotics14070086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting LLM Reasoning via Human-Inspired Reward Shaping](https://arxiv.org/abs/2602.04265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Maximum Entropy Reinforcement Learning via One-Step Flow Matching](https://arxiv.org/abs/2602.01606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bootstrapping Code Translation with Weighted Multilanguage Exploration](https://arxiv.org/abs/2601.03512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -63,7 +66,7 @@
 | [Bridging Policy and Real-World Dynamics: LLM-Augmented Rebalancing for Shared Micromobility Systems](https://arxiv.org/abs/2603.00176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Simulation-to-Reality Gap in Reinforcement Learning-Based Autonomous Robot Navigation](https://doi.org/10.5281/zenodo.21791119) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Bridging the Terminology Gap: A Data-Centric Alignment Framework for Multilingual Translation in Cross-Border Corporation](https://arxiv.org/abs/2611.19858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging vision-language reasoning and learned control for legged navigation in the wild](https://doi.org/10.1126/scirobotics.aee1549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging vision-language reasoning and learned control for legged navigation in the wild](https://doi.org/10.1126/scirobotics.aee1549) | 2026 | Science Robotics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Broad-Persistent Advising in Interactive Reinforcement Learning via Latent State Encoding](https://arxiv.org/abs/2611.13712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building Autonomous GUI Navigation via Agentic-Q Estimation and Step-Wise Policy Optimization](https://arxiv.org/abs/2602.13653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building World Models from Intrinsic Motivation](https://arxiv.org/abs/2611.13113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -138,7 +141,7 @@
 | [CODE-SHARP: Continuous Open-ended Discovery and Evolution of Skills as Hierarchical Reward Programs](https://arxiv.org/abs/2602.10085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cognition to Control - Multi-Agent Learning for Human-Humanoid Collaborative Transport](https://arxiv.org/abs/2603.03768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cognitive Multi-Agent Search and Rescue: Language-Grounded Hierarchical Reinforcement Learning for Collaborative Robotics](https://arxiv.org/abs/2611.13161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cognitive Platform Engineering for Autonomous Cloud Operations](https://doi.org/10.5120/ijca2026926213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cognitive Platform Engineering for Autonomous Cloud Operations](https://doi.org/10.5120/ijca2026926213) | 2026 | International Journal of Computer Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CoINS: Counterfactual Interactive Navigation via Skill-Aware VLM](https://arxiv.org/abs/2601.03956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Co-jump: Cooperative Jumping with Quadrupedal Robots via Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2602.10514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoLF: Learning Consistent Leader-Follower Policies for Vision-Language-Guided Multi-Robot Cooperative Transport](https://arxiv.org/abs/2602.07776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [CoopDistill: Equilibrium-Guided Multi-Agent Policy Distillation for Cooperative Driving](https://arxiv.org/abs/2611.21069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cooperative-Competitive Team Play of Real-World Craft Robots](https://arxiv.org/abs/2602.21119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cooperative Edge Caching with Large Language Model in Wireless Networks](https://arxiv.org/abs/2602.13307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cooperative UAV and Ground Station for Robust MEC of Dynamic Aquatic IoT: A Generative AI-Enhanced Approach](https://arxiv.org/abs/2611.24466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coordinated Offloading: Cooperative Multi-Agent Reinforcement Learning for the Edge-Cloud Continuum](https://arxiv.org/abs/2611.25932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CORE: Code-based Inverse Self-Training Framework with Graph Expansion for Virtual Agents](https://arxiv.org/abs/2601.02201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

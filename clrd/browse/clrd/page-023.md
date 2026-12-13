@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Continual Learning With Quasi-Newton Methods](https://arxiv.org/abs/2503.19939) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Learning with Query-Only Attention](https://arxiv.org/abs/2510.00365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Learning with Support Boundary Experience Blending](https://arxiv.org/abs/2507.23534) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continually Adding New Languages to Multilingual Language Models](https://arxiv.org/abs/2509.11414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continually Evolving Skill Knowledge in Vision Language Action Model](https://arxiv.org/abs/2511.18085) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -61,7 +59,6 @@
 | [Data-driven RF Tomography via Cross-modal Sensing and Continual Learning](https://arxiv.org/abs/2508.11654) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Data Efficiency and Transfer Robustness in Biomedical Image Segmentation: A Study of Redundancy and Forgetting with Cellpose](https://arxiv.org/abs/2511.04803) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Data Encryption Battlefield: A Deep Dive into the Dynamic Confrontations in Ransomware Attacks](https://arxiv.org/abs/2504.20681) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Data-Free Class-Incremental Gesture Recognition with Prototype-Guided Pseudo Feature Replay](https://arxiv.org/abs/2505.20049) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Data-Free Continual Learning of Server Models in Model-Heterogeneous Cloud-Device Collaboration](https://arxiv.org/abs/2509.25977) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Data Heterogeneity and Forgotten Labels in Split Federated Learning](https://arxiv.org/abs/2511.09736) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Data Mixing Agent: Learning to Re-weight Domains for Continual Pre-training](https://arxiv.org/abs/2507.15640) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +201,6 @@
 | [Enhancing Human-Robot Collaboration through Existing Guidelines: A Case Study Approach](https://arxiv.org/abs/2503.16436) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Enhancing knowledge retention for continual learning with domain-specific adapters and features gating](https://arxiv.org/abs/2504.08613) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Enhancing Memory Recall in LLMs with Gauss-Tin: A Hybrid Instructional and Gaussian Replay Approach](https://arxiv.org/abs/2508.09510) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Enhancing Neural Adaptive Wireless Video Streaming via Lower-Layer Information Exposure and Online Tuning](https://arxiv.org/abs/2501.01044) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Enhancing Pre-Trained Model-Based Class-Incremental Learning through Neural Collapse](https://arxiv.org/abs/2504.18437) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Enhancing QoS in Edge Computing through Federated Layering Techniques: A Pathway to Resilient AI Lifelong Learning Systems](https://arxiv.org/abs/2507.20444) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

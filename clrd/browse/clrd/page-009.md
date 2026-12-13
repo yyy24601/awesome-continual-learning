@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SLAYER: Spike Layer Error Reassignment in Time](https://proceedings.neurips.cc/paper_files/paper/2018/hash/82f2b308c3b01637c607ce05f52a2fed-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [A deep hierarchical approach to lifelong learning in minecraft](https://arxiv.org/abs/1604.07255) | 2017 | AAAI | A | A&#42; | Metadata verified | curated_label |
+| [Continual Learning Through Synaptic Intelligence](https://proceedings.mlr.press/v70/zenke17a.html) | 2017 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual learning with deep generative replay](https://proceedings.neurips.cc/paper_files/paper/2017/hash/0efbe98067c6c73dba1250d2beaa81f9-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continuous Adaptation via Meta-Learning in Nonstationary and Competitive Environments](https://arxiv.org/abs/1710.03641) | 2017 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Differentiable Programs with Neural Libraries](https://proceedings.mlr.press/v70/gaunt17a.html) | 2017 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -112,6 +115,7 @@
 | UC-OWOD: Unknown-Classified Open World Object Detection | Unknown | ECCV | B | A&#42; | Candidate | curated_label |
 | [&#96;WA&#96;: Maintaining Discrimination and Fairness in Class Incremental Learning. CVPR2020](https://arxiv.org/abs/1911.07053) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
 | [A Stationary (and Therefore Compatible) Representation is All You Need](https://doi.org/10.1109/tpami.2026.3692279) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
+| [Data-Free Class-Incremental Gesture Recognition with Prototype-Guided Pseudo Feature Replay](https://doi.org/10.1109/tip.2026.3671627) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Reasoning Segmentation for Open-World MLLMs without Catastrophic Forgetting](https://doi.org/10.1007/s11263-026-03118-1) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | metadata_api |
 | [TempRetriever: Fusion-based Temporal Dense Passage Retrieval for Time-Sensitive Questions](https://dl.acm.org/doi/10.1145/3773966.3777938) | 2026 | WSDM | B | A | Candidate | curated_label |
 | [Unsupervised Continual Clustering via Forward-Backward Knowledge Distillation](https://link.springer.com/chapter/10.1007/978-3-032-37657-2_4) | 2026 | ECML PKDD | B | A | Candidate | curated_label |
@@ -200,7 +204,3 @@
 | [Dealing with Unknowns in Continual Learning for End-to-end Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2022-11139) | 2022 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [DEMix Layers: Disentangling Domains for Modular Language Modeling](https://arxiv.org/abs/2108.05036) | 2022 | NAACL | B | A | Metadata verified | curated_label |
 | [FeTrIL: Feature Translation for Exemplar-Free Class-Incremental Learning](https://arxiv.org/abs/2211.13131) | 2022 | WACV | — | A | Metadata verified | curated_label |
-| [Few-Shot Class-Incremental Learning by Sampling Multi-Phase Tasks](https://arxiv.org/abs/2203.17030) | 2022 | TPAMI | A | — | Metadata verified | curated_label |
-| [Incremental Learning for RNN-Transducer Based Speech Recognition Models](https://doi.org/10.21437/interspeech.2022-10795) | 2022 | INTERSPEECH | B | A | Metadata verified | metadata_api |
-| [Knowledge Capture and Replay for Continual Learning](https://arxiv.org/abs/2012.06789) | 2022 | WACV | — | A | Metadata verified | curated_label |
-| [Lifelong Pretraining: Continually Adapting Language Models to Emerging Corpora](https://arxiv.org/abs/2110.08534) | 2022 | NAACL | B | A | Metadata verified | curated_label |

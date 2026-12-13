@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Provably Efficient Self-Calibrating Quantum Fault Tolerance](https://arxiv.org/abs/2608.05686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Provably Sub-Linear Two-Timescale NeuroEvolution with Online Plasticity](https://arxiv.org/abs/2606.20817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PROVINCE-LEVEL WHEAT YIELD PREDICTION IN TÜRKİYE: A COMPARISON OF STATIC, ADAPTIVE, AND ONLINE MACHINE LEARNING MODELS](https://avesis.cu.edu.tr/publication/details/13c276db-5858-47d9-b25e-4f093bf2aa05/oai) | 2026 | Cukurova University - AVESIS | — | — | Metadata verified | metadata_api |
 | [Pure Tail Constraints for Online Problems](https://arxiv.org/abs/2609.35337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quality or Quantity? Error-Informed Selective Online Learning with Gaussian Processes in Multi-Agent Systems: Extended Version](https://arxiv.org/abs/2601.14275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [A Biologically Interpretable Cognitive Architecture for Online Structuring of Episodic Memories into Cognitive Maps](https://arxiv.org/abs/2510.03286) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Broader View of Thompson Sampling](https://arxiv.org/abs/2510.07208) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Action-Increment-Constrained Policy Optimization for Smooth Online Adaptive Critic Flight Control with Actuator Rate Constraints and Low Computational Complexity (extended version with Ultimate Uniform Boundedness analysis)](https://arxiv.org/abs/2507.04346) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ActPC-Geom: Towards Scalable Online Neural-Symbolic Learning via Accelerating Active Predictive Coding with Information Geometry &amp; Diverse Cognitive Mechanisms](https://arxiv.org/abs/2501.04832) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Curationary Tale: Logarithmic Regret in DeFi Lending via Dynamic Pricing](https://arxiv.org/abs/2503.18237) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

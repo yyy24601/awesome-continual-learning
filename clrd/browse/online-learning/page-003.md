@@ -5,7 +5,6 @@
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
 | [Designing Human-GenAI Interaction for cMOOC Discussion Facilitation: Effects of a Collaborative AI-in-the-Loop Workflow on Social and Cognitive Presence](https://arxiv.org/abs/2603.29285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DexTele: A Dual-Arm Dexterous Teleoperation System Based on Motion Retargeting and Adaptive Force Control](https://doi.org/10.1109/icra57385.2026.11695926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Digital Competence and Online Learning Readiness among Generation Z Students in Ho Chi Minh City: Implications for Digital Education Transformation](https://doi.org/10.2991/978-94-6239-893-1_15) | 2026 | Advances in Social Science, Education and Humanities Research/Advances in social science, education and humanities research | — | — | Metadata verified | metadata_api |
 | [Digital Twin-Based Beamforming for Interference Mitigation in AF Relay MIMO Systems](https://arxiv.org/abs/2602.22991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dimension-Optimal Dynamic Regret in Exp-Concave Online Learning](https://arxiv.org/abs/2610.20187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -44,7 +43,7 @@
 | [Efficient Online Conformal Selection with Limited Feedback](https://arxiv.org/abs/2605.14953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Online Learning in Interacting Particle Systems](https://arxiv.org/abs/2602.20875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Online Proportional Sampling with Applications to Smoothed Online Learning](https://arxiv.org/abs/2607.10963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Online Robotic Reinforcement Learning with Explicit Manifold Alignment](https://doi.org/10.1109/lra.2026.3728323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Online Robotic Reinforcement Learning with Explicit Manifold Alignment](https://doi.org/10.1109/lra.2026.3728323) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Policy Adaptation for Voltage Control Under Unknown Topology Changes](https://arxiv.org/abs/2602.10355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Receding Horizon Control for Stabilizing 2D Navier--Stokes Flows with Finitely Many Localized Actuators and POD Acceleration](https://arxiv.org/abs/2604.15846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E-Learning Strategies in Higher Education and Academic Performance Based on Artificial intelligence: Comparing the Synchronous and Asynchronous Online Learning](https://doi.org/10.56830/cnkn9070) | 2026 | International Journal of Green Management and Business Studies | — | — | Metadata verified | metadata_api |
@@ -124,7 +123,6 @@
 | [High-Probability Minimax Adaptive Estimation in Besov Spaces via Online-to-Batch](https://arxiv.org/abs/2602.11747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [History-aware adaptive reduced-order models via incremental singular value decomposition](https://arxiv.org/abs/2605.28684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HOBA: Hierarchical On-Policy Bidding Agents for Adaptive Online Advertising](https://doi.org/10.1145/3770855.3818435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How to check in continually over 4,000 days on an online learning platform? An empirical experience and a practical solution](https://doi.org/10.1109/icdel65868.2025.11193488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [H-RADIS: An Adaptive Edge-Centric Lightweight Framework for Real-Time Multi-Stream Anomaly Detection in Smart Building IoT Systems](https://doi.org/10.53560/ppasa%2863-3%29720) | 2026 | Proceedings of Pakistan Academy of Sciences A Physical and Computational Sciences | — | — | Metadata verified | metadata_api |
 | [Human-in-the-Loop Contextual Bandits for Short-Term Rental Dynamic Pricing: Structural Equivalence of Historical Warm-Up and Approval-Gated Live Learning](https://arxiv.org/abs/2606.02595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid Active-Online Learning Framework for Label-Efficient Concept Drift Adaptation in Optical Network Failure Detection](https://arxiv.org/abs/2606.30322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [Lodestar: An Online-Learning LLM Inference Router](https://arxiv.org/abs/2606.00946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Longitudinal Learner Participation Profiling in Online Learning: Heterogeneous Consensus Clustering under Unequal Observation Windows](https://arxiv.org/abs/2610.17494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lower Bounds for Linear-Oracle Online Learning](https://arxiv.org/abs/2609.38375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine learning of quantum data using optimal similarity measurements](https://arxiv.org/abs/2602.23501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MA-FPPO: Multi-Agent Flow-Pretrained Policy Optimization](https://arxiv.org/abs/2609.32594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

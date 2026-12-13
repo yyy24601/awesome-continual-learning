@@ -4,9 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Segment-Level Mandarin Chinese Speech-Based Cognitive Impairment Detection via an Autoencoder with Contrastive Learning](https://arxiv.org/abs/2606.19996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Selecting Feature Interactions for Generalized Additive Models by Distilling Foundation Models](https://arxiv.org/abs/2604.13332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Conditioned Denoising for Atomistic Representation Learning](https://arxiv.org/abs/2603.17196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Distillation of Hidden Layers for Masked Self-Supervised Representation Learning](https://arxiv.org/abs/2603.15553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Predictive Representation for Autonomous UAV Object-Goal Navigation](https://arxiv.org/abs/2604.21130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised feature representation learning for optical inspection images of power equipment](https://doi.org/10.1117/12.3138014) | 2026 | Unknown | — | — | Metadata verified | — |
@@ -139,7 +136,7 @@
 | [SUP-MCRL: Subject-aware Unified Pseudo-feature Coded Multimodal Contrastive Representation Learning for EEG Visual Decoding](https://arxiv.org/abs/2606.16615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Suppressed Visual Representations Resurge via Knowledge Internalization in Multimodal Reinforcement Learning](https://arxiv.org/abs/2612.11472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SurgPhase: Time efficient pituitary tumor surgery phase recognition via an interactive web platform](https://arxiv.org/abs/2603.24897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Survey on Remote Sensing Scene Classification: From Traditional Methods to Large Generative AI Models](https://doi.org/10.1007/s44443-026-00694-7) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Survey on Remote Sensing Scene Classification: From Traditional Methods to Large Generative AI Models](https://doi.org/10.1007/s44443-026-00694-7) | 2026 | Journal of King Saud University Computer and Information Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SVC 2026: the Second Multimodal Deception Detection Challenge and the First Domain Generalized Remote Physiological Measurement Challenge](https://arxiv.org/abs/2604.05748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synergistic Dual-Branch Adaptation for Multi-modal Generalized Category Discovery](https://arxiv.org/abs/2606.21446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synergizing Deep Learning and Biological Heuristics for Extreme Long-Tail White Blood Cell Classification](https://arxiv.org/abs/2603.16249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +201,6 @@
 | [Thinking Wrong in Silence: Backdoor Attacks on Continuous Latent Reasoning](https://arxiv.org/abs/2604.00770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [This Looks Distinctly Like That: Grounding Interpretable Recognition in Stiefel Geometry against Neural Collapse](https://arxiv.org/abs/2603.08374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TIACam: Text-Anchored Invariant Feature Learning with Auto-Augmentation for Camera-Robust Zero-Watermarking](https://arxiv.org/abs/2602.18863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TIFO: Time-Invariant Frequency Operator for Stationarity-Aware Representation Learning in Time Series](https://arxiv.org/abs/2602.17122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Time-Archival Camera Virtualization for Sports and Visual Performances](https://arxiv.org/abs/2602.15181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TimeSAF: Towards LLM-Guided Semantic Asynchronous Fusion for Time Series Forecasting](https://arxiv.org/abs/2604.12648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

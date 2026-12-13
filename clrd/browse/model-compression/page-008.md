@@ -4,10 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [TinyML-Enabled Edge Processing for Multilingual Voice-Based Legal Advisory Systems](https://doi.org/10.1201/9781003756033-13) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
-| [TinyNeRV: Compact Neural Video Representations via Capacity Scaling, Distillation, and Low-Precision Inference](https://doi.org/10.1109/access.2026.3735991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TIP: Token Importance in On-Policy Distillation](https://arxiv.org/abs/2604.14084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TKRL: Targeted Knowledge Rectification Learning Against Teacher-Originated Defects in Domain Continual Segmentation](https://doi.org/10.1109/jbhi.2026.3656447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TM-BSN: Triangular-Masked Blind-Spot Network for Real-World Self-Supervised Image Denoising](https://arxiv.org/abs/2604.04484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Token-level Response-visual Attention Guidance for Multimodal LLMs Knowledge Distillation](https://arxiv.org/abs/2607.02593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ToolFG: Towards Well-Grounded Fine-Grained Image Classification](https://arxiv.org/abs/2606.02518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -46,7 +42,6 @@
 | [UCBound-Net: Uncertainty-Guided Boundary-Aware Continual Learning for Domain-Incremental Ultrasound Segmentation](https://arxiv.org/abs/2608.01518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UIEv2: Organizational Grammar of Biological Emergence](https://doi.org/10.5281/zenodo.19825122) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Ultra-Lightweight 3D Medical Image Segmentation via Knowledge Distillation in Label-Scarce Domains](https://arxiv.org/abs/2611.10033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UME: A Unified Meta-Generalization Framework for Cross-Domain ETA](https://doi.org/10.1145/3770855.3818500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Continual Learning for 2D XRD Interpretation Using Simulated and Experimental Data](https://doi.org/10.5281/zenodo.25021637) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Uncertainty-Aware Knowledge Distillation for Multimodal Large Language Models](https://arxiv.org/abs/2603.21426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Trajectory Forecasting from Imperfect Tracking](https://arxiv.org/abs/2608.30899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -137,6 +132,11 @@
 | [Zone of Proximal Policy Optimization: Teacher in Prompts, Not Gradients](https://arxiv.org/abs/2606.18216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ZooClaw-FashionSigLIP2: Distilled Fine-tuning for Robust Fashion Retrieval](https://arxiv.org/abs/2606.27708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ZOPGA-KD: Zeroth Order PGA Guided Data Free Knowledge Distillation](https://arxiv.org/abs/2611.00908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BreathAI: Transfer Learning-Based Thermal Imaging for Automated Breathing Pattern Recognition](https://doi.org/10.1109/icip55913.2025.11084681) | 2025 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Edge Deep Learning in Computer Vision and Medical Diagnostics: A Comprehensive Survey](https://doi.org/10.1007/s10462-024-11033-5) | 2025 | Artificial Intelligence Review | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [End-to-End Simultaneous Dysarthric Speech Reconstruction with Frame-Level Adaptor and Multiple Wait-k Knowledge Distillation](https://doi.org/10.1109/apsipaasc65261.2025.11248992) | 2025 | Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ICARE: cross-domain text classification with incremental class-aware representation and distillation learning](https://doi.org/10.1007/s13042-025-02572-6) | 2025 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [EvoLP: Self-Evolving Latency Predictor for Model Compression in Real-Time Edge Systems](https://doi.org/10.1109/les.2023.3321599) | 2024 | IEEE Embedded Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Deep Learning: A Survey on Making Deep Learning Models Smaller, Faster, and Better](https://doi.org/10.1145/3578938) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MobileNetV2: Inverted Residuals and Linear Bottlenecks](https://arxiv.org/abs/1801.04381) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks](https://arxiv.org/abs/1803.03635) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

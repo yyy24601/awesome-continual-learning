@@ -4,10 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [COLORA: Efficient Fine-Tuning for Convolutional Models with a Study Case on Optical Coherence Tomography Image Classification](https://arxiv.org/abs/2505.18315) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Combinatorial Optimization Perspective based Framework for Multi-behavior Recommendation](https://arxiv.org/abs/2502.02232) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Comments on the minimal training set for CNN: a case study of the frustrated $J_1$-$J_2$ Ising model on the square lattice](https://doi.org/10.1093/ptep/ptaf151) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoMMiT: Co-informed inference of microbiome-metabolome interactions via transfer learning](https://arxiv.org/abs/2506.24013) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comorbidity-Informed Transfer Learning for Neuro-developmental Disorder Diagnosis](https://doi.org/10.1016/j.neunet.2026.108980) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparative Analysis of Deep Learning Models for Crop Disease Detection: A Transfer Learning Approach](https://arxiv.org/abs/2506.20323) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparison of Neural Models for X-ray Image Classification in COVID-19 Detection](https://doi.org/10.14209/sbrt.2021.157072730) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -102,10 +98,12 @@
 | [Efficient PINNs via Multi-Head Unimodular Regularization of the Solutions Space](https://doi.org/10.1038/s42005-025-02248-1) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Elderly Activity Recognition in the Wild: Results from the EAR Challenge](https://arxiv.org/abs/2503.07821) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EMD-Fuzzy: An Empirical Mode Decomposition Based Fuzzy Model for Cross-Stimulus Transfer Learning of SSVEP](https://arxiv.org/abs/2501.17475) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Emergence of Transfer Learning towards Specific Identification of Alzheimer&#x27;s Disease A Prospective Approach](https://doi.org/10.1109/ieeeconf64992.2025.10962879) | 2025 | AI-Driven Smart Healthcare for Society 5.0 | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Empowering Agricultural Insights: RiceLeafBD -- A Novel Dataset and Optimal Model Selection for Rice Leaf Disease Diagnosis through Transfer Learning Technique](https://arxiv.org/abs/2501.08912) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy-Based Pseudo-Label Refining for Source-free Domain Adaptation](https://doi.org/10.1016/j.patrec.2025.04.004) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy-Based Transfer for Reinforcement Learning](https://arxiv.org/abs/2506.16590) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy Consumption Reduction for UAV Trajectory Training : A Transfer Learning Approach](https://arxiv.org/abs/2501.11243) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy-Efficient Prediction in Textile Manufacturing: Enhancing Accuracy and Data Efficiency With Ensemble Deep Transfer Learning](https://doi.org/10.1109/access.2025.3551798) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhance Exploration in Safe Reinforcement Learning with Contrastive Representation Learning](https://doi.org/10.1007/978-981-96-5887-9_1) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing ALS Progression Tracking with Semi-Supervised ALSFRS-R Scores Estimated from Ambient Home Health Monitoring](https://arxiv.org/abs/2507.09460) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Brain Tumor Segmentation Using Channel Attention and Transfer learning](https://arxiv.org/abs/2501.11196) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [Hyperparameters in Score-Based Membership Inference Attacks](https://arxiv.org/abs/2502.06374) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperspectral Image Restoration and Super-resolution with Physics-Aware Deep Learning for Biomedical Applications](https://arxiv.org/abs/2503.02908) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperspectralMAE: The Hyperspectral Imagery Classification Model using Fourier-Encoded Dual-Branch Masked Autoencoder](https://arxiv.org/abs/2505.05710) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ICGNN: Graph Neural Network Enabled Scalable Beamforming for MISO Interference Channels](https://arxiv.org/abs/2502.03936) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Identifying lopsidedness in spiral galaxies using a Deep Convolutional Neural Network](https://doi.org/10.1051/0004-6361/202555659) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

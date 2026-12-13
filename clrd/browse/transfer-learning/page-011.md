@@ -4,9 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Rethinking Membership Inference Attacks Against Transfer Learning](https://arxiv.org/abs/2501.11577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking the Role of Operating Conditions for Learning-based Multi-condition Fault Diagnosis](https://arxiv.org/abs/2506.17740) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Revealing economic facts: LLMs know more than they say](https://arxiv.org/abs/2505.08662) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Euclidean Alignment for Transfer Learning in EEG-Based Brain-Computer Interfaces](https://doi.org/10.1088/1741-2552/addd49) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Self-attention for Cross-domain Sequential Recommendation](https://arxiv.org/abs/2505.21811) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rice Leaf Disease Detection: A Comparative Study Between CNN, Transformer and Non-neural Network Architectures](https://arxiv.org/abs/2501.06740) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -79,7 +76,6 @@
 | [SynthmanticLiDAR: A Synthetic Dataset for Semantic Segmentation on LiDAR Imaging](https://doi.org/10.1109/icip51287.2024.10648055) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tab2Visual: Overcoming Limited Data in Tabular Data Classification Using Deep Learning with Visual Representations](https://arxiv.org/abs/2502.07181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TabKAN: Advancing Tabular Data Analysis using Kolmogorov-Arnold Network](https://doi.org/10.1007/s44379-025-00042-y) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TabNSA: Native Sparse Attention for Efficient Tabular Data Learning](https://doi.org/10.1016/j.neucom.2026.132928) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tackling Small Sample Survival Analysis via Transfer Learning: A Study of Colorectal Cancer Prognosis](https://doi.org/10.1016/j.artmed.2026.103426) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Target Speaker Lipreading by Audio-Visual Self-Distillation Pretraining and Speaker Adaptation](https://arxiv.org/abs/2502.05758) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [tCURLoRA: Tensor CUR Decomposition Based Low-Rank Parameter Adaptation and Its Application in Medical Image Segmentation](https://doi.org/10.1007/978-3-032-05325-1_55) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -141,7 +137,7 @@
 | [Transfer Learning for Transient Classification: From Simulations to Real Data and ZTF to LSST](https://doi.org/10.1093/mnrasl/slaf074) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning for VLC-based indoor Localization: Addressing Environmental Variability](https://doi.org/10.1109/vtc2025-spring65109.2025.11174705) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer learning from first-principles calculations to experiments with chemistry-informed domain transformation](https://arxiv.org/abs/2504.02848) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning from Visual Speech Recognition to Mouthing Recognition in German Sign Language](https://doi.org/10.1109/fg61629.2025.11099322) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning from Visual Speech Recognition to Mouthing Recognition in German Sign Language](https://doi.org/10.1109/fg61629.2025.11099322) | 2025 | IEEE 19th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transfer Learning in Financial Time Series with Gramian Angular Field](https://arxiv.org/abs/2504.00378) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning in Latent Contextual Bandits with Covariate Shift Through Causal Transportability](https://arxiv.org/abs/2502.20153) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning in Physics-Informed Neural Networks: Full Fine-Tuning, Lightweight Fine-Tuning, and Low-Rank Adaptation](https://arxiv.org/abs/2502.00782) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,6 +185,10 @@
 | [World Model Agents with Change-Based Intrinsic Motivation](https://arxiv.org/abs/2503.21047) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [X2CT-CLIP: Enable Multi-Abnormality Detection in Computed Tomography from Chest Radiography via Tri-Modal Contrastive Learning](https://arxiv.org/abs/2503.02162) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [X-MethaneWet: A Cross-scale Global Wetland Methane Emission Benchmark Dataset for Advancing Science Discovery with AI](https://arxiv.org/abs/2505.18355) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey of Reinforcement Learning for Optimization in Automation](https://doi.org/10.1109/case59546.2024.10711718) | 2024 | IEEE 20th International Conference on Automation Science and Engineering (CASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FedTR: Federated Learning Framework with Transfer Learning for Industrial Visual Inspection](https://doi.org/10.1145/3649476.3658768) | 2024 | Proceedings of the Great Lakes Symposium on VLSI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [How and why does deep ensemble coupled with transfer learning increase performance in bipolar disorder and schizophrenia classification?](https://doi.org/10.1109/isbi56570.2024.10635777) | 2024 | IEEE International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Parameter-Efficient Fine-Tuning of Large Pretrained Models for Instance Segmentation Tasks](https://doi.org/10.3390/make6040133) | 2024 | Machine Learning and Knowledge Extraction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GraphControl: Adding Conditional Control to Universal Graph Pre-trained Models for Graph Domain Transfer Learning](https://doi.org/10.1145/3589334.3645439) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Pretraining for Recommendation via Task Hypergraphs](https://arxiv.org/abs/2310.13286) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Graph Anomaly Detection via Anomaly-aware Contrastive Alignment](https://arxiv.org/abs/2212.01096) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

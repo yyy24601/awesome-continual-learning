@@ -4,15 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Trust Aware Federated Learning for Secure Bone Healing Stage Interpretation in e-Health](https://arxiv.org/abs/2603.06646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trust-Aware Topology Learning for Dynamic Decentralized Federated Learning under Adversaries](https://arxiv.org/abs/2608.03156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trust-Based Incentive Mechanisms in Semi-Decentralized Federated Learning Systems](https://doi.org/10.1007/978-3-032-22088-2_16) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TrustFed: Enabling Trustworthy Medical AI under Data Privacy Constraints](https://arxiv.org/abs/2603.21656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trust Without Consensus in Federated IoT Systems: Relational Governance for Pluralistic Federated IoT](https://doi.org/10.3390/fi18120680) | 2026 | Future Internet | — | — | Metadata verified | metadata_api |
-| [Trustworthy Blockchain-based Federated Learning for Electronic Health Records: Identity-Gated Participation against Sybil Attacks](https://arxiv.org/abs/2602.02629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trustworthy Distributed Machine Learning in Cloud-Edge-IoT Systems: A Heterogeneity-Aware Survey of Security, Privacy, and Robustness](https://doi.org/10.1109/jiot.2026.3742225.) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trustworthy Edge AI: Security, Privacy, and Resilience for Distributed Intelligence](https://arxiv.org/abs/2611.31331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trustworthy, Explainable, and Sustainable Decentralized Intelligence for 6G Networks](https://arxiv.org/abs/2609.13872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trustworthy Knowledge Distillation in Federated Learning: A Systematic Review of Proxy Strategies](https://arxiv.org/abs/2611.37969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trustworthy Privacy-Preserving Multimodal Federated Learning for Personalised Breast Cancer Prediction](https://arxiv.org/abs/2607.19532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trustworthy Smart Fabs via Professional Proxies: Scaling Safe and Sustainable by Design (SSbD) through Industrial Data Spaces](https://arxiv.org/abs/2606.09227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -180,6 +171,7 @@
 | [Asynchronous Personalized Federated Learning through Global Memorization](https://arxiv.org/abs/2503.00407) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Systematic Decade Review of Trip Route Planning with Travel Time Estimation based on User Preferences and Behavior](https://arxiv.org/abs/2503.23486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Systematic Survey on Federated Sequential Recommendation](https://arxiv.org/abs/2504.05313) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Taxonomy and Resolution Strategy for Client-Level Disagreements in Federated Learning](https://doi.org/10.1109/bigdata66926.2025.11401516) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Thorough Assessment of the Non-IID Data Impact in Federated Learning](https://arxiv.org/abs/2503.17070) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ATR-Bench: A Federated Learning Benchmark for Adaptation, Trust, and Reasoning](https://arxiv.org/abs/2505.16850) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Two-Stage CAE-Based Federated Learning Framework for Efficient Jamming Detection in 5G Networks](https://doi.org/10.1109/icc52391.2025.11162114) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +196,11 @@
 | [Beyond the Crawl: Unmasking Browser Fingerprinting in Real User Interactions](https://arxiv.org/abs/2502.01608) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Biased Federated Learning under Wireless Heterogeneity](https://doi.org/10.1109/twc.2026.3678173) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BICompFL: Stochastic Federated Learning with Bi-Directional Compression](https://arxiv.org/abs/2502.00206) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Big-Math: A Large-Scale, High-Quality Math Dataset for Reinforcement Learning in Language Models](https://arxiv.org/abs/2502.17387) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bilateral Differentially Private Vertical Federated Boosted Decision Trees](https://arxiv.org/abs/2504.21739) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BlindFL: Segmented Federated Learning with Fully Homomorphic Encryption](https://arxiv.org/abs/2501.11659) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Blockchain-based Framework for Scalable and Incentivized Federated Learning](https://arxiv.org/abs/2502.14170) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Blockchain Federated Learning for Sustainable Retail: Reducing Waste through Collaborative Demand Forecasting](https://doi.org/10.1109/iscc65549.2025.11326299) | 2025 | IEEE Symposium on Computers and Communications (ISCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Blockchain for Federated Learning in the Internet of Things: Trustworthy Adaptation, Standards, and the Road Ahead](https://arxiv.org/abs/2503.23823) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boosting multi-demographic federated learning for chest radiograph analysis using general-purpose self-supervised representations](https://doi.org/10.1016/j.ejrai.2025.100028) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BotDetect: A Decentralized Federated Learning Framework for Detecting Financial Bots on the EVM Blockchains](https://arxiv.org/abs/2501.12112) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

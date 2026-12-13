@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Leveraging Gradient Reversal Loss and Multitask Learning for Datasets-Aware Audio Deepfake Detection](https://arxiv.org/abs/2607.23961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Turn-taking Dynamics for Intent Recognition in Multi-party Conversations](https://arxiv.org/abs/2608.28926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Listening to the Crowd: A Tri-View Hybrid Model of User Credibility, Stance, and Emotion for Early Detection of Arabic Rumors](https://doi.org/10.3390/electronics15235751) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [LLaVA-Assessor: Building the Foundation LMM For Visual Quality Assessment](https://arxiv.org/abs/2609.26205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -110,7 +111,6 @@
 | [Report Supervision](https://arxiv.org/abs/2608.27668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reproducibility Outputs for a Preliminary Multi-Task Learning Study of Nanoparticle Migration and Toxicity in Food-Contact Packaging](https://doi.org/10.5281/zenodo.24931715) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Response-free item difficulty modelling for multiple-choice items with fine-tuned transformers: Component-wise representation and multi-task learning](https://arxiv.org/abs/2605.16991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Revolutionizing Turn-by-Turn Navigation with Cloud-Edge Deep Learning](https://doi.org/10.1109/tits.2026.3662685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RF-Based Macronutrient Estimation in Liquid Foods via Composition-Aware Multi-Task Learning](https://arxiv.org/abs/2611.19052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RobuMTL: Enhancing Multi-Task Learning Robustness Against Weather Conditions](https://arxiv.org/abs/2601.10921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Multimodal Sentiment Analysis with Incomplete Modalities via Semantic-aware Completeness based Reconstruction](https://arxiv.org/abs/2609.10950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,11 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [StanceEval 2026: The Second Stance Detection Shared Task](https://arxiv.org/abs/2610.03215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Learning for Latent Embedding Alignment with Application to Brain Encoding and Decoding](https://arxiv.org/abs/2603.21042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STRATA: Self-Maintaining Structured Experience Graphs for Self-Evolving Language Agents](https://arxiv.org/abs/2610.19386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structural Negative Transfer in Federated Graph Neural Networks: Diagnosis, Causal Investigation, and the Limits of Divergence-Aware Mitigation](https://arxiv.org/abs/2609.16977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structure-based Transfer Learning](https://arxiv.org/abs/2609.08487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structure Detection for Contextual Reinforcement Learning](https://doi.org/10.1609/aaai.v40i34.40137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structured Transfer Learning for Survival Risk Stratification in Data-Sparse Clinical Cohorts](https://arxiv.org/abs/2605.15633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stuttering-Aware Automatic Speech Recognition for Indonesian Language](https://arxiv.org/abs/2601.03727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +199,8 @@
 | [UrbanFlow-3K: A Dataset of 3,000 Lattice-Boltzmann Simulations of Random Building Layouts](https://arxiv.org/abs/2603.16554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [USA: Update-aware SAM for Cross-domain On-Policy Disitllation of Language Agents](https://arxiv.org/abs/2609.34225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Using Legacy Polysomnography Data to Train a Radar System to Quantify Sleep in Older Adults and People living with Dementia](https://arxiv.org/abs/2601.04057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Using Machine Learning to Enhance the Detection of Obfuscated Abusive Words in Swahili: A Focus on Child Safety](https://arxiv.org/abs/2602.13455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Utility-WAM: Correcting Future-Induced Action Changes](https://arxiv.org/abs/2610.39367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UV-M3TL: A Unified and Versatile Multimodal Multi-Task Learning Framework for Assistive Driving Perception](https://arxiv.org/abs/2602.01594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [$\varepsilon$-MemEvo: Adaptive Cross-Task Memory Transfer for LLM Program Evolution](https://arxiv.org/abs/2608.12522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Quantum Physics-Informed Neural Networks for Hydrological PDE-Constrained Learning with Inherent Uncertainty Quantification](https://arxiv.org/abs/2604.09374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

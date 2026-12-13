@@ -54,7 +54,7 @@
 | [Learning to Discover: A Generalized Framework for Raga Identification without Forgetting](https://arxiv.org/abs/2601.18766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning to Fine-tune Foundation Models under Resource Limitations](https://arxiv.org/abs/2607.10694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning to Forget: Continual Learning with Adaptive Weight Decay](https://arxiv.org/abs/2604.27063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Learning to Remember: Advances in Memory Mechanisms for Large Language Models](https://arxiv.org/abs/2610.35089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Learning to Remember: Advances in Memory Mechanisms for Large Language Models](https://doi.org/10.1007/s44336-026-00044-1) | 2026 | Vicinagearth | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning to Transmit: Volatility-Aware Predictive Communication for Energy-Efficient IoT Networks](https://arxiv.org/abs/2607.19590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning Transferable Skills in Action RPGs via Directed Skill Graphs and Selective Adaptation](https://arxiv.org/abs/2601.17923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning What the True Labels Would Teach: Posterior Analytic Class-Incremental Learning with Unlabeled Data](https://arxiv.org/abs/2611.20937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -118,7 +118,6 @@
 | [$M^2$-VLA: Boosting Vision-Language Models for Generalizable Manipulation via Layer Mixture and Meta-Skills](https://arxiv.org/abs/2604.24182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [m3BERT: A Modern, Multi-lingual, Matryoshka Bidirectional Encoder](https://arxiv.org/abs/2605.19568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Macaron-V1: Towards Open Continual Learning with Self-Improvement and Mixture-of-LoRA](https://arxiv.org/abs/2608.09819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MAcPNN: Mutual Assisted Learning on Data Streams with Temporal Dependence](https://arxiv.org/abs/2603.08972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MA-DAR: Manifold-Aligned Dynamic Adaptive Routing for Continual Temporal Knowledge Graph Reasoning](https://arxiv.org/abs/2607.21949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MAEM: Mitigating Recency Bias via a Replay-Free, Capacity-Controlled Dynamic Mixture of Experts for Class-Incremental Graph Learning](https://arxiv.org/abs/2610.20238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MAGIC-SSCIL: Manifold Anchoring and Geometric Incremental Calibration for Semi-Supervised Class Incremental Learning](https://arxiv.org/abs/2608.07586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +203,4 @@
 | [MixSD: Mixed Contextual Self-Distillation for Knowledge Injection](https://arxiv.org/abs/2605.16865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MixTTE: Multi-Level Mixture-of-Experts for Scalable and Adaptive Travel Time Estimation](https://arxiv.org/abs/2601.02943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [MLFCIL: A Multi-Level Forgetting Mitigation Framework for Federated Class-Incremental Learning in LEO Satellites](https://arxiv.org/abs/2604.02356) | 2026 | IEEE IoT-J | — | — | Metadata verified | curated_label |

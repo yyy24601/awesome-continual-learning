@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Temporally Extended Mixture-of-Experts Models](https://arxiv.org/abs/2604.20156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Temporal Memory-Aware Online Test-Time Adaptation on Dynamic Graphs](https://arxiv.org/abs/2608.27948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Temporal Memory for Resource-Constrained Agents: Continual Learning via Stochastic Compress-Add-Smooth](https://arxiv.org/abs/2604.00067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Temporal Taskification in Streaming Continual Learning: A Source of Evaluation Instability](https://arxiv.org/abs/2604.21930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [TESSAL: Chain Tensor-Sketched Deep Analytic Continual Learning](https://arxiv.org/abs/2611.36006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +202,5 @@
 | [What Should We Freeze? Guarded Freezing: Connectivity Shapes the Fine-Tuning of Pretrained Models](https://arxiv.org/abs/2609.32124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [What Should World Models Forget? Stratified Retention for Continual Adaptation](https://arxiv.org/abs/2610.03713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [What to Preserve, Where to Adapt: A Depth-Wise Analysis of Forgetting in Continual Gynecological Image Segmentation](https://arxiv.org/abs/2608.13660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [When Agents Slow Down: Understanding LLM Agents&#x27; Test-Time Strategies via Elo-per-token Analysis](https://arxiv.org/abs/2609.15309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [When Classes Evolve: A Benchmark and Framework for Stage-Aware Class-Incremental Learning](https://arxiv.org/abs/2602.00573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

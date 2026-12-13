@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Learning Dynamic Graph Representations through Timespan View Contrasts](https://arxiv.org/abs/2605.27063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Emotion-discriminative Representations for Zero-Shot Cross-lingual Speech Emotion Recognition](https://arxiv.org/abs/2606.06200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning from Adversity: Semantic-Aware Mask Refinement through Adversarial Perturbation](https://arxiv.org/abs/2607.29059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning from Compressed CT: Feature Attention Style Transfer and Structured Factorized Projections for Resource-Efficient Medical Image Analysis](https://arxiv.org/abs/2605.00448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -116,7 +115,6 @@
 | [MCDA: Multi-View Graph Contrastive Learning with Dynamic Topology Augmentation for Functional MRI Analysis](https://arxiv.org/abs/2610.26322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MCLMR: A Model-Agnostic Causal Learning Framework for Multi-Behavior Recommendation](https://arxiv.org/abs/2603.25126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measure Less, Know More: Self-Supervised Test-Time Feature Acquisition](https://arxiv.org/abs/2610.03454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MedTVL: Harnessing Vision and Language for Medical Time Series Classification](https://arxiv.org/abs/2608.28605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MeDUET: Disentangled Unified Pretraining for 3D Medical Image Synthesis and Analysis](https://arxiv.org/abs/2602.17901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MEGA-CL: A Molecular Foundation Model for Generalizable ADMET Prediction through Graph External Attention and Contrastive Learning](https://arxiv.org/abs/2607.24314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MegaStyle: Constructing Diverse and Scalable Style Dataset via Consistent Text-to-Image Style Mapping](https://arxiv.org/abs/2604.08364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [Multi-Marginal Inverse Optimal Transport for Contrastive Learning Via Explicit Anchor-Positive-Negative Coupling](https://arxiv.org/abs/2609.33741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MultiMem: Measuring and Mitigating Memorization in Multi-Modal Contrastive Learning](https://arxiv.org/abs/2606.22220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Adaptive Expert Selection with Text Routing and Ordinal Prototype Optimization for Sentiment Analysis](https://arxiv.org/abs/2608.30726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Modal Contrastive Learning for Implicit Earth Embeddings via Location Tying](https://arxiv.org/abs/2606.20167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Contrastive Representation Learning Based Voice Conversion for Electrolaryngeal Speech Enhancement](https://arxiv.org/abs/2610.17716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -25,7 +25,7 @@
 | [Dynamic Tactile Sensing System and Soft Actor Critic Reinforcement Learning for Inclusion Characterization](https://arxiv.org/abs/2601.16061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Welfare-Maximizing Pooled Testing](https://arxiv.org/abs/2601.22419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DynaWeb: Model-Based Reinforcement Learning of Web Agents](https://arxiv.org/abs/2601.22149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [E2HiL: Entropy-Guided Sample Selection for Efficient Real-World Human-in-the-Loop Reinforcement Learning](https://doi.org/10.1109/lra.2026.3693577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [E2HiL: Entropy-Guided Sample Selection for Efficient Real-World Human-in-the-Loop Reinforcement Learning](https://doi.org/10.1109/lra.2026.3693577) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EARL: Energy-Aware Adaptive Antenna Control with Reinforcement Learning in O-RAN Cell-Free Massive MIMO Networks](https://doi.org/10.1109/icc59461.2026.11588038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EARL: Energy-Aware Optimization of Liquid State Machines for Pervasive AI](https://arxiv.org/abs/2601.05205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EBPO: Empirical Bayes Shrinkage for Stabilizing Group-Relative Policy Optimization](https://arxiv.org/abs/2602.05165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -82,7 +82,6 @@
 | [Enhance the Safety in Reinforcement Learning by ADRC Lagrangian Methods](https://arxiv.org/abs/2601.18142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Cloud Network Resilience via a Robust LLM-Empowered Multi-Agent Reinforcement Learning Framework](https://arxiv.org/abs/2601.07122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Control Policy Smoothness by Aligning Actions with Predictions from Preceding States](https://arxiv.org/abs/2601.18479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Navigation Efficiency of Quadruped Robots via Leveraging Personal Transportation Platforms](https://doi.org/10.1109/icra55743.2025.11128861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Spatial Reasoning in Large Language Models for Metal-Organic Frameworks Structure Prediction](https://arxiv.org/abs/2601.09285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Spatial Understanding in Image Generation via Reward Modeling](https://arxiv.org/abs/2602.24233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing User Throughput in Multi-panel mmWave Radio Access Networks for Beam-based MU-MIMO Using a DRL Method](https://arxiv.org/abs/2603.02745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [ForgeryVCR: Visual-Centric Reasoning via Efficient Forensic Tools in MLLMs for Image Forgery Detection and Localization](https://arxiv.org/abs/2602.14098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents](https://arxiv.org/abs/2611.25123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FORLER: Federated Offline Reinforcement Learning with Q-Ensemble and Actor Rectification](https://arxiv.org/abs/2602.02055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Formal Entropy-Regularized Control of Stochastic Systems](https://arxiv.org/abs/2603.05021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

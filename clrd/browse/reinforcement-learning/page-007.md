@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Formal Entropy-Regularized Control of Stochastic Systems](https://arxiv.org/abs/2603.05021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Formally Verifying and Explaining Sepsis Treatment Policies with COOL-MC](https://arxiv.org/abs/2602.14505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Formal Synthesis of Certifiably Robust Neural Lyapunov-Barrier Certificates](https://arxiv.org/abs/2602.05311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Formulating Reinforcement Learning for Human-Robot Collaboration through Off-Policy Evaluation](https://arxiv.org/abs/2602.02530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -73,7 +72,6 @@
 | [Get Hint-Augmented GRPO Done Right Through Activation Steering](https://arxiv.org/abs/2611.23124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GIFT: Reconciling Post-Training Objectives via Variational Finite-Temperature Gibbs Initialization](https://arxiv.org/abs/2601.09233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GigaBrain-0.5M&#42;: a VLA That Learns From World Model-Based Reinforcement Learning](https://arxiv.org/abs/2602.12099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Glance-or-Gaze: Incentivizing LMMs to Adaptively Focus Search via Reinforcement Learning](https://arxiv.org/abs/2601.13942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GLM-5: from Vibe Coding to Agentic Engineering](https://arxiv.org/abs/2602.15763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GNN-Based Deep Reinforcement Learning for Coastal Emergency Response under Extreme Water Levels](https://arxiv.org/abs/2611.20268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Goal-Guided Reinforcement Learning via Fine-Tuning Vision-Language Models](https://arxiv.org/abs/2611.25742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -98,7 +96,7 @@
 | [Graph-Neural Multi-Agent Coordination for Distributed Access-Point Selection in Cell-Free Massive MIMO](https://arxiv.org/abs/2602.17954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graphon Mean-Field Subsampling for Cooperative Heterogeneous Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2602.16196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Reasoning Paradigm: Structured and Symbolic Reasoning with Topology-Aware Reinforcement Learning for Large Language Models](https://arxiv.org/abs/2601.12995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Grasp to Act: Dexterous Grasping for Tool Use in Dynamic Settings](https://doi.org/10.1109/lra.2026.3677744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Grasp to Act: Dexterous Grasping for Tool Use in Dynamic Settings](https://doi.org/10.1109/lra.2026.3677744) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GREAT-EER: Graph Edge Attention Network for Emergency Evacuation Responses](https://arxiv.org/abs/2602.14676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Green or Fast? Learning to Balance Cold Starts and Idle Carbon in Serverless Computing](https://arxiv.org/abs/2602.23935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Green-VLA: Staged Vision-Language-Action Model for Generalist Robots](https://arxiv.org/abs/2602.00919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -143,7 +141,7 @@
 | [Higher-Order Action Regularization in Deep Reinforcement Learning: From Continuous Control to Building Energy Management](https://arxiv.org/abs/2601.02061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High Fidelity Textual User Representation over Heterogeneous Sources via Reinforcement Learning](https://arxiv.org/abs/2602.07333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-precision measurement of level leakage via intelligent coherent control](https://arxiv.org/abs/2611.15031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High-Speed Vision-Based Flight in Clutter with Safety-Shielded Reinforcement Learning](https://doi.org/10.1109/lra.2026.3703580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [High-Speed Vision-Based Flight in Clutter with Safety-Shielded Reinforcement Learning](https://doi.org/10.1109/lra.2026.3703580) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hilbert-Augmented Reinforcement Learning for Scalable Multi-Robot Coverage and Exploration](https://arxiv.org/abs/2602.19400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HiMAC: Hierarchical Macro-Micro Learning for Long-Horizon LLM Agents](https://arxiv.org/abs/2603.00977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HiMeS: Hippocampus-inspired Memory System for Personalized AI Assistants](https://arxiv.org/abs/2601.06152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -154,7 +152,7 @@
 | [HiWET: Hierarchical World-Frame End-Effector Tracking for Long-Horizon Humanoid Loco-Manipulation](https://arxiv.org/abs/2602.06341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Homing through Reinforcement Learning](https://arxiv.org/abs/2602.08566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HOMURA: Taming the Sand-Glass for Time-Constrained LLM Translation via Reinforcement Learning](https://arxiv.org/abs/2601.10187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HONEST-CAV: Hierarchical Optimization of Network Signals and Trajectories for Connected and Automated Vehicles with Multi-Agent Reinforcement Learning](https://doi.org/10.1109/iv66570.2026.11624069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HONEST-CAV: Hierarchical Optimization of Network Signals and Trajectories for Connected and Automated Vehicles with Multi-Agent Reinforcement Learning](https://doi.org/10.1109/iv66570.2026.11624069) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Honesty Is a Race: Predicting When Verifiable-Reward RL Teaches a Model to Bluff](https://arxiv.org/abs/2611.15779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HoRD: Robust Humanoid Control via History-Conditioned Reinforcement Learning and Online Distillation](https://arxiv.org/abs/2602.04412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Exploration Breaks Cooperation in Shared-Policy Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2601.05509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -184,7 +182,6 @@
 | [Hán Dān Xué Bù (Mimicry) or Qīng Chū Yú Lán (Mastery)? A Cognitive Perspective on Reasoning Distillation in Large Language Models](https://arxiv.org/abs/2601.05019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [I2C-GRPO: Insight Importance Checklist for Reinforcement Learning in a Multi-Agent DDoS Alert Triage Workflow](https://arxiv.org/abs/2611.17534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IBISAgent: Reinforcing Pixel-Level Visual Reasoning in MLLMs for Universal Biomedical Object Referring and Segmentation](https://arxiv.org/abs/2601.03054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ICA: Information-Aware Credit Assignment for Visually Grounded Long-Horizon Information-Seeking Agents](https://arxiv.org/abs/2602.10863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ICPO: Illocution-Calibrated Policy Optimization for Multi-Turn Conversation](https://arxiv.org/abs/2601.15330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ICPRL: Acquiring Physical Intuition from Interactive Control](https://arxiv.org/abs/2603.13295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying Latent Intentions via Inverse Reinforcement Learning in Repeated Linear Public Good Games](https://arxiv.org/abs/2601.08803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +201,6 @@
 | [Improving Data and Reward Design for Scientific Reasoning in Large Language Models](https://arxiv.org/abs/2602.08321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving HPC Code Generation Capability of LLMs via Online Reinforcement Learning with Real-Machine Benchmark Rewards](https://arxiv.org/abs/2602.12049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Imitation Policies for Multi-Phase Tasks through Residual Learning Allocation](https://arxiv.org/abs/2611.25320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Low-Resource Machine Translation via Round-Trip Reinforcement Learning](https://arxiv.org/abs/2601.12535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Parametric Knowledge Access in Reasoning Language Models](https://arxiv.org/abs/2602.22193) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Text-to-Image Generation with Intrinsic Self-Confidence Rewards](https://arxiv.org/abs/2603.00918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

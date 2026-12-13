@@ -4,7 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Transfer learning for predicting source terms of principal component transport in chemically reactive flow](https://doi.org/10.1017/dce.2024.50) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Subspace Chronicles: How Linguistic Information Emerges, Shifts and Interacts during Language Model Training](https://arxiv.org/abs/2310.16484) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-Specific Skill Localization in Fine-tuned Language Models](https://arxiv.org/abs/2302.06600) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [To transfer or not transfer: Unified transferability metric and analysis](https://doi.org/10.1109/tcyb.2026.3656684) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ToxBuster: In-game Chat Toxicity Buster with BERT](https://arxiv.org/abs/2305.12542) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training 3D ResNets to Extract BSM Physics Parameters from Simulated Data](https://arxiv.org/abs/2311.13060) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transferability Metrics for Object Detection](https://arxiv.org/abs/2306.15306) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Estimates for Causal Effects across Heterogeneous Sites](https://arxiv.org/abs/2305.01435) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer-Learned Potential Energy Surfaces: Towards Microsecond-Scale Molecular Dynamics Simulations in the Gas Phase at CCSD(T) Quality](https://doi.org/10.1063/5.0151266) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning for Bayesian Optimization on Heterogeneous Search Spaces](https://arxiv.org/abs/2309.16597) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unleashing the power of Neural Collapse for Transferability Estimation](https://arxiv.org/abs/2310.05754) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Video and Synthetic MRI Pre-training of 3D Vision Architectures for Neuroimage Analysis](https://arxiv.org/abs/2309.04651) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision-based Multi-future Trajectory Prediction: A Survey](https://doi.org/10.1109/tnnls.2025.3550350) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -14,11 +22,10 @@
 | [A Federated Reinforcement Learning Method with Quantization for Cooperative Edge Caching in Fog Radio Access Networks](https://arxiv.org/abs/2206.11556) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agent-Specific Deontic Modality Detection in Legal Language](https://arxiv.org/abs/2211.12752) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Neural Network based Framework for Effective Laparoscopic Video Quality Assessment](https://doi.org/10.1016/j.compmedimag.2022.102121) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Pragmatic Machine Learning Approach to Quantify Tumor Infiltrating Lymphocytes in Whole Slide Images](https://doi.org/10.3390/cancers14122974) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Review of Landcover Classification with Very-High Resolution Remotely Sensed Optical Images-Analysis Unit,Model Scalability and Transferability](https://arxiv.org/abs/2202.03342) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Pragmatic Machine Learning Approach to Quantify Tumor Infiltrating Lymphocytes in Whole Slide Images](https://doi.org/10.3390/cancers14122974) | 2022 | Cancers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Review of Landcover Classification with Very-High Resolution Remotely Sensed Optical Images-Analysis Unit,Model Scalability and Transferability](https://doi.org/10.3390/rs14030646) | 2022 | Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Rosenbrock framework for tangential interpolation of port-Hamiltonian descriptor systems](https://arxiv.org/abs/2210.16071) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artificial Intelligence in Material Engineering: A review on applications of AI in Material Engineering](https://doi.org/10.1002/adem.202300104) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Being Bayesian in the 2020s: opportunities and challenges in the practice of modern applied Bayesian statistics](https://doi.org/10.1098/rsta.2022.0156) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond ImageNet Attack: Towards Crafting Adversarial Examples for Black-box Domains](https://arxiv.org/abs/2201.11528) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continual Learning with Foundation Models: An Empirical Study of Latent Replay](https://arxiv.org/abs/2205.00329) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Continual Sequence Generation with Adaptive Compositional Modules](https://arxiv.org/abs/2203.10652) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -54,8 +61,6 @@
 | [Leveraging Open Data and Task Augmentation to Automated Behavioral Coding of Psychotherapy Conversations in Low-Resource Scenarios](https://arxiv.org/abs/2210.14254) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine learning models predict calculation outcomes with the transferability necessary for computational catalysis](https://arxiv.org/abs/2203.01276) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning Adversarial Bandits](https://arxiv.org/abs/2205.14128) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model and Data Transfer for Cross-Lingual Sequence Labelling in Zero-Resource Settings](https://arxiv.org/abs/2210.12623) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MS-DCANet: A Novel Segmentation Network For Multi-Modality COVID-19 Medical Images](https://doi.org/10.2147/jmdh.s417068) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal analogs to infer humanities visualization requirements](https://arxiv.org/abs/2209.15029) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal hierarchical Variational AutoEncoders with Factor Analysis latent space](https://arxiv.org/abs/2207.09185) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Intercultural Transferability and Calibration of Heterogeneous Shared Space Motion Models](https://arxiv.org/abs/2202.13419) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -100,8 +105,8 @@
 | [A Variational Bayesian Approach to Learning Latent Variables for Acoustic Knowledge Transfer](https://arxiv.org/abs/2110.08598) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BadPre: Task-agnostic Backdoor Attacks to Pre-trained NLP Foundation Models](https://arxiv.org/abs/2110.02467) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Explanations Be Useful for Calibrating Black Box Models?](https://arxiv.org/abs/2110.07586) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CCGL: Contrastive Cascade Graph Learning](https://doi.org/10.1109/tkde.2022.3151829) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLIP4Clip: An Empirical Study of CLIP for End to End Video Clip Retrieval](https://arxiv.org/abs/2104.08860) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coarse-Grained Molecular Dynamics Modeling of A Branched Polyetherimide](https://doi.org/10.1021/acs.macromol.0c01440) | 2021 | Macromolecules | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Collaborative Pure Exploration in Kernel Bandit](https://arxiv.org/abs/2110.15771) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparing hundreds of machine learning classifiers and discrete choice models in predicting travel behavior: an empirical benchmark](https://doi.org/10.1016/j.trb.2024.103061) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Unpaired Translation using Focal Loss for Patch Classification](https://arxiv.org/abs/2109.12431) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -115,9 +120,9 @@
 | [EfficientBERT: Progressively Searching Multilayer Perceptron via Warm-up Knowledge Distillation](https://arxiv.org/abs/2109.07222) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Experience-Enhanced Learning: One Size Still does not Fit All in Automatic Database](https://arxiv.org/abs/2111.10813) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Factored couplings in multi-marginal optimal transport via difference of convex programming](https://arxiv.org/abs/2110.00629) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fader Networks for domain adaptation on fMRI: ABIDE-II study](https://doi.org/10.1117/12.2587348) | 2021 | Thirteenth International Conference on Machine Vision | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Florence: A New Foundation Model for Computer Vision](https://arxiv.org/abs/2111.11432) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient Policy on &quot;CartPole&quot; game and its&#x27; expansibility to F1Tenth Autonomous Vehicles](https://arxiv.org/abs/2103.08396) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Guarantees for Real Robotic Systems: Unifying Formal Controller Synthesis and Reachset-Conformant Identification](https://doi.org/10.1109/tro.2023.3277268) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Bayesian Bandits](https://arxiv.org/abs/2111.06929) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How to distribute data across tasks for meta-learning?](https://arxiv.org/abs/2103.08463) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Automated Machine Learning from Transfer Learning](https://arxiv.org/abs/2103.00241) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -142,7 +147,6 @@
 | [Selection of Source Images Heavily Influences the Effectiveness of Adversarial Attacks](https://arxiv.org/abs/2106.07141) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised Tumor Segmentation through Layer Decomposition](https://arxiv.org/abs/2109.03230) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Similarity of Classification Tasks](https://arxiv.org/abs/2101.11201) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Small Signal Analysis of SQUID Direct Readout Schemes](https://doi.org/10.1016/j.physc.2019.1353590) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Target Model Agnostic Adversarial Attacks with Query Budgets on Language Understanding Models](https://arxiv.org/abs/2106.07047) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TaskDrop: A Competitive Baseline for Continual Learning of Sentiment Classification](https://arxiv.org/abs/2112.02995) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task Fingerprinting for Meta Learning in Biomedical Image Analysis](https://arxiv.org/abs/2107.03949) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -163,22 +167,19 @@
 | [An Attention Transfer Model for Human-Assisted Failure Avoidance in Robot Manipulations](https://arxiv.org/abs/2002.04242) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Experimental Study of Semantic Continuity for Deep Learning Models](https://arxiv.org/abs/2011.09789) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A partition-based similarity for classification distributions](https://arxiv.org/abs/2011.06557) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Practical Approach towards Causality Mining in Clinical Text using Active Transfer Learning](https://doi.org/10.1016/j.jbi.2021.103932) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Theoretical Analysis of Catastrophic Forgetting through the NTK Overlap Matrix](https://arxiv.org/abs/2010.04003) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automating Outlier Detection via Meta-Learning](https://arxiv.org/abs/2009.10606) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Multilingual Language Models Transfer to an Unseen Dialect? A Case Study on North African Arabizi](https://arxiv.org/abs/2005.00318) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coarse-Grained Molecular Dynamics Modeling of A Branched Polyetherimide](https://doi.org/10.1021/acs.macromol.0c01440) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CODE: Contrastive Pre-training with Adversarial Fine-tuning for Zero-shot Expert Linking](https://arxiv.org/abs/2012.11336) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Common-Knowledge Concept Recognition for SEVA](https://arxiv.org/abs/2003.11687) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cost-Sensitive Regularization for Diabetic Retinopathy Grading from Eye Fundus Images](https://arxiv.org/abs/2010.00291) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Lingual Semantic Role Labeling with High-Quality Translated Training Corpus](https://arxiv.org/abs/2004.06295) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-lingual Semantic Role Labeling with Model Transfer](https://arxiv.org/abs/2008.10284) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-lingual Semantic Role Labeling with Model Transfer](https://doi.org/10.1109/taslp.2020.3016127) | 2020 | IEEE/ACM Transactions on Audio, Speech, and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-lingual Transfer of Abstractive Summarizer to Less-resource Language](https://arxiv.org/abs/2012.04307) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EEG-based Brain-Computer Interfaces (BCIs): A Survey of Recent Studies on Signal Sensing Technologies and Computational Intelligence Approaches and their Applications](https://arxiv.org/abs/2001.11337) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EEV: A Large-Scale Dataset for Studying Evoked Expressions from Video](https://arxiv.org/abs/2001.05488) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effects of simultaneous real-time fMRI and EEG neurofeedback in major depressive disorder evaluated with brain electromagnetic tomography](https://doi.org/10.1016/j.nicl.2020.102459) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Effects of simultaneous real-time fMRI and EEG neurofeedback in major depressive disorder evaluated with brain electromagnetic tomography](https://doi.org/10.1016/j.nicl.2020.102459) | 2020 | NeuroImage: Clinical | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ensemble Model with Batch Spectral Regularization and Data Blending for Cross-Domain Few-Shot Learning with Unlabeled Data](https://arxiv.org/abs/2006.04323) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Fader Networks for domain adaptation on fMRI: ABIDE-II study](https://arxiv.org/abs/2010.07233) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Continual Learning with Weighted Inter-client Transfer](https://arxiv.org/abs/2003.03196) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Fine-grained Style Modeling, Transfer and Prediction in Text-to-Speech Synthesis via Phone-Level Content-Style Disentanglement](https://doi.org/10.21437/interspeech.2021-1129) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalisation Guarantees for Continual Learning with Orthogonal Gradient Descent](https://arxiv.org/abs/2006.11942) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Self-Assessment of Grasp Affordance Transfer](https://arxiv.org/abs/2007.02132) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequential Transfer Machine Learning in Networks: Measuring the Impact of Data and Neural Net Similarity on Transferability](https://arxiv.org/abs/2003.13070) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SimEx: Express Prediction of Inter-dataset Similarity by a Fleet of Autoencoders](https://arxiv.org/abs/2001.04893) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Single-/Multi-Source Cross-Lingual NER via Teacher-Student Learning on Unlabeled Data in Target Language](https://arxiv.org/abs/2004.12440) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

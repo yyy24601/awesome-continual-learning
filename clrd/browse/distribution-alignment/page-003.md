@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bridging Control, Inference, Transport, and Thermodynamics: From Theory to Applications in Learning](https://arxiv.org/abs/2609.15897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Human and Model Attention: Explainability Analysis of CNN, Mamba, and ViT Architectures with Gaze-Based Validation](https://arxiv.org/abs/2610.12703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Maximum Likelihood and Optimal Transport for Efficient Inference and Model Selection in Stochastic Block Models](https://arxiv.org/abs/2605.28488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Passive and Active: Enhancing Conversation Starter Recommendation via Active Expression Modeling](https://arxiv.org/abs/2605.05855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Schrödinger and Bass: A Semimartingale Optimal Transport Problem with Diffusion Control](https://arxiv.org/abs/2603.27712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -157,7 +159,7 @@
 | [CSO: Refining Robotic Policies via Skill Distribution Alignment and Skill-Grained Optimization](https://arxiv.org/abs/2610.38357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CtrlCoT: Dual-Granularity Chain-of-Thought Compression for Controllable Reasoning](https://arxiv.org/abs/2601.20467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curvature bounds for the cost of coherence in conditional optimal transport](https://arxiv.org/abs/2610.09738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Curvature-Conditioned Measures for Cosmological Peak Statistics: A Transport-Geometric Framework](https://doi.org/10.1088/1475-7516/2026/09/059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Curvature-Conditioned Measures for Cosmological Peak Statistics: A Transport-Geometric Framework](https://doi.org/10.1088/1475-7516/2026/09/059) | 2026 | Journal of Cosmology and Astroparticle Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Curvature-Guided Geometric Representation for Protein-Ligand Binding Affinity Prediction](https://arxiv.org/abs/2606.14159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curvature-Guided Sparsification for Graphs with Community Structure](https://arxiv.org/abs/2610.38708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cycle Consistency in Video Object-Centric Learning](https://arxiv.org/abs/2605.30211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -177,7 +179,6 @@
 | [Decision-Focused Optimal Transport](https://arxiv.org/abs/2602.02800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoding cell signaling via optimal transport and information theory](https://arxiv.org/abs/2602.18028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decomposing Earth Embeddings with Sparse Autoencoders](https://arxiv.org/abs/2611.11398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decoupled Hierarchical Distillation for Multimodal Emotion Recognition](https://doi.org/10.1109/tpami.2026.3660754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupled Motion Representation Learning for Moving Infrared Small Target Detection](https://arxiv.org/abs/2606.15286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupled Structure-Feature Alignment via Alternating Optimization for Graph Learning](https://arxiv.org/abs/2607.11577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupling the Effect of Chain-of-Thought Reasoning: A Human Label Variation Perspective](https://arxiv.org/abs/2601.03154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Diffusion enabled Optimal Transport distances for graph matching](https://arxiv.org/abs/2607.06646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Digital Twin-Driven Adaptive Sim-to-Real Alignment via Reinforcement Learning for Vibration-Based Bearing Health Monitoring Under Data Scarcity](https://arxiv.org/abs/2606.24954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dimension-Free Sinkhorn for Optimal Transport: Bypassing Extremal Costs](https://arxiv.org/abs/2604.03787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DimFlow: Bidirectional Grid-Expert Learning for Dynamic Gaussian Reconstruction](https://arxiv.org/abs/2610.34952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

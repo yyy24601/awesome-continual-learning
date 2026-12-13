@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Self-Supervised Learning for Robust Resonance Mass Regression in Cascade Decays](https://arxiv.org/abs/2609.17726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Supervised Learning for Soft-Constrained AC-OPF in Multiphase Distribution Systems](https://arxiv.org/abs/2611.31026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Learning for Sparse Matrix Reordering](https://arxiv.org/abs/2605.17403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Learning for Speaker Recognition: A study and review](https://doi.org/10.1016/j.specom.2025.103333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-supervised learning for zebrafish embryo phenotype evaluation: Systematic comparison of algorithms, label-efficient classification, and transfer learning](https://arxiv.org/abs/2611.20269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [Text-Prompted CLAP: Learning Text-Conditioned Audio Representations via Contrastive Learning](https://arxiv.org/abs/2607.25085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TextSLIP: Text Self-Supervised CLIP for Medical Report Generation](https://arxiv.org/abs/2607.21970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Texture-Aware Self-Supervised Vision Transformer for Surface Roughness Classification of Hastelloy C-276 Machined Under Sustainable C/L Conditions](https://doi.org/10.3390/jmmp10120572) | 2026 | Journal of Manufacturing and Materials Processing | — | — | Metadata verified | metadata_api |
+| [TFEC: Multivariate Time-Series Clustering via Temporal-Frequency Enhanced Contrastive Learning](https://arxiv.org/abs/2601.07550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TG-CLEA: A Triplet Graph Attention Network with Contrastive Learning for Next Basket Recommendation](https://arxiv.org/abs/2612.08772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

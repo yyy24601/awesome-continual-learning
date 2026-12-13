@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Reconnaissance: Efficient, Distributed, Class-Incremental Learning](https://arxiv.org/abs/2109.00150) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedProto: Federated Prototype Learning across Heterogeneous Clients](https://arxiv.org/abs/2105.00243) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Emotion Recognition in Conversation with Sequential Prototypical Networks](https://arxiv.org/abs/2109.09366) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Lifelong Learning](https://arxiv.org/abs/2103.00991) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -38,9 +39,7 @@
 | [ProtAugment: Unsupervised diverse short-texts paraphrasing for intent detection meta-learning](https://arxiv.org/abs/2105.12995) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtGNN: Towards Self-Explaining Graph Neural Networks](https://arxiv.org/abs/2112.00911) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoDA: Efficient Transfer Learning for Few-Shot Intent Classification](https://arxiv.org/abs/2101.11753) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProtoInfoMax: Prototypical Networks with Mutual Information Maximization for Out-of-Domain Detection](https://doi.org/10.18653/v1/2021.findings-emnlp.138) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototype Learning for Interpretable Respiratory Sound Analysis](https://arxiv.org/abs/2110.03536) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototype Memory for Large-scale Face Representation Learning](https://doi.org/10.1109/access.2022.3146059) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototypical Classifier for Robust Class-Imbalanced Learning](https://arxiv.org/abs/2110.11553) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Segmenting Transparent Object in the Wild with Transformer](https://arxiv.org/abs/2101.08461) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantically Meaningful Class Prototype Learning for One-Shot Image Semantic Segmentation](https://arxiv.org/abs/2102.10935) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -58,5 +57,6 @@
 | [Trainable Class Prototypes for Few-Shot Learning](https://arxiv.org/abs/2106.10846) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-shot Learning with Deep Neural Networks for Object Recognition](https://arxiv.org/abs/2102.03137) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-shot Node Classification with Decomposed Graph Prototype Network](https://doi.org/10.1145/3447548.3467230) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributed Evolution Strategies Using TPUs for Meta-Learning](https://doi.org/10.1109/ssci47803.2020.9308334) | 2020 | IEEE Symposium Series on Computational Intelligence (SSCI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Prevalence of Neural Collapse during the Terminal Phase of Deep Learning Training](https://doi.org/10.1073/pnas.2015509117) | 2020 | Proceedings of the National Academy of Sciences | — | — | Metadata verified | metadata_api |
 | [A Closer Look at Few-shot Classification](https://arxiv.org/abs/1904.04232) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

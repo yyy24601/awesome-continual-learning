@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SLADE: Detecting Dynamic Anomalies in Edge Streams without Labels via Self-Supervised Learning](https://arxiv.org/abs/2402.11933) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TASER: Temporal Adaptive Sampling for Fast and Accurate Dynamic Graph Representation Learning](https://arxiv.org/abs/2402.05396) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Adaptive Neighborhood for Advancing Temporal Interaction Graph Modeling](https://arxiv.org/abs/2406.11891) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Higher-Order Temporal H-Index for Evolving Networks](https://arxiv.org/abs/2305.16001) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -35,7 +36,6 @@
 | [A Survey on Embedding Dynamic Graphs](https://arxiv.org/abs/2101.01229) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Low-frequency Information in Graph Convolutional Networks](https://arxiv.org/abs/2101.00797) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrating and Improving Graph Contrastive Learning](https://arxiv.org/abs/2101.11525) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CCGL: Contrastive Cascade Graph Learning](https://doi.org/10.1109/tkde.2022.3151829) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cold Brew: Distilling Graph Node Representations with Incomplete or Missing Neighborhoods](https://arxiv.org/abs/2111.04840) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Combinatorial optimization and reasoning with graph neural networks](https://arxiv.org/abs/2102.09544) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Context-Aware Sparse Deep Coordination Graphs](https://arxiv.org/abs/2106.02886) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

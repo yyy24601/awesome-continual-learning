@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Dynamical Microscope for Multivariate Oscillatory Signals: Validating Regime Recovery on Shared Manifolds](https://arxiv.org/abs/2602.11054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aelyrýxa II - Exact Optimal Frame Cardinality for Smooth Geometric Deep Learning: Sharp n+k and n+k+1 Laws, Spectral Frame Construction, and Universal Differentiability Obstructions for Rotation Equivariance](https://doi.org/10.5281/zenodo.25105260) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [AFD-INSTRUCTION: A Comprehensive Antibody Instruction Dataset with Functional Annotations for LLM-Based Understanding and Design](https://arxiv.org/abs/2602.04916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AFMRL: Attribute-Enhanced Fine-Grained Multi-Modal Representation Learning in E-commerce](https://arxiv.org/abs/2604.20135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [After Talking with 1,000 Personas: Learning Preference-Aligned Proactive Assistants From Large-Scale Persona Interactions](https://arxiv.org/abs/2602.04000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Fully Automated Pipeline for Representation Learning of EEG Topographic Maps for Artefact Identification and Mitigation Authors](https://doi.org/10.21427/g1xf-jz13) | 2026 | Arrow - TU Dublin (Technological University Dublin) | — | — | Metadata verified | metadata_api |
+| [A General Framework for Generative Self-supervised Learning in Non-invasive Estimation of Physiological Parameters Using Photoplethysmography](https://doi.org/10.1016/j.bspc.2024.106788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Generalist Foundation Model for Total-body PET/CT Enables Diagnostic Reporting and System-wide Metabolic Profiling](https://arxiv.org/abs/2601.12820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A generalizable foundation model for intraoperative understanding across surgical procedures](https://arxiv.org/abs/2602.13633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A General-Purpose Diversified 2D Seismic Image Dataset from NAMSS](https://doi.org/10.1109/ieeedata.2026.3713847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic AI for Remote Sensing: Technical Challenges and Research Directions](https://arxiv.org/abs/2604.24919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic AI in Remote Sensing: Foundations, Taxonomy, and Emerging Systems](https://arxiv.org/abs/2601.01891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Age Predictors Through the Lens of Generalization, Bias Mitigation, and Interpretability: Reflections on Causal Implications](https://arxiv.org/abs/2603.16377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -155,7 +165,6 @@
 | [Beyond Vintage Rotation: Bias-Free Sparse Representation Learning with Oracle Inference](https://doi.org/10.1093/jrsssb/qkag133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond ViT Tokens: Masked-Diffusion Pretrained Convolutional Pathology Foundation Model for Cell-Level Dense Prediction](https://arxiv.org/abs/2605.08276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BHyGNN+: Unsupervised Representation Learning for Heterophilic Hypergraphs](https://arxiv.org/abs/2602.14919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bi-directional digital twin prototype anchoring with multi-periodicity learning for few-shot fault diagnosis](https://doi.org/10.1109/jiot.2026.3748376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiJEPA: Bi-directional Joint Embedding Predictive Architecture for Symmetric Representation Learning](https://arxiv.org/abs/2603.00049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Binary Latent Protein Fitness Landscapes for Quantum Annealing Optimization](https://arxiv.org/abs/2603.17247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BindCLIP: A Unified Contrastive-Generative Representation Learning Framework for Virtual Screening](https://arxiv.org/abs/2602.15236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -177,7 +186,6 @@
 | [Breaking Data Symmetry is Needed For Generalization in Feature Learning Kernels](https://arxiv.org/abs/2604.00316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking Noise Shortcuts in Self-Supervised Learning Via Noise-Aligned View Generation](https://arxiv.org/abs/2611.25335) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking Semantic Hegemony: Decoupling Principal and Residual Subspaces for Generalized OOD Detection](https://arxiv.org/abs/2602.05360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BreathAI: Transfer Learning-Based Thermal Imaging for Automated Breathing Pattern Recognition](https://doi.org/10.1109/icip55913.2025.11084681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BRepCLIP: Contrastive Multimodal Pretraining on BRep Primitives for CAD Understanding](https://arxiv.org/abs/2606.05515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BrepGaussian: CAD reconstruction from Multi-View Images with Gaussian Splatting](https://arxiv.org/abs/2602.21105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BRepMAE: Self-Supervised Masked BRep Autoencoders for Machining Feature Recognition](https://arxiv.org/abs/2602.22701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [CABrain: A Correlation-Aware Brain Foundation Model for EEG Decoding](https://arxiv.org/abs/2611.11782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAETC: Causal Autoencoding and Treatment Conditioning for Counterfactual Estimation over Time](https://arxiv.org/abs/2603.11565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAIRO: Decoupling Order from Scale in Regression](https://arxiv.org/abs/2602.14440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CalibFree: Self-Supervised View Feature Separation for Calibration-Free Multi-Camera Multi-Object Tracking](https://arxiv.org/abs/2605.09245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Camera and Scene Motion Interfere with Each Other in Video Representations](https://arxiv.org/abs/2611.36350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAMPA: Efficient and Aligned Multimodal Graph Learning via Decoupled Propagation and Aggregation](https://arxiv.org/abs/2605.11468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?](https://arxiv.org/abs/2611.33836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Canonicalizing Multimodal Contrastive Representation Learning](https://arxiv.org/abs/2602.17584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Canonical Regularisation of Wide Feature-Learning Neural Networks](https://arxiv.org/abs/2605.18180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can pre-trained Deep Learning models predict groove ratings?](https://arxiv.org/abs/2603.27237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can We Really Learn One Representation to Optimize All Rewards?](https://arxiv.org/abs/2602.11399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

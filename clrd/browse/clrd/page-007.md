@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Modular Lifelong Reinforcement Learning via Neural Composition](https://arxiv.org/abs/2207.00429) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Momentum-based Weight Interpolation of Strong Zero-Shot Models for Continual Learning](https://arxiv.org/abs/2211.03186) | 2022 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
+| [New Insights on Reducing Abrupt Representation Change in Online Continual Learning](https://arxiv.org/abs/2104.05025) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [NISPA: Neuro-Inspired Stability-Plasticity Adaptation for Continual Learning in Sparse Networks](https://proceedings.mlr.press/v162/gurbuz22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Novel Class Discovery without Forgetting](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/3984_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [On Generalizing Beyond Domains in Cross-Domain Continual Learning](https://openaccess.thecvf.com/content/CVPR2022/html/Simon_On_Generalizing_Beyond_Domains_in_Cross-Domain_Continual_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [Mitigating Forgetting in Online Continual Learning with Neuron Calibration](https://arxiv.org/abs/2211.05347) | 2021 | NeurIPS | A | A&#42; | Conflict | curated_label |
 | [Prototype Augmentation and Self-Supervision for Incremental Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Zhu_Prototype_Augmentation_and_Self-Supervision_for_Incremental_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Remember and Reuse: Cross-Task Blind Image Quality Assessment via Relevance-aware Incremental Learning](https://doi.org/10.1145/3474085.3475642) | 2021 | ACM MM | A | A&#42; | Conflict | curated_label |
-| [Striking a Balance between Stability and Plasticity for Class-Incremental Learning](https://openaccess.thecvf.com/content/ICCV2021/html/Wu_Striking_a_Balance_Between_Stability_and_Plasticity_for_Class-Incremental_Learning_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Synthesized Feature based Few-Shot Class-Incremental Learning on a Mixture of Subspaces](https://openaccess.thecvf.com/content/ICCV2021/html/Cheraghian_Synthesized_Feature_Based_Few-Shot_Class-Incremental_Learning_on_a_Mixture_of_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [A Boolean Task Algebra for Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/6ba3af5d7b2790e73f0de32e5c8c1798-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

@@ -161,6 +161,9 @@
 | [NeurIPS 2023&#93; Wasserstein Gradient Flows for Optimizing Gaussian Mixture Policies&#91;&#91;pdf](https://proceedings.neurips.cc/paper_files/paper/2023/file/429b5216a4d08850c586fbf809e17877-Paper-Conference.pdf) | Unknown | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [NIPS 2013&#93; Sinkhorn Distances: Lightspeed Computation of Optimal Transport &#91;&#91;pdf](https://proceedings.neurips.cc/paper/2013/file/af21d0c97db2e27e13572cbf59eb343d-Paper.pdf) | Unknown | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [NIPS 2020&#93; Unsupervised Learning of Visual Features by Contrasting Cluster Assignments&#91;&#91;pdf](https://proceedings.neurips.cc/paper_files/paper/2020/file/70feb62b69f16e0238f741fab228fec2-Paper.pdf) | Unknown | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
+| [ALARM: Audio-Language Alignment for Reasoning Models](https://doi.org/10.21437/interspeech.2026-759) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Decoupled Hierarchical Distillation for Multimodal Emotion Recognition](https://doi.org/10.1109/tpami.2026.3660754) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Efficient Prompt Learning for Traffic Forecasting](https://doi.org/10.1007/s00778-026-00983-7) | 2026 | The VLDB Journal | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-Supervised Trusted Dual Information Bottleneck for Multi-Modal Clustering](https://doi.org/10.1109/tip.2026.3757242) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | metadata_api |
 | [Target-Aware Data Augmentation (TADA) for Cross-Project Defect Prediction](https://doi.org/10.1145/3872431) | 2026 | ACM Transactions on Software Engineering and Methodology | A | — | Metadata verified | metadata_api |
 | [WACV 2021&#93; Zero-Shot Recognition via Optimal Transport&#91;&#91;pdf](https://openaccess.thecvf.com/content/WACV2021/papers/Wang_Zero-Shot_Recognition_via_Optimal_Transport_WACV_2021_paper.pdf) | Unknown | WACV | — | A | Candidate | publisher_url_hint |
@@ -170,6 +173,7 @@
 | [FAFN: Feature alignment and filtering network for fine-grained few-shot image classification](https://doi.org/10.1016/j.patcog.2026.114386) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Optimal Transport-Based Distributional Pairing in Transfer Multiobjective Optimization](https://doi.org/10.1109/tevc.2025.3624132) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
 | [Adaptive distribution calibration via optimal transport for imbalanced SAR automatic target recognition](https://doi.org/10.1016/j.sigpro.2026.110772) | 2026 | Signal Processing | C | — | Metadata verified | metadata_api |
+| [Adversarial Batch Representation Augmentation for Batch Correction in High-Content Cellular Screening](https://doi.org/10.1016/j.knosys.2026.115829) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BAC-TL: Behavior analogical construction transfer learning for P2P network threat detection](https://doi.org/10.1007/s12083-026-02317-4) | 2026 | Peer-to-Peer Networking and Applications | C | — | Metadata verified | metadata_api |
 | [Optimal transport-guided multivariable model for point set matching problems](https://doi.org/10.1016/j.sigpro.2025.110090) | 2026 | Signal Processing | C | — | Metadata verified | metadata_api |
 | [3D-Fixer: Coarse-to-Fine In-place Completion for 3D Scenes from a Single Image](https://arxiv.org/abs/2604.04406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Adapted Optimal Transport between Filtered Gaussian Processes](https://arxiv.org/abs/2604.22159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapted Wasserstein Barycenters of Gaussian Processes](https://arxiv.org/abs/2604.22453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapted Wasserstein Distance for Credit Risk: Rating Information and Model-Transfer Hedging](https://arxiv.org/abs/2611.18677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Addressing Spatial Indistinguishability in Spatiotemporal Prediction via Optimal Transport-Guided Masking](https://arxiv.org/abs/2609.35021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A dictionary learning framework for graphs via filters and optimal transport](https://arxiv.org/abs/2609.05919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A discrete Benamou-Brenier formulation of Optimal Transport on graphs](https://arxiv.org/abs/2601.04193) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Discrete Cumulative Distribution Transform via Optimal Transport](https://arxiv.org/abs/2606.12131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

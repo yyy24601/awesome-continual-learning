@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [INTR++: INterpretable TRansformer with better Accuracy, Interpretability, and Adaptability](https://arxiv.org/abs/2610.37178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Investigating Bias and Fairness in Appearance-based Gaze Estimation](https://doi.org/10.1109/fg67764.2026.11557007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Investigation on the Robustness of Acoustic Foundation Models on Post Exercise Speech](https://arxiv.org/abs/2603.27508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IPD: Iterative-Prompt Distillation for Online Domain Adaptation](https://arxiv.org/abs/2612.10844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IRadiDINO: Radiometric Variation-Aware Domain Generalization for Aerial Thermal Infrared Vehicle Detection](https://arxiv.org/abs/2611.37092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is Biomedical Specialization Still Worth It? Insights from Domain-Adaptive Language Modelling with a New French Health Corpus](https://arxiv.org/abs/2604.06903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ischemic Stroke Segmentation and Net Water Uptake Quantification on Multicenter Non-Contrast CT Using Supervised Target-Domain Adaptation](https://arxiv.org/abs/2609.20151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Parameter-Efficient Semantic Augmentation for Enhancing Open-Vocabulary Object Detection](https://arxiv.org/abs/2604.04444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parametric Knowledge in RAG-SFT for Domain-Specific Document Generation](https://arxiv.org/abs/2603.23047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PaReGTA: A Temporally Aware LLM-Based Patient Representation Framework for EHR Analytics](https://arxiv.org/abs/2602.19661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parser agreement and disagreement in L2 Korean UD: Implications for human-in-the-loop annotation](https://arxiv.org/abs/2605.06625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Partial Domain Adaptation for Stable Neural Decoding in Disentangled Latent Subspaces](https://doi.org/10.1109/tbme.2025.3577222) | 2026 | IEEE Transactions on Biomedical Engineering | — | — | Metadata verified | metadata_api |
-| [PATMT2: Two-stage domain adaptation for multilingual patent translation](https://arxiv.org/abs/2610.16466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PEFT-MuTS: A Multivariate Parameter-Efficient Fine-Tuning Framework for Remaining Useful Life Prediction based on Cross-domain Time Series Representation Model](https://arxiv.org/abs/2601.22631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

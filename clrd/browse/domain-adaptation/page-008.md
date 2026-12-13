@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion](https://arxiv.org/abs/2611.35672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [You Snooze, You Lose: Automatic Safety Alignment Restoration through Neural Weight Translation](https://arxiv.org/abs/2605.04992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero- and few-shot detection of medical waste items in X-ray images of sealed containers: A diagnostic evaluation of vision foundation models](https://doi.org/10.67014/jadeia.v1i1.0052) | 2026 | Journal of AI-Driven Engineering Innovation and Applications | — | — | Metadata verified | metadata_api |
 | [Zero-Shot and Supervised Bird Image Segmentation Using Foundation Models: A Dual-Pipeline Approach with Grounding DINO&#126;1.5, YOLOv11, and SAM&#126;2.1](https://doi.org/10.13140/rg.2.2.31779.11043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Shot Captioning for Cultural Heritage: Automated Image Analysis of Traditional Indonesian Clothing](https://arxiv.org/abs/2606.13275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,7 +189,6 @@
 | [CATCH: A Modular Cross-domain Adaptive Template with Hook](https://arxiv.org/abs/2510.26582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CATP: Contextually Adaptive Token Pruning for Efficient and Enhanced Multimodal In-Context Learning](https://arxiv.org/abs/2508.07871) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CATS: Mitigating Correlation Shift for Multivariate Time Series Classification](https://arxiv.org/abs/2504.04283) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cattle-CLIP: A Multimodal Framework for Dairy Cattle Behaviour Recognition from Video](https://doi.org/10.3390/agriengineering8100410) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal-Disentangled Graph Neural Networks for Unsupervised Cross-Domain Fault Diagnosis Under Variable Operating Conditions](https://doi.org/10.1109/jsen.2025.3646738) | 2025 | IEEE Sensors Journal | — | — | Metadata verified | metadata_api |
 | [Causal Inference as Distribution Adaptation: Optimizing ATE Risk under Propensity Uncertainty](https://arxiv.org/abs/2512.18083) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Inference Isn&#x27;t Special: Why It&#x27;s Just Another Prediction Problem](https://arxiv.org/abs/2504.04320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [ChordPrompt: Orchestrating Cross-Modal Prompt Synergy for Multi-Domain Incremental Learning in CLIP](https://arxiv.org/abs/2506.19608) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Class-incremental unsupervised domain adaptation for chiller fault diagnosis based on dual-model consistency pseudo-label weight optimization](https://doi.org/10.1016/j.ymssp.2025.113811) | 2025 | Mechanical Systems and Signal Processing | — | — | Metadata verified | metadata_api |
 | [ClearVision: Leveraging CycleGAN and SigLIP-2 for Robust All-Weather Classification in Traffic Camera Imagery](https://arxiv.org/abs/2504.19684) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ClinText-SP and RigoBERTa Clinical: a new set of open resources for Spanish Clinical NLP](https://arxiv.org/abs/2503.18594) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

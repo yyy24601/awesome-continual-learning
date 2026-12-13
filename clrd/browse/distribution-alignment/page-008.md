@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Quantile-Coupled Flow Matching for Distributional Reinforcement Learning](https://arxiv.org/abs/2605.08515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantile optimization in semidiscrete optimal transport](https://arxiv.org/abs/2602.10515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantiles, Not Points: Streaming Quantile Matching for Ordinal-Aware LLM-as-a-Judge Calibration](https://arxiv.org/abs/2611.00447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantitative homogenization of convex Hamilton-Jacobi equations in the Wasserstein space](https://arxiv.org/abs/2606.22103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Sieve Estimation of Optimal Transport Maps from Paired Data in Gaussian Spaces](https://arxiv.org/abs/2609.09089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SIGMA: Bridging Structural and Distributional Gaps for Vision Foundation Model Adaptation](https://arxiv.org/abs/2605.27893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Signal Reshaping for GRPO in Weak-Feedback Agentic Code Repair](https://arxiv.org/abs/2605.07276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Signed Wasserstein distance for room impulse response comparison](https://arxiv.org/abs/2610.31596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

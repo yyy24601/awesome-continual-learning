@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Signed Wasserstein distance for room impulse response comparison](https://arxiv.org/abs/2610.31596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simulation-free Unbalanced Dynamic Optimal Transport with General Growth Penalty](https://arxiv.org/abs/2609.04710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simultaneous Neural Optimal Transport](https://arxiv.org/abs/2609.37424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sinkhorn algorithms for entropic vector quantile regression](https://arxiv.org/abs/2603.21554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Thermodynamic Origin of Degree-Day Scaling in Phase-Change Systems](https://arxiv.org/abs/2602.05248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Role of Weight Decay in Training Data Reconstruction from Feature-Learning Networks](https://arxiv.org/abs/2612.09583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Schrödinger problem on metric graphs](https://arxiv.org/abs/2607.00655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Semigeostrophic--Euler Limit via Perturbative Monge--Ampère Estimates](https://arxiv.org/abs/2601.04797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

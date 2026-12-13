@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Personalized Sleep Prediction via Deep Adaptive Spatiotemporal Modeling and Sparse Data](https://arxiv.org/abs/2509.09018) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PF-DAformer: Proximal Femur Segmentation via Domain Adaptive Transformer for Dual-Center QCT](https://arxiv.org/abs/2510.26903) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [pFedSAM: Personalized Federated Learning of Segment Anything Model for Medical Image Segmentation](https://arxiv.org/abs/2509.15638) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PHASE: Physiology-Aware Hyperspectral Reconstruction via Object-to-Human Domain Adaptation](https://arxiv.org/abs/2511.13020) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +201,6 @@
 | [Target Semantics Clustering via Text Representations for Robust Universal Domain Adaptation](https://arxiv.org/abs/2506.03521) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Target-specific Adaptation and Consistent Degradation Alignment for Cross-Domain Remaining Useful Life Prediction](https://doi.org/10.1109/tase.2025.3590839) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TASAM: Terrain-and-Aware Segment Anything Model for Temporal-Scale Remote Sensing Segmentation](https://arxiv.org/abs/2509.15795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TCSA-UDA: Text-Driven Cross-Semantic Alignment for Unsupervised Domain Adaptation in Medical Image Segmentation](https://doi.org/10.1016/j.neucom.2026.134808) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teaching in adverse scenes: a statistically feedback-driven threshold and mask adjustment teacher-student framework for object detection in UAV images under adverse scenes](https://arxiv.org/abs/2506.11175) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Team RAS in 9th ABAW Competition: Multimodal Compound Expression Recognition Approach](https://arxiv.org/abs/2507.02205) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporal Restoration and Spatial Rewiring for Source-Free Multivariate Time Series Domain Adaptation](https://arxiv.org/abs/2505.21525) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

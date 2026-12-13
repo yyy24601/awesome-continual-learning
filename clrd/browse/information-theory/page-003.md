@@ -58,7 +58,7 @@
 | [Retrieving Minimal and Sufficient Reasoning Subgraphs with Graph Foundation Models for Path-aware GraphRAG](https://arxiv.org/abs/2603.07179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robo-EMG: A Teleoperator EMG Dataset for Learning Robot Manipulation Policies](https://arxiv.org/abs/2611.39508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Representation Learning for Spiking Neural Networks based on Conditional Information Bottleneck](https://arxiv.org/abs/2610.28110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Run-length certificates in quantum learning: sample complexity and noise thresholds](https://doi.org/10.1103/cn9t-dynd) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Run-length certificates in quantum learning: sample complexity and noise thresholds](https://doi.org/10.1103/cn9t-dynd) | 2026 | Physical Review A | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ruyi2.5 Technical Report](https://arxiv.org/abs/2603.17311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SACHI: Structured Agent Coordination via Holistic Information Integration in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2605.08391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safe Transformer: An Explicit Safety Bit For Interpretable And Controllable Alignment](https://arxiv.org/abs/2603.06727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

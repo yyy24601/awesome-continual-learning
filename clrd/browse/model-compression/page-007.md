@@ -4,10 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [SAFE-KD: Risk-Controlled Early-Exit Distillation for Vision Backbones](https://arxiv.org/abs/2602.03043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAFE-SVD: Sensitivity-Aware Fidelity-Enforcing SVD for Physics Foundation Models](https://arxiv.org/abs/2605.17985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safety-Potential Pruning for Enhancing Safety Prompts Against VLM Jailbreaking Without Retraining](https://arxiv.org/abs/2603.14219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAGE: Efficient Protected Vision-Language Inference on Smart Glasses](https://arxiv.org/abs/2610.14089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAM3-Assisted Training of Lightweight YOLO Models for Precision Pig Farming](https://arxiv.org/abs/2605.25860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAM3-LiteText: An Anatomical Study of the SAM3 Text Encoder for Efficient Vision-Language Segmentation](https://arxiv.org/abs/2602.12173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SARATHI: Decoupled Data-Free Probing and Adaptive Reconstruction for Structured LLM Pruning](https://arxiv.org/abs/2610.15514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +200,7 @@
 | [TinyCNN: A 193K-Parameter Network for On-Device Plant Disease Detection, with a Cross-Dataset Robustness Diagnosis](https://arxiv.org/abs/2609.20290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TinyGLASS: Real-Time Self-Supervised In-Sensor Anomaly Detection](https://arxiv.org/abs/2603.16451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tiny ML and Edge AI for Next-Generation Environmental Sensing Networks](https://doi.org/10.1201/9781003756033-7) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
+| [TinyML-Enabled Edge Processing for Multilingual Voice-Based Legal Advisory Systems](https://doi.org/10.1201/9781003756033-13) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
+| [TinyNeRV: Compact Neural Video Representations via Capacity Scaling, Distillation, and Low-Precision Inference](https://doi.org/10.1109/access.2026.3735991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TIP: Token Importance in On-Policy Distillation](https://arxiv.org/abs/2604.14084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TKRL: Targeted Knowledge Rectification Learning Against Teacher-Originated Defects in Domain Continual Segmentation](https://doi.org/10.1109/jbhi.2026.3656447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,9 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Trading-off Accuracy and Communication Cost in Federated Learning](https://arxiv.org/abs/2503.14246) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Traversal Learning: A Lossless And Efficient Distributed Learning Framework](https://arxiv.org/abs/2504.07471) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tree-based Models for Vertical Federated Learning: A Survey](https://arxiv.org/abs/2504.02285) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TrojanDam: Detection-Free Backdoor Defense in Federated Learning through Proactive Model Robustification utilizing OOD Data](https://arxiv.org/abs/2504.15674) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TrustChain: A Blockchain Framework for Auditing and Verifying Aggregators in Decentralized Federated Learning](https://doi.org/10.1109/tbdata.2025.3639977) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trusted Compute Units: A Framework for Chained Verifiable Computations](https://doi.org/10.1109/icbc64466.2025.11114627) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -77,8 +74,10 @@
 | [FedHPL: Efficient Heterogeneous Federated Learning with Prompt Tuning and Logit Distillation](https://arxiv.org/abs/2405.17267) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedLPPA: Learning Personalized Prompt and Aggregation for Federated Weakly-supervised Medical Image Segmentation](https://arxiv.org/abs/2402.17502) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fed-pilot: Optimizing LoRA Allocation for Efficient Federated Fine-Tuning with Heterogeneous Clients](https://arxiv.org/abs/2410.10200) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedTR: Federated Learning Framework with Transfer Learning for Industrial Visual Inspection](https://doi.org/10.1145/3649476.3658768) | 2024 | Proceedings of the Great Lakes Symposium on VLSI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FinBen: A Holistic Financial Benchmark for Large Language Models](https://arxiv.org/abs/2402.12659) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FPGA-Accelerated Correspondence-free Point Cloud Registration with PointNet Features](https://arxiv.org/abs/2404.01237) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FQPDR: Federated Quantum Neural Network for Privacy-preserving Early Detection of Diabetic Retinopathy](https://doi.org/10.1007/s12065-024-00971-2) | 2024 | Evolutionary Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Global and Local Prompts Cooperation via Optimal Transport for Federated Learning](https://arxiv.org/abs/2403.00041) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [HAFLQ: Heterogeneous Adaptive Federated LoRA Fine-tuned LLM with Quantization](https://arxiv.org/abs/2411.06581) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Heterogeneous LoRA for Federated Fine-tuning of On-Device Foundation Models](https://arxiv.org/abs/2401.06432) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -93,6 +92,7 @@
 | [Long Code Arena: a Set of Benchmarks for Long-Context Code Models](https://arxiv.org/abs/2406.11612) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LongHealth: A Question Answering Benchmark with Long Clinical Documents](https://arxiv.org/abs/2401.14490) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Long Input Benchmark for Russian Analysis](https://arxiv.org/abs/2408.02439) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MAcPNN: Mutual Assisted Learning on Data Streams with Temporal Dependence](https://doi.org/10.1109/bigdata62323.2024.10825150) | 2024 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MathBench: Evaluating the Theory and Application Proficiency of LLMs with a Hierarchical Mathematics Benchmark](https://arxiv.org/abs/2405.12209) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MathHay: An Automated Benchmark for Long-Context Mathematical Reasoning in LLMs](https://arxiv.org/abs/2410.04698) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MathOdyssey: Benchmarking Mathematical Problem-Solving Skills in Large Language Models Using Odyssey Math Data](https://arxiv.org/abs/2406.18321) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

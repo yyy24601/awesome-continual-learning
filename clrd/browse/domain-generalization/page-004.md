@@ -4,14 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [How Meta-Learning Shapes LoRA Adapter Geometry in Speech Deepfake Detection](https://arxiv.org/abs/2607.22010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Much Can Tool Calls Reveal About You? Privacy Leakage from Tool-Call Traces](https://arxiv.org/abs/2610.41885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Useful is Causal Invariance for Domain Adaptation in Finite-Sample Settings?](https://arxiv.org/abs/2606.12680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Useful Is Cross-Domain Generalization for Training LLM Monitors?](https://arxiv.org/abs/2605.12265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human Identification at a Distance: Challenges, Methods and Results on the Competition HID 2025](https://arxiv.org/abs/2602.07565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Human Knowledge Integrated Multi-modal Learning for Single Source Domain Generalization](https://arxiv.org/abs/2603.12369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HypCBC: Domain-Invariant Hyperbolic Cross-Branch Consistency for Generalizable Medical Image Analysis](https://arxiv.org/abs/2602.03264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyTBE: Hyperbolic Target-Background Expert Model for Cross-Domain Infrared Small Target Detection](https://arxiv.org/abs/2608.05771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IACM-RL: Intent-Aware Context Management and Reinforcement Learning for Complex Tool Invocation under Dynamic Intent Fluctuations](https://arxiv.org/abs/2608.02110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IA física y modelos fundacionales para robótica: la brecha de generalización, los pilotos de humanoides y el vacío normativo de la estabilidad dinámica (2024–2026) / Physical AI and foundation models for robotics: the generalization gap, humanoid pilots and the regulatory gap of dynamic stability (2024–2026)](https://doi.org/10.5281/zenodo.24787799) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [iFuzz-Meta: An Interpretable Fuzzy Learning Framework Bridging Top-Down and Bottom-Up Knowledge Integration](https://doi.org/10.1109/tfuzz.2026.3683688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Implicit Non-Causal Factors are Out via Dataset Splitting for Domain Generalization Object Detection](https://arxiv.org/abs/2601.19127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Domain Generalization in Contrastive Learning using Adaptive Temperature Control](https://arxiv.org/abs/2601.07748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Interactive In-Context Learning from Natural Language Feedback](https://arxiv.org/abs/2602.16066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -112,7 +113,6 @@
 | [Membership Inference Attacks on Discrete Diffusion Language Models](https://arxiv.org/abs/2605.16445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MemeLens: Multilingual Multitask VLMs for Memes](https://arxiv.org/abs/2601.12539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Contrastive Learning for Vision-Language Models via Task-Adaptive CLIP Training](https://arxiv.org/abs/2603.27091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MicLog: Towards Accurate and Efficient LLM-based Log Parsing via Progressive Meta In-Context Learning](https://doi.org/10.1609/aaai.v40i2.37123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MIDAS: Multi-LLM Iterative Data-Adaptive Summarization](https://arxiv.org/abs/2608.04307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MIND: From Passive Mimicry to Active Reasoning through Capability-Aware Multi-Perspective CoT Distillation](https://arxiv.org/abs/2601.03717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MINTEval: Evaluating Memory under Multi-Target Interference in Long-Horizon Agent Systems](https://arxiv.org/abs/2605.18565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

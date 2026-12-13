@@ -4,10 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [TSPO: Breaking the Double Homogenization Dilemma in Multi-turn Search Policy Optimization](https://arxiv.org/abs/2601.22776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TSR: Trajectory-Search Rollouts for Multi-Turn RL of LLM Agents](https://arxiv.org/abs/2602.11767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TSSR: Two-Stage Swap-Reward-Driven Reinforcement Learning for Character-Level SMILES Generation](https://arxiv.org/abs/2601.04521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [T$^\star$: Progressive Block Scaling for Masked Diffusion Language Models Through Trajectory Aware Reinforcement Learning](https://arxiv.org/abs/2601.11214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Turning Multi-Agent Communication into Token-Level Credit with On Policy Self Distillation](https://arxiv.org/abs/2611.16206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TwinRL: Digital Twin-Driven Reinforcement Learning for Real-World Robotic Manipulation](https://arxiv.org/abs/2602.09023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TWISTED-RL: Hierarchical Skilled Agents for Knot-Tying without Human Demonstrations](https://arxiv.org/abs/2602.14526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -168,6 +164,10 @@
 | [$κ$-Explorer: Minimax Active Model Estimation in MDPs](https://arxiv.org/abs/2602.20404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$π$-StepNFT: Wider Space Needs Finer Steps in Online RL for Flow-based VLAs](https://arxiv.org/abs/2603.02083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [φTD: Distributional Reinforcement Learning using Characteristic Functions](https://arxiv.org/abs/2611.25208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Underwater Acoustic Communications with Limited Feedback: An AoI-Aware Hierarchical Bandit Approach](https://doi.org/10.1109/globecom59602.2025.11432193) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Autonomous Discovery of the Ising Model&#x27;s Critical Parameters with Reinforcement Learning](https://doi.org/10.1088/1742-5468/ae22ea) | 2025 | Journal of Statistical Mechanics: Theory and Experiment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Boosting Deep Reinforcement Learning with Semantic Knowledge for Robotic Manipulators](https://doi.org/10.3390/robotics14070086) | 2025 | Robotics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Discovery of new antiviral agents through artificial intelligence: in vitro and in vivo results](https://doi.org/10.1016/j.antiviral.2024.105818) | 2024 | Antiviral Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Introduction to Deep Reinforcement Learning](https://doi.org/10.1561/2200000071) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Painterly Harmonization](https://arxiv.org/abs/1804.03189) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Scale GAN Training for High Fidelity Natural Image Synthesis](https://arxiv.org/abs/1809.11096) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MIMIC: Integrating Diverse Personality Traits for Better Game Testing Using Large Language Model](https://doi.org/10.1109/ase63991.2025.00012) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MISE: Meta-knowledge Inheritance for Social Media-Based Stressor Estimation](https://arxiv.org/abs/2505.03827) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mitigating Spurious Correlations with Causal Logit Perturbation](https://arxiv.org/abs/2505.15246) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mixture of Experts in Large Language Models](https://arxiv.org/abs/2507.11181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MMformer with Adaptive Transferable Attention: Advancing Multivariate Time Series Forecasting for Environmental Applications](https://doi.org/10.1016/j.asoc.2025.114090) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model-agnostic Meta-learning for Adaptive Gait Phase and Terrain Geometry Estimation with Wearable Soft Sensors](https://arxiv.org/abs/2508.02930) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model-Agnostic Meta-Policy Optimization via Zeroth-Order Estimation: A Linear Quadratic Regulator Perspective](https://arxiv.org/abs/2503.00385) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ModShift: Model Privacy via Designed Shifts](https://arxiv.org/abs/2507.20060) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Monotonic Learning in the PAC Framework: A New Perspective](https://arxiv.org/abs/2501.05493) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoRoVoc: A Large Dataset for Geographical Variation Identification of the Spoken Romanian Language](https://arxiv.org/abs/2509.16781) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Motion Adaptation Across Users and Tasks for Exoskeletons via Meta-Learning](https://arxiv.org/abs/2509.13736) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -13,7 +21,7 @@
 | [Multitask Learning with Learned Task Relationships](https://arxiv.org/abs/2510.10570) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MVS-TTA: Test-Time Adaptation for Multi-View Stereo via Meta-Auxiliary Learning](https://arxiv.org/abs/2511.18120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Navigating High Dimensional Concept Space with Metalearning](https://arxiv.org/abs/2508.01948) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Navigating the Evolution of Two-dimensional Carbon Nitride Research: Integrating Machine Learning into Conventional Approaches](https://doi.org/10.1039/d4cp04309j) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Navigating the Evolution of Two-dimensional Carbon Nitride Research: Integrating Machine Learning into Conventional Approaches](https://doi.org/10.1039/d4cp04309j) | 2025 | Physical Chemistry Chemical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neural Coherence : Find higher performance to out-of-distribution tasks from few samples](https://arxiv.org/abs/2512.05880) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Network Training via Stochastic Alternating Minimization with Trainable Step Sizes](https://arxiv.org/abs/2508.04193) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Variational Dropout Processes](https://arxiv.org/abs/2510.19425) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -40,7 +48,6 @@
 | [Ontology- and LLM-based Data Harmonization for Federated Learning in Healthcare](https://arxiv.org/abs/2505.20020) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OntoTune: Ontology-Driven Learning for Query Optimization with Convolutional Models](https://arxiv.org/abs/2511.06780) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenCML: End-to-End Framework of Open-world Machine Learning to Learn Unknown Classes Incrementally](https://arxiv.org/abs/2511.19491) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OPG-Policy: Occluded Push-Grasp Policy Learning with Amodal Segmentation](https://arxiv.org/abs/2503.04089) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Opioid Named Entity Recognition (ONER-2025) from Reddit](https://arxiv.org/abs/2504.00027) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Opt-ICL at LeWiDi-2025: Maximizing In-Context Signal from Rater Examples via Meta-Learning](https://arxiv.org/abs/2510.07105) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal treatment regimes for the net benefit of a treatment](https://arxiv.org/abs/2503.22580) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -50,6 +57,7 @@
 | [Optimizing Value of Learning in Task-Oriented Federated Meta-Learning Systems](https://arxiv.org/abs/2501.03448) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Orion-Bix: Bi-Axial Attention for Tabular In-Context Learning](https://arxiv.org/abs/2512.00181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Overlap-aware meta-learning attention to enhance hypergraph neural networks for node classification](https://arxiv.org/abs/2503.07961) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parallel Momentum Methods Under Biased Gradient Estimations](https://doi.org/10.1109/tcns.2025.3527255) | 2025 | IEEE Transactions on Control of Network Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ParaVul: A Parallel Large Language Model and Retrieval-Augmented Framework for Smart Contract Vulnerability Detection](https://arxiv.org/abs/2510.17919) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pediatric Pneumonia Detection from Chest X-Rays:A Comparative Study of Transfer Learning and Custom CNNs](https://arxiv.org/abs/2601.00837) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Federated Learning via Learning Dynamic Graphs](https://arxiv.org/abs/2503.05474) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -68,8 +76,6 @@
 | [Prompt Engineering in Segment Anything Model: Methodologies, Applications, and Emerging Challenges](https://arxiv.org/abs/2507.09562) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PromptFlow: Training Prompts Like Neural Networks](https://arxiv.org/abs/2510.12246) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PropMEND: Hypernetworks for Knowledge Propagation in LLMs](https://arxiv.org/abs/2506.08920) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pulse Shape Discrimination Algorithms: Survey and Benchmark](https://doi.org/10.1016/j.radmeas.2026.107653) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Q-MAML: Quantum Model-Agnostic Meta-Learning for Variational Quantum Algorithms](https://doi.org/10.1609/aaai.v39i17.33995) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum-Based Self-Attention Mechanism for Hardware-Aware Differentiable Quantum Architecture Search](https://arxiv.org/abs/2512.02476) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum-Informed Contrastive Learning with Dynamic Mixup Augmentation for Class-Imbalanced Expert Systems](https://arxiv.org/abs/2506.13987) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quickly Tuning Foundation Models for Image Segmentation](https://arxiv.org/abs/2508.17283) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -79,7 +85,7 @@
 | [Reinforcement learning Based Automated Design of Differential Evolution Algorithm for Black-box Optimization](https://arxiv.org/abs/2501.12881) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning-based Self-adaptive Differential Evolution through Automated Landscape Feature Learning](https://arxiv.org/abs/2503.18061) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning Dynamics of Network Vaccination and Hysteresis: A Double-Edged Sword for Addressing Vaccine Hesitancy](https://arxiv.org/abs/2504.07254) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reinforcement Learning for Active Matter](https://doi.org/10.1063/5.0273201) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reinforcement Learning for Active Matter](https://doi.org/10.1063/5.0273201) | 2025 | Biophysics Reviews | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reinforcement Learning for Decision-Level Interception Prioritization in Drone Swarm Defense](https://arxiv.org/abs/2508.00641) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning for Optimizing Large Qubit Array based Quantum Sensor Circuits](https://arxiv.org/abs/2508.21253) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning for Stock Transactions](https://arxiv.org/abs/2505.16099) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -132,7 +138,7 @@
 | [SimMIL: A Universal Weakly Supervised Pre-Training Framework for Multi-Instance Learning in Whole Slide Pathology Images](https://arxiv.org/abs/2505.06710) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Skeleton-Snippet Contrastive Learning with Multiscale Feature Fusion for Action Localization](https://arxiv.org/abs/2512.16504) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SketchAnimator: Animate Sketch via Motion Customization of Text-to-Video Diffusion Models](https://arxiv.org/abs/2508.07149) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sketchpose: Learning to Segment Cells with Partial Annotations](https://doi.org/10.59275/j.melba.2025-f7b3) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sketchpose: Learning to Segment Cells with Partial Annotations](https://doi.org/10.59275/j.melba.2025-f7b3) | 2025 | Machine Learning for Biomedical Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Skill-based Safe Reinforcement Learning with Risk Planning](https://arxiv.org/abs/2505.01619) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SlideItRight: Using AI to Find Relevant Slides and Provide Feedback for Open-Ended Questions](https://doi.org/10.1007/978-3-031-98459-4_27) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Social Network User Profiling for Anomaly Detection Based on Graph Neural Networks](https://arxiv.org/abs/2503.19380) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -148,7 +154,7 @@
 | [SQL4NN: Validation and expressive querying of models as data](https://arxiv.org/abs/2502.14745) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stabilizing Data-Free Model Extraction](https://arxiv.org/abs/2509.11159) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Statistical physics of deep learning: Optimal learning of a multi-layer perceptron near interpolation](https://doi.org/10.1103/56sb-pdh6) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Surfel-based 3D Registration with Equivariant SE(3) Features](https://arxiv.org/abs/2508.20789) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Surfel-based 3D Registration with Equivariant SE(3) Features](https://doi.org/10.1109/igarss55030.2025.11243689) | 2025 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SurGBSA: Learning Representations From Molecular Dynamics Simulations](https://arxiv.org/abs/2509.03084) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Survey of Active Learning Hyperparameters: Insights from a Large-Scale Experimental Grid](https://arxiv.org/abs/2506.03817) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SwasthLLM: a Unified Cross-Lingual, Multi-Task, and Meta-Learning Zero-Shot Framework for Medical Diagnosis Using Contrastive Representations](https://arxiv.org/abs/2509.20567) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -157,7 +163,6 @@
 | [TAB: Unified Benchmarking of Time Series Anomaly Detection Methods](https://arxiv.org/abs/2506.18046) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TACTIC: Task-Agnostic Contrastive pre-Training for Inter-Agent Communication](https://arxiv.org/abs/2501.02174) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tailored Conversations beyond LLMs: A RL-Based Dialogue Manager](https://arxiv.org/abs/2506.19652) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tailored Forecasting from Short Time Series via Meta-learning](https://doi.org/10.1126/sciadv.ady7216) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TA-KAND: Two-stage Attention Triple Enhancement and U-KAN based Diffusion For Few-shot Knowledge Graph Completion](https://arxiv.org/abs/2512.12182) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Taming OOD Actions for Offline Reinforcement Learning: An Advantage-Based Approach](https://arxiv.org/abs/2505.05126) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TAPAS: Datasets for Learning the Learning with Errors Problem](https://arxiv.org/abs/2510.08797) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Towards Neurocognitive-Inspired Intelligence: From AI&#x27;s Structural Mimicry to Human-Like Functional Cognition](https://arxiv.org/abs/2510.13826) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Objective Obstetric Ultrasound Assessment: Contrastive Representation Learning for Fetal Movement Detection](https://arxiv.org/abs/2510.20214) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Scalable Meta-Learning of near-optimal Interpretable Models via Synthetic Model Generations](https://arxiv.org/abs/2511.04000) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards the Next-generation Bayesian Network Classifiers](https://arxiv.org/abs/2508.11145) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Transparent Stance Detection: A Zero-Shot Approach Using Implicit and Explicit Interpretability](https://arxiv.org/abs/2511.03635) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TradingGroup: A Multi-Agent Trading System with Self-Reflection and Data-Synthesis](https://arxiv.org/abs/2508.17565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transferring Graph Neural Networks for Soft Sensor Modeling using Process Topologies](https://arxiv.org/abs/2502.06826) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TransMatch: A Transfer-Learning Framework for Defect Detection in Laser Powder Bed Fusion Additive Manufacturing](https://arxiv.org/abs/2509.01754) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

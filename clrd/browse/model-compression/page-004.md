@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [FlattenGPT: Depth Compression for Transformer with Layer Flattening](https://arxiv.org/abs/2602.08858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLoKD: Adaptive Knowledge Distillation for Federated Low-Rank LLM over Wireless Networks](https://arxiv.org/abs/2609.13580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow Augmentation and Knowledge Distillation for Lightweight Face Presentation Attack Detection](https://arxiv.org/abs/2605.13108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow-Map Distillation on Relation Manifolds for Image Restoration](https://doi.org/10.1145/3767308.3836125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -27,12 +26,10 @@
 | [From Proprietary to Open-Source: Bridging the Distribution Gap via Multi-Agent Protocol Distillation in Agentic Search](https://arxiv.org/abs/2607.24280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Selection to Scheduling: Federated Geometry-Aware Correction Makes Exemplar Replay Work Better under Continual Dynamic Heterogeneity](https://arxiv.org/abs/2604.08617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Solver Trajectories to Teaching Trajectories: Cognition-Aligned Reasoning Distillation](https://arxiv.org/abs/2610.36445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Twelve Leads to Single: Cross-Lead Knowledge Distillation for Domain-Generalized Atrial Fibrillation Detection](https://doi.org/10.1016/j.bspc.2026.111520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From White Canes to Edge AI: A Survey of Assistive Navigation Technologies for Blind and Low-Vision Individuals](https://arxiv.org/abs/2611.00671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FSKD: Monocular Forest Structure Inference via LiDAR-to-RGBI Knowledge Distillation](https://arxiv.org/abs/2604.01766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FTerViT: Fully Ternary Vision Transformer](https://arxiv.org/abs/2605.21171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Functional Subspace Watermarking for Large Language Models](https://arxiv.org/abs/2603.18793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Function-Space ADMM for Decentralized Federated Learning: A Control Theoretic Perspective](https://doi.org/10.1109/jiot.2026.3690200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GaitKD: A Universal Decoupled Distillation Framework for Efficient Gait Recognition](https://arxiv.org/abs/2604.26255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Garbage Attention in Large Language Models: BOS Sink Heads and Sink-aware Pruning](https://arxiv.org/abs/2601.06787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GA-SVD: Generation-aware Singular Value Decomposition for LLM Compression](https://arxiv.org/abs/2610.15398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -110,7 +107,6 @@
 | [HydraLLM: Adaptive Width Slicing for Elastic Text and Vision-Language Models](https://arxiv.org/abs/2610.23455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperbolic Distillation: Geometry-Guided Cross-Modal Transfer for Robust 3D Object Detection](https://arxiv.org/abs/2605.09899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperVision: A Channel-Adaptive Ground-Based Hyperspectral Vision Pre-trained Backbone](https://arxiv.org/abs/2605.17286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ICARE: cross-domain text classification with incremental class-aware representation and distillation learning](https://doi.org/10.1007/s13042-025-02572-6) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [If You Hear It, Help Find It: Orthogonal Knowledge Distillation for Open-Vocabulary Audio-Visual Event Localization](https://arxiv.org/abs/2609.23376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Imagine Smarter, Drive Faster: Efficient World Modeling for Decision-Aware Autonomous Driving](https://arxiv.org/abs/2611.28779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Implicit Neural Representation Facilitates Unified Universal Vision Encoding](https://arxiv.org/abs/2601.14256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +200,7 @@
 | [KVAE: Family of Tokenizers for Multimodal Generative Models](https://arxiv.org/abs/2608.05798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KVE-KD: Key Visual Evidence-Guided Knowledge Distillation for Vision-Language Models](https://arxiv.org/abs/2610.03842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Label-Guided Knowledge Distillation for 3D-CNNs in Action Recognition](https://arxiv.org/abs/2609.13024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Labeling Training Data for Entity Matching Using Large Language Models](https://arxiv.org/abs/2606.28823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Labels matter: Incorporating label knowledge into dual branch knowledge distillation framework for long-tailed ICD code assignment](https://doi.org/10.1016/j.ipm.2026.104902) | 2026 | Information Processing &amp;amp; Management | — | — | Metadata verified | metadata_api |
+| [Label Smoothing in Disguise? Gated Knowledge Distillation for Low-Resource Bangla Generation](https://arxiv.org/abs/2611.01065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LACO: Adaptive Latent Communication for Collaborative Driving](https://arxiv.org/abs/2605.22504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

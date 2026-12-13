@@ -4,11 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [InfGraND: An Influence-Guided GNN-to-MLP Knowledge Distillation](https://arxiv.org/abs/2601.08033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information Principle Guided Structure Refinement for Robust Signed Graph Learning](https://arxiv.org/abs/2612.07320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information-Theoretic Limits of Node Localization under Hybrid Graph Positional Encodings](https://doi.org/10.18653/2026.findings-emnlp.734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Informative Graph Structure Learning](https://arxiv.org/abs/2605.16809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InRTL: Effective Intra-Inter Interaction Learning for Relational Tables](https://arxiv.org/abs/2609.12712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Institutional Equity Holdings Prediction Using Node Affinities of Dynamic Graphs](https://arxiv.org/abs/2607.12067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integer Quantization of Graph Neural Networks for Real-Time FPGA Track Finding](https://arxiv.org/abs/2609.28144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrative Tabular and Inductive Graph Representation Learning for Cross-Region Rare Earth Occurrence Classification](https://doi.org/10.1007/s11053-026-10809-6) | 2026 | Natural Resources Research | — | — | Metadata verified | metadata_api |
@@ -204,3 +199,8 @@
 | [Machine learning pipeline for identifying tracks of muons and hadrons at GRAPES-3 muon telescope](https://doi.org/10.22323/1.501.0410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning the Strong Disorder Renormalization Group Method for Disordered Quantum Spin Chains](https://doi.org/10.1088/2632-2153/ae88b7) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning with Applications in Power Systems (ECE 6378): Course Materials](https://doi.org/10.6084/m9.figshare.35302207) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
+| [Machine-State Embeddings as an Operational Coordinate System for Accelerator Operation](https://doi.org/10.1103/d1b7-qdcm) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MacroNet minimal source release](https://doi.org/10.5281/zenodo.24965024) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [MAEM: Mitigating Recency Bias via a Replay-Free, Capacity-Controlled Dynamic Mixture of Experts for Class-Incremental Graph Learning](https://arxiv.org/abs/2610.20238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MAGE: Meta-path Adaptive Graph Evidence for Transferable Multimodal Graph Learning](https://arxiv.org/abs/2611.20449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Magic-Informed Quantum Architecture Search](https://arxiv.org/abs/2605.03932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

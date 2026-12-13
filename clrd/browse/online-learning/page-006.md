@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [ActPC-Geom: Towards Scalable Online Neural-Symbolic Learning via Accelerating Active Predictive Coding with Information Geometry &amp; Diverse Cognitive Mechanisms](https://arxiv.org/abs/2501.04832) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Curationary Tale: Logarithmic Regret in DeFi Lending via Dynamic Pricing](https://arxiv.org/abs/2503.18237) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdapCsiNet: Environment-Adaptive CSI Feedback via Scene Graph-Aided Deep Learning](https://arxiv.org/abs/2504.10798) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Approach to Enhance Machine Learning Scheduling Algorithms During Runtime Using Reinforcement Learning in Metascheduling Applications](https://arxiv.org/abs/2509.20520) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Budgeted Multi-Armed Bandits for IoT with Dynamic Resource Constraints](https://doi.org/10.1109/globecom59602.2025.11432479) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -89,6 +87,7 @@
 | [Beyond Spectral Clustering: Probabilistic Cuts for Differentiable Graph Partitioning](https://arxiv.org/abs/2511.02272) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Winding Path of Learning: Exploring Affective, Cognitive, and Action-Oriented Prompts for Communication Skills](https://arxiv.org/abs/2504.06646) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Worst-Case Online Classification: VC-Based Regret Bounds for Relaxed Benchmarks](https://arxiv.org/abs/2504.10598) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bibliometric Mapping of AI-Supported Social Presence in Online Learning Environments: Trends, Collaboration, and Thematic Directions](https://doi.org/10.1145/3761843.3761902) | 2025 | Proceedings of the  9th International Conference on Education and Multimedia Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BOCO: Bayesian Online Contextual Optimization for Decision-Focused Online Learning](https://arxiv.org/abs/2511.20413) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BOOM: Beyond Only One Modality KIT&#x27;s Multimodal Multilingual Lecture Companion](https://arxiv.org/abs/2512.02817) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting-inspired online learning with transfer for railway maintenance](https://arxiv.org/abs/2504.08554) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +201,6 @@
 | [Histogram Approaches for Imbalanced Data Streams Regression](https://arxiv.org/abs/2501.17568) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HiveMind: Contribution-Guided Online Prompt Optimization of LLM Multi-Agent Systems](https://arxiv.org/abs/2512.06432) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HOFLON: Hybrid Offline Learning and Online Optimization for Process Start-Up and Grade-Transition Control](https://arxiv.org/abs/2510.03830) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How to check in continually over 4,000 days on an online learning platform? An empirical experience and a practical solution](https://doi.org/10.1109/icdel65868.2025.11193488) | 2025 | International Conference on Distance Education and Learning (ICDEL) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [How to Set $β_1, β_2$ in Adam: An Online Learning Perspective](https://arxiv.org/abs/2510.03478) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human-aligned Safe Reinforcement Learning for Highway On-Ramp Merging in Dense Traffic](https://arxiv.org/abs/2503.02624) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [ICGNN: Graph Neural Network Enabled Scalable Beamforming for MISO Interference Channels](https://arxiv.org/abs/2502.03936) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Identifying lopsidedness in spiral galaxies using a Deep Convolutional Neural Network](https://doi.org/10.1051/0004-6361/202555659) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying regions of interest in whole slide images of renal cell carcinoma](https://doi.org/10.1007/s42600-021-00178-9) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Brain Tumor Detection in MRI: Fuzzy Sigmoid Convolution in Deep Learning](https://arxiv.org/abs/2505.05208) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Dialectal Slot and Intent Detection with Auxiliary Tasks: A Multi-Dialectal Bavarian Case Study](https://arxiv.org/abs/2501.03863) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -62,7 +60,6 @@
 | [Load Forecasting for Households and Energy Communities: Are Deep Learning Models Worth the Effort?](https://arxiv.org/abs/2501.05000) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Herb Identification Using Transfer Learning: A CNN-Powered Mobile Application for Nepalese Flora](https://arxiv.org/abs/2505.02147) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LOD1 3D City Model from LiDAR: The Impact of Segmentation Accuracy on Quality of Urban 3D Modeling and Morphology Extraction](https://doi.org/10.1016/j.rsase.2025.101534) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Logos as a Well-Tempered Pre-train for Sign Language Recognition](https://doi.org/10.18653/v1/2025.emnlp-main.1238) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Long-term simulation of physical and mechanical behaviors using curriculum-transfer-learning based physics-informed neural networks](https://arxiv.org/abs/2502.07325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Complexity Acoustic Scene Classification with Device Information in the DCASE 2025 Challenge](https://arxiv.org/abs/2505.01747) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-resource Information Extraction with the European Clinical Case Corpus](https://arxiv.org/abs/2503.20568) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +201,6 @@
 | [Remote Sensing Image Classification Using Convolutional Neural Network (CNN) and Transfer Learning Techniques](https://doi.org/10.3844/jcssp.2025.635.645) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Research on Cloud Platform Network Traffic Monitoring and Anomaly Detection System based on Large Language Models](https://arxiv.org/abs/2504.17807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Residual Learning Inspired Crossover Operator and Strategy Enhancements for Evolutionary Multitasking](https://arxiv.org/abs/2503.21347) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Membership Inference Attacks Against Transfer Learning](https://arxiv.org/abs/2501.11577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking the Role of Operating Conditions for Learning-based Multi-condition Fault Diagnosis](https://arxiv.org/abs/2506.17740) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revealing economic facts: LLMs know more than they say](https://arxiv.org/abs/2505.08662) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

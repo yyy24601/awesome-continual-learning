@@ -62,7 +62,7 @@
 | [DIPHINE: Diffusion-based $Φ$-ID Neural Estimator](https://arxiv.org/abs/2606.18997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discrete Bridges for Mutual Information Estimation](https://arxiv.org/abs/2602.08894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discretization-Aware Fine-Tuning for Quantum Machine Learning with Chemical Foundation Models](https://arxiv.org/abs/2609.03220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributional Reinforcement Learning with Information Bottleneck for Uncertainty-Aware DRAM Equalization](https://doi.org/10.1109/tcpmt.2026.3674506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributional Reinforcement Learning with Information Bottleneck for Uncertainty-Aware DRAM Equalization](https://doi.org/10.1109/tcpmt.2026.3674506) | 2026 | IEEE Transactions on Components, Packaging and Manufacturing Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Divide and Conquer: Mixture-of-Bottleneck Experts in Informative Ordinal Space for Video-based Multimodal Sentiment Analysis](https://arxiv.org/abs/2609.18470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do as the Romans Do: Learning Universal Behaviors from Heterogeneous Agents](https://arxiv.org/abs/2606.18537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DODR: Deterministic Operator-Driven Reasoning in Latent Space](https://arxiv.org/abs/2609.04782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

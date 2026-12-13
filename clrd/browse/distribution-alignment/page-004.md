@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DimFlow: Bidirectional Grid-Expert Learning for Dynamic Gaussian Reconstruction](https://arxiv.org/abs/2610.34952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DINOv3 Meets YOLO26 for Weed Detection in Vegetable Crops](https://arxiv.org/abs/2603.00160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Directly Maximizing On-policy Expected Accepted Length for Speculative Decoding](https://arxiv.org/abs/2611.31256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discontinuities in optimal transport between nonconvex domains](https://arxiv.org/abs/2611.03950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -73,7 +74,6 @@
 | [EFF-IBOT: Forgery Localization via Bidirectional Feedback of Information Bottleneck and Optimal Transport](https://doi.org/10.21203/rs.3.rs-11199961/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Efficient Distribution Learning with Error Bounds in Wasserstein Distance](https://arxiv.org/abs/2602.08063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Imputation for Patch-based Missing Single-cell Data via Cluster-regularized Optimal Transport](https://arxiv.org/abs/2601.14653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Prompt Learning for Traffic Forecasting](https://arxiv.org/abs/2605.08273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Refusal Ablation in LLM through Optimal Transport](https://arxiv.org/abs/2603.04355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Eliminating Propagation Delay: Attention-Based Spatial-Temporal Fusion Graph Convolution Network for Traffic Flow Prediction](https://arxiv.org/abs/2607.24885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Embedding large subsets of Wasserstein spaces into Banach spaces](https://arxiv.org/abs/2610.12029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -87,7 +87,6 @@
 | [Empowering Heterogeneous Graph Foundation Models via Decoupled Relation Alignment](https://arxiv.org/abs/2605.00731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EMS Coreset: An Efficient Expectation-Maximization Algorithm for Sinkhorn Coreset](https://arxiv.org/abs/2608.16101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-end Feature Alignment: A Simple CNN with Intrinsic Class Attribution](https://arxiv.org/abs/2603.25798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy-Efficient Prediction in Textile Manufacturing: Enhancing Accuracy and Data Efficiency With Ensemble Deep Transfer Learning](https://doi.org/10.1109/access.2025.3551798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Indoor Occupancy Prediction via Sparse Query-Based Multi-Level Consistent Knowledge Distillation](https://arxiv.org/abs/2602.02318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing time-frequency resolution with optimal transport and barycentric fusion of multiple spectrogram](https://arxiv.org/abs/2604.15055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropic Martingale Optimal Transport with Wasserstein Relaxed Marginal Constraints](https://arxiv.org/abs/2611.08743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [FPSGen: Flexible Point Cloud Scene Generation with BEV-Supported Transport Flows](https://arxiv.org/abs/2607.26645) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Free information geometry and the model theory of noncommutative stochastic processes](https://arxiv.org/abs/2604.12212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency Adapter with SAM for Generalized Medical Image Segmentation](https://arxiv.org/abs/2605.09925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Frequency-Domain Regularized Adversarial Alignment for Transferable Attacks against Closed-Source MLLMs](https://arxiv.org/abs/2605.21541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

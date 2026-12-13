@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Frequency-Domain Regularized Adversarial Alignment for Transferable Attacks against Closed-Source MLLMs](https://arxiv.org/abs/2605.21541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FRFDet: Efficient UAV Small Object Detection with Symmetric Sampling and Scalable Fusion](https://arxiv.org/abs/2607.04125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Cone Geometry to Monge Structure: Local Defects and Global Regret in High-Dimensional Optimal Transport](https://arxiv.org/abs/2606.04695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Few-Shot to Zero-Shot: Towards Generalist Graph Anomaly Detection](https://arxiv.org/abs/2602.18793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -138,7 +137,7 @@
 | [Holography and Optimal Transport: Emergent Wasserstein Spacetime in Harmonic Oscillator, SYK and Krylov Complexity](https://arxiv.org/abs/2604.17649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Homogeneous maximizers of the Blaschke--Santalo-type functionals](https://arxiv.org/abs/2602.09818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HOT: Harmonic-Constrained Optimal Transport for Remote Photoplethysmography Domain Adaptation](https://arxiv.org/abs/2604.01675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HOT-POT: Optimal Transport for Sparse Stereo Matching](https://doi.org/10.1007/s10851-026-01336-3) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HOT-POT: Optimal Transport for Sparse Stereo Matching](https://doi.org/10.1007/s10851-026-01336-3) | 2026 | Journal of Mathematical Imaging and Vision | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Huber-Wasserstein barycenters for robust distribution-valued data](https://arxiv.org/abs/2608.13131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HumAIN: Human-Aware Implicit Social Robot Navigation](https://arxiv.org/abs/2607.07357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human-Centric Topic Modeling with Goal-Prompted Contrastive Learning and Optimal Transport](https://arxiv.org/abs/2604.12663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Learning from Compressed CT: Feature Attention Style Transfer and Structured Factorized Projections for Resource-Efficient Medical Image Analysis](https://arxiv.org/abs/2605.00448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning from Your Own Mistakes: Constructing Learnable Micro-Reflective Trajectories for Self-Distillation](https://arxiv.org/abs/2606.18844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Gaussian Process Priors with Linear Semigroups and Kinetic Regularisation](https://arxiv.org/abs/2611.29796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning hidden-state dynamics from unpaired snapshots with lift-project SDEs](https://arxiv.org/abs/2611.00742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

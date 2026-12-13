@@ -127,7 +127,7 @@
 | [Traceable Drug Recommendation over Medical Knowledge Graphs](https://arxiv.org/abs/2510.27274) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training-free LLM Merging for Multi-task Learning](https://arxiv.org/abs/2506.12379) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning for Paediatric Sleep Apnoea Detection Using Physiology-Guided Acoustic Models](https://arxiv.org/abs/2509.15008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning from Visual Speech Recognition to Mouthing Recognition in German Sign Language](https://doi.org/10.1109/fg61629.2025.11099322) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning from Visual Speech Recognition to Mouthing Recognition in German Sign Language](https://doi.org/10.1109/fg61629.2025.11099322) | 2025 | IEEE 19th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transforming Vision Transformer: Towards Efficient Multi-Task Asynchronous Learning](https://arxiv.org/abs/2501.06884) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trend-Aware Multi-Task Learning for Short-Term Energy Forecasting](https://arxiv.org/abs/2511.09789) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TriForecaster: A Mixture of Experts Framework for Multi-Region Electric Load Forecasting with Tri-dimensional Specialization](https://arxiv.org/abs/2508.09753) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

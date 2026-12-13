@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Credible long-term degradation prediction for proton exchange membrane fuel cell: A physics-informed neural network with conformal prediction approach](https://doi.org/10.1016/j.ress.2026.112945) | 2026 | Reliability Engineering &amp;amp; System Safety | — | — | Metadata verified | metadata_api |
+| [CREDO: Epistemic-Aware Conformalized Credal Envelopes for Regression](https://arxiv.org/abs/2603.06826) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Criminal Justice Risk Assessments with Unreliable Class Assignments](https://arxiv.org/abs/2609.22718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRISP: Skeleton-Aware Conformal Regions for Reliable Human Motion Prediction](https://arxiv.org/abs/2611.41122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Attentive Bayesian Low-Rank Adaptation for Multimodal Uncertainty Estimation](https://arxiv.org/abs/2604.16657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -36,7 +38,7 @@
 | [Decoding the Micromagnetic Hamiltonian from Magnetic Fingerprints](https://arxiv.org/abs/2607.27430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Evidential Regression for Sparse Forest Height Estimation from Multimodal Satellite Imagery](https://arxiv.org/abs/2608.06406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning and Conformal Prediction for Uncertainty-Aware Solar Irradiance Forecasting in Rural Microgrids in Limpopo Province](https://arxiv.org/abs/2612.04611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Learning-Based Metamodeling of Nonlinear Stochastic Dynamic Systems under Parametric and Predictive Uncertainty](https://doi.org/10.1016/j.engstruct.2026.123540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning-Based Metamodeling of Nonlinear Stochastic Dynamic Systems under Parametric and Predictive Uncertainty](https://doi.org/10.1016/j.engstruct.2026.123540) | 2026 | Engineering Structures | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Learning-based Single-Shot Composite Fringe Projection Profilometry with Pixel-Wise Uncertainty Quantification](https://arxiv.org/abs/2601.02572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning-Enabled Dissolved Oxygen Sensing in Biofouling Environments for Ocean Monitoring](https://arxiv.org/abs/2604.24236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning for Diabetic Retinopathy Detection: A Survey of Retinal Image Classification, Vessel Segmentation, and Adaptive Learning](https://doi.org/10.5281/zenodo.24998194) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -51,7 +53,7 @@
 | [Detecting Hallucinations in Large Language Models via Internal Attention Divergence Signals](https://arxiv.org/abs/2605.05025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detection-Efficient Watermarking for Vision--Language Agents via Risk-Constrained Strength Allocation](https://arxiv.org/abs/2611.21488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Determinantal point process sampling for bioacoustic active learning](https://arxiv.org/abs/2607.06063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Determination of fundamental properties of nitrogen from first principles. I. Atomic polarizabilities and long-range dispersion coefficients](https://doi.org/10.1063/5.0353668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Determination of fundamental properties of nitrogen from first principles. I. Atomic polarizabilities and long-range dispersion coefficients](https://doi.org/10.1063/5.0353668) | 2026 | The Journal of Chemical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Determination of Nuclear PDFs using Markov Chain Monte Carlo Methods](https://arxiv.org/abs/2603.13150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deterministic and probabilistic neural surrogates of global hybrid-Vlasov simulations](https://arxiv.org/abs/2601.12614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DGRNet: Disagreement-Guided Refinement for Uncertainty-Aware Brain Tumor Segmentation](https://arxiv.org/abs/2603.21086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -65,8 +67,7 @@
 | [Diffusion-Based Stochastic Operator Networks for Uncertainty Quantification in Stochastic Partial Differential Equations](https://arxiv.org/abs/2605.17107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion Policy with Bayesian Expert Selection for Active Multi-Target Tracking](https://arxiv.org/abs/2604.03404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiffusionRollout: Uncertainty-Aware Rollout Planning in Long-Horizon PDE Solving](https://arxiv.org/abs/2602.13616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DiffuVader: Validity-Constrained Discrete Diffusion for Flow-Level NIDS Red Teaming](https://doi.org/10.1109/cits70307.2026.11637319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dimensional Balance Improves Large Scale Spatiotemporal Prediction Performance](https://doi.org/10.1016/j.neunet.2026.109434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DiffuVader: Validity-Constrained Discrete Diffusion for Flow-Level NIDS Red Teaming](https://doi.org/10.1109/cits70307.2026.11637319) | 2026 | International Conference on Computer, Information and Telecommunication Systems (CITS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Directional Conformal Uncertainty Quantification from Learned Model Discrepancy](https://arxiv.org/abs/2607.29344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dirichlet-Based Monte Carlo Dropout for Uncertainty Estimation in Neural Networks](https://arxiv.org/abs/2605.23635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DISCERN.IA: Educational Artificial Intelligence for Functional Literacy and the Development of Human Discernment: Foundations, Pedagogical Architecture, and Validation Protocol](https://doi.org/10.6084/m9.figshare.35219917) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
@@ -75,7 +76,7 @@
 | [Discovery of Trailing Spiral Dust Alignment in the Dust Polarization of HL Tau at $λ= 2.1$ mm](https://arxiv.org/abs/2611.34613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiSCTT: Consensus-Guided Self-Curriculum for Efficient Test-Time Adaptation in Reasoning](https://arxiv.org/abs/2603.05357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangled Deep Priors for Bayesian Inverse Problems](https://arxiv.org/abs/2604.02304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentangling Aleatoric and Epistemic Uncertainty in Physics-Informed Neural Networks. Application to Insulation Material Degradation Prognostics](https://doi.org/10.1002/aisy.202501502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disentangling Aleatoric and Epistemic Uncertainty in Physics-Informed Neural Networks. Application to Insulation Material Degradation Prognostics](https://doi.org/10.1002/aisy.202501502) | 2026 | Advanced Intelligent Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Disentangling Hardness from Noise: An Uncertainty-Driven Model-Agnostic Framework for Long-Tailed Remote Sensing Classification](https://arxiv.org/abs/2601.00278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling History and Propagation Dependencies in Cross-Subject Knee Contact Stress Prediction Using a Shared MeshGraphNet Backbone](https://arxiv.org/abs/2601.08318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling mixed neutron fields: multi-source identification from few detected events](https://arxiv.org/abs/2607.21543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -163,7 +164,7 @@
 | [Enhancing the Reliability of Medical AI through Expert-guided Uncertainty Modeling](https://arxiv.org/abs/2604.01898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ensemble-Based Dirichlet Modeling for Predictive Uncertainty and Selective Classification](https://arxiv.org/abs/2604.06032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ensemble-Based Uncertainty Estimation for Code Correctness Estimation](https://arxiv.org/abs/2603.27098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ensemble Graph Neural Networks for Probabilistic Sea Surface Temperature Forecasting via Input Perturbations](https://doi.org/10.3390/electronics15081583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ensemble Graph Neural Networks for Probabilistic Sea Surface Temperature Forecasting via Input Perturbations](https://doi.org/10.3390/electronics15081583) | 2026 | Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ensemble World Models for Multi-Agent Reinforcement Learning in Cooperative Robotics](https://arxiv.org/abs/2612.09071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EnSol: an environment-aware graph neural network for molecular solubility prediction](https://arxiv.org/abs/2609.21151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropy-Based Data Selection for Language Models](https://arxiv.org/abs/2602.17465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Exact Risk-Complexity Laws for Projective Boundaries in Scenario Optimization and Distribution-Free Certification](https://arxiv.org/abs/2609.01355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact Stiefel Optimization for Probabilistic PLS: Closed-Form Updates, Error Bounds, and Calibrated Uncertainty](https://arxiv.org/abs/2605.11607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Excited-state uncertainties in lattice-QCD calculations of multi-hadron systems](https://arxiv.org/abs/2601.22272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exemplar Diffusion: Improving Medical Object Detection with Opportunistic Labels](https://arxiv.org/abs/2603.15267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unlearning Isn&#x27;t Deletion: Investigating Reversibility of Machine Unlearning in LLMs](https://proceedings.mlr.press/v306/xu26cd.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Unlocking the Potential of Continual Model Merging: An ODE Perspective](https://proceedings.mlr.press/v306/lin26o.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Updating Parametric Knowledge with Context Distillation Retains Post-Training Capabilities](https://proceedings.mlr.press/v306/padmanabhan26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [VideoAgentTrek: Computer Use Pretraining from Unlabeled Videos](https://proceedings.iclr.cc/paper_files/paper/2026/hash/c78b7a0016da6bf5be2a0691c17943ee-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Video-As-Prompt: Unified Semantic Control for Video Generation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ba8d1b46292c5e82cbfb3b3dc3b968af-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [ViSurf: Visual Supervised-and-Reinforcement Fine-Tuning for Large Vision-and-Language Models](https://proceedings.mlr.press/v306/liu26p.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [Few-Shot Audio-Visual Class-Incremental Learning with Temporal Prompting and Regularization](https://doi.org/10.1609/aaai.v39i15.33770) | 2025 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [From Lazy to Rich: Exact Learning Dynamics in Deep Linear Networks](https://proceedings.iclr.cc/paper_files/paper/2025/hash/fde1a69a5b6e554b2f1f727197d2651d-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [From RAG to Memory: Non-Parametric Continual Learning for Large Language Models](https://proceedings.mlr.press/v267/gutierrez25a.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Gated Integration of Low-Rank Adaptation for Continual Learning of Large Language Models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/63692d8d567db671c700df5df912204a-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [GaussianUpdate: Continual 3D Gaussian Splatting Update for Changing Environments](https://openaccess.thecvf.com/content/ICCV2025/html/Zeng_GaussianUpdate_Continual_3D_Gaussian_Splatting_Update_for_Changing_Environments_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [GCAL: Adapting Graph Models to Evolving Domain Shifts](https://proceedings.mlr.press/v267/qiao25a.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

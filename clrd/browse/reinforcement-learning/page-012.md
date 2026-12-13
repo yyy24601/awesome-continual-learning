@@ -4,10 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [RTL-Interact: Training EDA-Interactive Models for Multi-Task RTL Design](https://arxiv.org/abs/2610.41225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RubricHub: A Comprehensive and Highly Discriminative Rubric Dataset via Automated Coarse-to-Fine Generation](https://arxiv.org/abs/2601.08430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RUMAD: Reinforcement-Unifying Multi-Agent Debate](https://arxiv.org/abs/2602.23864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RVN-Bench: A Benchmark for Reactive Visual Navigation](https://arxiv.org/abs/2603.03953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safe Adaptive Feedback Control via Barrier States](https://arxiv.org/abs/2601.00476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safe Continual Reinforcement Learning Methods for Nonstationary Environments. Towards a Survey of the State of the Art](https://arxiv.org/abs/2601.05152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SafeGen-LLM: Enhancing Safety Generalization in Task Planning for Robotic Systems](https://arxiv.org/abs/2602.24235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +200,7 @@
 | [Stepwise Intrinsic Rewards for Reasoning in Large Language Models](https://arxiv.org/abs/2602.01034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stepwise Penalization for Length-Efficient Chain-of-Thought Reasoning](https://arxiv.org/abs/2603.00296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic Actor-Critic: Mitigating Overestimation via Temporal Aleatoric Uncertainty](https://arxiv.org/abs/2601.00737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stochastic Decision Horizons for Survival-Based Constrained Reinforcement Learning](https://arxiv.org/abs/2602.04599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models](https://arxiv.org/abs/2611.20460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models](https://arxiv.org/abs/2602.05897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [STO-RL: Offline RL under Sparse Rewards via LLM-Guided Subgoal Temporal Order](https://arxiv.org/abs/2601.08107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

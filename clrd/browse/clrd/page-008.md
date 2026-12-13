@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Striking a Balance between Stability and Plasticity for Class-Incremental Learning](https://openaccess.thecvf.com/content/ICCV2021/html/Wu_Striking_a_Balance_Between_Stability_and_Plasticity_for_Class-Incremental_Learning_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Synthesized Feature based Few-Shot Class-Incremental Learning on a Mixture of Subspaces](https://openaccess.thecvf.com/content/ICCV2021/html/Cheraghian_Synthesized_Feature_Based_Few-Shot_Class-Incremental_Learning_on_a_Mixture_of_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [A Boolean Task Algebra for Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/6ba3af5d7b2790e73f0de32e5c8c1798-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A Combinatorial Perspective on Transfer Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/0a3b6f64f0523984e51323fe53b8c504-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Action Localization through Continual Predictive Learning](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2129_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [AdaScale SGD: A User-Friendly Algorithm for Distributed Training](https://proceedings.mlr.press/v119/johnson20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [Lifelong learning via progressive distillation and retrospection](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Saihui_Hou_Progressive_Lifelong_Learning_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Memory replay gans: Learning to generate new categories without forgetting](https://proceedings.neurips.cc/paper_files/paper/2018/hash/a57e8915461b83adefb011530b711704-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Overcoming Catastrophic Interference Using Conceptor-Aided Backpropagation](https://openreview.net/pdf?id=B1al7jg0b) | 2018 | ICLR | A | A&#42; | Candidate | curated_label |
-| [SLAYER: Spike Layer Error Reassignment in Time](https://proceedings.neurips.cc/paper_files/paper/2018/hash/82f2b308c3b01637c607ce05f52a2fed-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [A deep hierarchical approach to lifelong learning in minecraft](https://arxiv.org/abs/1604.07255) | 2017 | AAAI | A | A&#42; | Metadata verified | curated_label |
-| [Continual Learning Through Synaptic Intelligence](https://proceedings.mlr.press/v70/zenke17a.html) | 2017 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

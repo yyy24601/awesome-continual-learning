@@ -25,6 +25,7 @@
 | [Evaluating the Robustness of Dense Retrievers in Interdisciplinary Domains](https://arxiv.org/abs/2506.21581) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating User Experience in Conversational Recommender Systems: A Systematic Review Across Classical and LLM-Powered Approaches](https://arxiv.org/abs/2508.02096) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluation of (Un-)Supervised Machine Learning Methods for GNSS Interference Classification with Real-World Data Discrepancies](https://doi.org/10.33012/2024.19887) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evidential Domain Adaptation for Remaining Useful Life Prediction with Incomplete Degradation](https://doi.org/10.1109/tim.2025.3551977) | 2025 | IEEE Transactions on Instrumentation and Measurement | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Examining and Adapting Time for Multilingual Classification via Mixture of Temporal Experts](https://arxiv.org/abs/2502.08825) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Multilingual Sentiment Analysis for Sinhala, English and Code-Mixed Banking Reviews](https://doi.org/10.1109/icac69156.2025.11361448) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explaining Time Series Classifiers with PHAR: Rule Extraction and Fusion from Post-hoc Attributions](https://arxiv.org/abs/2508.01687) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [ixi-GEN: Efficient Industrial sLLMs through Domain Adaptive Continual Pretraining](https://arxiv.org/abs/2507.06795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IYKYK: Using language models to decode extremist cryptolects](https://arxiv.org/abs/2506.05635) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Similarity Item Exploration and Overlapped User Guidance for Multi-Modal Cross-Domain Recommendation](https://arxiv.org/abs/2502.16068) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Source-Environment Adaptation for Deep Learning-Based Underwater Acoustic Source Ranging](https://arxiv.org/abs/2503.23262) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

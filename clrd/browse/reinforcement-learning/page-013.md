@@ -4,10 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Stochastic Decision Horizons for Survival-Based Constrained Reinforcement Learning](https://arxiv.org/abs/2602.04599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models](https://arxiv.org/abs/2611.20460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models](https://arxiv.org/abs/2602.05897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STO-RL: Offline RL under Sparse Rewards via LLM-Guided Subgoal Temporal Order](https://arxiv.org/abs/2601.08107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StratRAG: A Multi-Hop Retrieval Evaluation Dataset for Retrieval-Augmented Generation Systems](https://arxiv.org/abs/2604.22757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [STReasoner: Empowering LLMs for Spatio-Temporal Reasoning in Time Series via Spatial-Aware Reinforcement Learning](https://arxiv.org/abs/2601.03248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StructRL: Model-Free Reinforcement Learning with Replay Graphs](https://arxiv.org/abs/2611.14599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +200,7 @@
 | [Truncated Step-Level Sampling with Process Rewards for Retrieval-Augmented Reasoning](https://arxiv.org/abs/2602.23440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trust, Don&#x27;t Trust, or Flip: Robust Preference-Based Reinforcement Learning with Multi-Expert Feedback](https://arxiv.org/abs/2601.18751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TSC: Topology-Conditioned Stackelberg Coordination for Multi-Agent Reinforcement Learning in Interactive Driving](https://arxiv.org/abs/2602.23896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TSPO: Breaking the Double Homogenization Dilemma in Multi-turn Search Policy Optimization](https://arxiv.org/abs/2601.22776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TSR: Trajectory-Search Rollouts for Multi-Turn RL of LLM Agents](https://arxiv.org/abs/2602.11767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TSSR: Two-Stage Swap-Reward-Driven Reinforcement Learning for Character-Level SMILES Generation](https://arxiv.org/abs/2601.04521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [T$^\star$: Progressive Block Scaling for Masked Diffusion Language Models Through Trajectory Aware Reinforcement Learning](https://arxiv.org/abs/2601.11214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

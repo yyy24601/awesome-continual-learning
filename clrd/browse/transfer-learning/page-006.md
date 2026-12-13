@@ -4,10 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Physics-Informed Neural Networks with Learnable Loss Balancing and Transfer Learning](https://arxiv.org/abs/2605.05217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics-Informed Neural Network with Transfer Learning for State Estimation in Lithium-Ion Batteries using the Single Particle Model with Electrolyte](https://arxiv.org/abs/2606.28220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics-Informed Transformer for Real-Time High-Fidelity Topology Optimization](https://arxiv.org/abs/2604.03522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics-Transfer Learning: A Physics-Constrained Theory for Zero-Shot Generalization Along the Ladder of Complexity](https://arxiv.org/abs/2610.22376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phytoformer](https://doi.org/10.5281/zenodo.25078368) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [PiGRAND: Physics-informed Graph Neural Diffusion for Intelligent Additive Manufacturing](https://arxiv.org/abs/2603.15194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PIMCST: Physics-Informed Multi-Phase Consensus and Spatio-Temporal Few-Shot Learning for Traffic Flow Forecasting](https://arxiv.org/abs/2602.01936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -20,7 +16,6 @@
 | [Poison-then-Hide: Finetuning-Activated Backdoor Attack on Pretrained Vision Encoders](https://arxiv.org/abs/2611.14970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Polyp-D2ATL: Deep Domain-Adaptive Transfer Learning for Colorectal Polyp Classification under Label Distribution Shift](https://arxiv.org/abs/2606.15000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PolypVision: A Three-Stage Hierarchical Deep Learning Framework for Classification and Segmentation of Colorectal Polyps](https://arxiv.org/abs/2608.10649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Portable Medical Imaging in Modern Healthcare: Fundamentals, AI-Based Taxonomy, Image Quality, and Open Challenges](https://doi.org/10.1016/j.bspc.2026.111876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Portable Semantics, Private Dialects: Reuse and Negative Transfer in Latent Communication Between Language-Model Cells](https://arxiv.org/abs/2609.11365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Positive Pair Geometry Matters: Optimal Transport for Contrastive Learning of Visual Representations](https://arxiv.org/abs/2609.24125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Post-Training on Office Work Improves Software Engineering: A Behavioral Account of Cross-Domain Transfer](https://arxiv.org/abs/2608.01604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +199,8 @@
 | [SPRKD: Effective Knowledge Distillation for Deep Neural Networks via Saddle Region Approximation](https://arxiv.org/abs/2607.23346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stability of Differential Stochastic Variational Inequalities with History-Dependent Responses and Transfer Learning](https://arxiv.org/abs/2608.06923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stable Unsupervised Continual Chunking with Sheaf SyncMap](https://arxiv.org/abs/2609.25143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [StanceEval 2026: The Second Stance Detection Shared Task](https://arxiv.org/abs/2610.03215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Learning for Latent Embedding Alignment with Application to Brain Encoding and Decoding](https://arxiv.org/abs/2603.21042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [STRATA: Self-Maintaining Structured Experience Graphs for Self-Evolving Language Agents](https://arxiv.org/abs/2610.19386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structural Negative Transfer in Federated Graph Neural Networks: Diagnosis, Causal Investigation, and the Limits of Divergence-Aware Mitigation](https://arxiv.org/abs/2609.16977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structure-based Transfer Learning](https://arxiv.org/abs/2609.08487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

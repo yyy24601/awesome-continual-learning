@@ -4,11 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [TopoEvo: A Topology-Aware Self-Evolving Multi-Agent Framework for Root Cause Analysis in Microservices](https://arxiv.org/abs/2605.15611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TopoHyperClinicalGraph: A Geometry and Topology-Aware Multimodal Framework for Cancer Survival Prediction](https://arxiv.org/abs/2610.41556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topological Neural Tangent Kernel](https://arxiv.org/abs/2605.01110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-Adaptive Hyperbolic Graph Attention Networks Guided by the Hyperbolic Sombor Index](https://arxiv.org/abs/2609.32275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-Adaptive Seismic Response Prediction of Interconnected Structural Systems Using Reduced Order Model Embedded Graph Neural Network](https://arxiv.org/abs/2610.28378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Aware Cooperative Beam-Hopping Scheduling for Efficient Resource Allocation in LEO Satellite Systems](https://arxiv.org/abs/2610.11103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Aware Gaussian Graph Repair for Robust Graph Neural Networks](https://arxiv.org/abs/2606.03462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Aware Graph Reinforcement Learning for Energy Storage Systems Optimal Dispatch in Distribution Networks](https://arxiv.org/abs/2603.26264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +194,13 @@
 | [Zero-Shot Scalable Resilience in UAV Swarms: A Decentralized Imitation Learning Framework with Physics-Informed Graph Interactions](https://arxiv.org/abs/2604.15762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Shot Size Transfer for Neural ODEs on Sparse Random Graphs: Graphon Limits and Adjoint Convergence](https://arxiv.org/abs/2606.26662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$α$-Graph: Attention-Infused Normalizing Flow Approach to Tractable Graph Modeling](https://arxiv.org/abs/2609.07961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Auto-Configured Explainable Graph Neural Networks for Multi-Site Pollution Prediction](https://doi.org/10.1016/j.asoc.2025.113496) | 2025 | Applied Soft Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Composite and Staged Trust Evaluation for Multi-Hop Collaborator Selection](https://doi.org/10.1109/globecom59602.2025.11432497) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Exploitation of Hidden Context in Dynamic Movement Forecasting: A Neural Network Journey from Recurrent to Graph Neural Networks and General Purpose Transformers](https://doi.org/10.1109/plans61210.2025.11028353) | 2025 | IEEE/ION Position, Location and Navigation Symposium (PLANS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Explore Brain-Inspired Machine Intelligence for Connecting Dots on Graphs Through Holographic Blueprint of Oscillatory Synchronization](https://doi.org/10.1038/s41467-025-64471-2) | 2025 | Nature Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hardware-aware Graph Neural Networks prunning for embedded event-based vision](https://doi.org/10.23919/spa65537.2025.11215154) | 2025 | Signal Processing: Algorithms, Architectures, Arrangements, and Applications (SPA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dynamic Graph Information Bottleneck](https://arxiv.org/abs/2402.06716) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Graph Transformer with Correlated Spatial-Temporal Positional Encoding](https://arxiv.org/abs/2407.16959) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraphPI: Efficient Protein Inference with Graph Neural Networks](https://doi.org/10.1021/acs.jproteome.3c00845) | 2024 | Journal of Proteome Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Latent Conditional Diffusion-based Data Augmentation for Continuous-Time Dynamic Graph Model](https://arxiv.org/abs/2407.08500) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Feasibility of Simple Transformer for Dynamic Graph Modeling](https://arxiv.org/abs/2401.14009) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SLADE: Detecting Dynamic Anomalies in Edge Streams without Labels via Self-Supervised Learning](https://arxiv.org/abs/2402.11933) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

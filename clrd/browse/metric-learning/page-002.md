@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Triplet Loss-less Center Loss Sampling Strategies in Facial Expression Recognition Scenarios](https://arxiv.org/abs/2302.04108) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ugly Ducklings or Swans: A Tiered Quadruplet Network with Patient-Specific Mining for Improved Skin Lesion Classification](https://arxiv.org/abs/2309.09689) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VGTS: Visually Guided Text Spotting for Novel Categories in Historical Manuscripts](https://arxiv.org/abs/2304.00746) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Active Learning of Ordinal Embeddings: A User Study on Football Data](https://arxiv.org/abs/2207.12710) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active metric learning and classification using similarity queries](https://arxiv.org/abs/2202.01953) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaMS: Deep Metric Learning with Adaptive Margin and Adaptive Scale for Acoustic Word Discrimination](https://arxiv.org/abs/2210.14564) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive neighborhood Metric learning](https://doi.org/10.1109/tpami.2021.3073587) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -12,7 +16,6 @@
 | [AmsterTime: A Visual Place Recognition Benchmark Dataset for Severe Domain Shift](https://arxiv.org/abs/2203.16291) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Angular triangle distance for ordinal metric learning](https://arxiv.org/abs/2211.15200) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymmetric Proxy Loss for Multi-View Acoustic Word Embeddings](https://arxiv.org/abs/2203.16080) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Auxiliary Cross-Modal Representation Learning with Triplet Loss Functions for Online Handwriting Recognition](https://doi.org/10.1109/access.2023.3310819) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BP-Triplet Net for Unsupervised Domain Adaptation: A Bayesian Perspective](https://arxiv.org/abs/2202.09541) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ConceptBeam: Concept Driven Target Speech Extraction](https://doi.org/10.1145/3503161.3548397) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Bayesian Analysis for Deep Metric Learning](https://arxiv.org/abs/2210.04402) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -20,7 +23,6 @@
 | [Deep Metric Learning-Based Semi-Supervised Regression With Alternate Learning](https://doi.org/10.1109/icip46576.2022.9897939) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Metric Learning with Chance Constraints](https://arxiv.org/abs/2209.09060) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Denoising Multi-Similarity Formulation: A Self-paced Curriculum-Driven Approach for Robust Metric Learning](https://arxiv.org/abs/2211.11751) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dissecting Deep Metric Learning Losses for Image-Text Retrieval](https://arxiv.org/abs/2210.13188) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distance Metric Learning Loss Functions in Few-Shot Scenarios of Supervised Language Models Fine-Tuning](https://arxiv.org/abs/2211.15195) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distribution Regularized Self-Supervised Learning for Domain Adaptation of Semantic Segmentation](https://doi.org/10.1016/j.imavis.2022.104504) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluation of the impact of the indiscernibility relation on the fuzzy-rough nearest neighbours algorithm](https://arxiv.org/abs/2211.14134) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -31,6 +33,7 @@
 | [HSADML: Hyper-Sphere Angular Deep Metric based Learning for Brain Tumor Classification](https://arxiv.org/abs/2201.12269) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Adversarial Robustness to Sensitivity and Invariance Attacks with Deep Metric Learning](https://arxiv.org/abs/2211.02468) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Generalization of Metric Learning via Listwise Self-distillation](https://arxiv.org/abs/2206.08880) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving safety in physical human-robot collaboration via deep metric learning](https://doi.org/10.1109/etfa52439.2022.9921623) | 2022 | IEEE 27th International Conference on Emerging Technologies and Factory Automation (ETFA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [InDiReCT: Language-Guided Zero-Shot Deep Metric Learning for Images](https://arxiv.org/abs/2211.12760) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Informative Sample-Aware Proxy for Deep Metric Learning](https://doi.org/10.1145/3551626.3564942) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intra-class Adaptive Augmentation with Neighbor Correction for Deep Metric Learning](https://arxiv.org/abs/2211.16264) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -40,9 +43,9 @@
 | [Learning Deep Optimal Embeddings with Sinkhorn Divergences](https://arxiv.org/abs/2209.06469) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Speaker-specific Lip-to-Speech Generation](https://arxiv.org/abs/2206.02050) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Generate Novel Classes for Deep Metric Learning](https://arxiv.org/abs/2201.01008) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lexical semantics enhanced neural word embeddings](https://doi.org/10.1016/j.knosys.2022.109298) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Magnetic Resonance Fingerprinting with compressed sensing and distance metric learning](https://arxiv.org/abs/2209.08734) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Metric Based Few-Shot Graph Classification](https://arxiv.org/abs/2206.03695) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MIN2Net: End-to-End Multi-Task Learning for Subject-Independent Motor Imagery EEG Classification](https://doi.org/10.1109/tbme.2021.3137184) | 2022 | IEEE Transactions on Biomedical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mixup-based Deep Metric Learning Approaches for Incomplete Supervision](https://arxiv.org/abs/2204.13572) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MORE: A Metric Learning Based Framework for Open-domain Relation Extraction](https://arxiv.org/abs/2206.00289) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No Pairs Left Behind: Improving Metric Learning with Regularized Triplet Objective](https://arxiv.org/abs/2210.09506) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -109,17 +112,16 @@
 | [Learning with Memory-based Virtual Classes for Deep Metric Learning](https://arxiv.org/abs/2103.16940) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Lesion2Vec: Deep Metric Learning for Few-Shot Multiple Lesions Recognition in Wireless Capsule Endoscopy Video](https://arxiv.org/abs/2101.04240) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoOp: Looking for Optimal Hard Negative Embeddings for Deep Metric Learning](https://arxiv.org/abs/2108.09335) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [MIN2Net: End-to-End Multi-Task Learning for Subject-Independent Motor Imagery EEG Classification](https://doi.org/10.1109/tbme.2021.3137184) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MinkLoc++: Lidar and Monocular Image Fusion for Place Recognition](https://arxiv.org/abs/2104.05327) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modality-Aware Triplet Hard Mining for Zero-shot Sketch-Based Image Retrieval](https://arxiv.org/abs/2112.07966) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOTS R-CNN: Cosine-margin-triplet loss for multi-object tracking](https://arxiv.org/abs/2102.03512) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Head Deep Metric Learning Using Global and Local Representations](https://arxiv.org/abs/2112.14327) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-level Distance Regularization for Deep Metric Learning](https://arxiv.org/abs/2102.04223) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi Proxy Anchor Family Loss for Several Types of Gradients](https://doi.org/10.1016/j.cviu.2023.103654) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Noise-Resistant Deep Metric Learning with Probabilistic Instance Filtering](https://arxiv.org/abs/2108.01431) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Continual Learning via Multiple Deep Metric Learning and Uncertainty-guided Episodic Memory Replay -- 3rd Place Solution for ICCV 2021 Workshop SSLAD Track 3A Continual Object Classification](https://arxiv.org/abs/2111.02757) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Proxy Synthesis: Learning with Synthetic Classes for Deep Metric Learning](https://arxiv.org/abs/2103.15454) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reliable Probability Intervals For Classification Using Inductive Venn Predictors Based on Distance Learning](https://doi.org/10.1109/coins51742.2021.9524144) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantile-Quantile Embedding for Distribution Transformation and Manifold Embedding with Ability to Choose the Embedding Distribution](https://doi.org/10.1016/j.mlwa.2021.100088) | 2021 | Machine Learning with Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Reliable Probability Intervals For Classification Using Inductive Venn Predictors Based on Distance Learning](https://doi.org/10.1109/coins51742.2021.9524144) | 2021 | IEEE International Conference on Omni-Layer Intelligent Systems (COINS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rethinking Deep Contrastive Learning with Embedding Memory](https://arxiv.org/abs/2103.14003) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semi-Supervised Metric Learning: A Deep Resurrection](https://arxiv.org/abs/2105.05061) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SetMargin Loss applied to Deep Keystroke Biometrics with Circle Packing Interpretation](https://arxiv.org/abs/2109.00938) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -129,6 +131,7 @@
 | [Uncertainty-Aware Time-to-Event Prediction using Deep Kernel Accelerated Failure Time Models](https://arxiv.org/abs/2107.12250) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VeriMedi: Pill Identification using Proxy-based Deep Metric Learning and Exact Solution](https://arxiv.org/abs/2104.11231) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning](https://arxiv.org/abs/2105.04906) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Visual Identification of Individual Holstein-Friesian Cattle via Deep Metric Learning](https://doi.org/10.1016/j.compag.2021.106133) | 2021 | Computers and Electronics in Agriculture | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Visual Microfossil Identification via Deep Metric Learning](https://arxiv.org/abs/2112.09490) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Action Quality Assessment using Siamese Network-Based Deep Metric Learning](https://arxiv.org/abs/2002.12096) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive additive classification-based loss for deep metric learning](https://arxiv.org/abs/2006.14693) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -141,12 +144,11 @@
 | [Calibrated neighborhood aware confidence measure for deep metric learning](https://arxiv.org/abs/2006.04935) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Challenge report: Recognizing Families In the Wild Data Challenge](https://arxiv.org/abs/2006.00154) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compositional Learning of Image-Text Query for Image Retrieval](https://arxiv.org/abs/2006.11149) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Global Attention Graph Kernel Network Prediction of Drug Prescription](https://doi.org/10.1145/3388440.3412459) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Global Attention Graph Kernel Network Prediction of Drug Prescription](https://doi.org/10.1145/3388440.3412459) | 2020 | Proceedings of the 11th ACM International Conference on Bioinformatics, Computational Biology and Health Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-View Image Retrieval -- Ground to Aerial Image Retrieval through Deep Learning](https://doi.org/10.1007/978-3-030-36711-4_19) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeCLUTR: Deep Contrastive Learning for Unsupervised Textual Representations](https://arxiv.org/abs/2006.03659) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Bayes Factor Scoring for Authorship Verification](https://arxiv.org/abs/2008.10105) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning for Person Re-identification: A Survey and Outlook](https://arxiv.org/abs/2001.04193) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Metric Learning-based Image Retrieval System for Chest Radiograph and its Clinical Applications in COVID-19](https://doi.org/10.1016/j.media.2021.101993) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Metric Learning Meets Deep Clustering: An Novel Unsupervised Approach for Feature Embedding](https://arxiv.org/abs/2009.04091) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Metric Structured Learning For Facial Expression Recognition](https://arxiv.org/abs/2001.06612) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DIABLO: Dictionary-based Attention Block for Deep Metric Learning](https://doi.org/10.1016/j.patrec.2020.03.020) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -174,7 +176,6 @@
 | [Prototypical Contrastive Learning of Unsupervised Representations](https://arxiv.org/abs/2005.04966) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Proxy Anchor Loss for Deep Metric Learning](https://arxiv.org/abs/2003.13911) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PyTorch Metric Learning](https://arxiv.org/abs/2008.09164) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantile-Quantile Embedding for Distribution Transformation and Manifold Embedding with Ability to Choose the Embedding Distribution](https://doi.org/10.1016/j.mlwa.2021.100088) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reconstruction Regularized Deep Metric Learning for Multi-label Image Classification](https://arxiv.org/abs/2007.13547) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relaxed N-Pairs Loss for Context-Aware Recommendations of Television Content](https://arxiv.org/abs/2002.01554) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [S2SD: Simultaneous Similarity-based Self-Distillation for Deep Metric Learning](https://arxiv.org/abs/2009.08348) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,7 +192,6 @@
 | [Uniform Priors for Data-Efficient Transfer](https://arxiv.org/abs/2006.16524) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Anomaly Detection via Deep Metric Learning with End-to-End Optimization](https://arxiv.org/abs/2005.05865) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Deep Metric Learning via Orthogonality based Probabilistic Loss](https://doi.org/10.1109/tai.2020.3026982) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Visual Identification of Individual Holstein-Friesian Cattle via Deep Metric Learning](https://doi.org/10.1016/j.compag.2021.106133) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weakly Supervised Temporal Action Localization Using Deep Metric Learning](https://arxiv.org/abs/2001.07793) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepFashion2: A Versatile Benchmark for Detection, Pose Estimation, Segmentation and Re-Identification of Clothing Images](https://arxiv.org/abs/1901.07973) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automatic Spatially-aware Fashion Concept Discovery](https://arxiv.org/abs/1708.01311) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

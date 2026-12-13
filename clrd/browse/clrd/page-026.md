@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Memorization-Compression Cycles Improve Generalization](https://arxiv.org/abs/2505.08727) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Memorization in Large Language Models in Medicine: Prevalence, Characteristics, and Implications](https://arxiv.org/abs/2509.08604) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Memorize-and-Generate: Towards Long-Term Consistency in Real-Time Video Generation](https://arxiv.org/abs/2512.18741) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Memory Allocation in Resource-Constrained Reinforcement Learning](https://arxiv.org/abs/2506.17263) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Memory-Augmented Transformers: A Systematic Review from Neuroscience Principles to Enhanced Model Architectures](https://arxiv.org/abs/2508.10824) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +202,5 @@
 | [Plastic Distillation and Local Class Augment for Federated Class Incremental Learning](https://doi.org/10.1016/j.asoc.2025.113647) | 2025 | Applied Soft Computing | — | — | Metadata verified | metadata_api |
 | [Plasticine: Accelerating Research in Plasticity-Motivated Deep Reinforcement Learning](https://arxiv.org/abs/2504.17490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [pMixFed: Efficient Personalized Federated Learning through Adaptive Layer-Wise Mixup](https://arxiv.org/abs/2501.11002) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [PolySkill: Learning Generalizable Skills Through Polymorphic Abstraction](https://arxiv.org/abs/2510.15863) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Positional Encoding via Token-Aware Phase Attention](https://arxiv.org/abs/2509.12635) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

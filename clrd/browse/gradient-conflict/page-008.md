@@ -72,7 +72,7 @@
 | [Fuzzy Mathematical Model For Optimizing Success Criteria Of Projects: A Project Management Application](https://arxiv.org/abs/2401.06822) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Optimization Modulo Theories](https://arxiv.org/abs/2404.16122) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Genetic Algorithm for Multi-Objective Optimization of Container Allocation in Cloud Architecture](https://doi.org/10.1007/s10723-017-9419-x) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient-based algorithms for multi-objective bi-level optimization](https://doi.org/10.1007/s11425-023-2302-9) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient-based algorithms for multi-objective bi-level optimization](https://doi.org/10.1007/s11425-023-2302-9) | 2024 | Science China Mathematics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Green Adaptation of Real-Time Web Services for Industrial CPS within a Cloud Environment](https://doi.org/10.1109/tii.2017.2693365) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GS-EMA: Integrating Gradient Surgery Exponential Moving Average with Boundary-Aware Contrastive Learning for Enhanced Domain Generalization in Aneurysm Segmentation](https://arxiv.org/abs/2402.15239) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Guided Multi-objective Generative AI to Enhance Structure-based Drug Design](https://arxiv.org/abs/2405.11785) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Association and Consolidation: Evolutionary Memory-Enhanced Incremental Multi-View Clustering](https://arxiv.org/abs/2509.14544) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ASTRA: An Automated Framework for Strategy Discovery, Retrieval, and Evolution for Jailbreaking LLMs](https://arxiv.org/abs/2511.02356) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Study on Regularization-Based Continual Learning Methods for Indic ASR](https://arxiv.org/abs/2508.06280) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Survey of AI for Materials Science: Foundation Models, LLM Agents, Datasets, and Tools](https://arxiv.org/abs/2506.20743) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Survey of Continual Reinforcement Learning](https://arxiv.org/abs/2506.21872) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
@@ -204,3 +202,5 @@
 | [Continual learning via probabilistic exchangeable sequence modelling](https://arxiv.org/abs/2503.20725) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Learning via Sparse Memory Finetuning](https://arxiv.org/abs/2510.15103) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Learning with Columnar Spiking Neural Networks](https://arxiv.org/abs/2506.17169) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning With Quasi-Newton Methods](https://arxiv.org/abs/2503.19939) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Learning with Query-Only Attention](https://arxiv.org/abs/2510.00365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

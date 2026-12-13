@@ -173,7 +173,6 @@
 | [OpenNet: Incremental Learning for Autonomous Driving Object Detection with Balanced Loss](https://arxiv.org/abs/2311.14939) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OpenSense: An Open-World Sensing Framework for Incremental Learning and Dynamic Sensor Scheduling on Embedded Edge Devices](https://arxiv.org/abs/2311.17358) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Open-World Continual Learning: Unifying Novelty Detection and Continual Learning](https://arxiv.org/abs/2304.10038) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Open-World Object Detection via Discriminative Class Prototype Learning](https://arxiv.org/abs/2302.11757) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Optical Flow boosts Unsupervised Localization and Segmentation](https://arxiv.org/abs/2307.13640) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Out-of-distribution forgetting: vulnerability of continual learning to intra-class distribution shift](https://arxiv.org/abs/2306.00427) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Overcoming Catastrophic Forgetting in Massively Multilingual Continual Learning](https://arxiv.org/abs/2305.16252) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
@@ -204,3 +203,4 @@
 | [Privacy-preserving quantum federated learning via gradient hiding](https://arxiv.org/abs/2312.04447) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Proactively incremental-learning QAOA](https://arxiv.org/abs/2311.02302) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Progressive Feature Adjustment for Semi-supervised Learning from Pretrained Models](https://arxiv.org/abs/2309.04659) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Projected Latent Distillation for Data-Agnostic Consolidation in Distributed Continual Learning](https://arxiv.org/abs/2303.15888) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

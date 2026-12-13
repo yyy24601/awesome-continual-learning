@@ -4,6 +4,25 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Visual Distribution Anchoring for Efficient Prompt Tuning](https://arxiv.org/abs/2607.28967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VL2Spike: Spike-driven Distillation from VLMs for Low-Power Visual Perception in Embodied AI](https://arxiv.org/abs/2606.15898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Do Scan-Derived Class Prototypes Add? Disentangling Supervision, Prototype Content and Query Protocol in Recognition over Frozen Foundation Features](https://arxiv.org/abs/2609.04381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Does Depth Help? Understanding Layerwise Inference in Tabular Foundation Models](https://arxiv.org/abs/2610.19814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Does Embedding Magnitude Matter? A Cross-Task Functional-Symmetry Framework](https://arxiv.org/abs/2602.09229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Does Prototype Calibration Help Task-Conditioned Few-Shot Point Cloud Classification?](https://doi.org/10.3390/app162311840) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
+| [When Sensing Varies with Contexts: Context Probing for Tactile Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2603.25115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Where to Bind Matters: Hebbian Fast Weights in Vision Transformers for Few-Shot Character Recognition](https://arxiv.org/abs/2605.02920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XAI and Few-shot-based Hybrid Classification Model for Plant Leaf Disease Prognosis](https://arxiv.org/abs/2603.06676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XL-HD: Extended Learning in Hyperdimensional Computing via Deterministic Projections for In-Memory Accelerators](https://arxiv.org/abs/2605.24788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XSPLAIN: XAI-enabling Splat-based Prototype Learning for Attribute-aware INterpretability](https://arxiv.org/abs/2602.10239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero-shot Tweet-Level Stance Detection Enhanced by External Knowledge and Reflective Chain-of-Thought Reasoning](https://arxiv.org/abs/2606.26571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [3D-ANC: Adaptive Neural Collapse for Robust 3D Point Cloud Recognition](https://arxiv.org/abs/2511.07040) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Active Few-Shot Learning for Vertex Classification Starting from an Unlabeled Dataset](https://arxiv.org/abs/2504.18696) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adapt-As-You-Walk Through the Clouds: Training-Free Online Test-Time Adaptation of 3D Vision-Language Foundation Models](https://arxiv.org/abs/2511.15311) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adapt before Continual Learning](https://arxiv.org/abs/2506.03956) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Prototype Learning for Multimodal Cancer Survival Analysis](https://arxiv.org/abs/2503.04643) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AdaptMol: Adaptive Fusion from Sequence String to Topological Structure for Few-shot Drug Discovery](https://arxiv.org/abs/2505.11878) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Addressing Noise and Stochasticity in Fraud Detection for Service Networks](https://arxiv.org/abs/2505.00946) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Deep Positive-Negative Prototype Approach to Integrated Prototypical Discriminative Learning](https://arxiv.org/abs/2501.02477) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Digital Machine Learning Algorithm Simulating Spiking Neural Network CoLaNET](https://arxiv.org/abs/2503.17111) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advancing Medical Image Segmentation via Self-supervised Instance-adaptive Prototype Learning](https://arxiv.org/abs/2507.07602) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -21,7 +40,6 @@
 | [AWSPNet: Attention-based Dual-Tree Wavelet Scattering Prototypical Network for MIMO Radar Target Recognition and Jamming Suppression](https://arxiv.org/abs/2510.18422) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balanced Hierarchical Contrastive Learning with Decoupled Queries for Fine-grained Object Detection in Remote Sensing Images](https://arxiv.org/abs/2512.24074) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BAPFL: Exploring Backdoor Attacks Against Prototype-based Federated Learning](https://arxiv.org/abs/2509.12964) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Birds look like cars: Adversarial analysis of intrinsically interpretable deep learning](https://doi.org/10.1007/s10994-025-06896-w) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting the Class-Incremental Learning in 3D Point Clouds via Zero-Collection-Cost Basic Shape Pre-Training](https://arxiv.org/abs/2504.08412) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Weakly-Supervised Learning and VLM Distillation: Noisy Partial Label Learning for Efficient Downstream Adaptation](https://arxiv.org/abs/2506.03229) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibration-Free EEG-based Driver Drowsiness Detection with Online Test-Time Adaptation](https://arxiv.org/abs/2511.22030) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -34,21 +52,19 @@
 | [Continual Error Correction on Low-Resource Devices](https://arxiv.org/abs/2511.21652) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cough Classification using Few-Shot Learning](https://arxiv.org/abs/2509.09515) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Efficient American Sign Language Recognition via Few-Shot Prototypical Networks](https://arxiv.org/abs/2512.10562) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Free Class-Incremental Gesture Recognition with Prototype-Guided Pseudo Feature Replay](https://doi.org/10.1109/tip.2026.3671627) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DecoHD: Decomposed Hyperdimensional Classification under Extreme Memory Budgets](https://arxiv.org/abs/2511.03911) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning-Enabled Multi-Tag Detection in Ambient Backscatter Communications](https://arxiv.org/abs/2512.17125) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Positive-Negative Prototypes for Adversarially Robust Discriminative Prototypical Learning](https://arxiv.org/abs/2504.03782) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DFPL: Decentralized Federated Prototype Learning Across Heterogeneous Data Distributions](https://arxiv.org/abs/2505.04947) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Agnostic Feature Modulation for Semi-Supervised Domain Generalization](https://arxiv.org/abs/2503.20897) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DPL: Decoupled Prototype Learning for Enhancing Robustness of Vision-Language Transformers to Missing Modalities](https://arxiv.org/abs/2505.08283) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DPL: Spatial-Conditioned Diffusion Prototype Enhancement for One-Shot Medical Segmentation](https://doi.org/10.1109/ivcnz67716.2025.11281863) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DPL: Spatial-Conditioned Diffusion Prototype Enhancement for One-Shot Medical Segmentation](https://doi.org/10.1109/ivcnz67716.2025.11281863) | 2025 | 40th International Conference on Image and Vision Computing New Zealand (IVCNZ) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dual-Branch Residual Network for Cross-Domain Few-Shot Hyperspectral Image Classification with Refined Prototype](https://arxiv.org/abs/2504.19074) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DualProtoSeg: Simple and Efficient Design with Text- and Image-Guided Prototype Learning for Weakly Supervised Histopathology Image Segmentation](https://arxiv.org/abs/2512.10314) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Prototype Consistency Learning in Medical Image Segmentation via Joint Uncertainty and Data Augmentation](https://arxiv.org/abs/2505.16283) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Dual Network Based Semi-Supervised Medical Image Segmentation with Uncertainty-Guided Pseudo-Labeling](https://doi.org/10.1016/j.knosys.2025.114454) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Early Alzheimer Disease Detection through Big Data and Ensemble Few-Shot Learning](https://arxiv.org/abs/2510.19282) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Few-Shot Classification of Benchmark and Disaster Imagery with ABHFA-Net](https://arxiv.org/abs/2510.18326) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Job Salary Prediction with Disentangled Composition Effect Modeling: A Neural Prototyping Approach](https://doi.org/10.1007/s11704-025-50421-0) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Visual Representation with Textual Semantics: Textual Semantics-Powered Prototypes for Heterogeneous Federated Learning](https://arxiv.org/abs/2503.13543) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluation of Few-Shot Learning Methods for Kidney Stone Type Recognition in Ureteroscopy](https://arxiv.org/abs/2505.17921) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EVA-Net: Interpretable Anomaly Detection for Brain Health via Learning Continuous Aging Prototypes from One-Class EEG Cohorts](https://arxiv.org/abs/2511.15393) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -89,11 +105,8 @@
 | [Medical Image Registration Meets Vision Foundation Model: Prototype Learning and Contour Awareness](https://arxiv.org/abs/2502.11440) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Medical-Knowledge Driven Multiple Instance Learning for Classifying Severe Abdominal Anomalies on Prenatal Ultrasound](https://arxiv.org/abs/2507.01401) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MEGA: Second-Order Gradient Alignment for Catastrophic Forgetting Mitigation in GFSCIL](https://arxiv.org/abs/2504.13691) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Learning Approaches for Speaker-Dependent Voice Fatigue Models](https://doi.org/10.21437/interspeech.2025-2055) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Domain Shift in Federated Learning via Intra- and Inter-Domain Prototypes](https://arxiv.org/abs/2501.08521) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Modality Quantity and Quality Imbalance in Multimodal Online Federated Learning](https://arxiv.org/abs/2508.11159) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoTiC: Momentum Tightness and Contrast for Few-Shot Class-Incremental Learning](https://doi.org/10.1016/j.patcog.2025.112753) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Feature Prototype Learning for Interpretable and Discriminative Cancer Survival Prediction](https://arxiv.org/abs/2510.06113) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Online Federated Learning with Modality Missing in Internet of Things](https://arxiv.org/abs/2505.16138) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Prototype Embedding Refinement for Semi-Supervised Medical Image Segmentation](https://arxiv.org/abs/2503.14343) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Site rs-fMRI Domain Alignment for Autism Spectrum Disorder Auxiliary Diagnosis Based on Hyperbolic Space](https://arxiv.org/abs/2502.05493) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -101,7 +114,6 @@
 | [Noise-Tolerant Hybrid Prototypical Learning with Noisy Web Data](https://doi.org/10.1145/3672396) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open-world Point Cloud Semantic Segmentation: A Human-in-the-loop Framework](https://doi.org/10.1109/tcsvt.2025.3596238) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Perch 2.0: The Bittern Lesson for Bioacoustics](https://arxiv.org/abs/2508.04665) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Performance Analysis of Few-Shot Learning Approaches for Bangla Handwritten Character and Digit Recognition](https://doi.org/10.1109/sti64222.2024.10951048) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized federated prototype learning in mixed heterogeneous data scenarios](https://arxiv.org/abs/2510.03726) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Layer Selection for Graph Neural Networks](https://arxiv.org/abs/2501.14964) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Person Re-Identification via Generalized Class Prototypes](https://arxiv.org/abs/2510.17043) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -145,10 +157,10 @@
 | [Scaling Up AI-Generated Image Detection with Generator-Aware Prototypes](https://arxiv.org/abs/2512.12982) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantically Guided Dynamic Visual Prototype Refinement for Compositional Zero-Shot Learning](https://doi.org/10.1016/j.neucom.2026.132775) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SemiVT-Surge: Semi-Supervised Video Transformer for Surgical Phase Recognition](https://arxiv.org/abs/2506.01471) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Simulation-based Inference for Gravitational-waves from Intermediate-Mass Binary Black Holes in Real Noise](https://doi.org/10.1093/mnras/staf1282) | 2025 | Monthly Notices of the Royal Astronomical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SP-Mamba: Spatial-Perception State Space Model for Unsupervised Medical Anomaly Detection](https://arxiv.org/abs/2507.19076) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SSAM: Self-Supervised Association Modeling for Test-Time Adaption](https://arxiv.org/abs/2506.00513) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SS-DPPN: A self-supervised dual-path foundation model for the generalizable cardiac audio representation](https://arxiv.org/abs/2510.10719) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TCSA-UDA: Text-Driven Cross-Semantic Alignment for Unsupervised Domain Adaptation in Medical Image Segmentation](https://doi.org/10.1016/j.neucom.2026.134808) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Think as a Doctor: An Interpretable AI Approach for ICU Mortality Prediction](https://arxiv.org/abs/2510.11745) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TIE: A Training-Inversion-Exclusion Framework for Visually Interpretable and Uncertainty-Guided Out-of-Distribution Detection](https://arxiv.org/abs/2512.00229) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TinyProto: Communication-Efficient Federated Learning with Sparse Prototypes in Resource-Constrained Environments](https://arxiv.org/abs/2507.04327) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -174,7 +186,7 @@
 | [Adaptive Learning via a Negative Selection Strategy for Few-Shot Bioacoustic Event Detection](https://arxiv.org/abs/2409.15168) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advancing Interpretability in Text Classification through Prototype Learning](https://arxiv.org/abs/2410.17546) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Augmentation Training Makes Action Recognition Models More Robust to Realistic Video Distribution Shifts](https://doi.org/10.1007/978-981-97-8702-9_13) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A method for quantifying the generalization capabilities of generative models for solving Ising models](https://doi.org/10.1088/2632-2153/ad3710) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A method for quantifying the generalization capabilities of generative models for solving Ising models](https://doi.org/10.1088/2632-2153/ad3710) | 2024 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Enhanced Federated Prototype Learning Method under Domain Shift](https://arxiv.org/abs/2409.18578) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Explainable Proxy Model for Multiabel Audio Segmentation](https://arxiv.org/abs/2401.08268) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anomaly Detection Utilizing a Riemann Metric for Robust Myoelectric Pattern Recognition](https://arxiv.org/abs/2406.16927) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Boosting Unsupervised Semantic Segmentation with Principal Mask Proposals](https://arxiv.org/abs/2404.16818) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bring Adaptive Binding Prototypes to Generalized Referring Expression Segmentation](https://arxiv.org/abs/2405.15169) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibration of CMB Telescopes with PROTOCALC](https://arxiv.org/abs/2407.13941) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CDAD-Net: Bridging Domain Gaps in Generalized Category Discovery](https://arxiv.org/abs/2404.05366) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cephalometric Landmark Detection across Ages with Prototypical Network](https://arxiv.org/abs/2406.12577) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoLaNET -- A Spiking Neural Network with Columnar Layered Architecture for Classification](https://arxiv.org/abs/2409.01230) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [COMAE: COMprehensive Attribute Exploration for Zero-shot Hashing](https://arxiv.org/abs/2402.16424) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Continual Gesture Learning without Data via Synthetic Feature Sampling](https://arxiv.org/abs/2408.12629) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Continual Novel Class Discovery via Feature Enhancement and Adaptation](https://arxiv.org/abs/2405.06389) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Augmented Graph2Graph Memory Interaction for Few Shot Continual Learning](https://arxiv.org/abs/2403.04140) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CP-VoteNet: Contrastive Prototypical VoteNet for Few-Shot Point Cloud Object Detection](https://arxiv.org/abs/2408.17036) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross- and Intra-image Prototypical Learning for Multi-label Disease Diagnosis and Interpretation](https://doi.org/10.1109/tmi.2025.3541830) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Modal Mapping: Mitigating the Modality Gap for Few-Shot Image Classification](https://arxiv.org/abs/2412.20110) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Modal Prototype based Multimodal Federated Learning under Severely Missing Modality](https://arxiv.org/abs/2401.13898) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Daydreaming Hopfield Networks and their surprising effectiveness on correlated data](https://doi.org/10.1016/j.neunet.2025.107216) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Logistic Gaussian process density regression: a generalized Bayesian approach](https://arxiv.org/abs/2606.22915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Dose Computed Tomography Image Reconstruction and Uncertainty Quantification in Heterogeneous Federated Learning Environments](https://doi.org/10.21203/rs.3.rs-11760845/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Mapping urban heat from citizen-collected data: a scalable Gaussian process approach to correcting for preferential sampling](https://arxiv.org/abs/2611.03659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mathematics for Machine Learning: Foundations, Theory and Practice with Python](https://doi.org/10.5281/zenodo.24972008) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -196,7 +197,6 @@
 | [Variational objectives for amortized Bayesian inference in inverse problems: The role of posterior conditioning](https://arxiv.org/abs/2609.25145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational predictive resampling](https://arxiv.org/abs/2605.11168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Proximal Policy Optimization](https://arxiv.org/abs/2606.08032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Rectification Inference for Learning with Noisy Labels](https://doi.org/10.1007/s11263-024-02205-5) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VaSST: Variational Inference for Symbolic Regression using Soft Symbolic Trees](https://arxiv.org/abs/2602.23561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VBGS-SLAM: Variational Bayesian Gaussian Splatting Simultaneous Localization and Mapping](https://arxiv.org/abs/2604.02696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VBO-MI: A Differentiable Black-Box Optimization Framework via Variational Mutual Information Estimation](https://arxiv.org/abs/2610.24491) | 2026 | TMLR | — | — | Metadata verified | metadata_api |

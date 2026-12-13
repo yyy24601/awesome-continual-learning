@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Attention-Based Chaotic Self-Supervision for Medical Image Classification](https://arxiv.org/abs/2605.04985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [&#96;Attention-Guided Cross-Temporal Clustering for Self-Supervised Video Object Segmentation](https://doi.org/10.1007/s11633-026-1648-7) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attention-Only White-Box Transformer via LeJEPA-Based Self-Supervised Pretraining](https://arxiv.org/abs/2608.04213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attribute-Prompted Kernel Hashing for Unsupervised Data-Efficient Cross-Modal Retrieval](https://arxiv.org/abs/2607.00379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AttriMem: Attribution-Guided Process Feedback for Agent Memory Construction](https://arxiv.org/abs/2607.21106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AudioFM: Towards General Purpose Audio Representation Learning](https://arxiv.org/abs/2610.34183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Audio-R1: Audio Reasoning through Reinforcement Learning on Self-Supervised Tasks](https://arxiv.org/abs/2610.34609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Augmentation Strategy for DINO in Glaucoma Classification](https://arxiv.org/abs/2610.32511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Augmenting representations with scientific papers](https://arxiv.org/abs/2603.04516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Unified Geometric Framework for Weighted Contrastive Learning](https://arxiv.org/abs/2605.13943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Unified Perspective for Learning Graph Representations Across Multi-Level Abstractions](https://doi.org/10.1109/tkde.2026.3681811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A unifying view of contrastive learning, importance sampling, and bridge sampling for energy-based models](https://arxiv.org/abs/2604.08116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AuraLuxMuse: Adaptive Fusion Modeling for Aesthetic Stage Lighting Design with Music and Expert Guidance](https://arxiv.org/abs/2610.11792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AURORA: Contextual Orthogonalization for Geometric Representation Learning in Healthcare Foundation Models](https://arxiv.org/abs/2605.17765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Auto-Augmentation Contrastive Learning for Wearable-based Human Activity Recognition](https://arxiv.org/abs/2602.02542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Auto-Bidding with Disentangled Advertiser Profiles and Train-Free Adaptation](https://arxiv.org/abs/2609.21308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Auto-BiRQ: Automatic Self-Label Selection Bilevel Random Quantization for Speech SSL](https://arxiv.org/abs/2612.00731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Autoencoder based optimized SSL representations: Complexity Minimization and improved Dysarthric ASR](https://arxiv.org/abs/2606.24088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -36,7 +51,6 @@
 | [Benchmarking Self-Supervised Models for Cardiac Ultrasound View Classification](https://arxiv.org/abs/2602.15339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking transferability of SSL pretraining to same and different modality segmentation tasks](https://arxiv.org/abs/2605.18491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BenthicDINO: Physics-Informed Self-Distillation for View-Invariant Side-Scan Sonar Representations](https://arxiv.org/abs/2608.23215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BEST-RQ-2: Contextualize-Then-Predict, a Two-Step Approach for Self-Supervised Audio Representations](https://arxiv.org/abs/2606.30700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Binary Contrast: Modeling Continuous Skeleton Action Spaces with Transitional Anchors](https://arxiv.org/abs/2604.17914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Binary: Reframing GUI Critique as Continuous Semantic Alignment](https://arxiv.org/abs/2605.14311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Binary: Speech Representations Across the Cognitive Score Hierarchy](https://arxiv.org/abs/2605.27189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -101,7 +115,6 @@
 | [BRIDGE: Biological Evidence Refinement and Heterogeneous Dynamic Gating for Gene Regulatory Networks](https://arxiv.org/abs/2606.14734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Self-Supervised Learning and Speech Enhancement: A Wav2Vec2-Conditioned Framework](https://arxiv.org/abs/2606.22591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Catalog-to-Real Gap: Scalable Product Recognition via Multi-Stage Contrastive Learning](https://arxiv.org/abs/2607.09888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging the Dimensionality Gap: A Taxonomy and Survey of 2D Vision Model Adaptation for 3D Analysis](https://doi.org/10.5220/0014289900004084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the EHR Divide: Asymmetric Contrastive Learning for Cross-National Medical Representation Transfer](https://arxiv.org/abs/2610.04946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building a User Foundation Model for the Open Web](https://arxiv.org/abs/2607.28019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bypassing Direct Reconstruction: Speech Detection from MEG via Large-Scale Audio Retrieval](https://arxiv.org/abs/2605.13099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -138,7 +151,6 @@
 | [CFCML: A Coarse-to-Fine Crossmodal Learning Framework For Disease Diagnosis Using Multimodal Images and Tabular Data](https://arxiv.org/abs/2603.20016) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CF-JEPA: Mask-free forward prediction with asymmetric encoder utilization for time-series representation learning](https://arxiv.org/abs/2606.07031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChanSFormer: A Channel Agnostic Vision Transformer for Multi-Channel Cell Painting Images](https://arxiv.org/abs/2611.06015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Chaos-SSL: An Attention-Based Self-Supervised Learning Framework with Chaotic Transformation for Medical Image Classification](https://doi.org/10.5220/0014436000004084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chaotic Contrastive Learning for Robust Texture Classification](https://arxiv.org/abs/2605.05012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Characterizing Frozen SSL Encoders and Backends for Cross-Domain Speech Deepfake Detection](https://arxiv.org/abs/2611.29865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cheap Thrills: Effective Amortized Optimization Using Inexpensive Labels](https://arxiv.org/abs/2603.05495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -176,7 +188,6 @@
 | [Clock Distribution Network with Backside Clock Mesh in BSPDN Architecture](https://doi.org/10.1145/3840404.3848262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closing the Confusion Loop: CLIP-Guided Alignment for Source-Free Domain Adaptation](https://arxiv.org/abs/2602.08730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLRM: Cross-Layer Relation Modeling for Audio Deepfake Detection](https://arxiv.org/abs/2611.05678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLUE: A Contrastive Learning Framework for Unsupervised Event Type Induction and Annotation](https://arxiv.org/abs/2610.12580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cluster Validation Indices as Self-Supervised Objectives for Text Representation Learning](https://arxiv.org/abs/2610.04830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CMDR: Contextual Multimodal Document Retrieval](https://arxiv.org/abs/2607.05927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CMHANet: A Cross-Modal Hybrid Attention Network for Point Cloud Registration](https://arxiv.org/abs/2603.12721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Coherence-Guided Pyramid Self-Contrastive Disentanglement for Adaptive IQ Signal Denoising in Synthetic Aperture Ultrasound](https://arxiv.org/abs/2605.12567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoJEPA: Combining Contrastive Learning and JEPA for Global-Local Music Representations](https://arxiv.org/abs/2608.30974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Combating Visual Neglect and Semantic Drift in Large Multimodal Models for Enhanced Cross-Modal Retrieval](https://arxiv.org/abs/2604.25273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Combining General and Domain-Specific Pretext Tasks for Brain MR Image Segmentation](https://arxiv.org/abs/2609.30708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Combining Masked Language Modeling and Cross-Modal Contrastive Learning for Prosody-Aware TTS](https://arxiv.org/abs/2604.01247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [COMET: Codebook-based Online-adaptive Multi-scale Embedding for Time-series Anomaly Detection](https://arxiv.org/abs/2602.01635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ComHymba: Low-Complexity Hierarchical Hybrid Foundation Model for Wireless Communications](https://arxiv.org/abs/2605.23468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient Multi-Modal Edge Inference via Uncertainty-Aware Distributed Learning](https://arxiv.org/abs/2601.14942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Comparison and verification methods to trace interaction-driven disturbances in galaxies](https://arxiv.org/abs/2606.11313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ComPass: Contrastive Learning for Automated Patch Correctness Assessment in Program Repair](https://arxiv.org/abs/2602.07561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Complexity of Linear Regions in Self-supervised Deep ReLU Networks](https://arxiv.org/abs/2604.24393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [COMPOSE: Hypergraph Cover Optimization for Multi-view 3D Human Pose Estimation](https://arxiv.org/abs/2601.09698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compositional Diffusion Planning with Chunk Selection and Reachability Measure](https://arxiv.org/abs/2610.38291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compute Allocation in Bilinear Contrastive Representation Learning via Scaling Laws](https://arxiv.org/abs/2606.26617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [When Agents Slow Down: Understanding LLM Agents&#x27; Test-Time Strategies via Elo-per-token Analysis](https://arxiv.org/abs/2609.15309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [When Classes Evolve: A Benchmark and Framework for Stage-Aware Class-Incremental Learning](https://arxiv.org/abs/2602.00573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [When Continual Learning Moves to Memory: A Study of Experience Reuse in LLM Agents](https://arxiv.org/abs/2604.27003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [When Does Continual Learning Require Learning](https://arxiv.org/abs/2607.07847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [When Does Structure Matter in Continual Learning? Dimensionality Controls When Modularity Shapes Representational Geometry](https://arxiv.org/abs/2604.27656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -52,7 +50,7 @@
 | [Zero-Forgetting CISS via Dual-Phase Cognitive Cascades](https://arxiv.org/abs/2603.13874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Zeva-Ego: Egocentric Mid-Training with In-Context Causal Learning for Robot Manipulation](https://arxiv.org/abs/2609.24411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Zinc isotope evidence for catastrophic disruption of the winonaite-IAB parent body](https://doi.org/10.7185/geochemlet.2644) | 2026 | Geochemical Perspectives Letters | — | — | Metadata verified | metadata_api |
-| [Zipper-LoRA: Dynamic Parameter Decoupling for Speech-LLM based Multilingual Speech Recognition](https://arxiv.org/abs/2603.17558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Zipper-LoRA: Dynamic Parameter Decoupling for Speech-LLM based Multilingual Speech Recognition](https://doi.org/10.1109/taslpro.2026.3719331) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accurate and Resource-Efficient Federated Continual Learning](https://arxiv.org/abs/2606.11480) | 2026 | Technical Report | — | — | Conflict | curated_label |
 | [Continual Policy Distillation from Distributed Reinforcement Learning Teachers](https://arxiv.org/abs/2601.22475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Dual-Phase Continual Learning: Supervised Adaptation Meets Unsupervised Retention](https://openreview.net/forum?id=GFrHdXzZwo) | 2026 | TMLR | — | — | Candidate | curated_label |
@@ -204,3 +202,5 @@
 | [A Semi-amortized Lifted Learning-to-Optimize Masked (SALLO-M) Transformer Model for Scalable and Generalizable Beamforming](https://arxiv.org/abs/2510.13077) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Simple Baseline for Stable and Plastic Neural Networks](https://arxiv.org/abs/2507.10637) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Ask-to-Clarify: Resolving Instruction Ambiguity through Multi-turn Dialogue](https://arxiv.org/abs/2509.15061) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Association and Consolidation: Evolutionary Memory-Enhanced Incremental Multi-View Clustering](https://arxiv.org/abs/2509.14544) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [ASTRA: An Automated Framework for Strategy Discovery, Retrieval, and Evolution for Jailbreaking LLMs](https://arxiv.org/abs/2511.02356) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

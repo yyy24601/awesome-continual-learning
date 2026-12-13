@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Exemplar Diffusion: Improving Medical Object Detection with Opportunistic Labels](https://arxiv.org/abs/2603.15267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expert-Guided Explainable Few-Shot Learning with Active Sample Selection for Medical Image Analysis](https://arxiv.org/abs/2601.02409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expert Knowledge-Guided Decision Calibration for Accurate Fine-Grained Tree Species Classification](https://arxiv.org/abs/2601.16498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable and Uncertainty-Aware Deep Learning for Pneumonia Detection and Localization in Chest X-Ray Images](https://doi.org/10.32877/bt.v9i2.4030) | 2026 | bit-Tech | — | — | Metadata verified | metadata_api |
@@ -138,7 +139,6 @@
 | [Hear Both Sides: Efficient Multi-Agent Debate via Diversity-Aware Message Retention](https://arxiv.org/abs/2603.20640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Heterogeneous Uncertainty-Guided Composed Image Retrieval with Fine-Grained Probabilistic Learning](https://arxiv.org/abs/2601.11393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Heteroscedastic Diffusion for Multi-Agent Trajectory Modeling](https://doi.org/10.1109/tpami.2026.3692903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HGATSolver: A Heterogeneous Graph Attention Solver for Fluid-Structure Interaction](https://doi.org/10.1609/aaai.v40i2.37129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hidden Axis of Uncertainty: Latent-Posterior Alignment in Graph Neural Networks with Bayesian Output Layers](https://arxiv.org/abs/2608.20758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring](https://arxiv.org/abs/2605.30834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Contrastive Learning for Multi-Domain Protein-Ligand Binding](https://arxiv.org/abs/2605.19902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -146,7 +146,7 @@
 | [Hierarchical Rank Aggregation: A Unified Framework for Conformal Prediction](https://arxiv.org/abs/2612.14238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchy-Aware Supervised Uncertainty Estimation for Black-box LLM Taxonomic Reasoning](https://arxiv.org/abs/2608.22839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Higgs boson pair production in HEFT and SMEFT: NLO QCD cross sections as functions of Wilson coefficients](https://arxiv.org/abs/2612.11206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High Performance, Low Reliability: Uncertainty Benchmarking for Tabular Foundation Models](https://doi.org/10.14428/esann/2026.es2026-261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [High Performance, Low Reliability: Uncertainty Benchmarking for Tabular Foundation Models](https://doi.org/10.14428/esann/2026.es2026-261) | 2026 | ESANN  proceesdings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [High-precision ab initio nuclear theory: Learning to overcome model-space limitations](https://arxiv.org/abs/2604.08253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Histo-MExNet: A Unified Framework for Real-World, Cross-Magnification, and Trustworthy Breast Cancer Histopathology](https://arxiv.org/abs/2603.14416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [History-Aware Conformal Prediction Sets for Censored Time-to-Event Outcomes](https://arxiv.org/abs/2605.06581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

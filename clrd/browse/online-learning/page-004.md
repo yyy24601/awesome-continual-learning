@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Machine learning of quantum data using optimal similarity measurements](https://arxiv.org/abs/2602.23501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MA-FPPO: Multi-Agent Flow-Pretrained Policy Optimization](https://arxiv.org/abs/2609.32594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Making Sense of Numbers: Multimodal Storytelling and the Flipped Classroom in University Finance Education](https://doi.org/10.24197/hmrxfk82) | 2026 | Nudos Revista Transdisciplinar de Sociología Teoría y Didáctica de la Literatura | — | — | Metadata verified | metadata_api |
 | [Massive Redundancy in Gradient Transport Enables Sparse Online Learning](https://arxiv.org/abs/2603.15195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Match Made with Matrix Completion: Efficient Learning under Matching Interference](https://arxiv.org/abs/2601.06982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [Progressive Learning Network Anomaly Detection Dataset for Resource-Constrained Edge Deployment](https://doi.org/10.5281/zenodo.24925052) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Projection-Free Bandit Online Optimization for Multi-Agent Systems with Dynamic Regret](https://arxiv.org/abs/2608.30159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProRAG: Process-Supervised Reinforcement Learning for Retrieval-Augmented Generation](https://arxiv.org/abs/2601.21912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Provably Efficient Self-Calibrating Quantum Fault Tolerance](https://arxiv.org/abs/2608.05686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Provably Sub-Linear Two-Timescale NeuroEvolution with Online Plasticity](https://arxiv.org/abs/2606.20817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Advancing multi-site emission control: A physics-informed transfer learning framework with mixture of experts for carbon-pollutant synergy](https://arxiv.org/abs/2604.26571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Generalizable Feature Extractor for Alzheimer&#x27;s-Related Brain MRI Tasks](https://arxiv.org/abs/2609.05400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A General Multimodal Probing Framework for Data Fusion and Prediction with Frozen Large Language Models: Evidence from Multimodal EHR Data](https://arxiv.org/abs/2606.28798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A General-Purpose Diversified 2D Seismic Image Dataset from NAMSS](https://doi.org/10.1109/ieeedata.2026.3713847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agentic DTAR: Decoupled Transfer and Adaptive Retrieval for Zero-Shot Cross-Domain NER](https://doi.org/10.5281/zenodo.25008154) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Agentic Education: Using Claude Code to Teach Claude Code](https://arxiv.org/abs/2604.17460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agentic On-Policy Distillation Implicitly Reshapes LLMs&#x27; ReAct Patterns](https://arxiv.org/abs/2611.19244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A green solvent screening tool for emerging materials via uncertainty aware, transformer enhanced transfer learning](https://arxiv.org/abs/2606.13060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AgriMind: An Ensemble Deep Learning Framework for Multi-Class Plant Disease Classification](https://arxiv.org/abs/2605.16076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AgroFlux: A Spatial-Temporal Benchmark for Carbon and Nitrogen Flux Prediction in Agricultural Ecosystems](https://arxiv.org/abs/2602.01614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Hierarchical Error-Corrective Graph Framework for Autonomous Agents with LLM-Based Action Generation](https://arxiv.org/abs/2603.08388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A horizontal-axis wind turbine rotor fault diagnosis method based on multi-source collaborative transfer learning](https://doi.org/10.3389/fenrg.2026.1999600) | 2026 | Frontiers in Energy Research | — | — | Metadata verified | metadata_api |
 | [A Hybrid Edge Cloud Digital Twin for Welfare-Constrained Control in Poultry Production](https://arxiv.org/abs/2608.20367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -11,7 +21,6 @@
 | [A Hybrid VGG16–ResNet50 Deep Learning Framework for Brain Tumor Detection and Segmentation from MRI](https://doi.org/10.25258/ijddt.16.78s.184) | 2026 | International Journal of Drug Delivery Technology | — | — | Metadata verified | metadata_api |
 | [AI-Based Deepfake and Identity Fraud Detection System](https://doi.org/10.48175/ijarsct-41707) | 2026 | International Journal of Advanced Research in Science Communication and Technology | — | — | Metadata verified | metadata_api |
 | [AICON: An operational global machine learning weather forecasting model](https://arxiv.org/abs/2608.24651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AI-Enabled Waste Classification as a Data-Driven Decision Support Tool for Circular Economy and Urban Sustainability](https://doi.org/10.1109/isc266238.2025.11293327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AIFL: A Global Daily Streamflow Forecasting Model Using a Deterministic LSTM Pre-trained on ERA5-Land and Fine-tuned on IFS](https://doi.org/10.1016/j.jhydrol.2026.136064) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI for Maritime Security: Comparative Evaluation of CNN and Vision Transformer Architectures for Maritime Object Detection](https://arxiv.org/abs/2606.14720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI Learning and Conceptual Transfer in the Game of Hidden Rules](https://arxiv.org/abs/2608.21372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -40,7 +49,7 @@
 | [An LLM-based Two-Stage Transformer Framework for Cross-Domain Bearing Fault Diagnosis with Limited Data](https://arxiv.org/abs/2606.24459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Nonlinear Target-Factor Model with Attention Mechanism for Mixed-Frequency Data](https://arxiv.org/abs/2601.16274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Non-stationary, Amortized, Transfer Learning Approach for Modeling Italian Air Quality](https://arxiv.org/abs/2604.18823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Novel Approach for Testing Water Safety Using Deep Learning Inference of Microscopic Images of Unincubated Water Samples](https://doi.org/10.1007/s13201-026-02974-z) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Novel Approach for Testing Water Safety Using Deep Learning Inference of Microscopic Images of Unincubated Water Samples](https://doi.org/10.1007/s13201-026-02974-z) | 2026 | Applied Water Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Novel Transfer Learning Approach for Mental Stability Classification from Voice Signal](https://arxiv.org/abs/2601.16793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AnyECG: Evolved ECG Foundation Model for Holistic Health Profiling](https://arxiv.org/abs/2601.10748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Parameter-Efficient Transfer Learning Approach through Multitask Prompt Distillation and Decomposition for Clinical NLP](https://arxiv.org/abs/2604.06650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -73,7 +82,6 @@
 | [A Topological Characterization of Graph Neural Networks via Stochastic Block Model Embeddings on the n-Sphere](https://arxiv.org/abs/2606.07598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Transferable Learned Temporal Prior for Transmission Reconstruction and Decision-Relevant Uncertainty in Real Outbreak Labels](https://arxiv.org/abs/2606.30842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Transfer Learning Approach to Unveil the Role of Windows Common Configuration Enumerations in IEC 62443 Compliance](https://doi.org/10.1145/3786160.3788465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Transfer Learning-Driven Methodology for Efficient and Sustainable Indoor Localization Using VLC](https://doi.org/10.1109/jiot.2025.3633511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A transfer-learning-enhanced POD-FNN surrogate for rapid signal prediction and inverse fitting in thermoreflectance with patterned transducers](https://arxiv.org/abs/2604.21220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Transfer Learning Evaluation of Deep Neural Networks for Image Classification](https://doi.org/10.3390/make4010002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Transfer Learning Framework for Cross-Lingual Visual Speech Recognition with Script-Aware Transliteration](https://arxiv.org/abs/2612.14327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -93,10 +101,10 @@
 | [Automated Temporal Tracking of Post-Tornado Housing Recovery Using Street-View Imagery, Deep Learning, and GIS](https://doi.org/10.1016/j.rcns.2026.11.006) | 2026 | Resilient Cities and Structures | — | — | Metadata verified | metadata_api |
 | [Automatic Speech Recognition for Low-Resource Sinhala: A Critical Review of Methods, Challenges, and Future Directions](https://arxiv.org/abs/2610.05681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Autotuning T-PaiNN: Enabling Data-Efficient GNN Interatomic Potential Development via Classical-to-Quantum Transfer Learning](https://arxiv.org/abs/2603.24752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Auxiliary-Channel-Assisted Cross-Talk Noise Removal in LISA Pathfinder](https://doi.org/10.1103/x83z-4pn5) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Auxiliary-Channel-Assisted Cross-Talk Noise Removal in LISA Pathfinder](https://doi.org/10.1103/x83z-4pn5) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AVP-Pro: An Adaptive Multi-Modal Fusion and Contrastive Learning Approach for Comprehensive Two-Stage Antiviral Peptide Identification](https://arxiv.org/abs/2601.11028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Awareness of Technological Isomorphism: Integrating AI into Elementary Mathematics Teaching on Data and Prediction,A Case Study of the Compound Line Graph](https://arxiv.org/abs/2606.09598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Background Bias Assessment and Mitigation in Plant Disease Detection Using EfficientNet-B0 with Image Processing](https://doi.org/10.1109/cspa68262.2026.11517900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Background Bias Assessment and Mitigation in Plant Disease Detection Using EfficientNet-B0 with Image Processing](https://doi.org/10.1109/cspa68262.2026.11517900) | 2026 | 22nd IEEE International Colloquium on Signal Processing &amp;amp;amp; Its Applications (CSPA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Backpropagation as a Nilpotent Linear System](https://arxiv.org/abs/2607.11289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backstepping-Guided Reinforcement Learning for Wide-Range Saint-Venant Canal Regulation](https://arxiv.org/abs/2608.20089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Battery detection of XRay images using transfer learning](https://doi.org/10.14428/esann/2022.es2022-60) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -108,6 +116,7 @@
 | [Beat-ssl: Capturing Local ECG Morphology through Heartbeat-level Contrastive Learning with Soft Targets](https://arxiv.org/abs/2601.16147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bee Detection and Tracking at Hive Entrance using YOLO11 and ByteTrack](https://arxiv.org/abs/2608.23213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Few-shot Transferability of Pre-trained Models with Improved Evaluation Protocols](https://arxiv.org/abs/2603.00478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking for Practice: Few-Shot Time-Series Crop-Type Classification on the EuroCropsML Dataset](https://doi.org/10.1016/j.ophoto.2026.100117) | 2026 | ISPRS Open Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmarking Multi-fidelity Neural Operators on Complex PDE Problems with Non-trivial Fidelity Differences](https://arxiv.org/abs/2608.04708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Pathology Foundation Models for Breast Cancer Survival Prediction](https://arxiv.org/abs/2604.24679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BenchTrace: A Benchmark for Testing Reflection Ability and Controlled Evolution in LLM Agents](https://arxiv.org/abs/2605.29225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -128,15 +137,13 @@
 | [Beyond Source-Level Transfer: Sample-Level Learning for High-Dimensional Quantile Regression](https://arxiv.org/abs/2610.09722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Log-Linear Frontier: Pre-Asymptotic Analysis of Finite-Budget Neural Scaling Laws](https://arxiv.org/abs/2611.13534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiArbiter: Anchored One-Pass Bidirectional Multimodal Scoring for Unified Routing, Verification, and Decision-Making](https://arxiv.org/abs/2611.40421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bio-inspired fine-tuning for selective transfer learning in image classification](https://doi.org/10.1109/access.2025.3587524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BioKD: Selective Physiology-to-Video Knowledge Distillation via Reliability Gate for Emotion Recognition](https://arxiv.org/abs/2608.06023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Biological Sex Determination in Cadavers Using Deep Learning Algorithms from Computed Tomography Images of Pelvis and Skull](https://arxiv.org/abs/2606.22515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiTro: Bidirectional Transfer Learning Enhances Bulk and Spatial Transcriptomics Prediction in Cancer Pathological Images](https://arxiv.org/abs/2603.14897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Borrowing Strength Across Stores: Transfer Learning for Choice-Based Revenue Management](https://arxiv.org/abs/2610.28708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boundary-Aligned Contribution Routing for Robust Optical--SAR Object Detection](https://arxiv.org/abs/2608.15261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BrainFusionNet: a deep learning and XAI model to understand local, global, and sequential features of MRI images for improved brain tumour detection](https://arxiv.org/abs/2606.18675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BrainFusionNet: a deep learning and XAI model to understand local, global, and sequential features of MRI images for improved brain tumour detection](https://doi.org/10.1186/s40708-026-00303-3) | 2026 | Brain Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Breaking the Information Silo: Semantic Personas for Cross-Domain Recommendation](https://arxiv.org/abs/2606.01783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BreathAI: Transfer Learning-Based Thermal Imaging for Automated Breathing Pattern Recognition](https://doi.org/10.1109/icip55913.2025.11084681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Behavior and Semantics for Time-aware Cross-Domain Sequential Recommendation](https://arxiv.org/abs/2605.02369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Data Gaps in Structural Fragility Modeling through Transfer Learning: Methodology and Case Studies](https://arxiv.org/abs/2606.18567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Lexical Divergence: LLM-Assisted, Cost-Efficient, Zero-shot Scientific Entity Linking](https://arxiv.org/abs/2609.00228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -153,7 +160,7 @@
 | [Calibrated Transfer Learning for Survival Prediction and Treatment Inference](https://arxiv.org/abs/2610.21677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can end-to-end learning from raw electronic structure explain magnetic anisotropy?](https://arxiv.org/abs/2610.11742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CangjieBench: Benchmarking LLMs on a Low-Resource General-Purpose Programming Language](https://arxiv.org/abs/2603.14501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can LLMs Write Correct TLA+ Specifications? Evaluating Natural-Language-to-TLA+ Generation](https://doi.org/10.5220/0015070400004088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can LLMs Write Correct TLA+ Specifications? Evaluating Natural-Language-to-TLA+ Generation](https://doi.org/10.5220/0015070400004088) | 2026 | Proceedings of the 21st International Conference on Software Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Canonical Regularisation of Wide Feature-Learning Neural Networks](https://arxiv.org/abs/2605.18180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Capacity and Redundancy Trade-offs in Multi-Task Learning](https://arxiv.org/abs/2607.16554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CapBench: A Multi-PDK Dataset for Machine-Learning-Based Post-Layout Capacitance Extraction](https://doi.org/10.1145/3770743.3804116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,7 +194,7 @@
 | [Commissioning-stage data scarcity in HVAC systems: transfer learning for early-stage optimization](https://doi.org/10.1186/s42162-026-00717-7) | 2026 | Energy Informatics | — | — | Metadata verified | metadata_api |
 | [Comparative Analysis of Custom CNN Architectures versus Pre-trained Models and Transfer Learning: A Study on Five Bangladesh Datasets](https://arxiv.org/abs/2601.04352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparative Deep Restoration of Film Negatives under Synthetic and Real-World Domain Shift](https://doi.org/10.5281/zenodo.24971446) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Comparative Evaluation of Machine Learning Algorithms for Affective State Recognition from Children&#x27;s Drawings](https://doi.org/10.18535/ijsrm/v14i01.ec02) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparative Evaluation of Machine Learning Algorithms for Affective State Recognition from Children&#x27;s Drawings](https://doi.org/10.18535/ijsrm/v14i01.ec02) | 2026 | International Journal of Scientific Research and Management (IJSRM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Complete Multi-Band Structural Characterization for 10 Million Galaxies in the Hyper Suprime-Cam Wide Survey using Deep Learning](https://arxiv.org/abs/2610.32913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Component Pooling Trained Across Orientations for Few-Shot Remote Sensing Scene Classification](https://arxiv.org/abs/2610.33518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compositional Meta-Learning for Mitigating Task Heterogeneity in Physics-Informed Neural Networks](https://doi.org/10.1016/j.patcog.2026.113797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Confidence-Guided Cross-Modal Knowledge Transfer for Multimodal Anomaly Detection in Microservice Systems](https://arxiv.org/abs/2609.25856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confidential Model Sharing Protocol for Distributed Transfer Learning and Blockchain-Governed Access](https://arxiv.org/abs/2611.38874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conflict-Aware Multi-Teacher On-Policy Distillation in Aligned Action Spaces for Cross-Game Generalization](https://arxiv.org/abs/2611.21094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformalized Transfer Learning for Li-ion Battery State of Health Forecasting under Manufacturing and Usage Variability](https://arxiv.org/abs/2603.24475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Risk Control for QoT-Aware Lightpath Feasibility Under Technology-Driven Domain Shift](https://doi.org/10.1109/jlt.2026.3752946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Consolidating RLVR Capabilities Across Domains: A Deep Dive into Fusion Paradigms](https://arxiv.org/abs/2608.27409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constrained Nonconvex Stochastic Optimization with One Projection](https://arxiv.org/abs/2609.34099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CONSTRAINER: Promptable Graph-Structured Optimization via Constraint Conditioning](https://arxiv.org/abs/2611.10627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constraint-Driven Warm-Freeze for Efficient Transfer Learning in Photovoltaic Systems](https://arxiv.org/abs/2604.05807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contactless Estimation of Respiratory Frequency Using 3D-CNN on Thermal Images](https://doi.org/10.1109/jbhi.2025.3567141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

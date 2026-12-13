@@ -49,7 +49,6 @@
 | [Multi-Modal Emotion Recognition by Text, Speech and Video Using Pretrained Transformers](https://arxiv.org/abs/2402.07327) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Modal Representation Learning for Molecular Property Prediction: Sequence, Graph, Geometry](https://arxiv.org/abs/2401.03369) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multiple Access in the Era of Distributed Computing and Edge Intelligence](https://arxiv.org/abs/2403.07903) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-source Unsupervised Domain Adaptation on Graphs with Transferability Modeling](https://doi.org/10.1145/3637528.3671829) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Magnetic Resonance Imaging Reconstruction using Meta-learning](https://arxiv.org/abs/2403.19966) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Teacher Multi-Objective Meta-Learning for Zero-Shot Hyperspectral Band Selection](https://arxiv.org/abs/2406.07949) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-view Distillation based on Multi-modal Fusion for Few-shot Action Recognition(CLIP-$\mathrm{M^2}$DF)](https://arxiv.org/abs/2401.08345) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -62,7 +61,6 @@
 | [On Latency Predictors for Neural Architecture Search](https://arxiv.org/abs/2403.02446) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Planning of Power Flows for Power Systems Against Bushfires Using Spatial Context](https://arxiv.org/abs/2404.13391) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Only Send What You Need: Learning to Communicate Efficiently in Federated Multilingual Machine Translation](https://arxiv.org/abs/2401.07456) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Sensitivity of Learning with Limited Labelled Data to the Effects of Randomness: Impact of Interactions and Systematic Choices](https://doi.org/10.18653/v1/2024.emnlp-main.32) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Limits of Multi-modal Meta-Learning with Auxiliary Task Modulation Using Conditional Batch Normalization](https://arxiv.org/abs/2405.18751) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Performance of Unmanned Aerial Vehicles with MIMO VLC](https://arxiv.org/abs/2405.11161) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Tractability, Complexity, and Mixed-Integer Convex Programming Representability of Distributionally Favorable Optimization](https://arxiv.org/abs/2401.17899) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -70,7 +68,6 @@
 | [Optimizing Delegation in Collaborative Human-AI Hybrid Teams](https://doi.org/10.1145/3687130) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Mobile-Friendly Viewport Prediction for Live 360-Degree Video Streaming](https://arxiv.org/abs/2403.02693) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pairwise Difference Learning for Classification](https://doi.org/10.1007/978-3-031-78980-9_18) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parallel Momentum Methods Under Biased Gradient Estimations](https://doi.org/10.1109/tcns.2025.3527255) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PARMESAN: Parameter-Free Memory Search and Transduction for Dense Prediction Tasks](https://doi.org/10.1007/978-3-031-85181-0_1) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pedestrian crossing decisions can be explained by bounded optimal decision-making under noisy visual perception](https://arxiv.org/abs/2402.04370) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Federated Learning via Sequential Layer Expansion in Representation Learning](https://arxiv.org/abs/2404.17799) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -95,7 +92,6 @@
 | [Rethinking the Starting Point: Collaborative Pre-Training for Federated Downstream Tasks](https://arxiv.org/abs/2402.02225) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Review of Zero-Shot and Few-Shot AI Algorithms in The Medical Domain](https://arxiv.org/abs/2406.16143) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RILe: Reinforced Imitation Learning](https://arxiv.org/abs/2406.08472) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Beamforming for RIS-aided Communications: Gradient-based Manifold Meta Learning](https://doi.org/10.1109/twc.2024.3435023) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [S2RC-GCN: A Spatial-Spectral Reliable Contrastive Graph Convolutional Network for Complex Land Cover Classification Using Hyperspectral Images](https://arxiv.org/abs/2404.00964) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safe Reinforcement Learning with Learned Non-Markovian Safety Constraints](https://arxiv.org/abs/2405.03005) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAGE-HB: Swift Adaptation and Generalization in Massive MIMO Hybrid Beamforming](https://doi.org/10.1109/icmlcn59089.2024.10624768) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -129,7 +125,7 @@
 | [Temporal Cross-Attention for Dynamic Embedding and Tokenization of Multimodal Electronic Health Records](https://arxiv.org/abs/2403.04012) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test-Time Personalization with Meta Prompt for Gaze Estimation](https://arxiv.org/abs/2401.01577) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TFB: Towards Comprehensive and Fair Benchmarking of Time Series Forecasting Methods](https://arxiv.org/abs/2403.20150) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Interplay of Learning, Analytics, and Artificial Intelligence in Education: A Vision for Hybrid Intelligence](https://arxiv.org/abs/2403.16081) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Interplay of Learning, Analytics, and Artificial Intelligence in Education: A Vision for Hybrid Intelligence](https://doi.org/10.1111/bjet.13514) | 2024 | British Journal of Educational Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Bayesian Data Selection](https://arxiv.org/abs/2406.12560) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Foundation Model for Chemical Reactor Modeling: Meta-Learning with Physics-Informed Adaptation](https://doi.org/10.1016/j.cherd.2025.05.015) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Graph Contrastive Learning: A Survey and Beyond](https://arxiv.org/abs/2405.11868) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -157,6 +153,10 @@
 | [X-Shot: A Unified System to Handle Frequent, Few-shot and Zero-shot Learning Simultaneously in Classification](https://arxiv.org/abs/2403.03863) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [You can monitor your hydration level using your smartphone camera](https://arxiv.org/abs/2402.07467) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-shot domain adaptation based on dual-level mix and contrast](https://arxiv.org/abs/2406.18996) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Combining Forecasts using Meta-Learning: A Comparative Study for Complex Seasonality](https://doi.org/10.1109/dsaa60987.2023.10302585) | 2023 | IEEE 10th International Conference on Data Science and Advanced Analytics (DSAA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Eco-driving Intelligent Systems and Algorithms: A Patent Review](https://doi.org/10.1109/icpre59655.2023.10353603) | 2023 | 8th International Conference on Power and Renewable Energy (ICPRE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Evaluating the Effectiveness of Artificial Intelligence in Predicting Adverse Drug Reactions among Cancer Patients: A Systematic Review and Meta-Analysis](https://doi.org/10.1109/i2cit57984.2023.11004405) | 2023 | IEEE International Conference Challenges and Innovations on TIC (I2CIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Genetic Algorithm-Based Support Vector Machine Approach for Intelligent Usability Assessment of m-Learning Applications](https://doi.org/10.1155/2022/1609757) | 2022 | Mobile Information Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FIGR: Few-shot Image Generation with Reptile](https://arxiv.org/abs/1901.02199) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Dataset: A Dataset of Datasets for Learning to Learn from Few Examples](https://arxiv.org/abs/1903.03096) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Auto-Meta: Automated Gradient Based Meta Learner Search](https://arxiv.org/abs/1806.06927) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

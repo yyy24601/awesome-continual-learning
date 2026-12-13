@@ -1,12 +1,13 @@
 {
   "application": {
-    "anchor_with_identity_flag_retained": 4,
+    "official_matches": 4711,
+    "index_matches": 648,
     "existing_venue_conflict": 43,
-    "official_matches": 4711
+    "anchor_with_identity_flag_retained": 4
   },
   "arxiv_journal_ref_hints": 2757,
-  "evidence_titles": 4603,
-  "note": "Official proceedings match uses exact normalized title and compatible year; anchor entries also carry arXiv IDs. Author-reported journal references remain hints; no claim all venues are confirmed. Source catalogs remain unchanged; evidence overlay is applied in the browser.",
+  "evidence_titles": 5231,
+  "note": "Official proceedings evidence and exact-title/year DBLP or Crossref index evidence are distinct. Conflicts retained; no-match is not evidence of non-publication.",
   "source_attempts_this_run": 23,
   "sources": {
     "https://api.openreview.net/notes?content.venueid=ICLR.cc/2017/Conference": {
@@ -494,5 +495,21 @@
       "year": 2024
     }
   },
-  "utc": "2026-12-13T10:23:22.372164+00:00"
+  "utc": "2026-12-13T11:30:45.777231+00:00",
+  "long_recovery": {
+    "utc": "2026-12-13T11:30:44.498518+00:00",
+    "counts": {
+      "titles_attempted": 1008,
+      "DBLP_requests": 3,
+      "DBLP_errors": 3,
+      "Crossref_requests": 1008,
+      "matched": 628,
+      "retry": 379,
+      "ambiguous": 1
+    },
+    "disabled_providers": [
+      "DBLP"
+    ],
+    "eligible_title_groups": 43022
+  }
 }

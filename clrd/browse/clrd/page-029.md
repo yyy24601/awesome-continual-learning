@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [WeMusic-Agent: Efficient Conversational Music Recommendation via Knowledge Internalization and Agentic Boundary Learning](https://arxiv.org/abs/2512.16108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [What Can Grokking Teach Us About Learning Under Nonstationarity?](https://arxiv.org/abs/2507.20057) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [What Causes Knowledge Loss in Multilingual Language Models?](https://arxiv.org/abs/2504.20356) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [What is the role of memorization in Continual Learning?](https://arxiv.org/abs/2505.17664) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [What Neuroscience Can Teach AI About Learning in Continuously Changing Environments](https://arxiv.org/abs/2507.02103) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -61,6 +59,7 @@
 | [Active Dendrites Enable Efficient Continual Learning in Time-To-First-Spike Neural Networks](https://arxiv.org/abs/2404.19419) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AdaBridge: Dynamic Data and Computation Reuse for Efficient Multi-task DNN Co-evolution in Edge Systems](https://arxiv.org/abs/2407.00016) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AdalReID: Auto-selected Knowledge Adapters for Lifelong Person Re-identification](https://arxiv.org/abs/2405.19005) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [AdaptAV: Continuous Adaption of Vision Models for Autonomous Vehicles Using Cloud-based Oracle](https://doi.org/10.1109/vtc2024-fall63153.2024.10757493) | 2024 | IEEE 100th Vehicular Technology Conference (VTC2024-Fall) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AdapterSwap: Continuous Training of LLMs with Data Removal and Access-Control Guarantees](https://arxiv.org/abs/2404.08417) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adapting CSI-Guided Imaging Across Diverse Environments: An Experimental Study Leveraging Continuous Learning](https://arxiv.org/abs/2404.00951) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adapting Large Language Models to Log Analysis with Interpretable Domain Knowledge](https://arxiv.org/abs/2412.01377) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Class incremental learning with probability dampening and cascaded gated classifier](https://arxiv.org/abs/2402.01262) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CLASSP: a Biologically-Inspired Approach to Continual Learning through Adjustment Suppression and Sparsity Promotion](https://arxiv.org/abs/2405.09637) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Class Similarity Transition: Decoupling Class Similarities and Imbalance from Generalized Few-shot Segmentation](https://arxiv.org/abs/2404.05111) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [ClimateGPT: Towards AI Synthesizing Interdisciplinary Research on Climate Change](https://arxiv.org/abs/2401.09646) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

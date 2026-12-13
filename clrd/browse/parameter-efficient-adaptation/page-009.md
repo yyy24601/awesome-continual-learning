@@ -4,12 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [When to Stop Penalizing Actions? Martingale GRPO for VLA Reinforcement Learning](https://arxiv.org/abs/2610.32431) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Where Did the Stability-Plasticity Dilemma Go? Rethinking Continual CLIP Benchmarks](https://arxiv.org/abs/2612.07648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Where to Adapt Matters: Layer-Selective Fine-Tuning for Capability Retention](https://arxiv.org/abs/2610.11620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Where You Backpropagate Matters: Token Hypothesis for Memory-Efficient Fine-Tuning](https://arxiv.org/abs/2611.40111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Who Trained This Adapter? Watermark-Free Black-Box Provenance for Stolen PEFT Adapters](https://arxiv.org/abs/2608.05036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Why Flat Drafts Stay Flat: Region-Mean Latents Govern Texture in Flow-Based Image Generation](https://arxiv.org/abs/2611.25930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Why LoRA Fails to Forget: Regularized Low-Rank Adaptation Against Backdoors in Language Models](https://arxiv.org/abs/2601.06305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Why LoRA Resists Label Noise: A Theoretical Framework for Noise-Robust Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2602.00084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WILD-SAM: Phase-Aware Expert Adaptation of SAM for Landslide Detection in Wrapped InSAR Interferograms](https://arxiv.org/abs/2604.14540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -22,10 +16,16 @@
 | [Your &quot;Pro&quot; LLM Subscription May Actually Be &quot;Free&quot;: Exposing Fingerprint Spoofing Risks in LLM Inference Services](https://arxiv.org/abs/2606.16100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [You Snooze, You Lose: Automatic Safety Alignment Restoration through Neural Weight Translation](https://arxiv.org/abs/2605.04992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-order Parameter-free Optimization for LMO-based Methods: Novel Approach for Efficient Fine-tuning](https://arxiv.org/abs/2606.14970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zipper-LoRA: Dynamic Parameter Decoupling for Speech-LLM based Multilingual Speech Recognition](https://doi.org/10.1109/taslpro.2026.3719331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zipper-LoRA: Dynamic Parameter Decoupling for Speech-LLM based Multilingual Speech Recognition](https://doi.org/10.1109/taslpro.2026.3719331) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Z-PEFT: Zero-shot Backdoor Detection in Parameter-Efficient Fine-Tuning via Canonical Spectral Signatures](https://arxiv.org/abs/2608.02271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zuse: A Decision Model for European Languages](https://arxiv.org/abs/2611.06238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Compact VLMs for Clip-Level Surveillance Anomaly Detection Under Weak Supervision](https://doi.org/10.3390/jimaging11110400) | 2025 | Journal of Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GRPO and Reflection Reward for Mathematical Reasoning in Large Language Models](https://doi.org/10.54254/2755-2721/2025.tj23144) | 2025 | Applied and Computational Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Parameter Efficient Fine Tuning Llama 3.1 for Answering Arabic Legal Questions: A Case Study on Jordanian Laws](https://doi.org/10.1109/icciaa65327.2025.11013375) | 2025 | 1st International Conference on Computational Intelligence Approaches and Applications (ICCIAA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [P-RAG: Prompt-Enhanced Parametric RAG with LoRA and Selective CoT for Biomedical and Multi-Hop QA](https://doi.org/10.54254/2755-2721/2025.ast28253) | 2025 | Applied and Computational Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards a Large Language-Vision Question Answering Model for MSTAR Automatic Target Recognition](https://doi.org/10.1117/12.3053859) | 2025 | Automatic Target Recognition XXXV | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Test-Time Prompt Tuning for Vision-Language Models](https://arxiv.org/abs/2408.05775) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Efficient Fine-Tuning of Large Pretrained Models for Instance Segmentation Tasks](https://doi.org/10.3390/make6040133) | 2024 | Machine Learning and Knowledge Extraction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Joint Representation Learning for Text and 3D Point Cloud](https://arxiv.org/abs/2301.07584) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adrian Bulat, Georgios Tzimiropoulos](https://arxiv.org/abs/2210.01115) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

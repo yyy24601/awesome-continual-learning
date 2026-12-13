@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [What Makes Synthetic Hard Negatives Work in Vision-Language Pretraining?](https://arxiv.org/abs/2610.09700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Really Works for Universal Multimodal Embeddings? A Controlled Study of Contrastive Training Strategies](https://arxiv.org/abs/2610.15035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Remains and What Is Missing? Learning Point Cloud Semantic Representations for Partial Observations](https://arxiv.org/abs/2611.37348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Should I Cite? A RAG Benchmark for Academic Citation Prediction](https://doi.org/10.1145/3774904.3792075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When AUC Meets Generative Reconstruction: A Unified Principle for Balanced Visual Representation Learning](https://arxiv.org/abs/2611.22094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -98,6 +96,7 @@
 | [Continual Self-supervised Learning Considering Medical Domain Knowledge in Chest CT Images](https://arxiv.org/abs/2501.04217) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Forward-Forward: A Training Algorithm of Vision Transformer](https://doi.org/10.1016/j.neunet.2025.107867) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Learning Augmented Social Recommendations](https://arxiv.org/abs/2502.15695) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Learning for Aspect Representation towards Explainable Recommendation](https://doi.org/10.1109/wi-iat67162.2025.00070) | 2025 | IEEE/WIC International Conference on Web Intelligence and Intelligent Agent Technology (WI-IAT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Contrastive Learning from Exploratory Actions: Leveraging Natural Interactions for Preference Elicitation](https://arxiv.org/abs/2501.01367) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Learning Meets Pseudo-label-assisted Mixup Augmentation: A Comprehensive Graph Representation Framework from Local to Global](https://arxiv.org/abs/2501.18357) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Masked Autoencoders for Character-Level Open-Set Writer Identification](https://doi.org/10.1109/smc54092.2024.10831598) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -135,6 +134,7 @@
 | [FLAVARS: A Multimodal Foundational Language and Vision Alignment Model for Remote Sensing](https://arxiv.org/abs/2501.08490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FOCUS: Towards Universal Foreground Segmentation](https://arxiv.org/abs/2501.05238) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Age Estimation to Age-Invariant Face Recognition: Generalized Age Feature Extraction Using Order-Enhanced Contrastive Learning](https://arxiv.org/abs/2501.01760) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Pixels to Temporal Correlations: Learning Informative Representations for Reinforcement Learning Pre-training](https://doi.org/10.1145/3746027.3755689) | 2025 | Proceedings of the 33rd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Gaussian Masked Autoencoders](https://arxiv.org/abs/2501.03229) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeAR: Generation Augmented Retrieval](https://arxiv.org/abs/2501.02772) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GLFC: Unified Global-Local Feature and Contrast Learning with Mamba-Enhanced UNet for Synthetic CT Generation from CBCT](https://arxiv.org/abs/2501.02992) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

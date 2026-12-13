@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Amortized Variational Inference for Joint Posterior and Predictive Distributions in Bayesian Uncertainty Quantification](https://arxiv.org/abs/2605.03710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Amortized Variational Inference for Logistic Regression with Missing Covariates](https://arxiv.org/abs/2603.21244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Amortized Variational Inference of Latent Intensities from Replicated Point Patterns](https://arxiv.org/abs/2610.16669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Accelerated Proximal Gradient Method for Wasserstein Space](https://arxiv.org/abs/2611.08468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -28,7 +29,7 @@
 | [A Variational Spike-and-Slab Approach for Group Variable Selection](https://doi.org/10.1214/25-ba1537) | 2026 | Bayesian Analysis | — | — | Metadata verified | metadata_api |
 | [Backward Coherence and Hidden-State Stability in Recurrent Neural Networks: A Quasi-Reverse-Martingale Theory](https://arxiv.org/abs/2606.08934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian 3D Steerable CNNs: Enabling Equivariance and Uncertainty Quantification Simultaneously](https://arxiv.org/abs/2606.15479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian classification of astronomical spectra with class uncertainties](https://doi.org/10.1051/0004-6361/202556350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian classification of astronomical spectra with class uncertainties](https://doi.org/10.1051/0004-6361/202556350) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bayesian Deep Learning for Short-Term Electricity Demand Forecasting with Uncertainty Quantification](https://doi.org/10.54694/stat.2025.62) | 2026 | Statistika Statistics and Economy Journal | — | — | Metadata verified | metadata_api |
 | [Bayesian Expandable Ambient Magnetic Mapping: Continual Learning with a Physics-Constrained Bayesian Neural Network](https://arxiv.org/abs/2612.01925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Geophysical Inversion using Stein Mixture Variational Inference for Multimodal or Complex Solutions](https://arxiv.org/abs/2610.23603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -99,14 +100,14 @@
 | [Dirichlet-Based Monte Carlo Dropout for Uncertainty Estimation in Neural Networks](https://arxiv.org/abs/2605.23635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dirichlet Scale Mixture Priors for Bayesian Neural Networks](https://arxiv.org/abs/2602.19859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentanglement with Holographic Reduced Representations](https://arxiv.org/abs/2606.09725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentangling Aleatoric and Epistemic Uncertainty in Physics-Informed Neural Networks. Application to Insulation Material Degradation Prognostics](https://doi.org/10.1002/aisy.202501502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disentangling Aleatoric and Epistemic Uncertainty in Physics-Informed Neural Networks. Application to Insulation Material Degradation Prognostics](https://doi.org/10.1002/aisy.202501502) | 2026 | Advanced Intelligent Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Disentangling Dynamical Systems: Causal Representation Learning Meets Local Sparse Attention](https://arxiv.org/abs/2603.14483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling Model and Human Data Uncertainty in Apparent Facial Age Estimation](https://arxiv.org/abs/2607.16378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distractor-Robust Reinforcement Learning via Variational Bisimulation](https://arxiv.org/abs/2611.34641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributionally Robust Control via Stein Variational Inference for Contact-Rich Manipulation](https://arxiv.org/abs/2605.19029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DnNP: Denoising Input Uncertainty in Neural Processes](https://arxiv.org/abs/2611.14424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DP-Splat: Bayesian Nonparametric Complexity Control for Gaussian Splatting](https://arxiv.org/abs/2607.10912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DRL-Based Antenna Position Optimization For MA-Assisted OTFS System Under Imperfect CSI](https://arxiv.org/abs/2604.23611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DRL-Based Antenna Position Optimization For MA-Assisted OTFS System Under Imperfect CSI](https://doi.org/10.1109/lcomm.2026.3688633) | 2026 | IEEE Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dynamic Consumer Demand at Large Scale](https://arxiv.org/abs/2605.23703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Edge-preserving Bayesian neural networks via hierarchical sparsity-promoting priors](https://arxiv.org/abs/2610.17023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Deep Gaussian Process Surrogates via Mini-Batch Latent MAP Estimation](https://arxiv.org/abs/2610.38038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Leveraging Sparsity to Improve No-U-Turn Sampling Efficiency for Hierarchical Bayesian Models](https://arxiv.org/abs/2603.02437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LIFT: Latent Flow Matching for Probabilistic Cell Fate Dynamics with Single Cell Snapshots](https://arxiv.org/abs/2611.25917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linearised versus Nonlinear Estimates of Uncertainty in Full Waveform Inversion](https://arxiv.org/abs/2603.11711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Logistic Gaussian process density regression: a generalized Bayesian approach](https://arxiv.org/abs/2606.22915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
