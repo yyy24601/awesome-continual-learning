@@ -1,7 +1,7 @@
 {
   "events": [],
-  "mechanism_records": 1305,
-  "metadata_verified": 330,
+  "mechanism_records": 1359,
+  "metadata_verified": 926,
   "note": "Completion is per provider/query/date-window. Partial, split, capped and failed tasks are not counted as complete. This is not an estimate of total literature recall.",
   "query_coverage": {
     "bayesian-learning|arxiv": {
@@ -863,9 +863,9 @@
       "split": 0
     }
   },
-  "records": 2329,
+  "records": 2914,
   "requests_attempted": 0,
-  "rrl_records": 1052,
-  "run_utc": "2026-12-13T02:21:17.621247+00:00",
+  "rrl_records": 1589,
+  "run_utc": "2026-12-13T02:22:06.790025+00:00",
   "version": "2.0"
 }
