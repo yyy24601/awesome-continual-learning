@@ -1,0 +1,50 @@
+name: CLRD scheduled branch maintenance
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: clrd-data-writer
+  cancel-in-progress: false
+jobs:
+  maintain:
+    if: github.repository == 'yyy24601/awesome-continual-learning' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: clrd-automation
+      - name: Validate catalog before maintenance
+        run: python -m unittest discover -s clrd -p 'test_*.py' -v
+      - name: Discover recent or historical records
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
+        run: |
+          if [ "$(date -u +%u)" = 1 ]; then
+            OFFSET=$(( ($(date -u +%V | sed 's/^0*//') * 4) % 16 ))
+            python clrd/clrd.py refresh --term-offset "$OFFSET" --term-count 8 --pages 2 --crossref 0 --sources upstream,arxiv,openalex,crossref,dblp,semantic,openreview --budget-seconds 600
+          else
+            python clrd/backfill.py
+          fi
+      - name: Verify metadata and rank references
+        run: |
+          python clrd/audit.py --arxiv-limit 350 --crossref-limit 80
+          python -m unittest discover -s clrd -p 'test_*.py' -v
+      - name: Sync generated bibliographic data to development branch only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add clrd/data/catalog.jsonl clrd/data/status.json clrd/data/audit_status.json clrd/COVERAGE.md
+          for f in clrd/data/coverage_history.jsonl clrd/data/backfill_state.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m 'Scheduled CLRD bibliographic maintenance'
+            git push origin HEAD:refs/heads/clrd-automation
+          fi
