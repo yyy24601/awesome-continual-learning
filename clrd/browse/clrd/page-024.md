@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Embodiment Transfer Learning for Vision-Language-Action Models](https://arxiv.org/abs/2511.01224) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [EmbodiTTA: Resource-Efficient Test-Time Adaptation for Embodied Visual Systems](https://arxiv.org/abs/2505.00986) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Emergent Abilities of Large Language Models under Continued Pretraining for Language Adaptation](https://arxiv.org/abs/2506.00288) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Emergent Slow Thinking in LLMs as Inverse Tree Freezing](https://arxiv.org/abs/2509.23629) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Emotion-Qwen: A Unified Framework for Emotion and Vision Understanding](https://arxiv.org/abs/2505.06685) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Empirical Evidences for the Effects of Feature Diversity in Open Set Recognition and Continual Learning](https://arxiv.org/abs/2508.13005) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Empowering Large Language Model for Sequential Recommendation via Multimodal Embeddings and Semantic IDs](https://arxiv.org/abs/2509.02017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -200,7 +204,3 @@
 | [⭐ How Do LLMs Acquire New Knowledge? A Knowledge Circuits Perspective on Continual Pre-Training](https://arxiv.org/abs/2502.11196) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How to Alleviate Catastrophic Forgetting in LLMs Finetuning? Hierarchical Layer-Wise and Element-Wise Regularization](https://arxiv.org/abs/2501.13669) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [How to inject knowledge efficiently? Knowledge Infusion Scaling Law for Pre-training Large Language Models](https://arxiv.org/abs/2509.19371) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [How Weight Resampling and Optimizers Shape the Dynamics of Continual Learning and Forgetting in Neural Networks](https://arxiv.org/abs/2507.01559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Human-like Forgetting Curves in Deep Neural Networks](https://arxiv.org/abs/2506.12034) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Hybrid Autonomy Framework for a Future Mars Science Helicopter](https://arxiv.org/abs/2509.01980) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Hybrid Learners Do Not Forget: A Brain-Inspired Neuro-Symbolic Approach to Continual Learning](https://arxiv.org/abs/2503.12635) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

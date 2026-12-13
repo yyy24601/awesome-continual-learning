@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [xCoT: Cross-lingual Instruction Tuning for Cross-lingual Chain-of-Thought Reasoning](https://arxiv.org/abs/2401.07037) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero-Shot Cross-Lingual Document-Level Event Causality Identification with Heterogeneous Graph Contrastive Transfer Learning](https://arxiv.org/abs/2403.02893) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accelerating Neural Self-Improvement via Bootstrapping](https://arxiv.org/abs/2305.01547) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Active Learning Principles for In-Context Learning with Large Language Models](https://arxiv.org/abs/2305.14264) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive manifold for imbalanced transductive few-shot learning](https://arxiv.org/abs/2304.14281) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Few-Shot Attention Recurrent Residual U-Net for Crack Segmentation](https://arxiv.org/abs/2303.01582) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A general-purpose AI assistant embedded in an open-source radiology information system](https://arxiv.org/abs/2303.10338) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Prefix-Tuning: Optimizing Continuous Prompts for Generation](https://arxiv.org/abs/2101.00190) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing](https://arxiv.org/abs/2107.13586) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prompt-Learning for Fine-Grained Entity Typing](https://arxiv.org/abs/2108.10604) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PTR: Prompt Tuning with Rules for Text Classification](https://arxiv.org/abs/2105.11259) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Power of Scale for Parameter-Efficient Prompt Tuning](https://arxiv.org/abs/2104.08691) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Want To Reduce Labeling Cost? GPT-3 Can Help](https://arxiv.org/abs/2108.13487) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero-Shot Controlled Generation with Encoder-Decoder Transformers](https://arxiv.org/abs/2106.06411) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

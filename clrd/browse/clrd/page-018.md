@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Preconditioned Test-Time Adaptation for Out-of-Distribution Debiasing in Narrative Generation](https://arxiv.org/abs/2603.13683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Predicting and Repairing Merge Collapse in Large Language Models](https://arxiv.org/abs/2610.03199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Predicting Plasticity in Deep Continual Learning: A Theoretical Perspective](https://arxiv.org/abs/2605.09044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Predictive maintenance in manufacturing: The operational value of continual machine learning](https://arxiv.org/abs/2611.18636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Preference Data Selection for Mitigating the Alignment Tax in Large Language Models](https://arxiv.org/abs/2608.24192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Preserving Foundational Capabilities in Flow-Matching VLAs through Conservative SFT](https://arxiv.org/abs/2605.08879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Preserving Item Semantics for Free: Rethinking Token Initialization in LLM-Based Generative Recommendation](https://arxiv.org/abs/2608.07816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -200,7 +204,3 @@
 | [Same Methods, Different Rankings: Trainable Depth as an Evaluation Variable in Continual Learning](https://arxiv.org/abs/2604.21927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [SAPD: Learning from Agent Experience without Environment Interaction](https://arxiv.org/abs/2610.27847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [SARAM: Sparse Adapter Allocation with Reuse and Merging for Lifelong Robot Learning](https://arxiv.org/abs/2610.24804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Say It or Grab It? Conversational Control of UI Adaptations in Mixed Reality](https://arxiv.org/abs/2610.24640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Scalable Adaptation of 3D Geometric Foundation Models via Weak Supervision from Internet Video](https://arxiv.org/abs/2602.07891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Scalable Analytic Classifiers with Associative Drift Compensation for Class-Incremental Learning of Vision Transformers](https://arxiv.org/abs/2602.00144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Scalable and Efficient Continual Learning From Demonstration via a Hypernetwork-Generated Stable Dynamics Model](https://doi.org/10.1109/tcds.2026.3692632) | 2026 | IEEE Transactions on Cognitive and Developmental Systems | — | — | Metadata verified | metadata_api |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generalizable deep learning for photoplethysmography-based blood pressure estimation -- A Benchmarking Study](https://doi.org/10.1088/3049-477x/ae01a8) | 2025 | Machine Learning: Health | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Generalizable Multispectral Land Cover Classification via Frequency-Aware Mixture of Low-Rank Token Experts](https://arxiv.org/abs/2505.14088) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalizable speech deepfake detection via meta-learned LoRA](https://arxiv.org/abs/2502.10838) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalization Evaluation of Deep Stereo Matching Methods for UAV-Based Forestry Applications](https://arxiv.org/abs/2512.03427) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized Adaptive Transfer Network: Enhancing Transfer Learning in Reinforcement Learning Across Domains](https://arxiv.org/abs/2507.03026) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Trajectory Scoring for End-to-end Multimodal Planning](https://arxiv.org/abs/2506.06664) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeneralizeFormer: Layer-Adaptive Model Generation across Test-Time Distribution Shifts](https://arxiv.org/abs/2502.12195) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalizing Vision-Language Models with Dedicated Prompt Guidance](https://arxiv.org/abs/2512.02421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [PatchDSU: Uncertainty Modeling for Out of Distribution Generalization in Keyword Spotting](https://arxiv.org/abs/2508.03190) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PatchEAD: Unifying Industrial Visual Prompting Frameworks for Patch-Exclusive Anomaly Detection](https://arxiv.org/abs/2509.25856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pathology Foundation Models are Scanner Sensitive: Benchmark and Mitigation with Contrastive ScanGen Loss](https://arxiv.org/abs/2507.22092) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PeftCD: Leveraging Vision Foundation Models with Parameter-Efficient Fine-Tuning for Remote Sensing Change Detection](https://arxiv.org/abs/2509.09572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Per-Domain Generalizing Policies: On Validation Instances and Scaling Behavior](https://arxiv.org/abs/2505.00439) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics-Guided Image Dehazing Diffusion](https://arxiv.org/abs/2504.21385) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics-Informed Neural Networks and Neural Operators for Parametric PDEs](https://arxiv.org/abs/2511.04576) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics Steering: Causal Control of Cross-Domain Concepts in a Physics Foundation Model](https://arxiv.org/abs/2511.20798) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

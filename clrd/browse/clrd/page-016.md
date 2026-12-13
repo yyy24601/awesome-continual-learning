@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [iSDFT: Information-Proximal Self-Distillation for Continual Learning in LLMs](https://arxiv.org/abs/2609.24646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Is One Score Enough? Rethinking the Evaluation of Sequentially Evolving LLM Memory](https://arxiv.org/abs/2605.15384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Is Prompt Selection Necessary for Task-Free Online Continual Learning?](https://arxiv.org/abs/2604.04420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Jais 3: Introducing Arabic-centric Agentic AI](https://arxiv.org/abs/2611.10224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Jev-DLC: Decision-Level Continual Learning from Typed Feedback](https://arxiv.org/abs/2610.31521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [JeVLM: System 1.5 Made Easy for VLMs](https://arxiv.org/abs/2612.04177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [JHealthBench-L: Clinician-Reviewed Localization of HealthBench for Rubric-Based Medical LLM Evaluation in Japan](https://arxiv.org/abs/2611.34024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -200,7 +204,3 @@
 | [MetaKube: An Experience-Aware LLM Framework for Kubernetes Failure Diagnosis](https://arxiv.org/abs/2603.23580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Metaplasticity as adaptive gradient preconditioning for incremental learning](https://arxiv.org/abs/2608.14634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Metric-Bench: Exploring In-context Spatial Metric Reasoning in VLMs for Indoor Scenes](https://arxiv.org/abs/2609.25841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MI$^2$DAS: A Multi-Layer Intrusion Detection Framework with Incremental Learning for Securing Industrial IoT Networks](https://arxiv.org/abs/2602.23846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Microfitting: Continual Learning via Cached Test-Time Training](https://arxiv.org/abs/2611.20258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MicroQonv: Reshaping Convolution Tensors for Efficient Microscaling in Training and Inference](https://arxiv.org/abs/2609.28358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MIITA: Memory-Induced Inference-Time Adaptation for Continual Learning with Small Language Models](https://arxiv.org/abs/2607.22556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Calibration and Conformal Prediction for Medical Question Answering in Arabic and English: Evidence from Two Non-Parallel Benchmarks](https://arxiv.org/abs/2611.16821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Calibration-First Cross-Cohort Multimodal Temporal Learning for Transferable Asthma-Risk Forecasting](https://arxiv.org/abs/2609.35795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Calibration, Uncertainty Communication, and Deployment Readiness in CKD Risk Prediction: A Framework Evaluation Study](https://arxiv.org/abs/2605.21566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Calibration vs Decision Making: Revisiting the Reliability Paradox in Unlearned Language Models](https://arxiv.org/abs/2605.20915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CallScreenBench: Benchmarking Small Language Models as Phone Secretaries](https://arxiv.org/abs/2608.01033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CalPro: Prior-Aware Evidential--Conformal Prediction with Structure-Aware Guarantees for Protein Structures](https://arxiv.org/abs/2601.07201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAMO: A Class-Aware Minority-Optimized Ensemble for Robust Language Model Evaluation on Imbalanced Data](https://arxiv.org/abs/2604.07583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Canopy Tree Height Estimation Using Quantile Regression: Modeling and Evaluating Uncertainty in Remote Sensing](https://arxiv.org/abs/2604.06988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -77,6 +82,7 @@
 | [Common-Center Geometry and Certified Radial Reconstruction for Energy-Form Full Conformal Regions](https://doi.org/10.68365/jrepstat.2026.6) | 2026 | Journal of Reproducible Statistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Communication-Efficient Byzantine-Robust Federated Conformal Prediction via Partial Sharing](https://doi.org/10.1109/tsp.2026.3737023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COMPARATIVE EVALUATION OF CLASSICAL MACHINE LEARNING AND TRANSFORMER MODELS FOR OPINION EXTRACTION FROM WEB TEXT: A REPRODUCIBLE BENCHMARKING FRAMEWORK](https://doi.org/10.30574/gjeta.2026.29.3.0356) | 2026 | Global Journal of Engineering and Technology Advances | — | — | Metadata verified | metadata_api |
+| [Comparative Evaluation of Different Machine Learning Approaches for Urban Air Quality Prediction: Evidence from Kolkata Municipal Corporation (KMC)](https://doi.org/10.46488/nept.2026.v25is1.bs103) | 2026 | Nature Environment and Pollution Technology | — | — | Metadata verified | metadata_api |
 | [Comparing statistical learning models in wastewater-based epidemiology: An application to norovirus](https://arxiv.org/abs/2609.20038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparison of several model averaging methods in nuclear charge radius predictions](https://arxiv.org/abs/2608.18463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compressed Active Subspaces for Scalable Bayesian Inference](https://arxiv.org/abs/2609.19539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +202,5 @@
 | [Controllable Diversity in Normalization-Based Implicit Ensembles via Softmax-Temperature Modulation](https://arxiv.org/abs/2607.23860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convolutionally Low-Rank Models with Modified Quantile Regression for Interval Time Series Forecasting](https://arxiv.org/abs/2604.15791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convolution Smoothed Quantile Regression for XGBoost](https://arxiv.org/abs/2608.15290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cooperative contextual MARL for adaptive context selection and uncertainty calibration in station-level EV load forecasting](https://doi.org/10.1016/j.apenergy.2026.129512) | 2026 | Applied Energy | — | — | Metadata verified | metadata_api |
 | [Cooperative UAV and Ground Station for Robust MEC of Dynamic Aquatic IoT: A Generative AI-Enhanced Approach](https://arxiv.org/abs/2611.24466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Co-optimization for Adaptive Conformal Prediction](https://arxiv.org/abs/2603.01719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coordinate Singularities Break Conformal Coverage for Gaze and Head Pose](https://arxiv.org/abs/2607.02565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoRE: Consensus Rewards via Equilibrium for Test-Time Reinforcement Learning](https://arxiv.org/abs/2608.09324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Correctness Metric Matters: NWD-Based Calibration Loss for Tiny Person Detection in UAV Infrared Imagery](https://arxiv.org/abs/2611.11735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Correlation-Aware Evidential Fusion for Trusted Multi-View Classification](https://arxiv.org/abs/2611.33900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cost-Sensitive Conformal Prediction and Human-in-the-Loop Abstention for Imbalanced High-Stakes Decision Support: A Multi-Domain Benchmark](https://arxiv.org/abs/2607.27143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Counterfactual Context Auditing for Glioma Segmentation Failure Detection Across MRI Datasets](https://arxiv.org/abs/2607.07038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

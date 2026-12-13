@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Exploring Feature Representation Learning for Semi-supervised Medical Image Segmentation](https://doi.org/10.1109/tnnls.2023.3296652) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feature and Label Embedding Spaces Matter in Addressing Image Classifier Bias](https://arxiv.org/abs/2110.14336) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Reconnaissance: Efficient, Distributed, Class-Incremental Learning](https://arxiv.org/abs/2109.00150) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedProto: Federated Prototype Learning across Heterogeneous Clients](https://arxiv.org/abs/2105.00243) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Emotion Recognition in Conversation with Sequential Prototypical Networks](https://arxiv.org/abs/2109.09366) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

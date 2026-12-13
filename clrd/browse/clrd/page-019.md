@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Say It or Grab It? Conversational Control of UI Adaptations in Mixed Reality](https://arxiv.org/abs/2610.24640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Scalable Adaptation of 3D Geometric Foundation Models via Weak Supervision from Internet Video](https://arxiv.org/abs/2602.07891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Scalable Analytic Classifiers with Associative Drift Compensation for Class-Incremental Learning of Vision Transformers](https://arxiv.org/abs/2602.00144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Scalable and Efficient Continual Learning From Demonstration via a Hypernetwork-Generated Stable Dynamics Model](https://doi.org/10.1109/tcds.2026.3692632) | 2026 | IEEE Transactions on Cognitive and Developmental Systems | — | — | Metadata verified | metadata_api |
 | [Scaling Continual Learning to 300+ Tasks with Bi-Level Routing Mixture-of-Experts](https://arxiv.org/abs/2602.03473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Scaling few-shot spoken word classification with generative meta-continual learning](https://arxiv.org/abs/2605.13075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Scaling GUI Agents with Visual State Transitions](https://arxiv.org/abs/2607.24112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -200,7 +204,3 @@
 | [Task-Agnostic Incremental Vision-Language Object Detection via Prompt Augmentation and Distribution-Aware Fusion](https://arxiv.org/abs/2611.28291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Task-Anchored Representation Shaping for Pre-Trained Model-Based Continual Learning](https://arxiv.org/abs/2608.16345) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Task-Oriented Formation Decision via Reinforcement Learning: Herding an Attacking Swarm](https://arxiv.org/abs/2608.09258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Task-Oriented Rank Adaptation for Continual Learning in Text Classification](https://arxiv.org/abs/2610.01702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Task Relevance-Driven Prompt Expansion for Federated Continual Learning](https://arxiv.org/abs/2610.34461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Task-Specific Agent Memory For Continual Learning](https://arxiv.org/abs/2609.29144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Task-specific Subnetwork Discovery in Reinforcement Learning for Autonomous Underwater Navigation](https://arxiv.org/abs/2604.21640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

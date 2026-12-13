@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Co-optimization for Adaptive Conformal Prediction](https://arxiv.org/abs/2603.01719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coordinate Singularities Break Conformal Coverage for Gaze and Head Pose](https://arxiv.org/abs/2607.02565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoRE: Consensus Rewards via Equilibrium for Test-Time Reinforcement Learning](https://arxiv.org/abs/2608.09324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Correctness Metric Matters: NWD-Based Calibration Loss for Tiny Person Detection in UAV Infrared Imagery](https://arxiv.org/abs/2611.11735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Correlation-Aware Evidential Fusion for Trusted Multi-View Classification](https://arxiv.org/abs/2611.33900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cost-Sensitive Conformal Prediction and Human-in-the-Loop Abstention for Imbalanced High-Stakes Decision Support: A Multi-Domain Benchmark](https://arxiv.org/abs/2607.27143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Counterfactual Context Auditing for Glioma Segmentation Failure Detection Across MRI Datasets](https://arxiv.org/abs/2607.07038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance-Boosted Gaussian Processes for Spatiotemporal Irregularities](https://arxiv.org/abs/2607.23018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coverage as a Constraint: Learning Dual-Ascent Calibration for Conformal Quantile Forecasting](https://arxiv.org/abs/2612.07369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coverage Guarantees for Pseudo-Calibrated Conformal Prediction under Distribution Shift](https://arxiv.org/abs/2602.14913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -182,7 +189,7 @@
 | [Estimating Semantic Ambiguity via Gaussian Context Distributions for VLM-Driven Traversability Analysis](https://arxiv.org/abs/2609.08583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimating Uncertainty from Reasoning: A Large-Scale Study of Multi- and Crosslingual MCQA Performance in LLMs](https://arxiv.org/abs/2607.06327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimating Uncertainty in Galaxy Morphology Classification](https://arxiv.org/abs/2608.08398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EU-Fusion: Conflict-Aware Evidential Fusion with Pixel-Wise Uncertainty for Clinical-Prompt-Guided Fundus Image Enhancement](https://arxiv.org/abs/2612.16763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EU-Fusion: Conflict-Aware Evidential Fusion with Pixel-Wise Uncertainty for Clinical-Prompt-Guided Fundus Image Enhancement](https://arxiv.org/abs/2612.16763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [EulerLoRA: Rank-Driven Jump Dynamics for Calibrated Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2608.01142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating and Calibrating LLM Confidence on Questions with Multiple Correct Answers](https://arxiv.org/abs/2602.07842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Conformal Reliability of Pathway-Level Transcriptomic Signatures Under Cross-Cohort Shift in Sepsis Mortality Prediction](https://arxiv.org/abs/2607.17405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Evidential Neural Radiance Fields](https://arxiv.org/abs/2602.23574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evidential Perfusion Physics-Informed Neural Networks with Residual Uncertainty Quantification](https://arxiv.org/abs/2603.09359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evidential Transformation Network: Turning Pretrained Models into Evidential Models for Post-hoc Uncertainty Estimation](https://arxiv.org/abs/2604.08627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EviDep: Uncertainty-Aware Multimodal Depression Estimation via Disentangled Evidential Learning](https://arxiv.org/abs/2604.16579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EviNAM: Intelligibility and Uncertainty via Evidential Neural Additive Models](https://arxiv.org/abs/2601.08556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EviRCOD: Evidence-Guided Probabilistic Decoding for Referring Camouflaged Object Detection](https://arxiv.org/abs/2604.10894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evi-Steer: Learning to Steer Biomedical Vision-Language Models through Efficient and Generalizable Evidential Tuning](https://arxiv.org/abs/2605.26292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exact Bayesian layers via characteristic functions](https://arxiv.org/abs/2611.26426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exact Bayesian Tracking of Dynamic Network Topologies](https://arxiv.org/abs/2609.11263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exact grid-free confidence-region computation from dependent p-value functions under arbitrary dependence](https://doi.org/10.1080/00949655.2026.2723318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

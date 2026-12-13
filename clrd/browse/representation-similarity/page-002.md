@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond EER: Multi-Dimensional Evaluation of Information Leakage in Speaker De-Identification](https://doi.org/10.1109/ijcb69177.2026.11800593) | 2026 | IEEE International Joint Conference on Biometrics (IJCB) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Beyond Output Matching: Preserving Internal Geometry in NVFP4 LLM Distillation](https://arxiv.org/abs/2606.05682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Representational Similarity: Source-Conditioned Description-Length Gain for Generative Plagiarism Detection and Candidate Source Reranking](https://arxiv.org/abs/2608.03859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Representation Similarity: Exchange-Diagram Residuals for Diagnosing Neural Network Module Compatibility: A Computational Proof-of-Concept Study](https://doi.org/10.5281/zenodo.23801542) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Beyond Routing: Characterising Expert Tuning and Representation in Vision Mixture-of-Experts](https://arxiv.org/abs/2605.20610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Baseband: Adaptive Multi-Band Encoding for Full-Spectrum Bioacoustics Classification](https://arxiv.org/abs/2604.27936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Flat-Spike: Adaptive Sparse CCA for Decaying and Unbalanced Signals](https://doi.org/10.1109/tsp.2026.3745352) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -24,11 +28,13 @@
 | [CCDiff: Inverse Canonical Correlation Analysis for Discovering Visual Differences in Natural Language](https://arxiv.org/abs/2612.11169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CC-RankMixer: View-Centered Training of Per-Token FFNs for Industrial Ranking](https://arxiv.org/abs/2611.40710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cellwise and Casewise Robust Covariance in High Dimensions](https://doi.org/10.6084/m9.figshare.35268449) | 2026 | Figshare | — | — | Conflict | metadata_api |
+| [Cellwise and Casewise Robust Covariance in High Dimensions](https://doi.org/10.1080/10618600.2026.2776082) | 2026 | Journal of Computational and Graphical Statistics | — | — | Conflict | metadata_api |
 | [Centered Kernel Distance: Dimension-Free Error Bounds for Comparing Neural Representations](https://arxiv.org/abs/2611.33447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Chinese sensorimotor and embodiment norms for 3,000 lexicalized concepts](https://arxiv.org/abs/2605.22616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CitySTAR: Structured and Topology-Aware Reasoning for Open-Vocabulary Urban 3D Grounding](https://arxiv.org/abs/2609.19911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLARE: Continual Learning for Vision-Language-Action Models via Autonomous Adapter Routing and Expansion](https://doi.org/10.1109/lra.2026.3693992) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Clarifying the conceptual dimensions of representation in neuroscience](https://doi.org/10.1038/s41583-026-01030-8) | 2026 | Nature Reviews Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Class Complexity Score-Guided Curriculum Learning for Remote Sensing Land-Use Scene Classification](https://doi.org/10.14445/23488549/ijece-v13i11p112) | 2026 | International Journal of Electronics and Communication Engineering | — | — | Metadata verified | metadata_api |
 | [Classical structural priors improve neural molecular representations in molecule language models](https://doi.org/10.1021/acs.jcim.6c02225) | 2026 | Journal of Chemical Information and Modeling | — | — | Metadata verified | metadata_api |
 | [CLUIE: Clustering-Aware Recurrent Propagation with Local Structural Compensation for Underwater Image Enhancement](https://arxiv.org/abs/2607.21467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cognitive Alignment Deciphered: A Self-Developed Scenario-Based Prompt Scale Coupled with Representational Similarity Analysis and Social Network Analysis for Unraveling Bias Mechanisms Across Humans and LLMs](https://arxiv.org/abs/2604.22775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -55,7 +61,7 @@
 | [Cross-Branch Conflict as a Shield: Safeguarding Facial Identities in Unified Multimodal Image Editing](https://arxiv.org/abs/2607.16898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-modal Steering Vectors Exist Across Both Image and Text Generation](https://arxiv.org/abs/2610.36269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-View Yaw Estimation in Location Uncertainty with Line-Aligning Yaw Scoring](https://arxiv.org/abs/2606.22094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CyclePair-EF: Cardiac Cycle-Aware Prototype Reasoning over Ventricular Volume Changes for Left Ventricular Ejection Fraction Estimation](https://arxiv.org/abs/2612.11489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CyclePair-EF: Cardiac Cycle-Aware Prototype Reasoning over Ventricular Volume Changes for Left Ventricular Ejection Fraction Estimation](https://arxiv.org/abs/2612.11489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Deep Reprogramming Distillation for Medical Foundation Models](https://arxiv.org/abs/2605.04447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Spectral Learning of Embedded Latent Transfer Operators for Stochastic Dynamical Systems](https://arxiv.org/abs/2606.14079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Design and Quantitative Evaluation of an Embedded EEG Instrumentation Platform for Real-Time SSVEP Decoding](https://doi.org/10.1109/tim.2026.3712961) | 2026 | IEEE Transactions on Instrumentation and Measurement | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -118,7 +124,8 @@
 | [From Layers to Networks: Comparing Neural Representations via Diffusion Geometry](https://arxiv.org/abs/2605.15901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Plato to Aristotle: Toward a General Theory of Representation Hypotheses](https://arxiv.org/abs/2610.20286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Symbols to Scenes: Navigation Policy Transfer Across Extreme Visual Gaps](https://arxiv.org/abs/2612.04066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [From Trajectories to Skills: Temporal Skill Reuse for Efficient Exploration in Cooperative MARL](https://arxiv.org/abs/2612.14873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Tourists’ Open-Ended Requests to Personalized Attraction Recommendation: Semantic Parsing and Attraction Knowledge Matching](https://doi.org/10.3390/ijgi15120556) | 2026 | ISPRS International Journal of Geo-Information | — | — | Metadata verified | metadata_api |
+| [From Trajectories to Skills: Temporal Skill Reuse for Efficient Exploration in Cooperative MARL](https://arxiv.org/abs/2612.14873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [From Words to Hues: How LLM Representations Align with Human Colour-Naming Geometry](https://arxiv.org/abs/2612.01703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frozen-encoder features and held-out logits for: Evaluating Centered Kernel Alignment for Frozen-Encoder Selection in Logit-Level Fusion: A Pre-Specified Multi-Domain Study](https://doi.org/10.5281/zenodo.24377081) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Frozen in Time: How a Physics Foundation Model Forgets Under Sim-to-Real Adaptation](https://arxiv.org/abs/2610.40857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -128,6 +135,7 @@
 | [Gaussian Rank-Based Neighborhood Degree for Graph Neural Networks in Image Classification](https://doi.org/10.5753/sbbd.2026.249260) | 2026 | Anais do XLI Simpósio Brasileiro de Banco de Dados (SBBD ) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GC Fingerprint–Effect Relationship Analysis Identifies Octacosanol as the Principal Lipid-Lowering Component in Policosanol from Rice Bran Wax](https://doi.org/10.3390/foods15234295) | 2026 | Foods | — | — | Metadata verified | metadata_api |
 | [Generalized parton distributions of valence, sea, and gluon components of the proton](https://doi.org/10.1016/j.physletb.2026.140951) | 2026 | Physics Letters B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Generative Reconstruction of Heritage Textiles via Hierarchical Semantic Regulation of Geometric Topology](https://doi.org/10.21203/rs.3.rs-11695938/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Geographically Weighted Canonical Correlation Analysis: Local Spatial Associations Between Two Sets of Variables](https://doi.org/10.1080/24694452.2026.2654491) | 2026 | Annals of the American Association of Geographers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Geometric Alignment without Functional Equivalence: A Layer-wise Analysis of the Speech-Text Modality Gap](https://arxiv.org/abs/2603.01502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Deformation Does Not Imply Task-Relevant Information Degradation in Neural Representations](https://arxiv.org/abs/2612.11737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -167,7 +175,9 @@
 | [Language Models Solve a Classic Theory-of-Mind Task Using Domain-General Mechanisms for Divergence Detection](https://arxiv.org/abs/2611.40194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LA-Pose: Latent Action Pretraining Meets Pose Estimation](https://arxiv.org/abs/2604.27448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Language Models Align with the Human Brain during Creative Thinking](https://arxiv.org/abs/2604.03480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LAWGIC: a knowledge-graph–grounded framework for transparent and accountable compliance automation](https://doi.org/10.3389/frai.2026.1935710) | 2026 | Frontiers in Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [Lax Pair for the Kirchhoff-Pohozaev equation](https://arxiv.org/abs/2610.34522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Layered Visual Knowledge Injection for the Generative Representation of Ming and Qing Palatial Heritage: Capabilities and Limits of Text-to-Image Models](https://doi.org/10.3390/buildings16234880) | 2026 | Buildings | — | — | Metadata verified | metadata_api |
 | [Layer-Targeted Multilingual Knowledge Erasure in Large Language Models](https://arxiv.org/abs/2602.22562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learned, Then Lost: A Measured Single-Example Counterfactual in Pre-training](https://arxiv.org/abs/2608.19168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Optical Flow with Task-Oriented Feature Adaptation](https://arxiv.org/abs/2611.28744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Model-intrinsic, Weight-level, and Training-free Spectral Fingerprinting for Large Language Models](https://arxiv.org/abs/2610.30626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Monotone Piecewise-Linear Harmonization of Multitemporal Multispectral Surface Reflectance With Unsupervised Deep Multiview Pseudoinvariant Features Learning](https://arxiv.org/abs/2610.21183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Moral Semantics Survive Machine Translation: Cross-Lingual Evidence from Moral Foundations Corpora](https://doi.org/10.1145/3794786.3830756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MOSAIC: Towards a Universal Latent Space for Computational Pathology Foundation Models](https://arxiv.org/abs/2610.33059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MRUD: Maximally Redundant Unsigned Digit Number Systems for High-Performance Arithmetic Units](https://arxiv.org/abs/2610.39638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MultiAttenGastro: Multi-Dimensional Attention Augmentation for Gastrointestinal Endoscopy Classification](https://arxiv.org/abs/2609.05070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal domain adaptation under label shift and blockwise missing modalities](https://arxiv.org/abs/2608.01282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multivariate associations between structural brain networks, genetics, environments, and cognitive-psychopathological traits in children](https://doi.org/10.1162/imag.a.1459) | 2026 | Imaging Neuroscience | — | — | Metadata verified | metadata_api |
-| [Musical Training, but not Mere Exposure to Music, Drives the Emergence of Chroma Equivalence in Artificial Neural Networks](https://arxiv.org/abs/2602.18635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Navigating the Artificial Intelligence – Driven Classroom: Transforming Pedagogy, Assessment and Student Engagement](https://doi.org/10.65339/ijggsd.v1.i1.148) | 2026 | International Journal of Global Goals and Sustainable Development | — | — | Metadata verified | metadata_api |
-| [NeighborDiv: Training-free Zero-shot Generalist Graph Anomaly Detection via Neighbor Diversity](https://arxiv.org/abs/2605.20879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Representation of Minimal Surfaces](https://arxiv.org/abs/2607.23437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neuroscience-Inspired Analyses of Visual Interestingness in Multimodal Transformers](https://arxiv.org/abs/2605.08188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

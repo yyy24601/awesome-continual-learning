@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Single-cell and spatial transcriptomic atlas of skin pathological niches](https://doi.org/10.1038/s41591-026-04738-3) | 2026 | Nature Medicine | — | — | Metadata verified | metadata_api |
+| [Situational Accent Anxiety and Affective Filter in L2 Pronunciation Feedback: Pedagogical Insights for Chinese Dialect-Speaking College Students](https://doi.org/10.54254/2753-7064/2026.ht39915) | 2026 | Communications in Humanities Research | — | — | Metadata verified | metadata_api |
+| [Small Language Models as Judges for Rubric-Based Reinforcement Learning](https://arxiv.org/abs/2608.30005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Small LLMs for Biomedical Claim Verification: Cost-Effective Fine-Tuning, Structural Dataset Shortcuts, and Cross-Domain Generalization](https://arxiv.org/abs/2606.12854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Smart AI Emergency Response System: Linking CNN-Based Accident Detection to Automated Ambulance Dispatch](https://doi.org/10.48175/ijarsct-41776) | 2026 | International Journal of Advanced Research in Science Communication and Technology | — | — | Metadata verified | metadata_api |
+| [SMART: A Spectral Transfer Approach to Multi-Task Learning](https://arxiv.org/abs/2604.20161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Smart Diagnosis and Early Intervention in PCOS: A Deep Learning Approach to Women&#x27;s Reproductive Health](https://arxiv.org/abs/2602.04944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SMART Fine-tuning Factor Augmented Neural Lasso](https://arxiv.org/abs/2604.12288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Soft Posterior Speaker Injection for Multi-Talker Speech Recognition](https://arxiv.org/abs/2609.01287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [TRN-R1-Zero: Text-rich Network Reasoning via LLMs with Reinforcement Learning Only](https://arxiv.org/abs/2604.19070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TRUST: Efficient Abdominal Trauma Recognition via Image-to-Ultrasound-Video Transfer Learning](https://arxiv.org/abs/2606.27777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trust-Region Guided Selective Representation Transfer for Prompt-Based Continual Learning](https://arxiv.org/abs/2612.14792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [TuneNSearch: a hybrid transfer learning and local search approach for solving vehicle routing problems](https://doi.org/10.1016/j.cor.2026.107433) | 2026 | Computers &amp;amp; Operations Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [TurboAngle: Near-Lossless KV Cache Compression via Uniform Angle Quantization](https://arxiv.org/abs/2603.27467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TwistNet-2D: Learning Second-Order Channel Interactions via Spiral Twisting for Texture Recognition](https://arxiv.org/abs/2602.07262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Two-Stage Fine-Tuning of ResNet50 for High-Sensitivity Melanoma Detection on Dermoscopic Images](https://arxiv.org/abs/2606.17504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unapologetically Distributed: A Call for Decentralized Document Analysis](https://arxiv.org/abs/2609.39684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-Aware Transfer Learning for Cross-Building Energy Forecasting: Toward Robust and Scalable District-Level Energy Management](https://arxiv.org/abs/2605.29733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

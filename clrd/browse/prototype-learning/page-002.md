@@ -23,6 +23,7 @@
 | [Dual-Foundation Models for Unsupervised Domain Adaptation](https://arxiv.org/abs/2605.03365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Scale Relational Graph Transformers for Ecosystem-Aware Fraud Detection](https://arxiv.org/abs/2610.04138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-VaDE: Efficient and Robust Prototype Learning via Variational Dual-Domain Mixture Priors](https://arxiv.org/abs/2611.05099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EEG-Based Identity and Cognitive State Modelling via Multiscale Feature Embedding and Contrastive Representation Learning](https://doi.org/10.21203/rs.3.rs-9533639/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Effect of Temporal Resolution on Zero-Shot Semantic Understanding of Rapid Human Actions](https://arxiv.org/abs/2605.00496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Equilibrium contrastive learning for imbalanced image classification](https://doi.org/10.1109/tetci.2026.3670635) | 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evaluation of portability and performance of an OpenMP5 offloaded Quantum-Inspired Evolutionary Optimization Across the GPU Ecosystem](https://arxiv.org/abs/2609.30862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -72,6 +73,7 @@
 | [ImProNCDE: Impulse-Corrected Neural Controlled Differential Equations with Prototype Learning for Longitudinal Prognosis Prediction](https://arxiv.org/abs/2606.19680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intellectual Property Protection of Hyperdimensional Computing Classifiers: Black-Box Ownership Verification via Model Watermarking](https://arxiv.org/abs/2610.34942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Computer Vision for Defect Detection in X-ray Tomography of Aerospace SiC/SiC Composites](https://arxiv.org/abs/2605.20159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpretable Prototype-Based Classification of Bark Symptoms of Charcoal Canker and Bleeding Canker in Cork Oak (Quercus suber L.)](https://doi.org/10.3390/f17111339) | 2026 | Forests | — | — | Metadata verified | metadata_api |
 | [IPEC: Test-Time Incremental Prototype Enhancement Classifier for Few-Shot Learning](https://arxiv.org/abs/2601.11669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ITP-STDP: A Hardware-Efficient Intrinsic-Timing Power-of-Two Synaptic Learning Engine for On-Chip SNNs](https://arxiv.org/abs/2606.06159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kalman Prototypical Networks for Few-shot Fault Detection in Combined Cycle Gas Turbines](https://arxiv.org/abs/2606.26710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Unlocking Prototype Potential: An Efficient Tuning Framework for Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2602.05271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Causal Prototypical Networks for De-biased Interpretable Dermoscopy Diagnosis](https://arxiv.org/abs/2602.23752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Local Plasticity in a Multi-Frequency VisNet Hierarchy](https://arxiv.org/abs/2604.09734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Using predefined vector systems to speed up neural network multimillion class classification](https://arxiv.org/abs/2604.00779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VDLF-Net: Variational Feature Fusion for Adaptive and Few-Shot Visual Learning](https://arxiv.org/abs/2604.23641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

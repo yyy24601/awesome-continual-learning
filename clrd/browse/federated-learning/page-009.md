@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Resilient cellular networks: a comprehensive review of security, privacy, and DDoS mitigation across 4G, 5G, and emerging 6G networks](https://doi.org/10.1186/s13638-026-02711-9) | 2026 | Journal on Wireless Communications and Networking | — | — | Metadata verified | metadata_api |
+| [Resilient Decentralized Wireless Federated Learning via Gradient Tracking with AdamW](https://arxiv.org/abs/2608.25535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Resilient Federated Chain: Transforming Blockchain Consensus into an Active Defense Layer for Federated Learning](https://arxiv.org/abs/2602.21841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Resilient Federated LQR over Noisy and Lossy Uplinks via Scalar Communication](https://arxiv.org/abs/2611.23913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Res-MIA: A Training-Free Resolution-Based Membership Inference Attack on Federated Learning Models](https://arxiv.org/abs/2601.17378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Resource-Adaptive Federated Text Generation with Differential Privacy](https://arxiv.org/abs/2603.07027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Resource-Aware Federated Mixture-of-Experts with Adaptive Pruning for Onboard Learning in LEO Satellite Constellations](https://arxiv.org/abs/2609.31932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Resource-Aware Personalized Federated Learning for Wearable Health Monitoring: A Simulation Study](https://doi.org/10.55003/eth.430402) | 2026 | Engineering and Technology Horizons | — | — | Metadata verified | metadata_api |
+| [Resource Efficient Federated Intrusion Detection through Continual Feature Adaptation in Nonstationary IoT Environments](https://doi.org/10.21203/rs.3.rs-11762801/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Resource-Element Energy Difference for Noncoherent Over-the-Air Federated Learning](https://arxiv.org/abs/2605.07263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Factor Sharing in Federated LoRA: A Rank-Aware Adaptive Approach](https://arxiv.org/abs/2608.09742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Federated Unlearning via the Lens of Memorization](https://arxiv.org/abs/2605.24545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking LoRA for Data Heterogeneous Federated Learning: Subspace and State Alignment](https://arxiv.org/abs/2602.01746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Model Aggregation for Federated Learning with Domain Skew: A Knowledge-Preserving Perspective](https://arxiv.org/abs/2611.01893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Personalized Reward Modeling for LLMs under Preference Heterogeneity via Group-Debiased Federated Learning](https://arxiv.org/abs/2608.01556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking the Personalized Relaxed Initialization in the Federated Learning: Consistency and Generalization](https://arxiv.org/abs/2604.12768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [TL++: Accuracy and Privacy Preserving Traversal Learning for Distributed Intelligent Systems](https://arxiv.org/abs/2606.25627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TOFD: Target-Oriented Feature Decoupling against Poisoning Attacks in Split Federated Learning](https://arxiv.org/abs/2608.07274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tokenized Reward Systems for Federated Learning: The Privacy vs. Fairness Tradeoff](https://arxiv.org/abs/2611.16065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-Aware Two-Stage Federated Learning via Proxy Models for Sub-THz Heterogeneous LEO Communications](https://arxiv.org/abs/2605.04512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Totoro$^+$: An Adaptive and Scalable Edge Federated Learning System](https://doi.org/10.1109/tpds.2026.3696917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward a Sustainable Federated Learning Ecosystem: A Practical Least Core Mechanism for Payoff Allocation](https://arxiv.org/abs/2602.03387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Federated Multimodal Graph Foundation Models: A Topology-Aware Multimodal Alignment Framework](https://arxiv.org/abs/2607.15687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Individual Fairness Without Centralized Data: Selective Counterfactual Consistency for Vertical Federated Learning](https://doi.org/10.1145/3805689.3812242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Production-Ready Federated Learning in Healthcare: Privacy, Orchestration, and Governance in MLOps](https://arxiv.org/abs/2607.10467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward provably private learning from federated data](https://arxiv.org/abs/2609.31494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Realistic Privacy Risk in FL-Enabled OT Intrusion Detection Systems](https://arxiv.org/abs/2610.16872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Resilient 5G Networks: Comparative Analysis of Federated and Centralized Learning for RF Jamming Detection](https://arxiv.org/abs/2605.01705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards a General Market for Cloud-Edge-IoT Continuum](https://doi.org/10.1145/3861040.3862569) | 2026 | Unknown | — | — | Metadata verified | — |
-| [Towards Efficient Federated Time Series Forecasting under Structural Data Heterogeneity across Nodes](https://doi.org/10.1145/3799682.3840767) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Towards End-to-End Privacy-Preserving AI for Real-Time ECG Monitoring](https://arxiv.org/abs/2610.25094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Explainable Federated Learning: Understanding the Impact of Differential Privacy](https://arxiv.org/abs/2602.10100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

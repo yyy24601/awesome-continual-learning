@@ -46,9 +46,8 @@
 | [AffordanceGrasp-R1:Leveraging Reasoning-Based Affordance Segmentation with Reinforcement Learning for Robotic Grasping](https://arxiv.org/abs/2602.03547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A first realization of reinforcement learning-based closed-loop EEG-TMS](https://arxiv.org/abs/2602.06907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [After Talking with 1,000 Personas: Learning Preference-Aligned Proactive Assistants From Large-Scale Persona Interactions](https://arxiv.org/abs/2602.04000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Future Capabilities Agent for Tactical Air Traffic Control](https://doi.org/10.2514/6.2026-1203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Future Capabilities Agent for Tactical Air Traffic Control](https://doi.org/10.2514/6.2026-1203) | 2026 | AIAA SCITECH  Forum | — | — | Metadata verified | metadata_api |
 | [Agency and Architectural Limits: Why Optimization-Based Systems Cannot Be Norm-Responsive](https://arxiv.org/abs/2602.23239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Generalized Apprenticeship Learning Framework for Capturing Evolving Student Pedagogical Strategies](https://doi.org/10.1007/978-3-031-98420-4_28) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agent4Crypto: A Dual-Reflective and Market-Feedback-Aligned LLM-Based Multi-Agent System for Cryptocurrency Trading](https://arxiv.org/abs/2611.12269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agent-Centric Analysis of Role Specialization and Cooperative Behavior in Multi-agent Reinforcement Learning](https://doi.org/10.1007/978-3-032-46902-1_45) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
 | [AgentCPM-Explore: Realizing Long-Horizon Deep Exploration for Edge-Scale Agents](https://arxiv.org/abs/2602.06485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Bait: Mitigating Harmful Agentic Reinforcement Learning via Probing Reward Function](https://arxiv.org/abs/2611.16369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Classification and Calibration Performance in Decision-Making LLMs via Calibration Aware Reinforcement Learning](https://arxiv.org/abs/2601.13284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Faithfulness and Performance in Reasoning via Multi-Listener Soft Execution](https://arxiv.org/abs/2602.16154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Balancing Multiple Objectives in Urban Traffic Control with Reinforcement Learning from AI Feedback](https://arxiv.org/abs/2602.20728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

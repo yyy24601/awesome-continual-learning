@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Using predefined vector systems to speed up neural network multimillion class classification](https://arxiv.org/abs/2604.00779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VDLF-Net: Variational Feature Fusion for Adaptive and Few-Shot Visual Learning](https://arxiv.org/abs/2604.23641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Visual Distribution Anchoring for Efficient Prompt Tuning](https://arxiv.org/abs/2607.28967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VL2Spike: Spike-driven Distillation from VLMs for Low-Power Visual Perception in Embodied AI](https://arxiv.org/abs/2606.15898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Do Scan-Derived Class Prototypes Add? Disentangling Supervision, Prototype Content and Query Protocol in Recognition over Frozen Foundation Features](https://arxiv.org/abs/2609.04381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Beyond the Known: Novel Class Discovery for Open-world Graph Learning](https://arxiv.org/abs/2403.19907) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Meta-Training with Base Class Information for Few-Shot Learning](https://arxiv.org/abs/2403.03472) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Unsupervised Semantic Segmentation with Principal Mask Proposals](https://arxiv.org/abs/2404.16818) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bring Adaptive Binding Prototypes to Generalized Referring Expression Segmentation](https://arxiv.org/abs/2405.15169) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibration of CMB Telescopes with PROTOCALC](https://arxiv.org/abs/2407.13941) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

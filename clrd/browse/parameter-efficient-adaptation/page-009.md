@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [WILD-SAM: Phase-Aware Expert Adaptation of SAM for Landslide Detection in Wrapped InSAR Interferograms](https://arxiv.org/abs/2604.14540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WinFLoRA: Incentivizing Client-Adaptive Aggregation in Federated LoRA under Privacy Heterogeneity](https://doi.org/10.1145/3774904.3792295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wireless Federated Multi-Task LLM Fine-Tuning via Sparse-and-Orthogonal LoRA](https://arxiv.org/abs/2602.20492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Workload Identification with Physical Side Channels for AI Governance](https://arxiv.org/abs/2609.00309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Writing Weights or Training Them? Spatial Reasoning through Weight-Space Programming and Low-Rank Adaptation](https://arxiv.org/abs/2611.27089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [X2HDR: HDR Image Generation in a Perceptually Uniform Space](https://arxiv.org/abs/2602.04814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [YOLO-PEFT: Parameter-Efficient Fine-Tuning on YOLO Family](https://arxiv.org/abs/2608.07051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Your &quot;Pro&quot; LLM Subscription May Actually Be &quot;Free&quot;: Exposing Fingerprint Spoofing Risks in LLM Inference Services](https://arxiv.org/abs/2606.16100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -71,16 +76,16 @@
 | [Minghao Fu, Ke Zhu, Jianxin Wu](https://arxiv.org/abs/2312.07856) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Muhammad Uzair Khattak, Hanoona Rasheed, Muhammad Maaz, Salman Khan, Fahad Shahbaz Khan](https://arxiv.org/abs/2210.03117) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Omiros Pantazis, Gabriel Brostow, Kate Jones, Oisin Mac Aodha](https://arxiv.org/abs/2210.03794) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Qidong Huang, Xiaoyi Dong, Dongdong Chen, Weiming Zhang, Feifei Wang, Gang Hua, Nenghai Yu](https://arxiv.org/abs/2303.08138) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Qiong Wu, Shubin Huang, Yiyi Zhou, Pingyang Dai, Annan Shu, Guannan Jiang, Rongrong Ji](https://arxiv.org/abs/2306.15706) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Renrui Zhang, Jiaming Han, Aojun Zhou, Xiangfei Hu, Shilin Yan, Pan Lu, Hongsheng Li, Peng Gao, Yu Qiao](https://arxiv.org/abs/2303.16199) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
+| [Qidong Huang, Xiaoyi Dong, Dongdong Chen, Weiming Zhang, Feifei Wang, Gang Hua, Nenghai Yu](https://arxiv.org/abs/2303.08138) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Qiong Wu, Shubin Huang, Yiyi Zhou, Pingyang Dai, Annan Shu, Guannan Jiang, Rongrong Ji](https://arxiv.org/abs/2306.15706) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Renrui Zhang, Jiaming Han, Aojun Zhou, Xiangfei Hu, Shilin Yan, Pan Lu, Hongsheng Li, Peng Gao, Yu Qiao](https://arxiv.org/abs/2303.16199) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Shibo Jie, Zhi-Hong Deng](https://arxiv.org/abs/2207.07039) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Shibo Jie, Zhi-Hong Deng](https://arxiv.org/abs/2212.03145) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Shoufa Chen, Chongjian Ge, Zhan Tong, Jiangliu Wang, Yibing Song, Jue Wang, Ping Luo](https://arxiv.org/abs/2205.13535) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Shwai He, Liang Ding, Daize Dong, Miao Zhang, Dacheng Tao](https://arxiv.org/abs/2210.04284) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Siteng Huang, Biao Gong, Yulin Pan, Jianwen Jiang, Yiliang Lv, Yuyuan Li, Donglin Wang](https://arxiv.org/abs/2211.12764) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Siteng Huang, Biao Gong, Yutong Feng, Yiliang Lv, Donglin Wang](https://arxiv.org/abs/2303.15230) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Taojiannan Yang, Yi Zhu, Yusheng Xie, Aston Zhang, Chen Chen, Mu Li](https://arxiv.org/abs/2302.03024) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
+| [Shoufa Chen, Chongjian Ge, Zhan Tong, Jiangliu Wang, Yibing Song, Jue Wang, Ping Luo](https://arxiv.org/abs/2205.13535) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Shwai He, Liang Ding, Daize Dong, Miao Zhang, Dacheng Tao](https://arxiv.org/abs/2210.04284) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Siteng Huang, Biao Gong, Yulin Pan, Jianwen Jiang, Yiliang Lv, Yuyuan Li, Donglin Wang](https://arxiv.org/abs/2211.12764) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Siteng Huang, Biao Gong, Yutong Feng, Yiliang Lv, Donglin Wang](https://arxiv.org/abs/2303.15230) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Taojiannan Yang, Yi Zhu, Yusheng Xie, Aston Zhang, Chen Chen, Mu Li](https://arxiv.org/abs/2302.03024) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Tingyu Qu, Tinne Tuytelaars, Marie-Francine Moens](https://arxiv.org/abs/2403.09377) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
 | [Weihuang Liu, Xi Shen, Chi-Man Pun, Xiaodong Cun](https://arxiv.org/abs/2303.10826) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Xiangpeng Yang, Linchao Zhu, Xiaohan Wang, Yi Yang](https://arxiv.org/abs/2401.10588) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |

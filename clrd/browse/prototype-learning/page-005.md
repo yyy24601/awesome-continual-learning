@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multivariate Prototype Representation for Domain-Generalized Incremental Learning](https://arxiv.org/abs/2309.13563) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Non-Exemplar Online Class-incremental Continual Learning via Dual-prototype Self-augment and Refinement](https://arxiv.org/abs/2303.10891) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Network, Many Masks: Towards More Parameter-Efficient Transfer Learning](https://arxiv.org/abs/2305.17682) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Interpretability of Part-Prototype Based Classifiers: A Human Centric Analysis](https://doi.org/10.1038/s41598-023-49854-z) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OOD Aware Supervised Contrastive Learning](https://arxiv.org/abs/2310.01942) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Experience feedback using Representation Learning for Few-Shot Object Detection on Aerial Images](https://arxiv.org/abs/2109.13027) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainability-aided Domain Generalization for Image Classification](https://arxiv.org/abs/2104.01742) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explaining Representation by Mutual Information](https://arxiv.org/abs/2103.15114) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Feature Representation Learning for Semi-supervised Medical Image Segmentation](https://doi.org/10.1109/tnnls.2023.3296652) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Feature and Label Embedding Spaces Matter in Addressing Image Classifier Bias](https://arxiv.org/abs/2110.14336) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

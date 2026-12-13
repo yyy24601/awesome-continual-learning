@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Meta-Learning Meets Online and Continual Learning: A Survey](https://arxiv.org/abs/2311.05241) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [(Why) Is My Prompt Getting Worse? Rethinking Regression Testing for Evolving LLM APIs](https://arxiv.org/abs/2311.11123) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [WIKITIDE: A Wikipedia-Based Timestamped Definition Pairs Dataset](https://arxiv.org/abs/2308.03582) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [World Models and Predictive Coding for Cognitive and Developmental Robotics: Frontiers and Challenges](https://arxiv.org/abs/2301.05832) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -29,7 +30,6 @@
 | [Self-Activating Neural Ensembles for Continual Reinforcement Learning](https://arxiv.org/abs/2309.08986) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Self-Composing Policies for Scalable Continual Reinforcement Learning](https://arxiv.org/abs/2207.02631) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [The effectiveness of world models for continual reinforcement learning](https://proceedings.mlr.press/v232/kessler23a.html) | 2023 | Unknown | — | — | Candidate | — |
-| [Universal Sound Separation Using Replay-based Data Sampling in Incremental Learning](https://doi.org/10.1109/apsipaasc58517.2023.10317582) | 2023 | APSIPA ASC | — | — | Candidate | curated_label |
 | [Addressing Client Drift in Federated Continual Learning with Adaptive Optimization](https://arxiv.org/abs/2203.13321) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AF Adapter: Continual Pretraining for Building Chinese Biomedical Language Model](https://doi.org/10.1109/bibm58861.2023.10385733) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multi-Head Model for Continual Learning via Out-of-Distribution Replay](https://arxiv.org/abs/2208.09734) | 2022 | CoLLAs | — | — | Metadata verified | curated_label |
@@ -69,7 +69,9 @@
 | [Prototype-guided continual adaptation for class-incremental unsupervised domain adaptation](https://arxiv.org/abs/2207.10856) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Provable and Efficient Continual Representation Learning](https://arxiv.org/abs/2203.02026) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [RVAE-LAMOL: Residual Variational Autoencoder to Enhance Lifelong Language Learning](https://arxiv.org/abs/2205.10857) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantics-driven generative replay for few-shot class incremental learning](https://doi.org/10.1145/3503161.3548160) | 2022 | Proceedings of the 30th ACM International Conference on Multimedia | — | — | Metadata verified | metadata_api |
 | [Task Agnostic Representation Consolidation: a Self-supervised based Continual Learning Approach](https://arxiv.org/abs/2207.06267) | 2022 | CoLLAs | — | — | Metadata verified | curated_label |
+| [Task Incremental Learning With Static Memory for Audio Classification Without Catastrophic Interference](https://doi.org/10.1109/mce.2022.3145724) | 2022 | IEEE Consumer Electronics Magazine | — | — | Metadata verified | metadata_api |
 | [The Multiple Subnetwork Hypothesis: Enabling Multidomain Learning by Isolating Task-Specific Subnetworks in Feedforward Neural Networks](https://arxiv.org/abs/2207.08821) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wide neural networks forget less catastrophically](https://arxiv.org/abs/2110.11526) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Biological underpinnings for lifelong learning machines](https://www.nature.com/articles/s42256-022-00452-0) | 2022 | Unknown | — | — | Candidate | — |
@@ -80,7 +82,6 @@
 | [Hypernetwork-ppo for continual reinforcement learning](https://openreview.net/forum?id=s9wY71poI25) | 2022 | Unknown | — | — | Candidate | — |
 | [It&#x27;s All About Consistency: A Study on Memory Composition for Replay-Based Methods in Continual Learning](https://arxiv.org/abs/2207.01145) | 2022 | Vincenzo Lomonaco and Davide Bacciu | — | — | Conflict | curated_label |
 | [Knowledge Uncertainty and Lifelong Learning in Neural Systems](https://www.research-collection.ethz.ch/handle/20.500.11850/523790) | 2022 | and Christian Henning | — | — | Candidate | curated_label |
-| [Task Incremental Learning With Static Memory for Audio Classification Without Catastrophic Interference](https://doi.org/10.1109/mce.2022.3145724) | 2022 | IEEE Consumer Electronics Magazine | — | — | Candidate | curated_label |
 | [Three scenarios for continual learning](https://openreview.net/forum?id=9aZ2ixiYGd) | 2022 | Nature Machine Intelligence | — | — | Conflict | curated_label |
 | [Understanding and preventing capacity loss in reinforcement learning](https://openreview.net/forum?id=ZkC8wKoLbQ7) | 2022 | arXiv (formal venue unconfirmed) | — | — | Candidate | curated_label |
 | [Unified Probabilistic Deep Continual Learning through Generative Replay and Open Set Recognition](https://www.mdpi.com/2313-433X/8/4/93) | 2022 | Journal of Imaging | — | — | Conflict | curated_label |
@@ -97,7 +98,7 @@
 | [AdaptSum: Towards Low-Resource Domain Adaptation for Abstractive Summarization](https://arxiv.org/abs/2103.11332) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Data-Adaptive Loss Function for Incomplete Data and Incremental Learning in Semantic Image Segmentation](https://arxiv.org/abs/2104.11020) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Addressing catastrophic forgetting for medical domain expansion](https://arxiv.org/abs/2103.13511) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Addressing Research Software Sustainability via Institutes](https://arxiv.org/abs/2103.03690) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Addressing Research Software Sustainability via Institutes](https://doi.org/10.1109/bokss52540.2021.00013) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Deep Learning Framework for Lifelong Machine Learning](https://arxiv.org/abs/2105.00157) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A distillation-based approach integrating continual learning and federated learning for pervasive services](https://arxiv.org/abs/2109.04197) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adversarial Continual Learning for Multi-Domain Hippocampal Segmentation](https://arxiv.org/abs/2107.08751) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -106,27 +107,26 @@
 | [A First Look at Class Incremental Learning in Deep Learning Mobile Traffic Classification](https://arxiv.org/abs/2107.04464) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Fixed Version of Quadratic Program in Gradient Episodic Memory](https://arxiv.org/abs/2107.07384) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Hybrid Approach for Learning to Shift and Grasp with Elaborate Motion Primitives](https://arxiv.org/abs/2111.01510) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AirLoop: Lifelong Loop Closure Detection](https://arxiv.org/abs/2109.08975) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [AirLoop: Lifelong Loop Closure Detection](https://doi.org/10.1109/icra46639.2022.9811658) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Algorithmic insights on continual learning from fruit flies](https://arxiv.org/abs/2107.07617) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Lightweight Concept Drift Detection and Adaptation Framework for IoT Data Streams](https://doi.org/10.1109/iotm.0001.2100012) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Lightweight Concept Drift Detection and Adaptation Framework for IoT Data Streams](https://doi.org/10.1109/iotm.0001.2100012) | 2021 | IEEE Internet of Things Magazine | — | — | Metadata verified | metadata_api |
 | [AlterSGD: Finding Flat Minima for Continual Learning by Alternative Training](https://arxiv.org/abs/2107.05804) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AmericasNLI: Evaluating Zero-shot Natural Language Understanding of Pretrained Multilingual Models in Truly Low-resource Languages](https://arxiv.org/abs/2104.08726) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Meta-Learned Neuron model for Continual Learning](https://arxiv.org/abs/2111.02557) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Microarchitecture Implementation Framework for Online Learning with Temporal Neural Networks](https://doi.org/10.1109/isvlsi51109.2021.00056) | 2021 | IEEE Computer Society Annual Symposium on VLSI (ISVLSI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Adaptive Framework for Reliable Trajectory Following in Changing-Contact Robot Manipulation Tasks](https://arxiv.org/abs/2111.07753) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An AI-based Learning Companion Promoting Lifelong Learning Opportunities for All](https://arxiv.org/abs/2112.01242) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Analysis of hidden feedback loops in continuous machine learning systems](https://arxiv.org/abs/2101.05673) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Analysis of hidden feedback loops in continuous machine learning systems](https://doi.org/10.1007/978-3-030-65854-0_5) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Analyzing Curriculum Learning for Sentiment Analysis along Task Difficulty, Pacing and Visualization Axes](https://arxiv.org/abs/2102.09990) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Empirical Investigation of the Role of Pre-training in Lifelong Learning](https://arxiv.org/abs/2112.09153) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Ensemble with Shared Representations Based on Convolutional Networks for Continually Learning Facial Expressions](https://arxiv.org/abs/2103.03934) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Incremental Class-Learning Approach with Acoustic Novelty Detection for Acoustic Event Recognition](https://doi.org/10.3390/s21196622) | 2021 | Sensors | — | — | Metadata verified | metadata_api |
-| [An Investigation of Replay-based Approaches for Continual Learning](https://arxiv.org/abs/2108.06758) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [An Investigation of Replay-based Approaches for Continual Learning](https://doi.org/10.1109/ijcnn52387.2021.9533862) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Investigation on Learning, Polluting, and Unlearning the Spam Emails for Lifelong Learning](https://arxiv.org/abs/2111.14609) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Novel Approach to Lifelong Learning: The Plastic Support Structure](https://arxiv.org/abs/2106.06298) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Novel Online Incremental Learning Intrusion Prevention System](https://doi.org/10.1109/ntms.2019.8763842) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Novel Sample-efficient Deep Reinforcement Learning with Episodic Policy Transfer for PID-Based Control in Cardiac Catheterization Robots](https://arxiv.org/abs/2110.14941) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Are Negative Samples Necessary in Entity Alignment? An Approach with High Performance, Scalability and Robustness](https://arxiv.org/abs/2108.05278) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Safety-Aware Kinodynamic Architecture for Human-Robot Collaboration](https://doi.org/10.1109/lra.2021.3068634) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Safety-Aware Kinodynamic Architecture for Human-Robot Collaboration](https://doi.org/10.1109/lra.2021.3068634) | 2021 | IEEE Robotics and Automation Letters | — | — | Metadata verified | metadata_api |
 | [A Serverless Cloud-Fog Platform for DNN-Based Video Analytics with Incremental Learning](https://arxiv.org/abs/2102.03012) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Simple Approach to Continual Learning by Transferring Skill Parameters](https://arxiv.org/abs/2110.10255) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Simple Long-Tailed Recognition Baseline via Vision-Language Model](https://arxiv.org/abs/2111.14745) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -141,7 +141,7 @@
 | [AutoML Meets Time Series Regression Design and Analysis of the AutoSeries Challenge](https://arxiv.org/abs/2107.13186) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Avalanche: An End-to-End Library for Continual Learning](https://arxiv.org/abs/2104.00405) | 2021 | CVPR Workshop | — | — | Metadata verified | curated_label |
 | [Avoiding Forgetting and Allowing Forward Transfer in Continual Learning via Sparse Networks](https://arxiv.org/abs/2110.05329) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Backdoor Learning Curves: Explaining Backdoor Poisoning Beyond Influence Functions](https://arxiv.org/abs/2106.07214) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Backdoor Learning Curves: Explaining Backdoor Poisoning Beyond Influence Functions](https://doi.org/10.1007/s13042-024-02363-5) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Bayesian deep learning of affordances from RGB images](https://arxiv.org/abs/2109.12845) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Bayesian Embeddings for Few-Shot Open World Recognition](https://arxiv.org/abs/2107.13682) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Behavioral Experiments for Understanding Catastrophic Forgetting](https://arxiv.org/abs/2110.10570) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

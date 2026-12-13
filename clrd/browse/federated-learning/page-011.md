@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Survey On Secure Machine Learning](https://arxiv.org/abs/2505.15124) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey on Wi-Fi Sensing Generalizability: Taxonomy, Techniques, Datasets, and Future Research Prospects](https://doi.org/10.1109/comst.2026.3670854) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Asynchronous Federated Continual Segmentation with Evolving Clients and Label Spaces](https://arxiv.org/abs/2503.15414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Asynchronous Personalized Federated Learning through Global Memorization](https://arxiv.org/abs/2503.00407) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Systematic Decade Review of Trip Route Planning with Travel Time Estimation based on User Preferences and Behavior](https://arxiv.org/abs/2503.23486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Systematic Survey on Federated Sequential Recommendation](https://arxiv.org/abs/2504.05313) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Taxonomy and Resolution Strategy for Client-Level Disagreements in Federated Learning](https://doi.org/10.1109/bigdata66926.2025.11401516) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Thorough Assessment of the Non-IID Data Impact in Federated Learning](https://arxiv.org/abs/2503.17070) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ATR-Bench: A Federated Learning Benchmark for Adaptation, Trust, and Reasoning](https://arxiv.org/abs/2505.16850) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Two-Stage CAE-Based Federated Learning Framework for Efficient Jamming Detection in 5G Networks](https://doi.org/10.1109/icc52391.2025.11162114) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Two-Timescale Approach for Wireless Federated Learning with Parameter Freezing and Power Control](https://doi.org/10.1109/tmc.2025.3557838) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AugFL: Augmenting Federated Learning with Pretrained Models](https://arxiv.org/abs/2503.02154) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AugMixCloak: A Defense against Membership Inference Attacks via Image Transformation](https://arxiv.org/abs/2505.07149) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Benchmark of Federated Learning with Kolmogorov-Arnold Networks for Medical Imaging](https://arxiv.org/abs/2504.19639) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoDFL: A Scalable and Automated Reputation-Aware Decentralized Federated Learning](https://arxiv.org/abs/2501.04331) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated Archival Descriptions with Federated Intelligence of LLMs](https://arxiv.org/abs/2504.05711) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [FedEM: A Privacy-Preserving Framework for Concurrent Utility Preservation in Federated Learning](https://arxiv.org/abs/2503.06021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedEPA: Enhancing Personalization and Modality Alignment in Multimodal Federated Learning](https://arxiv.org/abs/2504.12025) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Adapter on Foundation Models: An Out-Of-Distribution Approach](https://arxiv.org/abs/2505.01075) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Attention Autoencoders with a Stochastic Aggregation Scheme for Anomaly Detection](https://doi.org/10.1109/flta67013.2025.11336743) | 2025 | 3rd International Conference on Federated Learning Technologies and Applications (FLTA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Federated Causal Inference from Multi-Site Observational Data via Propensity Score Aggregation](https://arxiv.org/abs/2505.17961) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Client-tailored Adapter for Medical Image Segmentation](https://arxiv.org/abs/2504.18020) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Deconfounding and Debiasing Learning for Out-of-Distribution Generalization](https://arxiv.org/abs/2505.04979) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Deep Reinforcement Learning for Energy Efficient Multi-Functional RIS-Assisted Low-Earth Orbit Networks](https://doi.org/10.1109/icc52391.2025.11160945) | 2025 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Federated Detection of Open Charge Point Protocol 1.6 Cyberattacks](https://doi.org/10.20517/ces.2025.04) | 2025 | Complex Engineering Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Federated Discrete Denoising Diffusion Model for Molecular Generation with OpenFL](https://arxiv.org/abs/2501.12523) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Dynamic Modeling and Learning for Spatiotemporal Data Forecasting](https://arxiv.org/abs/2503.04528) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated EndoViT: Pretraining Vision Transformers via Federated Learning on Endoscopic Image Collections](https://arxiv.org/abs/2504.16612) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Fine-Tuning of Large Language Models: Kahneman-Tversky vs. Direct Preference Optimization](https://arxiv.org/abs/2502.14187) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Fine-Tuning of LLMs: Framework Comparison and Research Directions](https://arxiv.org/abs/2501.04436) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Hierarchical Reinforcement Learning for Adaptive Traffic Signal Control](https://arxiv.org/abs/2504.05553) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Incremental Subgradient Method for Convex Bilevel Optimization Problems](https://doi.org/10.1109/lcsys.2025.3636376) | 2025 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Projection-free Algorithms for Online Convex Optimization with Adversarial Constraints](https://arxiv.org/abs/2501.16919) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PromptWise: Online Learning for Cost-Aware Prompt Assignment in Generative Models](https://arxiv.org/abs/2505.18901) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Protected Probabilistic Classification Library](https://arxiv.org/abs/2509.11267) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Proximal Regret and Proximal Correlated Equilibria: A New Tractable Solution Concept for Online Learning and Games](https://arxiv.org/abs/2511.01852) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pure Exploration with Feedback Graphs](https://arxiv.org/abs/2503.07824) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PythonPal: Enhancing Online Programming Education through Chatbot-Driven Personalized Feedback](https://doi.org/10.1109/tlt.2025.3545084) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum Algorithms for Bandits with Knapsacks with Improved Regret and Time Complexities](https://arxiv.org/abs/2507.04438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Learning Theory Beyond Batch Binary Classification](https://doi.org/10.22331/q-2025-07-29-1813) | 2025 | Quantum | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RALLY: Role-Adaptive LLM-Driven Yoked Navigation for Agentic UAV Swarms](https://arxiv.org/abs/2507.01378) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAMBO: RL-Augmented Model-Based Whole-Body Control for Loco-Manipulation](https://arxiv.org/abs/2504.06662) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Conjectural Online Learning with First-order Beliefs in Asymmetric Information Stochastic Games](https://arxiv.org/abs/2402.18781) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constraining Gaussian Process Implicit Surfaces for Robot Manipulation via Dataset Refinement](https://arxiv.org/abs/2410.00157) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contextual Restless Multi-Armed Bandits with Application to Demand Response Decision-Making](https://arxiv.org/abs/2403.15640) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Continuous-Time Distributed Seeking for Variational Generalized Nash Equilibrium of Online Game](https://arxiv.org/abs/2409.04765) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contractual Reinforcement Learning: Pulling Arms with Invisible Hands](https://arxiv.org/abs/2407.01458) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Knowledge Distillation for Robust Multimodal Sentiment Analysis](https://arxiv.org/abs/2410.08692) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coordinated Multi-Armed Bandits for Improved Spatial Reuse in Wi-Fi](https://arxiv.org/abs/2412.03076) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cost-Aware Distributed Online Learning with Strict Rejection Behavior against Adversarial Agents](https://arxiv.org/abs/2412.01524) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decentralized Event-Triggered Online Learning for Safe Consensus of Multi-Agent Systems with Gaussian Process Regression](https://arxiv.org/abs/2402.03174) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decentralized Online Learning in General-Sum Stackelberg Games](https://arxiv.org/abs/2405.03158) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

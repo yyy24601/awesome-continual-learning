@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continuous-Time Distributed Seeking for Variational Generalized Nash Equilibrium of Online Game](https://arxiv.org/abs/2409.04765) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contractual Reinforcement Learning: Pulling Arms with Invisible Hands](https://arxiv.org/abs/2407.01458) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Knowledge Distillation for Robust Multimodal Sentiment Analysis](https://arxiv.org/abs/2410.08692) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coordinated Multi-Armed Bandits for Improved Spatial Reuse in Wi-Fi](https://arxiv.org/abs/2412.03076) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cost-Aware Distributed Online Learning with Strict Rejection Behavior against Adversarial Agents](https://arxiv.org/abs/2412.01524) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decentralized Event-Triggered Online Learning for Safe Consensus of Multi-Agent Systems with Gaussian Process Regression](https://arxiv.org/abs/2402.03174) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decentralized Online Learning in General-Sum Stackelberg Games](https://arxiv.org/abs/2405.03158) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep DeePC: Data-enabled predictive control with low or no online optimization using deep learning](https://arxiv.org/abs/2408.16338) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Index Policy for Multi-Resource Restless Matching Bandit and Its Application in Multi-Channel Scheduling](https://arxiv.org/abs/2408.07205) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Reinforcement Learning for Online Optimal Execution Strategies](https://arxiv.org/abs/2410.13493) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Online Learning from Strategic Human Feedback in LLM Fine-Tuning](https://arxiv.org/abs/2412.16834) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning Guided Quasi-Newton Methods with Global Non-Asymptotic Convergence](https://arxiv.org/abs/2410.02626) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online learning in bifurcating dynamic systems via SINDy and Kalman filtering](https://arxiv.org/abs/2411.04842) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online learning in idealized ocean gyres](https://doi.org/10.1029/2024ms004883) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online learning in motion modeling for intra-interventional image sequences](https://doi.org/10.1007/978-3-031-72069-7_66) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Continuous Signed Distance Fields Using Piecewise Polynomials](https://arxiv.org/abs/2401.07698) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Decision Trees with Thompson Sampling](https://arxiv.org/abs/2404.06403) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online learning of eddy-viscosity and backscattering closures for geophysical turbulence using ensemble Kalman inversion](https://arxiv.org/abs/2409.04985) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning Of Expanding Graphs](https://arxiv.org/abs/2409.08660) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning of Halfspaces with Massart Noise](https://arxiv.org/abs/2405.12958) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

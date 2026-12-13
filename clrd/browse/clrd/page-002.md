@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards an Incremental Unified Multimodal Anomaly Detection: Augmenting Multimodal Denoising From an Information Bottleneck Perspective](https://arxiv.org/abs/2603.02629) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Towards Understanding Continual Factual Knowledge Acquisition of Language Models: From Theory to Algorithm](https://proceedings.mlr.press/v306/wang26go.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [TRACER: Persistent Regularization for Robust Multimodal Finetuning](https://proceedings.mlr.press/v306/asadollahzadeh26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Train Once, Answer All: Many Pretraining Experiments for the Cost of One](https://proceedings.iclr.cc/paper_files/paper/2026/hash/7d19ac069b96a50cab2e6eb0e54558e3-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [FALCON: Fairness Learning via Contrastive Attention Approach to Continual Semantic Scene Understanding](https://openaccess.thecvf.com/content/CVPR2025/html/Truong_FALCON_Fairness_Learning_via_Contrastive_Attention_Approach_to_Continual_Semantic_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Fast and Low-Cost Genomic Foundation Models via Outlier Removal](https://proceedings.mlr.press/v267/luo25g.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Fast Last-Iterate Convergence of SGD in the Smooth Interpolation Regime](https://proceedings.neurips.cc/paper_files/paper/2025/hash/97335d45cab57ecb52727c4380ca14a4-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Federated Class-Incremental Learning: A Hybrid Approach Using Latent Exemplars and Data-Free Techniques to Address Local and Global Forgetting](https://proceedings.iclr.cc/paper_files/paper/2025/hash/d2511dfb731fa336739782ba825cd98c-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

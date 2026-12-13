@@ -195,6 +195,7 @@
 | [QED corrections to elastic electron-nucleus scattering beyond the first-order Born approximation](https://arxiv.org/abs/2301.05883) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying the Impact of Data Characteristics on the Transferability of Sleep Stage Scoring Models](https://doi.org/10.1016/j.artmed.2023.102540) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying the value of information transfer in population-based SHM](https://arxiv.org/abs/2311.03083) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quick-Tune: Quickly Learning Which Pretrained Model to Finetune and How](https://arxiv.org/abs/2306.03828) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning in the Wild with Maximum Likelihood-based Model Transfer](https://arxiv.org/abs/2302.09273) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representational constraints underlying similarity between task-optimized neural systems](https://arxiv.org/abs/2312.08545) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RESenv: A Realistic Earthquake Simulation Environment based on Unreal Engine](https://arxiv.org/abs/2311.07239) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Simple Transferability Estimation for Regression Tasks](https://arxiv.org/abs/2312.00656) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Slow Down, Move Over: A Case Study in Formal Verification, Refinement, and Testing of the Responsibility-Sensitive Safety Model for Self-Driving Cars](https://arxiv.org/abs/2305.08812) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Social Learning: Towards Collaborative Learning with Large Language Models](https://arxiv.org/abs/2312.11441) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical learning on randomized data to verify quantum state approximate k-designs](https://arxiv.org/abs/2305.01465) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing Shrimp Disease Detection via Deep Learning and Data Refinement for Resilient Aquaculture](https://arxiv.org/abs/2609.23397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Zero-Shot Domain Transfer in Low-Resource Sentiment Analysis: A Case Study in Marathi](https://arxiv.org/abs/2610.15757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ensuring Semantics in Weights of Implicit Neural Representations through the Implicit Function Theorem](https://arxiv.org/abs/2601.23181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropy-Guided Self-Supervised Learning for Medical Image Classification](https://arxiv.org/abs/2605.21970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropy Reveals Block Importance in Masked Self-Supervised Vision Transformers](https://arxiv.org/abs/2602.03918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EnviroBN: Bayesian Transition Modelling for PM2.5 Forecasting](https://doi.org/10.5281/zenodo.24758114) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [Intelligent Waste Detection Using Illumination-Enhanced Deep Learning From Trashnet Master Images](https://doi.org/10.4018/979-8-3373-9828-0.ch007) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
 | [Intensity-based Segmentation of Tissue Images Using a U-Net with a Pretrained ResNet-34 Encoder: Application to Mueller Microscopy](https://arxiv.org/abs/2602.09787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Internal-State Probes Read the Situation, Not the Action: Three Negative Results for Pre-Action Misalignment Monitoring](https://arxiv.org/abs/2606.30449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpretable Deep Learning Models for Breast Cancer Diagnosis Using Medical Imaging](https://arxiv.org/abs/2610.37026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpretable Image-Level Acne Severity Grading via EfficientNet-B0 Transfer Learning and Grad-CAM](https://arxiv.org/abs/2607.26461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpretable Patch-Based Deep Learning for Wildfire Spread Prediction from Ensemble Simulations](https://arxiv.org/abs/2609.18555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

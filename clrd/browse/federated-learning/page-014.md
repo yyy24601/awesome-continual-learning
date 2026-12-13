@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Other Side of the Coin: Unveiling the Downsides of Model Aggregation in Federated Learning from a Layer-peeled Perspective](https://arxiv.org/abs/2502.03231) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Robustness of Spiking Neural Networks in Federated Learning with Compression Against Non-omniscient Byzantine Attacks](https://doi.org/10.1109/vtc2025-spring65109.2025.11174863) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Transition from Centralized Machine Learning to Federated Learning for Mental Health in Education: A Survey of Current Methods and Future Directions](https://arxiv.org/abs/2501.11714) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tool-Aided Evolutionary LLM for Generative Policy Toward Efficient Resource Management in Wireless Federated Learning](https://arxiv.org/abs/2505.11570) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Fair Federated Learning under Demographic Disparities and Data Imbalance](https://arxiv.org/abs/2505.09295) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Malicious Clients Detection in Federated Learning](https://arxiv.org/abs/2505.09110) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards a Distributed Federated Learning Aggregation Placement using Particle Swarm Intelligence](https://arxiv.org/abs/2504.16227) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Communication-Efficient Adversarial Federated Learning for Robust Edge Intelligence](https://arxiv.org/abs/2501.15257) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Explainable and Lightweight AI for Real-Time Cyber Threat Hunting in Edge Networks](https://arxiv.org/abs/2504.16118) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Explainable Privacy Preservation in Federated Learning via Shapley Value-Guided Noise Injection](https://arxiv.org/abs/2503.12958) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards One-shot Federated Learning: Advances, Challenges, and Future Directions](https://arxiv.org/abs/2505.02426) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Optimal Heterogeneous Client Sampling in Multi-Model Federated Learning](https://arxiv.org/abs/2504.05138) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Privacy-Preserving Data-Driven Education: The Potential of Federated Learning](https://arxiv.org/abs/2503.13550) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Resilient Federated Learning in CyberEdge Networks: Recent Advances and Future Trends](https://arxiv.org/abs/2504.01240) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Seamless Hierarchical Federated Learning under Intermittent Client Participation: A Stagewise Decision-Making Methodology](https://arxiv.org/abs/2502.09303) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Trustworthy Federated Learning](https://arxiv.org/abs/2503.03684) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -133,6 +146,7 @@
 | [Adapter-based Selective Knowledge Distillation for Federated Multi-domain Meeting Summarization](https://arxiv.org/abs/2308.03275) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Game-theoretic Framework for Privacy-preserving Federated Learning](https://arxiv.org/abs/2304.05836) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AGIEval: A Human-Centric Benchmark for Evaluating Foundation Models](https://arxiv.org/abs/2304.06364) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Hybrid Federated Learning Based Ensemble Approach for Lung Disease Diagnosis Leveraging Fusion of SWIN Transformer and CNN](https://doi.org/10.1007/978-981-99-3243-6_77) | 2023 | Lecture Notes in Networks and Systems | — | — | Metadata verified | metadata_api |
 | [An analysis of parton distributions in a pion with Bézier parametrizations](https://arxiv.org/abs/2311.08447) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A review on the charging station planning and fleet operation for electric freight vehicles](https://arxiv.org/abs/2311.16419) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Baize: An Open-Source Chat Model with Parameter-Efficient Tuning on Self-Chat Data](https://arxiv.org/abs/2304.01196) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [Parallel local time stepping for rigid bodies represented by triangulated meshes](https://arxiv.org/abs/2309.15417) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [pFedLoRA: Model-Heterogeneous Personalized Federated Learning with LoRA Tuning](https://arxiv.org/abs/2310.13283) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PIXIU: A Large Language Model, Instruction Data and Evaluation Benchmark for Finance](https://arxiv.org/abs/2306.05443) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Privacy Computing Meets Metaverse: Necessity, Taxonomy and Challenges](https://arxiv.org/abs/2304.11643) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Probably Approximately Correct Federated Learning](https://arxiv.org/abs/2304.04641) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PromptBench: A Unified Library for Evaluation of Large Language Models](https://arxiv.org/abs/2312.07910) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PromptCBLUE: A Chinese Prompt Tuning Benchmark for the Medical Domain](https://arxiv.org/abs/2310.14151) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prompt Federated Learning for Weather Forecasting: Toward Foundation Models on Meteorological Data](https://arxiv.org/abs/2301.09152) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProofNet: Autoformalizing and Formally Proving Undergraduate-Level Mathematics](https://arxiv.org/abs/2302.12433) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Revisiting Out-of-distribution Robustness in NLP: Benchmark, Analysis, and LLMs Evaluations](https://arxiv.org/abs/2306.04618) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-supervision meets kernel graph neural models: From architecture to augmentations](https://arxiv.org/abs/2310.11281) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shock Waves in Holographic EPR pair](https://arxiv.org/abs/2310.00991) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Singular $p$-biharmonic problems involving the Hardy-Sobolev exponent](https://doi.org/10.58997/ejde.2023.61) | 2023 | Electronic Journal of Differential Equations | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SLoRA: Federated Parameter Efficient Fine-Tuning of Language Models](https://arxiv.org/abs/2308.06522) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spectral theory of $p$-adic unitary operator](https://arxiv.org/abs/2310.12266) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Text-driven Prompt Generation for Vision-Language Models in Federated Learning](https://arxiv.org/abs/2310.06123) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Curious Decline of Linguistic Diversity: Training Language Models on Synthetic Text](https://arxiv.org/abs/2311.09807) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

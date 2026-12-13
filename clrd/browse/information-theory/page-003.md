@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MemCoRe: Recovering Evidence from Progressively Compressed Factual Knowledge for Agent Memory](https://arxiv.org/abs/2602.07885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MemNovo: Look Back at the Spectrum for Balanced De Novo Peptide Sequencing from Mass Spectrometry](https://doi.org/10.1145/3770855.3818848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaSteer: Context-Conditioned, nonlinear Steering via Attention-Projection Adaptation](https://arxiv.org/abs/2609.38718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MIND: Lightweight and Effective Memory Injection Defense for LLM Agents via Intent-Aware Information Bottleneck](https://arxiv.org/abs/2607.28103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Representation Gaps in Amortized Bayesian Inference with Auxiliary Supervision](https://arxiv.org/abs/2609.39525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -95,6 +97,7 @@
 | [Sensoformer: Robust Sim-to-Real Inference on Variable-Geometry Sensor Sets via Physics-Structured Randomization](https://arxiv.org/abs/2601.06320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SGWIB:Sliced Gromov-Wasserstein Information Bottleneck for Video Highlight Detection](https://arxiv.org/abs/2609.13966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ShadowTransfer: A Geographic Transfer Benchmark for Overhead Shadow Detection](https://arxiv.org/abs/2611.24904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shared views or separate realities? A mixed-methods dyadic analysis of gender norms, spousal discordance, and reproductive autonomy in rural Niger](https://doi.org/10.64898/2026.12.07.26369828) | 2026 | medRxiv | — | — | Metadata verified | metadata_api |
 | [SigMI: Sigmoid Contrastive Models Estimate Pointwise Mutual Information](https://arxiv.org/abs/2612.00292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Significance-Driven Semantic Communication](https://arxiv.org/abs/2608.28441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Similarity Is Not Validity: Defending LLM Semantic Caches Against Poisoning](https://arxiv.org/abs/2609.35908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [A Deep Bayesian Nonparametric Framework for Robust Mutual Information Estimation](https://arxiv.org/abs/2503.08902) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Dual Approach for Hierarchical Information-Theoretic Tree Abstractions](https://arxiv.org/abs/2512.01985) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Generalized Information Bottleneck Theory of Deep Learning](https://arxiv.org/abs/2509.26327) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AIF-SFDA: Autonomous Information Filter-driven Source-Free Domain Adaptation for Medical Image Segmentation](https://arxiv.org/abs/2501.03074) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Aligning Task- and Reconstruction-Oriented Communications for Edge Intelligence](https://arxiv.org/abs/2502.15472) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Neural Difference-of-Entropies Estimator for Mutual Information](https://arxiv.org/abs/2502.13085) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

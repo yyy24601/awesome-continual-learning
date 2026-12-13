@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PeftCD: Leveraging Vision Foundation Models with Parameter-Efficient Fine-Tuning for Remote Sensing Change Detection](https://arxiv.org/abs/2509.09572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Per-Domain Generalizing Policies: On Validation Instances and Scaling Behavior](https://arxiv.org/abs/2505.00439) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics-Guided Image Dehazing Diffusion](https://arxiv.org/abs/2504.21385) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics-Informed Neural Networks and Neural Operators for Parametric PDEs](https://arxiv.org/abs/2511.04576) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics Steering: Causal Control of Cross-Domain Concepts in a Physics Foundation Model](https://arxiv.org/abs/2511.20798) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PINN-MG: A physics-informed neural network for mesh generation](https://arxiv.org/abs/2503.00814) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PISA: Prioritized Invariant Subgraph Aggregation for Out-of-Distribution Generalization on Graphs](https://arxiv.org/abs/2511.22435) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PlugTrack: Multi-Perceptive Motion Analysis for Adaptive Fusion in Multi-Object Tracking](https://arxiv.org/abs/2511.13105) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [VCode: a Multimodal Coding Benchmark with SVG as Symbolic Visual Representation](https://arxiv.org/abs/2511.02778) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Verifiable Natural Language to Linear Temporal Logic Translation: A Benchmark Dataset and Evaluation Suite](https://arxiv.org/abs/2507.00877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VerifyBench: A Systematic Benchmark for Evaluating Reasoning Verifiers Across Domains](https://arxiv.org/abs/2507.09884) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VideoSSR: Video Self-Supervised Reinforcement Learning](https://arxiv.org/abs/2511.06281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViP$^2$-CLIP: Visual-Perception Prompting with Unified Alignment for Zero-Shot Anomaly Detection](https://arxiv.org/abs/2505.17692) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision and Language Integration for Domain Generalization](https://arxiv.org/abs/2504.12966) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision-Language Semantic Aggregation Leveraging Foundation Model for Generalizable Medical Image Segmentation](https://arxiv.org/abs/2509.08570) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Visual Bridge: Universal Visual Perception Representations Generating](https://arxiv.org/abs/2511.07877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

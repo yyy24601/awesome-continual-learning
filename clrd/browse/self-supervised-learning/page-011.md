@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Take a Step Back: A Dual-Granularity Raw Feature Empowered Intermediate Fusion Graph Convolutional Network for Multimodal Recommendation](https://arxiv.org/abs/2611.19974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Take it Personally: The Limits of General SSL Representations for Real-Life PPG Emotion Detection](https://arxiv.org/abs/2608.14675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TALENT: Target-aware Efficient Tuning for Referring Image Segmentation](https://arxiv.org/abs/2604.00609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Target-Aware Cascaded Representation Learning for Low-Light Image Understanding](https://doi.org/10.1145/3862739.3863256) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
+| [Target-Clamped Contrastive Learning in Nonlinear Resistive Networks with Monotone Elements](https://arxiv.org/abs/2611.24162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-Aligned Self-Supervised Learning for Medical Image Analysis: A Task-Oriented Review with Practical Design Guidelines](https://arxiv.org/abs/2605.23995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-Aware Joint Pruning and Distillation for Efficient Audio Deepfake Detection](https://doi.org/10.21437/interspeech.2026-1766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TaxoMFM: A Taxonomy-Aware Foundation Model for the Human Gut Microbiome](https://arxiv.org/abs/2610.39316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Taxonomy-Aware Representation Alignment for Hierarchical Visual Recognition with Large Multimodal Models](https://arxiv.org/abs/2603.00431) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Teacher-Student Representational Alignment for Reinforcement Learning-Driven Imitation Learning](https://arxiv.org/abs/2605.28372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Teaching DINOv3 About Partial 3D Geometry: A Self-Supervised Geometry-Aware Approach](https://arxiv.org/abs/2610.21802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Teeth2Point: A Two-Stage Dental CBCT ROI-to-Point Segmentation Framework](https://arxiv.org/abs/2608.18667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TeMo: Temperature Modulation for Multimodal Contrastive Learning](https://arxiv.org/abs/2609.07540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Action Representation Learning for Tactical Resource Control and Subsequent Maneuver Generation](https://arxiv.org/abs/2602.18716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Consistency Improves Generalization in Contextual Offline Meta Reinforcement Learning](https://arxiv.org/abs/2603.02935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporal Prototyping and Hierarchical Alignment for Unsupervised Video-based Visible-Infrared Person Re-Identification](https://arxiv.org/abs/2604.21324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporal Regularized Learning: Self-Supervised Learning Local in Space and Time](https://arxiv.org/abs/2611.17019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tensor-DTI: Enhancing Biomolecular Interaction Prediction with Contrastive Embedding Learning](https://arxiv.org/abs/2601.05792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,18 +204,3 @@
 | [vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms](https://arxiv.org/abs/2612.15175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VMF-GOS: Geometry-guided virtual Outlier Synthesis for Long-Tailed OOD Detection](https://arxiv.org/abs/2602.05415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VOICE: A Vision-Omics Foundation Model Integrating Direct and Retrieval-Based Prediction of In-situ Single-Cell Gene Expression](https://arxiv.org/abs/2608.08366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Voices, Faces, and Feelings: Multi-modal Emotion-Cognition Captioning for Mental Health Understanding](https://arxiv.org/abs/2603.01816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vol-Mark: A Watermark for 3D Medical Volume Data Via Cubic Difference Expansion and Contrastive Learning](https://arxiv.org/abs/2605.04705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VolTA-3D: Self-Supervised Learning for Brain MRI using 3D Volumetric Token Alignment](https://arxiv.org/abs/2605.16775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VoxAnchor: Grounding Speech Authenticity in Throat Vibration via mmWave Radar](https://arxiv.org/abs/2603.27562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VQ-Style: Disentangling Style and Content in Motion with Residual Quantized Representations](https://doi.org/10.1111/cgf.70377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VTaMo: Video-Text Alignment Model for Sign Language Translation](https://arxiv.org/abs/2607.09126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VTrajEmbed: Aligning Text with Video Object Trajectories via Spatiotemporal Embeddings](https://arxiv.org/abs/2610.22842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [W2Rep: Learning Visual Representations by Watching the World Change](https://arxiv.org/abs/2609.35464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [wav2tok 2.0: Scalable Audio Tokenization Maintaining Explicit Pairwise Token Alignment for Efficient Audio Retrieval](https://arxiv.org/abs/2606.26824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WavCube: Unifying Speech Representation for Understanding and Generation via Semantic-Acoustic Joint Modeling](https://arxiv.org/abs/2605.06407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Waveform-based pulse timing enhanced by self-supervised neural regression models for digital nuclear instrumentation](https://arxiv.org/abs/2611.17356) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WavesFM: Hierarchical Representation Learning for Longitudinal Wearable Sensor Waveforms](https://arxiv.org/abs/2605.09173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Weakly Supervised Contrastive Learning for Histopathology Patch Embeddings](https://arxiv.org/abs/2602.09477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Weakly Supervised Patch Annotation for Improved Screening of Diabetic Retinopathy](https://arxiv.org/abs/2603.03991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WebFAQ 2.0: A Multilingual QA Dataset with Mined Hard Negatives for Dense Retrieval](https://arxiv.org/abs/2602.17327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Granular Ball Guided Stable Latent Domain Discovery for Domain-General Crowd Counting](https://arxiv.org/abs/2603.24106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraphThink: Graph-Enhanced LLM Thinking for Long-Horizon Embodied Task Planning](https://arxiv.org/abs/2608.07905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gravity Falls: A Comparative Analysis of Domain-Generation Algorithm (DGA) Detection Methods for Mobile Device Spearphishing](https://arxiv.org/abs/2603.03270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Group-Marginalized Self-Rewarding RL Drives Zero-Label Self-Evolving](https://arxiv.org/abs/2609.36750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Guess the Unified Model: How Much Can We Recover from Generated Images?](https://arxiv.org/abs/2605.25254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Habitat-GS: A High-Fidelity Navigation Simulator with Dynamic Gaussian Splatting](https://arxiv.org/abs/2604.12626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HALT: Hallucination Assessment via Log-probs as Time series](https://arxiv.org/abs/2602.02888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [ORDO: Operation-level Round-aware Dynamic Ordering for MIP Presolve](https://arxiv.org/abs/2610.11294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Orthogonalized Policy Optimization:Policy Optimization as Orthogonal Projection in Hilbert Space](https://arxiv.org/abs/2601.12415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OT on the Map: Quantifying Domain Shifts in Geographic Space](https://arxiv.org/abs/2604.16220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Out-of-Distribution Generalization Across Five Directed Graph Families and Tiered Fast-First Scaling to n = 32: Sealed Turing Audits (v12), Chvatal Toughness Obstructions, and Formal Soundness in Lean 4](https://doi.org/10.5281/zenodo.24848386) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Out-of-Distribution Generalization for Neural Physics Solvers](https://arxiv.org/abs/2601.19091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Out-of-Distribution Generalization in Graph Foundation Models](https://arxiv.org/abs/2601.21067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Out-of-Distribution Generalization in Time Series: A Survey](https://doi.org/10.1016/j.inffus.2026.104336) | 2026 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

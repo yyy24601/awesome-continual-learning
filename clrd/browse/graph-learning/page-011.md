@@ -110,6 +110,7 @@
 | [Robust Multi-Target Bioactivity Prediction for Bone Disease Therapeutics Through Scaffold-Constrained Machine Learning](https://doi.org/10.21203/rs.3.rs-11353018/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Robustness of Graph Self-Supervised Learning to Real-World Noise: A Case Study on Text-Driven Biomedical Graphs](https://arxiv.org/abs/2605.05463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robustness of Spatio-temporal Graph Neural Networks for Fault Location in Partially Observable Distribution Grids](https://arxiv.org/abs/2604.20403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robustness of the Sinkhorn-Knopp Algorithm to Information Degradation in Visual Localization Tasks](https://doi.org/10.31861/bmj2026.02.10) | 2026 | Bukovinian Mathematical Journal | — | — | Metadata verified | metadata_api |
 | [Role-Aware Morgan Fingerprints for Reaction Yield Prediction](https://arxiv.org/abs/2609.22167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RopeDreamer: A Kinematic Recurrent State Space Model for Dynamics of Flexible Deformable Linear Objects](https://arxiv.org/abs/2604.28161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rotation-invariant graph message passing enables acquisition protocol generalisation in learning-based brain microstructure estimation](https://arxiv.org/abs/2603.06496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -172,6 +173,7 @@
 | [Secure Cooperative THz ISAC via Mamba Empowered Graph Neural Network Precoding](https://arxiv.org/abs/2608.10467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Secure Distortion-Aware GNN Precoding under Active Eavesdropping in Cell-Free Networks](https://arxiv.org/abs/2610.25124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SeedER: Seed-Expand-Retrieve for Efficient Knowledge Graph Retrieval](https://arxiv.org/abs/2605.23753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Selecting descriptor models and graph neural networks for structural response prediction of varying geometric complexity](https://doi.org/10.1007/s42452-026-10128-8) | 2026 | Discover Applied Sciences | — | — | Metadata verified | metadata_api |
 | [Self-Aware Vector Embeddings for Retrieval-Augmented Generation: A Neuroscience-Inspired Framework for Temporal, Confidence-Weighted, and Relational Knowledge](https://arxiv.org/abs/2604.20598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Evolving Agents as Dynamic Graph Transformation: A Survey and New Perspective](https://arxiv.org/abs/2608.18104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Explainable Multi-Label Graph Neural Network for Correlated Evidence Attribution](https://arxiv.org/abs/2608.27574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Sheaf-Based Geometric Transport for Structure-Based Drug Design](https://arxiv.org/abs/2612.11198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sheaf-MPNN: A Library for Sheaf Neural Networks as Message Passing](https://arxiv.org/abs/2611.04670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sheaf Neural Networks and biomedical applications](https://arxiv.org/abs/2602.00159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Should They Shoot?](https://arxiv.org/abs/2611.41124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Show Me How You Reason and I&#x27;ll Tell You Who You Are: Reasoning Graphs for Robust LLM Authorship Attribution](https://arxiv.org/abs/2607.14905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

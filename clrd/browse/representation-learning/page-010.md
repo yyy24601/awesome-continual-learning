@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Thermodynamics of Reinforcement Learning Curricula](https://arxiv.org/abs/2603.12324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The role of class encoding in neural collapse](https://arxiv.org/abs/2606.00344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Role of Weight Decay in Training Data Reconstruction from Feature-Learning Networks](https://arxiv.org/abs/2612.09583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Rules-and-Facts Model for Simultaneous Generalization and Memorization in Neural Networks](https://arxiv.org/abs/2603.25579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [THETA: Heat Diffusion as a Structural Prior for Cross-Domain Transfer in Graph Foundation Models](https://arxiv.org/abs/2611.29210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Terminal Representation in Reinforcement Learning](https://arxiv.org/abs/2605.31289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Texture-Shape Dilemma: Boundary-Safe Synthetic Generation for 3D Medical Transformers](https://arxiv.org/abs/2603.00985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The TIME Machine: On The Power of Motion for Efficient Perception](https://arxiv.org/abs/2605.23045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Weight Gram Matrix Captures Sequential Feature Linearization in Deep Networks](https://arxiv.org/abs/2605.06258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Wittgensteinian Representation Hypothesis: Is Language the Attractor of Multimodal Convergence?](https://arxiv.org/abs/2605.09352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Thinking Wrong in Silence: Backdoor Attacks on Continuous Latent Reasoning](https://arxiv.org/abs/2604.00770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [This Looks Distinctly Like That: Grounding Interpretable Recognition in Stiefel Geometry against Neural Collapse](https://arxiv.org/abs/2603.08374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TIACam: Text-Anchored Invariant Feature Learning with Auto-Augmentation for Camera-Robust Zero-Watermarking](https://arxiv.org/abs/2602.18863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TIFO: Time-Invariant Frequency Operator for Stationarity-Aware Representation Learning in Time Series](https://arxiv.org/abs/2602.17122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Time-Archival Camera Virtualization for Sports and Visual Performances](https://arxiv.org/abs/2602.15181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TimeSAF: Towards LLM-Guided Semantic Asynchronous Fusion for Time Series Forecasting](https://arxiv.org/abs/2604.12648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Timestamp-Aware Spatio-Temporal Graph Contrastive Learning for Network Intrusion Detection](https://arxiv.org/abs/2606.17109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Time-varying Interaction Graph ODE for Dynamic Graph Representation Learning](https://arxiv.org/abs/2604.24811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TinySSL: Distilled Self-Supervised Pretraining for Sub-Megabyte MCU Models](https://arxiv.org/abs/2605.08241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -24,6 +40,7 @@
 | [Towards causal effect estimation with learned instrument representations](https://arxiv.org/abs/2602.10370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards CSI-Native Foundation Models: A Channel-Adaptive Roadmap for 6G](https://arxiv.org/abs/2606.20670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Efficient and Generalizable Retrieval: Adaptive Semantic Quantization and Residual Knowledge Transfer](https://arxiv.org/abs/2602.23978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Fine-Grained Affective Computing: A Segment-Level EEG Benchmark and a Dynamic Localization Framework](https://doi.org/10.1145/3862739.3863288) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [Towards multi-modal forgery representation learning for AI-generated video detection and localization](https://arxiv.org/abs/2605.07232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Platonic Representation for Table Reasoning: A Foundation for Permutation-Invariant Retrieval](https://arxiv.org/abs/2604.12133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Sample Efficient Entanglement Classification for 3 and 4 Qubit Systems: A Tailored CNN-BiLSTM Approach](https://arxiv.org/abs/2601.22562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -153,6 +170,7 @@
 | [When Prompting Meets Spiking: Graph Sparse Prompting via Spiking Graph Prompt Learning](https://arxiv.org/abs/2601.02662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Should a Model Change Its Mind? An Energy-Based Theory and Regularizer for Concept Drift in Electrocardiogram (ECG) Signals](https://arxiv.org/abs/2602.22294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When to Align, When to Predict: A Phase Diagram for Multimodal Learning](https://arxiv.org/abs/2606.11190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When, Where, and How: Volleyball Rally Representation Learning Considering Contact Information](https://doi.org/10.1145/3862739.3863213) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [Where Structure Enters a World Model: From Predictive Fit to Physical Rollout](https://arxiv.org/abs/2611.27149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where to Predict in Retinal OCT? Anatomy-Guided Target Selection for I-JEPA](https://arxiv.org/abs/2611.17586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Who Guards the Guardians? The Challenges of Evaluating Identifiability of Learned Representations](https://arxiv.org/abs/2602.24278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -176,6 +194,7 @@
 | [BreathAI: Transfer Learning-Based Thermal Imaging for Automated Breathing Pattern Recognition](https://doi.org/10.1109/icip55913.2025.11084681) | 2025 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Neural Architectures for Real-Time ECG Interpretation on Limited Hardware](https://doi.org/10.1109/bigdata66926.2025.11402097) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ICARE: cross-domain text classification with incremental class-aware representation and distillation learning](https://doi.org/10.1007/s13042-025-02572-6) | 2025 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A General Framework for Generative Self-supervised Learning in Non-invasive Estimation of Physiological Parameters Using Photoplethysmography](https://doi.org/10.1016/j.bspc.2024.106788) | 2024 | Biomedical Signal Processing and Control | — | — | Metadata verified | metadata_api |
 | [DINOv2: Learning Robust Visual Features without Supervision](https://arxiv.org/abs/2304.07193) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prevalence of Neural Collapse during the Terminal Phase of Deep Learning Training](https://doi.org/10.1073/pnas.2015509117) | 2020 | Proceedings of the National Academy of Sciences | — | — | Metadata verified | metadata_api |
 | [VideoBERT: A Joint Model for Video and Language Representation Learning](https://arxiv.org/abs/1904.01766) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

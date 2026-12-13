@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LLMs Can Evolve Continually on Modality for X-Modal Reasoning](https://arxiv.org/abs/2410.20178) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLMs in the Imaginarium: Tool Learning through Simulated Trial and Error](https://arxiv.org/abs/2403.04746) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [LM-PUB-QUIZ: A Comprehensive Framework for Zero-Shot Evaluation of Relational Knowledge in Language Models](https://arxiv.org/abs/2408.15729) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Local vs Global continual learning](https://arxiv.org/abs/2407.16611) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [LongSkywork: A Training Recipe for Efficiently Extending Context Length in Large Language Models](https://arxiv.org/abs/2406.00605) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Long-time weak convergence analysis of a semi-discrete scheme for stochastic Maxwell equations](https://arxiv.org/abs/2403.09293) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Looking for a better fit? An Incremental Learning Multimodal Object Referencing Framework adapting to Individual Drivers](https://arxiv.org/abs/2401.16123) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -132,7 +137,7 @@
 | [PL-FSCIL: Harnessing the Power of Prompts for Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2401.14807) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PLLaMa: An Open-source Large Language Model for Plant Science](https://arxiv.org/abs/2401.01600) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PMoE: Progressive Mixture of Experts with Asymmetric Transformer for Continual Learning](https://arxiv.org/abs/2407.21571) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [#PoetsOfInstagram: Navigating The Practices And Challenges Of Novice Poets On Instagram](https://doi.org/10.1145/1122445.1122456) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [#PoetsOfInstagram: Navigating The Practices And Challenges Of Novice Poets On Instagram](https://doi.org/10.1145/1122445.1122456) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Population-aware Online Mirror Descent for Mean-Field Games by Deep Reinforcement Learning](https://arxiv.org/abs/2403.03552) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Position: Towards Resilience Against Adversarial Examples](https://arxiv.org/abs/2405.01349) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Predicting Learning Performance with Large Language Models: A Study in Adult Literacy](https://arxiv.org/abs/2403.14668) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -199,8 +204,3 @@
 | [Revolutionizing Battery Disassembly: The Design and Implementation of a Battery Disassembly Autonomous Mobile Manipulator Robot(BEAM-1)](https://arxiv.org/abs/2407.06590) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Reward Centering](https://arxiv.org/abs/2405.09999) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Rho-1: Not All Tokens Are What You Need](https://arxiv.org/abs/2404.07965) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RLEEGNet: Integrating Brain-Computer Interfaces with Adaptive AI for Intuitive Responsiveness and High-Accuracy Motor Imagery Classification](https://arxiv.org/abs/2402.09465) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Robust Active Learning (RoAL): Countering Dynamic Adversaries in Active Learning with Elastic Weight Consolidation](https://arxiv.org/abs/2408.07364) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Role Prompting Guided Domain Adaptation with General Capability Preserve for Large Language Models](https://arxiv.org/abs/2403.02756) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RomanSetu: Efficiently unlocking multilingual capabilities of Large Language Models via Romanization](https://arxiv.org/abs/2401.14280) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Sailor: Open Language Models for South-East Asia](https://arxiv.org/abs/2404.03608) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

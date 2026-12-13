@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Controllable Machine Unlearning via Gradient Pivoting](https://arxiv.org/abs/2510.19226) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Controllable Pareto Trade-off between Fairness and Accuracy](https://arxiv.org/abs/2509.13651) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convergence and Sketching-Based Efficient Computation of Neural Tangent Kernel Weights in Physics-Based Loss](https://arxiv.org/abs/2511.15530) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ConvXformer: Differentially Private Hybrid ConvNeXt-Transformer for Inertial Navigation](https://arxiv.org/abs/2510.19352) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cooperative games defined by multi-objective optimization in competition for subsurface resources](https://arxiv.org/abs/2502.19987) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cooperative UAV-mounted RISs-assisted Energy-efficient Communications](https://arxiv.org/abs/2509.11533) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coordinated Battery Electric Vehicle Charging Scheduling across Multiple Charging Stations](https://arxiv.org/abs/2509.17607) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cost-Effective Design of Grid-tied Community Microgrid](https://arxiv.org/abs/2503.07414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cost-Effective Strategies for Infectious Diseases: A Multi-Objective Framework with an Interactive Dashboard](https://arxiv.org/abs/2509.09087) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cost versus Resilience in Energy Communities: A Multi-Objective Member-Focused Analysis](https://arxiv.org/abs/2503.23096) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CPC-CMS: Cognitive Pairwise Comparison Classification Model Selection Framework for Document-level Sentiment Analysis](https://arxiv.org/abs/2507.14022) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curriculum Approximate Unlearning for Session-based Recommendation](https://arxiv.org/abs/2508.15263) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Customizing pseudospin unidirectional states of acoustic and electromagnetic waves in two-dimensional phoxonic topological insulators via multi-objective strategies](https://doi.org/10.1016/j.ijmecsci.2025.110088) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [MOON: Multi-Objective Optimization-Driven Object-Goal Navigation Using a Variable-Horizon Set-Orienteering Planner](https://arxiv.org/abs/2505.12752) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOOT: a Repository of Many Multi-Objective Optimization Tasks](https://arxiv.org/abs/2511.16882) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Morephy-Net: An Evolutionary Multi-objective Optimization for Replica-Exchange-based Physics-informed Neural Operator Learning Networks](https://arxiv.org/abs/2509.00663) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MORSE: Multi-Objective Reinforcement Learning via Strategy Evolution for Supply Chain Optimization](https://arxiv.org/abs/2509.06490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MOSS: Multi-Objective Optimization for Stable Rule Sets](https://arxiv.org/abs/2506.08030) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MPFormer: Adaptive Framework for Industrial Multi-Task Personalized Sequential Retriever](https://doi.org/10.1145/3746252.3761124) | 2025 | Proceedings of the 34th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MSMO-ABSA: Multi-Scale and Multi-Objective Optimization for Cross-Lingual Aspect-Based Sentiment Analysis](https://arxiv.org/abs/2502.13718) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MT$^{3}$: Scaling MLLM-based Text Image Machine Translation via Multi-Task Reinforcement Learning](https://arxiv.org/abs/2505.19714) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Agent Inverse Learning for Sensor Networks: Identifying Coordination in UAV Networks](https://arxiv.org/abs/2508.01445) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-GRPO: Multi-Group Advantage Estimation for Text-to-Image Generation with Tree-Based Trajectories and Multiple Rewards](https://arxiv.org/abs/2512.00743) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-mode cooling of a Bose-Einstein condensate with linear quantum feedback](https://doi.org/10.1088/2058-9565/ae0a7c) | 2025 | Quantum Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MultiObjectiveAlgorithms.jl: a Julia package for solving multi-objective optimization problems](https://arxiv.org/abs/2507.05501) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multiobjective Balanced Gradient Flow: A Dynamical Perspective on a Class of Optimization Algorithms](https://arxiv.org/abs/2508.01775) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

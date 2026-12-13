@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [SubstratumGraphEnv: Reinforcement Learning Environment (RLE) for Modeling System Attack Paths](https://arxiv.org/abs/2603.01340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SuperGlance: Driving at a Glance with a Vision-Language Model](https://arxiv.org/abs/2611.19138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Supplemental Materials for: Multi-agent reinforcement learning in a quantum evolutionary game for low-carbon building decisions](https://doi.org/10.5281/zenodo.25080612) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Support-Constrained Offline Policy Improvement for Pediatric ECMO from Limited Clinical Data](https://arxiv.org/abs/2611.17134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [UI-Venus-1.5 Technical Report](https://arxiv.org/abs/2602.09082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UltraLogic: Enhancing LLM Reasoning through Large-Scale Data Synthesis and Bipolar Float Reward](https://arxiv.org/abs/2601.03205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ULTRA: Unified Multimodal Control for Autonomous Humanoid Whole-Body Loco-Manipulation](https://arxiv.org/abs/2603.03279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-Aware Hybrid Offline Reinforcement Learning with Online Action Selection Enabled by Sparse Gaussian-Process Critics](https://arxiv.org/abs/2611.14374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

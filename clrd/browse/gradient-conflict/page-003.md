@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedWeave: Rethinking the Unit of Specialization in Heterogeneous Federated MoE-LoRA](https://arxiv.org/abs/2607.26618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-for-Many Personalized Federated Learning](https://arxiv.org/abs/2603.11992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Finding Structure in Continual Learning](https://arxiv.org/abs/2602.04555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fine-Grained Analysis of Catastrophic Forgetting in Continual Learning via Algorithmic Stability](https://arxiv.org/abs/2610.31551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finite basis physics-informed neural networks with hard constraints for viscous fluid flow in highly perforated domains](https://arxiv.org/abs/2608.08114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finite-Sample Feature Recovery and Gradient-Aligned Activation Steering of Personas](https://arxiv.org/abs/2612.10211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [First Mathematical Runtime Analyses of Evolutionary Multitask Multi-Objective Optimization](https://arxiv.org/abs/2610.21311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -74,6 +78,7 @@
 | [HeteroGrad-DT: Gradient Flow Transformer for heterogeneous multi-task offline reinforcement learning](https://doi.org/10.1371/journal.pone.0362298) | 2026 | PLoS ONE | — | — | Metadata verified | metadata_api |
 | [Hierarchical Acoustic-Semantic Modeling: Modality Separation and Semantic Coherence for Full-Duplex SLMs](https://arxiv.org/abs/2607.06540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Optimization Based Multi-objective Dynamic Regulation Scheme for VANET Topology](https://arxiv.org/abs/2601.14704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Reward Shaping for Constraint-Aware Cooling Control in a Residential House](https://doi.org/10.5703/1288284318822) | 2026 | Purdue e-Pubs (Purdue University System) | — | — | Metadata verified | metadata_api |
 | [Hierarchical Wireless Foundation Model for Multi-Task Optimization](https://arxiv.org/abs/2607.16877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Frequency Pricing at Scale for E-Commerce](https://arxiv.org/abs/2606.13741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HiMARS: Hybrid multi-objective algorithms for recommender systems](https://arxiv.org/abs/2604.07572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -136,7 +141,8 @@
 | [Low-altitude Multi-UAV-assisted Data Collection and Semantic Forwarding for Post-Disaster Relief](https://arxiv.org/abs/2601.16146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Rank Adapters Initialization via Gradient Surgery for Continual Learning](https://arxiv.org/abs/2605.12752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LURE: Latent Space Unblocking for Multi-Concept Reawakening in Diffusion Models](https://arxiv.org/abs/2601.14330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lyapunov Stability of Stochastic Vector Optimization: Theory and Numerical Implementation](https://arxiv.org/abs/2603.04095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lyapunov Stability of Stochastic Vector Optimization: Theory and Numerical Implementation](https://doi.org/10.1007/s10957-026-03171-3) | 2026 | Journal of Optimization Theory and Applications | — | — | Metadata verified | metadata_api |
+| [Machine-Learning-Assisted Geometry Optimization of Variable-Speed Scroll Compressors with Vapor Injection for Low-GWP Refrigerants](https://doi.org/10.5703/1288284318868) | 2026 | Purdue e-Pubs (Purdue University System) | — | — | Metadata verified | metadata_api |
 | [Machine Learning-Driven Prediction and Multi-objective Optimization of Mechanical Behaviour in Flax Fiber Reinforced Aluminium 6082 Natural Fiber Metal Laminates](https://doi.org/10.1007/s40033-026-01101-1) | 2026 | Journal of The Institution of Engineers (India) Series D | — | — | Metadata verified | metadata_api |
 | [Machine Learning for optimizing the parameters of DFB laser under generation of short pulses](https://doi.org/10.1088/1402-4896/aecd2d) | 2026 | Physica Scripta | — | — | Metadata verified | metadata_api |
 | [MAdam: Metric-Aware Multi-Objective Adam](https://arxiv.org/abs/2606.03904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -185,22 +191,16 @@
 | [Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse](https://arxiv.org/abs/2612.17322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-objective optimization and quantum hybridization of equivariant deep learning interatomic potentials](https://doi.org/10.1016/j.commatsci.2026.114742) | 2026 | Computational Materials Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Objective Optimization for Joint Communication and Sensing in Multi-user MIMO Systems: Characterizing the Pareto Boundary](https://arxiv.org/abs/2601.08152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-objective optimization for micro-EDM drilling of nitinol using particle swarm technique](https://doi.org/10.69598/sehs.20.26040009) | 2026 | Science, Engineering and Health Studies | — | — | Metadata verified | metadata_api |
 | [Multi-objective Optimization for Over-the-Air Federated Edge Learning-enabled Collaborative Integrated Sensing and Communications](https://arxiv.org/abs/2603.15783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Optimization for Synthetic-to-Real Style Transfer](https://arxiv.org/abs/2602.03625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Optimization of 6-Inch GaAs Diamond Wire Sawing Process Parameters Based on Orthogonal Experiments](https://doi.org/10.3390/cryst16120787) | 2026 | Crystals | — | — | Metadata verified | metadata_api |
+| [Multi-objective optimization of a sustainable closed-loop supply chain network integrating time-varying life-cycle emission factors and carbon pricing policies](https://doi.org/10.1016/j.envc.2026.101740) | 2026 | Environmental Challenges | — | — | Metadata verified | metadata_api |
 | [Multi objective optimization of EDM process parameters for HCHCr steel](https://doi.org/10.1016/j.matpr.2023.12.028) | 2026 | Materials Today: Proceedings | — | — | Metadata verified | metadata_api |
+| [Multi-Objective Optimization of Electric Vehicle Charging: A Computational Framework for Balancing Electricity Cost and Battery Degradation under Grid Constraints](https://doi.org/10.5281/zenodo.25124436) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Multi-objective optimization of friction stir spot welded Al 6061-T6 incorporated with silicon carbide using hybrid Grey Rational Analysis-Taguchi technique](https://doi.org/10.1016/j.matpr.2022.12.086) | 2026 | Materials Today: Proceedings | — | — | Metadata verified | metadata_api |
 | [Multi-objective optimization of gradient obstacle channels for enhanced electrochemical performance of solid oxide fuel cells](https://doi.org/10.1007/s11581-026-07675-w) | 2026 | Ionics | — | — | Metadata verified | metadata_api |
 | [Multi-objective Optimization of Hybrid Photovoltaic-Wind Microgrids under Sahelian Climatic Conditions: Application to the Tafaghatt Mini-Grid, Niger](https://doi.org/10.9734/psij/2026/v30i61013) | 2026 | Physical Science International Journal | — | — | Metadata verified | metadata_api |
 | [Multi-objective optimization of machining parameters for drilling LM5/ZrO2/Gr composites by grey relational analysis](https://doi.org/10.1186/s40712-026-00663-y) | 2026 | Journal of Materials Science Materials in Engineering | — | — | Metadata verified | metadata_api |
 | [Multi objective optimization of process variables using grey relational analysis for drilling of hybrid composites (LM6/B4C/fly ash)](https://doi.org/10.1016/j.matpr.2024.04.062) | 2026 | Materials Today: Proceedings | — | — | Metadata verified | metadata_api |
 | [Multi-objective optimization through NSGA-II of the functional resilience of seismically isolated hospitals](https://doi.org/10.1016/j.rcns.2026.12.001) | 2026 | Resilient Cities and Structures | — | — | Metadata verified | metadata_api |
-| [Multi-Objective Optimization Under Uncertainty of Part Quality in Fused Filament Fabrication](https://doi.org/10.1115/1.4053181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective Optimization with Quantum-Annealing-Inspired Algorithms](https://arxiv.org/abs/2604.26477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-objective probabilistic forecast combination for inventory demand](https://arxiv.org/abs/2606.04900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective Reference-Aligned Machine Unlearning](https://arxiv.org/abs/2606.00399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective RIS Deployment Optimization for Physical Layer Security in ISAC Networks](https://arxiv.org/abs/2604.20537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective Scheduling of LLM-Based Multi-Agent Workflows in Cloud Computing](https://arxiv.org/abs/2611.13740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective Transmission Line Switching Based on NSGA-III Considering the Trade-off between Fault Current and Contingency Overload](https://doi.org/10.5370/kiee.2026.75.12.3299) | 2026 | The Transactions of The Korean Institute of Electrical Engineers | — | — | Metadata verified | metadata_api |
-| [Multi-Party Multi-Objective Optimization as Consensus Search: Runtime Analysis of Cross-Party Recombination](https://arxiv.org/abs/2605.17454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-scenario multi-objective optimization of coupled stack structure and operating conditions for vanadium redox flow batteries under a rated-power constraint](https://doi.org/10.1039/d6sc07267d) | 2026 | Chemical Science | — | — | Metadata verified | metadata_api |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ACE-LoRA: Graph-Attentive Context Enhancement for Parameter-Efficient Adaptation of Medical Vision-Language Models](https://arxiv.org/abs/2603.17079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Comparative Study of Adaptation Strategies for Time Series Foundation Models in Anomaly Detection](https://arxiv.org/abs/2601.00446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Continual Validation, Updating, and Decision-Making Framework for Self-Adaptive Digital Twins: A Case Study in Additive Manufacturing](https://arxiv.org/abs/2607.18164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Actionable Advice from Reviews via Mixture of LoRA Experts: A Two-LLM Pipeline for Issue Extraction and Business Recommendations](https://arxiv.org/abs/2601.12338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,6 +190,7 @@
 | [Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives](https://arxiv.org/abs/2612.16160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Capacity over TFLOPS: Memory-Centric Deployment of Large Clinical Language Models on Consumer CPUs](https://arxiv.org/abs/2610.17551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAPER: Circuit-Aware Parameter-Efficient Reasoning in LLMs for Analog Verification](https://arxiv.org/abs/2611.00187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CARA: Capacity-Aware Rank Allocation via Task Affinity for Multi-Task PEFT](https://doi.org/10.1145/3862739.3863272) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [CAREF: Calibration-Aware Regularization for Explanation Faithfulness Without Rationale Supervision](https://arxiv.org/abs/2605.27835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CARE-FL: Federated Fine-Tuning of Multimodal LLMs in Resource-Constrained Edge Networks](https://arxiv.org/abs/2611.06169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CARE-LoRA: Compressed Activation REconstruction for Memory-Efficient LoRA](https://arxiv.org/abs/2607.11940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [CeRA: Breaking the Linear Ceiling of Low-Rank Adaptation with Non-linearity Retained at Inference](https://arxiv.org/abs/2602.22911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CERSA: Cumulative Energy-Retaining Subspace Adaptation for Memory-Efficient Fine-Tuning](https://arxiv.org/abs/2605.08174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Certification Frontiers for Gaussian LoRA: Independent Priors, Posterior Risk, and Prediction-Preserving Balancing](https://arxiv.org/abs/2609.32271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CFLoRA: Federated Fine-tuning of LLMs with Complementary Factors for Error-free Aggregation](https://arxiv.org/abs/2609.33147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChainDoRA: Tensor-Train Factorized Weight-Decomposed Low-Rank Adaptation for Parameter-Efficient LLM Fine-Tuning](https://arxiv.org/abs/2609.25058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

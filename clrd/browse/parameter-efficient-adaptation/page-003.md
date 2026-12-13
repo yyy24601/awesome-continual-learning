@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CFLoRA: Federated Fine-tuning of LLMs with Complementary Factors for Error-free Aggregation](https://arxiv.org/abs/2609.33147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ChainDoRA: Tensor-Train Factorized Weight-Decomposed Low-Rank Adaptation for Parameter-Efficient LLM Fine-Tuning](https://arxiv.org/abs/2609.25058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChainLoRA: Geometry-Preserving Task Vector Merging for Continual Learning in LLMs](https://arxiv.org/abs/2610.00431) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Channel Gains to Captions: Task-Unified Multi-Level RF Sensing with Vision-Language Models](https://doi.org/10.1109/lwc.2026.3737893) | 2026 | IEEE Wireless Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Chart-RL: Policy Optimization Reinforcement Learning for Enhanced Visual Reasoning in Chart Question Answering with Vision Language Models](https://arxiv.org/abs/2604.03157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Expert Pyramid Tuning: Efficient Parameter Fine-Tuning for Expertise-Driven Task Allocation](https://arxiv.org/abs/2603.12577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Diabetic Retinopathy Classification Using Vision Foundation Models](https://doi.org/10.1007/s44584-026-00015-8) | 2026 | Discover Computer Vision | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explainable foundation model-based optimization for renal function prediction using retinal fundus images](https://doi.org/10.1186/s12911-026-04003-0) | 2026 | BMC Medical Informatics and Decision Making | — | — | Metadata verified | metadata_api |
-| [Explainable Suicide Risk Assessment on Social Media with Multi-Task QLoRA](https://arxiv.org/abs/2610.00610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explaining Without Forgetting: Bridging Off-the-Shelf Detectors with a Multimodal LLM for Explainable Deepfake Detection](https://arxiv.org/abs/2611.35875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

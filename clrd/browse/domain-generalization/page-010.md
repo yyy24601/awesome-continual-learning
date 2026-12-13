@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VideoSSR: Video Self-Supervised Reinforcement Learning](https://arxiv.org/abs/2511.06281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ViP$^2$-CLIP: Visual-Perception Prompting with Unified Alignment for Zero-Shot Anomaly Detection](https://arxiv.org/abs/2505.17692) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision and Language Integration for Domain Generalization](https://arxiv.org/abs/2504.12966) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision-Language Semantic Aggregation Leveraging Foundation Model for Generalizable Medical Image Segmentation](https://arxiv.org/abs/2509.08570) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Visual Bridge: Universal Visual Perception Representations Generating](https://arxiv.org/abs/2511.07877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weight Averaging for Out-of-Distribution Generalization and Few-Shot Domain Adaptation](https://arxiv.org/abs/2501.08361) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weight Weaving: Parameter Pooling for Data-Free Model Merging](https://arxiv.org/abs/2510.13921) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Makes You Unique? Attribute Prompt Composition for Object Re-Identification](https://arxiv.org/abs/2509.18715) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

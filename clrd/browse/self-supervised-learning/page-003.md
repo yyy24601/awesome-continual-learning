@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Novel Graph Fraud Detector via Grouped Attribute Completion and Confidence-Aware Contrastive Learning](https://arxiv.org/abs/2607.11107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An overview of 3D Vision-Language Models](https://arxiv.org/abs/2609.05583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AntEmbed: Dual-Mode Multimodal Embedding Model for Efficient and Fine-Grained Retrieval](https://arxiv.org/abs/2611.16405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AntennaFlow: A Generative Flow Model for Offset Correction in Phaseless Antenna Testing](https://arxiv.org/abs/2609.16948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AnyContrast: Representing Anything with General-Purpose Contrastive Supervision](https://arxiv.org/abs/2612.11604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aortic Valve Disease Screening from PPG via Physiology-Guided Self-Supervised Learning](https://arxiv.org/abs/2602.04266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Applicability and Generalization of Audio Fingerprinting Methods to Speech](https://doi.org/10.1007/978-3-032-37870-5_28) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [ChemoMAE: Self-Supervised Spectral Representation Learning Reveals Chemical Heterogeneity in Historical Wood](https://arxiv.org/abs/2611.34581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChemVD: Constructing Open-world Reaction Variable Spaces via Hierarchical Contrastive Alignment](https://arxiv.org/abs/2612.12286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Child-Centric Voice Anonymization in Single and Multi-Speaker Speech via Domain-Adapted SSL Models](https://arxiv.org/abs/2606.29897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChronoEarth-492K: A Large Scale and Long Horizon Spatiotemporal Hyperspectral Earth Observation Dataset and Benchmark](https://arxiv.org/abs/2605.15666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Chronological Contrastive Learning: Few-Shot Progression Assessment in Irreversible Diseases](https://arxiv.org/abs/2603.21935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks](https://arxiv.org/abs/2612.07150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CI-JEPA: A Counterfactual Analysis of Latent Representations in Joint-Embedding Predictive Architectures for Self-Supervised Learning](https://arxiv.org/abs/2610.05043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

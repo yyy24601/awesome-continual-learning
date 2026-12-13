@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [mOSCAR: A Large-scale Multilingual and Multimodal Document-level Corpus](https://arxiv.org/abs/2406.08707) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Motamot: A Dataset for Revealing the Supremacy of Large Language Models over Transformer Models in Bengali Political Sentiment Analysis](https://arxiv.org/abs/2407.19528) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Agent RL-Based Industrial AIGC Service Offloading over Wireless Edge Networks](https://arxiv.org/abs/2405.02972) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal CLIP Inference for Meta-Few-Shot Image Classification](https://arxiv.org/abs/2405.10954) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Optimization Using Adaptive Distributed Reinforcement Learning](https://doi.org/10.1109/tits.2024.3378007) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Step Reasoning with Large Language Models, a Survey](https://arxiv.org/abs/2407.11511) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MU-MAE: Multimodal Masked Autoencoders-Based One-Shot Learning](https://arxiv.org/abs/2408.04243) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Where It Really Matters: Few-Shot Environmental Conservation Media Monitoring for Low-Resource Languages](https://arxiv.org/abs/2402.11818) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WisPerMed at BioLaySumm: Adapting Autoregressive Large Language Models for Lay Summarization of Scientific Articles](https://arxiv.org/abs/2405.11950) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WisPerMed at &quot;Discharge Me!&quot;: Advancing Text Generation in Healthcare with Large Language Models, Dynamic Expert Selection, and Priming Techniques on MIMIC-IV](https://arxiv.org/abs/2405.11255) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [xCoT: Cross-lingual Instruction Tuning for Cross-lingual Chain-of-Thought Reasoning](https://arxiv.org/abs/2401.07037) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero-Shot Cross-Lingual Document-Level Event Causality Identification with Heterogeneous Graph Contrastive Transfer Learning](https://arxiv.org/abs/2403.02893) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Accelerating Neural Self-Improvement via Bootstrapping](https://arxiv.org/abs/2305.01547) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Active Learning Principles for In-Context Learning with Large Language Models](https://arxiv.org/abs/2305.14264) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

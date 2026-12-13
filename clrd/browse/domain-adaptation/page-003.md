@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bayesian-Optimized Multi-Source Domain Adaptation for Post-Earthquake Damage Assessment](https://arxiv.org/abs/2606.28602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BCMDA: Bidirectional Correlation Maps Domain Adaptation for Mixed Domain Semi-Supervised Medical Image Segmentation](https://doi.org/10.1016/j.neunet.2026.108877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Before Words, Beyond Speech: Evaluating Nonverbal Social Reasoning in Early Childhood](https://arxiv.org/abs/2611.13213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Behind the &#91;MASK&#93;: Disentangling Representation and Faithfulness in DAPF-Based Dementia Detection](https://arxiv.org/abs/2608.25028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -89,6 +90,7 @@
 | [Coarse-to-Fine Domain Incremental Learning with Attentive Distillation for Mining Footprint Segmentation in Multispectral Imagery](https://doi.org/10.24963/ijcai.2026/800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COBOL-Coder: Domain-Adapted Large Language Models for COBOL Code Generation and Translation](https://arxiv.org/abs/2604.03986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoDA: Towards Effective Cross-domain Knowledge Transfer via CoT-guided Domain Adaptation](https://arxiv.org/abs/2604.19488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Code and Evaluation Results for: Evaluating Domain Adaptation and Selective Prediction for Bacterial Colony Classification Under Acquisition Shift](https://doi.org/10.5281/zenodo.25116256) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [CoFiDA-M: Concept-Aware Feature Modulation for Cross-Domain Adaptation with Image-Only Inference](https://arxiv.org/abs/2605.31591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cognitively Layered Data Synthesis for Domain Adaptation of LLMs to Space Situational Awareness](https://arxiv.org/abs/2603.09231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Colon3R: Cross-Domain 3D Reconstruction from Monocular Colonoscopic Video](https://arxiv.org/abs/2609.23961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -152,6 +154,7 @@
 | [Cross-Presentation Generalization and Deployment Reliability in Early Academic Risk Prediction: A Time-Forward Evaluation on OULAD](https://doi.org/10.3390/app162412264) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [Cross-Receiver Open-Set Radio Frequency Fingerprinting via Structure-First Adaptation](https://arxiv.org/abs/2607.02567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Resolution Semantic Learning for Graph Domain Adaptation](https://arxiv.org/abs/2607.29365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Sensor Generalization of Minutiae-Eigenface Fusion Pipelines: A Domain Adaptation Study for Multi-Vendor Electoral Biometric Hardware](https://doi.org/10.13140/rg.2.2.34381.06885) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Cross-Sign Language Transfer Learning Using Domain Adaptation with Multi-scale Temporal Alignment](https://doi.org/10.1007/s11042-023-16703-0) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Stage Coherence in Hierarchical Driving VQA: A Consistency Protocol and Parameter-Efficient Gated Context Routing](https://arxiv.org/abs/2604.22560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CruiseBench: A Real-Flight-Aligned N-CMAPSS Benchmark for Engine RUL Prediction](https://arxiv.org/abs/2607.19380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -179,11 +182,13 @@
 | [Deep Barycentric Regression for Optimal Transport Map Estimation and Its Statistical Optimality](https://arxiv.org/abs/2609.06598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Fusion Memory: A Chunk-Level Parametric Memory for Large Language Models](https://arxiv.org/abs/2610.25100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepJEB++: Foundation Model-Driven Large-Scale 3D Engineering Dataset via 2D Latent Space Augmentation](https://arxiv.org/abs/2606.12994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis](https://doi.org/10.1038/s41746-026-03516-2) | 2026 | npj Digital Medicine | — | — | Metadata verified | metadata_api |
 | [DeFed-GMM-DaDiL: A Decentralized Federated Framework for Domain Adaptation](https://arxiv.org/abs/2605.04324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DefSynUS: Real-time Patient-specific Intrahepatic Vessel Identification via Deformation-Aware CT-US Domain Adaptation](https://arxiv.org/abs/2605.29570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Denoise and Align: Towards Source-Free UDA for Robust Panoramic Semantic Segmentation](https://arxiv.org/abs/2603.25131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing an Auditable LLM-Supported Workflow for Qualitative Thematic Analysis](https://arxiv.org/abs/2608.30543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detecting Clinical Hallucinations in LVLMs via Counterfactual Visual Grounding Uncertainty](https://arxiv.org/abs/2606.28520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detector-Coupled Label-Guided Foreground Enhancement for Cross-Dataset Infrared Small Target Detection](https://doi.org/10.1145/3862739.3863262) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [DE-Transformer: Multimodal Electroencephalography-Based Emotion Recognition via Differential Entropy and Learned Fusion](https://doi.org/10.34133/icomputing.1836) | 2026 | Intelligent Computing | — | — | Metadata verified | metadata_api |
 | [Development and multi-center evaluation of domain-adapted speech recognition for human-AI teaming in real-world gastrointestinal endoscopy](https://arxiv.org/abs/2604.01705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Development-Aware Unsupervised Domain Adaptation for 3D Whole-Brain Fetal MRI Segmentation with Transient Structures](https://doi.org/10.64898/2026.12.01.26369453) | 2026 | medRxiv | — | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [Discrepancy Minimization Improves Cross-Hospital Robustness in Digital Pathology](https://arxiv.org/abs/2605.25175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discriminator-free adversarial domain adaptation for robust speech classification](https://arxiv.org/abs/2611.12119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discriminator-Guided Adaptive Diffusion for Source-Free Test-Time Adaptation under Image Corruptions](https://arxiv.org/abs/2604.23636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DisRFM: Polar Riemannian Flow Matching for Structure-Preserving Graph Domain Adaptation](https://arxiv.org/abs/2602.00656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DisSR: Disentangling Speech Representation for Degradation-Prior Guided Cross-Domain Speech Restoration](https://arxiv.org/abs/2602.12701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilled Rapid Embedding Transfer (DRET): Parameter-Efficient Biomedical Domain Adaptation via Priority-Based Embedding Transfer](https://arxiv.org/abs/2609.02898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DistMoE: Private-data Rehearsal-free Routing in Mixture-of-Experts for Distributed Instruction Tuning](https://arxiv.org/abs/2608.09907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DivMoE: Fine-Grained MoE Upcycling via Cross-Domain Expert Composition](https://arxiv.org/abs/2610.11317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

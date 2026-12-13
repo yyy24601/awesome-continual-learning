@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [InternLM-Math: Open Math Large Language Models Toward Verifiable Reasoning](https://arxiv.org/abs/2402.06332) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpetable Target-Feature Aggregation for Multi-Task Learning based on Bias-Variance Analysis](https://arxiv.org/abs/2406.07991) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interplay of Machine Translation, Diacritics, and Diacritization](https://arxiv.org/abs/2404.05943) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpretable Multi-task Learning with Shared Variable Embeddings](https://arxiv.org/abs/2405.06330) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InterroGate: Learning to Share, Specialize, and Prune Representations for Multi-task Learning](https://arxiv.org/abs/2402.16848) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Jacobian Descent for Multi-Objective Optimization](https://arxiv.org/abs/2406.16232) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [JIST: Joint Image and Sequence Training for Sequential Visual Place Recognition](https://arxiv.org/abs/2403.19787) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [SLiCK: Exploiting Subsequences for Length-Constrained Keyword Spotting](https://arxiv.org/abs/2409.09067) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SLM as Guardian: Pioneering AI Safety with Small Language Models](https://doi.org/10.18653/v1/2024.emnlp-industry.99) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPACE-IDEAS: A Dataset for Salient Information Detection in Space Innovation](https://arxiv.org/abs/2403.16941) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spatiotemporal Predictive Pre-training for Robotic Motor Control](https://arxiv.org/abs/2403.05304) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Speaker- and Text-Independent Estimation of Articulatory Movements and Phoneme Alignments from Speech](https://arxiv.org/abs/2407.03132) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Speaker-Independent Dysarthria Severity Classification using Self-Supervised Transformers and Multi-Task Learning](https://arxiv.org/abs/2403.00854) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SpeechCLIP+: Self-supervised multi-task representation learning for speech via CLIP and speech-image data](https://arxiv.org/abs/2402.06959) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

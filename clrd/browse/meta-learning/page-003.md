@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Container Unloading via Reinforcement Learning: Picking Order, Deadlock Avoidance, and Proof-of-Concept Simulation](https://arxiv.org/abs/2605.27143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Context-Adaptive Inference: A Unified Statistical and Foundation-Model View](https://arxiv.org/abs/2607.23304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Context-Aware Pesticide Recommendation via Few-Shot Pest Recognition for Precision Agriculture](https://arxiv.org/abs/2601.00243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoRe: Joint Optimization with Contrastive Learning for Medical Image Registration](https://doi.org/10.3390/s26113425) | 2026 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Learning to Learn from Multimodal Experience](https://arxiv.org/abs/2605.16857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Learn with Machines: Self-Regulation, Digital Use and Performance in the PISA 2025 Learning in the Digital World Assessment](https://osf.io/g2bt5) | 2026 | OSF Preprints (OSF Preprints) | — | — | Metadata verified | metadata_api |
 | [Learning to Optimize UAV Path Planning for Data Sensing in Wireless Sensor Networks](https://arxiv.org/abs/2609.16629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Order: Task Sequencing as In-Context Optimization](https://arxiv.org/abs/2603.14550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

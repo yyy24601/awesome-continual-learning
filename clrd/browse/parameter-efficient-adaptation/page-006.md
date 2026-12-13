@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MLoRA:Continual Low-Rank Adaptation via Relative-Response Subspace Selection and Momentum Orthogonalization](https://arxiv.org/abs/2610.02283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model Merging for Medical LVLMs: A Benchmark and a Winner-Take-All Approach](https://arxiv.org/abs/2607.15661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MODF-SIR: A Multi-agent Omni-modal Distilled Framework for Social Intelligence Reasoning](https://arxiv.org/abs/2606.12018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modular Multi-Task Learning for Chemical Reaction Prediction](https://arxiv.org/abs/2602.10404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modulating Merging Strengths via Joint Loss Estimation for LoRA-based Continual Learning](https://arxiv.org/abs/2611.04931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoE$^2$-LoRA: When MoE Models Meet MoE-style Low-Rank Adaptation](https://arxiv.org/abs/2607.21978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -19,6 +22,7 @@
 | [MOST: Model Merging via Orthogonal Space Transformation](https://arxiv.org/abs/2612.07596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MotionServe: Efficient Multi-Robot Serving by Exploiting Robot Execution Slack](https://arxiv.org/abs/2611.30083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Move What Matters: Parameter-Efficient Domain Adaptation via Optimal Transport Flow for Collaborative Perception](https://arxiv.org/abs/2602.11565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MS-OVLM: A Multispectral Vision-Language Model for Rotated Object Detection](https://doi.org/10.1145/3862739.3863315) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [MSR: Multiple Subject Reference for Video Generation](https://arxiv.org/abs/2609.18393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MSRyzen: An Agentic Platform for Unified Proteomics Analysis and Evidence-Centric Visualization](https://arxiv.org/abs/2611.27246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Behavior Tree Generation: A Small Vision-Language Model for Robot Task Planning](https://arxiv.org/abs/2603.06084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [PROLA: Principal-Orthogonal Low-rank Adaptation for Predictive Spatiotemporal Weather Downscaling](https://arxiv.org/abs/2611.11318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProLA: Proprioception-Aware Low-Rank Adaptation for Vision-Language-Action Models](https://arxiv.org/abs/2612.01526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prompt2Effect: Training-Free Image-to-Video Model Specialization via LoRA Generation](https://arxiv.org/abs/2606.13971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Promptable Concept Segmentation from Above: Evaluating Zero-Shot Textual and Visual Prompting of SAM 3 in Remote Sensing](https://arxiv.org/abs/2607.09583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prompt-Free and Efficient SAM2 Adaptation for Biomedical Semantic Segmentation via Dual Adapters](https://doi.org/10.1109/icip61757.2026.11630474) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ProtoAda: Prototype-Guided Adaptive Adapter Expansion and Geometric Consolidation for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2606.02576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Provable Target Sample Complexity Improvements as Pre-Trained Models Scale](https://arxiv.org/abs/2602.04233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

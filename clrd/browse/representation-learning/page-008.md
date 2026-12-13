@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Phantom of the Masquerade: Graph Neural Network-Based Detection of Masquerade Attacks in Controller Area Networks](https://arxiv.org/abs/2611.26094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Phase-Consistent Magnetic Spectral Learning for Multi-View Clustering](https://arxiv.org/abs/2602.18728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Phase Transitions for Feature Learning in Neural Networks](https://arxiv.org/abs/2602.01434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Phase Transitions in Attention: A Bayesian Theory of Copy Head Emergence](https://arxiv.org/abs/2606.12058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Phi-Former: A Pairwise Hierarchical Approach for Compound-Protein Interactions Prediction](https://arxiv.org/abs/2602.05479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PhiJEPA: Denoising Latent Predictions for Visual Representation Learning](https://arxiv.org/abs/2611.27516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models](https://arxiv.org/abs/2611.24938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [physfusion: A Transformer-based Dual-Stream Radar and Vision Fusion Framework for Open Water Surface Object Detection](https://arxiv.org/abs/2603.01947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PhysGuard: Fisher-Guided Gradient Projection for Sim-to-Real Neural PDE Surrogates](https://arxiv.org/abs/2606.16602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physical probes expose and alleviate chemical-environment collapse in molecular representations](https://arxiv.org/abs/2605.10429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics Aware Representation Learning on Electronic Charge Density for Materials Property Prediction](https://doi.org/10.1021/acs.jcim.6c00235) | 2026 | Journal of Chemical Information and Modeling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Physics-Constrained Autoencoder for Interpretable Health Representation Learning in Turbofan Engines](https://arxiv.org/abs/2611.14266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics-Embedded Feature Learning for AI in Medical Imaging](https://arxiv.org/abs/2603.28057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics-Guided Attention in a Lightweight TCN for Efficient WiFi CSI-Based Human Activity Recognition](https://arxiv.org/abs/2606.01834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PiCo: Active Manifold Canonicalization for Robust Robotic Visual Anomaly Detection](https://arxiv.org/abs/2603.23122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PIEDet: Prototype-Driven Intrinsically Explainable Object Detection](https://arxiv.org/abs/2604.13981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PilotWiMAE: Pilot-Native Representation Learning for Wireless Channels](https://arxiv.org/abs/2605.22856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PinCLIP: Large-scale Foundational Multimodal Representation at Pinterest](https://arxiv.org/abs/2603.03544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,18 +204,3 @@
 | [Scale-Aware Self-Supervised Learning for Segmentation of Small and Sparse Structures](https://arxiv.org/abs/2601.18619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ScaleBrain: A Scale-Consistent Framework for EEG Foundation Models](https://arxiv.org/abs/2611.14035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scale-Robust and Global-Aware Representation Learning for Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2611.32033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](https://arxiv.org/abs/2612.06223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling Laws from Sequential Feature Recovery: A Solvable Hierarchical Model](https://arxiv.org/abs/2605.14567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling Mixture-of-Experts Image Generators with Better Representations](https://arxiv.org/abs/2611.41781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling Multilingual Semantic Search in Uber Eats Delivery](https://arxiv.org/abs/2603.06586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling of learning time for high dimensional inputs](https://arxiv.org/abs/2603.01184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SCAR: Self-Supervised Continuous Action Representation Learning](https://arxiv.org/abs/2605.16412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scene-Agnostic Object-Centric Representation Learning for 3D Gaussian Splatting](https://arxiv.org/abs/2604.09045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SCGNN: Semantic Consistency enhanced Graph Neural Network Guided by Granular-ball Computing](https://arxiv.org/abs/2605.02617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Schema-Adaptive Tabular Representation Learning with LLMs for Generalizable Multimodal Clinical Reasoning](https://arxiv.org/abs/2604.11835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SCOPE: Structured Prototype-Guided Adaptation for EEG Foundation Models with Limited Labels](https://arxiv.org/abs/2602.17251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SDF-Net: Structure-Aware Disentangled Feature Learning for Opticall-SAR Ship Re-identification](https://arxiv.org/abs/2603.12588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SEATrack: Simple, Efficient, and Adaptive Multimodal Tracker](https://arxiv.org/abs/2604.12502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SEEC: A Large-Scale Dataset and Benchmark for Self-Supervised External-Eye Representation Learning](https://arxiv.org/abs/2611.26386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Seeing Like Radiologists: Context- and Gaze-Guided Vision-Language Pretraining for Chest X-rays](https://arxiv.org/abs/2603.26049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Seeing through Light and Darkness: Sensor-Physics Grounded Deblurring HDR NeRF from Single-Exposure Images and Events](https://arxiv.org/abs/2601.15475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

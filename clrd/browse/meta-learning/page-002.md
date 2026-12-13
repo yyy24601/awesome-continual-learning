@@ -113,7 +113,7 @@
 | [A Five-Era Taxonomy and Benchmark Framework for Lane Detection: From Classical Heuristics to Vision Foundation Models in Autonomous Driving](https://doi.org/10.5121/ijaia.2026.17206) | 2026 | International Journal of Artificial Intelligence &amp;amp; Applications | — | — | Metadata verified | metadata_api |
 | [A Foundational Individual Mobility Prediction Model based on Open-Source Large Language Models](https://doi.org/10.1016/j.trc.2026.105562) | 2026 | Transportation Research Part C: Emerging Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Foundation Model for Instruction-Conditioned In-Context Time Series Tasks](https://arxiv.org/abs/2603.22586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A General-Purpose Diversified 2D Seismic Image Dataset from NAMSS](https://doi.org/10.1109/ieeedata.2026.3713847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A General-Purpose Diversified 2D Seismic Image Dataset from NAMSS](https://doi.org/10.1109/ieeedata.2026.3713847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [A general recipe for data-adaptive anytime-valid envelopes for iterative algorithms](https://arxiv.org/abs/2610.23570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AHC: Meta-Learned Adaptive Compression for Continual Object Detection on Memory-Constrained Microcontrollers](https://arxiv.org/abs/2604.09576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A hybrid quantum–classical framework for brain tumor classification using CNN features and quantum encoding](https://doi.org/10.1088/1402-4896/aec8b8) | 2026 | Physica Scripta | — | — | Metadata verified | metadata_api |
@@ -195,6 +195,7 @@
 | [CoINA: Bridging Privacy and Performance in Multi-Domain Service Function Chain Partitioning with Communication-Native Attention](https://arxiv.org/abs/2612.14070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoMetaPNS: Continually Meta-learning Personalized Neural Surrogates for Cardiac Electrophysiology Simulations](https://arxiv.org/abs/2606.07488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comment on &quot;Modeling rapid language learning by distilling Bayesian priors into artificial neural networks&quot;](https://arxiv.org/abs/2608.12974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparative evaluation of advanced machine learning tools for thermodynamic optimization and electromagnetic performance of nanocrystalline soft magnetic alloys](https://doi.org/10.1038/s41598-026-77390-z) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Comparing Corrupted Constrained Learning Problems](https://arxiv.org/abs/2608.25745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparison of Image Processing Models in Quark Gluon Jet Classification](https://doi.org/10.1088/1402-4896/aea827) | 2026 | Physica Scripta | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ConeSep: Cone-based Robust Noise-Unlearning Compositional Network for Composed Image Retrieval](https://arxiv.org/abs/2604.20358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Conformal Changepoint Localization and Root Cause Analysis with Corrupted Observations](https://arxiv.org/abs/2607.26481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Consolidating Reasoning with Test-Time Training](https://arxiv.org/abs/2611.02104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constructing stage-storage curves for data-scarce small and medium-sized reservoirs by integrating high-resolution remote sensing and meta-learning](https://doi.org/10.1016/j.jhydrol.2026.136948) | 2026 | Journal of Hydrology | — | — | Metadata verified | metadata_api |
-| [Container Unloading via Reinforcement Learning: Picking Order, Deadlock Avoidance, and Proof-of-Concept Simulation](https://arxiv.org/abs/2605.27143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

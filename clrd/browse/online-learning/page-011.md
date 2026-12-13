@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dynamic Regret Analysis of Safe Distributed Online Optimization for Convex and Non-convex Problems](https://arxiv.org/abs/2302.12320) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Online Learning with Memory via Frank-Wolfe Optimization: Algorithms with Bounded Dynamic Regret and Applications to Control](https://arxiv.org/abs/2301.00497) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Real Time Recurrent Learning through combined activity and parameter sparsity](https://arxiv.org/abs/2303.05641) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enabling Low-Overhead Over-the-Air Synchronization Using Online Learning](https://arxiv.org/abs/2303.01084) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ensemble Gaussian Processes for Adaptive Autonomous Driving on Multi-friction Surfaces](https://arxiv.org/abs/2303.13694) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Estimation of Scalar Field Distribution in the Fourier Domain](https://arxiv.org/abs/2303.15700) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ETLP: Event-based Three-factor Local Plasticity for online learning with neuromorphic hardware](https://doi.org/10.1088/2634-4386/ad6733) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploration of Unranked Items in Safe Online Learning to Re-Rank](https://arxiv.org/abs/2305.01202) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FakeSwarm: Improving Fake News Detection with Swarming Characteristics](https://doi.org/10.5121/csit.2023.130815) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Faster Margin Maximization Rates for Generic and Adversarially Robust Optimization Methods](https://arxiv.org/abs/2305.17544) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bring Adaptive Binding Prototypes to Generalized Referring Expression Segmentation](https://arxiv.org/abs/2405.15169) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Calibration of CMB Telescopes with PROTOCALC](https://arxiv.org/abs/2407.13941) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CDAD-Net: Bridging Domain Gaps in Generalized Category Discovery](https://arxiv.org/abs/2404.05366) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cephalometric Landmark Detection across Ages with Prototypical Network](https://arxiv.org/abs/2406.12577) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoLaNET -- A Spiking Neural Network with Columnar Layered Architecture for Classification](https://arxiv.org/abs/2409.01230) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [MProtoNet: A Case-Based Interpretable Model for Brain Tumor Classification with 3D Multi-parametric Magnetic Resonance Imaging](https://arxiv.org/abs/2304.06258) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Scale Prototypical Transformer for Whole Slide Image Classification](https://arxiv.org/abs/2307.02308) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Source Domain Adaptation for Object Detection with Prototype-based Mean-teacher](https://arxiv.org/abs/2309.14950) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multivariate Prototype Representation for Domain-Generalized Incremental Learning](https://arxiv.org/abs/2309.13563) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Non-Exemplar Online Class-incremental Continual Learning via Dual-prototype Self-augment and Refinement](https://arxiv.org/abs/2303.10891) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

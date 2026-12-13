@@ -23,10 +23,10 @@
 | [Fine-Tuning Deep Neural Networks in Continuous Learning Scenarios](http://link.springer.com/10.1007/978-3-319-54526-4_43) | 2016 | ACCV Workshop | — | — | Candidate | curated_label |
 | [Accelerating the convergence of replica exchange simulations using Gibbs sampling and adaptive temperature sets](https://doi.org/10.1016/j.phpro.2015.07.121) | 2015 | Physics Procedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A cognitive neural architecture able to learn and communicate through natural language](https://doi.org/10.1371/journal.pone.0140866) | 2015 | PLOS ONE | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Fast Incremental Gaussian Mixture Model](https://doi.org/10.1371/journal.pone.0139931) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Fast Incremental Gaussian Mixture Model](https://doi.org/10.1371/journal.pone.0139931) | 2015 | PLOS ONE | — | — | Metadata verified | metadata_api |
 | [An Empirical Investigation of Catastrophic Forgetting in Gradient-Based Neural Networks](https://arxiv.org/abs/1312.6211) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Asynchronous adaptive networks](https://arxiv.org/abs/1511.09180) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Attending to lifelong learning skills through guided reflection in a physics class](https://arxiv.org/abs/1503.01788) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Attending to lifelong learning skills through guided reflection in a physics class](https://doi.org/10.1119/1.4930083) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Distilling the knowledge in a neural network](https://arxiv.org/abs/1503.02531) | 2015 | Jeff Dean. arXiv | — | — | Metadata verified | curated_label |
 | [Diverse Large-Scale ITS Dataset Created from Continuous Learning for Real-Time Vehicle Detection](https://arxiv.org/abs/1510.02055) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dual Memory Architectures for Fast Deep Learning of Stream Data via an Online-Incremental-Transfer Strategy](https://arxiv.org/abs/1506.04477) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -55,9 +55,9 @@
 | [Knowledge Transfer in Deep Block-Modular Neural Networks](http://lpp.psycho.univ-paris5.fr/feel) | 2015 | Conference on Biomimetic and Biohybrid Systems | — | — | Candidate | curated_label |
 | [Learning in Nonstationary Environments: A Survey](http://ieeexplore.ieee.org/document/7296710/) | 2015 | IEEE Computational Intelligence Magazine | — | — | Candidate | curated_label |
 | [Active Mining of Parallel Video Streams](https://arxiv.org/abs/1405.3382) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [An agent-driven semantical identifier using radial basis neural networks and reinforcement learning](https://arxiv.org/abs/1409.8484) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [An agent-driven semantical identifier using radial basis neural networks and reinforcement learning](https://doi.org/10.13140/2.1.1446.7843) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Plug&amp;Play P300 BCI Using Information Geometry](https://arxiv.org/abs/1409.0107) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Attending to experimental physics practices and lifelong learning skills in an introductory laboratory course](https://arxiv.org/abs/1404.6831) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Attending to experimental physics practices and lifelong learning skills in an introductory laboratory course](https://doi.org/10.1119/1.4955147) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Diffusion-Based Adaptive Distributed Detection: Steady-State Performance in the Slow Adaptation Regime](https://arxiv.org/abs/1401.5742) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ICE: Enabling Non-Experts to Build Models Interactively for Large-Scale Lopsided Problems](https://arxiv.org/abs/1409.4814) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Learning of Event Definitions with Inductive Logic Programming](https://arxiv.org/abs/1402.5988) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -115,7 +115,7 @@
 | [Principles of Lifelong Learning for Predictive User Modeling](http://link.springer.com/10.1007/978-3-540-73078-1_7) | 2009 | User Modeling | — | — | Candidate | curated_label |
 | [How to grow a bubble: A model of myopic adapting agents](https://arxiv.org/abs/0806.2989) | 2008 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Adaptive Strategy for the Classification of G-Protein Coupled Receptors](https://arxiv.org/abs/0704.3453) | 2007 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A simple spontaneously active Hebbian learning model: homeostasis of activity and connectivity, and consequences for learning and epileptogenesis](https://doi.org/10.1103/physreve.76.041909) | 2007 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A simple spontaneously active Hebbian learning model: homeostasis of activity and connectivity, and consequences for learning and epileptogenesis](https://doi.org/10.1103/physreve.76.041909) | 2007 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Evolving Classifiers: Methods for Incremental Learning](https://arxiv.org/abs/0709.3965) | 2007 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning to Bluff](https://arxiv.org/abs/0705.0693) | 2007 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [On-Line Condition Monitoring using Computational Intelligence](https://arxiv.org/abs/0705.2310) | 2007 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

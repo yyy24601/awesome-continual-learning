@@ -172,10 +172,13 @@
 | [Hierarchical Spatial and Channel Aggregation for Cross-domain Few-shot Segmentation](https://arxiv.org/abs/2606.24296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HilEnT: Hilbert, Entropy Transformed Image Based Malware Detection](https://arxiv.org/abs/2607.04772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Much Prompt Is Enough? A Blackbox Minimization of Few-Shots in LLMs](https://arxiv.org/abs/2609.36289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hyperspectral Foundation Models for Agricultural Applications: Paradigms, Challenges, and Future Directions](https://doi.org/10.1002/aisy.70682) | 2026 | Advanced Intelligent Systems | — | — | Metadata verified | metadata_api |
 | [Improving Automatic Summarization of Radiology Reports through Mid-Training of Large Language Models](https://arxiv.org/abs/2603.19275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Graph Few-shot Learning with Hyperbolic Space and Denoising Diffusion](https://arxiv.org/abs/2604.27462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving MPI Error Detection and Repair with Large Language Models and Bug References](https://doi.org/10.1016/j.jpdc.2026.105255.) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Context Fixation: When Demonstrated Labels Override Semantics in Few-Shot Classification](https://arxiv.org/abs/2605.08295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [In conversation with Dr Anant Madabhushi: The ‘empathetic AI’ in healthcare](https://doi.org/10.25259/ijmr_4630_2026) | 2026 | The Indian Journal of Medical Research | — | — | Metadata verified | metadata_api |
+| [Induction heads: a mechanistic explanation of in-context learning](https://doi.org/10.5281/zenodo.25129936) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Initialization matters in few-shot adaptation of vision-language models for histopathological image classification](https://arxiv.org/abs/2602.18766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [INSID3: Training-Free In-Context Segmentation with DINOv3](https://arxiv.org/abs/2603.28480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Cross-Domain Few-Shot Learning with Rectified Target-Domain Local Alignment](https://arxiv.org/abs/2603.17655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Meta-Learning Guided Pruning for Few-Shot Plant Pathology on Edge Devices](https://arxiv.org/abs/2601.02353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaSort: An Accelerated Approach for Non-uniform Compression and Few-shot Classification of Neural Spike Waveforms](https://doi.org/10.1109/icbet70050.2026.11781295) | 2026 | 16th International Conference on Biomedical Engineering and Technology (ICBET) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization](https://arxiv.org/abs/2612.15391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Mind the Discriminability Trap in Source-Free Cross-domain Few-shot Learning](https://arxiv.org/abs/2603.13341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MobileViTv3-FLFF: Feature enhancing-based lightweight few-shot learning for intraspecific fish identification](https://doi.org/10.1016/j.compag.2026.112784) | 2026 | Computers and Electronics in Agriculture | — | — | Metadata verified | metadata_api |
-| [Model of Models: When Does Emitting a Specialist Beat Attending, Adapting, or Tuning?](https://arxiv.org/abs/2608.21386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

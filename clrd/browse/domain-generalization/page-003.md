@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CRISP: Compositional Relations as Invariant Structural Priors for Domain Generalization](https://arxiv.org/abs/2605.06043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Criteria-first, semantics-later: reproducible structure discovery in image-based sciences](https://arxiv.org/abs/2602.15712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Domain Generalization Failure in Lightweight Intrusion Detection Models for IIoT Networks](https://arxiv.org/abs/2607.00553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Generalization in Machine Unlearning via Label-Conditioned Energy Magnitude Regularization](https://arxiv.org/abs/2608.17942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Generalization in Optical Networks via Joint Contrastive and Classification Learning](https://arxiv.org/abs/2607.20666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Generalization Limits of Vision Foundation Models in Facial Deepfake Detection](https://arxiv.org/abs/2605.24965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -48,6 +51,7 @@
 | [DexWorldModel: Causal Latent World Modeling towards Automated Learning of Embodied Tasks](https://arxiv.org/abs/2604.16484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DINOv3 Meets YOLO26 for Weed Detection in Vegetable Crops](https://arxiv.org/abs/2603.00160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discovering Mechanistic Models of Neural Activity: System Identification in an in Silico Zebrafish](https://arxiv.org/abs/2602.04492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discovering New Physical Laws from Two-Dimensional Dimensional Structures (III)](https://doi.org/10.5281/zenodo.25128332) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Discrepancy Minimization Improves Cross-Hospital Robustness in Digital Pathology](https://arxiv.org/abs/2605.25175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discrete Annotation, Continuous Preference: Rethinking Supervision for Accurate and Generalizable Aesthetic Image Cropping](https://arxiv.org/abs/2610.00582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributional Deep Learning for Super-Resolution of 4D Flow MRI under Domain Shift](https://arxiv.org/abs/2602.15167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [GPT-4o Lacks Core Features of Theory of Mind](https://arxiv.org/abs/2602.12150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GPU-Accelerated Astrodynamics World Models for Spacecraft Rendezvous and Proximity Operations](https://arxiv.org/abs/2609.03067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection](https://arxiv.org/abs/2612.16458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Granular Ball Guided Stable Latent Domain Discovery for Domain-General Crowd Counting](https://arxiv.org/abs/2603.24106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraphThink: Graph-Enhanced LLM Thinking for Long-Horizon Embodied Task Planning](https://arxiv.org/abs/2608.07905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gravity Falls: A Comparative Analysis of Domain-Generation Algorithm (DGA) Detection Methods for Mobile Device Spearphishing](https://arxiv.org/abs/2603.03270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Group-Marginalized Self-Rewarding RL Drives Zero-Label Self-Evolving](https://arxiv.org/abs/2609.36750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DIA-CLIP: a universal representation learning framework for zero-shot DIA proteomics](https://arxiv.org/abs/2602.01772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Diagnosis-Conditioned Spatial Gating and Decoder-Level Supervised Contrastive Learning for Radiology Report Generation](https://arxiv.org/abs/2610.04159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DialogueSidon: Recovering Full-Duplex Dialogue Tracks from In-the-Wild Dialogue Audio](https://arxiv.org/abs/2604.09344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DiffCold: A Diffusion-based Generative Model for Cold-Start Item Recommendation](https://arxiv.org/abs/2606.12245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differentiable Koopman Operator for Contrastive Learning on Dynamic Graphs](https://arxiv.org/abs/2610.02990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentially Private Contrastive Learning via Bounding Group-level Contribution](https://arxiv.org/abs/2604.26467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiffPlace: Street View Generation via Place-Controllable Diffusion Model Enhancing Place Recognition](https://arxiv.org/abs/2602.11875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion-Based Makeup Transfer with Facial Region-Aware Makeup Features](https://arxiv.org/abs/2603.20012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -77,6 +82,7 @@
 | [ECG Foundation Models and Medical LLMs for Agentic Cardiovascular Intelligence at the Edge: A Review and Outlook](https://arxiv.org/abs/2604.02501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ECG-NAT: A Self-supervised Neighborhood Attention Transformer for Multi-lead Electrocardiogram Classification](https://arxiv.org/abs/2605.13194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Echo2ECG: Enhancing ECG Representations with Cardiac Morphology from Multi-View Echos](https://arxiv.org/abs/2603.08505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EDCR: Evidential Data Correction and Refinement for Robust Cross-Modal Retrieval](https://doi.org/10.1145/3862739.3863263) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [EDMFormer: Genre-Specific Self-Supervised Learning for Music Structure Segmentation](https://arxiv.org/abs/2603.08759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EEG2MOTION: Towards Open-Vocabulary Human Motion Synthesis from Non-invasive Brain Signals](https://arxiv.org/abs/2608.14754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EEG-based Visual Retrieval and Reconstruction: From Neurally Visible Optimal Layer to Hierarchical Diffusion Generation](https://arxiv.org/abs/2609.02582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +202,5 @@
 | [Frequency-Corrupt Based Graph Self-Supervised Learning](https://arxiv.org/abs/2604.15699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From 2.1M Hours of Raw Broadcast Audio to Finnish Speech SSL: Confidence Filtering and Architectural Analysis at Scale](https://arxiv.org/abs/2610.13102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Alignment to Prediction: A Study of Self-Supervised Learning and Predictive Representation Learning](https://arxiv.org/abs/2604.13518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From buildings to blocks: Graph contrastive learning for integrated urban architectural morphology classification](https://doi.org/10.1016/j.foar.2025.11.004) | 2026 | Frontiers of Architectural Research | — | — | Metadata verified | metadata_api |
 | [From Codebase to Culprit (C2C): Reducing the Search Space for Bugs with Semantic Retrieval and Hierarchical Reinforcement Learning](https://arxiv.org/abs/2609.38402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Common Information to Canonical Correlation Analysis and Beyond: Bridging Information Theory, Signal Processing, and Machine Learning](https://doi.org/10.3390/e28101161) | 2026 | Entropy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [From Field to Planning: Learning Temporal Polar Gradient Fields for Vision-based AAV Trajectory Planning in Dynamic Environments](https://arxiv.org/abs/2610.14482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Fragmentation to Fusion: A Survey and Roadmap for Omnimodal Embeddings](https://arxiv.org/abs/2611.00172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Image Hashing to Scene Change Detection](https://arxiv.org/abs/2605.12259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Local Learning to Global Prediction Through Layered Surprise Cascades](https://arxiv.org/abs/2608.05481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Muscle Bursts to Motor Intent: Self-Supervised Token Modeling for Heterogeneous EMG](https://arxiv.org/abs/2605.03462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Objectives to Applications: Aligning Architectural Biases in Audio Self-Supervised Learning](https://arxiv.org/abs/2607.00387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

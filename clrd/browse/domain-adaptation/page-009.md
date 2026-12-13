@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bridging Domain Adaptation and Graph Neural Networks: A Tensor-Based Framework for Effective Label Propagation](https://arxiv.org/abs/2502.08505) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Simulation and Experiment: A Self-Supervised Domain Adaptation Framework for Concrete Damage Classification](https://doi.org/10.1016/j.aei.2025.104125) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging simulation and reality in subsurface radar-based sensing: physics-guided hierarchical domain adaptation with deep adversarial learning](https://arxiv.org/abs/2512.17831) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Source and Target Domains via Link Prediction for Unsupervised Domain Adaptation on Graphs](https://arxiv.org/abs/2505.24055) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Synthetic and Real-World Domains: A Human-in-the-Loop Weakly-Supervised Framework for Industrial Toxic Emission Segmentation](https://arxiv.org/abs/2507.22002) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Synthetic-to-Real Gaps: Frequency-Aware Perturbation and Selection for Single-shot Multi-Parametric Mapping Reconstruction](https://arxiv.org/abs/2503.03475) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging the Domain Gap in Equation Distillation with Reinforcement Feedback](https://arxiv.org/abs/2505.15572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Lab-to-Field gap in plant disease diagnosis through unsupervised domain adaptation enhanced by background recomposition](https://doi.org/10.1016/j.ecoinf.2025.103579) | 2025 | Ecological Informatics | — | — | Metadata verified | metadata_api |
 | [Bridging the Synthetic-Real Gap: Supervised Domain Adaptation for Robust Spacecraft 6-DoF Pose Estimation](https://arxiv.org/abs/2509.13792) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building Domain-Specific Small Language Models via Guided Data Generation](https://arxiv.org/abs/2511.21748) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Domain-Specific Constitutional AI: Enhancing Safety in LLM-Powered Mental Health Chatbots](https://doi.org/10.1109/bsn66969.2025.11337405) | 2025 | IEEE 21st International Conference on Body Sensor Networks (BSN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DoMIX: An Efficient Framework for Exploiting Domain Knowledge in Fine-Tuning](https://arxiv.org/abs/2507.02302) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DPGLA: Bridging the Gap between Synthetic and Real Data for Unsupervised Domain Adaptation in 3D LiDAR Semantic Segmentation](https://arxiv.org/abs/2510.23525) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DriVLM: Domain Adaptation of Vision-Language Models in Autonomous Driving](https://arxiv.org/abs/2501.05081) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DROID: Dual Representation for Out-of-Scope Intent Detection](https://arxiv.org/abs/2510.14110) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [D-SCoRE: Document-Centric Segmentation and CoT Reasoning with Structured Export for QA-CoT Data Generation](https://arxiv.org/abs/2508.01309) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-domain Adaptation Networks for Realistic Image Super-resolution](https://arxiv.org/abs/2511.17217) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual form Complementary Masking for Domain-Adaptive Image Segmentation](https://arxiv.org/abs/2507.12008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DUDA: Distilled Unsupervised Domain Adaptation for Lightweight Semantic Segmentation](https://arxiv.org/abs/2504.09814) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DUDE: deep unsupervised domain adaptation using variable nEighbors for physiological time series analysis](https://doi.org/10.1088/1361-6579/ae2231) | 2025 | Physiological Measurement | — | — | Metadata verified | metadata_api |

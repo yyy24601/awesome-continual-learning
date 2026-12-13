@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Robust Deep Networks based Multi-Object MultiCamera Tracking System for City Scale Traffic](https://doi.org/10.1007/s11042-023-16243-7) | 2023 | Multimedia Tools and Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Visual Domain Adaptation: A Survey](https://doi.org/10.1016/j.neucom.2018.05.083) | 2018 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Portable Medical Imaging in Modern Healthcare: Fundamentals, AI-Based Taxonomy, Image Quality, and Open Challenges](https://doi.org/10.1016/j.bspc.2026.111876) | 2027 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SegRAG: Retrieval Augmented Spatial Prompting for Open Vocabulary Semantic Segmentation](https://doi.org/10.1016/j.ipm.2026.105190) | 2027 | Information Processing &amp;amp; Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -48,7 +49,7 @@
 | [Advancing multi-site emission control: A physics-informed transfer learning framework with mixture of experts for carbon-pollutant synergy](https://arxiv.org/abs/2604.26571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Generalizable Feature Extractor for Alzheimer&#x27;s-Related Brain MRI Tasks](https://arxiv.org/abs/2609.05400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A General Multimodal Probing Framework for Data Fusion and Prediction with Frozen Large Language Models: Evidence from Multimodal EHR Data](https://arxiv.org/abs/2606.28798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A General-Purpose Diversified 2D Seismic Image Dataset from NAMSS](https://doi.org/10.1109/ieeedata.2026.3713847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A General-Purpose Diversified 2D Seismic Image Dataset from NAMSS](https://doi.org/10.1109/ieeedata.2026.3713847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Agentic DTAR: Decoupled Transfer and Adaptive Retrieval for Zero-Shot Cross-Domain NER](https://doi.org/10.5281/zenodo.25008154) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Agentic Education: Using Claude Code to Teach Claude Code](https://arxiv.org/abs/2604.17460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic On-Policy Distillation Implicitly Reshapes LLMs&#x27; ReAct Patterns](https://arxiv.org/abs/2611.19244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Calibrated Transfer Learning for Survival Prediction and Treatment Inference](https://arxiv.org/abs/2610.21677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can end-to-end learning from raw electronic structure explain magnetic anisotropy?](https://arxiv.org/abs/2610.11742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CangjieBench: Benchmarking LLMs on a Low-Resource General-Purpose Programming Language](https://arxiv.org/abs/2603.14501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can LLMs Write Correct TLA+ Specifications? Evaluating Natural-Language-to-TLA+ Generation](https://doi.org/10.5220/0015070400004088) | 2026 | Proceedings of the 21st International Conference on Software Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

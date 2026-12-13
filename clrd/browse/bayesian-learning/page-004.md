@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Variational Inference for Bayesian MIDAS Regression](https://arxiv.org/abs/2602.19610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference for Bird&#x27;s Eye View Segmentation in Autonomous Driving](https://arxiv.org/abs/2607.14710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference for Evidential Deep Learning](https://arxiv.org/abs/2605.26477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference for Functional Data Clustering via Dirichlet Process Mixtures with Correlated Errors](https://arxiv.org/abs/2609.04853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -64,7 +65,6 @@
 | [Advancing calibration for stochastic agent-based models in epidemiology with Stein variational inference and Gaussian process surrogates](https://arxiv.org/abs/2502.19550) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Framework for Nonstationary Gaussian Processes with Neural Network Parameters](https://arxiv.org/abs/2507.12262) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Frequentist Statistical Introduction to Variational Inference, Autoencoders, and Diffusion Models](https://arxiv.org/abs/2510.18777) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Generalized Tangent Approximation based Variational Inference Framework for Strongly Super-Gaussian Likelihoods](https://doi.org/10.1080/01621459.2026.2749698) | 2025 | Journal of the American Statistical Association | — | — | Metadata verified | metadata_api |
 | [A Hierarchical Variational Graph Fused Lasso for Recovering Relative Rates in Spatial Compositional Data](https://arxiv.org/abs/2509.20636) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Langevin sampling algorithm inspired by the Adam optimizer](https://arxiv.org/abs/2504.18911) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Amortized In-Context Bayesian Posterior Estimation](https://arxiv.org/abs/2502.06601) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -39,6 +39,7 @@
 | [Federated Digital Twin Construction via Distributed Sensing: A Game-Theoretic Online Optimization with Overlapping Coalitions](https://doi.org/10.1109/tmc.2025.3582755) | 2025 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Endpointing with Deep Contextual Multi-armed Bandits](https://doi.org/10.1109/icassp49357.2023.10097142) | 2023 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quantile Online Learning for Semiconductor Failure Analysis](https://doi.org/10.1109/icassp49357.2023.10097116) | 2023 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Knowledge-Based Multi-Agent Framework for Security Control Recommendation](https://doi.org/10.1016/j.knosys.2026.116558) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
 | [An Online Machine Learning Multi-resolution Optimization Framework for Energy System Design Limit of Performance Analysis](https://doi.org/10.1016/j.engappai.2026.116080) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | metadata_api |
 | [Self-Supervised Online Robot-Agnostic Traversability Estimation for Open-World Environments](https://doi.org/10.1109/lra.2026.3753831) | 2027 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ABC: Advantage-Based Control Variates for Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2609.36058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -81,7 +82,7 @@
 | [A Geometric Approach to Constrained Online Learning](https://arxiv.org/abs/2605.21107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agnostic Online Learning with Reliable Abstention](https://arxiv.org/abs/2611.37947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-Enabled Image-Based Hybrid Vision/Force Control of Tendon-Driven Aerial Continuum Manipulators](https://arxiv.org/abs/2604.18961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Knowledge-Based Multi-Agent Framework for Security Control Recommendation](https://doi.org/10.1016/j.knosys.2026.116558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aiming Higher - Rigour, composure and community: what accompanies hackers&#x27; choice of targets From small companies to state agencies: a comparative analysis of expert and amateur French-speaking hackers](https://doi.org/10.5281/zenodo.25129081) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [A Koopman--Polynomial Chaos Framework for SMPC of Nonlinear Stochastic Processes](https://arxiv.org/abs/2610.24105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Linear Matching Bandit Approach to Online Multi-Human Multi-Robot Teaming](https://arxiv.org/abs/2606.29221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Almost sure null bankruptcy of testing-by-betting strategies](https://arxiv.org/abs/2602.08888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -104,6 +105,7 @@
 | [Approximate Adjoint Models for Memory and Compute-Efficient Online Learning of Hybrid Models](https://arxiv.org/abs/2611.26095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Practical Algorithm for Feature-Rich, Non-Stationary Bandit Problems](https://arxiv.org/abs/2603.16755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Programmer&#x27;s Guide to Cascaded Adaptive Combiners: Online Learning by Biologically Accurate Models of Multilayer Neuron Networks](https://arxiv.org/abs/2606.14146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AP-S Net: analysis code for a multicentre machine-learning model of acute pancreatitis complicated by sepsis (v1.0.0)](https://doi.org/10.5281/zenodo.25139354) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [A Qualitative Comparative Study of Communication in Higher Distance Education](https://arxiv.org/abs/2608.04017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Qualitative Study of IT Students&#x27; Skill Development: Comparing Online and Face- to-Face Learning Environments](https://doi.org/10.13140/rg.2.2.17561.94562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Query Is Not a Commitment: Learning to Correct Expert Answers in Online Deferral](https://arxiv.org/abs/2610.07084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Curriculum-Guided Acquisition of Hierarchical Task Knowledge from LLM-Generated Experience](https://arxiv.org/abs/2610.34677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curvature-Independent Regret Bounds for Distributed Online Optimization on Hadamard Manifolds](https://arxiv.org/abs/2609.13646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Custom Keep-Alive Cache Policies](https://arxiv.org/abs/2603.03091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Dependent Probability Estimation via Sample Amplification](https://arxiv.org/abs/2611.28399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-driven online control for real-time optimal economic dispatch and temperature regulation in district heating systems](https://arxiv.org/abs/2603.23748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

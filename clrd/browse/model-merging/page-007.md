@@ -4,18 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SoK: On Finding Common Ground in Loss Landscapes Using Deep Model Merging Techniques](https://arxiv.org/abs/2410.12927) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Soup-of-Experts: Pretraining Specialist Models via Parameters Averaging](https://openreview.net/forum?id=MFNIka7nx0) | 2025 (hint) | Unknown | — | — | Candidate | — |
+| [Soup to go: mitigating forgetting during continual learning with model averaging](https://arxiv.org/abs/2501.05559) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Stochastic Weight Averaging in Parallel: Large-Batch Training That Generalizes](https://arxiv.org/abs/2001.02312) | 2020 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Strong Copyright Protection for Language Models via Adaptive Model Fusion](https://openreview.net/pdf?id=vAG7GrZZUF) | 2024 (hint) | Unknown | — | — | Candidate | — |
+| [Superpose Singular Features for Model Merging](https://arxiv.org/abs/2502.10698) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Swad: Domain generalization by seeking flat minima](https://openreview.net/pdf?id=zkHlu_3sJYU) | 2021 (hint) | Unknown | — | — | Candidate | — |
 | [SWALP: Stochastic weight averaging in low precision training](https://proceedings.mlr.press/v97/yang19d/yang19d.pdf) | 2019 (hint) | Unknown | — | — | Candidate | — |
 | [SWIM-merging: Reweighting singular values of weight matrices for efficient test-time model merging](https://www.sciencedirect.com/science/article/pii/S0925231226022216) | 2026 (hint) | Unknown | — | — | Candidate | — |
 | [Tangent Transformers for Composition,Privacy and Removal](https://openreview.net/pdf?id=VLFhbOCz5D) | 2024 (hint) | Unknown | — | — | Candidate | — |
 | [Task Alignment: A simple and effective proxy for model merging in computer vision](https://arxiv.org/abs/2604.12935) | 2026 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Task-Aware Model Merging via Fisher-Weighted Median](https://openreview.net/forum?id=tB6bb0ZosX) | 2026 (hint) | Unknown | — | — | Candidate | — |
-| [Task Prompt Vectors: Effective Initialization through Multi-Task Soft-Prompt Transfer](https://arxiv.org/abs/2408.01119) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
 | [Task-Specific Skill Localization in Fine-tuned Language Model](https://arxiv.org/abs/2302.06600) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Task Vector in TTS: Toward Emotionally Expressive Dialectal Speech Synthesis](https://arxiv.org/abs/2512.18699) | 2026 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Tensorized Clustered LoRA Merging for Multi-Task Interference](https://arxiv.org/abs/2508.03999) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [The Appeal and Reality of Recycling LoRAs with Adaptive Merging](https://arxiv.org/abs/2602.12323) | 2026 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [The Missing Coefficients: Bayesian Pairwise Merging for Model Personalization](https://arxiv.org/abs/2609.39055) | 2026 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
 | [The role of permutation invariance in linear mode connectivity of neural networks](https://openreview.net/pdf?id=dNigytemkL) | 2022 (hint) | Unknown | — | — | Candidate | — |
 | [Tiny-R1V: Lightweight Multimodal Unified Reasoning Model via Model Merging](https://arxiv.org/abs/2510.08987) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Token-Level Adaptation of LoRA Adapters for Downstream Task Generalization](https://arxiv.org/abs/2311.10847) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate | — |

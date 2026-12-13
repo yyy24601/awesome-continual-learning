@@ -1,14 +1,14 @@
 {
   "application": {
-    "official_matches": 4711,
-    "index_matches": 2255,
-    "existing_venue_conflict": 43,
-    "anchor_with_identity_flag_retained": 4
+    "anchor_with_identity_flag_retained": 4,
+    "existing_venue_conflict": 44,
+    "index_matches": 2254,
+    "official_matches": 4711
   },
-  "arxiv_journal_ref_hints": 2757,
+  "arxiv_journal_ref_hints": 2786,
   "evidence_titles": 6791,
-  "note": "Official proceedings evidence and exact-title/year DBLP or Crossref index evidence are distinct. Conflicts retained; no-match is not evidence of non-publication.",
-  "source_attempts_this_run": 23,
+  "note": "Official proceedings match uses exact normalized title and compatible year; anchor entries also carry arXiv IDs. Author-reported journal references remain hints; no claim all venues are confirmed. Source catalogs remain unchanged; evidence overlay is applied in the browser.",
+  "source_attempts_this_run": 3,
   "sources": {
     "https://api.openreview.net/notes?content.venueid=ICLR.cc/2017/Conference": {
       "error": "HTTPError",
@@ -130,13 +130,13 @@
       "error": "ValueError",
       "http_status": null,
       "state": "error",
-      "utc": "2026-12-13T10:22:58.113530+00:00"
+      "utc": "2026-12-13T19:21:12.984148+00:00"
     },
     "https://openaccess.thecvf.com/CVPR2018.py?day=all": {
       "error": "ValueError",
       "http_status": null,
       "state": "error",
-      "utc": "2026-12-13T10:22:59.660784+00:00"
+      "utc": "2026-12-13T19:21:14.160947+00:00"
     },
     "https://openaccess.thecvf.com/CVPR2018?day=all": {
       "error": "ValueError",
@@ -154,7 +154,7 @@
       "error": "ValueError",
       "http_status": null,
       "state": "error",
-      "utc": "2026-12-13T10:23:01.224698+00:00"
+      "utc": "2026-12-13T19:21:15.380552+00:00"
     },
     "https://openaccess.thecvf.com/CVPR2019.py?day=all": {
       "error": "ValueError",
@@ -495,20 +495,5 @@
       "year": 2024
     }
   },
-  "utc": "2026-12-13T15:48:36.512877+00:00",
-  "long_recovery": {
-    "utc": "2026-12-13T15:48:35.158822+00:00",
-    "counts": {
-      "titles_attempted": 1110,
-      "DBLP_requests": 3,
-      "DBLP_errors": 3,
-      "Crossref_requests": 1110,
-      "retry": 947,
-      "matched": 163
-    },
-    "disabled_providers": [
-      "DBLP"
-    ],
-    "eligible_title_groups": 40997
-  }
+  "utc": "2026-12-13T19:21:16.892737+00:00"
 }

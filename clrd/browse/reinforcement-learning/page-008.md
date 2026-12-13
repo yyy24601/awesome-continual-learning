@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [ImagineAgent: What if Agents Could Imagine? Reinforcing Open-Vocabulary HOI Comprehension through Generation](https://arxiv.org/abs/2602.11499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IMAGINE: Intelligent Multi-Agent Godot-based Indoor Networked Exploration](https://arxiv.org/abs/2602.02858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Imitation Bootstrapped Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2611.18543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ImmuniFraug: A Metacognitive Intervention Anti-Fraud Approach to Enhance Undergraduate Students&#x27; Cyber Fraud Awareness](https://arxiv.org/abs/2601.06774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Leveraging Psychophysical Attentional Distribution for Gaze-Augmented Reward Modeling](https://arxiv.org/abs/2611.13477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LexiSafe: Offline Safe Reinforcement Learning with Lexicographic Safety-Reward Hierarchy](https://arxiv.org/abs/2602.17312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LightSim: A Lightweight Cell Transmission Model Simulator for Traffic Signal Control Research](https://arxiv.org/abs/2602.21852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lightweight Anomaly Detection for Smart Home IOT Traffic Using Decision Trees and Random Forests](https://doi.org/10.55041/ijcope.ngtdac.070) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Metadata verified | metadata_api |

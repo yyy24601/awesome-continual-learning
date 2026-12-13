@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [High dimensional convergence rates for sparse precision estimators for matrix-variate data](https://arxiv.org/abs/2507.01741) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Impact of Simulation Box Size for Weak Lensing: Replication and Super-Sample Effects](https://arxiv.org/abs/2511.20423) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Concentration for Mean Estimators via Shrinkage](https://arxiv.org/abs/2512.12750) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Indoor Fusion Positioning Based on &quot;IMU-Ultrasonic-UWB&quot; and Factor Graph Optimization Method](https://arxiv.org/abs/2503.12726) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference in pseudo-observation-based regression using (biased) covariance estimation and naive bootstrapping](https://arxiv.org/abs/2510.06815) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Tuning-free one-bit covariance estimation using data-driven dithering](https://arxiv.org/abs/2307.12613) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Validation of semi-analytical, semi-empirical covariance matrices for two-point correlation function for Early DESI data](https://doi.org/10.1093/mnras/stad2078) | 2023 | Monthly Notices of the Royal Astronomical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VoxelMap++: Mergeable Voxel Mapping Method for Online LiDAR(-inertial) Odometry](https://arxiv.org/abs/2308.02799) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What is the super-sample covariance? A fresh perspective for second-order shear statistics](https://doi.org/10.1051/0004-6361/202346225) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Accurate Cooperative Sensor Fusion by Parameterized Covariance Generation for Sensing and Localization Pipelines in CAVs](https://arxiv.org/abs/2209.03306) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

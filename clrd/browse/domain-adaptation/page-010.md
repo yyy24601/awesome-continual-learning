@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DriVLM: Domain Adaptation of Vision-Language Models in Autonomous Driving](https://arxiv.org/abs/2501.05081) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DROID: Dual Representation for Out-of-Scope Intent Detection](https://arxiv.org/abs/2510.14110) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [D-SCoRE: Document-Centric Segmentation and CoT Reasoning with Structured Export for QA-CoT Data Generation](https://arxiv.org/abs/2508.01309) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-domain Adaptation Networks for Realistic Image Super-resolution](https://arxiv.org/abs/2511.17217) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual form Complementary Masking for Domain-Adaptive Image Segmentation](https://arxiv.org/abs/2507.12008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DUDA: Distilled Unsupervised Domain Adaptation for Lightweight Semantic Segmentation](https://arxiv.org/abs/2504.09814) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DUDE: deep unsupervised domain adaptation using variable nEighbors for physiological time series analysis](https://doi.org/10.1088/1361-6579/ae2231) | 2025 | Physiological Measurement | — | — | Metadata verified | metadata_api |
 | [DVS-PedX: Synthetic-and-Real Event-Based Pedestrian Dataset](https://arxiv.org/abs/2509.04117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Domain Adaptation-Driven Physics-Informed Graph Representation Learning for AC-OPF](https://arxiv.org/abs/2506.00478) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Expert Specialization: Towards Catastrophic Forgetting-Free Multi-Domain MoE Adaptation](https://arxiv.org/abs/2509.16882) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Improving Generalization Ability for 3D Object Detection by Learning Sparsity-invariant Features](https://arxiv.org/abs/2502.02322) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Multimodal Distillation for 3D Semantic Segmentation under Domain Shift](https://arxiv.org/abs/2511.17455) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Out-of-Domain Robustness with Targeted Augmentation in Frequency and Pixel Spaces](https://arxiv.org/abs/2505.12317) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Robustness of Foundation Models in Domain Adaptation with Soup-Adapters](https://arxiv.org/abs/2507.05807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inclusive Easy-to-Read Generation for Individuals with Cognitive Impairments](https://arxiv.org/abs/2510.00691) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In-Domain African Languages Translation Using LLMs and Multi-armed Bandits](https://arxiv.org/abs/2505.15069) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In-domain SSL pre-training and streaming ASR](https://arxiv.org/abs/2509.12101) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [INDOOR-LiDAR: Bridging Simulation and Reality for Robot-Centric 360 degree Indoor LiDAR Perception -- A Robot-Centric Hybrid Dataset](https://arxiv.org/abs/2512.12377) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inference-Time Scaling of Diffusion Models for Infrared Data Generation](https://arxiv.org/abs/2511.07362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Infusing fine-grained visual knowledge to Vision-Language Models](https://arxiv.org/abs/2508.12137) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

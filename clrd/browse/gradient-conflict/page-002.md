@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An Interactive Evolutionary Multiobjective Optimization Algorithm Based on Interpretable Active Preference Learning](https://arxiv.org/abs/2610.35470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An LLM-Assisted Multi-Objective AutoML Framework for Efficient Network Intrusion Detection](https://arxiv.org/abs/2611.28312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An LLM-Enabled Frequency-Aware Flow Diffusion Model for Natural-Language-Guided Power System Scenario Generation](https://arxiv.org/abs/2602.19522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ANML: Attribution-Native Machine Learning with Guaranteed Robustness](https://arxiv.org/abs/2602.11690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -113,6 +114,7 @@
 | [CV-QAOA: Efficient Low-Depth Quantum Optimization of Continuous Variables](https://arxiv.org/abs/2610.06815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAiSy: Online Data Selection by Adaptive Utility Estimation for LLM Pretraining](https://arxiv.org/abs/2611.32294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data and Code for: Robust Inverse Identification of Manning Roughness](https://doi.org/10.17632/rd5bprwysk) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
+| [Data and models for &quot;Analytical Modeling and Multi-Objective Optimization of the Circumferential Seal for a Subsea Umbilical Repair Connector Based on the Mooney-Rivlin Model&quot;](https://doi.org/10.5281/zenodo.25109266) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Data-Driven Design Optimization of Streaming-Potential-Mediated Electrokinetic Transport of Viscoelastic Fluids in Microchannels](https://arxiv.org/abs/2608.29939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven multi-objective optimization for alloy recycling using factorization machines and quantum annealing](https://arxiv.org/abs/2607.03208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAVE: A Decoupled Audio-Visual Enhancement Framework for Real-World Speech Separation](https://arxiv.org/abs/2608.09288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -126,9 +128,11 @@
 | [Deep Reinforcement Learning-Assisted Automated Operator Portfolio for Constrained Multi-objective Optimization](https://doi.org/10.1109/tetci.2026.3670673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Design and Performance Validation of a Permanent Magnet Synchronous Motor with High-Fill-Factor Concentrated Windings for Electric Marine Propulsion](https://doi.org/10.5370/kiee.2026.75.12.3416) | 2026 | The Transactions of The Korean Institute of Electrical Engineers | — | — | Metadata verified | metadata_api |
 | [Designing an Adaptive Robust and Evolutionary-Game Framework for Minimum Shipment Quotas in Capacity-Constrained Freight Markets](https://arxiv.org/abs/2611.05364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Design of a 720 kW Doubly Fed Induction Generator with Genetic Algorithm-Based Rotor Optimization](https://doi.org/10.48084/etasr.20866) | 2026 | Engineering Technology &amp; Applied Science Research | — | — | Metadata verified | metadata_api |
 | [Design optimization of tendon-driven robots considering tendon wrapping and shortcut](https://doi.org/10.1080/01691864.2026.2723650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Design-Time Optimization of Deep Neural Networks for Intermittent Learning on Microcontrollers](https://arxiv.org/abs/2608.03589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deterministic State-Space Governance of LLMs via Multi-Objective Optimization Envelopes and Jacobian Steering](https://arxiv.org/abs/2612.08873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Development of an Optimization System of Rotor Geometry for Single Screw Compressors Using Evolutionary Computation](https://doi.org/10.5703/1288284318865) | 2026 | Purdue e-Pubs (Purdue University System) | — | — | Metadata verified | metadata_api |
 | [Dimension-Specific Imbalance and an Adaptive Hybrid Label Strategy for Multi-Task Affective State Recognition in Classroom Video](https://arxiv.org/abs/2609.31750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiReCT: Disentangled Regularization of Contrastive Trajectories for Physics-Refined Video Generation](https://arxiv.org/abs/2603.25931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling Shared and Task-Specific Representations from Multi-Modal Clinical Data](https://arxiv.org/abs/2605.03570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [FedPF: Accurate Target Privacy Preserving Federated Learning Balancing Fairness and Utility](https://doi.org/10.1109/2575-8411.2026.00039) | 2026 | IEEE 46th International Conference on Distributed Computing Systems (ICDCS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedSmoothLoRA: Toward Smoother and Faster Convergence in Federated Low-Rank Adaptation](https://arxiv.org/abs/2605.29460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedSurrogate: Backdoor Defense in Federated Learning via Layer Criticality and Surrogate Replacement](https://arxiv.org/abs/2605.11122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedWeave: Rethinking the Unit of Specialization in Heterogeneous Federated MoE-LoRA](https://arxiv.org/abs/2607.26618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-for-Many Personalized Federated Learning](https://arxiv.org/abs/2603.11992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finding Structure in Continual Learning](https://arxiv.org/abs/2602.04555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Grained Analysis of Catastrophic Forgetting in Continual Learning via Algorithmic Stability](https://arxiv.org/abs/2610.31551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

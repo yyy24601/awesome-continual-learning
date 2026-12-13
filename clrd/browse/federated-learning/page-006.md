@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Multilingual Speech-LLMs: Architecture and Aggregation Strategy Benchmarking](https://arxiv.org/abs/2609.23825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Naive Bayes with Real Mixture of Gaussians and Institutional Governance Regularization for Network Intrusion Detection](https://arxiv.org/abs/2605.18647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Nested Learning: Collaborative Training of Self-Referential Memories for Test-Time Adaptation](https://arxiv.org/abs/2605.16350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Optimization under Averaged Strong Convexity Assumption](https://arxiv.org/abs/2611.39302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Federated Parameter-Efficient Adaptation for Interference Mitigation at the Wireless Edge](https://arxiv.org/abs/2604.15936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Personalization of Early-Exit Networks](https://arxiv.org/abs/2601.10015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Personal Knowledge Graph Completion with Lightweight Large Language Models for Personalized Recommendations](https://arxiv.org/abs/2603.13264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Physics-Informed Thermal Field Prediction Across Unseen Geometries in Distributed Additive Manufacturing](https://arxiv.org/abs/2611.17794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Policy Gradient for Dynamic Consensus: Gradient Dominance and Topological Bounds](https://arxiv.org/abs/2611.31804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -171,6 +177,7 @@
 | [Forget to Generalize: Iterative Adaptation for Generalization in Federated Learning](https://arxiv.org/abs/2602.04536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FORLER: Federated Offline Reinforcement Learning with Q-Ensemble and Actor Rectification](https://arxiv.org/abs/2602.02055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FoundDSR: A Generalizable Foundation Model with Guided 2D Gaussian Splatting for Depth Super-Resolution](https://arxiv.org/abs/2609.32323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FPKIQA: Federated Prompt Learning with KAN-based Regression for Image Quality Assessment](https://doi.org/10.1145/3862739.3863358) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [FractalNet-Based Heterogeneous Federated Learning for Orbital Edge Intelligence in Satellite Mega-Constellations: A Wildfire Case Study](https://arxiv.org/abs/2609.00875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fractional-Order Federated Learning](https://arxiv.org/abs/2602.15380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fractional Order Federated Learning for Battery Electric Vehicle Energy Consumption Modeling](https://arxiv.org/abs/2602.12567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +200,7 @@
 | [GCA: Global Centroid Alignment in Federated Learning](https://arxiv.org/abs/2608.22593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalizable Hyperparameter Optimization for Federated Learning on Non-IID Cancer Images](https://arxiv.org/abs/2601.12664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative AI and Federated Learning for Intrusion Detection Systems: A Survey](https://arxiv.org/abs/2607.01305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Genetic Algorithm-Optimized Federated Learning for Privacy-Aware Water Potability Classification](https://doi.org/10.48084/etasr.21275) | 2026 | Engineering Technology &amp; Applied Science Research | — | — | Metadata verified | metadata_api |
 | [GEN-Guard: Correcting Generalization Failures for Deployable Federated Surgical AI](https://doi.org/10.1007/s11548-026-03713-0) | 2026 | International Journal of Computer Assisted Radiology and Surgery | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GENMETA-Lite: A Fast and Flexible Approach to Federated Learning with Disparate Covariate Information Across Studies](https://arxiv.org/abs/2611.19154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geographically Regularized AUC-Maximizing Personalized Federated Learning](https://arxiv.org/abs/2609.08379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometric Fairness-Aware Routing for Federated Edge Networks](https://doi.org/10.1109/ton.2026.3699469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometric Knowledge-Assisted Federated Dual Knowledge Distillation Approach Towards Remote Sensing Satellite Imagery](https://arxiv.org/abs/2603.07774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GFPL: Generative Federated Prototype Learning for Resource-Constrained and Data-Imbalanced Vision Task](https://arxiv.org/abs/2602.21873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Global Federated Learning Strategies for Building Efficient Personalized Models](https://arxiv.org/abs/2608.15107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Governance-Aware Federated Learning for Multi-Agent AI Systems: A Policy-Driven Framework for Trustworthy Collaborative AI](https://arxiv.org/abs/2610.38411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Govern the Model, Not Only the Data: Storage, Circulation, and Learning in Creative AI](https://arxiv.org/abs/2609.03800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GQ-FSL: Green Quantized Federated Split Learning Framework for Wireless Edge Networks](https://arxiv.org/abs/2607.29659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient Compression May Hurt Generalization: A Remedy by Synthetic Data Guided Sharpness Aware Minimization](https://arxiv.org/abs/2602.11584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

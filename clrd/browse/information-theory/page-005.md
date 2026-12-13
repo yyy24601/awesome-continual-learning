@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VARAN: Variational Inference for Self-Supervised Speech Models Fine-Tuning on Downstream Tasks](https://arxiv.org/abs/2508.12061) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variable-Length Joint Source-Channel Coding for Semantic Communication](https://arxiv.org/abs/2511.07826) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Video and Language Alignment in 2D Systems for 3D Multi-object Scenes with Multi-Information Derivative-Free Control](https://arxiv.org/abs/2512.24826) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Video Anomaly Detection with Semantics-Aware Information Bottleneck](https://arxiv.org/abs/2506.02535) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision: looking and seeing through our brain&#x27;s information bottleneck](https://arxiv.org/abs/2503.18804) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VRPO: Rethinking Value Modeling for Robust RL under Noisy Supervision in LLM Post-Training](https://arxiv.org/abs/2508.03058) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [eVAE: Evolutionary Variational Autoencoder](https://doi.org/10.1109/tnnls.2024.3359275) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Recommender with Geometric Information Bottleneck](https://arxiv.org/abs/2305.05331) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Spatio-Temporal Graph Neural Networks](https://arxiv.org/abs/2310.17149) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploiting Label Skews in Federated Learning with Model Concatenation](https://arxiv.org/abs/2312.06290) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring the Role of Audio in Video Captioning](https://arxiv.org/abs/2306.12559) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Expression Syntax Information Bottleneck for Math Word Problems](https://arxiv.org/abs/2310.15664) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,23 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cancer Subtype Identification through Integrating Inter and Intra Dataset Relationships in Multi-Omics Data](https://arxiv.org/abs/2312.02195) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Canonical correlation decomposition of numerical and experimental data for observable diagnosis](https://arxiv.org/abs/2312.14858) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Commuting SYK: a pseudo-holographic model](https://arxiv.org/abs/2306.14988) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Computational Inference for Directions in Canonical Correlation Analysis](https://arxiv.org/abs/2308.11218) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DCFL: Non-IID awareness Data Condensation aided Federated Learning](https://arxiv.org/abs/2312.14219) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DCID: Deep Canonical Information Decomposition](https://arxiv.org/abs/2306.15619) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DealMVC: Dual Contrastive Calibration for Multi-view Clustering](https://arxiv.org/abs/2308.09000) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoding In-Context Learning: Neuroscience-inspired Analysis of Representations in Large Language Models](https://arxiv.org/abs/2310.00313) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deconstructing deep active inference](https://arxiv.org/abs/2303.01618) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Spiking Neural Networks with High Representation Similarity Model Visual Pathways of Macaque and Mouse](https://arxiv.org/abs/2303.06060) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Demonstration of acoustic high-order Stiefel-Whitney semimetal in bilayer graphene sonic crystals](https://doi.org/10.1103/physrevlett.132.197202) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dimensionality Reduction of Dynamics on Lie Manifolds via Structure-Aware Canonical Correlation Analysis](https://arxiv.org/abs/2311.10327) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Direct Fact Retrieval from Knowledge Graphs without Entity Linking](https://arxiv.org/abs/2305.12416) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disentangling the Linguistic Competence of Privacy-Preserving BERT](https://arxiv.org/abs/2310.11363) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dissecting RGB-D Learning for Improved Multi-modal Fusion](https://arxiv.org/abs/2308.10019) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DONUT-hole: DONUT Sparsification by Harnessing Knowledge and Optimizing Learning Efficiency](https://arxiv.org/abs/2311.05778) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual Box Embeddings for the Description Logic EL++](https://arxiv.org/abs/2301.11118) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Duality of Bures and Shape Distances with Implications for Comparing Neural Representations](https://arxiv.org/abs/2311.11436) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-view Correlation Hybrid Attention Network for Robust Holistic Mammogram Classification](https://arxiv.org/abs/2306.10676) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Local Feature Aggregation for Learning on Point Clouds](https://arxiv.org/abs/2301.02836) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

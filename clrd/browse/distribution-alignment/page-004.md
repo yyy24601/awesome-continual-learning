@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Differentiability and Convexity of the Solution Maps for Fully Non-linear Parabolic HJB Equations](https://arxiv.org/abs/2610.35476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differentiable Systematic Resampling for Variational Sequential Monte Carlo](https://arxiv.org/abs/2610.12094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiating Bisimulation Metrics: A Framework for Parametric Markov Chain Fitting via Bicausal Optimal Transport](https://arxiv.org/abs/2609.37239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion Approximations to Schrödinger Bridges and the Convergence of Entropic Potentials](https://arxiv.org/abs/2609.22595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion enabled Optimal Transport distances for graph matching](https://arxiv.org/abs/2607.06646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -71,6 +73,7 @@
 | [DyTransRM: A Unified Simulation-to-Real Framework for Dynamic Radio Map Prediction](https://arxiv.org/abs/2611.19430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EchoEdit: Stabilizing Inversion-Free Audio Editing via Optimal Transport Geometry](https://arxiv.org/abs/2606.15149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Econometric Inference with Machine-Learned Proxies: Partial Identification via Data Combination](https://arxiv.org/abs/2604.10770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EDCR: Evidential Data Correction and Refinement for Robust Cross-Modal Retrieval](https://doi.org/10.1145/3862739.3863263) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [EEG-based Visual Retrieval and Reconstruction: From Neurally Visible Optimal Layer to Hierarchical Diffusion Generation](https://arxiv.org/abs/2609.02582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effective attractive and repulsive interactions behind lift synchronization](https://arxiv.org/abs/2604.00425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effective dynamics of the Sinkhorn algorithm in the regime of low entropy regularization](https://arxiv.org/abs/2607.00665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [ForensicZip: More Tokens are Better but Not Necessary in Forensic Vision-Language Models](https://arxiv.org/abs/2603.12208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Forgotten but Recognizable: Erasing Classes from Released Features](https://arxiv.org/abs/2611.39710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Forward Tangent-Centered Sinkhorn DRO: Exact Nominal Recovery from Optimal Transport to KL](https://arxiv.org/abs/2610.30144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Foundations of Schrödinger Bridges for Generative Modeling](https://arxiv.org/abs/2603.18992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FoundDP: Revisiting Weak Disparity Observability in Dual-Pixel Depth Estimation](https://arxiv.org/abs/2607.01900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Four Quadrants of Difficulty: A Simple Categorisation and its Limits](https://arxiv.org/abs/2601.01488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

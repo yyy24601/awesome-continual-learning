@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Stacked LoRA for Subject-Adaptive EEG Foundation Models in Motor Imagery Decoding](https://arxiv.org/abs/2607.03094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Inference for Rank Allocation in Low-Rank Adaptation](https://arxiv.org/abs/2607.20205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical mechanics of episodic memory in LLMs](https://arxiv.org/abs/2611.36995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Steerable Multi-Objective Group-Relative Preference Optimization with Jointly Trained Low-Rank Adapters](https://arxiv.org/abs/2611.09634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ST-LoRA: Single Trajectory LoRA Ensemble for Uncertainty Aware Agricultural Segmentation](https://arxiv.org/abs/2608.01530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic Projections and Rank-Aware Learning Rates for Federated LoRA](https://arxiv.org/abs/2611.13331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stokes-Informed Diffusion for Robust Linear Polarization Estimation](https://arxiv.org/abs/2607.21239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Storage Is Not Strategy: State-Conditioned Support Control for LLM Unlearning](https://arxiv.org/abs/2609.37858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Why Flat Drafts Stay Flat: Region-Mean Latents Govern Texture in Flow-Based Image Generation](https://arxiv.org/abs/2611.25930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Why LoRA Fails to Forget: Regularized Low-Rank Adaptation Against Backdoors in Language Models](https://arxiv.org/abs/2601.06305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Why LoRA Resists Label Noise: A Theoretical Framework for Noise-Robust Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2602.00084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WILD-SAM: Phase-Aware Expert Adaptation of SAM for Landslide Detection in Wrapped InSAR Interferograms](https://arxiv.org/abs/2604.14540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WinFLoRA: Incentivizing Client-Adaptive Aggregation in Federated LoRA under Privacy Heterogeneity](https://doi.org/10.1145/3774904.3792295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Wireless Federated Multi-Task LLM Fine-Tuning via Sparse-and-Orthogonal LoRA](https://arxiv.org/abs/2602.20492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Workload Identification with Physical Side Channels for AI Governance](https://arxiv.org/abs/2609.00309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Writing Weights or Training Them? Spatial Reasoning through Weight-Space Programming and Low-Rank Adaptation](https://arxiv.org/abs/2611.27089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

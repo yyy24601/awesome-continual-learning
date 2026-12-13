@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Just Go with the Flow: Self-Supervised Scene Flow Estimation](https://arxiv.org/abs/1912.00497) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Correspondence from the Cycle-Consistency of Time](https://arxiv.org/abs/1903.07593) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Latent Plans from Play](https://arxiv.org/abs/1903.01973) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Video Representations using Contrastive Bidirectional Transformer](https://arxiv.org/abs/1906.05743) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Local Aggregation for Unsupervised Learning of Visual Embeddings](https://arxiv.org/abs/1903.12355) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Momentum Contrast for Unsupervised Visual Representation Learning](https://arxiv.org/abs/1911.05722) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Stage Self-Supervised Learning for Graph Convolutional Networks on Graphs with Few Labels](https://arxiv.org/abs/1902.11038) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Mutual Information Maximization for Representation Learning](https://arxiv.org/abs/1907.13625) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting Self-Supervised Visual Representation Learning](https://arxiv.org/abs/1901.09005) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scaling and Benchmarking Self-Supervised Visual Representation Learning](https://arxiv.org/abs/1905.01235) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Selfie: Self-supervised Pretraining for Image Embedding](https://arxiv.org/abs/1906.02940) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-labelling via simultaneous clustering and representation learning](https://arxiv.org/abs/1911.05371) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SelFlow: Self-Supervised Learning of Optical Flow](https://arxiv.org/abs/1904.09117) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Audio-Visual Co-Segmentation](https://arxiv.org/abs/1904.09013) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Dialogue Learning](https://arxiv.org/abs/1907.00448) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Learning for Contextualized Extractive Summarization](https://arxiv.org/abs/1906.04466) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Learning of 3D Human Pose using Multi-view Geometry](https://arxiv.org/abs/1903.02330) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Learning of Pretext-Invariant Representations](https://arxiv.org/abs/1912.01991) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Learning via Conditional Motion Propagation](https://arxiv.org/abs/1903.11412) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

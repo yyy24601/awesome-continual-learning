@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Future-Proofing Programmers: Optimal Knowledge Tracing for AI-Assisted Personalized Education](https://arxiv.org/abs/2509.23996) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gated X-TFC: Soft Domain Decomposition for Forward and Inverse Problems in Sharp-Gradient PDEs](https://doi.org/10.1016/j.neucom.2026.133090) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gaussian Process Assisted Meta-learning for Image Classification and Object Detection Models](https://arxiv.org/abs/2512.20021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gene finding revisited: improved robustness through structured decoding from learned embeddings](https://arxiv.org/abs/2505.03377) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [MH-1M: A 1.34 Million-Sample Comprehensive Multi-Feature Android Malware Dataset for Machine Learning, Deep Learning, Large Language Models, and Threat Intelligence Research](https://arxiv.org/abs/2511.00342) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MILES: Modality-Informed Learning Rate Scheduler for Balancing Multimodal Learning](https://arxiv.org/abs/2510.17394) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MIMIC: Integrating Diverse Personality Traits for Better Game Testing Using Large Language Model](https://doi.org/10.1109/ase63991.2025.00012) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MISE: Meta-knowledge Inheritance for Social Media-Based Stressor Estimation](https://arxiv.org/abs/2505.03827) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

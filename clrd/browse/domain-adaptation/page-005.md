@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Heuristic Self-Paced Learning for Domain Adaptive Semantic Segmentation under Adverse Conditions](https://arxiv.org/abs/2603.24322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HieraJEPA: Hierarchical Masked Latent Prediction for Domain-Adaptive Object Detection](https://arxiv.org/abs/2612.05262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Quantization with Domain-Adaptive Sparse Routing for Generative Cross-Domain Recommendation](https://arxiv.org/abs/2608.06997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hieronym: Leveraging Hierarchical Multi-Source Information for Function Renaming in Stripped Binary](https://arxiv.org/abs/2609.12457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HIFC-IQA: Train-Free Cross-Domain Image Quality Assessment via Dual-Process Cognition](https://arxiv.org/abs/2611.16451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HiPAD: A Unified Gait, Audio-Visual, and Personality Fusion Network for Depression Detection, with a Hierarchical Personality Ablation and the Calibration Limits of Domain-Adapted LLMs](https://doi.org/10.1145/3767308.3836618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HistReNeRF: Historic Image Relocalisation within Contemporary Neural Radiance Field Reconstructions](https://arxiv.org/abs/2608.15420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HomoFM: Deep Homography Estimation with Flow Matching](https://arxiv.org/abs/2601.18222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Horizon-LM: A RAM-Centric Architecture for LLM Training](https://arxiv.org/abs/2602.04816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Multi-Pass, Multi-View Blended Learning for High-Fidelity Volumetric CT Synthesis from Chest X-Rays](https://arxiv.org/abs/2609.09920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Scale Temporal Domain Alignment for Federated Video Domain Adaptation](https://arxiv.org/abs/2608.29186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Source Domain Adaptation for Dependency Parsing via In-Depth Feature Transfer](https://doi.org/10.1109/taslpro.2025.3572796) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | metadata_api |
-| [Multi-Source Domain Adaptation via Alignment-Guided Distributionally Robust Learning](https://arxiv.org/abs/2612.14326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Multi-Source Multi-View Graph Domain Adaptation with Hyperbolic Residual Encoding for Cross-Site MDD Identification from rs-fMRI](https://arxiv.org/abs/2607.29531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multispectral Blind Image Super-Resolution for Standing Dead Tree Segmentation](https://arxiv.org/abs/2605.02471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-task Cross-modal Learning for Chest X-ray Image Retrieval](https://arxiv.org/abs/2601.05399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MUSDA: Multi-source Multi-modality Unsupervised Domain Adaptive 3D Object Detection for Autonomous Driving](https://arxiv.org/abs/2605.10026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Native3D: End-to-End 3D Scene Generation via Unified Mesh-Texture Modeling and Semantic Alignment](https://arxiv.org/abs/2606.07117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

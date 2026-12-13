@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Source Domain Adaptation via Alignment-Guided Distributionally Robust Learning](https://arxiv.org/abs/2612.14326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Multi-Source Multi-View Graph Domain Adaptation with Hyperbolic Residual Encoding for Cross-Site MDD Identification from rs-fMRI](https://arxiv.org/abs/2607.29531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multispectral Blind Image Super-Resolution for Standing Dead Tree Segmentation](https://arxiv.org/abs/2605.02471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-task Cross-modal Learning for Chest X-ray Image Retrieval](https://arxiv.org/abs/2601.05399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MUSDA: Multi-source Multi-modality Unsupervised Domain Adaptive 3D Object Detection for Autonomous Driving](https://arxiv.org/abs/2605.10026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Native3D: End-to-End 3D Scene Generation via Unified Mesh-Texture Modeling and Semantic Alignment](https://arxiv.org/abs/2606.07117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Native space based pipelines outperform template space based pipeline in subcortical segmentation](https://arxiv.org/abs/2606.21463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NCP-ArchPreview Technical Report: Moving towards Latent Space Language Models through Next Concept Prediction](https://arxiv.org/abs/2609.10715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neighbourhood Transformer: Switchable Attention for Monophily-Aware Graph Learning](https://arxiv.org/abs/2604.08980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -144,6 +150,7 @@
 | [Rethinking Full-Weight LoRA with Domain and Task Adapter Scaling for Question Answering over Portuguese Well Drilling Reports](https://arxiv.org/abs/2611.26833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Pre-Training and Augmentation for Zero-Shot Cross-City Object Detection](https://arxiv.org/abs/2608.24154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Self-Training Based Cross-Subject Domain Adaptation for SSVEP Classification](https://arxiv.org/abs/2601.21203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Slice Context and Frequency Adaptation in I-MedSAM for Sparse Coronary Artery Calcium Segmentation](https://doi.org/10.1145/3862739.3863327) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [Rethinking Speech-LLM Integration for ASR: Effective Joint Speech-Text Training by Interleaving](https://arxiv.org/abs/2607.01733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Retrieval-Based In-Context Learning: A Domain Adaptation Framework](https://arxiv.org/abs/2610.05717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReVA-HPE: Relative 6DoF Head Pose Estimation with Synthetic Pose Supervision and Personalized Virtual Anchors](https://arxiv.org/abs/2611.03283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Self-Supervised Uncalibrated Multi-View Video Anonymization in the Operating Room](https://arxiv.org/abs/2602.02850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Train, Then Buy: Budgeted Adaptation of Hate-Speech Classifiers under Cross-Dataset Shift](https://arxiv.org/abs/2611.37244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantically Compatible Knowledge Distillation for Cross-Domain Object Detection with Vision Foundation Models](https://arxiv.org/abs/2608.20916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic-guided dual-space adversarial graph neural network for unsupervised domain adaptation on heterogeneous graphs](https://doi.org/10.1016/j.asoc.2026.116973) | 2026 | Applied Soft Computing | — | — | Metadata verified | metadata_api |
-| [Semantic Prism: Generative Segmentation with an Explicit Semantic-Image Interface](https://arxiv.org/abs/2608.11537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantics of Subterfuge: Benchmarking Legal Deception Detection Against General-domain State-of-the-Art](https://arxiv.org/abs/2607.29066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SensorWF: A FAIR Generalizable Workflow Framework for Scientific Time-Series Analysis](https://arxiv.org/abs/2609.21110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SepLo-GCN: An open set domain adaptation for gas insulated switchgear partial discharge diagnosis](https://doi.org/10.1016/j.epsr.2026.114697) | 2026 | Electric Power Systems Research | — | — | Metadata verified | metadata_api |
-| [SERA: Unsupervised domain adaptation via spectral-reference-guided feature recalibration and semantic–spectral target sample selection](https://doi.org/10.1016/j.dsp.2026.106645) | 2026 | Digital Signal Processing | — | — | Metadata verified | metadata_api |
-| [SerpentFlow: Generative Unpaired Domain Alignment via Shared-Structure Decomposition](https://arxiv.org/abs/2601.01979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

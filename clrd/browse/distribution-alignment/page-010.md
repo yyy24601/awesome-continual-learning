@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Thermodynamic Bounds from Otto--Villani Functional Inequalities](https://arxiv.org/abs/2606.14329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Thermodynamic geometry of friction on graphs: Resistance, commute times, and optimal transport](https://doi.org/10.1103/bhr1-lplt) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Thermodynamic Origin of Degree-Day Scaling in Phase-Change Systems](https://arxiv.org/abs/2602.05248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Role of Weight Decay in Training Data Reconstruction from Feature-Learning Networks](https://arxiv.org/abs/2612.09583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Schrödinger problem on metric graphs](https://arxiv.org/abs/2607.00655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Semigeostrophic--Euler Limit via Perturbative Monge--Ampère Estimates](https://arxiv.org/abs/2601.04797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The sharp isoperimetric inequality for varifolds in codimension two](https://arxiv.org/abs/2609.22447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Skin-Restricted Reinhard Transform:Uniqueness under a Lightness-Preserving Constraint](https://arxiv.org/abs/2609.28424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Stability of Wasserstein Shadow Projection and its Application to Transfer Learning](https://arxiv.org/abs/2604.17711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Wasserstein--Ebin Metric: A Geometric Lift of Unbalanced Optimal Transport to the space of Riemannian metrics](https://arxiv.org/abs/2605.27086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -71,6 +78,7 @@
 | [Unbalanced W-Flow: Unbalanced Wasserstein Drifting under Finite-Batch Marginal Fluctuations](https://arxiv.org/abs/2610.18552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unbind, Edit, Then Rebind: On Adaptive Editing for Composed Image Retrieval](https://arxiv.org/abs/2612.08640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Quantification Methods for Optimal Excitation Design in Parameter Identification](https://doi.org/10.1016/j.conengprac.2026.107133) | 2026 | Control Engineering Practice | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Uncovering the Spatiotemporal Structure of Neural Avalanches Through Optimal Transport and Dynamic Time Warping](https://doi.org/10.1007/s10548-026-01286-4) | 2026 | Brain Topography | — | — | Metadata verified | metadata_api |
 | [UnDA: Unpaired Domain Alignment for Cross-Modal Knowledge Transfer in Medical Imaging](https://arxiv.org/abs/2607.21546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Underdamped Stochastic Optimal Transport with Landauer boundary conditions: machine learning and analytical solution](https://arxiv.org/abs/2610.41599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding and Mitigating Representation Drift of Code Models under Software Distribution Shifts](https://arxiv.org/abs/2611.37111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -168,6 +176,7 @@
 | [Well-Posedness of Semimartingale Optimal Transport with Partial Marginal Constraints for Model Calibration](https://arxiv.org/abs/2611.17902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WeNLEX: Weakly Supervised Natural Language Explanations for Multilabel Chest X-ray Classification](https://arxiv.org/abs/2603.18752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Does Fréchet Distance Measure? A Directional Decomposition](https://arxiv.org/abs/2610.05518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Is Arithmetic Exchange Geometry? Part III — Infinite Galois Exchange Geometry: Arithmetic Cancellation, Dark-Mode Localization, and Spectral Criticality](https://doi.org/10.5281/zenodo.25116515) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [What Should an Experiment Measure? Combining a Short-Term Experiment with Confounded Observational Data to Identify Long-Term Treatment Effects](https://arxiv.org/abs/2611.30599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When and How Long? The Readout-Mediator Angle in Temporal Reasoning](https://arxiv.org/abs/2605.29126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Are Two SAE Latents the Same Feature?](https://arxiv.org/abs/2611.05655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [RepSFNet : A Single Fusion Network with Structural Reparameterization for Crowd Counting](https://doi.org/10.1109/avss65446.2025.11149882) | 2025 | IEEE International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimal Transport for Efficient, Unsupervised Anomaly Detection on Industrial Data](https://doi.org/10.1109/bigdata62323.2024.10825081) | 2024 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reflected Schrödinger Bridge for Constrained Generative Modeling](https://arxiv.org/abs/2401.03228) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diffusion Bridge Mixture Transports, Schrödinger Bridge Problems and Generative Modeling](https://arxiv.org/abs/2304.00917) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving and generalizing flow-based generative models with minibatch optimal transport](https://arxiv.org/abs/2302.00482) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Training-free Linear Image Inverses via Flows](https://arxiv.org/abs/2310.04432) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncovering Challenges of Solving the Continuous Gromov-Wasserstein Problem](https://arxiv.org/abs/2303.05978) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual Diffusion Implicit Bridges for Image-to-Image Translation](https://arxiv.org/abs/2203.08382) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flow Matching for Generative Modeling](https://arxiv.org/abs/2210.02747) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow](https://arxiv.org/abs/2209.03003) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Schrödinger Bridge between Gaussian Measures has a Closed Form](https://arxiv.org/abs/2202.05722) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Free Lunch for Few-shot Learning: Distribution Calibration](https://arxiv.org/abs/2101.06395) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

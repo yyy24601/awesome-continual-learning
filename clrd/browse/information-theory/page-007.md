@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Variational Distillation for Multi-View Learning](https://arxiv.org/abs/2206.09548) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Graph Generator for Multi-View Graph Clustering](https://arxiv.org/abs/2210.07011) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VIBUS: Data-efficient 3D Scene Parsing with VIewpoint Bottleneck and Uncertainty-Spectrum Modeling](https://arxiv.org/abs/2210.11472) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision-Based Manipulators Need to Also See from Their Hands](https://arxiv.org/abs/2203.12677) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Visualizing Information Bottleneck through Variational Inference](https://arxiv.org/abs/2212.12667) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Visual Perturbation-aware Collaborative Learning for Overcoming the Language Prior Problem](https://arxiv.org/abs/2207.11850) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

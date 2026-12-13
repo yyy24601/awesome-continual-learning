@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ViMedCSS: A Vietnamese Medical Code-Switching Speech Dataset &amp; Benchmark](https://doi.org/10.63317/58uwrquo3znb) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision-language anchored unsupervised domain adaptation for farmland semantic segmentation](https://doi.org/10.6084/m9.figshare.35251911) | 2026 | Figshare | — | — | Conflict | metadata_api |
+| [Vision-language anchored unsupervised domain adaptation for farmland semantic segmentation](https://doi.org/10.1080/17538947.2026.2763207) | 2026 | International Journal of Digital Earth | — | — | Conflict | metadata_api |
+| [Vision-language classification of Torsades de Pointes risk from pseudo-coloured ECG images: do T-wave morphology and colour context help or hinder?](https://arxiv.org/abs/2611.01921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision-Language-Guided Pseudo-Labels for Unsupervised Domain Adaptation in Semantic Segmentation for Waste Sorting](https://arxiv.org/abs/2609.00898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision Transformer-Conditioned UNet for Domain-Adaptive Semantic Segmentation](https://arxiv.org/abs/2605.16393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Visual Prompting Meets Feature Reconstruction-Based Anomaly Detection with Dual-Teacher Supervision](https://arxiv.org/abs/2606.09670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VLA-REPLICA: A Low-Cost, Reproducible Benchmark for Real-World Evaluation of Vision-Language-Action Models](https://arxiv.org/abs/2605.20774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VT-DUDA: Visual Token Conditioning for Diffusion-guided Unsupervised Domain Adaptation](https://arxiv.org/abs/2606.21700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VTF900: A 900-Subject Visible-Thermal Face Recognition Dataset and Benchmark](https://arxiv.org/abs/2610.24832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Bridging Clinical Narratives and ACR Appropriateness Guidelines: A Multi-Agent RAG System for Medical Imaging Decisions](https://arxiv.org/abs/2510.04969) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Contrastive Learning and Domain Adaptation: Theoretical Perspective and Practical Application](https://arxiv.org/abs/2502.00052) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Data Gaps of Rare Conditions in ICU: A Multi-Disease Adaptation Approach for Clinical Prediction](https://arxiv.org/abs/2507.06432) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging Domain Adaptation and Graph Neural Networks: A Tensor-Based Framework for Effective Label Propagation](https://arxiv.org/abs/2502.08505) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging Simulation and Experiment: A Self-Supervised Domain Adaptation Framework for Concrete Damage Classification](https://doi.org/10.1016/j.aei.2025.104125) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging simulation and reality in subsurface radar-based sensing: physics-guided hierarchical domain adaptation with deep adversarial learning](https://arxiv.org/abs/2512.17831) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging Source and Target Domains via Link Prediction for Unsupervised Domain Adaptation on Graphs](https://arxiv.org/abs/2505.24055) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging Synthetic and Real-World Domains: A Human-in-the-Loop Weakly-Supervised Framework for Industrial Toxic Emission Segmentation](https://arxiv.org/abs/2507.22002) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging Synthetic-to-Real Gaps: Frequency-Aware Perturbation and Selection for Single-shot Multi-Parametric Mapping Reconstruction](https://arxiv.org/abs/2503.03475) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging the Domain Gap in Equation Distillation with Reinforcement Feedback](https://arxiv.org/abs/2505.15572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

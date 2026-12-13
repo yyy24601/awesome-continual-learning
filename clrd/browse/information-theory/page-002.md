@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Flexible Variational Information Bottleneck: Achieving Diverse Compression with a Single Training](https://doi.org/10.1016/j.neucom.2025.130198) | 2025 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Graph Information Bottleneck for Remote Sensing Segmentation](https://doi.org/10.1016/j.neucom.2025.131662) | 2025 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving Numerical Stability of Normalized Mutual Information Estimator on High Dimensions](https://doi.org/10.1109/lsp.2025.3588026) | 2025 | IEEE Signal Processing Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MEDL-DDI: Example-Driven Learning With Multi-Source Features for Predicting Drug-Drug Interaction](https://doi.org/10.1109/jbhi.2025.3648723) | 2025 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [Optimizing Feature Interaction via Information Bottleneck for CTR Prediction](https://doi.org/10.1109/tcss.2025.3635214) | 2025 | IEEE Transactions on Computational Social Systems | C | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Massive MIMO CSI Feedback with Spiking Neural Networks](https://arxiv.org/abs/2605.12434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mean Masked Autoencoder with Flow-Mixing for Encrypted Traffic Classification](https://arxiv.org/abs/2603.29537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedProbCLIP: Probabilistic Adaptation of Vision-Language Foundation Model for Reliable Radiograph-Report Retrieval](https://arxiv.org/abs/2602.16019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MemCoRe: Recovering Evidence from Progressively Compressed Factual Knowledge for Agent Memory](https://arxiv.org/abs/2602.07885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MemNovo: Look Back at the Spectrum for Balanced De Novo Peptide Sequencing from Mass Spectrometry](https://doi.org/10.1145/3770855.3818848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

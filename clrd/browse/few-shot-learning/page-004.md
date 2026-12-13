@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Benchmarking Open-Source Large Language Models for Persian in Zero-Shot and Few-Shot Learning](https://arxiv.org/abs/2510.12807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Vision-Language and Multimodal Large Language Models in Zero-shot and Few-shot Scenarios: A study on Christian Iconography](https://arxiv.org/abs/2509.18839) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Class Tokens: LLM-guided Dominant Property Mining for Few-shot Classification](https://arxiv.org/abs/2507.20511) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond CLIP Generalization: Against Forward&amp;Backward Forgetting Adapter for Continual Learning of Vision-Language Models](https://arxiv.org/abs/2505.07690) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Scale: Small Language Models are Comparable to GPT-4 in Mental Health Understanding](https://arxiv.org/abs/2507.08031) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bit-Width-Aware Design Environment for Few-Shot Learning on Edge AI Hardware](https://doi.org/10.1109/iscas56072.2025.11044227) | 2025 | IEEE International Symposium on Circuits and Systems (ISCAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BoostStep: Boosting mathematical capability of Large Language Models via improved single-step reasoning](https://arxiv.org/abs/2501.03226) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Improving Audio Classification by Transitioning from Zero- to Few-Shot](https://arxiv.org/abs/2507.20036) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Fungi Prototype Representations for Few-Shot Classification](https://arxiv.org/abs/2509.11020) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Instruct Models for Free: A Study on Partial Adaptation](https://arxiv.org/abs/2504.11626) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In-Context and Few-Shots Learning for Forecasting Time Series Data based on Large Language Models](https://arxiv.org/abs/2512.07705) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In-Context Iterative Policy Improvement for Dynamic Manipulation](https://arxiv.org/abs/2508.15021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inferring Questions from Programming Screenshots](https://doi.org/10.1109/msr66628.2025.00111) | 2025 | IEEE/ACM 22nd International Conference on Mining Software Repositories (MSR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [In-N-On: Scaling Egocentric Manipulation with in-the-wild and on-task Data](https://arxiv.org/abs/2511.15704) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

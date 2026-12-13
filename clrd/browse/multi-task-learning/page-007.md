@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A comparison of regression models for static and dynamic prediction of a prognostic outcome during admission in electronic health care records](https://arxiv.org/abs/2405.01986) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comprehensive Evaluation of Large Language Models on Aspect-Based Sentiment Analysis](https://arxiv.org/abs/2412.02279) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Acquiring Pronunciation Knowledge from Transcribed Speech Audio via Multi-task Learning](https://arxiv.org/abs/2409.09891) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AdapMTL: Adaptive Pruning Framework for Multitask Learning Model](https://doi.org/10.1145/3664647.3681426) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapted Swin Transformer-based Real-Time Plasma Shape Detection and Control in HL-3](https://arxiv.org/abs/2407.14232) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Feature Fusion Neural Network for Glaucoma Segmentation on Unseen Fundus Images](https://arxiv.org/abs/2404.02084) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive multi-gradient methods for quasiconvex vector optimization and applications to multi-task learning](https://arxiv.org/abs/2402.06224) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Integrating knowledge bases to improve coreference and bridging resolution for the chemical domain](https://arxiv.org/abs/2404.10696) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IntentRec: Predicting User Session Intent with Hierarchical Multi-Task Learning](https://arxiv.org/abs/2408.05353) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interact with me: Joint Egocentric Forecasting of Intent to Interact, Attitude and Social Actions](https://arxiv.org/abs/2412.16698) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InternLM-Math: Open Math Large Language Models Toward Verifiable Reasoning](https://arxiv.org/abs/2402.06332) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpetable Target-Feature Aggregation for Multi-Task Learning based on Bias-Variance Analysis](https://arxiv.org/abs/2406.07991) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interplay of Machine Translation, Diacritics, and Diacritization](https://arxiv.org/abs/2404.05943) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpretable Multi-task Learning with Shared Variable Embeddings](https://arxiv.org/abs/2405.06330) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

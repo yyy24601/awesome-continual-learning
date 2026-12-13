@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Semantic-guided dual-space adversarial graph neural network for unsupervised domain adaptation on heterogeneous graphs](https://doi.org/10.1016/j.asoc.2026.116973) | 2026 | Applied Soft Computing | — | — | Metadata verified | metadata_api |
+| [Semantic Prism: Generative Segmentation with an Explicit Semantic-Image Interface](https://arxiv.org/abs/2608.11537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantics of Subterfuge: Benchmarking Legal Deception Detection Against General-domain State-of-the-Art](https://arxiv.org/abs/2607.29066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SensorWF: A FAIR Generalizable Workflow Framework for Scientific Time-Series Analysis](https://arxiv.org/abs/2609.21110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SepLo-GCN: An open set domain adaptation for gas insulated switchgear partial discharge diagnosis](https://doi.org/10.1016/j.epsr.2026.114697) | 2026 | Electric Power Systems Research | — | — | Metadata verified | metadata_api |
+| [SERA: Unsupervised domain adaptation via spectral-reference-guided feature recalibration and semantic–spectral target sample selection](https://doi.org/10.1016/j.dsp.2026.106645) | 2026 | Digital Signal Processing | — | — | Metadata verified | metadata_api |
+| [SerpentFlow: Generative Unpaired Domain Alignment via Shared-Structure Decomposition](https://arxiv.org/abs/2601.01979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Severity-Channel Conditioning: An Injection-Level Study for Consumer-Device Deblurring](https://arxiv.org/abs/2610.24599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SFDATrack: Generalized Source-Free Domain Adaptive Tracking Under Adverse Weather Conditions](https://arxiv.org/abs/2607.00369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SfMamba: Efficient Source-Free Domain Adaptation via Selective Scan Modeling](https://arxiv.org/abs/2601.08608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [VBFDD-Agent for Electric Vehicle Battery Fault Detection and Diagnosis: Descriptive Text Modeling of Battery Digital Signals](https://arxiv.org/abs/2605.20742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VCG: A Multimodal Retrieval Framework for E-Commerce Video Feeds under Extreme Cold-Start Conditions](https://arxiv.org/abs/2606.19627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VesselGDA: Hierarchical Structural Adaptation with Graph-Based Topology Reasoning for Source-Free Cross-Domain Vessel Segmentation](https://arxiv.org/abs/2612.02073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViMedCSS: A Vietnamese Medical Code-Switching Speech Dataset &amp; Benchmark](https://doi.org/10.63317/58uwrquo3znb) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision-language anchored unsupervised domain adaptation for farmland semantic segmentation](https://doi.org/10.6084/m9.figshare.35251911) | 2026 | Figshare | — | — | Conflict | metadata_api |
-| [Vision-language anchored unsupervised domain adaptation for farmland semantic segmentation](https://doi.org/10.1080/17538947.2026.2763207) | 2026 | International Journal of Digital Earth | — | — | Conflict | metadata_api |
-| [Vision-language classification of Torsades de Pointes risk from pseudo-coloured ECG images: do T-wave morphology and colour context help or hinder?](https://arxiv.org/abs/2611.01921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision-Language-Guided Pseudo-Labels for Unsupervised Domain Adaptation in Semantic Segmentation for Waste Sorting](https://arxiv.org/abs/2609.00898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision Transformer-Conditioned UNet for Domain-Adaptive Semantic Segmentation](https://arxiv.org/abs/2605.16393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Visual Prompting Meets Feature Reconstruction-Based Anomaly Detection with Dual-Teacher Supervision](https://arxiv.org/abs/2606.09670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

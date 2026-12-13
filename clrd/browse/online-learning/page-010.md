@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Online learning in idealized ocean gyres](https://doi.org/10.1029/2024ms004883) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online learning in motion modeling for intra-interventional image sequences](https://doi.org/10.1007/978-3-031-72069-7_66) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning of Continuous Signed Distance Fields Using Piecewise Polynomials](https://arxiv.org/abs/2401.07698) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning of Decision Trees with Thompson Sampling](https://arxiv.org/abs/2404.06403) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online learning of eddy-viscosity and backscattering closures for geophysical turbulence using ensemble Kalman inversion](https://arxiv.org/abs/2409.04985) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning Of Expanding Graphs](https://arxiv.org/abs/2409.08660) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Learning of Halfspaces with Massart Noise](https://arxiv.org/abs/2405.12958) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Human Constraints from Feedback in Shared Autonomy](https://arxiv.org/abs/2403.02974) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning of Joint-Muscle Mapping Using Vision in Tendon-driven Musculoskeletal Humanoids](https://doi.org/10.1109/lra.2018.2789849) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online learning of Koopman operator using streaming data from different dynamical regimes](https://doi.org/10.1016/j.ifacol.2024.12.016) | 2024 | IFAC-PapersOnLine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -197,10 +204,3 @@
 | [Deterministic Online Classification: Non-iteratively Reweighted Recursive Least-Squares for Binary Class Rebalancing](https://arxiv.org/abs/2301.09230) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DualSlide: Global-to-Local Sketching Interface for Slide Content and Layout Design](https://arxiv.org/abs/2304.12506) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Deep Learning LES Closures: Online Optimization With Embedded DNS](https://arxiv.org/abs/2303.02338) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Regret Analysis of Safe Distributed Online Optimization for Convex and Non-convex Problems](https://arxiv.org/abs/2302.12320) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Online Learning with Memory via Frank-Wolfe Optimization: Algorithms with Bounded Dynamic Regret and Applications to Control](https://arxiv.org/abs/2301.00497) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Real Time Recurrent Learning through combined activity and parameter sparsity](https://arxiv.org/abs/2303.05641) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enabling Low-Overhead Over-the-Air Synchronization Using Online Learning](https://arxiv.org/abs/2303.01084) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ensemble Gaussian Processes for Adaptive Autonomous Driving on Multi-friction Surfaces](https://arxiv.org/abs/2303.13694) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimation of Scalar Field Distribution in the Fourier Domain](https://arxiv.org/abs/2303.15700) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ETLP: Event-based Three-factor Local Plasticity for online learning with neuromorphic hardware](https://doi.org/10.1088/2634-4386/ad6733) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

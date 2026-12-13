@@ -10,6 +10,7 @@
 | [Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning](https://doi.org/10.21437/interspeech.2026-2567) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CORAL: Scalable Multi-Task Robot Learning via LoRA Experts](https://doi.org/10.1109/iros61738.2026.11777565) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Crab$^{+}$: A Scalable and Unified Audio-Visual Scene Understanding Model with Explicit Cooperation](https://doi.org/10.1109/tpami.2026.3759299) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
+| [JIT-MTL: Just-in-Time Defect Localization and Prediction with Multi-Task Learning](https://doi.org/10.1145/3797269) | 2026 | ACM Transactions on Software Engineering and Methodology | A | — | Metadata verified | metadata_api |
 | [Learning Feature Encoder with Synthetic Anomalies for Weakly Supervised Graph Anomaly Detection](https://doi.org/10.1109/tkde.2026.3656821) | 2026 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MATS: A novel multi-modality multi-task learning framework for 3D perception in autonomous driving](https://doi.org/10.1109/tmm.2026.3732956) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RobuMTL: Enhancing Multi-Task Learning Robustness Against Weather Conditions](https://doi.org/10.1109/wacv61042.2026.00542) | 2026 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Generative Evolutionary Design of Voxel-Based Soft Robots with Provable Optimality](https://arxiv.org/abs/2609.29491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeoFormer: A Lightweight Swin Transformer for Joint Building Height and Footprint Estimation from Sentinel Imagery](https://arxiv.org/abs/2602.09932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Glass Surface Detection Grounded in 3D Visual Geometry](https://arxiv.org/abs/2608.26752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GMF-EDPS: Emotion-Guided Decision Prediction from Physiological Signals via Gated Multimodal Fusion](https://doi.org/10.21203/rs.3.rs-11469010/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Transforming Multimodal Models into Action Models for Radiotherapy](https://arxiv.org/abs/2502.04408) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TransMatch: A Transfer-Learning Framework for Defect Detection in Laser Powder Bed Fusion Additive Manufacturing](https://arxiv.org/abs/2509.01754) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TransNet: Transfer Knowledge for Few-shot Knowledge Graph Completion](https://arxiv.org/abs/2504.03720) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tratto: A Neuro-Symbolic Approach to Deriving Axiomatic Test Oracles](https://arxiv.org/abs/2504.04251) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TrumorGPT: Graph-Based Retrieval-Augmented Large Language Model for Fact-Checking](https://doi.org/10.1109/tai.2025.3567369) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TS-HINT: Enhancing Semiconductor Time Series Regression Using Attention Hints From Large Language Model Reasoning](https://arxiv.org/abs/2512.05419) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TULIP: Towards Unified Language-Image Pretraining](https://arxiv.org/abs/2503.15485) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -54,7 +58,7 @@
 | [A Few-Shot Approach for Relation Extraction Domain Adaptation using Large Language Models](https://arxiv.org/abs/2408.02377) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Few Shot Learning Scheme for Quantum Natural Language Processing](https://arxiv.org/abs/2410.01832) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agile gesture recognition for low-power applications: customisation for generalisation](https://arxiv.org/abs/2403.15421) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Large Encoder-Decoder Family of Foundation Models For Chemical Language](https://doi.org/10.1038/s42004-025-01585-0) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Large Encoder-Decoder Family of Foundation Models For Chemical Language](https://doi.org/10.1038/s42004-025-01585-0) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [A Little Leak Will Sink a Great Ship: Survey of Transparency for Large Language Models from Start to Finish](https://arxiv.org/abs/2403.16139) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [All in One and One for All: A Simple yet Effective Method towards Cross-domain Graph Pretraining](https://doi.org/10.1145/3637528.3671913) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [All You Need in Knowledge Distillation Is a Tailored Coordinate System](https://arxiv.org/abs/2412.09388) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Enhancing Code Translation in Language Models with Few-Shot Learning via Retrieval-Augmented Generation](https://arxiv.org/abs/2407.19619) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Few-Shot Classification without Forgetting through Multi-Level Contrastive Constraints](https://arxiv.org/abs/2409.11286) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Few-Shot Image Classification through Learnable Multi-Scale Embedding and Attention Mechanisms](https://doi.org/10.1016/j.neunet.2025.107339) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Few-Shot Learning with Integrated Data and GAN Model Approaches](https://arxiv.org/abs/2411.16567) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Image Retrieval : A Comprehensive Study on Photo Search using the CLIP Mode](https://arxiv.org/abs/2401.13613) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Information Maximization with Distance-Aware Contrastive Learning for Source-Free Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2403.01966) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing LLM-Based Text Classification in Political Science: Automatic Prompt Optimization and Dynamic Exemplar Selection for Few-Shot Learning](https://arxiv.org/abs/2409.01466) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Quantifying and Auditing LLM Evaluation via Positive--Unlabeled Learning](https://arxiv.org/abs/2606.19057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantifying Annotation Agreement in Object Detection with Optimal Transport](https://arxiv.org/abs/2610.19912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantifying Entanglement via Quantum Wasserstein Distances](https://arxiv.org/abs/2606.04969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantifying internal variability in large-ensemble climate data with the Wasserstein distance](https://arxiv.org/abs/2608.14455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying research uniqueness with Unbalanced Optimal Transport: Case studies of ten leading universities in neuroscience](https://arxiv.org/abs/2610.17997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantile-Coupled Flow Matching for Distributional Reinforcement Learning](https://arxiv.org/abs/2605.08515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantile optimization in semidiscrete optimal transport](https://arxiv.org/abs/2602.10515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -103,6 +107,8 @@
 | [Robust Cross-Modal Foundation Model Perception for Underwater Robots under Degraded Visual Conditions](https://arxiv.org/abs/2608.19710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Generalization with Adaptive Optimal Transport Priors for Decision-Focused Learning](https://arxiv.org/abs/2602.01427) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Learning Meets Quasar-Convex Optimization: Inexact High-Order Proximal-Point Methods](https://arxiv.org/abs/2605.08474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Motor Decoding Using Distribution Alignment Without Recalibrating Intracortical Brain–Computer Interfaces](https://doi.org/10.1109/tcds.2026.3697804) | 2026 | IEEE Transactions on Cognitive and Developmental Systems | — | — | Metadata verified | metadata_api |
+| [Robustness of the Sinkhorn-Knopp Algorithm to Information Degradation in Visual Localization Tasks](https://doi.org/10.31861/bmj2026.02.10) | 2026 | Bukovinian Mathematical Journal | — | — | Metadata verified | metadata_api |
 | [Robust OT-Guided Generative Residual Domain Adaptation for Bike-Sharing Demand Prediction under Temporal Domain Shift](https://arxiv.org/abs/2605.23115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Reasoning via Dynamic Token Selection for Distribution-Aligned Self-Distillation](https://arxiv.org/abs/2606.00628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Risk Under Evolving Uncertainty: A Wasserstein Counterpart of the Entropic Value-at-Risk](https://arxiv.org/abs/2608.19073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Sharp local sparsity of regularized optimal transport](https://arxiv.org/abs/2604.00843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sharp mediation analysis with recanting witnesses](https://arxiv.org/abs/2612.15458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Sharp $O(1/k)$ convergence rate for the Sinkhorn algorithm via a local analysis](https://arxiv.org/abs/2606.28973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sharp Sobolev inequalities on minimal immersions via optimal transport](https://arxiv.org/abs/2610.13052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sharp Stability of Brenier Potentials and its Link to Poincaré Inequalities](https://doi.org/10.24350/cirm.v.20550003) | 2026 | Centre International de Rencontres Mathématiques | — | — | Metadata verified | metadata_api |
-| [Sieve Estimation of Optimal Transport Maps from Paired Data in Gaussian Spaces](https://arxiv.org/abs/2609.09089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SIGMA: Bridging Structural and Distributional Gaps for Vision Foundation Model Adaptation](https://arxiv.org/abs/2605.27893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Signal Reshaping for GRPO in Weak-Feedback Agentic Code Repair](https://arxiv.org/abs/2605.07276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Signed Wasserstein distance for room impulse response comparison](https://arxiv.org/abs/2610.31596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

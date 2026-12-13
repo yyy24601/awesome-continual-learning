@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Communication-Efficient Personalized Federated Learning via Layer-Wise Multi-Threshold Random Sketching](https://doi.org/10.1016/j.inffus.2026.105054) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
+| [Communication-Efficient Quantum Federated Learning over Large-Scale Wireless Networks](https://arxiv.org/abs/2603.01222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Learning Co-Design for Pinching-Antenna-Assisted Federated Learning in Heterogeneous Wireless Networks](https://arxiv.org/abs/2611.13987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparative study of global pooling for pre-departure ship fuel consumption prediction: Advantages over per-ship and adaptation-based approaches](https://arxiv.org/abs/2611.03015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Complexity and Scale in AI-Assisted Workflow Management: A Federated Learning Case Study](https://arxiv.org/abs/2606.18425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -43,6 +45,7 @@
 | [CRAD: Class-wise Reliability-Aware Distillation for Decentralized Heterogeneous Federated Learning](https://arxiv.org/abs/2609.00446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRAFT: Conflict-Resolved Aggregation for Federated Training](https://arxiv.org/abs/2605.21317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRIP: Channel Level Representation Injection for Personalized One-Shot Federated Learning](https://arxiv.org/abs/2608.02222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Crop Yield Prediction Model for Agriculture Using Federated Learning](https://doi.org/10.51584/ijrias.2026.11110119) | 2026 | International Journal of Research and Innovation in Applied Science | — | — | Metadata verified | metadata_api |
 | [CroSatFL: Energy-Efficient Federated Learning with Cross-Aggregation for Satellite Edge Computing](https://arxiv.org/abs/2604.15779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Attack Robust Aggregation for Federated Learning](https://arxiv.org/abs/2611.26731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CSDD: Class-wise Shapley Contribution Dispersion for Free-Rider Defense in Federated Classification](https://arxiv.org/abs/2612.01544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Enhancing Gradient Inversion Attacks in Federated Learning via Hierarchical Feature Optimization](https://arxiv.org/abs/2604.00955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Multimodal Emotion Recognition with Swin Transformers and Dynamic Weighted Gating for Federated Learning on Edge Devices](https://doi.org/10.1109/codit70676.2026.11630900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Privacy in Federated Learning via Dual Obfuscation of Gradients and Training Images](https://arxiv.org/abs/2608.19650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Robustness of Federated Learning via Server Learning](https://arxiv.org/abs/2604.03226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Entropy-Guided Tensor Compression for Multimodal Federated Learning on Edge Devices](https://arxiv.org/abs/2607.06651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Entropy-Regularized Probabilistic Gates for Sparse Model Discovery in Scarce-Data Federated Learning](https://arxiv.org/abs/2607.00275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

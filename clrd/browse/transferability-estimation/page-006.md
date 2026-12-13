@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sequential Transfer Machine Learning in Networks: Measuring the Impact of Data and Neural Net Similarity on Transferability](https://arxiv.org/abs/2003.13070) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SimEx: Express Prediction of Inter-dataset Similarity by a Fleet of Autoencoders](https://arxiv.org/abs/2001.04893) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Small Signal Analysis of SQUID Direct Readout Schemes](https://doi.org/10.1016/j.physc.2019.1353590) | 2020 | Physica C: Superconductivity and its Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Task-similarity Aware Meta-learning through Nonparametric Kernel Regression](https://arxiv.org/abs/2006.07212) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The curious case of developmental BERTology: On sparsity, transfer learning, generalization and the brain](https://arxiv.org/abs/2007.03774) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -28,8 +30,6 @@
 | [Graph-based fine-grained model selection for multi-source domain](https://link.springer.com/article/10.1007/s10044-023-01176-6) | 2023 (hint) | Unknown | — | — | Candidate | — |
 | [Identifying Useful Learnwares for Heterogeneous Label Spaces](https://proceedings.mlr.press/v202/guo23l/guo23l.pdf) | 2023 (hint) | Unknown | — | — | Candidate | — |
 | [Learning to Select Pre-trained Deep Representations with Bayesian Evidence Framework](https://openaccess.thecvf.com/content_cvpr_2016/papers/Kim_Learning_to_Select_CVPR_2016_paper.pdf) | 2016 (hint) | Unknown | — | — | Candidate | — |
-| [Quick-Tune: Quickly Learning Which Pretrained Model to Finetune and How](https://arxiv.org/abs/2306.03828) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Ranking and rejecting of pre-trained deep neural networks in transfer learning based on separation index](https://arxiv.org/abs/2012.13717) | 2020 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
 | [Ranking and Tuning Pre-trained Models: A New Paradigm for Exploiting Model Hubs](https://www.jmlr.org/papers/volume23/21-1251/21-1251.pdf) | 2022 (hint) | Unknown | — | — | Candidate | — |
 | [Towards Estimating Transferability using Hard Subsets](https://arxiv.org/abs/2301.06928) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
 | [Towards Robust Multi-Modal Reasoning via Model Selection](https://arxiv.org/abs/2310.08446) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate | — |

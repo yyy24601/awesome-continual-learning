@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Empirical Bayesian Multi-Bandit Learning](https://arxiv.org/abs/2510.26284) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EndoARSS: Adapting Spatially-Aware Foundation Model for Efficient Activity Recognition and Semantic Segmentation in Endoscopic Surgery](https://arxiv.org/abs/2506.06830) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [End-to-end Acoustic-linguistic Emotion and Intent Recognition Enhanced by Semi-supervised Learning](https://arxiv.org/abs/2507.07806) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [End-to-End Multi-Task Policy Learning from NMPC for Quadruped Locomotion](https://arxiv.org/abs/2505.08574) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy Injection Identification enabled Disaggregation with Deep Multi-Task Learning](https://doi.org/10.1145/3744255.3798113) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Entity Aware Machine Translation with Multi-task Learning](https://arxiv.org/abs/2506.18318) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Learning Path Recommendation via Multi-task Learning](https://arxiv.org/abs/2507.05295) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Multi-Task Learning with Multi-Annotation Triplet Loss for Improved Object Detection](https://doi.org/10.1109/igarss55030.2025.11242980.) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multitask LSTM for Arboviral Outbreak Prediction Using Public Health Data](https://arxiv.org/abs/2505.04566) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Multi-Agent Reinforcement Learning via Skill Graphs](https://arxiv.org/abs/2507.06690) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multitask Multimodal Self-Supervised Learning for Medical Images](https://arxiv.org/abs/2510.23325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-task Offline Reinforcement Learning for Online Advertising in Recommender Systems](https://doi.org/10.1145/3711896.3737250) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-task Online Learning for Probabilistic Load Forecasting](https://arxiv.org/abs/2502.04163) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-task parallelism for robust pre-training of graph foundation models on multi-source, multi-fidelity atomistic modeling data](https://arxiv.org/abs/2506.21788) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

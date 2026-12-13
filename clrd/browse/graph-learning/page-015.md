@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Structured Sequence Modeling with Graph Convolutional Recurrent Networks](https://arxiv.org/abs/1612.07659) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SyncSpecCNN: Synchronized Spectral CNN for 3D Shape Segmentation](https://arxiv.org/abs/1612.00606) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Graph Auto-Encoders](https://arxiv.org/abs/1611.07308) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerated filtering on graphs using Lanczos method](https://arxiv.org/abs/1509.04537) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Convolutional Networks on Graph-Structured Data](https://arxiv.org/abs/1506.05163) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gated Graph Sequence Neural Networks](https://arxiv.org/abs/1511.05493) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

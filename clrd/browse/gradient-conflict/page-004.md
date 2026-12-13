@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Objective Optimization Under Uncertainty of Part Quality in Fused Filament Fabrication](https://doi.org/10.1115/1.4053181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Objective Optimization with Quantum-Annealing-Inspired Algorithms](https://arxiv.org/abs/2604.26477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-objective probabilistic forecast combination for inventory demand](https://arxiv.org/abs/2606.04900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Objective Reference-Aligned Machine Unlearning](https://arxiv.org/abs/2606.00399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Objective RIS Deployment Optimization for Physical Layer Security in ISAC Networks](https://arxiv.org/abs/2604.20537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Objective Scheduling of LLM-Based Multi-Agent Workflows in Cloud Computing](https://arxiv.org/abs/2611.13740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Objective Transmission Line Switching Based on NSGA-III Considering the Trade-off between Fault Current and Contingency Overload](https://doi.org/10.5370/kiee.2026.75.12.3299) | 2026 | The Transactions of The Korean Institute of Electrical Engineers | — | — | Metadata verified | metadata_api |
+| [Multi-Party Multi-Objective Optimization as Consensus Search: Runtime Analysis of Cross-Party Recombination](https://arxiv.org/abs/2605.17454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-scenario multi-objective optimization of coupled stack structure and operating conditions for vanadium redox flow batteries under a rated-power constraint](https://doi.org/10.1039/d6sc07267d) | 2026 | Chemical Science | — | — | Metadata verified | metadata_api |
 | [Multi-Task Optimization over Networks of Tasks](https://arxiv.org/abs/2604.21991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Muscle Coactivation in the Sky: Geometry and Pareto Optimality of Energy vs. Aerodynamic Promptness and Multirotors as Variable Stiffness Actuators](https://doi.org/10.1109/icuas69441.2026.11598607) | 2026 | International Conference on Unmanned Aircraft Systems (ICUAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Narrowing the Complexity Gap in the Evaluation of Large Language Models](https://arxiv.org/abs/2602.18928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -185,6 +194,7 @@
 | [Supervised Metric Regularization Through Alternating Optimization for Multi-Regime Physics-Informed Neural Networks](https://arxiv.org/abs/2602.09980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Supervised Semantic Differential for Cross-Cultural Concept Analysis: A Case Study of Human Affect](https://arxiv.org/abs/2605.28225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SURF: Steering the Scalarization Weight to Uniformly Traverse the Pareto Front](https://arxiv.org/abs/2605.20619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Surrogate-assisted multi-objective optimization and design of a compact triple band-notched UWB monopole microstrip filtenna](https://doi.org/10.1038/s41598-026-82889-6) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Surrogate Ensemble in Expensive Multi-Objective Optimization via Deep Q-Learning](https://arxiv.org/abs/2602.00540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Suspicious Alignment of SGD: A Fine-Grained Step Size Condition Analysis](https://arxiv.org/abs/2601.11789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sustained Gradient Alignment Mediates Subliminal Learning in a Multi-Step Setting: Evidence from MNIST Auxiliary Logit Distillation Experiment](https://arxiv.org/abs/2604.25779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [System-Level Design of Scalable Fluxonium Quantum Processors with Double-Transmon Couplers](https://arxiv.org/abs/2604.26373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tackling Failure Modes of PINNs and PIKANs Using Conflict-Free Gradients](https://arxiv.org/abs/2609.14841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tailoring Optimization Approaches with Domain Knowledge in Industry Process for Meta-heuristic Development](https://arxiv.org/abs/2611.13940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Targeting integrated daylighting comfort in deep office by multi-objective optimization using partial vertical deployment of adaptive corrugated shadings](https://doi.org/10.1016/j.enbenv.2026.02.006) | 2026 | Energy and Built Environment | — | — | Metadata verified | metadata_api |
-| [Task-Centric Policy Optimization from Misaligned Motion Priors](https://arxiv.org/abs/2601.19411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-oriented Framework for Communication-Efficient Federated Learning: From Isolated Optimization to Holistic Synergy](https://arxiv.org/abs/2609.04945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Teaching a Robot Dog New Tricks: Diverse Quadruped Skills via Combined Reinforcement and Imitation Learning with Adversarial Task Selection](https://arxiv.org/abs/2610.10601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Techno-economic optimization of a heat-pipe microreactor, part II: multi-objective optimization analysis](https://arxiv.org/abs/2601.20079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Selective Exploration for Reinforcement Learning-Guided Continuous-Discrete Flow Matching in 3D Molecular Design](https://arxiv.org/abs/2611.33417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [$\textbf{AGT$^{AO}$}$: Robust and Stabilized LLM Unlearning via Adversarial Gating Training with Adaptive Orthogonality](https://arxiv.org/abs/2602.01703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Devil Is in Gradient Entanglement: Energy-Aware Gradient Coordinator for Robust Generalized Category Discovery](https://arxiv.org/abs/2604.14176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Offline-Frontier Shift: Diagnosing Distributional Limits in Generative Multi-Objective Optimization](https://arxiv.org/abs/2602.11126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Post-Training Dilemma: Why We Should Rethink the Sequential SFT-RL Paradigm](https://arxiv.org/abs/2601.07389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

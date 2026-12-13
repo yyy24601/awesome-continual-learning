@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Interpretable Deep Learning Models for Breast Cancer Diagnosis Using Medical Imaging](https://arxiv.org/abs/2610.37026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpretable Image-Level Acne Severity Grading via EfficientNet-B0 Transfer Learning and Grad-CAM](https://arxiv.org/abs/2607.26461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpretable Patch-Based Deep Learning for Wildfire Spread Prediction from Ensemble Simulations](https://arxiv.org/abs/2609.18555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Prostate Cancer Detection using a Small Cohort of MRI Images](https://arxiv.org/abs/2603.18460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpreting Domain Adaptation in Cross-Subject EEG Classification Using Explainable AI](https://doi.org/10.5281/zenodo.25021908) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Interval and fuzzy physics-augmented neural networks (iPANN and fPANN) for uncertainty quantification and propagation in constitutive modeling](https://arxiv.org/abs/2607.20339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -160,6 +163,7 @@
 | [Multi-Scale Fruit Capsules: Dilated Convolutions and Dynamic Routing for In-the-Wild Explainable Fruit Recognition](https://arxiv.org/abs/2608.21454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Source Domain Transfer Learning for Accurate Property Prediction in Two-Dimensional Materials](https://arxiv.org/abs/2605.24455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Source Transfer Learning of Sparse Single-Index Models](https://arxiv.org/abs/2606.29658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task and Transfer Learning for Federated Learning Applications](https://doi.org/10.1109/tetci.2025.3637797) | 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | metadata_api |
 | [Multitask Conditional Generative Adversarial Network Enables Automatic Whole Knee Cartilage and Menisci Segmentation and Reliable $T_{1ρ}$ and $T_2$ Quantification Without High-Resolution Morphological Images](https://arxiv.org/abs/2610.06602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multitask Interactions in Recurrent Dynamics across 100 Cognitive Tasks](https://arxiv.org/abs/2610.33926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Multi-Task Learning for Heterogeneous Prediction from Video Game State with Transfer Learning](https://arxiv.org/abs/2607.21290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -185,6 +189,7 @@
 | [Nonparametric Kernel Regression for Coordinated Energy Storage Peak Shaving with Stacked Services](https://doi.org/10.1109/pesgm58988.2026.11693320) | 2026 | IEEE Power &amp;amp; Energy Society General Meeting (PESGM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Not as Specialized as You Think: Auditing In-Domain Retention after VLM Post-Training](https://arxiv.org/abs/2611.38139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not Just How Much, But Where: Decomposing Epistemic Uncertainty into Per-Class Contributions](https://arxiv.org/abs/2602.21160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Novel bearing fault diagnosis model for wind turbine: PSR-CNN-DLSTM combined with transfer learning](https://doi.org/10.1016/j.cjme.2025.100204) | 2026 | Chinese Journal of Mechanical Engineering | — | — | Metadata verified | metadata_api |
 | [NPDR Detection System Using Deep Learning](https://doi.org/10.5281/zenodo.25080034) | 2026 | International Journal of Advance Engineering and Research Development | — | — | Metadata verified | metadata_api |
 | [Object Detection Using Quantum Transfer Learning](https://arxiv.org/abs/2609.15394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ODELoRA: Training Low-Rank Adaptation by Solving Ordinary Differential Equations](https://arxiv.org/abs/2602.07479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Open-Source Reproduction and Explainability Analysis of Corrective Retrieval Augmented Generation](https://arxiv.org/abs/2603.16169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Operation-aware Multimodal Clinical Decision Support System for ICU Discharge Risk Assessment](https://arxiv.org/abs/2611.11960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Operon-aware graph models for bacterial stress dynamics, epistasis, and cross-species benchmarking](https://arxiv.org/abs/2612.07818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Optimal Transfer Learning for Human Preference Scores from Heterogeneous Machine Judges with Application to LLM Rankings](https://arxiv.org/abs/2612.10590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal transport meets speech: a tutorial review](https://arxiv.org/abs/2609.31787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimized Car Damage Detection Using CNN and Object Detection Model](https://doi.org/10.1109/iccike58312.2023.10131804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing Coverage and Difficulty in Reinforcement Learning for Quiz Composition](https://arxiv.org/abs/2603.27695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing Spectral Prediction in MXene-Based Metasurfaces Through Multi-Channel Spectral Refinement and Savitzky-Golay Smoothing](https://arxiv.org/abs/2602.08406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

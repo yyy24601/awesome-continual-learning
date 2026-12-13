@@ -4,12 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DBCT-Net: a lightweight dual-branch CNN–transformer network for efficient chest X-ray lung disease classification](https://doi.org/10.3389/fmed.2026.2025640) | 2026 | Frontiers in Medicine | — | — | Metadata verified | metadata_api |
+| [DBGL: Decay-aware Bipartite Graph Learning for Irregular Medical Time Series Classification](https://arxiv.org/abs/2604.11842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DBHiCo: Dual-Branch Hierarchical Contrastive Learning for MRI Image Classification](https://arxiv.org/abs/2611.19511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DDCL: Deep Dual Competitive Learning: A Differentiable End-to-End Framework for Unsupervised Prototype-Based Representation Learning](https://arxiv.org/abs/2604.01740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Debate to Align: Reliable Entity Alignment through Two-Stage Multi-Agent Debate](https://arxiv.org/abs/2604.13551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decision Boundary-aware Generation for Long-tailed Learning](https://arxiv.org/abs/2605.01468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoder-Free Supervoxel GNN for Accurate Brain-Tumor Localization in Multi-Modal MRI](https://arxiv.org/abs/2601.14055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decomposing SGD Dynamics in Neural Networks: Teacher-Induced Spikes and Variance Inflation](https://arxiv.org/abs/2611.24908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decomposition-Adaptive 2-FWL: Efficient Graph Representation Learning via Cut Vertices and Separation Pairs](https://arxiv.org/abs/2612.15180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Deconfounding Scores and Representation Learning for Causal Effect Estimation with Weak Overlap](https://arxiv.org/abs/2604.00811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupled Motion Representation Learning for Moving Infrared Small Target Detection](https://arxiv.org/abs/2606.15286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupled Orthogonal Dynamics: Regularization for Deep Network Optimizers](https://arxiv.org/abs/2602.05136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupling Distance and Networks: Hybrid Graph Attention-Geostatistical Methods for Spatio-temporal Risk Mapping](https://doi.org/10.1016/j.spasta.2026.101069) | 2026 | Spatial Statistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Decoupling incremental classifier and representation learning based continual learning machinery fault diagnosis framework under long-tailed distribution](https://doi.org/10.1016/j.cjme.2025.100031) | 2026 | Chinese Journal of Mechanical Engineering | — | — | Metadata verified | metadata_api |
 | [Deep Clustering with Associative Memories](https://arxiv.org/abs/2601.00963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Distance Measurement Method for Unsupervised Multivariate Time Series Similarity Retrieval](https://doi.org/10.1109/icdmw69685.2025.00030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Doubly Debiased Longitudinal Effect Estimation with ICE G-Computation](https://arxiv.org/abs/2602.12379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -33,6 +41,7 @@
 | [Detecting Diffusion-generated Images via Dynamic Assembly Forests](https://arxiv.org/abs/2604.09106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Developing a foundation model for high-resolution remote sensing data of the Netherlands](https://arxiv.org/abs/2605.10184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DexViTac: Collecting Human Visuo-Tactile-Kinematic Demonstrations for Contact-Rich Dexterous Manipulation](https://arxiv.org/abs/2603.17851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DiabHGCN-CC: Multimodal Relational Graph Representation Learning and GMM-Based Participant Stratification for Cross-Sectional Classification of HbA1c-Defined Prediabetes](https://doi.org/10.51244/ijrsi.2026.1311000278) | 2026 | International journal of research and scientific innovation | — | — | Metadata verified | metadata_api |
 | [DIA-CLIP: a universal representation learning framework for zero-shot DIA proteomics](https://arxiv.org/abs/2602.01772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiaResFormer: An Explainable Hybrid TabResNet–FT-Transformer Framework for Type 2 Diabetes Detection Across Diverse Female Populations](https://doi.org/10.3390/diagnostics16244218) | 2026 | Diagnostics | — | — | Metadata verified | metadata_api |
 | [Diary matching and the spatial distribution of synthetic travel demand: behavioural representation learning within eqasim](https://arxiv.org/abs/2611.41212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -98,6 +107,7 @@
 | [Dual-Channel Grounded World Modeling (DCGWM): Structural Prevention of Objective Interference Collapse via Heterogeneous External Grounding with Inward-Only Gradient Flow](https://arxiv.org/abs/2606.18688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Foundation Models for Unsupervised Domain Adaptation](https://arxiv.org/abs/2605.03365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Head Embedded Neural Network for Automated Galactic Substructure Classification](https://doi.org/10.3390/universe12120390) | 2026 | Universe | — | — | Metadata verified | metadata_api |
+| [DualMark: A Dual-Stage Watermarking Framework for Robust Invisible Watermarking Against Diffusion-Based Image Editing](https://doi.org/10.1145/3862739.3863300) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [DUAL-Med: Dynamic Unified Aggregation of Layerwise Representations for Global-Local Medical Vision-Language Pre-training](https://arxiv.org/abs/2612.06730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Path Learning based on Frequency Structural Decoupling and Regional-Aware Fusion for Low-Light Image Super-Resolution](https://doi.org/10.1109/icme66108.2026.11791900) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DualPathOcc: Resolution-Aware BEV Encoding for Camera-Only 3D Occupancy Perception](https://doi.org/10.3390/electronics15245788) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
@@ -185,6 +195,7 @@
 | [EyeMVP: OCT-Informed Fundus Representation Learning via Paired CFP--OCT Pretraining](https://arxiv.org/abs/2606.15129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Eyes All Around: Design and Analysis of 360-Degree LiDAR Perception Using Equivariant Feature Learning in Unstructured Traffic](https://arxiv.org/abs/2606.07626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EyeWorld: A Generative World Model of Ocular State and Dynamics](https://arxiv.org/abs/2603.14039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Facial Primitive-guided Representation Learning for Dynamic Facial Expression Recognition](https://doi.org/10.1145/3862739.3863276) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [Factor Augmented High-Dimensional SGD](https://arxiv.org/abs/2605.19291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Factorized Latent Dynamics for Video JEPA: An Empirical Study of Auxiliary Objectives](https://arxiv.org/abs/2605.17165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fake News Detection in Social Media Using Graph Neural Networks and Reinforcement Learning](https://doi.org/10.20944/preprints202612.1072.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
@@ -193,14 +204,3 @@
 | [Fast and Featureless Node Representation Learning with Partial Pairwise Supervision](https://arxiv.org/abs/2605.19916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast and Geometrically Grounded Lorentz Neural Networks](https://arxiv.org/abs/2601.21529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast and principled equation discovery from chaos to climate](https://arxiv.org/abs/2604.11929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast undersampled dynamic MRI reconstruction using explicit representation learning with Gaussian splatting](https://arxiv.org/abs/2603.21980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FaultXformer: A Transformer-Encoder Based Fault Classification and Location Identification model in PMU-Integrated Active Electrical Distribution System](https://arxiv.org/abs/2602.24254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FDAM: A Frequency-Direction-Aware Multi-Task Framework for Pavement Crack Grid Localization](https://arxiv.org/abs/2611.19089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FDIF: Formula-Driven supervised Learning with Implicit Functions for 3D Medical Image Segmentation](https://arxiv.org/abs/2603.23199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FEAT: A Linear-Complexity Foundation Model for Extremely Large Structured Data](https://arxiv.org/abs/2603.16513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Feature-Aware Anisotropic Local Differential Privacy for Utility-Preserving Graph Representation Learning in Metal Additive Manufacturing](https://arxiv.org/abs/2604.05077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Feature Learning in Linear-Width Two-Layer Networks: Two vs. One Step of Gradient Descent](https://arxiv.org/abs/2605.17767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Feature Learning in Wide Neural Networks under $μ$P: Identifiability and Sparse-Dictionary Decomposition of the Mean-Field Limit](https://arxiv.org/abs/2605.24710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Feature Repulsion and Spectral Lock-in: An Empirical Study of Two-Layer Network Grokking](https://arxiv.org/abs/2605.08119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Causal Representation Learning in State-Space Systems for Decentralized Counterfactual Reasoning](https://arxiv.org/abs/2602.19414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FEEL (Force-Enhanced Egocentric Learning): A Dataset for Physical Action Understanding](https://arxiv.org/abs/2603.15847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

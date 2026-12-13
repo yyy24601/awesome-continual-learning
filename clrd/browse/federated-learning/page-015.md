@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Privacy Computing Meets Metaverse: Necessity, Taxonomy and Challenges](https://arxiv.org/abs/2304.11643) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Probably Approximately Correct Federated Learning](https://arxiv.org/abs/2304.04641) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PromptBench: A Unified Library for Evaluation of Large Language Models](https://arxiv.org/abs/2312.07910) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PromptCBLUE: A Chinese Prompt Tuning Benchmark for the Medical Domain](https://arxiv.org/abs/2310.14151) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prompt Federated Learning for Weather Forecasting: Toward Foundation Models on Meteorological Data](https://arxiv.org/abs/2301.09152) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ProofNet: Autoformalizing and Formally Proving Undergraduate-Level Mathematics](https://arxiv.org/abs/2302.12433) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting Out-of-distribution Robustness in NLP: Benchmark, Analysis, and LLMs Evaluations](https://arxiv.org/abs/2306.04618) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-supervision meets kernel graph neural models: From architecture to augmentations](https://arxiv.org/abs/2310.11281) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shock Waves in Holographic EPR pair](https://arxiv.org/abs/2310.00991) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Singular $p$-biharmonic problems involving the Hardy-Sobolev exponent](https://doi.org/10.58997/ejde.2023.61) | 2023 | Electronic Journal of Differential Equations | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SLoRA: Federated Parameter Efficient Fine-Tuning of Language Models](https://arxiv.org/abs/2308.06522) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spectral theory of $p$-adic unitary operator](https://arxiv.org/abs/2310.12266) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Text-driven Prompt Generation for Vision-Language Models in Federated Learning](https://arxiv.org/abs/2310.06123) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Curious Decline of Linguistic Diversity: Training Language Models on Synthetic Text](https://arxiv.org/abs/2311.09807) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Building the Federated GPT: Federated Instruction Tuning](https://arxiv.org/abs/2305.05644) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tunable Soft Prompts are Messengers in Federated Learning](https://arxiv.org/abs/2311.06805) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding Noise-Augmented Training for Randomized Smoothing](https://arxiv.org/abs/2305.04746) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [Bidirectional compression in heterogeneous settings for distributed or federated learning with partial participation: tight convergence guarantees](https://arxiv.org/abs/2006.14591) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Buffered Asynchronous SGD for Byzantine Learning](https://arxiv.org/abs/2003.00937) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Byzantine-Resilient High-Dimensional Federated Learning](https://arxiv.org/abs/2006.13041) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Byzantine-Robust Learning on Heterogeneous Datasets via Bucketing](https://arxiv.org/abs/2006.09365) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Characterizing Impacts of Heterogeneity in Federated Learning upon Large-Scale Smartphone Data](https://arxiv.org/abs/2006.06983) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Client Adaptation improves Federated Learning with Simulated Non-IID Clients](https://arxiv.org/abs/2007.04806) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Client Selection and Bandwidth Allocation in Wireless Federated Learning Networks: A Long-Term Perspective](https://arxiv.org/abs/2004.04314) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cloud-based Federated Boosting for Mobile Crowdsensing](https://arxiv.org/abs/2005.05304) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coded Federated Learning](https://doi.org/10.1109/gcwkshps45667.2019.9024521) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Combining Federated and Active Learning for Communication-efficient Distributed Failure Prediction in Aeronautics](https://arxiv.org/abs/2001.07504) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient Decentralized Learning with Sparsification and Adaptive Peer Selection](https://arxiv.org/abs/2002.09692) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Communication-Efficient Edge AI: Algorithms and Systems](https://arxiv.org/abs/2002.09668) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication Efficient Federated Learning over Multiple Access Channels](https://arxiv.org/abs/2001.08737) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient Federated Learning via Optimal Client Sampling](https://arxiv.org/abs/2007.15197) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication Efficient Federated Learning with Energy Awareness over Wireless Networks](https://arxiv.org/abs/2004.07351) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Communication-Efficient Massive UAV Online Path Control: Federated Learning Meets Mean-Field Game Theory](https://arxiv.org/abs/2003.04451) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Communication-Efficient Robust Federated Learning Over Heterogeneous Datasets](https://arxiv.org/abs/2006.09992) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

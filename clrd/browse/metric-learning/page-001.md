@@ -96,6 +96,7 @@
 | [PlayerEmbed: Learning Behavioral Fingerprint Representations from Raw Input Sequences](https://arxiv.org/abs/2610.32727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Replication code for: Deep Metric Learning with Differentiable Feature Selection for Automated Visual-Layout Quality Assessment and Editorial Triage](https://doi.org/10.5281/zenodo.25080703) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Robust Assembly Progress Estimation via Deep Metric Learning](https://arxiv.org/abs/2601.00422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ScanLaw-Invariant Physics-Informed Contrastive Residual Networks (SIP-CRN) for Unmodeled Gaia DR4 Astrometric Binaries: Architecture, Shortcut-Free Ablation Benchmark, and Three New non_single_star = 0 Discoveries](https://doi.org/10.5281/zenodo.25128057) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Scribe Verification in Chinese manuscripts using Siamese, Triplet, and Vision Transformer Neural Networks](https://arxiv.org/abs/2603.13877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [STADIM_tutorial_data](https://doi.org/10.6084/m9.figshare.35020597) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
 | [Adversarial Deep Metric Learning for Cross-Modal Audio-Text Alignment in Open-Vocabulary Keyword Spotting](https://arxiv.org/abs/2505.16735) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Sphere2Vec: A General-Purpose Location Representation Learning over a Spherical Surface for Large-Scale Geospatial Predictions](https://doi.org/10.1016/j.isprsjprs.2023.06.016) | 2023 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SSIG: A Visually-Guided Graph Edit Distance for Floor Plan Similarity](https://arxiv.org/abs/2309.04357) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferable Deep Metric Learning for Clustering](https://arxiv.org/abs/2302.06523) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Triple-stream Deep Metric Learning of Great Ape Behavioural Actions](https://arxiv.org/abs/2301.02642) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

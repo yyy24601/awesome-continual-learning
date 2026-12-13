@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DisRFM: Polar Riemannian Flow Matching for Structure-Preserving Graph Domain Adaptation](https://arxiv.org/abs/2602.00656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DisSR: Disentangling Speech Representation for Degradation-Prior Guided Cross-Domain Speech Restoration](https://arxiv.org/abs/2602.12701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distilled Rapid Embedding Transfer (DRET): Parameter-Efficient Biomedical Domain Adaptation via Priority-Based Embedding Transfer](https://arxiv.org/abs/2609.02898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DistMoE: Private-data Rehearsal-free Routing in Mixture-of-Experts for Distributed Instruction Tuning](https://arxiv.org/abs/2608.09907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DivMoE: Fine-Grained MoE Upcycling via Cross-Domain Expert Composition](https://arxiv.org/abs/2610.11317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DKnown-Jev: Fine-Tuning and Evaluation of a JEV-Style Model for Tasks Involving Normative Knowledge](https://arxiv.org/abs/2610.24358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DOCFORGE-BENCH: A Comprehensive 0-shot Benchmark for Document Forgery Detection and Analysis](https://arxiv.org/abs/2603.01433) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does Continued Pretraining on a Learner Corpus Improve Automated Essay Scoring on English Proficiency Tests? Evidence from EFCAMDAT](https://arxiv.org/abs/2605.25924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -106,6 +111,7 @@
 | [Escaping the Capacity Ceiling: Routing on the Stiefel Manifold for Bilinear SPD Layers](https://arxiv.org/abs/2605.31043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ESRVS: Extreme Semi-Supervised Retinal Vessel Segmentation with a Single Annotated Image](https://arxiv.org/abs/2607.24453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimate Level Adjustment For Inference With Proxies Under Random Distribution Shifts](https://arxiv.org/abs/2605.06484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EttinSetNet-48M: Hypothesis-First Shared-Prefix Encoding for Efficient Set-Level Decisions](https://doi.org/10.5281/zenodo.25130952) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [EURO-5K: When Does Domain Pretraining Matter? Benchmarking Transformers for EU Reporting Obligation Extraction](https://arxiv.org/abs/2606.02971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Hallucinations in Domain-Adapted Large Language Models](https://arxiv.org/abs/2606.07521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EvBS: Event-guided Blur Synthesis for Domain-adaptive Motion Deblurring](https://arxiv.org/abs/2608.08066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [HERIT: Enabling Global Access to Hanja-to-English Historical Translation by Mitigating Temporal Bias](https://doi.org/10.18653/2026.findings-emnlp.2326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Heterogeneous Dependency Graph-Guided Attentionfor Patent Representation Learning](https://arxiv.org/abs/2605.10073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Heterogeneous Model Fusion for Privacy-Aware Multi-Camera Surveillance via Synthetic Domain Adaptation](https://doi.org/10.1016/j.inffus.2026.104413) | 2026 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Heuristic Self-Paced Learning for Domain Adaptive Semantic Segmentation under Adverse Conditions](https://arxiv.org/abs/2603.24322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HieraJEPA: Hierarchical Masked Latent Prediction for Domain-Adaptive Object Detection](https://arxiv.org/abs/2612.05262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Quantization with Domain-Adaptive Sparse Routing for Generative Cross-Domain Recommendation](https://arxiv.org/abs/2608.06997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hieronym: Leveraging Hierarchical Multi-Source Information for Function Renaming in Stripped Binary](https://arxiv.org/abs/2609.12457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HIFC-IQA: Train-Free Cross-Domain Image Quality Assessment via Dual-Process Cognition](https://arxiv.org/abs/2611.16451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HiPAD: A Unified Gait, Audio-Visual, and Personality Fusion Network for Depression Detection, with a Hierarchical Personality Ablation and the Calibration Limits of Domain-Adapted LLMs](https://doi.org/10.1145/3767308.3836618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -158,6 +158,7 @@
 | [Vine Copula VAR:From Recursive Margins to Joint Forecast Inference](https://arxiv.org/abs/2610.07589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wadi Hadhramaut PNVA: Earth-observation preprocessing, anomaly screening and hydroclimatic analysis code](https://doi.org/10.5281/zenodo.23504072) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [When Does Combining Software-Effort Estimates Help? Evidence from Four Public Project Datasets](https://arxiv.org/abs/2611.06948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [When Is the Trace Bound Sharp for Robust Mean Estimation?](https://doi.org/10.5281/zenodo.25130958) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [WRAP: Wasserstein-Robust Adaptive Plug-in for Robot Localization](https://arxiv.org/abs/2608.09807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Invariant Extended Kalman Filter for Legged Robot State Estimation](https://arxiv.org/abs/2510.16755) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A fast and slightly robust covariance estimator](https://arxiv.org/abs/2502.20708) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -171,6 +172,7 @@
 | [Beyond Low Rank: Fast Low-Rank + Diagonal Decomposition with a Spectral Approach](https://arxiv.org/abs/2512.17120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Binary Outcome Models with Extreme Covariates: Estimation and Prediction](https://arxiv.org/abs/2502.16041) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cellwise and Casewise Robust Covariance in High Dimensions](https://doi.org/10.1080/10618600.2026.2776082) | 2025 | Journal of Computational and Graphical Statistics | — | — | Conflict | metadata_api |
+| [Cellwise and Casewise Robust Covariance in High Dimensions](https://arxiv.org/abs/2505.19925) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Compressive Toeplitz Covariance Estimation From Few-Bit Quantized Measurements With Applications to DOA Estimation](https://arxiv.org/abs/2512.22527) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confidence Intervals for Conditional Covariances of Natural Frequencies](https://arxiv.org/abs/2509.26348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance based estimates of near-boundary diapycnal upwelling in a submarine canyon](https://arxiv.org/abs/2508.05679) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Generalized Covariance Estimator under Misspecification](https://arxiv.org/abs/2509.13492) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GPU-Accelerated Parallel Selected Inversion for Structured Matrices Using sTiles](https://arxiv.org/abs/2504.19171) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Forecast Reconciliation on Networks: A Network Flow Optimization Formulation](https://arxiv.org/abs/2505.03955) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High dimensional convergence rates for sparse precision estimators for matrix-variate data](https://arxiv.org/abs/2507.01741) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Impact of Simulation Box Size for Weak Lensing: Replication and Super-Sample Effects](https://arxiv.org/abs/2511.20423) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

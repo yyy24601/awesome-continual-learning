@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing Robustness of Federated Learning via Server Learning](https://arxiv.org/abs/2604.03226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Entropy-Guided Tensor Compression for Multimodal Federated Learning on Edge Devices](https://arxiv.org/abs/2607.06651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Entropy-Regularized Probabilistic Gates for Sparse Model Discovery in Scarce-Data Federated Learning](https://arxiv.org/abs/2607.00275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Equivalence Between Nested Gibbs Measures and Log-Linear Combinations of Gibbs Measures](https://arxiv.org/abs/2609.19988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ERIS: Enhancing the Privacy-Utility-Scalability Trade-Off in Federated Learning via Federated Shard Aggregation](https://arxiv.org/abs/2602.08617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Differential Privacy Against Membership Inference in Federated Learning: Insights from the NIST Genomics Red Team Challenge](https://arxiv.org/abs/2604.12737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -26,6 +29,7 @@
 | [Exploring New Frontiers in Vertical Federated Learning: the Role of Saddle Point Reformulation](https://arxiv.org/abs/2602.15996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Extending FAIR Principles with Observability for Trustworthy Federated Learning](https://arxiv.org/abs/2610.29252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [F3DGS: Federated 3D Gaussian Splatting for Decentralized Multi-Agent World Modeling](https://arxiv.org/abs/2604.01605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FABA: a federated-learning-inspired bees algorithm for three-dimensional bin packing](https://doi.org/10.1080/23311916.2026.2771637) | 2026 | Cogent Engineering | — | — | Metadata verified | metadata_api |
 | [FairHealth: An Open-Source Python Library for Trustworthy Healthcare AI in Low-Resource Settings](https://arxiv.org/abs/2605.08198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fairness-Aware Federated Learning with Trajectory Shapley Value](https://arxiv.org/abs/2605.30336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FairSCS: A Two-Phase Framework for Fair Strategic Client Scheduling in Personalized Federated Learning with Vision Transformers](https://doi.org/10.5281/zenodo.24813980) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -159,6 +163,7 @@
 | [Federated Learning for Multivariate Time Series Anomaly Detection in Industrial Automation](https://arxiv.org/abs/2605.27486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning for Object Detection: Enabling Collaborative Drone Learning Without Centralizing Data](https://arxiv.org/abs/2607.02636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning for Personalized Micro Large Language Models](https://doi.org/10.4018/979-8-3373-8047-6.ch008) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
+| [Federated Learning for Privacy-Preserving Machine Learning](https://doi.org/10.5281/zenodo.25117329) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Federated Learning for Privacy-Preserving Medical AI](https://arxiv.org/abs/2603.15901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated learning for remote IoT over LPWAN: Preliminary insights from structural health monitoring](https://arxiv.org/abs/2611.11156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning for Semantic Communications over Multiple Access Channels](https://arxiv.org/abs/2610.37951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +203,4 @@
 | [Federated Medical Image Segmentation under Real-World Label Noise: A Benchmark Suite for Noisy Label Learning Method Selection](https://arxiv.org/abs/2606.16868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Mixture-of-Experts Alignment on Mobile Edge Networks under Data Heterogeneity](https://arxiv.org/abs/2603.21276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Modality-specific Encoders and Partially Personalized Fusion Decoder for Multimodal Brain Tumor Segmentation](https://doi.org/10.1016/j.media.2025.103759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Multilingual Speech-LLMs: Architecture and Aggregation Strategy Benchmarking](https://arxiv.org/abs/2609.23825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Naive Bayes with Real Mixture of Gaussians and Institutional Governance Regularization for Network Intrusion Detection](https://arxiv.org/abs/2605.18647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Nested Learning: Collaborative Training of Self-Referential Memories for Test-Time Adaptation](https://arxiv.org/abs/2605.16350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Optimization under Averaged Strong Convexity Assumption](https://arxiv.org/abs/2611.39302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Federated Parameter-Efficient Adaptation for Interference Mitigation at the Wireless Edge](https://arxiv.org/abs/2604.15936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Personalization of Early-Exit Networks](https://arxiv.org/abs/2601.10015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Mortgage Default Modelling with Encrypted Aggregation: An Out-of-Time Evaluation of Probability Recalibration under Delayed Labels](https://doi.org/10.5281/zenodo.25114544) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

@@ -178,9 +178,11 @@
 | [Optimal Transport-Based Distributional Pairing in Transfer Multiobjective Optimization](https://doi.org/10.1109/tevc.2025.3624132) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
 | [Sensor array and camera fusion via unbalanced optimal transport for 3D source localization](https://doi.org/10.1109/icassp55912.2026.11461674) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sinkhorn-CPD: Robust point cloud registration via unbalanced entropic optimal transport](https://doi.org/10.1016/j.cad.2026.104104) | 2026 | Computer-Aided Design | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Unsupervised visible-infrared person re-identification via locally reliable matching and global distribution alignment](https://doi.org/10.1016/j.neunet.2026.109263) | 2026 | Neural Networks | B | — | Metadata verified | metadata_api |
 | [Adaptive distribution calibration via optimal transport for imbalanced SAR automatic target recognition](https://doi.org/10.1016/j.sigpro.2026.110772) | 2026 | Signal Processing | C | — | Metadata verified | metadata_api |
 | [Adversarial Batch Representation Augmentation for Batch Correction in High-Content Cellular Screening](https://doi.org/10.1016/j.knosys.2026.115829) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BAC-TL: Behavior analogical construction transfer learning for P2P network threat detection](https://doi.org/10.1007/s12083-026-02317-4) | 2026 | Peer-to-Peer Networking and Applications | C | — | Metadata verified | metadata_api |
+| [Cross-Domain Distribution Alignment for Segmentation of Private Unannotated 3D Medical Images](https://doi.org/10.1145/3822597) | 2026 | ACM Transactions on Computing for Healthcare | C | — | Metadata verified | metadata_api |
 | [Optimal transport-guided multivariable model for point set matching problems](https://doi.org/10.1016/j.sigpro.2025.110090) | 2026 | Signal Processing | C | — | Metadata verified | metadata_api |
 | [3D-Fixer: Coarse-to-Fine In-place Completion for 3D Scenes from a Single Image](https://arxiv.org/abs/2604.04406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D Transport-based Morphometry (3D-TBM) for medical image analysis](https://arxiv.org/abs/2602.07260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [A Collaborative Multi-Modality Interaction for VLA-based End-to-End Autonomous Driving](https://arxiv.org/abs/2608.20890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A combinatorial Approach to $α$-Ricci and Lin-Lu-Yau Ricci curvatures on Graphs](https://arxiv.org/abs/2606.24261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Comparative Analysis of CT Degradation for LDCT Nodule Classification using Radiomics](https://arxiv.org/abs/2605.12164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Controllability Gramain Shaping with LMI Constraints under Bures--Wasserstein Distance](https://arxiv.org/abs/2608.19754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A convex numerical scheme for the Evans-Gangbo transport-density system, in one, two, and three dimensions](https://arxiv.org/abs/2609.29987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

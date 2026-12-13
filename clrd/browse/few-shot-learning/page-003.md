@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mind the Discriminability Trap in Source-Free Cross-domain Few-shot Learning](https://arxiv.org/abs/2603.13341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MobileViTv3-FLFF: Feature enhancing-based lightweight few-shot learning for intraspecific fish identification](https://doi.org/10.1016/j.compag.2026.112784) | 2026 | Computers and Electronics in Agriculture | — | — | Metadata verified | metadata_api |
+| [Model of Models: When Does Emitting a Specialist Beat Attending, Adapting, or Tuning?](https://arxiv.org/abs/2608.21386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modular Foundation Models for Time-Series Perception in Digital Twins](https://arxiv.org/abs/2607.03585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MQAdapter: Multi-Modal Quantum Adapter for Coarse-to-Fine VLM Fine-tuning](https://arxiv.org/abs/2607.12418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MuellerPT: Decomposition Driven Pretraining for Dense Learning in Mueller Polarimetry](https://arxiv.org/abs/2605.23840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -83,6 +86,7 @@
 | [Spacecraft Classification Dataset](https://doi.org/10.57760/sciencedb.01e1i) | 2026 | ScienceDB | — | — | Metadata verified | metadata_api |
 | [SpurAudio: A Benchmark for Studying Shortcut Learning in Few-Shot Audio Classification](https://arxiv.org/abs/2605.13672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SRasP: Self-Reorientation Adversarial Style Perturbation for Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2603.05135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Support-set weighted prototype few-shot learning predicts fermentation state and volatile compounds in strong-flavor baijiu Zaopei](https://doi.org/10.1016/j.foodres.2026.121387) | 2026 | Food Research International | — | — | Metadata verified | metadata_api |
 | [Survey on Remote Sensing Scene Classification: From Traditional Methods to Large Generative AI Models](https://doi.org/10.1007/s44443-026-00694-7) | 2026 | Journal of King Saud University Computer and Information Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Task Complexity Matters: An Empirical Study of Reasoning in LLMs for Sentiment Analysis](https://doi.org/10.1007/978-981-92-1468-6_18) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teaching and Learning under Deductive Errors](https://arxiv.org/abs/2605.13384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [BATR-FST: Bi-Level Adaptive Token Refinement for Few-Shot Transformers](https://doi.org/10.1109/ijcnn64981.2025.11227827) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Cross-Modal Alignment Learning for Few-Shot Out-of-Distribution Generalization](https://arxiv.org/abs/2504.09448) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Large Language Models for Biomedical Relation Extraction](https://doi.org/10.1016/j.procs.2025.09.178) | 2025 | Procedia Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Benchmarking Open-Source Large Language Models for Persian in Zero-Shot and Few-Shot Learning](https://arxiv.org/abs/2510.12807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Vision-Language and Multimodal Large Language Models in Zero-shot and Few-shot Scenarios: A study on Christian Iconography](https://arxiv.org/abs/2509.18839) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Class Tokens: LLM-guided Dominant Property Mining for Few-shot Classification](https://arxiv.org/abs/2507.20511) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond CLIP Generalization: Against Forward&amp;Backward Forgetting Adapter for Continual Learning of Vision-Language Models](https://arxiv.org/abs/2505.07690) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Retrieval-Augmented Interpretable Learning: Towards Task-Specific Zero-Shot Models in Healthcare](https://arxiv.org/abs/2607.17508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Retrieval of Coastal Biogeochemical Parameters From Near-Surface Hyperspectral Remote Sensing Reflectance Using Physics-Aware Meta-Learning](https://arxiv.org/abs/2605.05623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RIDE: An Open Dataset and Benchmark for Train Delay Prediction](https://arxiv.org/abs/2606.05070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Risk-Sensitive Mission Planning for Multi-Target On-Orbit Inspection via Distributional Reinforcement Learning](https://arxiv.org/abs/2610.41647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,7 +190,7 @@
 | [A Heisenberg-esque Uncertainty Principle for Simultaneous (Machine) Learning and Error Assessment?](https://arxiv.org/abs/2501.01475) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Hierarchical IDS for Zero-Day Attack Detection in Internet of Medical Things Networks](https://arxiv.org/abs/2508.10346) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Hybrid Approach to Malware Detection: Integrating Few-Shot Model-Agnostic Meta-Learning with Autoencoders](https://doi.org/10.1109/cars67163.2025.11337394) | 2025 | Cyber Awareness and Research Symposium (CARS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Hybrid Architecture with Efficient Fine Tuning for Abstractive Patent Document Summarization](https://doi.org/10.1109/scse65633.2025.11030964) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Hybrid Architecture with Efficient Fine Tuning for Abstractive Patent Document Summarization](https://doi.org/10.1109/scse65633.2025.11030964) | 2025 | International Research Conference on Smart Computing and Systems Engineering (SCSE) | — | — | Metadata verified | metadata_api |
 | [A Hybrid Model for Few-Shot Text Classification Using Transfer and Meta-Learning](https://arxiv.org/abs/2502.09086) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-Driven Discovery of High Performance Polymer Electrodes for Next-Generation Batteries](https://doi.org/10.1002/pol.20250198) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ai-Driven Vulnerability Analysis in Smart Contracts: Trends, Challenges and Future Directions](https://doi.org/10.5121/ijaia.2025.16305) | 2025 | International Journal of Artificial Intelligence &amp;amp; Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [A Mixture of Experts Gating Network for Enhanced Surrogate Modeling in External Aerodynamics](https://arxiv.org/abs/2508.21249) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A model-agnostic active learning approach for animal detection from camera traps](https://arxiv.org/abs/2507.06537) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A multi-model approach using XAI and anomaly detection to predict asteroid hazards](https://arxiv.org/abs/2503.15901) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Analytic Personalized Federated Meta-Learning](https://doi.org/10.1016/j.patcog.2026.113512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

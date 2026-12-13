@@ -115,7 +115,6 @@
 | [A Graph Neural Network for Global Daily Fire Radiative Power Prediction at Medium-Range Lead Times](https://arxiv.org/abs/2610.11022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Graph Neural Network Framework for Characterizing Rainfall Variability Regimes across India](https://arxiv.org/abs/2608.20947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Graph Neural Network--Guided Genetic Algorithm for Physical Internet Supply Chain Optimization under Cost Uncertainty](https://arxiv.org/abs/2608.10245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Graph Neural Network Model for Real-Time Gesture Recognition Based on sEMG Signals](https://doi.org/10.1109/embc53108.2024.10781990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Graph Neural Network Surrogate Model for Incident-Based Travel Time Prediction Under Limited Sensor Data](https://arxiv.org/abs/2609.14678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Graph Prompt Fine-Tuning Method for WSN Spatio-Temporal Correlation Anomaly Detection](https://arxiv.org/abs/2601.12745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AHEAD: Advancing Multi-Class Label Aggregation with Interpretable Cross-Annotator Modeling](https://arxiv.org/abs/2607.18465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Are LLM-Enhanced Graph Neural Networks Robust against Poisoning Attacks?](https://arxiv.org/abs/2603.26105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Research Prototype for Closed-Loop Generative Design of Customized Foot Orthoses via Semantic-Physics Alignment](https://arxiv.org/abs/2607.16631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Review of Emerging Technologies for Secure Online Transaction Fraud Detection](https://doi.org/10.5281/zenodo.25084217) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [ARGON: A GNN-Empowered Compilation Framework for Scalable Neutral Atom Computing](https://arxiv.org/abs/2607.21216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

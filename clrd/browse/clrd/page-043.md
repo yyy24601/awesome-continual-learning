@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Incremental Learning with Maximum Entropy Regularization: Rethinking Forgetting and Intransigence](https://arxiv.org/abs/1902.00829) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incrementally Learned Mixture Models for GNSS Localization](https://arxiv.org/abs/1904.13279) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incrementally Learning Functions of the Return](https://arxiv.org/abs/1907.04651) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental multi-domain learning with network latent tensor factorization](https://arxiv.org/abs/1904.06345) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -145,7 +146,6 @@
 | [Abstraction Learning](https://arxiv.org/abs/1809.03956) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Accelerating Learning in Constructive Predictive Frameworks with the Successor Representation](https://arxiv.org/abs/1803.09001) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Accumulating Knowledge for Lifelong Online Learning](https://arxiv.org/abs/1810.11479) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Class-Incremental Learning Method Based on One Class Support Vector Machine](https://doi.org/10.1088/1742-6596/1267/1/012007) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Active, Continual Fine Tuning of Convolutional Neural Networks for Reducing Annotation Efforts](https://doi.org/10.1016/j.media.2021.101997) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Active Learning for Deep Object Detection](https://arxiv.org/abs/1809.09875) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptation of olfactory receptor abundances for efficient coding](https://doi.org/10.1101/255547) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -155,7 +155,7 @@
 | [Adversarial Deep Reinforcement Learning in Portfolio Management](https://arxiv.org/abs/1808.09940) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Generic Self-Evolving Neuro-Fuzzy Controller based High-performance Hexacopter Altitude Control System](https://arxiv.org/abs/1805.02508) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Lifelong Learning Approach to Brain MR Segmentation Across Scanners and Protocols](https://arxiv.org/abs/1805.10170) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Alleviating catastrophic forgetting using context-dependent gating and synaptic stabilization](https://arxiv.org/abs/1802.01569) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Alleviating catastrophic forgetting using context-dependent gating and synaptic stabilization](https://doi.org/10.1073/pnas.1803839115) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Neural Model of Adaptation in Reading](https://arxiv.org/abs/1808.09930) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A neuro-inspired architecture for unsupervised continual learning based on online clustering and hierarchical predictive coding](https://arxiv.org/abs/1810.09391) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A New Framework for Machine Intelligence: Concepts and Prototype](https://arxiv.org/abs/1806.02137) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

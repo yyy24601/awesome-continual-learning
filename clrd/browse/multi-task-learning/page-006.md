@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multitask Multimodal Self-Supervised Learning for Medical Images](https://arxiv.org/abs/2510.23325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-task Offline Reinforcement Learning for Online Advertising in Recommender Systems](https://doi.org/10.1145/3711896.3737250) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-task Online Learning for Probabilistic Load Forecasting](https://arxiv.org/abs/2502.04163) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-task parallelism for robust pre-training of graph foundation models on multi-source, multi-fidelity atomistic modeling data](https://arxiv.org/abs/2506.21788) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MultiTaskVIF: Segmentation-oriented visible and infrared image fusion via multi-task learning](https://arxiv.org/abs/2505.06665) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MUSE-FM: Multi-task Environment-aware Foundation Model for Wireless Communications](https://arxiv.org/abs/2509.01967) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Music Similarity Representation Learning Focusing on Individual Instruments with Source Separation and Human Preference](https://arxiv.org/abs/2503.18486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Accurate and Data-Efficient Micro-XRD Phase Identification Using Multi-Task Learning: Application to Hydrothermal Fluids](https://arxiv.org/abs/2403.10042) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Collaborative Content Moderation Framework for Toxicity Detection based on Conformalized Estimates of Annotation Disagreement](https://doi.org/10.1016/j.neucom.2025.130542) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [A Comparative Study on Multi-task Uncertainty Quantification in Semantic Segmentation and Monocular Depth Estimation](https://arxiv.org/abs/2405.17097) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A comparison of regression models for static and dynamic prediction of a prognostic outcome during admission in electronic health care records](https://arxiv.org/abs/2405.01986) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Comprehensive Evaluation of Large Language Models on Aspect-Based Sentiment Analysis](https://arxiv.org/abs/2412.02279) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Acquiring Pronunciation Knowledge from Transcribed Speech Audio via Multi-task Learning](https://arxiv.org/abs/2409.09891) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AdapMTL: Adaptive Pruning Framework for Multitask Learning Model](https://doi.org/10.1145/3664647.3681426) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Wasserstein Distributionally Robust Online Learning](https://arxiv.org/abs/2602.20403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WaveLander: A Generalizable Hierarchical Control Framework for UAV Landing on Wave-Disturbed Platforms via Reinforcement Learning](https://arxiv.org/abs/2607.01281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Web-Enabled Adaptive AI Systems for Individualized Music Aesthetic Teaching](https://doi.org/10.4018/ijwltt.430435) | 2026 | International Journal of Web-Based Learning and Teaching Technologies | — | — | Metadata verified | metadata_api |
+| [What Are LLM Agents Actually Learning on Low-Budget Molecular Optimization Benchmarks?](https://arxiv.org/abs/2611.08522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Does a Reference Distribution Buy in Smoothed Online Learning?](https://doi.org/10.5281/zenodo.25130867) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [What Does It Take For A Generalist Robot Policy To Adapt Using Minimal Data?](https://arxiv.org/abs/2608.11363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Don&#x27;t You Understand? Using Large Language Models to Identify and Characterize Student Misconceptions About Challenging Topics](https://doi.org/10.1007/s10639-026-13902-8) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What you reward is what you learn: Comparing rewards for online speech policy optimization in public HRI](https://arxiv.org/abs/2601.01969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When AI Agents Meet MEV: Cross-Chain Arbitrage in the Agentic Economy](https://arxiv.org/abs/2609.17897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Attention Guardrails Become Barriers to Learning: Towards the Tipping Point](https://arxiv.org/abs/2609.39023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [From Best Responses to Learning: Investment Efficiency in Dynamic Environment](https://arxiv.org/abs/2511.01157) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From learnable objects to learnable random objects](https://arxiv.org/abs/2504.00847) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Target Tracking to Targeting Track -- Part III: Stochastic Process Modeling and Online Learning](https://doi.org/10.1109/tsp.2025.3633496) | 2025 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Full Integer Arithmetic Online Training for Spiking Neural Networks](https://arxiv.org/abs/2509.06636) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Full Swap Regret and Discretized Calibration](https://arxiv.org/abs/2502.09332) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fully Bayesian Approaches to Topics over Time](https://arxiv.org/abs/2504.15220) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Functional multi-armed bandit and the best function identification problems](https://doi.org/10.65109/sfmn9947) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fuzzy-Pattern Tsetlin Machine](https://arxiv.org/abs/2508.08350) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalising E-prop to Deep Networks](https://arxiv.org/abs/2512.24506) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalized Assignment and Knapsack Problems in the Random-Order Model](https://arxiv.org/abs/2504.01486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

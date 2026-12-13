@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Full Integer Arithmetic Online Training for Spiking Neural Networks](https://arxiv.org/abs/2509.06636) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Full Swap Regret and Discretized Calibration](https://arxiv.org/abs/2502.09332) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fully Bayesian Approaches to Topics over Time](https://arxiv.org/abs/2504.15220) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Functional multi-armed bandit and the best function identification problems](https://doi.org/10.65109/sfmn9947) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fuzzy-Pattern Tsetlin Machine](https://arxiv.org/abs/2508.08350) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalising E-prop to Deep Networks](https://arxiv.org/abs/2512.24506) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalized Assignment and Knapsack Problems in the Random-Order Model](https://arxiv.org/abs/2504.01486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient Equilibrium in Online Learning: Theory and Applications](https://arxiv.org/abs/2501.08330) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient Methods with Online Scaling Part I. Theoretical Foundations](https://arxiv.org/abs/2505.23081) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Green Deep Reinforcement Learning for IoT Edge Intrusion Detection](https://arxiv.org/abs/2511.18240) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Private Learning of Littlestone Classes, Revisited](https://arxiv.org/abs/2510.00076) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Private List Learnability vs. Online List Learnability](https://arxiv.org/abs/2506.12856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probabilistic Hash Embeddings for Online Learning of Categorical Features](https://arxiv.org/abs/2511.20893) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Projection-free Algorithms for Online Convex Optimization with Adversarial Constraints](https://arxiv.org/abs/2501.16919) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PromptWise: Online Learning for Cost-Aware Prompt Assignment in Generative Models](https://arxiv.org/abs/2505.18901) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Protected Probabilistic Classification Library](https://arxiv.org/abs/2509.11267) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Proximal Regret and Proximal Correlated Equilibria: A New Tractable Solution Concept for Online Learning and Games](https://arxiv.org/abs/2511.01852) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pure Exploration with Feedback Graphs](https://arxiv.org/abs/2503.07824) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PythonPal: Enhancing Online Programming Education through Chatbot-Driven Personalized Feedback](https://doi.org/10.1109/tlt.2025.3545084) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum Algorithms for Bandits with Knapsacks with Improved Regret and Time Complexities](https://arxiv.org/abs/2507.04438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

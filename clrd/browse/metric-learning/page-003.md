@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Datasets: CUB-200-2011, Cars196, Stanford Online Products](https://arxiv.org/abs/2108.05889) | 2021 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Datasets: CUB-200-2011, Cars196, Stanford Online Products](https://arxiv.org/abs/2103.16940) | 2021 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Datasets: CUB-200-2011, Cars196, Stanford Online Products](https://arxiv.org/abs/2103.14908) | 2021 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Datasets: CUB-200-2011, Cars196, Stanford Online Products, In-Shop Clothes, VehicleID](https://arxiv.org/abs/2109.04003) | 2021 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

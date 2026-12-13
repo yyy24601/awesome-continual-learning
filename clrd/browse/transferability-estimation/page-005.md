@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Statistical learning on randomized data to verify quantum state approximate k-designs](https://arxiv.org/abs/2305.01465) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Subspace Chronicles: How Linguistic Information Emerges, Shifts and Interacts during Language Model Training](https://arxiv.org/abs/2310.16484) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Specific Skill Localization in Fine-tuned Language Models](https://arxiv.org/abs/2302.06600) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [To transfer or not transfer: Unified transferability metric and analysis](https://doi.org/10.1109/tcyb.2026.3656684) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +201,6 @@
 | [OpenGAN: Open Set Generative Adversarial Networks](https://arxiv.org/abs/2003.08074) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Photometric Data-driven Classification of Type Ia Supernovae in the Open Supernova Catalog](https://doi.org/10.1016/j.ascom.2021.100451) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Random pattern and frequency generation using a photonic reservoir computer with output feedback](https://doi.org/10.1007/s11063-017-9628-0) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ranking and rejecting of pre-trained deep neural networks in transfer learning based on separation index](https://arxiv.org/abs/2012.13717) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regional Image Perturbation Reduces $L_p$ Norms of Adversarial Examples While Maintaining Model-to-model Transferability](https://arxiv.org/abs/2007.03198) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Assessment of Grasp Affordance Transfer](https://arxiv.org/abs/2007.02132) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sequential Transfer Machine Learning in Networks: Measuring the Impact of Data and Neural Net Similarity on Transferability](https://arxiv.org/abs/2003.13070) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SimEx: Express Prediction of Inter-dataset Similarity by a Fleet of Autoencoders](https://arxiv.org/abs/2001.04893) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Data-Dependent Probability Estimation via Sample Amplification](https://arxiv.org/abs/2611.28399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-driven online control for real-time optimal economic dispatch and temperature regulation in district heating systems](https://arxiv.org/abs/2603.23748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Driven Performance Prediction and Operational Optimization of Water-Source Heat Pump Systems in the Hot Summer and Cold Winter Zone of China](https://doi.org/10.3390/buildings16244913) | 2026 | Buildings | — | — | Metadata verified | metadata_api |
 | [Data Reuse in Non-Stationary Learning](https://arxiv.org/abs/2610.10340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DBU-OFDM: A Structurally Constrained Deep Block-Unitary Waveform for Integrated Sensing and Communication](https://arxiv.org/abs/2604.10296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -50,6 +52,7 @@
 | [Early Classification of Time Series in Non-Stationary Cost Regimes](https://arxiv.org/abs/2602.00918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Educational impact of a structured online learning program on ethics-related outcomes in physiotherapy students: A quasi-experimental study](https://doi.org/10.1097/md.0000000000051871) | 2026 | Medicine | — | — | Metadata verified | metadata_api |
 | [Educational Influencers, Brand Trust, and Online Learning Apps Using Intent: The Role of Positive Attitude Mediation](https://doi.org/10.23960/e3j.v9.i1.156-166) | 2026 | Economic Education and Entrepreneurship Journal | — | — | Metadata verified | metadata_api |
+| [Effectiveness of Continuing Education Interventions in Improving Dentists&#x27; Proficiency in Oral Cancer Screening: A Systematic Review and Quality Appraisal](https://doi.org/10.5281/zenodo.25116053) | 2026 | Journal of Daoist studies | — | — | Metadata verified | metadata_api |
 | [Effectiveness of Synchronous vs. Asynchronous Communication on Student Outcomes](https://doi.org/10.4018/979-8-3373-9068-0.ch008) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
 | [Efficient and Robust Online Learning to Rank in Decentralized Systems](https://arxiv.org/abs/2606.12246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Exploration at Scale](https://arxiv.org/abs/2603.17378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Learning to Bid in FCR Markets: A Best-of-Both-Worlds Approach](https://arxiv.org/abs/2605.31070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Bid with Unknown Private Values in Budget-Constrained First-Price Auctions](https://arxiv.org/abs/2605.09448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Grade Efficiently: A Bandit-Driven Prompt-Selection Framework for Low-Cost LLM Essay Scoring](https://arxiv.org/abs/2608.23814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Price: Interpretable Attribute-Level Models for Dynamic Markets](https://doi.org/10.65109/fjua8337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to target with network interference](https://arxiv.org/abs/2605.27794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Transmit: Volatility-Aware Predictive Communication for Energy-Efficient IoT Networks](https://arxiv.org/abs/2607.19590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Error Sensitivity Modulation based Experience Replay: Mitigating Abrupt Representation Drift in Continual Learning](https://arxiv.org/abs/2302.11344) | 2023 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Exploring Data Geometry for Continual Learning](https://openaccess.thecvf.com/content/CVPR2023/html/Gao_Exploring_Data_Geometry_for_Continual_Learning_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Exploring the Benefits of Training Expert Language Models over Instruction Tuning](https://proceedings.mlr.press/v202/jang23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Fairness Continual Learning Approach to Semantic Scene Understanding in Open-World Environments](https://proceedings.neurips.cc/paper_files/paper/2023/hash/ce3cf998b7f59271e80ce03fb74a7115-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Fair yet Asymptotically Equal Collaborative Learning](https://proceedings.mlr.press/v202/lin23l.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -133,13 +135,11 @@
 | Progressive Prompts: Continual Learning for Language Models without Forgetting | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | Progressive Voronoi Diagram Subdivision Enables Accurate Data-free Class-Incremental Learning | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Saving 100x Storage: Prototype Replay for Reconstructing Training Sample Distribution in Class-Incremental Semantic Segmentation](https://proceedings.neurips.cc/paper_files/paper/2023/hash/708e0d691a22212e1e373dc8779cbe53-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Semantics-driven generative replay for few-shot class incremental learning](https://doi.org/10.1145/3503161.3548160) | 2023 | ACM MM | A | A&#42; | Candidate | curated_label |
 | Sparse Coding in a Dual Memory System for Lifelong Learning | 2023 | AAAI | A | A&#42; | Candidate | curated_label |
 | [The dormant neuron phenomenon in deep reinforcement learning](https://proceedings.mlr.press/v202/sokar23a.html) | 2023 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Unsupervised Continual Semantic Adaptation through Neural Rendering](https://openaccess.thecvf.com/content/CVPR2023/html/Liu_Unsupervised_Continual_Semantic_Adaptation_Through_Neural_Rendering_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [VQACL: A Novel Visual Question Answering Continual Learning Setting](https://openaccess.thecvf.com/content/CVPR2023/html/Zhang_VQACL_A_Novel_Visual_Question_Answering_Continual_Learning_Setting_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | Warping the Space: Weight Space Rotation for Class-Incremental Few-Shot Learning | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
-| [What to Remember: Self-Adaptive Continual Learning for Audio Deepfake Detection](https://doi.org/10.1609/aaai.v38i17.29929) | 2023 | AAAI | A | A&#42; | Candidate | curated_label |
 | [Adaptive orthogonal projection for batch and online continual learning](https://doi.org/10.1609/aaai.v36i6.20634) | 2022 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [ALIFE: Adaptive Logit Regularizer and Feature Replay for Incremental Semantic Segmentation](https://proceedings.neurips.cc/paper_files/paper/2022/hash/5d516fc09b53e9a7fade4fbad703e686-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Anti-retroactive interference for lifelong learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1179_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |

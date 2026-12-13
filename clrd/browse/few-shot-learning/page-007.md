@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing Few-Shot Learning with Integrated Data and GAN Model Approaches](https://arxiv.org/abs/2411.16567) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Image Retrieval : A Comprehensive Study on Photo Search using the CLIP Mode](https://arxiv.org/abs/2401.13613) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Information Maximization with Distance-Aware Contrastive Learning for Source-Free Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2403.01966) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing LLM-Based Text Classification in Political Science: Automatic Prompt Optimization and Dynamic Exemplar Selection for Few-Shot Learning](https://arxiv.org/abs/2409.01466) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Masked Time-Series Modeling via Dropping Patches](https://arxiv.org/abs/2412.15315) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing News Summarization with ELearnFit through Efficient In-Context Learning and Efficient Fine-Tuning](https://arxiv.org/abs/2405.02710) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing the efficiency of protein language models with minimal wet-lab data through few-shot learning](https://arxiv.org/abs/2402.02004) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Model X-Ray: Detection of Hidden Malware in AI Model Weights using Few Shot Learning](https://doi.org/10.1016/j.jisa.2026.104517) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modularized Networks for Few-shot Hateful Meme Detection](https://arxiv.org/abs/2402.11845) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [More than the Sum of Its Parts: Ensembling Backbone Networks for Few-Shot Segmentation](https://arxiv.org/abs/2402.06581) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [mOSCAR: A Large-scale Multilingual and Multimodal Document-level Corpus](https://arxiv.org/abs/2406.08707) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Motamot: A Dataset for Revealing the Supremacy of Large Language Models over Transformer Models in Bengali Political Sentiment Analysis](https://arxiv.org/abs/2407.19528) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Agent RL-Based Industrial AIGC Service Offloading over Wireless Edge Networks](https://arxiv.org/abs/2405.02972) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal CLIP Inference for Meta-Few-Shot Image Classification](https://arxiv.org/abs/2405.10954) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

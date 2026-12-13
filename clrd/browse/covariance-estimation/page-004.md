@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [What is the super-sample covariance? A fresh perspective for second-order shear statistics](https://doi.org/10.1051/0004-6361/202346225) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accurate Cooperative Sensor Fusion by Parameterized Covariance Generation for Sensing and Localization Pipelines in CAVs](https://arxiv.org/abs/2209.03306) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Algorithmic Gaussianization through Sketching: Converting Data into Sub-gaussian Random Designs](https://arxiv.org/abs/2206.10291) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A roadmap to cosmological parameter analysis with third-order shear statistics II: Analytic covariance estimate](https://doi.org/10.1051/0004-6361/202245652) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bandits Corrupted by Nature: Lower Bounds on Regret and Robust Optimistic Algorithm](https://arxiv.org/abs/2203.03186) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

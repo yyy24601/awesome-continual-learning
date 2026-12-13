@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Graph Domain Adaptation: A Generative View](https://arxiv.org/abs/2106.07482) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta Self-Learning for Multi-Source Domain Adaptation: A Benchmark](https://arxiv.org/abs/2108.10840) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Cross-stained Segmentation from Renal Biopsy Images Using Multi-level Adversarial Learning](https://arxiv.org/abs/2002.08587) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Prediction-Time Batch Normalization for Robustness under Covariate Shift](https://arxiv.org/abs/2006.10963) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rectifying Pseudo Label Learning via Uncertainty Estimation for Domain Adaptive Semantic Segmentation](https://arxiv.org/abs/2003.03773) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tent: Fully Test-time Adaptation by Entropy Minimization](https://arxiv.org/abs/2006.10726) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Transfer Learning with Graph Neural Networks for Short-Term Highway Traffic Forecasting](https://arxiv.org/abs/2004.08038) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Latent Space Translation Network](https://arxiv.org/abs/2003.09149) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated discovery of characteristic features of phase transitions in many-body localization](https://doi.org/10.1103/physrevb.99.104106) | 2019 | Physical Review B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

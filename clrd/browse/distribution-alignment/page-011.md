@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Diffusion Bridge Mixture Transports, Schrödinger Bridge Problems and Generative Modeling](https://arxiv.org/abs/2304.00917) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving and generalizing flow-based generative models with minibatch optimal transport](https://arxiv.org/abs/2302.00482) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training-free Linear Image Inverses via Flows](https://arxiv.org/abs/2310.04432) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncovering Challenges of Solving the Continuous Gromov-Wasserstein Problem](https://arxiv.org/abs/2303.05978) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual Diffusion Implicit Bridges for Image-to-Image Translation](https://arxiv.org/abs/2203.08382) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flow Matching for Generative Modeling](https://arxiv.org/abs/2210.02747) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow](https://arxiv.org/abs/2209.03003) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Schrödinger Bridge between Gaussian Measures has a Closed Form](https://arxiv.org/abs/2202.05722) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Free Lunch for Few-shot Learning: Distribution Calibration](https://arxiv.org/abs/2101.06395) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Computational Optimal Transport](https://doi.org/10.1561/9781680835519) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Wasserstein GAN](https://arxiv.org/abs/1701.07875) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep CORAL: Correlation Alignment for Deep Domain Adaptation](https://doi.org/10.1007/978-3-319-49409-8_35) | 2016 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
@@ -68,7 +77,7 @@
 | [NeurIPS 2023&#93; Characterizing Out-of-Distribution Error via Optimal Transport &#91;&#91;pdf](https://arxiv.org/abs/2305.15640) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [NeurIPS Workshop 2023&#93; Understanding Reward Ambiguity Through Optimal Transport Theory in Inverse Reinforcement Learning&#91;&#91;pdf](https://openreview.net/pdf?id=L7c0hEWO2m) | Unknown | Unknown | — | — | Candidate | — |
 | [NIPS 2017&#93; Joint distribution optimal transportation for domain adaptation &#91;&#91;pdf](https://arxiv.org/abs/1705.08848) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [SIAM Journal on Scientific Computing 2015&#93; Iterative Bregman Projections for Regularized Transportation Problems &#91;&#91;pdf](https://arxiv.org/abs/1412.5154) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [TMLR 2023&#93; Novel class discovery for long-tailed recognition&#91;&#91;pdf](https://arxiv.org/abs/2308.02989) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
+| [SIAM Journal on Scientific Computing 2015&#93; Iterative Bregman Projections for Regularized Transportation Problems &#91;&#91;pdf](https://arxiv.org/abs/1412.5154) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [TMLR 2023&#93; Novel class discovery for long-tailed recognition&#91;&#91;pdf](https://arxiv.org/abs/2308.02989) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [TMLR 2023&#93; Transport with Support: Data-Conditional Diffusion Bridges&#91;&#91;pdf](https://openreview.net/pdf?id=Mbc58EzF5q) | Unknown | Unknown | — | — | Candidate | — |
 | [TPAMI 2016&#93; Optimal Transport for Domain Adaptation &#91;&#91;pdf](https://arxiv.org/abs/1507.00504) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

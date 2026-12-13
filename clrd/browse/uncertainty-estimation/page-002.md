@@ -4,7 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Multi-Agent Framework for Medical AI: Leveraging Fine-Tuned GPT, LLaMA, and DeepSeek R1 for Evidence-Based and Bias-Aware Clinical Query Processing](https://arxiv.org/abs/2602.14158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Multi-Agent System for Motor Design Optimization via an FEA-AI Hybrid Approach](https://arxiv.org/abs/2606.09037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A multilayer network-based modelling framework for epizootic haemorrhagic disease virus transmission in France](https://arxiv.org/abs/2611.24620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Multi-Scale Bayesian Neural Network for Robust Motor-related EEG Decoding with Uncertainty-Aware Prediction Fusion](https://doi.org/10.1109/tbme.2026.3762216) | 2026 | IEEE Transactions on Biomedical Engineering | — | — | Metadata verified | metadata_api |
 | [A Multi-View and Confusion-Guided Ensemble Framework for Robust Synthetic Image Attribution](https://arxiv.org/abs/2609.11188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Account of Guardrail Validation via Conformal Prediction: What Works, What Does Not](https://arxiv.org/abs/2611.37059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analytic Planning under Uncertainty with Moment Closure](https://arxiv.org/abs/2608.02519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -82,6 +85,7 @@
 | [A Unified Evaluation Framework for Trustworthy Large Language Models, Agentic AI, and Multimodal Systems](https://arxiv.org/abs/2609.19524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Hierarchical Multi-Task Multi-Fidelity Framework for Data-Efficient Surrogate Modeling in Manufacturing](https://arxiv.org/abs/2603.09842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Perspective on Conformal Prediction and Wasserstein Distributionally Robust Optimization for Uncertainty Quantification](https://arxiv.org/abs/2608.29789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Unified Point-and-Interval Prediction Model for Dam Seepage Discharge Based on HBA-SBL](https://doi.org/10.3390/app162412208) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [A Unified Theory of Conditional Coverage in Conformal Prediction with Applications](https://arxiv.org/abs/2605.11602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Uncertainty-Aware Back-End for Speaker Verification: Scoring, Normalization, and Calibration](https://arxiv.org/abs/2609.01221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AURA: Adaptive Uncertainty-Routed Analysis for Email Threat Detection](https://arxiv.org/abs/2609.19873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -119,6 +123,7 @@
 | [Bayesian Learning of (n,p) Reaction Cross Sections with Quantified Uncertainties](https://arxiv.org/abs/2603.04789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Localization and Uncertainty Quantification of Trace Species in Two-Dimensional SIMS Imaging](https://arxiv.org/abs/2608.08495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian NB-GARMA Count Time Series](https://doi.org/10.5281/zenodo.24457307) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Bayesian Neural Networks and Conventional Machine Learning for High-Entropy Alloy Phase Classification under Alloy-System Validation](https://doi.org/10.5281/zenodo.25036483) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Bayesian Optimization of a Multi-Product Chemical Reactor Using Composite Models and Partial Physics Knowledge](https://arxiv.org/abs/2606.08611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Rate Inference for Sequence Motif Dynamics in Systems of Reactive Nucleic Acids](https://arxiv.org/abs/2604.25701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Sampling of Structural Ensembles: The Role of Ensemble-Counting Measures](https://arxiv.org/abs/2606.18495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Calibrating Scientific Foundation Models with Inference-Time Stochastic Attention](https://arxiv.org/abs/2604.19530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrating the Evaluator: Does Probability Calibration Mitigate Preference Coupling in LLM Agent Feedback Loops?](https://arxiv.org/abs/2606.31371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrating the Uncertainty of Self-Supervised Monocular Depth without Labels](https://arxiv.org/abs/2611.19188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibration and Conformal Prediction for Medical Question Answering in Arabic and English: Evidence from Two Non-Parallel Benchmarks](https://arxiv.org/abs/2611.16821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibration-First Cross-Cohort Multimodal Temporal Learning for Transferable Asthma-Risk Forecasting](https://arxiv.org/abs/2609.35795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibration, Uncertainty Communication, and Deployment Readiness in CKD Risk Prediction: A Framework Evaluation Study](https://arxiv.org/abs/2605.21566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibration vs Decision Making: Revisiting the Reliability Paradox in Unlearned Language Models](https://arxiv.org/abs/2605.20915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CallScreenBench: Benchmarking Small Language Models as Phone Secretaries](https://arxiv.org/abs/2608.01033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

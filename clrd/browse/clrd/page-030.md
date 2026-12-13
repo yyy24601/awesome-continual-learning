@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CEL: A Continual Learning Model for Disease Outbreak Prediction by Leveraging Domain Adaptation via Elastic Weight Consolidation](https://arxiv.org/abs/2401.08940) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CEM: A Data-Efficient Method for Large Language Models to Continue Evolving From Mistakes](https://arxiv.org/abs/2404.08707) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Center-Sensitive Kernel Optimization for Efficient On-Device Incremental Learning](https://arxiv.org/abs/2406.08830) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Certified Continual Learning for Neural Network Regression](https://arxiv.org/abs/2407.06697) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CF-KAN: Kolmogorov-Arnold Network-based Collaborative Filtering to Mitigate Catastrophic Forgetting in Recommender Systems](https://arxiv.org/abs/2409.05878) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Channel-Selective Normalization for Label-Shift Robust Test-Time Adaptation](https://arxiv.org/abs/2402.04958) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Characterizing Continual Learning Scenarios and Strategies for Audio Analysis](https://arxiv.org/abs/2407.00465) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ChatGLM-RLHF: Practices of Aligning Large Language Models with Human Feedback](https://arxiv.org/abs/2404.00934) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -199,8 +204,3 @@
 | [Enhancing Few-Shot Classification without Forgetting through Multi-Level Contrastive Constraints](https://arxiv.org/abs/2409.11286) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Enhancing Generative Class Incremental Learning Performance with Model Forgetting Approach](https://arxiv.org/abs/2403.18258) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Enhancing Low-Resource NMT with a Multilingual Encoder and Knowledge Distillation: A Case Study](https://arxiv.org/abs/2407.06538) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Enhancing Translation Accuracy of Large Language Models through Continual Pre-Training on Parallel Data](https://arxiv.org/abs/2407.03145) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EnvGen: Generating and Adapting Environments via LLMs for Training Embodied Agents](https://arxiv.org/abs/2403.12014) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Equipping Transformer with Random-Access Reading for Long-Context Understanding](https://arxiv.org/abs/2405.13216) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ER-FSL: Experience Replay with Feature Subspace Learning for Online Continual Learning](https://arxiv.org/abs/2407.12279) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [EsaCL: Efficient Continual Learning of Sparse Models](https://arxiv.org/abs/2401.05667) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

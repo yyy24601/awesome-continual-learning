@@ -35,6 +35,7 @@
 | [A Review of Emerging Technologies for Secure Online Transaction Fraud Detection](https://doi.org/10.5281/zenodo.25084217) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [ARMOR: Adaptive Resilience Against Model Poisoning Attacks in Continual Federated Learning for Mobile Indoor Localization](https://arxiv.org/abs/2603.19594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artificial Intelligence-Driven Cyber Threat Intelligence Fusion and Dynamic Risk Assessment for IoT Security: A Systematic Literature Review](https://doi.org/10.33003/fjs-2026-1023-6727) | 2026 | FUDMA Journal of Sciences | — | — | Metadata verified | metadata_api |
+| [Artificial Intelligence in Cybersecurity: A Comprehensive Review of Emerging Threats, Intelligent Defense Mechanisms, and Future Challenges](https://doi.org/10.70445/gtst.2.6.2026.101-120) | 2026 | Global Trends in Science and Technology | — | — | Metadata verified | metadata_api |
 | [Artificial intelligence in malaria surveillance: promise, pitfalls, and pathways forward](https://doi.org/10.1186/s12936-026-06253-9) | 2026 | Malaria Journal | — | — | Metadata verified | metadata_api |
 | [ASA: Adaptive Smart Agent Federated Learning via Device-Aware Clustering for Heterogeneous IoT](https://arxiv.org/abs/2602.14391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Second Opinion for Every Label: Federated Learning under Client-Specific Label Noise](https://arxiv.org/abs/2611.40390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -168,6 +169,7 @@
 | [Client-Conditional Federated Learning via Local Training Data Statistics](https://arxiv.org/abs/2603.11307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Client-Verifiable and Efficient Federated Unlearning in Low-Altitude Wireless Networks](https://arxiv.org/abs/2603.29688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clinical artificial intelligence research in Kazakhstan: a scoping review of applications, methods, and validation](https://doi.org/10.3389/fdgth.2026.2006985) | 2026 | Frontiers in Digital Health | — | — | Metadata verified | metadata_api |
+| [Clinical Data Integration and Its Role in Personalized Medicine](https://doi.org/10.25258/ijddt.16.78s.202) | 2026 | International Journal of Drug Delivery Technology | — | — | Metadata verified | metadata_api |
 | [Closing the Alignment-Maturity Gap in Federated Prototype Learning](https://arxiv.org/abs/2606.02172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closing the Semantic-Edge Gap: Tiny Language Models for 6G Wireless Intelligence](https://arxiv.org/abs/2609.03747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cloud-native and Distributed Systems for Efficient and Scalable Large Language Models -- A Research Agenda](https://arxiv.org/abs/2604.17227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Communication-Efficient Federated Learning by Exploiting Spatio-Temporal Correlations of Gradients](https://arxiv.org/abs/2601.10491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Federated Learning of Latent Patient Representations from Multi-Institutional EHRs](https://arxiv.org/abs/2611.27900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Gluon in Federated Learning](https://arxiv.org/abs/2604.10689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient Personalized Federated Learning via Layer-Wise Multi-Threshold Random Sketching](https://doi.org/10.1016/j.inffus.2026.105054) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
-| [Communication-Efficient Quantum Federated Learning over Large-Scale Wireless Networks](https://arxiv.org/abs/2603.01222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

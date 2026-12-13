@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Improving Robustness of Foundation Models in Domain Adaptation with Soup-Adapters](https://arxiv.org/abs/2507.05807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inclusive Easy-to-Read Generation for Individuals with Cognitive Impairments](https://arxiv.org/abs/2510.00691) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [In-Domain African Languages Translation Using LLMs and Multi-armed Bandits](https://arxiv.org/abs/2505.15069) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [In-domain SSL pre-training and streaming ASR](https://arxiv.org/abs/2509.12101) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [INDOOR-LiDAR: Bridging Simulation and Reality for Robot-Centric 360 degree Indoor LiDAR Perception -- A Robot-Centric Hybrid Dataset](https://arxiv.org/abs/2512.12377) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inference-Time Scaling of Diffusion Models for Infrared Data Generation](https://arxiv.org/abs/2511.07362) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Infusing fine-grained visual knowledge to Vision-Language Models](https://arxiv.org/abs/2508.12137) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-N-On: Scaling Egocentric Manipulation with in-the-wild and on-task Data](https://arxiv.org/abs/2511.15704) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instance-Aware Pseudo-Labeling and Class-Focused Contrastive Learning for Weakly Supervised Domain Adaptive Segmentation of Electron Microscopy](https://arxiv.org/abs/2510.16450) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instruction-Guided Lesion Segmentation for Chest X-rays with Automatically Generated Large-Scale Dataset](https://arxiv.org/abs/2511.15186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Orthogonal Projection Subspace to Aggregate Online Prior-knowledge for Continual Test-time Adaptation](https://arxiv.org/abs/2506.19022) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OT Score: An OT based Confidence Score for Prototype-Assisted Source Free Unsupervised Domain Adaptation](https://arxiv.org/abs/2505.11669) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Out-of-Context Misinformation Detection via Variational Domain-Invariant Learning with Test-Time Training](https://arxiv.org/abs/2511.10213) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Overlap-Aware Feature Learning for Robust Unsupervised Domain Adaptation for 3D Semantic Segmentation](https://arxiv.org/abs/2504.01668) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PACF: Prototype Augmented Compact Features for Improving Domain Adaptive Object Detection](https://arxiv.org/abs/2501.08605) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PAGen: Phase-guided Amplitude Generation for Domain-adaptive Object Detection](https://arxiv.org/abs/2511.22029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PanoGen++: Domain-Adapted Text-Guided Panoramic Environment Generation for Vision-and-Language Navigation](https://doi.org/10.1016/j.neunet.2025.107320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Panopticon: Advancing Any-Sensor Foundation Models for Earth Observation](https://arxiv.org/abs/2503.10845) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ParaGate: Parasitic-Driven Domain Adaptation Transfer Learning for Netlist Performance Prediction](https://arxiv.org/abs/2511.23340) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter Importance-Driven Continual Learning for Foundation Models](https://arxiv.org/abs/2511.15375) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

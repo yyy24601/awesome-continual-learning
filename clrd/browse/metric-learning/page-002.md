@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Triple-stream Deep Metric Learning of Great Ape Behavioural Actions](https://arxiv.org/abs/2301.02642) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Triplet Loss-less Center Loss Sampling Strategies in Facial Expression Recognition Scenarios](https://arxiv.org/abs/2302.04108) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ugly Ducklings or Swans: A Tiered Quadruplet Network with Patient-Specific Mining for Improved Skin Lesion Classification](https://arxiv.org/abs/2309.09689) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VGTS: Visually Guided Text Spotting for Novel Categories in Historical Manuscripts](https://arxiv.org/abs/2304.00746) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Datasets: CUB-200-2011, Cars196, In-Shop Clothes, VehicleID](https://link.springer.com/chapter/10.1007%2F978-3-030-01270-0_44) | 2018 (hint) | Unknown | — | — | Candidate | — |
 | [Datasets: CUB-200-2011, Cars196, Stanford Online Products](https://arxiv.org/abs/2108.10026) | 2021 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Datasets: CUB-200-2011, Cars196, Stanford Online Products](https://arxiv.org/abs/2108.09335) | 2021 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Datasets: CUB-200-2011, Cars196, Stanford Online Products](https://arxiv.org/abs/2108.05889) | 2021 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

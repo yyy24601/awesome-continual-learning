@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Spatiotemporal Predictive Pre-training for Robotic Motor Control](https://arxiv.org/abs/2403.05304) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Speaker- and Text-Independent Estimation of Articulatory Movements and Phoneme Alignments from Speech](https://arxiv.org/abs/2407.03132) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Speaker-Independent Dysarthria Severity Classification using Self-Supervised Transformers and Multi-Task Learning](https://arxiv.org/abs/2403.00854) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SpeechCLIP+: Self-supervised multi-task representation learning for speech via CLIP and speech-image data](https://arxiv.org/abs/2402.06959) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpinMultiNet: Neural Network Potential Incorporating Spin Degrees of Freedom with Multi-Task Learning](https://arxiv.org/abs/2409.03253) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spoofing-Aware Speaker Verification Robust Against Domain and Channel Mismatches](https://arxiv.org/abs/2409.06327) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Star+: A New Multi-Domain Model for CTR Prediction](https://arxiv.org/abs/2406.16568) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Routing Networks: Adaptive Selection of Non-linear Functions for Multi-Task Learning](https://arxiv.org/abs/1711.01239) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Joint Many-Task Model: Growing a Neural Network for Multiple NLP Tasks](https://arxiv.org/abs/1611.01587) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Stitch Networks for Multi-task Learning](https://arxiv.org/abs/1604.03539) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Multi-task Representation Learning: A Tensor Factorisation Approach](https://arxiv.org/abs/1605.06391) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fully-adaptive Feature Sharing in Multi-Task Networks with Applications in Person Attribute Classification](https://arxiv.org/abs/1611.05377) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Modular Neural Network Policies for Multi-Task and Multi-Robot Transfer](https://arxiv.org/abs/1609.07088) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MultiNet: Real-time Joint Semantic Reasoning for Autonomous Driving](https://arxiv.org/abs/1612.07695) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

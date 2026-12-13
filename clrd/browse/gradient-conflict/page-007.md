@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MORSE: Multi-Objective Reinforcement Learning via Strategy Evolution for Supply Chain Optimization](https://arxiv.org/abs/2509.06490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MOSS: Multi-Objective Optimization for Stable Rule Sets](https://arxiv.org/abs/2506.08030) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MPFormer: Adaptive Framework for Industrial Multi-Task Personalized Sequential Retriever](https://doi.org/10.1145/3746252.3761124) | 2025 | Proceedings of the 34th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MSMO-ABSA: Multi-Scale and Multi-Objective Optimization for Cross-Lingual Aspect-Based Sentiment Analysis](https://arxiv.org/abs/2502.13718) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MT$^{3}$: Scaling MLLM-based Text Image Machine Translation via Multi-Task Reinforcement Learning](https://arxiv.org/abs/2505.19714) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Agent Inverse Learning for Sensor Networks: Identifying Coordination in UAV Networks](https://arxiv.org/abs/2508.01445) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-GRPO: Multi-Group Advantage Estimation for Text-to-Image Generation with Tree-Based Trajectories and Multiple Rewards](https://arxiv.org/abs/2512.00743) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-mode cooling of a Bose-Einstein condensate with linear quantum feedback](https://doi.org/10.1088/2058-9565/ae0a7c) | 2025 | Quantum Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MultiObjectiveAlgorithms.jl: a Julia package for solving multi-objective optimization problems](https://arxiv.org/abs/2507.05501) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multiobjective Balanced Gradient Flow: A Dynamical Perspective on a Class of Optimization Algorithms](https://arxiv.org/abs/2508.01775) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Bayesian Optimization for Networked Black-Box Systems: A Path to Greener Profits and Smarter Designs](https://arxiv.org/abs/2502.14121) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Bayesian Optimization with Independent Tanimoto Kernel Gaussian Processes for Diverse Pareto Front Exploration](https://arxiv.org/abs/2508.14072) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-objective Bayesian Optimization With Mixed-categorical Design Variables for Expensive-to-evaluate Aeronautical Applications](https://arxiv.org/abs/2504.09930) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Velocity-Adaptive Access Scheme for Semantic-Aware Vehicular Networks: Joint Fairness and AoI Optimization](https://arxiv.org/abs/2512.01571) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision-Aided ISAC in Low-Altitude Economy Networks via De-Diffused Visual Priors](https://arxiv.org/abs/2507.01574) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VORTEX: Aligning Task Utility and Human Preferences through LLM-Guided Reward Shaping](https://arxiv.org/abs/2509.16399) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Warm-starting Strategies in Scalarization Methods for Multi-Objective Optimization](https://arxiv.org/abs/2507.21933) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Wav2Arrest 2.0: Long-Horizon Cardiac Arrest Prediction with Time-to-Event Modeling, Identity-Invariance, and Pseudo-Lab Alignment](https://arxiv.org/abs/2509.21695) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Weak Pareto Boundary: The Achilles&#x27; Heel of Evolutionary Multi-Objective Optimization](https://doi.org/10.1109/tevc.2025.3646963) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Motion Learns to Listen: Diffusion-Prior Lyapunov Actor-Critic Framework with LLM Guidance for Stable and Robust AUV Control in Underwater Tasks](https://arxiv.org/abs/2511.16900) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When UAV Swarm Meets IRS: Collaborative Secure Communications in Low-altitude Wireless Networks](https://arxiv.org/abs/2510.22117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Wisdom of Crowds Through Myopic Self-Confidence Adaptation](https://arxiv.org/abs/2506.18195) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Worst-case complexity analysis of derivative-free methods for multi-objective optimization](https://arxiv.org/abs/2505.17594) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [YINYANG-ALIGN: Benchmarking Contradictory Objectives and Proposing Multi-Objective Optimization based DPO for Text-to-Image Alignment](https://arxiv.org/abs/2502.03512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [($θ_l, θ_u$)-Parametric Multi-Task Optimization: Joint Search in Solution and Infinite Task Spaces](https://doi.org/10.1109/tevc.2025.3598333) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [A Block-Coordinate Descent EMO Algorithm: Theoretical and Empirical Analysis](https://doi.org/10.1145/3638529.3654169) | 2024 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | metadata_api |

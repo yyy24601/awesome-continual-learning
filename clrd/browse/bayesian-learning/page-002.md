@@ -13,6 +13,7 @@
 | [A Flexible Empirical Bayes Approach to Generalized Linear Models, with Applications to Sparse Logistic Regression](https://arxiv.org/abs/2601.21217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A framework for the use of generative modelling in non-equilibrium statistical mechanics](https://doi.org/10.1098/rspa.2025.0538) | 2026 | Proceedings of the Royal Society A Mathematical Physical and Engineering Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Game Theoretic Free Energy Analysis of Higher Order Synergy in Attention Heads of Large Language Models](https://arxiv.org/abs/2605.09515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Generalized Tangent Approximation based Variational Inference Framework for Strongly Super-Gaussian Likelihoods](https://doi.org/10.1080/01621459.2026.2749698) | 2026 | Journal of the American Statistical Association | — | — | Metadata verified | metadata_api |
 | [A hardware-efficient multi-exit Bayesian neural network accelerator for speech classification on FPGA](https://doi.org/10.1088/2631-8695/ae5ec7) | 2026 | Engineering Research Express | — | — | Metadata verified | metadata_api |
 | [A Kernel Approach for Semi-implicit Variational Inference](https://arxiv.org/abs/2601.12023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning Few-Step Generative Models by Amortizing Sample-based Variational Inference](https://arxiv.org/abs/2605.26552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Inter-Cell Interference Suppression for Channel Estimation and Data Detection in MIMO-OFDM Systems via Score-Based Variational Inference](https://arxiv.org/abs/2610.15455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Investigating Batch Inference in a Sequential Monte Carlo Framework for Neural Networks](https://arxiv.org/abs/2601.21983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Iterative HOMER with uncertainties](https://doi.org/10.21468/scipostphys.20.2.042) | 2026 | SciPost Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [IV-ICL: Bounding Causal Effects with Instrumental Variables via In-Context Learning](https://arxiv.org/abs/2605.12924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

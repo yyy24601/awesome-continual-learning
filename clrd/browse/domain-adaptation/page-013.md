@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Synthetic Data Matters: Re-training with Geo-typical Synthetic Labels for Building Detection](https://arxiv.org/abs/2507.16657) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synthetic Industrial Object Detection: GenAI vs. Feature-Based Methods](https://arxiv.org/abs/2511.23241) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synthetic-to-Real Camouflaged Object Detection](https://doi.org/10.1145/3746027.3755461) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [System Report for CCL25-Eval Task 10: Prompt-Driven Large Language Model Merge for Fine-Grained Chinese Hate Speech Detection](https://arxiv.org/abs/2512.09563) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tailoring deep learning for real-time brain-computer interfaces: From offline models to calibration-free online decoding](https://arxiv.org/abs/2507.06779) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Talk2Ref: A Dataset for Reference Prediction from Scientific Talks](https://arxiv.org/abs/2510.24478) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TARD: Test-time Domain Adaptation for Robust Fault Detection under Evolving Operating Conditions](https://arxiv.org/abs/2507.16354) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Target Semantics Clustering via Text Representations for Robust Universal Domain Adaptation](https://arxiv.org/abs/2506.03521) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TASAM: Terrain-and-Aware Segment Anything Model for Temporal-Scale Remote Sensing Segmentation](https://arxiv.org/abs/2509.15795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teaching in adverse scenes: a statistically feedback-driven threshold and mask adjustment teacher-student framework for object detection in UAV images under adverse scenes](https://arxiv.org/abs/2506.11175) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [BoMuDANet: Unsupervised Adaptation for Visual Scene Understanding in Unstructured Driving Environments](https://arxiv.org/abs/2010.03523) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Bridging the Theoretical Bound and Deep Algorithms for Open Set Domain Adaptation](https://arxiv.org/abs/2006.13022) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative Training of Balanced Random Forests for Open Set Domain Adaptation](https://arxiv.org/abs/2002.03642) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Collaborative Unsupervised Domain Adaptation for Medical Image Diagnosis](https://doi.org/10.1109/tip.2020.3006377) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contradictory Structure Learning for Semi-supervised Domain Adaptation](https://arxiv.org/abs/2002.02545) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Cross-Domain Medical Image Translation by Shared Latent Gaussian Mixture Model](https://arxiv.org/abs/2007.07230) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-domain Self-supervised Learning for Domain Adaptation with Few Source Labels](https://arxiv.org/abs/2003.08264) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Cross-stained Segmentation from Renal Biopsy Images Using Multi-level Adversarial Learning](https://arxiv.org/abs/2002.08587) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Co-Training with Task Decomposition for Semi-Supervised Domain Adaptation](https://arxiv.org/abs/2007.12684) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Deep Domain Adaptive Object Detection: a Survey](https://arxiv.org/abs/2002.06797) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

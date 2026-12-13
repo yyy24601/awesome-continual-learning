@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AIF-SFDA: Autonomous Information Filter-driven Source-Free Domain Adaptation for Medical Image Segmentation](https://arxiv.org/abs/2501.03074) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aligning Task- and Reconstruction-Oriented Communications for Edge Intelligence](https://arxiv.org/abs/2502.15472) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Neural Difference-of-Entropies Estimator for Mutual Information](https://arxiv.org/abs/2502.13085) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Information Bottleneck Asset Pricing Model](https://arxiv.org/abs/2507.23218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Information-Theoretic Framework for Feature Construction in Out-of-Distribution Detection](https://arxiv.org/abs/2506.14194) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Information-Theoretic Framework for Robust Large Language Model Editing](https://arxiv.org/abs/2512.16227) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Two Facets of the Same Optimization Coin: Model Degradation and Representation Collapse in Graph Foundation Models](https://arxiv.org/abs/2509.08401) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unbiased Visual Reasoning with Controlled Visual Inputs](https://arxiv.org/abs/2512.22183) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Unleashing the Power of Large Language Model for Denoising Recommendation](https://doi.org/10.1145/3696410.3714758) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VARAN: Variational Inference for Self-Supervised Speech Models Fine-Tuning on Downstream Tasks](https://arxiv.org/abs/2508.12061) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variable-Length Joint Source-Channel Coding for Semantic Communication](https://arxiv.org/abs/2511.07826) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Video and Language Alignment in 2D Systems for 3D Multi-object Scenes with Multi-Information Derivative-Free Control](https://arxiv.org/abs/2512.24826) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

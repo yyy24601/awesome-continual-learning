@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Warm-starting Strategies in Scalarization Methods for Multi-Objective Optimization](https://arxiv.org/abs/2507.21933) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wav2Arrest 2.0: Long-Horizon Cardiac Arrest Prediction with Time-to-Event Modeling, Identity-Invariance, and Pseudo-Lab Alignment](https://arxiv.org/abs/2509.21695) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weak Pareto Boundary: The Achilles&#x27; Heel of Evolutionary Multi-Objective Optimization](https://doi.org/10.1109/tevc.2025.3646963) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Motion Learns to Listen: Diffusion-Prior Lyapunov Actor-Critic Framework with LLM Guidance for Stable and Robust AUV Control in Underwater Tasks](https://arxiv.org/abs/2511.16900) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When UAV Swarm Meets IRS: Collaborative Secure Communications in Low-altitude Wireless Networks](https://arxiv.org/abs/2510.22117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wisdom of Crowds Through Myopic Self-Confidence Adaptation](https://arxiv.org/abs/2506.18195) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Worst-case complexity analysis of derivative-free methods for multi-objective optimization](https://arxiv.org/abs/2505.17594) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [YINYANG-ALIGN: Benchmarking Contradictory Objectives and Proposing Multi-Objective Optimization based DPO for Text-to-Image Alignment](https://arxiv.org/abs/2502.03512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [($θ_l, θ_u$)-Parametric Multi-Task Optimization: Joint Search in Solution and Infinite Task Spaces](https://doi.org/10.1109/tevc.2025.3598333) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [A Block-Coordinate Descent EMO Algorithm: Theoretical and Empirical Analysis](https://doi.org/10.1145/3638529.3654169) | 2024 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | metadata_api |
 | [Accelerated Multi-Objective Alloy Discovery through Efficient Bayesian Methods: Application to the FCC Alloy Space](https://arxiv.org/abs/2405.08900) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerate Solving Expensive Scheduling by Leveraging Economical Auxiliary Tasks](https://arxiv.org/abs/2404.01018) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advanced Intelligent Optimization Algorithms for Multi-Objective Optimal Power Flow in Future Power Systems: A Review](https://arxiv.org/abs/2404.09203) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

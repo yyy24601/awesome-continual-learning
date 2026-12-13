@@ -14,6 +14,7 @@
 | [All-day Multi-scenes Lifelong Vision-and-Language Navigation with Tucker Adaptation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/f37347375d8b54e3203e5d24aeb6c58c-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [ANTIC: Adaptive Neural Temporal In-situ Compressor](https://proceedings.mlr.press/v306/cranganore26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A Parametric Memory Head for Continual Generative Retrieval](https://doi.org/10.1145/3805712.3809725) | 2026 | SIGIR | A | A&#42; | Conflict | metadata_api |
+| [A Parametric Memory Head for Continual Generative Retrieval](https://doi.org/10.1145/3805712.3809725) | 2026 | SIGIR | A | A&#42; | Conflict | metadata_api |
 | [Arcadia: Toward a Full-Lifecycle Framework for Embodied Lifelong Learning](https://arxiv.org/abs/2512.00076) | 2026 | ICML | A | A&#42; | Metadata verified | curated_label |
 | [AREA: Attribute Extraction and Aggregation for CLIP-Based Class-Incremental Learning](https://proceedings.mlr.press/v306/xie26u.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Avoid Catastrophic Forgetting with Rank-1 Fisher from Diffusion Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ae90d88755e0eaeb9121712fbac4e8de-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [The Lie of the Average: How Class Incremental Learning Evaluation Deceives You?](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b33fed0a79faf6ed6f90293620aa76ed-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [The Rank and Gradient Lost in Non-stationarity: Sample Weight Decay for Mitigating Plasticity Loss in Reinforcement Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/2886558a03d11f95d4020a460fe4a390-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [ThetaEvolve: Test-time Learning on Open Problems](https://proceedings.mlr.press/v306/wang26ha.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Towards an Incremental Unified Multimodal Anomaly Detection: Augmenting Multimodal Denoising From an Information Bottleneck Perspective](https://arxiv.org/abs/2603.02629) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |

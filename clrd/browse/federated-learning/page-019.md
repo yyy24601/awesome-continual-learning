@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mobile Edge Computing, Blockchain and Reputation-based Crowdsourcing IoT Federated Learning: A Secure, Decentralized and Privacy-preserving System](https://arxiv.org/abs/1906.10893) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Multi-Center Federated Learning. 2020](https://arxiv.org/abs/2005.01026) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [NeurIPS 2020 submission: An Efficient Framework for Clustered Federated Learning. 2020](https://arxiv.org/abs/2006.04088) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [NeurIPS 2020 submission: Artemis: tight convergence guarantees for bidirectional compression in Federated Learning. 2020-06-25](https://arxiv.org/abs/2006.14591) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [NeurIPS 2020 Submission: Backdoor Attacks on Federated Meta-Learning](https://arxiv.org/abs/2006.07026) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [NeurIPS 2020 Submission: Distributed Learning on Heterogeneous Resource-Constrained Devices](https://arxiv.org/abs/2006.05403) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [(&#42;) NeurIPS 2020 submission: FedMGDA+: Federated Learning meets Multi-objective Optimization. 2020-06-20](https://arxiv.org/abs/2006.11489) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [(&#42;) NeurIPS 2020 submission: Free-rider Attacks on Model Aggregation in Federated Learning. 2020-06-26](https://arxiv.org/abs/2006.11901) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [(&#42;) On the Convergence of FedAvg on Non-IID Data. ICLR 2020](https://arxiv.org/abs/1907.02189) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [On the Design of Communication Efficient Federated Learning over Wireless Networks](https://arxiv.org/abs/2004.07351) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Overcoming Noisy and Irrelevant Data in Federated Learning. ICPR 2020](https://arxiv.org/abs/2001.08300) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Performance Analysis and Optimization in Privacy-Preserving Federated Learning](https://arxiv.org/abs/2003.00229) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Personalized Federated Learning by Structured and Unstructured Pruning under Data Heterogeneity. ICDCS 2021](https://arxiv.org/abs/2105.00562) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Personalized Federated Learning using Hypernetworks. 2021](https://arxiv.org/abs/2103.04628) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Personalized Federated Learning with Moreau Envelopes. 2020](https://arxiv.org/abs/2006.08848) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Practical and Bilateral Privacy-preserving Federated Learning. 2020-02-23](https://arxiv.org/abs/2002.09843) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Practical Federated Gradient Boosting Decision Trees. AAAI 2020](https://arxiv.org/abs/1911.04206) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

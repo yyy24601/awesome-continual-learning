@@ -27,6 +27,7 @@
 | [Bridging the synthetic-to-real gap in quantitative MRI mapping via frequency-guided domain adaptation](https://doi.org/10.1016/j.patcog.2026.114135) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [CLIP the divergence: Language-guided unsupervised domain adaptation](https://doi.org/10.1016/j.patcog.2026.114337) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Conditional cross-domain prompt optimization for domain adaptation](https://doi.org/10.1016/j.patcog.2025.112100) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [Credibility-metric-driven universal multi-source-free domain adaptation for rotating machinery fault diagnosis](https://doi.org/10.1016/j.aei.2026.105580) | 2026 | Advanced Engineering Informatics | B | — | Metadata verified | metadata_api |
 | [From Inconsistency to Unity: Benchmarking Deep Learning-Based Unsupervised Domain Adaptation for RUL](https://doi.org/10.1109/tase.2025.3528469) | 2026 | IEEE Transactions on Automation Science and Engineering | B | — | Metadata verified | metadata_api |
 | [GALA: A GlobAl-LocAl cluster approach for Multi-Source Active Domain Adaptation](https://doi.org/10.1016/j.patcog.2026.114299) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [GeoDINO: A Unified Geometry-Aware Framework for Multimodal Remote Sensing Semantic Segmentation Across Domains](https://doi.org/10.1109/tgrs.2026.3755058) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -123,7 +124,7 @@
 | [A Fast and Scalable Transformer Pipeline for Binary Black Hole Detection](https://arxiv.org/abs/2609.00339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Formative Study of Brief Affective Text as a Complement to Wearable Sensing for Longitudinal Student Health Monitoring](https://doi.org/10.1145/3857988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Against Political Polarization: A Unified Framework for Tracing Evolving Political Ideologies on Social Media](https://arxiv.org/abs/2608.17987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A General-Purpose Diversified 2D Seismic Image Dataset from NAMSS](https://doi.org/10.1109/ieeedata.2026.3713847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A General-Purpose Diversified 2D Seismic Image Dataset from NAMSS](https://doi.org/10.1109/ieeedata.2026.3713847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Agentic and Generative AI for Open-Source Intelligence and Cyber Investigations: Taxonomy, Evaluation, Challenges, and Future Directions](https://arxiv.org/abs/2607.03233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic DTAR: Decoupled Transfer and Adaptive Retrieval for Zero-Shot Cross-Domain NER](https://doi.org/10.5281/zenodo.25008154) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Agents Should Replace Narrow Predictive AI as the Orchestrator in 6G AI-RAN](https://arxiv.org/abs/2605.11516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [BanglishDepYT: Depression Detection in Native Bengali Social Media with Emotion-Preserving Preprocessing and Domain-Adaptive Pretraining](https://arxiv.org/abs/2611.01633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BatchBench: Benchmarking AI Robustness to Batch Effects and Domain Shift in Biomedical Images - A JUMP Cell Painting Leaderboard](https://arxiv.org/abs/2610.30104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Optimization for Design Parameters of 3D Image Data Analysis](https://arxiv.org/abs/2602.15660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian-Optimized Multi-Source Domain Adaptation for Post-Earthquake Damage Assessment](https://arxiv.org/abs/2606.28602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

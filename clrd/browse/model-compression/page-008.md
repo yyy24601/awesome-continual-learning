@@ -4,6 +4,35 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TeleGate: Whole-Body Humanoid Teleoperation via Gated Expert Selection with Motion Prior](https://arxiv.org/abs/2602.09628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temperature-Adaptive Transformed Teacher Matching](https://arxiv.org/abs/2608.29099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Cross-Modal Knowledge-Distillation-Based Transfer-Learning for Gas Turbine Vibration Fault Detection](https://arxiv.org/abs/2604.14766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TempoVLA: Learning Speed-Controllable Vision-Language-Action Policies](https://arxiv.org/abs/2606.06491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tensor-based Multi-layer Decoupling](https://arxiv.org/abs/2604.10858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ternary Mamba: Grouped Quantization-Aware Training of W1.58A16 State Space Models](https://arxiv.org/abs/2606.18114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TETO: Tracking Events with Teacher Observation for Motion Estimation and Frame Interpolation](https://arxiv.org/abs/2603.23487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Text-Independent Speaker Verification Using Discrete Audio Tokens](https://arxiv.org/abs/2607.07579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TextTeacher: What Can Language Teach About Images?](https://arxiv.org/abs/2605.22098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TF3-RO-50M: Training Compact Romanian Language Models from Scratch on Synthetic Moral Microfiction](https://arxiv.org/abs/2601.10410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [THA-Flow Generative Model: Prosthesis Geometry Prediction from Preoperative CT](https://arxiv.org/abs/2608.25845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Case Against Generation for Retrieval: Discriminative Language Models as Effective Retrievers](https://arxiv.org/abs/2607.25346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Devil is in the Spectrum Bias: Spectrum-Balanced Feature Matching for Robust Representation Distillation](https://arxiv.org/abs/2609.34106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Distributional View of Knowledge Distillation](https://arxiv.org/abs/2608.15215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Fragility and Dynamics of LLM Pruning-Recovery Steps](https://arxiv.org/abs/2610.15574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Gradient Does Not See Rank: Rank-Indifference in Matrix-CODI on ProsQA](https://arxiv.org/abs/2609.03090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Theia: Large-Scale Multimodal Captioning and Automated Validation of the Incidents1M Dataset for Data-Free Distillation](https://arxiv.org/abs/2607.28269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Law of DeepSeek](https://arxiv.org/abs/2610.05238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Model Organism Lottery: Model Organism Interpretability Strongly Depends on Training Methodology](https://arxiv.org/abs/2607.01033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Physics of Multi-Turn Long-Horizon Planning: From Pre-training to Post-training via Single- and Multi-Teacher On-Policy Agentic Distillation](https://arxiv.org/abs/2607.24720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Shape of Events: Edge-Based Inductive Biases via Cross-Domain Distillation](https://arxiv.org/abs/2609.30478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Struggle Between Continuation and Refusal: A Mechanistic Analysis of the Continuation-Triggered Jailbreak in LLMs](https://arxiv.org/abs/2603.08234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Surprising Effectiveness of Canonical Knowledge Distillation for Semantic Segmentation](https://arxiv.org/abs/2604.25530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Thin-Client Interactive Gaussian Adaptive Streaming over HTTP/3](https://arxiv.org/abs/2605.08699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ThinkBit: Search Codewords, Recalibrate Scales, Select by Reasoning](https://arxiv.org/abs/2610.34886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Thinking Broad, Acting Fast: Latent Reasoning Distillation from Multi-Perspective Chain-of-Thought for E-Commerce Relevance](https://arxiv.org/abs/2601.21611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TinyCNN: A 193K-Parameter Network for On-Device Plant Disease Detection, with a Cross-Dataset Robustness Diagnosis](https://arxiv.org/abs/2609.20290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TinyGLASS: Real-Time Self-Supervised In-Sensor Anomaly Detection](https://arxiv.org/abs/2603.16451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tiny ML and Edge AI for Next-Generation Environmental Sensing Networks](https://doi.org/10.1201/9781003756033-7) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
 | [TinyML-Enabled Edge Processing for Multilingual Voice-Based Legal Advisory Systems](https://doi.org/10.1201/9781003756033-13) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
 | [TinyNeRV: Compact Neural Video Representations via Capacity Scaling, Distillation, and Low-Precision Inference](https://doi.org/10.1109/access.2026.3735991) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TIP: Token Importance in On-Policy Distillation](https://arxiv.org/abs/2604.14084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -26,7 +55,7 @@
 | [Trading Parameters for Accuracy in MambaVision for Chest Radiograph Classification](https://arxiv.org/abs/2611.20103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trainable Vector Quantization for Large Language Models](https://doi.org/10.1007/978-3-032-37667-1_15) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training a Student Expert via Semi-Supervised Foundation Model Distillation](https://arxiv.org/abs/2604.03841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](https://arxiv.org/abs/2612.01891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](https://arxiv.org/abs/2612.01891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Transferring Visual Explanations: How Cross-Architecture Knowledge Distillation Affects Model Interpretability](https://arxiv.org/abs/2609.23561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transforming LLMs into Efficient Cross-Encoders via Knowledge Distillation for RAG Reranking](https://arxiv.org/abs/2607.11933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Triage knowledge distillation for speaker verification](https://arxiv.org/abs/2601.14699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -82,6 +111,7 @@
 | [Vitality-Aware Compression for Efficient Image-to-Shape Diffusion Transformers](https://arxiv.org/abs/2607.00382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViTexSZ: Heterogeneous Vision-Text Knowledge Distillation for EEG Seizure Detection](https://arxiv.org/abs/2608.21445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VL2Spike: Spike-driven Distillation from VLMs for Low-Power Visual Perception in Embodied AI](https://arxiv.org/abs/2606.15898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Volume LXV — Chip-65 C99 Ternary ML Engine (BitNet b1.58 + 2:4 Pruning + F_4409 Seal) &amp; Digital Solver 60D: Predictive Digital Meteorology](https://doi.org/10.5281/zenodo.25082382) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [VSD-MOT: End-to-End Multi-Object Tracking in Low-Quality Video Scenes Guided by Visual Semantic Distillation](https://arxiv.org/abs/2603.20731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WAND: Windowed Attention and Knowledge Distillation for Efficient Autoregressive Text-to-Speech Models](https://arxiv.org/abs/2604.08558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WASD: Wasserstein-based Knowledge Distillation for Large Language Models](https://arxiv.org/abs/2610.07706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -139,6 +169,10 @@
 | [Optimizing LSTM Neural Networks for Resource-Constrained Retail Sales Forecasting: A Model Compression Study](https://doi.org/10.1109/icuis67429.2025.11380599) | 2025 | 5th International Conference on Ubiquitous Computing and Intelligent Information Systems (ICUIS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EvoLP: Self-Evolving Latency Predictor for Model Compression in Real-Time Edge Systems](https://doi.org/10.1109/les.2023.3321599) | 2024 | IEEE Embedded Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Deep Learning: A Survey on Making Deep Learning Models Smaller, Faster, and Better](https://doi.org/10.1145/3578938) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tensor Yard: One-Shot Algorithm of Hardware-Friendly Tensor-Train Decomposition for Convolutional Neural Networks](https://arxiv.org/abs/2108.04029) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Recent Advances in Efficient Computation of Deep Convolutional Neural Networks](https://arxiv.org/abs/1802.00939) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RePr: Improved Training of Convolutional Filters](https://arxiv.org/abs/1811.07275) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shift-based Primitives for Efficient Convolutional Neural Networks](https://arxiv.org/abs/1809.08458) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks](https://arxiv.org/abs/1803.03635) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Model Compression and Acceleration for Deep Neural Networks](https://arxiv.org/abs/1710.09282) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Binarized Convolutional Neural Networks with Separable Filters for Efficient Hardware Acceleration](https://arxiv.org/abs/1707.04693) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -153,47 +187,20 @@
 | [MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications](https://arxiv.org/abs/1704.04861) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MobiRNN: Efficient Recurrent Neural Network Execution on Mobile GPU](https://arxiv.org/abs/1706.00878) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Distillation with Knowledge Transfer from Face Classification to Alignment and Verification](https://arxiv.org/abs/1709.02929) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ShiftCNN: Generalized Low-Precision Architecture for Inference of Convolutional Neural Networks](https://arxiv.org/abs/1706.02393) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ShuffleNet: An Extremely Efficient Convolutional Neural Network for Mobile Devices](https://arxiv.org/abs/1707.01083) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Soft Weight-Sharing for Neural Network Compression](https://arxiv.org/abs/1702.04008) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ThiNet: A Filter Level Pruning Method for Deep Neural Network Compression](https://arxiv.org/abs/1707.06342) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Binarized Neural Networks: Training Deep Neural Networks with Weights and Activations Constrained to +1 or -1](https://arxiv.org/abs/1602.02830) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Model Compression: Distilling Knowledge from Noisy Teachers](https://arxiv.org/abs/1610.09650) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing Energy-Efficient Convolutional Neural Networks using Energy-Aware Pruning](https://arxiv.org/abs/1611.05128) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EIE: Efficient Inference Engine on Compressed Deep Neural Network](https://arxiv.org/abs/1602.01528) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Loss-aware Binarization of Deep Networks](https://arxiv.org/abs/1611.01600) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Paying More Attention to Attention: Improving the Performance of Convolutional Neural Networks via Attention Transfer](https://arxiv.org/abs/1612.03928) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pruning Convolutional Neural Networks for Resource Efficient Inference](https://arxiv.org/abs/1611.06440) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pruning Filters for Efficient ConvNets](https://arxiv.org/abs/1608.08710) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantized Neural Networks: Training Neural Networks with Low Precision Weights and Activations](https://arxiv.org/abs/1609.07061) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sequence-Level Knowledge Distillation](https://arxiv.org/abs/1606.07947) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The ZipML Framework for Training Models with End-to-End Low Precision: The Cans, the Cannots, and a Little Bit of Deep Learning](https://arxiv.org/abs/1611.05402) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating Very Deep Convolutional Networks for Classification and Detection](https://arxiv.org/abs/1505.06798) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CNNdroid: GPU-Accelerated Execution of Trained Deep Convolutional Neural Networks on Android](https://doi.org/10.1145/2964284.2973801) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compression of Deep Convolutional Neural Networks for Fast and Low Power Mobile Applications](https://arxiv.org/abs/1511.06530) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Convolutional neural networks with low-rank regularization](https://arxiv.org/abs/1511.06067) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding](https://arxiv.org/abs/1510.00149) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Learning with Limited Numerical Precision](https://arxiv.org/abs/1502.02551) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling the Knowledge in a Neural Network](https://arxiv.org/abs/1503.02531) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fixed-Point Performance Analysis of Recurrent Neural Networks](https://doi.org/10.1109/msp.2015.2411564) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning both Weights and Connections for Efficient Neural Networks](https://arxiv.org/abs/1506.02626) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compressing Deep Convolutional Networks using Vector Quantization](https://arxiv.org/abs/1412.6115) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient and Accurate Approximations of Nonlinear Convolutional Networks](https://arxiv.org/abs/1411.4229) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploiting Linear Structure Within Convolutional Networks for Efficient Evaluation](https://arxiv.org/abs/1404.0736) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FitNets: Hints for Thin Deep Nets](https://arxiv.org/abs/1412.6550) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Amc: Automl for model compression and acceleration on mobile devices](http://openaccess.thecvf.com/content_ECCV_2018/papers/Yihui_He_AMC_Automated_Model_ECCV_2018_paper.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [Channel pruning for accelerating very deep neural networks](http://openaccess.thecvf.com/content_ICCV_2017/papers/He_Channel_Pruning_for_ICCV_2017_paper.pdf) | Unknown | Unknown | — | — | Candidate | — |
-| [fpgaConvNet: A Toolflow for Mapping Diverse Convolutional Neural Networks on Embedded FPGAs](https://arxiv.org/abs/1711.08740) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Knowledge Projection for Effective Design of Thinner and Faster Deep Neural Networks](https://arxiv.org/abs/1710.09505) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Learning Loss for Knowledge Distillation with Conditional Adversarial Networks](https://arxiv.org/abs/1709.00513) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [MobileID: Face Model Compression by Distilling Knowledge from Neurons](https://www.aaai.org/ocs/index.php/AAAI/AAAI16/paper/view/11977) | Unknown | Unknown | — | — | Candidate | — |
-| [NasNet: Learning Transferable Architectures for Scalable Image Recognition](https://arxiv.org/abs/1707.07012) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Paying More Attention to Attention: Improving the Performance of Convolutional Neural Networks via Attention Transfer](https://arxiv.org/abs/1612.03928) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Pruning Convolutional Neural Networks for Resource Efficient Inference](https://arxiv.org/abs/1611.06440) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Quantized Convolutional Neural Networks for Mobile Devices](https://arxiv.org/abs/1512.06473) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Quantized Neural Networks: Training Neural Networks with Low Precision Weights and Activations](https://arxiv.org/abs/1609.07061) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Recent Advances in Efficient Computation of Deep Convolutional Neural Networks](https://arxiv.org/abs/1802.00939) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [RePr: Improved Training of Convolutional Filters](https://arxiv.org/abs/1811.07275) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Sequence-Level Knowledge Distillation](https://arxiv.org/abs/1606.07947) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Shift-based Primitives for Efficient Convolutional Neural Networks](https://arxiv.org/abs/1809.08458) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [ShiftCNN: Generalized Low-Precision Architecture for Inference of Convolutional Neural Networks](https://arxiv.org/abs/1706.02393) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [ShuffleNet: An Extremely Efficient Convolutional Neural Network for Mobile Devices](https://arxiv.org/abs/1707.01083) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Soft Weight-Sharing for Neural Network Compression](https://arxiv.org/abs/1702.04008) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Tensor Yard: One-Shot Algorithm of Hardware-Friendly Tensor-Train Decomposition for Convolutional Neural Networks](https://arxiv.org/abs/2108.04029) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [The ZipML Framework for Training Models with End-to-End Low Precision: The Cans, the Cannots, and a Little Bit of Deep Learning](https://arxiv.org/abs/1611.05402) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [ThiNet: A Filter Level Pruning Method for Deep Neural Network Compression](https://arxiv.org/abs/1707.06342) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [To prune, or not to prune: exploring the efficacy of pruning for model compression](https://arxiv.org/abs/1710.01878) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Towards the Limit of Network Quantization](https://arxiv.org/abs/1612.01543) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Training and Inference with Integers in Deep Neural Networks](https://openreview.net/forum?id=HJGXzmspb) | Unknown | Unknown | — | — | Candidate | — |
-| [XNOR-Net: ImageNet Classification Using Binary Convolutional Neural Networks](https://arxiv.org/abs/1603.05279) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |

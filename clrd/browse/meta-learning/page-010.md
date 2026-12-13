@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MAML MOT: Multiple Object Tracking based on Meta-Learning](https://arxiv.org/abs/2405.07272) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Marginal Debiased Network for Fair Visual Recognition](https://arxiv.org/abs/2401.02150) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meet JEANIE: a Similarity Measure for 3D Skeleton Sequences via Temporal-Viewpoint Alignment](https://arxiv.org/abs/2402.04599) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MESA: Cooperative Meta-Exploration in Multi-Agent Learning through Exploiting State-Action Space Structure](https://arxiv.org/abs/2405.00902) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

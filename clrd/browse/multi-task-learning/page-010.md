@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Deep Multi-task Representation Learning: A Tensor Factorisation Approach](https://arxiv.org/abs/1605.06391) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fully-adaptive Feature Sharing in Multi-Task Networks with Applications in Person Attribute Classification](https://arxiv.org/abs/1611.05377) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Modular Neural Network Policies for Multi-Task and Multi-Robot Transfer](https://arxiv.org/abs/1609.07088) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MultiNet: Real-time Joint Semantic Reasoning for Autonomous Driving](https://arxiv.org/abs/1612.07695) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Progressive Neural Networks](https://arxiv.org/abs/1606.04671) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Trace Norm Regularised Deep Multi-Task Learning](https://arxiv.org/abs/1606.04038) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UberNet: Training a Universal Convolutional Neural Network for Low-, Mid-, and High-Level Vision Using Diverse Datasets and Limited Memory](https://arxiv.org/abs/1609.02132) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

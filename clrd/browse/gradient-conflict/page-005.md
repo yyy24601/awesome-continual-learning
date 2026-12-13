@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Targeting integrated daylighting comfort in deep office by multi-objective optimization using partial vertical deployment of adaptive corrugated shadings](https://doi.org/10.1016/j.enbenv.2026.02.006) | 2026 | Energy and Built Environment | — | — | Metadata verified | metadata_api |
+| [Task-Centric Policy Optimization from Misaligned Motion Priors](https://arxiv.org/abs/2601.19411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-oriented Framework for Communication-Efficient Federated Learning: From Isolated Optimization to Holistic Synergy](https://arxiv.org/abs/2609.04945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Teaching a Robot Dog New Tricks: Diverse Quadruped Skills via Combined Reinforcement and Imitation Learning with Adversarial Task Selection](https://arxiv.org/abs/2610.10601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Techno-economic optimization of a heat-pipe microreactor, part II: multi-objective optimization analysis](https://arxiv.org/abs/2601.20079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Selective Exploration for Reinforcement Learning-Guided Continuous-Discrete Flow Matching in 3D Molecular Design](https://arxiv.org/abs/2611.33417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [$\textbf{AGT$^{AO}$}$: Robust and Stabilized LLM Unlearning via Adversarial Gating Training with Adaptive Orthogonality](https://arxiv.org/abs/2602.01703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Devil Is in Gradient Entanglement: Energy-Aware Gradient Coordinator for Robust Generalized Category Discovery](https://arxiv.org/abs/2604.14176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Offline-Frontier Shift: Diagnosing Distributional Limits in Generative Multi-Objective Optimization](https://arxiv.org/abs/2602.11126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Post-Training Dilemma: Why We Should Rethink the Sequential SFT-RL Paradigm](https://arxiv.org/abs/2601.07389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Quadratic Geometry of Flow Matching: Semantic Granularity Alignment for Text-to-Image Synthesis](https://arxiv.org/abs/2603.10785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Thermodynamic and environmental assessment, local-to-global sensitivity analysis, and multi-objective optimization of a green hydrogen steelmaking system based on solid oxide electrolysis cells](https://doi.org/10.1016/j.fuel.2026.139505) | 2026 | Fuel | — | — | Metadata verified | metadata_api |
 | [The Road Taken: The Role of Optimizers at the Edge of Stability](https://arxiv.org/abs/2608.18415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Computational Intelligence based Land-use Allocation Approaches for Mixed Use Areas](https://arxiv.org/abs/2508.15240) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CONGRAD:Conflicting Gradient Filtering for Multilingual Preference Alignment](https://arxiv.org/abs/2503.23777) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constraining Nuclear Mass Models Using r-process Observables with Multi-objective Optimization](https://arxiv.org/abs/2506.06464) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Controllable Machine Unlearning via Gradient Pivoting](https://arxiv.org/abs/2510.19226) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Controllable Pareto Trade-off between Fairness and Accuracy](https://arxiv.org/abs/2509.13651) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Convergence and Sketching-Based Efficient Computation of Neural Tangent Kernel Weights in Physics-Based Loss](https://arxiv.org/abs/2511.15530) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ConvXformer: Differentially Private Hybrid ConvNeXt-Transformer for Inertial Navigation](https://arxiv.org/abs/2510.19352) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cooperative games defined by multi-objective optimization in competition for subsurface resources](https://arxiv.org/abs/2502.19987) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cooperative UAV-mounted RISs-assisted Energy-efficient Communications](https://arxiv.org/abs/2509.11533) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coordinated Battery Electric Vehicle Charging Scheduling across Multiple Charging Stations](https://arxiv.org/abs/2509.17607) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cost-Effective Design of Grid-tied Community Microgrid](https://arxiv.org/abs/2503.07414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cost-Effective Strategies for Infectious Diseases: A Multi-Objective Framework with an Interactive Dashboard](https://arxiv.org/abs/2509.09087) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cost versus Resilience in Energy Communities: A Multi-Objective Member-Focused Analysis](https://arxiv.org/abs/2503.23096) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

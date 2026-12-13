@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Controllability Gramain Shaping with LMI Constraints under Bures--Wasserstein Distance](https://arxiv.org/abs/2608.19754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A convex numerical scheme for the Evans-Gangbo transport-density system, in one, two, and three dimensions](https://arxiv.org/abs/2609.29987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Acoustic Image Source Interpolation with Optimal Transport Barycenter](https://arxiv.org/abs/2609.15981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Actor-Critic with Active Importance Sampling](https://arxiv.org/abs/2605.07094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A c-transform optimal transport method for high-contrast freeform reflector design](https://arxiv.org/abs/2609.19663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Boundary $ C^{2, γ} $ regularity for optimal transport potentials under the A3s MTW condition](https://arxiv.org/abs/2611.24027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Branched Optimal Transport Amortization](https://arxiv.org/abs/2609.15072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Branched Optimal Transport for Stimulus to Reaction Brain Mapping](https://arxiv.org/abs/2603.19751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Branching Pattern Modeling: A Geometric Measure Theory Approach](https://arxiv.org/abs/2611.13338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Breakdown properties of optimal transport maps: general transportation costs](https://arxiv.org/abs/2603.16005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

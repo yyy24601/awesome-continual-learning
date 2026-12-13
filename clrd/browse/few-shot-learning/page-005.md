@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [In-Context and Few-Shots Learning for Forecasting Time Series Data based on Large Language Models](https://arxiv.org/abs/2512.07705) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [In-Context Iterative Policy Improvement for Dynamic Manipulation](https://arxiv.org/abs/2508.15021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inferring Questions from Programming Screenshots](https://doi.org/10.1109/msr66628.2025.00111) | 2025 | IEEE/ACM 22nd International Conference on Mining Software Repositories (MSR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [In-N-On: Scaling Egocentric Manipulation with in-the-wild and on-task Data](https://arxiv.org/abs/2511.15704) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instruction-based Time Series Editing](https://doi.org/10.1145/3770854.3780299) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Domain Knowledge for Financial QA: A Multi-Retriever RAG Approach with LLMs](https://arxiv.org/abs/2512.23848) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Domain Knowledge into Large Language Models for Enhanced Fashion Recommendations](https://arxiv.org/abs/2502.15696) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Towards Safer Social Media Platforms: Scalable and Performant Few-Shot Harmful Content Moderation Using Large Language Models](https://arxiv.org/abs/2501.13976) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transductive One-Shot Learning Meet Subspace Decomposition](https://arxiv.org/abs/2504.00348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transformer Based Self-Context Aware Prediction for Few-Shot Anomaly Detection in Videos](https://doi.org/10.1109/icip46576.2022.9897615) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transforming Multimodal Models into Action Models for Radiotherapy](https://arxiv.org/abs/2502.04408) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TransMatch: A Transfer-Learning Framework for Defect Detection in Laser Powder Bed Fusion Additive Manufacturing](https://arxiv.org/abs/2509.01754) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TransNet: Transfer Knowledge for Few-shot Knowledge Graph Completion](https://arxiv.org/abs/2504.03720) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tratto: A Neuro-Symbolic Approach to Deriving Axiomatic Test Oracles](https://arxiv.org/abs/2504.04251) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
