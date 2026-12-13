@@ -38,12 +38,17 @@ def dblp_search(term,start,end,pages):
     out=[]; complete=True
     for year in range(int(start[:4]),int(end[:4])+1):
         for page in range(pages):
-            p=fetch("https://dblp.org/search/publ/api",{"q":term+" year:"+str(year),"format":"json","h":100,"f":100*page})
+            params={"q":term+" year:"+str(year),"format":"json","h":100,"f":100*page}
+            try:
+                p=fetch("https://dblp.org/search/publ/api",params)
+            except json.JSONDecodeError:
+                # DBLP documents the Trier mirror; retry once, never loop on non-JSON.
+                p=fetch("https://dblp.uni-trier.de/search/publ/api",params)
             hits=p["result"]["hits"]; batch=hits.get("hit",[])
             if isinstance(batch,dict): batch=[batch]
             for h in batch:
                 w=h["info"]; title=clean(w.get("title"))
-                if not title: continue
+                if not title or int(w.get("year",year))!=year: continue
                 authors=w.get("authors",{}).get("author",[])
                 if isinstance(authors,(str,dict)): authors=[authors]
                 venue=w.get("venue"); doi=w.get("doi")
@@ -86,7 +91,7 @@ def openreview_search(term,start,end,pages):
     import datetime as dt
     out=[]
     for page in range(pages):
-        p=fetch("https://api2.openreview.net/notes/search",{"term":term,"content":"title","source":"forum","sort":True,"limit":100,"offset":page*100})
+        p=fetch("https://api2.openreview.net/notes/search",{"term":term,"content":"title","source":"forum","sort":"cdate:desc","limit":100,"offset":page*100})
         batch=p.get("notes",[])
         for w in batch:
             c=w.get("content") or {}
