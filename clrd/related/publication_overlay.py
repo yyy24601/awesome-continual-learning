@@ -2,6 +2,7 @@
 Keep discovery source, arXiv year and publication year separately.
 """
 import argparse,json,re,time
+from urllib.parse import urlencode
 from collections import defaultdict,Counter
 from html.parser import HTMLParser
 from urllib.parse import urljoin
@@ -45,8 +46,12 @@ def parse(raw,url,venue,year):
     if isinstance(raw,bytes):raw=raw.decode("utf8",errors="replace")
     p=Links();p.feed(raw);found=[]
     for href,label,ptitle in p.results:
-        if venue=="NeurIPS" and re.search(r"/hash/[^/]+-Abstract\.html(?:$|\?)",href,re.I):title=label
+        if venue=="NeurIPS" and re.search(r"/hash/[^/]+-Abstract(?:-Conference|-Datasets_and_Benchmarks|-Datasets-and-Benchmarks)?\.html(?:$|\?)",href,re.I):title=label
         elif venue in ("CVPR","ICCV","WACV") and re.search(r"_paper\.html(?:$|\?)",href,re.I):title=label
+        elif venue=="ECCV":
+            m=re.search(r"/?papers/eccv_(20\d{2})/[^?]+/html/[^?]+_paper\.php(?:$|\?)",href,re.I)
+            if not m:continue
+            year=int(m.group(1));title=label
         elif venue=="ICML" and label.lower() in ("abs","abstract") and ptitle:title=ptitle
         else:continue
         if not title or len(title)<6 or label.lower() in ("pdf","bibtex"):continue
@@ -91,6 +96,11 @@ def main():
     for title,aid,venue,year,url in ANCHORS:
         add(data,dict(title=title,arxiv_id=aid,venue=venue,year=year,url=url,method="official_paper_page"))
     sources=[]
+    # One official ECVA index contains multiple editions; derive year from the paper URL.
+    sources.append(("ECCV",2024,"https://www.ecva.net/papers.php"))
+    # Earlier CVF indexes use the old URL structure (without the day query).
+    for v,y in [("CVPR",2018),("CVPR",2019),("CVPR",2020),("ICCV",2019)]:
+        sources.append((v,y,f"https://openaccess.thecvf.com/{v}{y}"))
     for y in range(2025,2014,-1):
         sources.append(("NeurIPS",y,f"https://proceedings.neurips.cc/paper_files/paper/{y}"))
         if y>=2018:sources.append(("CVPR",y,f"https://openaccess.thecvf.com/CVPR{y}?day=all"))
@@ -112,6 +122,40 @@ def main():
         except Exception as e:data["sources"][url]={"state":"error","error":type(e).__name__,"http_status":getattr(e,"code",None),"utc":audit.now()}
         lib.save_json(OUT,data)
         time.sleep(1)
+    # Accepted ICLR submissions, official OpenReview venue identifiers only.
+    for year in range(2026,2016,-1):
+        if checked>=a.limit:break
+        venueid=f"ICLR.cc/{year}/Conference"
+        base="https://api2.openreview.net/notes" if year>=2024 else "https://api.openreview.net/notes"
+        source=base+"?content.venueid="+venueid
+        s=data["sources"].get(source,{})
+        if s.get("state")=="parsed":continue
+        offset=s.get("offset",0);count=s.get("titles",0);hits=s.get("matched_catalog_titles",0)
+        while checked<a.limit:
+            checked+=1
+            try:
+                payload=json.loads(clrd.get(base,{"content.venueid":venueid,"limit":200,"offset":offset}))
+                notes=payload.get("notes",[])
+                if not notes and offset==0:raise ValueError("empty accepted venue response")
+                for note in notes:
+                    def field(k):
+                        v=note.get("content",{}).get(k)
+                        return v.get("value") if isinstance(v,dict) else v
+                    if field("venueid")!=venueid:continue
+                    title=field("title");fid=note.get("forum") or note.get("id")
+                    if not title or not fid:continue
+                    count+=1
+                    e=dict(title=title,venue="ICLR",year=year,url="https://openreview.net/forum?id="+fid,method="official_openreview_accepted_venue")
+                    if canon(title) in bytitle and any(compatible(r,e) for r in bytitle[canon(title)]):add(data,e);hits+=1
+                offset+=len(notes)
+                total=payload.get("count")
+                done=len(notes)<200 or (isinstance(total,int) and offset>=total)
+                data["sources"][source]={"state":"parsed" if done else "partial","offset":offset,"titles":count,"matched_catalog_titles":hits,"venue":"ICLR","year":year,"utc":audit.now()}
+                lib.save_json(OUT,data)
+                if done:break
+            except Exception as e:
+                data["sources"][source]={"state":"error","offset":offset,"titles":count,"matched_catalog_titles":hits,"venue":"ICLR","year":year,"error":type(e).__name__,"http_status":getattr(e,"code",None),"utc":audit.now()};break
+            time.sleep(3)
     # Collect author-supplied journal_ref hints without presenting them as publisher-confirmed.
     hints=Counter()
     for r in rows:
