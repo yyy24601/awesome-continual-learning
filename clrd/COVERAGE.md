@@ -5,35 +5,35 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | Metric | Count |
 |---|---:|
 | records | 8,994 |
-| metadata verified | 8,133 |
-| identity review | 268 |
-| venue review | 85 |
-| venue unresolved | 244 |
+| metadata verified | 8,206 |
+| identity review | 270 |
+| venue review | 84 |
+| venue unresolved | 243 |
 | year unknown | 135 |
 | arxiv id | 8,171 |
-| doi | 351 |
+| doi | 430 |
 | paper url | 8,886 |
 
 ## Venue labels (provisional)
 
 | Name | Count |
 |---|---:|
-| arXiv | 6852 |
+| arXiv | 6844 |
 | CVPR | 287 |
-| (unresolved) | 244 |
+| (unresolved) | 243 |
 | NeurIPS | 232 |
-| ICML | 213 |
+| ICML | 214 |
 | ICLR | 199 |
 | ECCV | 104 |
 | ICCV | 85 |
 | AAAI | 71 |
 | ACL | 44 |
 | INTERSPEECH | 40 |
-| ICASSP | 37 |
-| EMNLP | 28 |
+| ICASSP | 38 |
+| EMNLP | 29 |
 | CVPR Workshop | 26 |
 | TPAMI | 22 |
-| ACM MM | 18 |
+| ACM MM | 17 |
 | IJCAI | 16 |
 | WACV | 15 |
 | NAACL | 13 |
@@ -47,14 +47,15 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | ICRA | 8 |
 | ICPR | 8 |
 | KDD | 7 |
-| IEEE IoT-J | 7 |
 | IROS | 7 |
 | arXiv23 | 7 |
+| Lecture Notes in Computer Science | 6 |
 | IEEE Access | 6 |
+| IEEE Internet of Things Journal | 6 |
 | NeurIPS Workshop | 6 |
-| Lecture Notes in Computer Science | 5 |
 | ECML PKDD | 5 |
 | BMVC | 5 |
+| IEEE Spoken Language Technology Workshop (SLT) | 5 |
 | COLING | 5 |
 | AISTATS | 5 |
 | Information Sciences | 4 |
@@ -62,12 +63,14 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | Neural Computation | 4 |
 | Connection Science | 4 |
 | Pattern Recognition | 3 |
+| IEEE Transactions on Audio, Speech and Language Processing | 3 |
+| Expert Systems with Applications | 3 |
 | TOIS | 3 |
-| IEEE/ACM TASLP | 3 |
 | ECIR | 3 |
 | Nature Machine Intelligence | 3 |
 | TMM | 3 |
-| IEEE Spoken Language Technology Workshop (SLT) | 3 |
+| IEEE/ACM Transactions on Audio, Speech, and Language Processing | 3 |
+| Future Generation Computer Systems | 3 |
 | ICME | 3 |
 | CoRL | 3 |
 | Machine Learning | 3 |
@@ -75,24 +78,20 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | arXiv22 | 3 |
 | SIGIR | 2 |
 | Information Fusion | 2 |
-| IEEE Transactions on Audio, Speech and Language Processing | 2 |
+| IEEE IoT-J | 2 |
 | GRSL | 2 |
 | IEEE Journal of Biomedical and Health Informatics | 2 |
-| Expert Systems with Applications | 2 |
 | TCSVT | 2 |
 | WWW | 2 |
-| ESWA | 2 |
 | Knowledge-Based Systems | 2 |
-| EUSIPCO | 2 |
 | IEEE Signal Processing Letters | 2 |
 | WASPAA | 2 |
 | CSUR | 2 |
-| IEEE/ACM Transactions on Audio, Speech, and Language Processing | 2 |
 | 27th Conference of the Oriental COCOSDA International Committee for the Co-ordination and Standardisation of Speech Databases and Assessment Techniques (O-COCOSDA) | 2 |
-| Future Generation Computer Systems | 2 |
-| IEEE TMC | 2 |
-| SLT | 2 |
+| IEEE Transactions on Mobile Computing | 2 |
+| Proceedings of the 32nd ACM International Conference on Multimedia | 2 |
 | ICCV Workshop | 2 |
+| IEEE Transactions on Multimedia | 2 |
 | Sensors | 2 |
 | MICCAI | 2 |
 | PRL | 2 |
@@ -138,14 +137,16 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | ISQED | 1 |
 | Computer Networks | 1 |
 | ICC  - IEEE International Conference on Communications | 1 |
+| ESWA | 1 |
 | Waste Management | 1 |
 | Applied Intelligence | 1 |
 | ICSSIP | 1 |
 | TCCN | 1 |
-| IEEE TNSE | 1 |
+| IEEE Transactions on Network Science and Engineering | 1 |
 | ICIP | 1 |
-| IEEE TPDS | 1 |
-| JCC | 1 |
+| 33rd European Signal Processing Conference (EUSIPCO) | 1 |
+| IEEE Transactions on Parallel and Distributed Systems | 1 |
+| IEEE International Conference on Joint Cloud Computing (JCC) | 1 |
 | TIP | 1 |
 | Applied Soft Computing | 1 |
 | Bioengineering | 1 |
@@ -172,9 +173,9 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | Twelfth International Symposium on Computing and Networking (CANDAR) | 1 |
 | IEEE Transactions on Geoscience and Remote Sensing | 1 |
 | Journal of Communications and Information Networks | 1 |
-| IEEE Internet of Things Journal | 1 |
 | LNCS | 1 |
-| Scientia Sinica Informationis | 1 |
+| SCIENTIA SINICA Informationis | 1 |
+| Third International Conference on Electronic Information Engineering and Data Processing (EIEDP ) | 1 |
 | IEEE TKDE | 1 |
 | Engineering Applications of Artificial Intelligence | 1 |
 | Electronics | 1 |
@@ -182,22 +183,26 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | PMLR | 1 |
 | Nature | 1 |
 | Concurrency and Computation Practice and Experience | 1 |
+| EUSIPCO | 1 |
 | Communications in computer and information science | 1 |
+| Design, Automation &amp;amp; Test in Europe Conference &amp;amp; Exhibition (DATE) | 1 |
 | ICASSPW | 1 |
 | Cognitive Computation | 1 |
 | Entropy | 1 |
 | IEEE Transactions on Computers | 1 |
 | TOMM | 1 |
+| IEEE/ACM TASLP | 1 |
 | JSTARS | 1 |
 | IGARSS | 1 |
 | AAMAS | 1 |
+| IEEE TMC | 1 |
 | Journal of Ambient Intelligence and Humanized Computing | 1 |
 | IEEE 98th Vehicular Technology Conference (VTC2023-Fall) | 1 |
-| FGCS | 1 |
-| IEEE Transactions on Multimedia | 1 |
-| CANDAR | 1 |
+| Proceedings of the 21st ACM Conference on Embedded Networked Sensor Systems | 1 |
+| IEEE 39th International Conference on Data Engineering (ICDE) | 1 |
+| Eleventh International Symposium on Computing and Networking (CANDAR) | 1 |
 | EACL | 1 |
-| EURASIP Journal on Audio Speech and Music Processing | 1 |
+| EURASIP Journal on Audio, Speech, and Music Processing | 1 |
 | IEEE Transactions on Machine Learning in Communications and Networking | 1 |
 | APSIPA ASC | 1 |
 | Janarthanan Janarthanan and Sarath Chandar | 1 |
@@ -209,7 +214,6 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | CoLLAs22 | 1 |
 | Trends in Neurosciences | 1 |
 | IEEE Robotics and Automation Letters | 1 |
-| IEEE Transactions on Mobile Computing | 1 |
 | IEEE International Conference on Big Data (Big Data) | 1 |
 | IEEE RO-MAN 23' | 1 |
 | Anastasiia Usmanova, FranÃ§ois Portet, Philippe Lalanda and German V | 1 |
@@ -231,7 +235,6 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | Applied Sciences | 1 |
 | IEEE Trans. Cogn. Dev. Syst | 1 |
 | Current Opinion in Neurobiology | 1 |
-| IEEE Trans. Multim | 1 |
 | CVPRW 21 | 1 |
 | DAC | 1 |
 | International Conference on AI for People (CAIP) | 1 |
@@ -349,9 +352,9 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | ContinualAI/continual-learning-papers | 329 |
 | feifeiobama/Awesome-Continual-Learning | 324 |
 | Wang-ML-Lab/llm-continual-learning-survey | 205 |
+| Crossref | 203 |
 | lucaznguyen/Awesome-Federated-Continual-Learning | 168 |
 | swagshaw/Awesome-Speech-and-Audio-Continual-Learning | 156 |
-| Crossref | 130 |
 | Ghy0501/Awesome-Continual-Learning-in-Generative-Models | 127 |
 | jhairgallardo/awesome-continual-self-supervised-learning | 117 |
 | ECNU-ICALK/Foundation-LMs-based-Continual-Learning | 102 |
@@ -370,3 +373,16 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | PepperJao/Survey-for-Continual-Learning-with-Domain-Shift | 3 |
 
 No venue is an exclusion criterion. Rank matches, where available, are provisional descriptive metadata; consult the original official directory.
+
+## Metadata audit (V3)
+
+| Metric | Count |
+|---|---:|
+| with explicit audit | 2232 |
+| explicit exact matches | 2077 |
+| arxiv pending | 6114 |
+| crossref pending | 8814 |
+| ccf rank matches | 1588 |
+| icore rank matches | 1453 |
+
+Rank matches are provisional, derived from the attributed 2026 transcriptions. No ranking-based exclusions.
