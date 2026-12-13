@@ -1,4 +1,5 @@
 {
   "requested": "2026-12-13",
-  "purpose": "Recover confirmed formal publication venues for existing records"
+  "pass": 2,
+  "purpose": "Retry unresolved official proceedings and apply exact-ID anchor corrections"
 }
