@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedSSI: Rehearsal-Free Continual Federated Learning with Synergistic Synaptic Intelligence](https://arxiv.org/abs/2412.13779) | 2025 | ICML | A | A&#42; | Conflict | curated_label |
 | [FG-OrIU: Towards Better Forgetting via Feature-Gradient Orthogonality for Incremental Unlearning](https://openaccess.thecvf.com/content/ICCV2025/html/Feng_FG-OrIU_Towards_Better_Forgetting_via_Feature-Gradient_Orthogonality_for_Incremental_Unlearning_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Flexi-FSCIL: Adaptive Knowledge Retention for Breaking the Stability-Plasticity Dilemma in Few-Shot Class-Incremental Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Xie_Flexi-FSCIL_Adaptive_Knowledge_Retention_for_Breaking_the_Stability-Plasticity_Dilemma_in_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Generalization-Preserved Learning: Closing the Backdoor to Catastrophic Forgetting in Continual Deepfake Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Generalization-Preserved_Learning_Closing_the_Backdoor_to_Catastrophic_Forgetting_in_Continual_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [One Size Fits All for Semantic Shifts: Adaptive Prompt Tuning for Continual Learning](https://proceedings.mlr.press/v235/kim24ai.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [One-stage Prompt-based Continual Learning](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/2053_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Online Continual Learning for Interactive Instruction Following Agents](https://proceedings.iclr.cc/paper_files/paper/2024/hash/557127988fc822e55f16aca5976cf0b7-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Online Continuous Generalized Category Discovery](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/10490_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |

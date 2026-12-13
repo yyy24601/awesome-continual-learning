@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ERIS: Enhancing the Privacy-Utility-Scalability Trade-Off in Federated Learning via Federated Shard Aggregation](https://arxiv.org/abs/2602.08617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Differential Privacy Against Membership Inference in Federated Learning: Insights from the NIST Genomics Red Team Challenge](https://arxiv.org/abs/2604.12737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Federated Learning approaches for mammography under breast density heterogeneity](https://arxiv.org/abs/2605.09137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Federated Learning for Cross-Country Mood Inference from Smartphone Sensing Data](https://arxiv.org/abs/2602.15478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Federated Vision-Language and Vision-Only Models for Privacy-Aware Breast Cancer Imaging](https://arxiv.org/abs/2610.36379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Federated Parameter-Efficient Adaptation for Interference Mitigation at the Wireless Edge](https://arxiv.org/abs/2604.15936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Personalization of Early-Exit Networks](https://arxiv.org/abs/2601.10015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Personal Knowledge Graph Completion with Lightweight Large Language Models for Personalized Recommendations](https://arxiv.org/abs/2603.13264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Physics-Informed Thermal Field Prediction Across Unseen Geometries in Distributed Additive Manufacturing](https://arxiv.org/abs/2611.17794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Policy Gradient for Dynamic Consensus: Gradient Dominance and Topological Bounds](https://arxiv.org/abs/2611.31804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

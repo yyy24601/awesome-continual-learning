@@ -95,6 +95,7 @@
 | [Efficient Few-Shot Learning for Edge AI via Knowledge Distillation on MobileViT](https://doi.org/10.1109/icassp55912.2026.11462745) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Remote Sensing Instance Segmentation with Linear-Time State Space Distilled Visual Foundation Models](https://doi.org/10.1109/tgrs.2026.3696104) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing deep learning models for time series classification via knowledge distillation](https://doi.org/10.1007/s10115-026-02818-x) | 2026 | Knowledge and Information Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Goal-oriented Communication for Fast and Robust Robotic Fault Detection and Recovery](https://doi.org/10.1109/tcomm.2026.3734317) | 2026 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Heterogeneous Knowledge Distillation Fostered Pre-training for remote sensing object detection](https://doi.org/10.1016/j.patcog.2026.114030) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Knowledge Distillation for mmWave Beam Prediction Using Sub-6 GHz Channels](https://doi.org/10.1109/icassp55912.2026.11461506) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Latency-Aware Pruning and Quantization of Self-Supervised Speech Transformers for Edge Devices](https://doi.org/10.1145/3746638) | 2026 | ACM Transactions on Embedded Computing Systems | B | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [A Public Theory of Distillation Resistance via Constraint-Coupled Reasoning Architectures](https://arxiv.org/abs/2603.25022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Replicability Study of XTR](https://arxiv.org/abs/2605.00646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Reproducible, License-Aware Distillation Recipe for CPUDeployable Safety Classification](https://arxiv.org/abs/2608.21570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ARIA: Adaptive Region-Based Importance Allocation for Conditional Diffusion Distillation](https://arxiv.org/abs/2606.23898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evaluation of cross-silo federated graph learning under data heterogeneity](https://doi.org/10.1007/s11704-025-50666-9) | 2026 | Frontiers of Computer Science | B | — | Metadata verified | metadata_api |
+| [Evolutionary Knowledge Transfer via Graph Learning for Many-Task Heterogeneous Routing Problems](https://doi.org/10.1109/tevc.2025.3649317) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
+| [Graph Representation Learning in the Large Model Era: Foundations, Limitations, and Future Directions](https://doi.org/10.1145/3872810) | 2026 | ACM Transactions on Knowledge Discovery from Data | B | — | Metadata verified | metadata_api |
 | [How Embeddings Shape Graph Neural Networks: Classical vs Quantum-Oriented Node Representations](https://doi.org/10.1109/ijcnn69854.2026.11728756) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [KARAMEL: Knowledge-Aware Ranking for Multimodal Entity Linking in the Arts via Heterogeneous Graphs](https://doi.org/10.1007/s10994-026-07172-1) | 2026 | Machine Learning | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Scalable GNN-Based Power Allocation for Rate-Splitting Cell-Free Massive MIMO Systems](https://doi.org/10.1109/tcomm.2026.3714303) | 2026 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [A Review of Emerging Technologies for Secure Online Transaction Fraud Detection](https://doi.org/10.5281/zenodo.25084217) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [ARGON: A GNN-Empowered Compilation Framework for Scalable Neutral Atom Computing](https://arxiv.org/abs/2607.21216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARMA-C3: A Contrastive ARMA Convolutional Framework for Unsupervised and Semi-supervised Classification](https://arxiv.org/abs/2605.25657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ARMARecon: An ARMA Convolutional Filter based Graph Neural Network for Neurodegenerative Dementias Classification](https://arxiv.org/abs/2601.12067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Robust Watermark-based Fingerprint Framework for GNNs Ownership Verification](https://arxiv.org/abs/2609.04772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Artemis: Anatomy-Resolved inTervention for Eliminating Multimodal NeuroImage confounderS](https://arxiv.org/abs/2606.18287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

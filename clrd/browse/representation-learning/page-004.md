@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Decoupled Motion Representation Learning for Moving Infrared Small Target Detection](https://arxiv.org/abs/2606.15286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoupled Orthogonal Dynamics: Regularization for Deep Network Optimizers](https://arxiv.org/abs/2602.05136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoupling Distance and Networks: Hybrid Graph Attention-Geostatistical Methods for Spatio-temporal Risk Mapping](https://doi.org/10.1016/j.spasta.2026.101069) | 2026 | Spatial Statistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Clustering with Associative Memories](https://arxiv.org/abs/2601.00963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Distance Measurement Method for Unsupervised Multivariate Time Series Similarity Retrieval](https://doi.org/10.1109/icdmw69685.2025.00030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Doubly Debiased Longitudinal Effect Estimation with ICE G-Computation](https://arxiv.org/abs/2602.12379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Few-Shot Open-Set Hyperspectral Pixel-Wise Classification with Spatial Aware Label Propagation](https://doi.org/10.1109/jstars.2026.3732597) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FGCARL: Fisher-Guided Continuously Adaptive Representation Learning for Medical Image Segmentation](https://arxiv.org/abs/2611.16210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fight Poison with Poison: Enhancing Robustness in Few-shot Machine-Generated Text Detection with Adversarial Training](https://arxiv.org/abs/2605.02374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FiLM-Coordinated Dual-Branch Transformer for Global-Local Dependency Modeling in Language Modeling](https://arxiv.org/abs/2606.21075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Financial Bond Similarity Search Using Representation Learning](https://arxiv.org/abs/2602.07020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FineSpeaker: Reliable Speaker Representation Learning at Fine Temporal Resolution](https://arxiv.org/abs/2611.15288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

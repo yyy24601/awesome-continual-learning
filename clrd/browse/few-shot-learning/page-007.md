@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Enhancing LLM-Based Text Classification in Political Science: Automatic Prompt Optimization and Dynamic Exemplar Selection for Few-Shot Learning](https://arxiv.org/abs/2409.01466) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Masked Time-Series Modeling via Dropping Patches](https://arxiv.org/abs/2412.15315) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing News Summarization with ELearnFit through Efficient In-Context Learning and Efficient Fine-Tuning](https://arxiv.org/abs/2405.02710) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing the efficiency of protein language models with minimal wet-lab data through few-shot learning](https://arxiv.org/abs/2402.02004) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -123,6 +122,7 @@
 | [IntellectSeeker: A Personalized Literature Management System with the Probabilistic Model and Large Language Model](https://arxiv.org/abs/2412.07213) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intelligent Known and Novel Aircraft Recognition -- A Shift from Classification to Similarity Learning for Combat Identification](https://arxiv.org/abs/2402.16486) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intelligent Repetition Counting for Unseen Exercises: A Few-Shot Learning Approach with Sensor Signals](https://arxiv.org/abs/2410.00407) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpreting Contrastive Embeddings in Specific Domains with Fuzzy Rules](https://doi.org/10.1109/fuzz-ieee60900.2024.10611816) | 2024 | IEEE International Conference on Fuzzy Systems (FUZZ-IEEE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Intra-task Mutual Attention based Vision Transformer for Few-Shot Learning](https://arxiv.org/abs/2405.03109) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Investigating Cost-Efficiency of LLM-Generated Training Data for Conversational Semantic Frame Analysis](https://arxiv.org/abs/2410.06550) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Investigating grammatical abstraction in language models using few-shot learning of novel noun gender](https://arxiv.org/abs/2403.10338) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

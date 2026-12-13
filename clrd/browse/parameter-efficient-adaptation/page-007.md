@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Quant Experts: Token-aware Adaptive Error Reconstruction with Mixture of Experts for Large Vision-Language Models Quantization](https://arxiv.org/abs/2602.24059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantization-Robust LLM Unlearning via Low-Rank Adaptation](https://arxiv.org/abs/2602.13151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantization with Unified Adaptive Distillation to enable multi-LoRA based one-for-all Generative Vision Models on edge](https://arxiv.org/abs/2603.29535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum-Inspired Fine-Tuning for Few-Shot AIGC Detection via Phase-Structured Reparameterization](https://arxiv.org/abs/2603.02281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum-inspired orthogonal adapters for certifiably robust medical image classification](https://arxiv.org/abs/2611.18775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [Stable-Plastic Subspace Construction for Differentially Private Continual LoRA](https://arxiv.org/abs/2610.17904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stacked LoRA for Subject-Adaptive EEG Foundation Models in Motor Imagery Decoding](https://arxiv.org/abs/2607.03094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Statistical Inference for Rank Allocation in Low-Rank Adaptation](https://arxiv.org/abs/2607.20205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical mechanics of episodic memory in LLMs](https://arxiv.org/abs/2611.36995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Steerable Multi-Objective Group-Relative Preference Optimization with Jointly Trained Low-Rank Adapters](https://arxiv.org/abs/2611.09634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

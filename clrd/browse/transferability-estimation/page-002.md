@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Building heterogeneous multistep workflows in automated microscopy: reward design and knowledge transfer for autonomous structure property discovery](https://arxiv.org/abs/2611.11609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAFE-AQI: Coverage-Aware Day-Ahead AQI Forecasting with Early Warning and Conformal Uncertainty in Bangladesh](https://arxiv.org/abs/2611.23815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Catastrophic Forgetting in Continual Reinforcement Learning](https://arxiv.org/abs/2608.08673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CellPlex: Benchmarking Single-Cell Spatial Proteomics Prediction from H&amp;E](https://arxiv.org/abs/2611.02506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ChangeT$^3$: Evaluating Vision Test-Time Training for Remote Sensing Change Detection](https://arxiv.org/abs/2610.15813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Characterizing Datasets to Anticipate Unsupervised Domain Adaptation Performance for Radiographic Pneumonia Detection](https://arxiv.org/abs/2611.32360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLIFT: Conformal Self-Verification for Web Agent Training and Test-Time Scaling](https://arxiv.org/abs/2610.06829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Climate downscaling with likelihood functional flow matching](https://arxiv.org/abs/2610.33482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -81,7 +86,7 @@
 | [From Transferability to Generalization: Theory and Algorithms](https://research.manchester.ac.uk/en/studentTheses/8816c230-ea61-40cb-a53a-6f329d3f2b1b) | 2026 | Research Explorer (The University of Manchester) | — | — | Metadata verified | metadata_api |
 | [FUSED: Forensic-Semantic Mixture-of-Experts for AI Inpainting Detection and Localization](https://arxiv.org/abs/2608.28302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gamma approximation and Poisson--Gaussian invariance principle on Poisson chaos](https://arxiv.org/abs/2609.02136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalizing Across Networks: Evaluating Model Transferability for Intrusion Detection](https://doi.org/10.5220/0015002100004103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalizing Across Networks: Evaluating Model Transferability for Intrusion Detection](https://doi.org/10.5220/0015002100004103) | 2026 | Proceedings of the 23rd International Conference on Security and Cryptography | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generative IQP Circuit Learning with Physics-Informed Latent Initialization](https://arxiv.org/abs/2607.28866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometry-Based Neural-Network Prediction of Electron Localization Function Topology in Dense Hydrogen](https://doi.org/10.1002/chem.202600030) | 2026 | Chemistry – A European Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GeoPillars: A Large-Kernel Pillar Detector for Single-Sweep LiDAR Under Point Sparsity, and a Decomposition of Its Gain](https://arxiv.org/abs/2611.25787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -102,9 +107,8 @@
 | [How Language Models Organize Task Information](https://arxiv.org/abs/2610.27724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Much Skill Orchestration Can LLM Agents Compile Away? Execution-Grounded Specialization for Token-Efficient Skill Use](https://arxiv.org/abs/2611.10022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How to Find and Reuse Policies for Continuous Adaptation in Lifelong Reinforcement Learning](https://arxiv.org/abs/2610.03119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How vehicles change lanes after encountering crashes: Empirical analysis and modeling](https://arxiv.org/abs/2601.08125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How vehicles change lanes after encountering crashes: Empirical analysis and modeling](https://doi.org/10.1016/j.tra.2026.104929) | 2026 | Transportation Research Part A: Policy and Practice | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [How Well Do Decision Models Transfer to Vietnamese? An Empirical Study of Text Classification](https://arxiv.org/abs/2610.31422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Well Do Large-Scale Chemical Language Models Transfer to Downstream Tasks?](https://arxiv.org/abs/2602.11618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Image Generators are Generalist Vision Learners](https://arxiv.org/abs/2604.20329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [iMED: A Multi-Endoscope Dataset for Surgical 3D Perception](https://doi.org/10.1007/978-3-032-37393-9_19) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Adversarial Transferability on Vision-Language Pre-training Models via Surrogate-Specific Bias Correction](https://arxiv.org/abs/2606.10571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -112,11 +116,10 @@
 | [Intent-Driven Digital Capability Reputation: Evaluating the Trustworthiness and Historical Performance of Distributed Internet Services](https://doi.org/10.5281/zenodo.24050197) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Inter-Year Transfer of Altitude-Dependent Spectrum Activity Models Using Minimal Calibration](https://arxiv.org/abs/2601.03234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intrinsic Guardrails: How Semantic Geometry of Personality Interacts with Emergent Misalignment in LLMs](https://arxiv.org/abs/2605.10633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ISAC for AI: A Trade-off Framework Across Data Acquisition and Transfer in Federated Learning](https://arxiv.org/abs/2605.11915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Jailbreak Connectivity: Towards Diverse, Transferable, and Universal Multimodal Large Language Model Jailbreak](https://arxiv.org/abs/2610.38091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search](https://arxiv.org/abs/2611.37474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JITterFlip: Uncovering Fault Attack Surfaces in JIT-Compiled LLM Serving](https://arxiv.org/abs/2608.29745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Interference Detection and Identification via Adversarial Multi-task Learning](https://arxiv.org/abs/2604.08607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Interference Detection and Identification via Adversarial Multi-task Learning](https://doi.org/10.1109/ojcoms.2026.3751098) | 2026 | IEEE Open Journal of the Communications Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.11554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Language as Prior, Vision as Calibration: Metric Scale Recovery for Monocular Depth Estimation](https://arxiv.org/abs/2601.01457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LANTERN: LLM-Augmented Neurosymbolic Transfer with Experience-Gated Reasoning Networks](https://arxiv.org/abs/2605.05478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -124,12 +127,10 @@
 | [LatentPort: Beyond KV Cache - Cross-Model Transfer of Recurrent Memory in Hybrid Language Models: A 4B-to-9B Hybrid-State Handoff Without Target Prefix Replay](https://arxiv.org/abs/2609.25053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Laundering AI Authority with Adversarial Examples](https://arxiv.org/abs/2605.04261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning compact and transferable representations of electron-hole interactions for large-scale excited-state simulations](https://arxiv.org/abs/2611.35224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning How to Remember: A Meta-Cognitive Management Method for Structured and Transferable Agent Memory](https://arxiv.org/abs/2601.07470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Stunt Driving for Safe Autonomous Agile Maneuvers](https://arxiv.org/abs/2612.07925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LegalRewardBench: Benchmarking Reward Models for Legal Preference Evaluation](https://arxiv.org/abs/2610.18299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Let the Carrier Carry the Attack: Preserving the Subject in Adversarial Image Generation](https://arxiv.org/abs/2609.39723) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Kernel Symmetry for Joint Compression and Error Mitigation in Edge Model Transfer](https://doi.org/10.1109/widspsu69342.2026.00042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lifelong Learning of Scheduling Rules with Surrogate-assisted Genetic Programming for Dynamic Flexible Job Shop Scheduling](https://doi.org/10.1109/tevc.2026.3752395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lift, Associate, and Fuse: A Decision-Centric Framework for 2D-to-3D Foundation Model Transfer](https://arxiv.org/abs/2608.20659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linear Generator Networks for Nonlinear Partial Differential Equations](https://arxiv.org/abs/2603.29264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Look Only Where You Plan for Real-Time End-to-End Urban Driving](https://arxiv.org/abs/2611.10264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -142,7 +143,6 @@
 | [MaRFlow: Observation-Mediated and Recursive Multiplicative--Additive Velocity Factorization for Flow-Matching Speech Enhancement](https://arxiv.org/abs/2611.39824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Masked-Token Prediction for Anomaly Detection at the Large Hadron Collider](https://arxiv.org/abs/2604.21035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mathematical Principles and Experimental Discoveries of the Emergence of Symbolic Patterns in Artificial Neural Networks](https://arxiv.org/abs/2608.06839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MBTI: A Multi-Branch Efficient Fine-Tuning Framework for Hyperspectral Image Classification with Foundation Models](https://arxiv.org/abs/2607.12782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MechMem-RTL: Reusing Verified Mechanism Memories for LLM-Based RTL Repair](https://arxiv.org/abs/2607.17053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedHarness: A Unified Budgeted Runtime for Reliable Medical Imaging Agents](https://arxiv.org/abs/2611.23501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Membership Inference Attacks on Discrete Diffusion Language Models](https://arxiv.org/abs/2605.16445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

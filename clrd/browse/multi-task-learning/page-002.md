@@ -4,10 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Pareto Multi-Task Learning](http://papers.nips.cc/paper/9374-pareto-multi-task-learning.pdf) | 2019 (hint) | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning](https://doi.org/10.21437/interspeech.2026-2567) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CORAL: Scalable Multi-Task Robot Learning via LoRA Experts](https://doi.org/10.1109/iros61738.2026.11777565) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Crab$^{+}$: A Scalable and Unified Audio-Visual Scene Understanding Model with Explicit Cooperation](https://doi.org/10.1109/tpami.2026.3759299) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Learning Feature Encoder with Synthetic Anomalies for Weakly Supervised Graph Anomaly Detection](https://doi.org/10.1109/tkde.2026.3656821) | 2026 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MATS: A novel multi-modality multi-task learning framework for 3D perception in autonomous driving](https://doi.org/10.1109/tmm.2026.3732956) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Survey on Mixture of Experts in Large Language Models](https://doi.org/10.1109/tkde.2025.3554028) | 2025 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Developing a High-performance Framework for Speech Emotion Recognition in Naturalistic Conditions Challenge for Emotional Attribute Prediction](https://doi.org/10.21437/interspeech.2025-1082) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [I2I Backdoor: Backdoor Attacks against Image-to-Image Tasks](https://doi.org/10.1109/tdsc.2025.3603639) | 2025 | IEEE Transactions on Dependable and Secure Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Gradient-Based Latent Decomposition Reveals Mechanisms of Feature Degradation in Weakly Supervised Mammography](https://arxiv.org/abs/2607.24835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRAML: Graph-Grounded Reasoning and Multi-Task Learning for LLM-Based Software Vulnerability Detection](https://arxiv.org/abs/2610.09605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph neural network for multitask prediction of rheological and microstructural behavior in suspensions](https://arxiv.org/abs/2602.07296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Grounding LTL Tasks in Sub-Symbolic RL Environments for Zero-Shot Generalization](https://arxiv.org/abs/2602.09761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Heterogeneous Mixture-of-Experts for Energy-Efficient Multimodal ISAC in Highly Mobile Networks](https://arxiv.org/abs/2604.06697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

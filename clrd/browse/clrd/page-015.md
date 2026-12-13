@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Generic to Dedicated: A Novel Optimizer for Online Continual Learning](https://arxiv.org/abs/2610.27835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [From Gradients to Riccati Geometry: Kalman World Models for Single-Pass Learning](https://arxiv.org/abs/2603.13423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [From Isolation to Integration: Building an Adaptive Expert Forest for Pre-Trained Model-based Class-Incremental Learning](https://arxiv.org/abs/2602.20911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [From Joint Risk to Decision Invariance: Decision-Preserving Regularization for Exemplar-Free Class-Incremental Learning](https://arxiv.org/abs/2611.20619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [From Learning to Control: Data-Driven Multi-Agent Reinforcement Learning for Multivariable Control in a Microalgae Bioprocess](https://arxiv.org/abs/2609.09313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [From Order to Distribution: An Exact Operator Framework for Forgetting in Continual Learning](https://arxiv.org/abs/2604.13460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms](https://arxiv.org/abs/2605.06716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -28,8 +32,7 @@
 | [GeCo-SRT: Geometry-aware Continual Adaptation for Robotic Cross-Task Sim-to-Real Transfer](https://arxiv.org/abs/2602.20871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [GEM-Style Constraints for PEFT with Dual Gradient Projection in LoRA](https://arxiv.org/abs/2601.02500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [General Humanoid Whole-Body Control via Pretraining and Fast Adaptation](https://arxiv.org/abs/2602.11929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Generalizable and Adaptive Continual Learning Framework for AI-generated Image Detection](https://arxiv.org/abs/2601.05580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Generalizable Foundation Models for Calorimetry via Mixtures-of-Experts and Parameter Efficient Fine Tuning](https://arxiv.org/abs/2603.28804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Generalizable Foundation Models for Calorimetry via Mixtures-of-Experts and Parameter Efficient Fine Tuning](https://doi.org/10.1088/2632-2153/ae91b2) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generalized Residual Closure: A Unified Theory of Continual Learning and Recursive Self-Improvement](https://arxiv.org/abs/2612.04596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Generalized Residual Closure: General Learning Dynamics for Stability-Plasticity Compatibility](https://arxiv.org/abs/2609.38911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Generalizing Multimodal Foundational Models in Context-Driven Class Incremental Learning](https://arxiv.org/abs/2610.27298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -123,7 +126,7 @@
 | [HybridResearcher: Bridging the Structured-Unstructured Boundary for Deep Research Agents](https://arxiv.org/abs/2610.24899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Hyperbolic Geometry for Open-World Object Detection in Remote Sensing Imagery](https://arxiv.org/abs/2609.09626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Hyperbolic Multimodal Continual Learning: A Closest-Admissible Solution](https://arxiv.org/abs/2609.29329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Hyperbolic Prototype Routing for Rehearsal-Free Class-Incremental Learning](https://arxiv.org/abs/2609.39550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Hyperbolic Prototype Routing for Rehearsal-Free Class-Incremental Learning](https://doi.org/10.1109/icme66108.2026.11791596) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HyperDCM: Dynamic Cluster Memory Replay in Hyperbolic Space for Continual Robotic Navigation Across Scenes](https://arxiv.org/abs/2607.16267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [HyperFlow: Class-Incremental Semantic Change Detection via Hyperbolic Flow](https://arxiv.org/abs/2611.03245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Hypnos: A Dual-Phase End-to-End Platform for Scalable Continual Learning at the Edge](https://arxiv.org/abs/2611.24637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -154,7 +157,6 @@
 | [Incremental Federated Learning for Intrusion Detection in IoT Networks under Evolving Threat Landscape](https://doi.org/10.5220/0014475900004061) | 2026 | Proceedings of the 12th International Conference on Information Systems Security and Privacy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Incremental Learning-Based Open-Set Classification of Unknown UAVs via RF Signal Semantics](https://arxiv.org/abs/2603.24268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Learning for Audio Classification with Hebbian Deep Neural Networks](https://arxiv.org/abs/2604.18270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Incremental Learning of Vision-Language Models via Task Subspace Projection and Dynamic LoRA](https://doi.org/10.1007/s11263-026-03079-5) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Residual Reinforcement Learning Toward Real-World Learning for Social Navigation](https://arxiv.org/abs/2604.07945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [INC-SRv6: In-Network Route Exploration and Fast Failover Using Segment Routing Headers in Dynamic UAV Networks](https://arxiv.org/abs/2611.17659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [IncVNM: An Interactive Recommender System with Incremental von Neumann-Morgenstern Utility Learning](https://arxiv.org/abs/2611.01786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -202,5 +204,3 @@
 | [Jais 3: Introducing Arabic-centric Agentic AI](https://arxiv.org/abs/2611.10224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Jev-DLC: Decision-Level Continual Learning from Typed Feedback](https://arxiv.org/abs/2610.31521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [JeVLM: System 1.5 Made Easy for VLMs](https://arxiv.org/abs/2612.04177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [JHealthBench-L: Clinician-Reviewed Localization of HealthBench for Rubric-Based Medical LLM Evaluation in Japan](https://arxiv.org/abs/2611.34024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Joint Angle Estimation with Customized Wristband Based on Online Incremental Learning](https://arxiv.org/abs/2605.29771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

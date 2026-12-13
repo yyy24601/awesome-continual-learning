@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Cellwise and Casewise Robust Covariance in High Dimensions](https://doi.org/10.1080/10618600.2026.2776082) | 2025 | Journal of Computational and Graphical Statistics | — | — | Conflict | metadata_api |
 | [Circuit Design based on Feature Similarity for Quantum Generative Modeling](https://arxiv.org/abs/2503.11983) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Citation Recommendation using Deep Canonical Correlation Analysis](https://arxiv.org/abs/2507.17603) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Class Incremental Medical Image Segmentation via Prototype-Guided Calibration and Dual-Aligned Distillation](https://arxiv.org/abs/2511.07749) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -91,6 +90,7 @@
 | [LLM4Rail: An LLM-Augmented Personalized Railway Services Platform](https://arxiv.org/abs/2507.23377) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LOBSTUR: A Local Bootstrap Framework for Tuning Unsupervised Representations in Graph Neural Networks](https://arxiv.org/abs/2505.14867) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [M3: 3D-Spatial MultiModal Memory](https://arxiv.org/abs/2503.16413) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MAAPO:an innovative membrane algorithm based on artificial protozoa optimizer for multilevel threshold image segmentation](https://doi.org/10.1007/s10462-025-11319-2) | 2025 | Artificial Intelligence Review | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Manifold Approximation leads to Robust Kernel Alignment](https://arxiv.org/abs/2510.22953) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mapping fMRI Signal and Image Stimuli in an Artificial Neural Network Latent Space: Bringing Artificial and Natural Minds Together](https://arxiv.org/abs/2503.19923) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring the Measures: Discriminative Capacity of Representational Similarity Metrics Across Model Families](https://arxiv.org/abs/2509.04622) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

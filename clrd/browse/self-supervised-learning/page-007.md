@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LA-Pose: Latent Action Pretraining Meets Pose Estimation](https://arxiv.org/abs/2604.27448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Models for Battery Prognostics and Health Management: A Review and Future Roadmap](https://doi.org/10.1016/j.rser.2026.117120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Reported CHB-MIT Adaptation Gains Disappear with Pretrained Encoders and Matched Probes](https://arxiv.org/abs/2611.26929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LATCH-VLA: Binding Historical Events to Closed-Loop Robot Actions](https://arxiv.org/abs/2612.01416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -105,7 +106,7 @@
 | [LUMIR: Decoupled Multimodal Representation Learning from Heterogeneous Data for Next-POI Recommendation](https://arxiv.org/abs/2611.14004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lung-SRAD: Spectral-Aware Regularized Audio DASS with Dual-Axis Patch-Mix Contrastive Learning for Respiratory Sound Classification](https://arxiv.org/abs/2606.11922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LWM-CDE: A Representation Space for Wireless Data Reasoning and Transferability](https://arxiv.org/abs/2605.24077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LWM-Spectro: A Foundation Model for Wireless Baseband Signal Spectrograms](https://arxiv.org/abs/2601.08780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LWM-Spectro: A Foundation Model for Wireless Baseband Signal Spectrograms](https://doi.org/10.1109/icc59461.2026.11587404) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Lyman Break Galaxy selection and redshift measurement with supervised contrastive learning](https://arxiv.org/abs/2608.10080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [M3GCLR: Multi-View Mini-Max Infinite Skeleton-Data Game Contrastive Learning For Skeleton-Based Action Recognition](https://arxiv.org/abs/2603.09367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [M$^3$-Gen: Interpretable Multimodal Generation of Gene Expression Profiles Using Clinical and Imaging Data](https://arxiv.org/abs/2607.21343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -131,12 +132,11 @@
 | [Masked Generative-Contrastive Representation Learning for Cross-Dataset EEG-Based Emotion Recognition](https://arxiv.org/abs/2607.04139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Masked Swingers: Harnessing Data Augmentation to Advance Autoencoders for Self-Supervised Learning](https://arxiv.org/abs/2609.38278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Masked Topology Modeling for Self-Supervised Learning on Parametric CAD](https://arxiv.org/abs/2607.20642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mask-Free Privacy Extraction and Rewriting: A Domain-Aware Approach via Prototype Learning](https://arxiv.org/abs/2604.10145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mask What Matters: Saliency-Guided Video Self-Supervised Learning for Autonomous Driving](https://arxiv.org/abs/2608.17178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAST: Label-Efficient, Robust, and Generalizable Sound Detection for Biodiversity Monitoring via Masked Audio Pretraining and Self-Training](https://arxiv.org/abs/2609.15221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MatBind: A Shared Embedding Space for Multimodal Materials Characterization](https://arxiv.org/abs/2607.08470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MCDA: Multi-View Graph Contrastive Learning with Dynamic Topology Augmentation for Functional MRI Analysis](https://arxiv.org/abs/2610.26322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MCLMR: A Model-Agnostic Causal Learning Framework for Multi-Behavior Recommendation](https://arxiv.org/abs/2603.25126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MCLMR: A Model-Agnostic Causal Learning Framework for Multi-Behavior Recommendation](https://doi.org/10.1145/3774904.3792495) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Measure Less, Know More: Self-Supervised Test-Time Feature Acquisition](https://arxiv.org/abs/2610.03454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MeDUET: Disentangled Unified Pretraining for 3D Medical Image Synthesis and Analysis](https://arxiv.org/abs/2602.17901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MEGA-CL: A Molecular Foundation Model for Generalizable ADMET Prediction through Graph External Attention and Contrastive Learning](https://arxiv.org/abs/2607.24314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

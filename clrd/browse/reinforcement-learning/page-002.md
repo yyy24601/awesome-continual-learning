@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PyVision-RL: Forging Open Agentic Vision Models via RL](https://proceedings.mlr.press/v306/zhao26ab.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Q-learning with Adjoint Matching](https://proceedings.iclr.cc/paper_files/paper/2026/hash/0f85efb1e7545dc35a1b5e4d45aaf3c2-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [QUATRO: Query-Adaptive Trust Region Policy Optimization for LLM Fine-tuning](https://proceedings.mlr.press/v306/lee26au.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Rate or Fate? RLV$^\varepsilon$R: Reinforcement Learning with Verifiable Noisy Rewards](https://proceedings.mlr.press/v306/rad26b.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Rationality Measurement and Theory for Reinforcement Learning Agents](https://proceedings.mlr.press/v306/qian26f.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Adapting the Behavior of Reinforcement Learning Agents to Changing Action Spaces and Reward Functions](https://doi.org/10.1109/acsos-c66519.2025.00045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Ability Decomposing for Unlocking Large Reasoning Model Effective Reinforcement Learning](https://arxiv.org/abs/2602.00759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive combustion optimization control for high-altitude industrial boilers integrating LMM and transfer reinforcement learning](https://doi.org/10.1049/icp.2026.3046) | 2026 | IET Conference Proceedings | — | — | Metadata verified | metadata_api |
-| [Adaptive Control in Autonomous Driving via Real-Time Recurrent RL](https://arxiv.org/abs/2602.02236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Correlation-Weighted Intrinsic Rewards for Reinforcement Learning](https://arxiv.org/abs/2602.24081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

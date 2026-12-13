@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Diffusion-Based Makeup Transfer with Facial Region-Aware Makeup Features](https://arxiv.org/abs/2603.20012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion-Guided Semantic Consistency for Multimodal Heterogeneity](https://arxiv.org/abs/2603.19337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion-Pretrained Dense and Contextual Embeddings](https://arxiv.org/abs/2602.11151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiffusionPrint: Learning Generative Fingerprints for Diffusion-Based Inpainting Localization](https://arxiv.org/abs/2604.12443) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [From Objectives to Applications: Aligning Architectural Biases in Audio Self-Supervised Learning](https://arxiv.org/abs/2607.00387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Phase to Phenomenon: Self-Supervised Learning of Subsurface Scattering with Minimal Phase-shift Inputs](https://arxiv.org/abs/2606.29461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Physics to Representation: Audio Learning with Synthetic Pre-training via Procedural Generation](https://doi.org/10.1145/3805622.3810789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Pixels, Without Pre-training: Joint Generative and Self-Supervised Representation Learning in One Model](https://arxiv.org/abs/2610.05711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

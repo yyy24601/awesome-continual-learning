@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FiLM-Coordinated Dual-Branch Transformer for Global-Local Dependency Modeling in Language Modeling](https://arxiv.org/abs/2606.21075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Financial Bond Similarity Search Using Representation Learning](https://arxiv.org/abs/2602.07020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FineSpeaker: Reliable Speaker Representation Learning at Fine Temporal Resolution](https://arxiv.org/abs/2611.15288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finetune-Informed Pretraining Boosts Downstream Performance](https://arxiv.org/abs/2601.20884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FinRegimeBench: Evaluation Protocols Change Conclusions in Self-Supervised Market Regime Identification](https://arxiv.org/abs/2611.39172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FITMM: Adaptive Frequency-Aware Multimodal Recommendation via Information-Theoretic Representation Learning](https://arxiv.org/abs/2601.22498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -94,7 +97,6 @@
 | [Granite Embedding Multilingual R2 Models](https://arxiv.org/abs/2605.13521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Attention-Based Virtual Metrology for Film Deposition Processes in Semiconductor Manufacturing](https://arxiv.org/abs/2606.00923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Based Financial Fraud Detection with Calibrated Risk Scoring and Structural Regularization](https://arxiv.org/abs/2605.12782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph-Based Fraud Detection with Dual-Path Graph Filtering](https://arxiv.org/abs/2604.14235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Hierarchical Recurrence for Long-Range Generalization](https://arxiv.org/abs/2605.18387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GrapHist: Graph Self-Supervision for Histopathology](https://arxiv.org/abs/2603.00143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graphlet Histogram Representation Database of Inorganic Crystals](https://arxiv.org/abs/2606.10195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -152,7 +154,6 @@
 | [How Label Imbalance Shapes Geometry: A General Spectral Analysis of Multi-Label Neural Collapse](https://arxiv.org/abs/2605.01897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Much Data is Enough? The Zeta Law of Discoverability in Biomedical Data, featuring the enigmatic Riemann zeta function](https://arxiv.org/abs/2604.17581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Neural Reward Models Learn Features for Policy Optimization: A Single-Index Analysis](https://arxiv.org/abs/2605.24749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How to Set the Learning Rate for Large-Scale Pre-training?](https://arxiv.org/abs/2601.05049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How would you like intelligence in your robots? Interdisciplinary perspectives on intelligent machines - Proceedings](https://arxiv.org/abs/2612.02469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HQ-JEPA: Hybrid Quantum Joint-Embedding Predictive Architecture for Cross-Modal Remote Sensing Representation Learning](https://arxiv.org/abs/2605.31068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HSG: Hyperbolic Scene Graph](https://arxiv.org/abs/2604.17454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -181,7 +182,6 @@
 | [Hypnos: Learning Generalisable Representations of Sleep Physiology via Next-Token Prediction](https://arxiv.org/abs/2606.09605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyrax: An Extensible Framework for Rapid ML Experimentation and Unsupervised Discovery in the Era of Rubin, Roman, and Euclid](https://arxiv.org/abs/2605.18959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyVIC: A Metric-Driven Spatio-Spectral Hyperspectral Image Compression Architecture Based on Variational Autoencoders](https://doi.org/10.1109/jstars.2026.3750496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IBCapsNet: Information Bottleneck Capsule Network for Noise-Robust Representation Learning](https://doi.org/10.1109/lsp.2026.3675909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ICHOR: A Robust Representation Learning Approach for ASL CBF Maps with Self-Supervised Masked Autoencoders](https://arxiv.org/abs/2603.05247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IConE: Batch Independent Collapse Prevention for Self-Supervised Representation Learning](https://arxiv.org/abs/2603.15263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifiability of Potentially Degenerate Gaussian Mixture Models With Piecewise Affine Mixing](https://arxiv.org/abs/2604.13218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

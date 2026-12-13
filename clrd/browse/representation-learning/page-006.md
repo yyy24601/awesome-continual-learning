@@ -85,7 +85,7 @@
 | [Learning 3D MRI Representations with Generative Adversarial Networks](https://arxiv.org/abs/2611.27057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning 3D Representations for Spatial Intelligence from Unposed Multi-View Images](https://arxiv.org/abs/2604.10573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning after COVID-19 and the ICT career aspirations: Are students entering the AI era with weaker skills?](https://arxiv.org/abs/2605.27391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning aligned EEG representations with subject-specific encoders](https://arxiv.org/abs/2606.16462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning aligned EEG representations with subject-specific encoders](https://doi.org/10.1038/s41598-026-69220-z) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Behaviorally Grounded Item Embeddings via Personalized Temporal Contexts](https://doi.org/10.1145/3774935.3806187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Clinical Representations Under Systematic Distribution Shift](https://arxiv.org/abs/2603.07348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Compact Terrain-Context Representations for Feasibility-Aware Offline Reinforcement Learning in UAV Relaying Networks](https://arxiv.org/abs/2604.00224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

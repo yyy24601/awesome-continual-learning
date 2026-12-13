@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Graph Learning with Multiplicative Aggregation for Solar Filament Fragment Association Modeling in Full-disk H$α$ Images](https://doi.org/10.3847/1538-4365/aea152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Learning with Spectral Connectivity Priors for Scarce Data](https://arxiv.org/abs/2609.27278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Mamba Operator: A Latent Simulator for Interacting Particle Systems](https://arxiv.org/abs/2606.09432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphMAR: Geometry-Aware Graph Learning Framework for Spatially Adaptive CT Metal Artifact Reduction](https://arxiv.org/abs/2605.17343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -164,7 +165,7 @@
 | [How Much Do Foundation Models Add to Gradient Boosting on Financial Event Sequences?](https://arxiv.org/abs/2611.18914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Much Graph Is Too Much? Graph Construction and Exposure in Spatio-Temporal Forecasting](https://arxiv.org/abs/2610.34611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How the Graph Construction Technique Shapes Performance in IoT Botnet Detection](https://arxiv.org/abs/2603.06654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How unconstrained machine-learning models learn physical symmetries](https://arxiv.org/abs/2603.24638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How unconstrained machine-learning models learn physical symmetries](https://doi.org/10.1103/cnsd-p8nc) | 2026 | PRX Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HP-JEPA: Hierarchical Partitioning for Multi-Resolution Graph Joint-Embedding Predictive Learning](https://arxiv.org/abs/2608.00491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HT-GNN: Hyper-Temporal Graph Neural Network for Customer Lifetime Value Prediction in Baidu Ads](https://arxiv.org/abs/2601.13013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human-Centered AI for Safe Shuttle Car Routing in Underground Room-and-Pillar Coal Mines Using Graph Neural Networks](https://arxiv.org/abs/2606.09841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Improving Sensitivity to Rare Processes at the LHC with Geodesic-Aware Graph Neural Networks](https://arxiv.org/abs/2611.24091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Spatial Allocation for Energy System Coupling with Graph Neural Networks](https://arxiv.org/abs/2602.22249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incident-Guided Spatiotemporal Traffic Forecasting](https://arxiv.org/abs/2602.02528) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Including Node Textual Metadata in Laplacian-constrained Gaussian Graphical Models](https://arxiv.org/abs/2602.15920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

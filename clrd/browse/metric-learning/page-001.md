@@ -61,6 +61,8 @@
 | [Getting More for Less: Using Weak Labels and AV-Mixup for Robust Audio-Visual Speaker Verification](https://doi.org/10.21437/interspeech.2024-531) | 2024 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dissecting Deep Metric Learning Losses for Image-Text Retrieval](https://doi.org/10.1109/wacv56688.2023.00220) | 2023 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Seen Bounds: Class-Centric Polarization for Single-Domain Generalized Deep Metric Learning](https://doi.org/10.1016/j.patcog.2026.114746) | 2027 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Maintaining Difficulty: A Margin Scheduler for Triplet Loss in Siamese Networks Training](https://doi.org/10.1109/ijcnn69854.2026.11729665) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MATE: Matryoshka Audio-Text Embeddings for Open-Vocabulary Keyword Spotting](https://doi.org/10.1109/icassp55912.2026.11462209) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MCDML-Net: A multi-center deep metric learning network and its wheel manufacturing application](https://doi.org/10.1016/j.aei.2025.104140) | 2025 | Advanced Engineering Informatics | B | — | Metadata verified | metadata_api |
 | [Multi Proxy Anchor Family Loss for Several Types of Gradients](https://doi.org/10.1016/j.cviu.2023.103654) | 2023 | Computer Vision and Image Understanding | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-channel Specific Emitter Identification and Verification via Signal Envelope](https://doi.org/10.1109/jiot.2026.3749321) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -89,8 +91,6 @@
 | [Interictal Intracranial EEG Predicts Surgical Success in Epilepsy Patients Using Machine Learning Techniques](https://doi.org/10.1201/9781042045105-79) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
 | [Learning study similarity to investigate heterogeneity in meta-analysis using LLMs and triplet loss](https://arxiv.org/abs/2605.29603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAHA-z: A Mahalanobis distance kNN estimator for photometric redshifts](https://arxiv.org/abs/2611.14582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Maintaining Difficulty: A Margin Scheduler for Triplet Loss in Siamese Networks Training](https://doi.org/10.1109/ijcnn69854.2026.11729665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MATE: Matryoshka Audio-Text Embeddings for Open-Vocabulary Keyword Spotting](https://arxiv.org/abs/2601.14012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open-Set Vein Biometric Recognition with Deep Metric Learning](https://doi.org/10.1007/978-3-032-29912-3_23) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-guided deep metric learning with continuous time embeddings for open-world radar pulse de-interleaving](https://arxiv.org/abs/2609.25057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PlayerEmbed: Learning Behavioral Fingerprint Representations from Raw Input Sequences](https://arxiv.org/abs/2610.32727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

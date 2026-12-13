@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Including Node Textual Metadata in Laplacian-constrained Gaussian Graphical Models](https://arxiv.org/abs/2602.15920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Context Residual Calibration for Uncertainty Quantification of Energy Time Series over Graphs](https://arxiv.org/abs/2606.31804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incorporating Deep Learning Design in Database Queries](https://arxiv.org/abs/2605.24207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incorporating Inelasticity Reconstruction into Neutrino Mass Ordering Studies with IceCube](https://arxiv.org/abs/2604.23055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -38,7 +39,7 @@
 | [IRGNN: Efficient Invariant Radar Graph Neural Network for Radar Point Cloud Object Detection](https://arxiv.org/abs/2608.14394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is an Image Also Worth 16x16=256 Superpixels? A Framework for Attentional Image Classification](https://arxiv.org/abs/2605.27144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is Meta-Path Attention an Explanation? Evidence of Alignment and Decoupling in Heterogeneous GNNs](https://arxiv.org/abs/2602.08500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is One Token All It Takes? Graph Pooling Tokens for LLM-based GraphQA](https://arxiv.org/abs/2604.00342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Is One Token All It Takes? Graph Pooling Tokens for LLM-based GraphQA](https://doi.org/10.63317/5fjja5d5fw33) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IstGPT: LLM-based Anomaly Detection for Spatial-Temporal Graph in Industrial Systems](https://arxiv.org/abs/2606.01691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [It&#x27;s All Connected: Topology-Aware Structural Graph Encoding Improves Performance on Polymer Prediction](https://arxiv.org/abs/2605.10551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Jigsaw Regularization in Whole-Slide Image Classification](https://arxiv.org/abs/2603.20386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -56,7 +57,6 @@
 | [Kernel-Complexity Edge Sanitization for Training-Free Defense against Structural Graph Attacks](https://doi.org/10.1145/3799682.3841029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kernelized Edge Attention: Addressing Semantic Attention Blurring in Temporal Graph Neural Networks](https://arxiv.org/abs/2602.00596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Key Principles of Graph Machine Learning: Representation, Robustness, and Generalization](https://arxiv.org/abs/2602.01139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KING: Embodiment-Aware Kinematic Graph Neural Network for Unified Motion Representation of Legged and Wheeled Robots](https://arxiv.org/abs/2608.01015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [k-Maximum Inner Product Attention for Graph Transformers and the Expressive Power of GraphGPS](https://arxiv.org/abs/2604.03815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge-Assisted Multi-Graph Dependency Learning for Multivariate Time Series Anomaly Detection in Multi-Stage Industrial Processes](https://arxiv.org/abs/2607.15799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation of a Protein Language Model Yields a Foundational Implicit Solvent Model](https://doi.org/10.1021/acs.jctc.6c00574) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

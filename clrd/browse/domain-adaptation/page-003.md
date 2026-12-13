@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BCMDA: Bidirectional Correlation Maps Domain Adaptation for Mixed Domain Semi-Supervised Medical Image Segmentation](https://doi.org/10.1016/j.neunet.2026.108877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Before Words, Beyond Speech: Evaluating Nonverbal Social Reasoning in Early Childhood](https://arxiv.org/abs/2611.13213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Behind the &#91;MASK&#93;: Disentangling Representation and Faithfulness in DAPF-Based Dementia Detection](https://arxiv.org/abs/2608.25028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking and Domain Adaptation of Automatic Speech Recognition (ASR) for Adolescent Health Communication in Ghanaian Languages](https://arxiv.org/abs/2609.29798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Large Language Models for Safety Data Extraction](https://arxiv.org/abs/2606.11204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Open-Source Speech Emotion Recognition in Naturalistic Mandarin Spine Clinic Consultations: A Pilot Validation Study](https://arxiv.org/abs/2609.26054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Distilled Rapid Embedding Transfer (DRET): Parameter-Efficient Biomedical Domain Adaptation via Priority-Based Embedding Transfer](https://arxiv.org/abs/2609.02898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DistMoE: Private-data Rehearsal-free Routing in Mixture-of-Experts for Distributed Instruction Tuning](https://arxiv.org/abs/2608.09907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DivMoE: Fine-Grained MoE Upcycling via Cross-Domain Expert Composition](https://arxiv.org/abs/2610.11317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DKnown-Jev: Fine-Tuning and Evaluation of a JEV-Style Model for Tasks Involving Normative Knowledge](https://arxiv.org/abs/2610.24358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DOCFORGE-BENCH: A Comprehensive 0-shot Benchmark for Document Forgery Detection and Analysis](https://arxiv.org/abs/2603.01433) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Does Continued Pretraining on a Learner Corpus Improve Automated Essay Scoring on English Proficiency Tests? Evidence from EFCAMDAT](https://arxiv.org/abs/2605.25924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Contrastive learning of global and local features for medical image segmentation with limited annotations](https://proceedings.neurips.cc/paper_files/paper/2020/hash/949686ecef4ee20a62d16b4a2d7ccca3-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Contrastive Multiview Coding](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/1453_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Contrastive Multi-View Representation Learning on Graphs](https://proceedings.mlr.press/v119/hassani20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [COOT: Cooperative Hierarchical Transformer for Video-Text Representation Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/ff0abbcc0227c9124a804b084d161a2d-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [AntennaFlow: A Generative Flow Model for Offset Correction in Phaseless Antenna Testing](https://arxiv.org/abs/2609.16948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AnyContrast: Representing Anything with General-Purpose Contrastive Supervision](https://arxiv.org/abs/2612.11604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aortic Valve Disease Screening from PPG via Physiology-Guided Self-Supervised Learning](https://arxiv.org/abs/2602.04266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Applicability and Generalization of Audio Fingerprinting Methods to Speech](https://doi.org/10.1007/978-3-032-37870-5_28) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

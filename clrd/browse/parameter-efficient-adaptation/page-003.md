@@ -4,6 +4,34 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CoLLM: Continuous Adaptation for SLO-Aware LLM Serving on Shared GPU Clusters](https://arxiv.org/abs/2604.16400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Combining datasets with different ground truths using Low-Rank Adaptation to generalize image-based CNN models for photometric redshift prediction](https://arxiv.org/abs/2601.00146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Combining Hierarchical Cognitive Process with Process Supervision for Interpretable Scene Safety Understanding](https://arxiv.org/abs/2609.26399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Communication-Efficient Federated Domain Generalization in Edge Networks via Dynamic Prototype Regulation](https://arxiv.org/abs/2610.25810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Communication-Efficient Personalized Adaptation via Federated-Local Model Merging](https://arxiv.org/abs/2602.18658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoMoGen: COntrollable MOtion Dynamics and Interactions with Mask-Guided Video GENeration](https://arxiv.org/abs/2605.22996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compact Vision-Language Navigation in Continuous Environmentsvia On-Policy Training and Route-Bearing Output](https://arxiv.org/abs/2611.34561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparative Analysis of Low-Rank Adaptation in Large Language Models versus Dense Embedding Regression for Headline Click-Through Rate Prediction](https://arxiv.org/abs/2608.11912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparative study of adapting pre-trained models for driving behavior video captioning](https://arxiv.org/abs/2609.39542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Comparative study of global pooling for pre-departure ship fuel consumption prediction: Advantages over per-ship and adaptation-based approaches](https://arxiv.org/abs/2611.03015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [COMPASS: COntinual Multilingual PEFT with Adaptive Semantic Sampling](https://arxiv.org/abs/2604.20720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Complexity-Aware Surgical Video Reasoning Segmentation with Digital Twin and Context Memory](https://arxiv.org/abs/2610.28776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compression Trinity: Exploring Sparsity, Quantization, and Low-Rank Approximations for LLM Compression](https://arxiv.org/abs/2608.24070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compress Then Adapt? No, Do It Together via Task-aware Union of Subspaces](https://arxiv.org/abs/2605.02829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Confine to the Task, Anchor the Rest: Concept-Guided Retention Regularizer for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2610.17713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conflict-Resolving and Sharpness-Aware Minimization for Generalized Knowledge Editing with Multiple Updates](https://arxiv.org/abs/2602.03696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Consistency-Preserving Concept Erasure via Unsafe-Safe Pairing and Directional Fisher-Weighted Adaptation](https://arxiv.org/abs/2602.05339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Constitutional adapters: Inference-time interventions for misalignment and misuse](https://arxiv.org/abs/2609.36657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Constraint-Driven Model Optimization: An Industry Framework for Selecting Compression and Acceleration Techniques in Modern Machine Learning Systems](https://arxiv.org/abs/2607.13735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Context-Predictive Low-Rank Adaptation for Face Presentation Attack Detection](https://arxiv.org/abs/2611.16534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Continual Humanoid Motion Learning](https://arxiv.org/abs/2610.04231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Continual pretraining Prostate MRI ViT Encoder for task alignment](https://doi.org/10.1109/isbi61048.2026.11515320) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Convergent Stochastic Training of Multi-Headed Attention and Understanding LoRA](https://arxiv.org/abs/2605.07959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Co-occurrence Patterns of LoRA Adapters in Production Diffusion Model Inference Services](https://arxiv.org/abs/2609.23321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [COPUS: Co-adaptive Parallelism and Batch Size Selection in Large Language Model Training](https://arxiv.org/abs/2604.26687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CORA: Per-Slice Coherent Orthogonal Rotation for SVD-based Low-Rank Adaptation](https://arxiv.org/abs/2607.02576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CORE: Counterfactual Robust Expert Learning for Backdoor-Resilient Continual Learning](https://arxiv.org/abs/2612.05185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoSA: Compressed Sensing-Based Adaptation of Large Language Models](https://arxiv.org/abs/2602.05148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoSTA: Conversation State-Aware Routing for Multi-Turn Assistants](https://arxiv.org/abs/2612.15189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Co-VLA: Consensus-based Federated Training for Vision-Language-Action Models](https://arxiv.org/abs/2609.19923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRAFT: Fine-Tuning Pre-hoc Explainability in AI-native 6G RAN](https://arxiv.org/abs/2609.00590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -176,31 +204,3 @@
 | [Federated Parameter-Efficient Adaptation for Interference Mitigation at the Wireless Edge](https://arxiv.org/abs/2604.15936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedEU: Evidential Uncertainty-Driven Federated Fine-Tuning of Vision Foundation Models for Remote Sensing Image Segmentation](https://arxiv.org/abs/2603.07468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedGSA: Geometry-Consistent Subspace Aggregation for Differentially Private Federated LoRA](https://arxiv.org/abs/2608.03267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedKRSO: Communication and Memory Efficient Federated Fine-Tuning of Large Language Models](https://doi.org/10.1109/infocom59046.2026.11571261) | 2026 | IEEE INFOCOM  - IEEE Conference on Computer Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FedLAFP: Low-Rank Aggregation Meets Full-Rank Personalization in Federated Fine-Tuning](https://arxiv.org/abs/2609.37033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedLore: Communication and Memory Efficient Federated Learning via Shared Gradient Low-Rank Projection](https://arxiv.org/abs/2610.01620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedLoVA: Value-Only Aggregation for Federated LoRA Fine-Tuning of Large Language Models](https://arxiv.org/abs/2611.10248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedMomentum: Preserving LoRA Training Momentum in Federated Fine-Tuning](https://arxiv.org/abs/2603.08014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedPA-LoRA: Product-Aligned Framework for Mitigating Aggregation and Initialization Errors in Heterogeneous Federated LoRA](https://arxiv.org/abs/2608.15381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedPDPO: Federated Personalized Direct Preference Optimization for Large Language Model Alignment](https://arxiv.org/abs/2603.19741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedRCA: Rank-Conjugate Adaptation for Heterogeneous-Rank Federated LoRA](https://doi.org/10.1145/3862322.3863725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedReCall: Recalling Client-Specific Directions in Federated LoRA Fine-tuning](https://arxiv.org/abs/2612.01189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedSmoothLoRA: Toward Smoother and Faster Convergence in Federated Low-Rank Adaptation](https://arxiv.org/abs/2605.29460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedSpy-LLM: Towards Scalable and Generalizable Data Reconstruction Attacks from Gradients on LLMs](https://doi.org/10.1109/satml68715.2026.00070) | 2026 | IEEE Conference on Secure and Trustworthy Machine Learning (SaTML) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FedUMM: A General Framework for Federated Learning with Unified Multimodal Models](https://arxiv.org/abs/2601.15390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-Shot Continual Learning for 3D Brain MRI with Frozen Foundation Models](https://arxiv.org/abs/2602.23533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-Shot Domain Incremental Learning via Continual Vision-Language Consolidation](https://arxiv.org/abs/2606.30190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-shot learning for security bug report identification](https://arxiv.org/abs/2601.02971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-Shot LoRA Adaptation of a Flow-Matching Foundation Model for Cross-Spectral Object Detection](https://arxiv.org/abs/2601.04381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FiLM-Based Speaker Conditioning of a SpeechLLM for Pathological Speech Recognition](https://doi.org/10.21437/odyssey.2026-25) | 2026 | Odyssey | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FILO: A Unified Fisher-Geometric Framework for Low-Rank Adaptation](https://arxiv.org/abs/2605.08734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Filtering Memorization from Parameter-Space in Diffusion Models](https://arxiv.org/abs/2605.10439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FIM-LoRA: Task-Informative Rank Allocation for LoRA via Calibration-Time Gradient-Variance Estimation](https://arxiv.org/abs/2605.16800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finer Parameter Steps for Low-Rank PEFT: A Controlled Study with CP Tensor Adapters](https://arxiv.org/abs/2606.00428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Tuned Small Language Model for Synthetic Clinical Data Generation and Predictive Healthcare Analytics](https://arxiv.org/abs/2611.16460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-tuning a multimodal large language model for clinician-grade autism behavioral scoring from short home videos](https://arxiv.org/abs/2606.27484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Tuning Gemma 4 Edge Models for MATLAB Signal-Processing Code with SFT and QLoRA on a Laptop iGPU](https://arxiv.org/abs/2611.23205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Tuning General-Purpose Large Language Models for Agricultural Applications:A Reproducible Framework and Evaluation Protocol Based on Qwen3-8B](https://arxiv.org/abs/2606.28992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Tuning GridSFM Efficiently: Low-Rank Adaptation of Neural Surrogates for AC Optimal Power Flow](https://arxiv.org/abs/2612.01088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Tuning Large Language Models for Codebook-Guided Coding of Students&#x27; Mathematics Metaphor Responses](https://arxiv.org/abs/2608.10276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Tuning Large Language Models for Cooperative Tactical Deconfliction of Small Unmanned Aerial Systems](https://arxiv.org/abs/2603.28561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

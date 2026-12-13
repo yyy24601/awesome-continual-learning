@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Control in Autonomous Driving via Real-Time Recurrent RL](https://arxiv.org/abs/2602.02236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Correlation-Weighted Intrinsic Rewards for Reinforcement Learning](https://arxiv.org/abs/2602.24081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Entropy-Sparing for Efficient Reasoning](https://arxiv.org/abs/2611.11901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Hamiltonian Identification via Quantum Reinforcement Learning under Non-Stationary Dynamics](https://arxiv.org/abs/2611.26241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Information Control for Search-Augmented LLM Reasoning](https://arxiv.org/abs/2602.01672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Balancing Classification and Calibration Performance in Decision-Making LLMs via Calibration Aware Reinforcement Learning](https://arxiv.org/abs/2601.13284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Faithfulness and Performance in Reasoning via Multi-Listener Soft Execution](https://arxiv.org/abs/2602.16154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Multiple Objectives in Urban Traffic Control with Reinforcement Learning from AI Feedback](https://arxiv.org/abs/2602.20728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bandit Algorithms for Deep Brain Stimulation](https://arxiv.org/abs/2601.12699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bandwidth-Efficient Multi-Agent Communication through Information Bottleneck and Vector Quantization](https://arxiv.org/abs/2602.02035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fed-DLoRA: Efficient Wireless Federated Learning with Dynamic Low-Rank Adaptation](https://doi.org/10.1109/tvt.2026.3688509) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedeKD: Energy-Based Gating for Robust Federated Knowledge Distillation under Heterogeneous Settings](https://arxiv.org/abs/2605.05553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedEMA-Distill: Exponential Moving Average Guided Knowledge Distillation for Robust Federated Learning](https://arxiv.org/abs/2603.04422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Customization of Large Models: Approaches, Experiments, and Insights](https://doi.org/10.1109/mnet.2025.3648812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -63,7 +64,6 @@
 | [Geospatial-Reasoning-Driven Vocabulary-Agnostic Remote Sensing Semantic Segmentation](https://arxiv.org/abs/2602.08206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GETA-3DGS: Automatic Joint Structured Pruning and Quantization for 3D Gaussian Splatting](https://arxiv.org/abs/2605.02086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GFD-OPD: Guidance-Folded On-Policy Distillation of Diffusion Models Across Scales](https://arxiv.org/abs/2609.39692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Goal-oriented Communication for Fast and Robust Robotic Fault Detection and Recovery](https://arxiv.org/abs/2601.18765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GOD: Enhancing Generalization via Deep Grafting for Sequential Recommendation](https://arxiv.org/abs/2608.16073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GoiBERT: Compact Vietnamese Language Models via Two-Stage Knowledge Distillation](https://arxiv.org/abs/2610.30067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Golden Topological Optimizer (GTO): Neural Network Compression, Pruning, and Training Architecture Based on the Ontology of the Fold](https://doi.org/10.5281/zenodo.24328212) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

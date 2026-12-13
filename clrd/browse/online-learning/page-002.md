@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Attacks on Online Learners: a Teacher-Student Analysis](https://proceedings.neurips.cc/paper_files/paper/2023/hash/46e37aeccafc3b4b697b17b8a36f3b30-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Banker Online Mirror Descent: A Universal Approach for Delayed Online Bandit Learning](https://proceedings.mlr.press/v202/huang23e.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Clip-OGD: An Experimental Design for Adaptive Neyman Allocation in Sequential Experiments](https://proceedings.neurips.cc/paper_files/paper/2023/hash/661d4fda173120a2f119e0319e6bcf97-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Doubly Optimal No-Regret Learning in Monotone Games](https://proceedings.mlr.press/v202/cai23g.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Custom Keep-Alive Cache Policies](https://arxiv.org/abs/2603.03091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Dependent Probability Estimation via Sample Amplification](https://arxiv.org/abs/2611.28399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven online control for real-time optimal economic dispatch and temperature regulation in district heating systems](https://arxiv.org/abs/2603.23748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Driven Performance Prediction and Operational Optimization of Water-Source Heat Pump Systems in the Hot Summer and Cold Winter Zone of China](https://doi.org/10.3390/buildings16244913) | 2026 | Buildings | — | — | Metadata verified | metadata_api |

@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Noise-Aware Misclassification Attack Detection in Collaborative DNN Inference](https://arxiv.org/abs/2603.17914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nonlinear Feedback in Josephson Circuit Optimization: Application to a Kerr-Reversal JTWPA](https://arxiv.org/abs/2610.10715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Norm or Direction? Decoding Vision Mambas for High-Resolution Vision](https://arxiv.org/abs/2607.18625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not All Layers Need Tuning: Diagnosing and Directing Adaptation in Vision-Language-Action Models](https://arxiv.org/abs/2609.18084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [CAO-RONet: A Robust 4D Radar Odometry with Exploring More Information from Low-Quality Points](https://arxiv.org/abs/2503.01438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CASC-AI: Consensus-aware Self-corrective Learning for Noise Cell Segmentation](https://arxiv.org/abs/2502.07302) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CBW: Towards Dataset Ownership Verification for Speaker Verification via Clustering-based Backdoor Watermarking](https://arxiv.org/abs/2503.05794) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cellwise and Casewise Robust Covariance in High Dimensions](https://doi.org/10.1080/10618600.2026.2776082) | 2025 | Journal of Computational and Graphical Statistics | — | — | Conflict | metadata_api |

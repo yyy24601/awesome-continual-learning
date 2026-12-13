@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Transferable Topology Priors for Multi-Agent LLM Collaboration Across Domains](https://arxiv.org/abs/2605.17359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LearnMate^2: Design and Evaluation of an LLM-powered Personalized and Adaptive Support System for Online Learning](https://doi.org/10.1145/3800645.3812972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LePlanner: An Iterative Amortized Controller For World Models](https://arxiv.org/abs/2609.13845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Similarities in Multi-Armed Bandits](https://arxiv.org/abs/2606.23414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -30,7 +31,6 @@
 | [Medium-Term Planning of Mining Complexes with Explicit Shovel Tracking and Processing Plant Uncertainty](https://doi.org/10.3390/min16080840) | 2026 | Minerals | — | — | Metadata verified | metadata_api |
 | [Memory-Computation Tradeoffs in Semi Amortized Parametric Optimization](https://arxiv.org/abs/2607.20769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mental health and well-being experiences of international university students living and studying in North East England, UK during the COVID-19 restrictions: a qualitative study](https://doi.org/10.4081/mw.2026.85) | 2026 | Mental Wellness | — | — | Metadata verified | metadata_api |
-| [MetaDAT: Generalizable Trajectory Prediction via Meta Pre-training and Data-Adaptive Test-Time Updating](https://arxiv.org/abs/2603.09419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Frieren: Beyond Single Level Online Learning](https://arxiv.org/abs/2611.07169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-LinEXP3: Online-within-Online Learning for Adversarial Linear Contextual Bandits](https://arxiv.org/abs/2609.09907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mind the Student: Behavioral and Contextual Cues for Automated Engagement Prediction in Online Learning](https://doi.org/10.1145/3776574.3832485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

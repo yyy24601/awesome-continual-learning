@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MambAdapter: Lightweight Mamba-Based Adapters for Parameter-Efficient Transfer Learning in Speech and Audio](https://doi.org/10.21437/interspeech.2026-1522) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Source-Free Domain Adaptation with Vision-Language Prior](https://doi.org/10.1007/s11263-026-03023-7) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unknown-aware Dual-temperature Open-set Contrastive Graph Domain Adaptation](https://doi.org/10.1109/tpami.2026.3759479) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Batch Learning: Global Awareness Enhanced Domain Adaptation](https://doi.org/10.1109/tpami.2025.3541207) | 2025 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -28,6 +29,7 @@
 | [Conditional cross-domain prompt optimization for domain adaptation](https://doi.org/10.1016/j.patcog.2025.112100) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [From Inconsistency to Unity: Benchmarking Deep Learning-Based Unsupervised Domain Adaptation for RUL](https://doi.org/10.1109/tase.2025.3528469) | 2026 | IEEE Transactions on Automation Science and Engineering | B | — | Metadata verified | metadata_api |
 | [GALA: A GlobAl-LocAl cluster approach for Multi-Source Active Domain Adaptation](https://doi.org/10.1016/j.patcog.2026.114299) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [GeoDINO: A Unified Geometry-Aware Framework for Multimodal Remote Sensing Semantic Segmentation Across Domains](https://doi.org/10.1109/tgrs.2026.3755058) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HMVLA: Hyperbolic Multimodal Fusion for Vision-Language-Action Models](https://doi.org/10.1109/icassp55912.2026.11464207) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Memory-anchored multimodal cross-domain adaptation for drug response prediction from cell lines to patients](https://doi.org/10.1016/j.patcog.2026.114142) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Modality representation disentanglement and domain-guided learning for unsupervised domain adaptation](https://doi.org/10.1016/j.cviu.2026.105055) | 2026 | Computer Vision and Image Understanding | B | — | Metadata verified | metadata_api |
@@ -56,6 +58,7 @@
 | [Cross-Domain Distribution Alignment for Segmentation of Private Unannotated 3D Medical Images](https://doi.org/10.1145/3822597) | 2026 | ACM Transactions on Computing for Healthcare | C | — | Metadata verified | metadata_api |
 | [Dual Variational Autoencoders for Efficient Sim-to-Real Transfer in Low-Cost Robotic Navigation](https://doi.org/10.1016/j.imavis.2026.106121) | 2026 | Image and Vision Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Endoscopic Depth Estimation Based on Deep Learning: A Survey](https://doi.org/10.1016/j.neucom.2026.133958) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GMGaze: MoE-Based Context-Aware Gaze Estimation with CLIP and Multiscale Transformer](https://doi.org/10.1016/j.knosys.2026.116120) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MU-SHOT-Fi: Self-Supervised Multi-User Wi-Fi Sensing with Source-free Unsupervised Domain Adaptation](https://doi.org/10.1109/jiot.2026.3686090) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [One-shot federated unsupervised domain adaptation with Smoothed Knowledge Distillation and teacher refinement](https://doi.org/10.1016/j.engappai.2026.113946) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PAGE: Domain-Incremental Adaptation with Past-Agnostic Generative Replay for Smart Healthcare](https://doi.org/10.1145/3731681) | 2026 | ACM Transactions on Computing for Healthcare | C | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [BatchBench: Benchmarking AI Robustness to Batch Effects and Domain Shift in Biomedical Images - A JUMP Cell Painting Leaderboard](https://arxiv.org/abs/2610.30104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Optimization for Design Parameters of 3D Image Data Analysis](https://arxiv.org/abs/2602.15660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian-Optimized Multi-Source Domain Adaptation for Post-Earthquake Damage Assessment](https://arxiv.org/abs/2606.28602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BCMDA: Bidirectional Correlation Maps Domain Adaptation for Mixed Domain Semi-Supervised Medical Image Segmentation](https://doi.org/10.1016/j.neunet.2026.108877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Before Words, Beyond Speech: Evaluating Nonverbal Social Reasoning in Early Childhood](https://arxiv.org/abs/2611.13213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Behind the &#91;MASK&#93;: Disentangling Representation and Faithfulness in DAPF-Based Dementia Detection](https://arxiv.org/abs/2608.25028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

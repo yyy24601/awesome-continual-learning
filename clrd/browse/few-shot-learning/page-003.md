@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [MultiModal Fine-tuning with Synthetic Captions](https://arxiv.org/abs/2601.21426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Model for Computational Pathology:Representation Learning and Image Compression](https://arxiv.org/abs/2603.18660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NetMamba+: A Framework of Pre-trained Models for Efficient and Accurate Network Traffic Classification](https://arxiv.org/abs/2601.21792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neuron-Aware Active Few-Shot Learning for LLMs](https://arxiv.org/abs/2607.02423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Noise-aware few-shot learning through bi-directional multi-view prompt alignment](https://arxiv.org/abs/2603.11617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [Benchmarking Large Language Models for Biomedical Relation Extraction](https://doi.org/10.1016/j.procs.2025.09.178) | 2025 | Procedia Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmarking Open-Source Large Language Models for Persian in Zero-Shot and Few-Shot Learning](https://arxiv.org/abs/2510.12807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Vision-Language and Multimodal Large Language Models in Zero-shot and Few-shot Scenarios: A study on Christian Iconography](https://arxiv.org/abs/2509.18839) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Class Tokens: LLM-guided Dominant Property Mining for Few-shot Classification](https://arxiv.org/abs/2507.20511) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond CLIP Generalization: Against Forward&amp;Backward Forgetting Adapter for Continual Learning of Vision-Language Models](https://arxiv.org/abs/2505.07690) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

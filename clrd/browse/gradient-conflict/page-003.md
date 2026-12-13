@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Finite-Sample Feature Recovery and Gradient-Aligned Activation Steering of Personas](https://arxiv.org/abs/2612.10211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [First Mathematical Runtime Analyses of Evolutionary Multitask Multi-Objective Optimization](https://arxiv.org/abs/2610.21311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [First-See-Then-Design: A Multi-Stakeholder View for Optimal Performance-Fairness Trade-Offs](https://doi.org/10.1145/3805689.3806541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FISHER: Gradient-Decoupled Hierarchical Multi-Task Learning for Fine-Grained Aquatic Species Recognition](https://arxiv.org/abs/2607.20523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -32,7 +33,6 @@
 | [GAC: Stabilizing Asynchronous RL Training for LLMs via Gradient Alignment Control](https://arxiv.org/abs/2603.01501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GAPSL: A Gradient-Aligned Parallel Split Learning over Data-Heterogeneous Edge Computing Systems](https://arxiv.org/abs/2603.18540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GAR: Carbon-Aware Routing for LLM Inference via Constrained Optimization](https://arxiv.org/abs/2605.11603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GAST: Gradient-aligned Sparse Tuning of Large Language Models with Data-layer Selection](https://arxiv.org/abs/2603.09865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GAW-PO: Preference Optimization with Gradient-Aligned Token Weights](https://arxiv.org/abs/2610.01511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GC-GS: Optimizing 3D Gaussian Splatting with Gradient Conflict as a Geometry Signal](https://arxiv.org/abs/2611.28111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [GCond: Gradient Conflict Resolution via Accumulation-based Stabilization for Large-Scale Multi-Task Learning](https://doi.org/10.1109/access.2026.3673372) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

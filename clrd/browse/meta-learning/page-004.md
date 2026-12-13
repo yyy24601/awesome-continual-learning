@@ -4,15 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [MAESTRO: Meta-learning Adaptive Estimation of Scalarization Trade-offs for Reward Optimization](https://arxiv.org/abs/2601.07208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Log anomaly detection via Meta Learning and Prototypical Networks for Cross domain generalization](https://arxiv.org/abs/2601.14336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low-Frequency Shortcuts in Texture-Driven Visual Learning](https://arxiv.org/abs/2606.03493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LowRAM: Low-Rank Keys and Amortised Values for Composable KV Cache Compression at Test-Time](https://arxiv.org/abs/2611.07025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LUMINR: Intensity-conditioned Meta-learned INRs for Accelerated Medical Image Registration](https://arxiv.org/abs/2610.24046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MACHINE LEARNING APPROACHES FOR DAIRY CATTLE MILK YIELD PREDICTION](https://doi.org/10.36899/japs.2027.2.0029) | 2026 | The Journal of Animal and Plant Sciences | — | — | Metadata verified | metadata_api |
+| [Machine Learning-Enabled Wireless Power Transfer: A Task-Oriented Review of Structural Optimization, State and Parameter Estimation, and Adaptive Control](https://arxiv.org/abs/2610.30101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Macro-aware time series forecasting via hierarchical mixed-frequency attention models](https://arxiv.org/abs/2606.00624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Majorization-Minimization Networks for Inverse Problems: An Application to EEG Imaging](https://arxiv.org/abs/2602.03855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAML-KT: Addressing Cold Start Problem in Knowledge Tracing for New Students via Few-Shot Model-Agnostic Meta Learning](https://arxiv.org/abs/2603.00137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MANGO: Meta-Adaptive Network Gradient Optimization for Online Continual Learning](https://arxiv.org/abs/2605.19080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MAPLE: A Meta-learning Framework for Cross-Prompt Essay Scoring](https://arxiv.org/abs/2604.17569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MapPFN: Learning Causal Perturbation Maps in Context](https://arxiv.org/abs/2601.21092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MATE: Matryoshka Audio-Text Embeddings for Open-Vocabulary Keyword Spotting](https://arxiv.org/abs/2601.14012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Maximin Learning of Individualized Treatment Effect on Multi-Domain Outcomes](https://arxiv.org/abs/2603.27114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MCMC with Adaptive Principal-Component Transformation: Rotation-Invariant Universal Samplers for Bayesian Structural System Identification](https://arxiv.org/abs/2604.23381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MDRC: A Deployable State-Recovery Defense for Traffic Signal Control under Sensor Corruption](https://arxiv.org/abs/2609.27528) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measured Joules, Learned Routes: Learning to Route for Energy-Efficient LLM Serving](https://arxiv.org/abs/2609.23085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring Reward-Seeking via Contrastive Belief Updates](https://arxiv.org/abs/2607.18966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -24,14 +27,13 @@
 | [MetaColloc: Optimization-Free PDE Solving via Meta-Learned Basis Functions](https://arxiv.org/abs/2605.12368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Contrastive Learning for Vision-Language Models via Task-Adaptive CLIP Training](https://arxiv.org/abs/2603.27091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Metadata-Free Meta-Reweighted Direct Preference Optimization under Noisy Preference Labels](https://arxiv.org/abs/2607.09796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MetaDAT: Generalizable Trajectory Prediction via Meta Pre-training and Data-Adaptive Test-Time Updating](https://arxiv.org/abs/2603.09419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaDecomp: Adaptive Task Decomposition via Meta-Learned Procedural Memory](https://arxiv.org/abs/2611.33822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-FC: Meta-Learning with Feature Consistency for Robust and Generalizable Watermarking](https://arxiv.org/abs/2602.21849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaFORGE: A Meta-Learning Framework for Harness Optimization in Automated Code Generation for Parallel Computing](https://arxiv.org/abs/2611.33119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-IMSC: Implicit Masking-enhanced Fast-adaptation OFDM Semantic Communication System with Meta-learning](https://arxiv.org/abs/2612.05952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Inverse Physics-Informed Neural Networks for High-Dimensional Ordinary Differential Equations](https://arxiv.org/abs/2605.03511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta Inverse Prompting for Video Generative Models](https://arxiv.org/abs/2610.24965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [META-IR: Meta-Introspective Reasoning for Adaptive Safety Alignment in LLM](https://arxiv.org/abs/2611.10089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [META-IR: Meta-Introspective Reasoning for Adaptive Safety Alignment in LLM](https://doi.org/10.1109/icme66108.2026.11791657) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MetaKE: Meta-Learning for Knowledge Editing Toward a Better Accuracy-Editability Trade-off](https://arxiv.org/abs/2603.12677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learned Adaptive Optimization for Robust Human Mesh Recovery with Uncertainty-Aware Parameter Updates](https://arxiv.org/abs/2603.26447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learned Basis Adaptation for Parametric Linear PDEs](https://arxiv.org/abs/2604.09289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -39,30 +41,28 @@
 | [Meta-Learned Test-Time Adaptation of Latent World Models via Counterfactual Supervision](https://arxiv.org/abs/2612.03543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-learning accelerates detector design optimization](https://arxiv.org/abs/2609.35827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning and Meta-Reinforcement Learning -- Tracing the Path towards DeepMind&#x27;s Adaptive Agent](https://arxiv.org/abs/2602.19837) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Learning and Targeted Differential Privacy to Improve the Accuracy-Privacy Trade-off in Recommendations](https://arxiv.org/abs/2604.26390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning and Targeted Differential Privacy to Improve the Accuracy-Privacy Trade-off in Recommendations](https://doi.org/10.1145/3774935.3812709) | 2026 | Proceedings of the 34th ACM Conference on User Modeling, Adaptation and Personalization | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Meta-learning as a principle for human-like visual representations](https://arxiv.org/abs/2606.28399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Learning-Assisted Constraint Relaxation for Constrained Black-Box Optimization](https://arxiv.org/abs/2602.00532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-learning-enhanced implicit full waveform inversion](https://arxiv.org/abs/2604.26938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning-Assisted Constraint Relaxation for Constrained Black-Box Optimization](https://doi.org/10.1109/lci.2026.3739221) | 2026 | IEEE Computational Intelligence Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Meta-learning-enhanced implicit full waveform inversion](https://doi.org/10.1111/1365-2478.70248) | 2026 | Geophysical Prospecting | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Meta-Learning for Classifier Selection in Image Datasets: A Feature-Driven Framework for Accuracy Prediction](https://arxiv.org/abs/2609.11041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Learning for Data-Efficient Plant Growth Estimation via Vision Transformers and Fuzzy Clustering](https://arxiv.org/abs/2609.10749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Learning for GPU-Accelerated Quantum Many-Body Problems](https://arxiv.org/abs/2602.15706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning for Data-Efficient Plant Growth Estimation via Vision Transformers and Fuzzy Clustering](https://doi.org/10.1109/coins69995.2026.11715637) | 2026 | IEEE International Conference on Omni Layer Intelligent Systems (COINS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Meta-Learning for GPU-Accelerated Quantum Many-Body Problems](https://doi.org/10.1109/qcnc69040.2026.00154) | 2026 | International Conference on Quantum Communications, Networking, and Computing (QCNC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Meta-Learning for Neurological Diseases Using EEG: Few-Shot Algorithms, Evaluation Paradigms, and Clinical Viability](https://doi.org/10.17605/osf.io/ymf9r) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
-| [Meta-Learning for Rapid Adaptation in Reference Tracking of Uncertain Nonlinear Systems](https://arxiv.org/abs/2605.22513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning for Repeated Bayesian Persuasion](https://arxiv.org/abs/2603.20408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-learning for sample-efficient Bayesian optimisation of fed-batch processes](https://arxiv.org/abs/2605.05382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning for Token-level Visual Evidence Selection in On-Policy Self-Distillation](https://arxiv.org/abs/2612.10933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning Guided Pruning for Few-Shot Plant Pathology on Edge Devices](https://arxiv.org/abs/2601.02353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-learning In-Context Enables Training-Free Cross Subject Brain Decoding](https://arxiv.org/abs/2604.08537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning Preferences for Multilingual LLM Alignment](https://arxiv.org/abs/2607.13315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-learning to Address Data Shift in Time Series Classification](https://arxiv.org/abs/2601.09018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-learning to Address Data Shift in Time Series Classification](https://doi.org/10.1016/j.mlwa.2026.101070) | 2026 | Machine Learning with Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Metalearning traffic assignment for network disruptions with graph convolutional neural networks](https://arxiv.org/abs/2603.06763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Learning Where to Allocate Experts: Task-Conditioned Layer-Wise Compression for MoEs](https://arxiv.org/abs/2608.26650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaLearnNCA: Few-Shot Offline Meta-Learning via Interacting Neural Cellular Automata](https://arxiv.org/abs/2610.08479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-LegNet: A Transferable and Interpretable Framework for Surface Adsorption Prediction via Self-Defined Adsorption-Environment Learning](https://arxiv.org/abs/2605.04102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-LinEXP3: Online-within-Online Learning for Adversarial Linear Contextual Bandits](https://arxiv.org/abs/2609.09907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-LSQ: A Closed-Form Sobolev Inner Solver for Few-Shot Meta-Learning](https://arxiv.org/abs/2611.24718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaOPD: Meta-Learned Token Weighting for On-Policy Distillation](https://arxiv.org/abs/2610.11989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-PINNs: Meta-Learning Enhanced Physics-Informed Machine Learning Framework for Turbomachinery Flow Predictions under Varying Operation Conditions](https://arxiv.org/abs/2603.07740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-PINNs: Meta-Learning Enhanced Physics-Informed Machine Learning Framework for Turbomachinery Flow Predictions under Varying Operation Conditions](https://doi.org/10.1115/gt2026-176759) | 2026 | Volume 11: Turbomachinery — Multidisciplinary Design Approaches, Optimization, and Uncertainty Quantification; Radial Turbomachinery Aerodynamics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MetaPOCS: Meta-Learned Multi-Exit Unfolding for Budget-Aware Seismic Data Interpolation](https://arxiv.org/abs/2611.02478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaPusher: Meta Learning and Planning for Nonprehensile Manipulation of Unseen Objects with Rapid Online Adaption](https://arxiv.org/abs/2609.21122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Reinforcement Learning for Fast and Data-Efficient Spectrum Allocation in Dynamic Wireless Networks](https://doi.org/10.1109/lwc.2026.3668310) | 2026 | IEEE Wireless Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Lifelong Graph Learning](https://arxiv.org/abs/2009.00647) | 2022 | CVPR | A | A&#42; | Conflict | curated_label |
 | [Lifelong Neural Predictive Coding: Learning Cumulatively Online without Forgetting](https://arxiv.org/abs/1905.10696) | 2022 | NeurIPS | A | A&#42; | Conflict | curated_label |
 | [Lifelong Unsupervised Domain Adaptive Person Re-identification with Coordinated Anti-forgetting and Adaptation](https://openaccess.thecvf.com/content/CVPR2022/html/Huang_Lifelong_Unsupervised_Domain_Adaptive_Person_Re-Identification_With_Coordinated_Anti-Forgetting_and_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Long-Tailed Class Incremental Learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1243_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | Deep auto-encoders with sequential learning for multimodal dimensional emotion recognition | 2021 | ACM MM | A | A&#42; | Candidate | curated_label |
 | Deep continual learning for emerging emotion recognition | 2021 | ACM MM | A | A&#42; | Candidate | curated_label |
 | [Effect of scale on catastrophic forgetting in neural networks](https://openreview.net/forum?id=GhVS8:yPeEa) | 2021 | ICLR | A | A&#42; | Candidate | curated_label |
-| [Else-Net: Elastic Semantic Network for Continual Action Recognition from Skeleton Data](https://openaccess.thecvf.com/content/ICCV2021/html/Li_Else-Net_Elastic_Semantic_Network_for_Continual_Action_Recognition_From_Skeleton_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |

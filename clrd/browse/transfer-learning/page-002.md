@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Accounting for variable detection functions in temporal abundance modeling via transfer learning](https://arxiv.org/abs/2605.08532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accurate Recognition of Pneumonia and COVID-19 by Geometric Shape Normalization of Lung Region using Automatic Landmark Detection and Piecewise Affine Warping](https://arxiv.org/abs/2606.29715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accurate structural modeling of chemically diverse molecular interfaces with Vilya-2](https://arxiv.org/abs/2607.25156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Achieving First-Order Statistical Improvements in Data-Driven Optimization: From No-Free-Lunch to Amplified Decision Perturbation](https://arxiv.org/abs/2608.04312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Achieving Robust Extrapolation in Materials Property Prediction via Decoupled Transfer Learning](https://arxiv.org/abs/2602.18054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Cascaded Transfer: Learning Many Tasks under Budget Constraints](https://arxiv.org/abs/2601.21513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAST: Channel-Aware Spatial Transfer Learning with Pseudo-Image Radar for Sign Language Recognition](https://arxiv.org/abs/2605.08663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Cellular Context Transfer Learning (C3TL): An Efficient Architecture for Prediction of Unseen Perturbation Effects](https://arxiv.org/abs/2603.13051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causality-inspired Federated Learning for Dynamic Spatio-Temporal Graphs](https://arxiv.org/abs/2603.29384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Multi-Task Demand Learning](https://arxiv.org/abs/2602.09969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

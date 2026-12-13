@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Data-Driven Performance Prediction and Operational Optimization of Water-Source Heat Pump Systems in the Hot Summer and Cold Winter Zone of China](https://doi.org/10.3390/buildings16244913) | 2026 | Buildings | — | — | Metadata verified | metadata_api |
 | [Data Reuse in Non-Stationary Learning](https://arxiv.org/abs/2610.10340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DBU-OFDM: A Structurally Constrained Deep Block-Unitary Waveform for Integrated Sensing and Communication](https://arxiv.org/abs/2604.10296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dec-BFTRL: Squre-Root Regret for Decentralized Online Upper-Linearizable Optimization under Separation Access with Application to Continuous Submodular Maximization](https://arxiv.org/abs/2608.30271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Learning to Price: Interpretable Attribute-Level Models for Dynamic Markets](https://doi.org/10.65109/fjua8337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to target with network interference](https://arxiv.org/abs/2605.27794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Transmit: Volatility-Aware Predictive Communication for Energy-Efficient IoT Networks](https://arxiv.org/abs/2607.19590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Transferable Topology Priors for Multi-Agent LLM Collaboration Across Domains](https://arxiv.org/abs/2605.17359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

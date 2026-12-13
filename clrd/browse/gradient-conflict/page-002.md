@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An LLM-Enabled Frequency-Aware Flow Diffusion Model for Natural-Language-Guided Power System Scenario Generation](https://arxiv.org/abs/2602.19522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ANML: Attribution-Native Machine Learning with Guaranteed Robustness](https://arxiv.org/abs/2602.11690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Novel Explicit Filter for the Approximate Deconvolution in Large-Eddy Simulation on General Unstructured Grids: A posteriori tests on highly stretched grids](https://doi.org/10.1016/j.ijheatfluidflow.2026.110320) | 2026 | International Journal of Heat and Fluid Flow | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Overlay Multicast Routing Method Based on Network Situational Awareness and Hierarchical Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2602.13211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Finding Structure in Continual Learning](https://arxiv.org/abs/2602.04555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-Grained Analysis of Catastrophic Forgetting in Continual Learning via Algorithmic Stability](https://arxiv.org/abs/2610.31551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finite basis physics-informed neural networks with hard constraints for viscous fluid flow in highly perforated domains](https://arxiv.org/abs/2608.08114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finite-Sample Feature Recovery and Gradient-Aligned Activation Steering of Personas](https://arxiv.org/abs/2612.10211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

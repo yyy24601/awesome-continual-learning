@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Tratto: A Neuro-Symbolic Approach to Deriving Axiomatic Test Oracles](https://arxiv.org/abs/2504.04251) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TrumorGPT: Graph-Based Retrieval-Augmented Large Language Model for Fact-Checking](https://doi.org/10.1109/tai.2025.3567369) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TS-HINT: Enhancing Semiconductor Time Series Regression Using Attention Hints From Large Language Model Reasoning](https://arxiv.org/abs/2512.05419) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TULIP: Towards Unified Language-Image Pretraining](https://arxiv.org/abs/2503.15485) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Enhancing Few-Shot Learning with Integrated Data and GAN Model Approaches](https://arxiv.org/abs/2411.16567) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Image Retrieval : A Comprehensive Study on Photo Search using the CLIP Mode](https://arxiv.org/abs/2401.13613) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Information Maximization with Distance-Aware Contrastive Learning for Source-Free Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2403.01966) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing LLM-Based Text Classification in Political Science: Automatic Prompt Optimization and Dynamic Exemplar Selection for Few-Shot Learning](https://arxiv.org/abs/2409.01466) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

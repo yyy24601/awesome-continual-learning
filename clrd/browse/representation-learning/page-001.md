@@ -64,6 +64,7 @@
 | [Graph is a Substrate Across Data Modalities](https://proceedings.mlr.press/v306/li26hm.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Heterogeneity-Aware Knowledge Sharing for Graph Federated Learning](https://proceedings.mlr.press/v306/yu26ax.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Hidden in Plain Tokens: Simply Robust, Gradient-Free Watermark for Synthetic Audio](https://proceedings.mlr.press/v306/milis26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [How to Set the Learning Rate for Large-Scale Pre-training?](https://doi.org/10.18653/v1/2026.findings-acl.1861) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Impact of Connectivity on Laplacian Representations in Reinforcement Learning](https://proceedings.mlr.press/v306/giorgi26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Incomplete Multi-View Multi-Label Classification via Shared Codebook and Fused-Teacher Self-Distillation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d2b752ed4726286a4b488ae16e091d64-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Independent Component Discovery in Temporal Count Data](https://proceedings.mlr.press/v306/chaussard26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -155,6 +156,7 @@
 | [muat: portable transformer-based method for tumour classification and representation learning from somatic variants](https://doi.org/10.1093/bioinformatics/btag920) | 2026 | Bioinformatics | A | — | Metadata verified | metadata_api |
 | [MultiLinguahah : A New Unsupervised Multilingual Acoustic Laughter Segmentation Method](https://doi.org/10.21437/interspeech.2026-2352) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SignFML: Gloss-Free Sign Language Production via Multi-Scale Latent Flow Matching](https://doi.org/10.5244/c.40.25) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Graph-Based Fraud Detection with Dual-Path Graph Filtering](https://doi.org/10.1016/j.neunet.2026.109432) | 2027 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neural Classifiers as Error-Correcting Codes](https://doi.org/10.1016/j.ins.2026.124394) | 2027 | Information Sciences | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SIGMAE: A Spectral-Index-Guided Foundation Model for Multispectral Remote Sensing](https://doi.org/10.1016/j.neunet.2026.109931) | 2027 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A3-FPN: Asymptotic Content-Aware Pyramid Attention Network for Dense Visual Prediction](https://doi.org/10.1016/j.patcog.2026.113793) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -176,6 +178,7 @@
 | [Deep Representation Learning for Open Vocabulary Electroencephalography-to-Text Decoding](https://doi.org/10.1109/jbhi.2024.3416066) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [H-SemiS: Hierarchical Fusion of Semi and Self-Supervised Learning for Knee Osteoarthritis Severity Grading](https://doi.org/10.1016/j.eswa.2026.132279) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hybrid Imbalanced Regression Through Unified Data-Level and Algorithm-Level Balancing](https://doi.org/10.1016/j.eswa.2026.131908) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [IBCapsNet: Information Bottleneck Capsule Network for Noise-Robust Representation Learning](https://doi.org/10.1109/lsp.2026.3675909) | 2026 | IEEE Signal Processing Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MTS-LOF: Medical Time-Series Representation Learning via Occlusion-Invariant Features](https://doi.org/10.1109/jbhi.2024.3373439) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [Quasi-multimodal-based pathophysiological feature learning for retinal disease diagnosis](https://doi.org/10.1016/j.media.2025.103886) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SSMamba: A Self-Supervised Hybrid State Space Model for Pathological Image Classification](https://doi.org/10.1016/j.media.2026.104080) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [A Compact xDAWN-Guided Spatio-Temporal Network with Filter-Bank Convolution for P300 Detection](https://arxiv.org/abs/2611.17101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cookbook of 3D Vision: Data, Learning Paradigms, and Application](https://arxiv.org/abs/2606.04291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Acoustic and Semantic Modeling of Emotion in Spoken Language](https://arxiv.org/abs/2603.09212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Action Agent: Agentic Video Generation Meets Flow-Constrained Diffusion](https://arxiv.org/abs/2605.01477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Action Motifs: Self-Supervised Hierarchical Representation of Human Body Movements](https://arxiv.org/abs/2604.28173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ActiveFlowMark: Assessing Tor Anonymity under Active Bandwidth Watermarking](https://arxiv.org/abs/2605.05887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

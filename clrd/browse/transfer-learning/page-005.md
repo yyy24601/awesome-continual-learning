@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Is One Score Enough? Rethinking the Evaluation of Sequentially Evolving LLM Memory](https://arxiv.org/abs/2605.15384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IViT: A Novel Interpretable Visual Transformer for Skin Disease Detection](https://arxiv.org/abs/2606.22892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](https://arxiv.org/abs/2611.40844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint-Sparse Transfer Learning for High-Dimensional Multi-Output Regression](https://arxiv.org/abs/2609.30879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -41,7 +42,6 @@
 | [Learned Cross-Task Relationships in Multi-Task Models](https://doi.org/10.1145/3773078.3831878) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learn, Freeze, and Transfer an Activation Function Across Architectures](https://arxiv.org/abs/2611.26201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Cross-Domain Media Similarity from Amazon Reviews](https://arxiv.org/abs/2611.22756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning How to Remember: A Meta-Cognitive Management Method for Structured and Transferable Agent Memory](https://arxiv.org/abs/2601.07470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Nonlocal Interactions in Large-Scale Heterogeneous Metamaterials through Scientific Machine Learning](https://arxiv.org/abs/2610.41887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Rate Engineering: From Coarse Single Parameter to Layered Evolution](https://arxiv.org/abs/2604.27295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Robust Visual Features in Computed Tomography Enables Efficient Transfer Learning for Clinical Tasks](https://arxiv.org/abs/2604.04133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

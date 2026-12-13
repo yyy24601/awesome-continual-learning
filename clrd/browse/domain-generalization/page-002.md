@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Improving domain generalization via enhanced style transfer incorporating PCA](https://doi.org/10.1016/j.patcog.2025.112171) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [REVELIO: Multimodal Task Load Estimation for Cross-Domain Generalization](https://doi.org/10.1080/10447318.2026.2766765) | 2026 | International Journal of Human-Computer Interaction | B | — | Conflict | metadata_api |
+| [Text domain generalization via domain fuzzification and fuzzy relation-aware contrastive learning](https://doi.org/10.1016/j.patcog.2026.114327) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Towards invariant and interpretable representations for domain generalization in time series classification](https://doi.org/10.1016/j.patcog.2026.114341) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [A Causal Learning-Based sEMG Disentanglement Framework for Multi-Posture Domain Generalization](https://doi.org/10.1109/jbhi.2025.3593783) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [Adversarial Batch Representation Augmentation for Batch Correction in High-Content Cellular Screening](https://doi.org/10.1016/j.knosys.2026.115829) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [CRISP: Compositional Relations as Invariant Structural Priors for Domain Generalization](https://arxiv.org/abs/2605.06043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Criteria-first, semantics-later: reproducible structure discovery in image-based sciences](https://arxiv.org/abs/2602.15712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Generalization Failure in Lightweight Intrusion Detection Models for IIoT Networks](https://arxiv.org/abs/2607.00553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Domain Generalization in Machine Unlearning via Label-Conditioned Energy Magnitude Regularization](https://arxiv.org/abs/2608.17942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Domain Generalization in Optical Networks via Joint Contrastive and Classification Learning](https://arxiv.org/abs/2607.20666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Domain Generalization Limits of Vision Foundation Models in Facial Deepfake Detection](https://arxiv.org/abs/2605.24965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

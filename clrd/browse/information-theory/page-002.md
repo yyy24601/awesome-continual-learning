@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MEDL-DDI: Example-Driven Learning With Multi-Source Features for Predicting Drug-Drug Interaction](https://doi.org/10.1109/jbhi.2025.3648723) | 2025 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
+| [Optimizing Feature Interaction via Information Bottleneck for CTR Prediction](https://doi.org/10.1109/tcss.2025.3635214) | 2025 | IEEE Transactions on Computational Social Systems | C | — | Metadata verified | metadata_api |
 | [Enhancing Adversarial Transferability via Information Bottleneck Constraints](https://doi.org/10.1109/lsp.2024.3383797) | 2024 | IEEE Signal Processing Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-resolution training-enhanced Kolmogorov-Arnold networks for physics-informed learning of PDEs with multi-scale features](https://doi.org/10.1016/j.apm.2026.117344) | 2027 | Applied Mathematical Modelling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [3D-IDE: 3D Implicit Depth Emergent](https://arxiv.org/abs/2604.03296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -136,7 +138,6 @@
 | [Goal-Oriented Semantic Communication for Logical Decision Making](https://arxiv.org/abs/2604.19614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hearing the Unspoken: Language Model Priors for Acoustic Adversarial Attacks](https://arxiv.org/abs/2606.06833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Heterogeneous Information-Bottleneck Coordination Graphs for Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2605.17393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HFedMoE: Resource-aware Heterogeneous Federated Learning with Mixture-of-Experts](https://arxiv.org/abs/2601.00583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Interpretable Multitask Audio Representation Learning: An Analysis of Event-Scene Relationships through the Information Bottleneck](https://arxiv.org/abs/2610.21520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Token Merging with Recursive Autoencoders for Unsupervised Grammar Induction](https://arxiv.org/abs/2610.26695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HoRFFI: High-Openness RF Fingerprint Identification with a Similarity-Enhanced Variational Information Bottleneck](https://arxiv.org/abs/2608.04881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -147,7 +148,6 @@
 | [Hyperbolic Multimodal Generative Representation Learning for Generalized Zero-Shot Multimodal Information Extraction](https://arxiv.org/abs/2603.16259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hypergraph and Latent ODE Learning for Multimodal Root Cause Localization in Microservices](https://arxiv.org/abs/2605.00351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HypeSeg: a DINOv2-guided hyperspherical aggregation and information bottleneck framework for plant disease semantic segmentation](https://doi.org/10.3389/fpls.2026.1911797) | 2026 | Frontiers in Plant Science | — | — | Metadata verified | metadata_api |
-| [IBCapsNet: Information Bottleneck Capsule Network for Noise-Robust Representation Learning](https://doi.org/10.1109/lsp.2026.3675909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IB-Flow: Information Bottleneck-Guided CFG Distillation for Few-Step Text-to-Image Generation](https://arxiv.org/abs/2607.09133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IB-HFN: Information Bottleneck-Driven SAR-Optical Fusion Network for High-Fidelity Cloud Removal](https://arxiv.org/abs/2606.09347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IB-Mixer: Information Bottleneck Guided Model Composition for Text-Driven Human Interaction Motion Generation](https://arxiv.org/abs/2612.12408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -174,7 +174,7 @@
 | [Intrinsic Motivation in Reinforcement Learning: A Research Agenda for Adaptive Self-Organisation](https://arxiv.org/abs/2609.17325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Introns and Templates Matter: Rethinking Linkage in GP-GOMEA](https://arxiv.org/abs/2602.02311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IronMan: Information-Constrained Video-Action Learning for Robot Manipulation](https://arxiv.org/abs/2610.07961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is One Token All It Takes? Graph Pooling Tokens for LLM-based GraphQA](https://arxiv.org/abs/2604.00342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Is One Token All It Takes? Graph Pooling Tokens for LLM-based GraphQA](https://doi.org/10.63317/5fjja5d5fw33) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Is Text All You Need? Text as a Universal Information Bottleneck for Speech LLMs](https://arxiv.org/abs/2606.09366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JailMeter: An Evidence-Based Evaluation Framework for Jailbreak Attacks on Large Language Models](https://arxiv.org/abs/2607.19424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JEDI: Joint Embedding Diffusion World Model for Online Model-Based Reinforcement Learning](https://arxiv.org/abs/2605.13013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

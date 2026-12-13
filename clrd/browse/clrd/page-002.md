@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Train Once, Answer All: Many Pretraining Experiments for the Cost of One](https://proceedings.iclr.cc/paper_files/paper/2026/hash/7d19ac069b96a50cab2e6eb0e54558e3-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Turning Adaptation into Assets: Cross-Domain Bridging for Online Vision-Language Navigation](https://proceedings.mlr.press/v306/hu26w.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Turning Back Without Forgetting: Selective Backward Refinement for Parameter-Efficient Continual Learning](https://proceedings.mlr.press/v306/tiwari26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Understanding Catastrophic Forgetting In LoRA via Mean-Field Attention Dynamics](https://proceedings.mlr.press/v306/koubbi26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Federated Class-Incremental Learning: A Hybrid Approach Using Latent Exemplars and Data-Free Techniques to Address Local and Global Forgetting](https://proceedings.iclr.cc/paper_files/paper/2025/hash/d2511dfb731fa336739782ba825cd98c-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Federated Class-Incremental Learning: A Survey](https://doi.org/10.1109/icmlt65785.2025.11193246) | 2025 | ICML | A | A&#42; | Metadata verified | metadata_api |
 | [Federated Continual Graph Learning](https://arxiv.org/abs/2411.18919) | 2025 | KDD | — | A&#42; | Metadata verified | curated_label |
-| [Federated Continual Instruction Tuning](https://openaccess.thecvf.com/content/ICCV2025/html/Guo_Federated_Continual_Instruction_Tuning_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

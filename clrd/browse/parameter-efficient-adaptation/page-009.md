@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Wireless Federated Multi-Task LLM Fine-Tuning via Sparse-and-Orthogonal LoRA](https://arxiv.org/abs/2602.20492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Workload Identification with Physical Side Channels for AI Governance](https://arxiv.org/abs/2609.00309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Writing Weights or Training Them? Spatial Reasoning through Weight-Space Programming and Low-Rank Adaptation](https://arxiv.org/abs/2611.27089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [X2HDR: HDR Image Generation in a Perceptually Uniform Space](https://arxiv.org/abs/2602.04814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [YOLO-PEFT: Parameter-Efficient Fine-Tuning on YOLO Family](https://arxiv.org/abs/2608.07051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -21,6 +19,8 @@
 | [Bridging the Compression-Precision Paradox: A Hybrid Architecture for Clinical EEG Report Generation with Guaranteed Measurement Accuracy](https://doi.org/10.1145/3789537.3789570) | 2025 | Proceedings of the  4th International Conference on Public Health and Data Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ChunkWise LoRA: Adaptive Sequence Partitioning for Memory-Efficient Low-Rank Adaptation and Accelerated LLM Inference](https://doi.org/10.1109/ised67359.2025.11405311) | 2025 | 13th International Conference on Intelligent Systems and Embedded Design (ISED) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GRPO and Reflection Reward for Mathematical Reasoning in Large Language Models](https://doi.org/10.54254/2755-2721/2025.tj23144) | 2025 | Applied and Computational Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Instruction Finetuning LLaMA-3-8B Model Using LoRA for Financial Named Entity Recognition](https://doi.org/10.1145/3800000.3800125) | 2025 | Proceedings of the  6th International Conference on Big Data Economy and Information Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Lightweight LLMs for Network Attack Detection in IoT Networks](https://doi.org/10.1109/comcomap68359.2025.11353200) | 2025 | Computing, Communications and IoT Applications (ComComAp) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Parameter Efficient Fine Tuning Llama 3.1 for Answering Arabic Legal Questions: A Case Study on Jordanian Laws](https://doi.org/10.1109/icciaa65327.2025.11013375) | 2025 | 1st International Conference on Computational Intelligence Approaches and Applications (ICCIAA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [P-RAG: Prompt-Enhanced Parametric RAG with LoRA and Selective CoT for Biomedical and Multi-Hop QA](https://doi.org/10.54254/2755-2721/2025.ast28253) | 2025 | Applied and Computational Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards a Large Language-Vision Question Answering Model for MSTAR Automatic Target Recognition](https://doi.org/10.1117/12.3053859) | 2025 | Automatic Target Recognition XXXV | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
