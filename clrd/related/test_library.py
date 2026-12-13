@@ -28,7 +28,7 @@ class RelatedTests(unittest.TestCase):
         lib.core_links([a],[self.row()])
         self.assertEqual(len(a["core_links"]),1)
     def test_topics_seed_coverage(self):
-        self.assertEqual(len(lib.TOPICS),25)
+        self.assertEqual(len(lib.TOPICS),26)
         rows=[r for p in lib.SEEDS for r in lib.load(lib.DATA/p)]
         self.assertGreater(len(rows),2500)
         self.assertTrue(all(r["topics"] and r["sources"] and r["paper_urls"] for r in rows))
