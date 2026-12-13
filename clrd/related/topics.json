@@ -1,0 +1,336 @@
+[
+  {
+    "id": "multi-task-learning",
+    "library": "RRL",
+    "priority": 0,
+    "queries": [
+      "multi-task learning",
+      "multitask learning"
+    ],
+    "problems": [
+      "task sharing",
+      "gradient conflict"
+    ]
+  },
+  {
+    "id": "few-shot-learning",
+    "library": "RRL",
+    "priority": 0,
+    "queries": [
+      "few-shot classification",
+      "few-shot learning"
+    ],
+    "problems": [
+      "limited examples",
+      "class representation"
+    ]
+  },
+  {
+    "id": "transfer-learning",
+    "library": "RRL",
+    "priority": 0,
+    "queries": [
+      "transfer learning",
+      "negative transfer"
+    ],
+    "problems": [
+      "source selection",
+      "transfer benefit"
+    ]
+  },
+  {
+    "id": "meta-learning",
+    "library": "RRL",
+    "priority": 0,
+    "queries": [
+      "meta-learning",
+      "learning to learn"
+    ],
+    "problems": [
+      "fast adaptation",
+      "task distribution"
+    ]
+  },
+  {
+    "id": "domain-adaptation",
+    "library": "RRL",
+    "priority": 1,
+    "queries": [
+      "domain adaptation",
+      "domain generalization"
+    ],
+    "problems": [
+      "distribution shift",
+      "domain invariance"
+    ]
+  },
+  {
+    "id": "federated-learning",
+    "library": "RRL",
+    "priority": 1,
+    "queries": [
+      "personalized federated learning",
+      "federated optimization"
+    ],
+    "problems": [
+      "heterogeneous clients",
+      "aggregation"
+    ]
+  },
+  {
+    "id": "online-learning",
+    "library": "RRL",
+    "priority": 1,
+    "queries": [
+      "online learning",
+      "online optimization"
+    ],
+    "problems": [
+      "streaming data",
+      "regret"
+    ]
+  },
+  {
+    "id": "self-supervised-learning",
+    "library": "RRL",
+    "priority": 1,
+    "queries": [
+      "self-supervised learning",
+      "contrastive learning"
+    ],
+    "problems": [
+      "representation stability"
+    ]
+  },
+  {
+    "id": "reinforcement-learning",
+    "library": "RRL",
+    "priority": 2,
+    "queries": [
+      "transfer reinforcement learning",
+      "multi-task reinforcement learning"
+    ],
+    "problems": [
+      "policy transfer"
+    ]
+  },
+  {
+    "id": "graph-learning",
+    "library": "RRL",
+    "priority": 2,
+    "queries": [
+      "graph representation learning",
+      "graph transfer learning"
+    ],
+    "problems": [
+      "structural knowledge"
+    ]
+  },
+  {
+    "id": "transferability-estimation",
+    "library": "Mechanism",
+    "priority": 0,
+    "queries": [
+      "transferability estimation",
+      "model transferability",
+      "task similarity"
+    ],
+    "problems": [
+      "model selection",
+      "negative transfer"
+    ]
+  },
+  {
+    "id": "parameter-efficient-adaptation",
+    "library": "Mechanism",
+    "priority": 0,
+    "queries": [
+      "parameter efficient fine tuning",
+      "low rank adaptation",
+      "adapter tuning"
+    ],
+    "problems": [
+      "parameter sharing",
+      "adaptation"
+    ]
+  },
+  {
+    "id": "metric-learning",
+    "library": "Mechanism",
+    "priority": 0,
+    "queries": [
+      "deep metric learning",
+      "distance metric learning"
+    ],
+    "problems": [
+      "feature geometry",
+      "similarity"
+    ]
+  },
+  {
+    "id": "prototype-learning",
+    "library": "Mechanism",
+    "priority": 0,
+    "queries": [
+      "prototype learning",
+      "prototypical networks",
+      "class prototypes",
+      "prototype calibration"
+    ],
+    "problems": [
+      "class representation",
+      "centroid estimation"
+    ]
+  },
+  {
+    "id": "expert-routing",
+    "library": "Mechanism",
+    "priority": 0,
+    "queries": [
+      "mixture of experts",
+      "expert routing",
+      "dynamic routing"
+    ],
+    "problems": [
+      "conditional computation",
+      "module selection"
+    ]
+  },
+  {
+    "id": "model-compression",
+    "library": "Mechanism",
+    "priority": 0,
+    "queries": [
+      "structured pruning",
+      "neural network compression",
+      "network sparsification"
+    ],
+    "problems": [
+      "resource efficiency",
+      "parameter growth"
+    ]
+  },
+  {
+    "id": "uncertainty-estimation",
+    "library": "Mechanism",
+    "priority": 0,
+    "queries": [
+      "predictive uncertainty",
+      "confidence calibration",
+      "conformal prediction"
+    ],
+    "problems": [
+      "reliable decisions",
+      "distribution shift"
+    ]
+  },
+  {
+    "id": "representation-similarity",
+    "library": "Mechanism",
+    "priority": 0,
+    "queries": [
+      "representation similarity",
+      "centered kernel alignment",
+      "neural network representation alignment"
+    ],
+    "problems": [
+      "feature comparison",
+      "representation geometry"
+    ]
+  },
+  {
+    "id": "gradient-conflict",
+    "library": "Mechanism",
+    "priority": 0,
+    "queries": [
+      "gradient conflict",
+      "gradient surgery",
+      "multi-objective optimization"
+    ],
+    "problems": [
+      "optimization interference",
+      "task balancing"
+    ]
+  },
+  {
+    "id": "distribution-alignment",
+    "library": "Mechanism",
+    "priority": 1,
+    "queries": [
+      "optimal transport",
+      "distribution alignment",
+      "feature alignment"
+    ],
+    "problems": [
+      "distribution geometry"
+    ]
+  },
+  {
+    "id": "covariance-estimation",
+    "library": "Mechanism",
+    "priority": 0,
+    "queries": [
+      "covariance estimation",
+      "covariance shrinkage",
+      "robust mean estimation"
+    ],
+    "problems": [
+      "statistical estimation",
+      "small sample statistics"
+    ]
+  },
+  {
+    "id": "model-merging",
+    "library": "Mechanism",
+    "priority": 1,
+    "queries": [
+      "model merging",
+      "task arithmetic",
+      "model soups"
+    ],
+    "problems": [
+      "weight alignment",
+      "knowledge combination"
+    ]
+  },
+  {
+    "id": "bayesian-learning",
+    "library": "Mechanism",
+    "priority": 1,
+    "queries": [
+      "bayesian neural networks",
+      "variational inference"
+    ],
+    "problems": [
+      "uncertainty",
+      "posterior updating"
+    ]
+  },
+  {
+    "id": "information-theory",
+    "library": "Mechanism",
+    "priority": 1,
+    "queries": [
+      "information bottleneck",
+      "mutual information estimation"
+    ],
+    "problems": [
+      "information retention",
+      "compression"
+    ]
+  },
+  {
+    "id": "representation-learning",
+    "library": "Mechanism",
+    "priority": 0,
+    "queries": [
+      "representation learning",
+      "feature learning",
+      "neural collapse"
+    ],
+    "problems": [
+      "feature geometry",
+      "invariance"
+    ]
+  }
+]
