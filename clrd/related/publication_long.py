@@ -33,7 +33,11 @@ def candidate(title,venue,year,url,doi,method,rows):
     return None
 
 def dblp(title,rows):
-    payload=json.loads(clrd.get(DBLP,{"q":title,"format":"json","h":15}))
+    params={"q":title,"format":"json","h":15}
+    try:
+        payload=json.loads(clrd.get(DBLP,params))
+    except (json.JSONDecodeError, TimeoutError):
+        payload=json.loads(clrd.get("https://dblp.uni-trier.de/search/publ/api",params))
     hits=payload["result"]["hits"].get("hit",[])
     if isinstance(hits,dict):hits=[hits]
     found=[]
@@ -80,15 +84,24 @@ def main():
         k,rs=item
         hint=any(((r.get("verified_metadata") or {}).get("arXiv") or {}).get("journal_ref") for r in rs)
         focus=any(priority.intersection(r.get("topics",[])) for r in rs)
-        return (not hint,not focus,-max(r["year"] for r in rs),k)
-    counts=Counter(); errors=Counter(); disabled=set(); providers=[("DBLP",dblp),("Crossref",crossref)]
+        # Exhaust fresh titles before retrying previous unmatched requests.
+        return (k in state["attempts"],not hint,not focus,-max(r["year"] for r in rs),k)
+    counts=Counter(); errors=Counter(); disabled=set(); providers=[("Crossref",crossref),("DBLP",dblp)]
+    cooldown=state.setdefault("provider_cooldown_until",{})
+    now=dt.datetime.now(dt.timezone.utc)
+    for name,_ in providers:
+        if cooldown.get(name,"")>now.isoformat():disabled.add(name)
     def checkpoint():
         save(pub.OUT,data);save(STATE,state)
     for k,rs in sorted(groups.items(),key=order):
         if time.monotonic()+35>=deadline or counts["titles_attempted"]>=a.limit or len(disabled)==len(providers):break
         prev=state["attempts"].get(k,{})
         if prev.get("state") in ("matched","ambiguous","no_match"):continue
-        if prev.get("utc","")[:10]==dt.date.today().isoformat():continue
+        if prev.get("utc"):
+            try:
+                age=dt.datetime.now(dt.timezone.utc)-dt.datetime.fromisoformat(prev["utc"])
+                if age<dt.timedelta(days=7):continue
+            except (TypeError,ValueError):pass
         counts["titles_attempted"]+=1
         title=rs[0]["title"]; found=[]; completed=0
         for name,query in providers:
@@ -108,7 +121,9 @@ def main():
                     except (ValueError,AttributeError):pass
                     if time.monotonic()+delay+35<deadline:time.sleep(delay)
                     else:disabled.add(name)
-                if code in (401,403) or errors[name]>=3:disabled.add(name)
+                if code in (401,403) or errors[name]>=3:
+                    disabled.add(name)
+                    cooldown[name]=(dt.datetime.now(dt.timezone.utc)+dt.timedelta(hours=6)).isoformat()
         variants={(e["venue"],e["year"]) for e in found}
         if len(variants)==1:
             # Do not pick among different DOIs with the same title.
@@ -120,7 +135,7 @@ def main():
         elif completed==len(providers):status="no_match"
         else:status="retry"
         counts[status]+=1
-        state["attempts"][k]={"state":status,"utc":audit.now()}
+        state["attempts"][k]={"state":status,"utc":audit.now(),"providers_completed":completed}
         if counts["titles_attempted"]%25==0:checkpoint()
     batch={"utc":audit.now(),"counts":dict(counts),"disabled_providers":sorted(disabled),"eligible_title_groups":len(groups)}
     state["batches"].append(batch)
