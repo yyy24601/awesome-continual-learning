@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Characterizing the Edge of Stability in Variational Training Without Priors](https://arxiv.org/abs/2611.15990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Chart-RL: Generalized Chart Comprehension via Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2603.06958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CIV-DG: Conditional Instrumental Variables for Domain Generalization in Medical Imaging](https://arxiv.org/abs/2603.25202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLEF HIPE-2026: Evaluating Accurate and Efficient Person-Place Relation Extraction from Multilingual Historical Texts](https://doi.org/10.1007/978-3-032-21321-1_46) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ClimateBench v2.0: Probabilistic Climate Model Benchmarking](https://arxiv.org/abs/2610.04558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -170,11 +172,11 @@
 | [FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions](https://arxiv.org/abs/2612.15683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FOTBCD: A Large-Scale Building Change Detection Benchmark from French Orthophotos and Topographic Data](https://arxiv.org/abs/2601.22596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FoundationGeo: Learning Spatial Pixel-Wise Fields for Monocular Metric Geometry](https://arxiv.org/abs/2607.11588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Foundation Model Guided Dual-Branch Co-Adaptation for Source-Free EEG Decoding](https://arxiv.org/abs/2605.00857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Foundation Model Guided Dual-Branch Co-Adaptation for Source-Free EEG Decoding](https://doi.org/10.1145/3767308.3835689) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FreKoo++: Learning Continuous Spectral Dynamics for Temporal Domain Generalization](https://arxiv.org/abs/2608.22224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency Adapter with SAM for Generalized Medical Image Segmentation](https://arxiv.org/abs/2605.09925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frequency-domain general synthetic iterative scheme for efficient simulation of oscillatory rarefied gas flows](https://arxiv.org/abs/2601.17484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frequency-Domain Mixing Data Augmentation for Malicious Traffic Detection](https://arxiv.org/abs/2609.07156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Frequency-domain general synthetic iterative scheme for efficient simulation of oscillatory rarefied gas flows](https://doi.org/10.1016/j.apm.2026.116900) | 2026 | Applied Mathematical Modelling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Frequency-Domain Mixing Data Augmentation for Malicious Traffic Detection](https://doi.org/10.1145/3830454.3846642) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Abusive Language Classification to Sequence Labeling Identification](https://arxiv.org/abs/2610.06287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Adult Renal Masses to Pediatric Wilms Tumors: Evaluating Cross-Domain Generalization of Kidney Lesion Segmentation on MRI](https://arxiv.org/abs/2610.23568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Articulated Kinematics to Routed Visual Control for Action-Conditioned Surgical Video Generation](https://arxiv.org/abs/2605.08712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,7 +190,6 @@
 | [From Subspaces to Manifolds: Local Range-Null Decompositions for Domain Generalization](https://arxiv.org/abs/2612.01445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Surface to Depth: Towards Cognitive Appraisal Reasoning in Multimodal Emotion Understanding](https://arxiv.org/abs/2610.11918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FunduSegmenter: Leveraging the RETFound Foundation Model for Joint Optic Disc and Optic Cup Segmentation in Retinal Fundus Images](https://doi.org/10.1167/tvst.15.5.14) | 2026 | Translational Vision Science &amp;amp; Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Fundus Image-based Glaucoma Screening via Retinal Knowledge-Oriented Dynamic Multi-Level Feature Integration](https://arxiv.org/abs/2604.12351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [G0.7: Scaling Up a Fast World Action Model with Long Context](https://arxiv.org/abs/2611.31822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [G2VD: Generalizable AI-Generated Video Detection via Counterfactual Intervention and Causal Disentanglement](https://arxiv.org/abs/2607.04607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GA-Field: Geometry-Aware Vehicle Aerodynamic Field Prediction](https://arxiv.org/abs/2602.20609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +201,6 @@
 | [Generalization Theory for Through-the-Wall Radar Human Activity Recognition](https://arxiv.org/abs/2607.08144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [General learned delegation by clones](https://arxiv.org/abs/2602.13262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeneralThinker: Domain-General Reasoning through Likelihood-Guided Answer-Conditioned Optimization](https://arxiv.org/abs/2605.27934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative Inverse Estimation of 3D Atomic Coordination from Near-Edge Spectra via Equivariant Diffusion Models](https://arxiv.org/abs/2602.16133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative Inverse Estimation of 3D Atomic Coordination from Near-Edge Spectra via Equivariant Diffusion Models](https://doi.org/10.1038/s41524-026-02384-4) | 2026 | npj Computational Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generative modeling for fusion: a large-scale benchmark of stellarator fast-ion simulations](https://arxiv.org/abs/2610.37910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Molecular Morphing for Flexible-Size Design via Unbalanced Optimal Transport](https://arxiv.org/abs/2606.07239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative multi-domain transfer learning for fault detection in data-scarce wind turbines](https://arxiv.org/abs/2608.30323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

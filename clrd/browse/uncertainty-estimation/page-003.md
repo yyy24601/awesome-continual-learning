@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Biased Dreams: Limitations to Epistemic Uncertainty Quantification in Latent Dynamics Models](https://arxiv.org/abs/2604.25416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Biases in the Determination of Correlations Between Underground Muon Flux and Atmospheric Temperature](https://doi.org/10.1088/1674-4527/aec8bc) | 2026 | Research in Astronomy and Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Bi Directional Feedback Fusion for Activity Aware Forecasting of Indoor CO2 and PM2.5](https://arxiv.org/abs/2603.06724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Binary Agreement for Efficient Unsupervised Confidence Calibration of Reasoning LLMs](https://arxiv.org/abs/2604.19444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bind-WAM: Binding-Uncertainty-Guided Selective Future Imagination in World Action Models](https://arxiv.org/abs/2611.15368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Black-Box Uncertainty Quantification for Large Language Models via Ensemble-of-Ensembles](https://arxiv.org/abs/2611.18453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Blackwell Approachability and Gradient Equilibrium are Equivalent](https://arxiv.org/abs/2606.27315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BLINC: Context-Specific Causal Learning for Automated RAN Configuration](https://arxiv.org/abs/2604.27084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Blockwise Advantage Estimation for Multi-Objective RL with Verifiable Rewards](https://arxiv.org/abs/2602.10231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BMDS-Net:Deployment-aware multi-modal brain tumor segmentation with adaptive fusion,decoder regularization,and Bayesian calibration](https://arxiv.org/abs/2601.17504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Body Habitus Dominates Solver Choice as a Source of Uncertainty in MRI Safety Assessment of Active Implantable Medical Devices](https://arxiv.org/abs/2607.02816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$\boldsymbol{B_c}$ Meson Spectroscopy from Bayesian MCMC: Probing Confinement and State Mixing](https://doi.org/10.1140/epjc/s10052-026-16315-6) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Bootstrap-Conditioned Action Selection with Tabular Foundation Models](https://arxiv.org/abs/2608.06559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Conformal Tradeoffs: Operational Profiles Beyond Coverage](https://arxiv.org/abs/2602.18045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Uncertainty Calibration for 3D Gaussian Splatting](https://arxiv.org/abs/2612.15426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Uncertainty Quantification of a Normalizing Flow Surrogate for the FACET-II Two-Bunch Beam](https://arxiv.org/abs/2611.21902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformity-Based Bayesian Projective Prediction](https://arxiv.org/abs/2605.24601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformity Breaks Conformal Prediction](https://arxiv.org/abs/2609.04445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ConfTriage: A Calibration-Aware LLM Triage Framework for Pulmonary Nodule Malignancy with Selective Specialist Deferral](https://arxiv.org/abs/2608.10885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Connecting Public Health Forecasts to Healthcare Resource Decisions Under Uncertainty](https://doi.org/10.59324/jaitd.2026.2%286%29.16) | 2026 | HAL | — | — | Metadata verified | metadata_api |
-| [ConRad: Efficient Conformal Prediction for Radiomics](https://arxiv.org/abs/2607.08084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CONRep: Uncertainty-Aware Vision-Language Report Drafting Using Conformal Prediction](https://doi.org/10.1007/s10278-026-02179-5) | 2026 | Journal of Imaging Informatics in Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Conservative Query and Adaptive Regularization for Offline RL Under Uncertainty Estimation](https://arxiv.org/abs/2607.19199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constellation Design and System Analysis for Sensing-assisted Vehicular Communications](https://arxiv.org/abs/2611.40561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constrained Weighted Bayesian Bootstrap](https://arxiv.org/abs/2606.04237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constraining the Low-$p_T$ $η/π^0$ Ratio for Direct-Photon Analyses with Blast-Wave Fits to $π$, $K$, and $p$ Spectra](https://doi.org/10.1103/g5b3-6fdk) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Distribution-Matching Perspective on LLM Training Algorithms](https://arxiv.org/abs/2610.33740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AD-Mamba: Architecture-Complementary Knowledge Distillation for Efficient and Robust Audio Classification](https://arxiv.org/abs/2610.27713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ADS-C: Antidistillation Sampling for Classification](https://arxiv.org/abs/2607.15467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advancing Model Refinement: Muon-Optimized Distillation and Quantization for LLM Deployment](https://arxiv.org/abs/2601.09865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Flexible Sparsity-Aware FPGA Accelerator with Column-Wise Compression for Efficient CNN Inference](https://arxiv.org/abs/2607.19248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Frequency-Aware Dynamic Knowledge Distillation Framework: An Effective Tool for Bridging Low- and High-Frequency Seismic Information](https://arxiv.org/abs/2609.00828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Correlation-Aware Structured Pruning for Large Language Models](https://arxiv.org/abs/2609.22131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COSMOS: Model-Agnostic Personalized Federated Learning with Clustered Server Models and Pseudo-Label-Only Communication](https://arxiv.org/abs/2605.11165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [C-PTQ: Fisher-weighted Channel-wise Sensitivity for Post-training Quantization of MLLMs](https://arxiv.org/abs/2607.21076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CRAD: Class-wise Reliability-Aware Distillation for Decentralized Heterogeneous Federated Learning](https://arxiv.org/abs/2609.00446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CRIP: Channel Level Representation Injection for Personalized One-Shot Federated Learning](https://arxiv.org/abs/2608.02222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CrisisKD: Five-Stage Knowledge Distillation for Aspect-Level Sentiment and Emotion Analysis in Crisis Discourse](https://arxiv.org/abs/2609.05757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CardioLM: A multilingual suite of small language models for the cardiology domain](https://arxiv.org/abs/2611.07940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Careful Judge: Safe and Efficient Human-AI Collaborative Decision Making](https://arxiv.org/abs/2610.09043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CARE: Grounded Recursive Self-Improvement for Production Customer-Service Agents](https://arxiv.org/abs/2611.02839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CARES: Coverage-Aware Replay Exemplar Selection for Continual Learning](https://arxiv.org/abs/2610.32799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CARL-CXR: Continual Adapter-Based Routing for Task-Unknown Chest Radiograph Classification](https://arxiv.org/abs/2602.15811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CART: Closed-Loop Adaptive Red Teaming for Large Language Models](https://arxiv.org/abs/2609.27336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CART: Compatible Routing for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2610.22137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CARVE: Breaking Data Barriers in Chip Placement by Harnessing Reusable Expertise](https://arxiv.org/abs/2609.33106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CASCADE: Case-Based Continual Adaptation for Large Language Models During Deployment](https://arxiv.org/abs/2605.06702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Catastrophic Carbon Dioxide Gas Embolism During Endoscopic Vein Harvesting for Coronary Artery Bypass Graft Surgery](https://doi.org/10.1053/j.jvca.2026.06.037) | 2026 | Journal of Cardiothoracic and Vascular Anesthesia | — | — | Metadata verified | metadata_api |
 | [Catastrophic Forgetting in Continual Reinforcement Learning](https://arxiv.org/abs/2608.08673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Catastrophic Forgetting in Sequential Thermal Anti-UAV Detection: The Role of Scale-Conditioned Gradient Imbalance](https://arxiv.org/abs/2610.08315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -195,12 +204,3 @@
 | [Data Repetition Beats Data Scaling in Long-CoT Supervised Fine-Tuning](https://arxiv.org/abs/2602.11149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Data Schedules and Learning Rate Schedules Should Be Designed Together](https://arxiv.org/abs/2610.29348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dataset Mismatch Matters in Group Relative Policy Optimization for Reinforcement Learning from Verifiable Rewards](https://arxiv.org/abs/2611.00586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [DD4AO control law for RISTRETTO: robustness, real-time performance, and on-sky validation with PAPYRUS](https://doi.org/10.1117/12.3104746) | 2026 | Adaptive Optics Systems X | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Decentralized collaborative continual learning: A multi-objective minimization-based technique](https://arxiv.org/abs/2610.10882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [DECODE: Tackling Representation and Decision Degradation in Continual AI-Generated Image Detection](https://arxiv.org/abs/2607.27882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Deconfounded Lifelong Learning for Autonomous Driving via Dynamic Knowledge Spaces](https://arxiv.org/abs/2603.14354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Decouple before Integration: Test-time Synthesis of SFT and RLVR Task Vectors](https://arxiv.org/abs/2605.00610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [DecoupleMix: Decoupled Ratio Search and Convex Allocation for Scalable VLM Data Recipes](https://arxiv.org/abs/2607.24516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Decoupling incremental classifier and representation learning based continual learning machinery fault diagnosis framework under long-tailed distribution](https://doi.org/10.1016/j.cjme.2025.100031) | 2026 | Chinese Journal of Mechanical Engineering | — | — | Metadata verified | metadata_api |
-| [Decoupling Knowledge and Privacy: Post-Task Self-Distillation Replay for LLM Continual Learning](https://arxiv.org/abs/2609.29711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Decoupling Memory from Context: Structured Memory for Token-Efficient Test-Time Continual Learning](https://arxiv.org/abs/2610.02687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

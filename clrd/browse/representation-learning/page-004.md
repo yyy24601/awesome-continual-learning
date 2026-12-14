@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cross-Lingual Transfer and Parameter-Efficient Adaptation in the Turkic Language Family: A Theoretical Framework for Low-Resource Language Models](https://arxiv.org/abs/2604.06202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Modal Visuo-Tactile Representation Learning with Action Chunking Transformers for Contact-Rich Manipulation](https://arxiv.org/abs/2602.00514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Scale Pansharpening via ScaleFormer and the PanScale Benchmark](https://arxiv.org/abs/2603.00543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Scale Pretraining: Enhancing Self-Supervised Learning for Low-Resolution Satellite Imagery for Semantic Segmentation](https://doi.org/10.1109/igarss60577.2026.11730989) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Cross-Sectional Asset Retrieval via Future-Aligned Soft Contrastive Learning](https://arxiv.org/abs/2602.10711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-View Attention Fusion Net: A Prior-Guided Dual-View Representation Learning for Cardiac Output Estimation from Short-Term PPG Signals](https://arxiv.org/abs/2605.19666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CSI-JEPA: Towards Foundation Representations for Ubiquitous Wi-Fi Sensing with Minimal Supervision](https://arxiv.org/abs/2605.14171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CTCal: Rethinking Text-to-Image Diffusion Models via Cross-Timestep Self-Calibration](https://arxiv.org/abs/2603.20741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Eyes All Around: Design and Analysis of 360-Degree LiDAR Perception Using Equivariant Feature Learning in Unstructured Traffic](https://arxiv.org/abs/2606.07626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EyeWorld: A Generative World Model of Ocular State and Dynamics](https://arxiv.org/abs/2603.14039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Facial Primitive-guided Representation Learning for Dynamic Facial Expression Recognition](https://doi.org/10.1145/3862739.3863276) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
-| [Factor Augmented High-Dimensional SGD](https://arxiv.org/abs/2605.19291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Factorized Latent Dynamics for Video JEPA: An Empirical Study of Auxiliary Objectives](https://arxiv.org/abs/2605.17165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fake News Detection in Social Media Using Graph Neural Networks and Reinforcement Learning](https://doi.org/10.20944/preprints202612.1072.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
-| [FAST3DIS: Feed-forward Anchored Scene Transformer for 3D Instance Segmentation](https://arxiv.org/abs/2603.25993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast and Geometrically Grounded Lorentz Neural Networks](https://arxiv.org/abs/2601.21529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

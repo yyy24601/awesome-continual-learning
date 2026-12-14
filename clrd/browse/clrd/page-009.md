@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [IL2M: Class Incremental Learning With Dual Memory](https://doi.org/10.1109/iccv.2019.00067) | 2019 | ICCV | A | A&#42; | Metadata verified | metadata_api |
+| [Incremental Few-Shot Learning with Attention Attractor Networks](https://proceedings.neurips.cc/paper_files/paper/2019/hash/e833e042f509c996b1b25324d56659fb-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Incremental Learning from Scratch for Task-Oriented Dialogue Systems](https://arxiv.org/abs/1906.04991) | 2019 | ACL | A | A&#42; | Metadata verified | curated_label |
+| [Large Scale Incremental Learning](https://arxiv.org/abs/1905.13260) | 2019 | CVPR | A | A&#42; | Conflict | curated_label |
+| [Learning to Remember: A Synaptic Plasticity Driven Framework for Continual Learning](https://arxiv.org/abs/1904.03137) | 2019 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Learning without memorizing](https://arxiv.org/abs/1811.08051) | 2019 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Learn to Grow: A Continual Structure Learning Framework for Overcoming Catastrophic Forgetting](https://proceedings.mlr.press/v97/li19m.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Lifelong gan: Continual learning for conditional image generation](https://arxiv.org/abs/1907.10107) | 2019 | ICCV | A | A&#42; | Metadata verified | curated_label |
@@ -194,13 +199,8 @@
 | [Dream2Learn: Structured Generative Dreaming for Continual Learning](https://doi.org/10.1007/s11263-026-02958-1) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [$E^3$-Agent: An Executable and Evolving Agent for Resource Management of Edge Generative Inference](https://doi.org/10.1007/s11432-026-5035-1) | 2026 | Science China Information Sciences | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Few-shot Class-Incremental Learning via Generative Co-Memory Regularization](https://doi.org/10.1007/s11263-026-02746-x) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Forget Less by Learning Together through Concept Consolidation](https://doi.org/10.1109/wacv61042.2026.00034) | 2026 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generalizable and Adaptive Continual Learning Framework for AI-generated Image Detection](https://doi.org/10.1109/tmm.2026.3651067) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Incremental Learning of Vision-Language Models via Task Subspace Projection and Dynamic LoRA](https://doi.org/10.1007/s11263-026-03079-5) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Reasoning Segmentation for Open-World MLLMs without Catastrophic Forgetting](https://doi.org/10.1007/s11263-026-03118-1) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | metadata_api |
 | [TempRetriever: Fusion-based Temporal Dense Passage Retrieval for Time-Sensitive Questions](https://dl.acm.org/doi/10.1145/3773966.3777938) | 2026 | WSDM | B | A | Candidate | curated_label |
-| [Unsupervised Continual Clustering via Forward-Backward Knowledge Distillation](https://link.springer.com/chapter/10.1007/978-3-032-37657-2_4) | 2026 | ECML PKDD | B | A | Candidate | curated_label |
-| [A3-TTA: Adaptive Anchor Alignment Test-Time Adaptation for Image Segmentation](https://doi.org/10.1109/tip.2025.3644789) | 2025 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Adapting Whisper for Parameter-efficient Code-Switching Speech Recognition via Soft Prompt Tuning](https://doi.org/10.21437/interspeech.2025-2549) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Analyzing Mitigation Strategies for Catastrophic Forgetting in End-to-End Training of Spoken Language Models](https://doi.org/10.21437/interspeech.2025-409) | 2025 | INTERSPEECH | B | A | Metadata verified | metadata_api |
-| [CGoFed: Constrained Gradient Optimization Strategy for Federated Class Incremental Learning](https://doi.org/10.1109/tkde.2025.3544605) | 2025 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | metadata_api |
-| [Continuous Learning for Children&#x27;s ASR: Overcoming Catastrophic Forgetting with Elastic Weight Consolidation and Synaptic Intelligence](https://doi.org/10.21437/interspeech.2025-2393) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |

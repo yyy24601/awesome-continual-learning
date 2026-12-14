@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Demographic Parity Tails for Regression](https://arxiv.org/abs/2604.02017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Demographics of Close-In TESS Exoplanets Orbiting FGK Main-sequence Stars](https://doi.org/10.1093/mnras/stag022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Density-Level Backward Error for Low-NFE Generative Flows](https://arxiv.org/abs/2610.29475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Density-Reweighted Entropic Optimal Transport: Decoupling Geometry from Sampling Density](https://arxiv.org/abs/2608.16506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dependence Measures via Adapted Optimal Transport: Stability and Rates of Convergence](https://arxiv.org/abs/2606.07354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DepthPilot: From Controllability to Interpretability in Colonoscopy Video Generation](https://arxiv.org/abs/2604.26232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [FOCUS: First-Order Control Using Optimal Transport Supervision for Imitation from Observations](https://arxiv.org/abs/2610.41540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FocusOPD: Structure-Guided On-Policy Distillation for Diffusion Models](https://arxiv.org/abs/2610.21250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ForensicFormer: Hierarchical Multi-Scale Reasoning for Cross-Domain Image Forgery Detection](https://arxiv.org/abs/2601.08873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ForensicZip: More Tokens are Better but Not Necessary in Forensic Vision-Language Models](https://arxiv.org/abs/2603.12208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Forgotten but Recognizable: Erasing Classes from Released Features](https://arxiv.org/abs/2611.39710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Forward Tangent-Centered Sinkhorn DRO: Exact Nominal Recovery from Optimal Transport to KL](https://arxiv.org/abs/2610.30144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

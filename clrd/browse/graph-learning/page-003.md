@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Multi-Scale Graph Learning Framework with Temporal Consistency Constraints for Financial Fraud Detection in Transaction Networks under Non-Stationary Conditions](https://doi.org/10.1007/s41060-026-01256-w) | 2026 | International Journal of Data Science and Analytics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Multi-Scale Machine Learning Framework for Coupled Chemical, Spin, and Structural Disorder in Alloys](https://arxiv.org/abs/2607.07456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Multi-Source Ensemble Approach to Candidate Generation for Alternative Vacation Rental Property Recommendations](https://arxiv.org/abs/2609.05748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Accurate and Interpretable Hyper Graph Neural Network for GBM Survival Prediction](https://arxiv.org/abs/2609.25088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Adaptive-Horizon Graph Neural Operator for coupled surrogate morphodynamic modelling](https://arxiv.org/abs/2610.22432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Additive MLP-GNN Framework for Characterizing Chemical and Structural Contributions to Aqueous Solubility](https://arxiv.org/abs/2607.02212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Algorithm for Fast Assembling Large-Scale Defect-Free Atom Arrays](https://arxiv.org/abs/2604.08669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Analog quantum approximate optimization algorithm for solving the weighted MaxCut problem on three-dimensional single-atom Rydberg array](https://arxiv.org/abs/2611.13796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Analog Quantum Asynchronous Event-Based Graph Neural Network](https://arxiv.org/abs/2606.11000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analysis of Federated Graph Neural Networks for Predicting Nuclear Core Properties](https://doi.org/10.1145/3861039.3862797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analytic Drift Resister for Non-Exemplar Continual Graph Learning](https://arxiv.org/abs/2604.02633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Attention-Driven Heterogeneous GNN Model for Credit Card Fraud Detection](https://arxiv.org/abs/2609.32106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Can Graph Foundation Models Generalize Over Architecture?](https://arxiv.org/abs/2603.22984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Graph Learning Learn Circuits?](https://arxiv.org/abs/2608.08536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Graph Neural Networks Learn Colorful $k$-Path?](https://arxiv.org/abs/2612.05095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can Graphs Help Vision SSMs See Better?](https://arxiv.org/abs/2605.11300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can LLMs Fool Graph Learning? Exploring Universal Adversarial Attacks on Text-Attributed Graphs](https://doi.org/10.1145/3774904.3792502) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Can Subgraph Explanations Be Weaponized to Steal Graph Neural Networks?](https://arxiv.org/abs/2605.30470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CapBench: A Multi-PDK Dataset for Machine-Learning-Based Post-Layout Capacitance Extraction](https://doi.org/10.1145/3770743.3804116) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Capture-Calibrate-Coach: A Graph-Based Framework for Knowledge Monitoring Estimation and Adaptive Feedback](https://arxiv.org/abs/2605.25419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cardinality-Decomposed Loss: Matching Training Objectives to Relation Structure in Heterogeneous Recommendation Graphs](https://arxiv.org/abs/2607.20737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CASTANET: Causality-Aware Spatio-Temporal Adversarial Network Using Traffic Incident Effects](https://arxiv.org/abs/2608.27942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Catalyst-Agent: Autonomous heterogeneous catalyst screening with an LLM Agent](https://arxiv.org/abs/2603.01311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal and Federated Multimodal Learning for Cardiovascular Risk Prediction under Heterogeneous Populations](https://arxiv.org/abs/2601.06140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

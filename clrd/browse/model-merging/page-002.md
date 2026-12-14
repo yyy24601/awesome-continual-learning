@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [To Stay or Not to Stay in the Pre-train Basin: Insights on Ensembling in Transfer Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/336572db3e99930814d6b328d4220cb6-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Diverse weight averaging for out-of-distribution generalization](https://proceedings.neurips.cc/paper_files/paper/2022/hash/46108d807b50ad4144eb353b5d0e8851-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Ensemble of averages: Improving model selection and boosting performance in domain generalization](https://proceedings.neurips.cc/paper_files/paper/2022/hash/372cb7805eaccb2b7eed641271a30eec-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [GAN Cocktail: mixing GANs without dataset access](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/5144_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -25,11 +26,13 @@
 | [AdaLTM: Adaptive Layer-wise Task Vector Merging for Categorical Speech Emotion Recognition with ASR Knowledge Integration](https://doi.org/10.21437/interspeech.2026-80) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ecologically-Constrained Task Arithmetic for Multi-Taxa Bioacoustic Classifiers Without Shared Data](https://doi.org/10.21437/interspeech.2026-2629) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring the potential and limitations of Model Merging for Multi-Domain Adaptation in ASR](https://doi.org/10.21437/interspeech.2026-1969) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GimmBO: Interactive Generative Image Model Merging via Bayesian Optimization](https://doi.org/10.1145/3811293) | 2026 | ACM Transactions on Graphics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LoRA-Composer: Leveraging Low-Rank Adaptation for Multi-Concept Customization in Training-Free Diffusion Models](https://doi.org/10.1109/tip.2025.3633153) | 2025 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A parameter-efficient three-branch architecture for multimodal misinformation detection with limited annotations](https://doi.org/10.1016/j.cviu.2026.104929) | 2026 | Computer Vision and Image Understanding | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Data-driven Clustering and Merging of Adapters for On-device Large Language Models](https://doi.org/10.1109/icassp55912.2026.11463502) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DNF: Dual-Layer Nested Fingerprinting for Large Language Model Intellectual Property Protection](https://doi.org/10.1109/icassp55912.2026.11461762) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Domain-Adaptive Model Merging across Disconnected Modes](https://doi.org/10.1109/icassp55912.2026.11464725) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ForgetMark: Stealthy Fingerprint Embedding via Targeted Unlearning in Language Models](https://doi.org/10.1109/icassp55912.2026.11464391) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HPE-CogVLM: Advancing Vision Language Models with a Head Pose Grounding Task](https://doi.org/10.1109/tcsvt.2026.3675940) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unlocking generality in model merging: Task routing over unified label spaces](https://doi.org/10.1016/j.patcog.2026.115416) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [A Broader Look at Model Merging: Rethinking Implicit Regularization Induced by Task Arithmetic](https://arxiv.org/abs/2610.07990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -140,8 +143,6 @@
 | [First-Order Predictable but Pairwise Fragile: Local Task Adaptation in Trained Transformers](https://arxiv.org/abs/2607.16821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [First-Order Steering: Translating Weight Adaptation into Activation Steering](https://arxiv.org/abs/2610.04283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fisher-Weighted Riemannian Model Merging for Orthogonal Finetuning](https://arxiv.org/abs/2612.09279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ForgetMark: Stealthy Fingerprint Embedding via Targeted Unlearning in Language Models](https://arxiv.org/abs/2601.08189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FREE-Switch: Frequency-based Dynamic LoRA Switch for Style Transfer](https://arxiv.org/abs/2604.10023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Bits to Beliefs: Recoverable Semantic Fingerprints for Black-Box Verification of Large Language Models](https://arxiv.org/abs/2609.24084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Representations to Computational Trajectories: Intrinsic Fingerprinting for Large Language Model Provenance Verification](https://arxiv.org/abs/2610.34675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From “Weak” Signals to Strong Models: Preference Delta Aggregation with LoRA Merging](https://arxiv.org/abs/2606.00357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -153,7 +154,6 @@
 | [Geometric predictors of heterogeneous model merging (mean-width expansion Δw and tidal stripping)](https://doi.org/10.17605/osf.io/e3u2d) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
 | [Geometry Conflict: Explaining and Controlling Forgetting in LLM Continual Post-Training](https://arxiv.org/abs/2605.09608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometry of Values: Task Vector Composition for Ethical Preference Alignment in Language Models](https://arxiv.org/abs/2609.21094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GimmBO: Interactive Generative Image Model Merging via Bayesian Optimization](https://arxiv.org/abs/2601.18585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRAM: Group-wise Rank-Aware Model Merging via Subspace Alignment](https://arxiv.org/abs/2610.29110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Wasserstein Merging for Multi-Domain Multi-Task Learning: From Specialists to a Generalist](https://arxiv.org/abs/2609.06406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HimmBO: High-Dimensional Interactive Model-Merging Bayesian Optimization for Image Generation](https://arxiv.org/abs/2610.30875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

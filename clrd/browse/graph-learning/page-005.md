@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Diagnosing GNN Failure Modes with Layer-Wise Probe Entropy](https://arxiv.org/abs/2610.22595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Difference-in-Differences using Double Negative Controls and Graph Neural Networks for Unmeasured Network Confounding](https://arxiv.org/abs/2601.00603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Difference-of-Convex Regularization for Graph Learning by Differentiable Programming](https://arxiv.org/abs/2608.12757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differentiable Graph Neural Network Simulator for the Back-Analysis of Post-Liquefaction Residual Strength from Flow Failure Runout](https://arxiv.org/abs/2602.11621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differentiable Koopman Operator for Contrastive Learning on Dynamic Graphs](https://arxiv.org/abs/2610.02990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differentiable Tripartite Modularity for Clustering Heterogeneous Graphs](https://arxiv.org/abs/2602.09864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Differential Learning for Robust Prediction of Thermal Stability with Application to Energetic Materials](https://arxiv.org/abs/2608.23874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Different Statistical Perspectives for Understanding Generalisation in Graph Neural Networks](https://arxiv.org/abs/2605.25452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DiffHLS: Differential Learning for High-Level Synthesis QoR Prediction with GNNs and LLM Code Embeddings](https://doi.org/10.1109/iseda70083.2026.11751453) | 2026 | International Symposium of Electronics Design Automation (ISEDA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Diffusion-Induced Spatial Attention Overlapping Community Detection](https://arxiv.org/abs/2609.26737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors](https://arxiv.org/abs/2612.10898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Discovering new photovoltaics using optimal transport theory](https://doi.org/10.1039/d6fd00016a) | 2026 | Faraday Discussions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -195,12 +204,3 @@
 | [Few-Shot Graph Topology Inference for IoT Deployments via Wasserstein Barycentric Robust Learning](https://arxiv.org/abs/2608.19914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FGPA-based advanced muon trigger algorithms for long-lived particle detection at the High-Luminosity LHC](https://arxiv.org/abs/2611.30394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fidelity-Aware Scheduling of Quantum Circuits on Multi-QPU Systems](https://arxiv.org/abs/2609.09980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Filter-then-Verify: A Multiphase GNN and ModernBERT Framework for Social Engineering Detection in Email Networks](https://arxiv.org/abs/2605.17201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finding Connections: Membership Inference Attacks for the Multi-Table Synthetic Data Setting](https://arxiv.org/abs/2602.07126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finding Patient Zero in Temporal Contact Networks: A Comparative Study](https://arxiv.org/abs/2611.23175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Grained Network Traffic Classification with Contextual QoS Profiling](https://arxiv.org/abs/2603.16748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Grained Traceability for Transparent ML Pipelines](https://arxiv.org/abs/2601.14971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finetuning-Free Diffusion Model with Adaptive Constraint Guidance for Inorganic Crystal Structure Generation](https://doi.org/10.1007/s44207-026-00021-y) | 2026 | Computational Science and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Finite-Time Node Separation in Recurrent Graph Neural Networks with Persistent Gaussian Perturbations](https://arxiv.org/abs/2609.13920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finsler Geometry, Graph Neural Networks, and You](https://arxiv.org/abs/2606.17185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FireGraphNet: Sub-daily wildfire spread prediction with directed graph neural networks](https://arxiv.org/abs/2610.19191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

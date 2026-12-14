@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Auto-FedRL: Federated Hyperparameter Optimization for Multi-institutional Medical Image Segmentation](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1129_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Bitwidth Heterogeneous Federated Learning with Progressive Weight Dequantization](https://proceedings.mlr.press/v162/yoon22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [CD$^2$-pFed: Cyclic Distillation-guided Channel Decoupling for Model Personalization in Federated Learning](https://openaccess.thecvf.com/content/CVPR2022/html/Shen_CD2-pFed_Cyclic_Distillation-Guided_Channel_Decoupling_for_Model_Personalization_in_Federated_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Closing the Generalization Gap of Cross-silo Federated Medical Image Segmentation](https://openaccess.thecvf.com/content/CVPR2022/html/Xu_Closing_the_Generalization_Gap_of_Cross-Silo_Federated_Medical_Image_Segmentation_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -199,8 +200,7 @@
 | [FedPSA: Modeling Behavioral Staleness in Asynchronous Federated Learning](https://doi.org/10.1016/j.eswa.2026.133003) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedSADF: Discriminative Semantic Anchor Driven Personalized Federated Learning](https://doi.org/10.1016/j.eswa.2026.135471) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [FedTVD: Balancing Data Quality and Quantity for Robust Federated Learning](https://doi.org/10.1016/j.future.2025.108177) | 2026 | Future Generation Computer Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [From Data Heterogeneity to Convergence: A Data-Centric Review of Federated Learning](https://doi.org/10.1016/j.neucom.2026.135005) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Function-Space ADMM for Decentralized Federated Learning: A Control Theoretic Perspective](https://doi.org/10.1109/jiot.2026.3690200) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GTAFL: Addressing Test-Agnostic Long-Tailed Federated Learning in Medical Image](https://doi.org/10.1109/jbhi.2026.3693747) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IoT and AI Architectures for Environmental Monitoring: A Deployment-Aware Systematic Review on Desertification and Illegal Logging](https://doi.org/10.3390/iot7040108) | 2026 | IoT | C | — | Metadata verified | metadata_api |
-| [One-Shot Federated Clustering of Non-Independent Completely Distributed Data](https://doi.org/10.1109/jiot.2026.3650778) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [On the Tradeoffs of On-Device Generative Models in Federated Predictive Maintenance Systems](https://doi.org/10.1109/jiot.2026.3739066) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

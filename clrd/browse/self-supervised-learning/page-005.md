@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DAS-PMVC: A Framework for Partial Multi-View Clustering via Dual Alignment and Structure Enhancement](https://doi.org/10.1145/3767308.3835163) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Data-Efficient Multimodal Alignment for Histopathology-based Molecular Prediction](https://arxiv.org/abs/2606.29949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data for: Evidence of predictive information compression in latent space in humans during speech listening](https://doi.org/10.5281/zenodo.25015234) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Data Processing for Offline Evaluation in Recommender Systems: a Survey](https://arxiv.org/abs/2609.31696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data Selection Effects on Self-Supervised Learning of Audio Representations for French Audiovisual Broadcasts](https://doi.org/10.63317/4kdn23nttrh4) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Dataset-Level Regularization for Joint-Embedding Self-Supervised Learning](https://arxiv.org/abs/2610.20158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DA-UCT: Self-Supervised Domain-Adaptive Ultrasound Computed Tomography for Rapid Musculoskeletal Sound Speed Reconstruction](https://arxiv.org/abs/2605.25024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DaX: Learning General Pathology Representations Across Scales](https://arxiv.org/abs/2606.06983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DBHiCo: Dual-Branch Hierarchical Contrastive Learning for MRI Image Classification](https://arxiv.org/abs/2611.19511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DEAL: Dense Multi-Modal Alignment of Frozen Unimodal Encoders](https://arxiv.org/abs/2612.03913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [FLINT: Fast Lightweight Inference for Traversability](https://arxiv.org/abs/2609.26857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLOWSTEP: A Framework for Learning to Predict GitHub Actions Workflow STEPs](https://arxiv.org/abs/2610.35650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [fMRI-TAMCL: Text-Anchored Supervised Multimodal Contrastive Learning for fMRI-Based Brain Disorder Classification](https://arxiv.org/abs/2610.05880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FOLIA: A Vision-Language Foundation Model for Plant Disease Image Analysis](https://arxiv.org/abs/2612.15949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Following the TRAIL: Predicting and Explaining Tomorrow&#x27;s Hits with a Fine-Tuned LLM](https://arxiv.org/abs/2602.04225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Follow My Eyes: Backdoor Attacks on Goal-Directed Scanpath Prediction](https://arxiv.org/abs/2604.08766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Foundation model for particle collision data analysis](https://doi.org/10.1038/s42256-026-01322-9) | 2026 | Nature Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Fourier Self-Supervision for Fine-Grained Generalized Category Discovery](https://arxiv.org/abs/2608.08963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FreqCondNorm: Towards Cross-domain Predictive Maintenance through a Frequency-Conditioned Transformer Foundation Model](https://arxiv.org/abs/2609.20535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frequency-aware Adaptive Contrastive Learning for Sequential Recommendation](https://arxiv.org/abs/2601.17057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

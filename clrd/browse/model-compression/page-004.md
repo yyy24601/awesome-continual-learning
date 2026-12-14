@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EvoDRC: A Self-Evolving Agentic Framework for Automated DRC Violation Repair](https://arxiv.org/abs/2607.20019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exceeding Structural Pruning for Diffusion Transformers without Training](https://arxiv.org/abs/2611.40797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainability-Inspired Layer-Wise Pruning of Deep Neural Networks for Efficient Object Detection](https://arxiv.org/abs/2602.14040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Multi-Loss Distillation Framework for Efficient and Interpretable Shrimp Disease Text Classification](https://doi.org/10.1007/s44443-026-01271-8) | 2026 | Journal of King Saud University Computer and Information Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explicit, Not Longer: What Makes Epistemic Stance Survive Memory Compression](https://arxiv.org/abs/2608.06953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Correlations in Federated Learning: Opportunities and Practical Limitations](https://arxiv.org/abs/2604.14751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -46,17 +49,15 @@
 | [Folding Language Models into Themselves](https://arxiv.org/abs/2611.18113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ForceLDM: A Force-aware Latent Dynamics Model for Contact-Rich Manipulation](https://arxiv.org/abs/2611.03294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Forgetting to Witness: Efficient Federated Unlearning and Its Visible Evaluation](https://arxiv.org/abs/2604.04800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Foundation Model Guided Dual-Branch Co-Adaptation for Source-Free EEG Decoding](https://arxiv.org/abs/2605.00857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Foundation Model Guided Dual-Branch Co-Adaptation for Source-Free EEG Decoding](https://doi.org/10.1145/3767308.3835689) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fracast-0: Fractal Weight Sharing for a Time Series Foundation Model with Only 85K Parameters](https://arxiv.org/abs/2609.32209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frequency Matters: Fast Model-Agnostic Data Curation for Pruning and Quantization](https://arxiv.org/abs/2603.16105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Freshness-Aware Constrained Sensing-Aided Beam Prediction with Knowledge Distillation](https://arxiv.org/abs/2609.01225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Atoms to Chains: Divergence-Guided Reasoning Curriculum for Unlabeled LLM Domain Adaptation](https://arxiv.org/abs/2601.19588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Foundation ECG Models to NISQ Learners: Distilling ECGFounder into a VQC Student](https://arxiv.org/abs/2603.27269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From General Actions to Domain-Specific Monitoring: Prior-Adaptive Transfer for Skeleton-Based Action Recognition](https://arxiv.org/abs/2607.03327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Images to Words: Efficient Cross-Modal Knowledge Distillation to Language Models from Black-box Teachers](https://arxiv.org/abs/2603.10877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Inference Efficiency to Embodied Efficiency: Revisiting Efficiency Metrics for Vision-Language-Action Models](https://arxiv.org/abs/2603.19131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Lightweight CNNs to SpikeNets: Benchmarking Accuracy-Energy Tradeoffs with Pruned Spiking SqueezeNet](https://arxiv.org/abs/2602.09717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Performance to Practice: Knowledge-Distilled Segmentator for On-Premises Clinical Workflows](https://arxiv.org/abs/2601.09191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Performance to Practice: Knowledge-Distilled Segmentator for On-Premises Clinical Workflows](https://doi.org/10.1038/s44401-026-00108-w) | 2026 | npj Health Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Proprietary to Open-Source: Bridging the Distribution Gap via Multi-Agent Protocol Distillation in Agentic Search](https://arxiv.org/abs/2607.24280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Selection to Scheduling: Federated Geometry-Aware Correction Makes Exemplar Replay Work Better under Continual Dynamic Heterogeneity](https://arxiv.org/abs/2604.08617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Solver Trajectories to Teaching Trajectories: Cognition-Aligned Reasoning Distillation](https://arxiv.org/abs/2610.36445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -65,7 +66,6 @@
 | [FTerViT: Fully Ternary Vision Transformer](https://arxiv.org/abs/2605.21171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Functional Subspace Watermarking for Large Language Models](https://arxiv.org/abs/2603.18793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GaitKD: A Universal Decoupled Distillation Framework for Efficient Gait Recognition](https://arxiv.org/abs/2604.26255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Garbage Attention in Large Language Models: BOS Sink Heads and Sink-aware Pruning](https://arxiv.org/abs/2601.06787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GA-SVD: Generation-aware Singular Value Decomposition for LLM Compression](https://arxiv.org/abs/2610.15398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gaussian kinetic representations of rarefied nonequilibrium flows](https://arxiv.org/abs/2607.05753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gaussian Process Regression-based Knowledge Distillation Framework for Simultaneous Prediction of Physical and Mechanical Properties of Epoxy Polymers](https://arxiv.org/abs/2603.16925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Data-Efficient Multimodal Alignment for Histopathology-based Molecular Prediction](https://arxiv.org/abs/2606.29949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DataFoundry: Evolving Data Preparators via Recursive Self-Improvement](https://arxiv.org/abs/2608.29966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data Synthesis Improves 3D Myotube Instance Segmentation](https://doi.org/10.1515/cdbme-2026-0134) | 2026 | Current Directions in Biomedical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Data Turnstile: A Scalable Open Framework for Function-Calling Data Generation](https://arxiv.org/abs/2607.29250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DA-UCT: Self-Supervised Domain-Adaptive Ultrasound Computed Tomography for Rapid Musculoskeletal Sound Speed Reconstruction](https://arxiv.org/abs/2605.25024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DDTNet: Degradation Disentanglement and Transfer Network for Test-Time All-in-One De-weathering Adaptation](https://arxiv.org/abs/2606.16298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoding Insect Song: A Multitask Semisupervised Orthoptera Bioacoustic Classifier](https://arxiv.org/abs/2606.13236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupling Vision and Language: Codebook Anchored Visual Adaptation](https://arxiv.org/abs/2602.19449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -155,16 +160,14 @@
 | [FinVector-Market-4B: A Controlled Study of LoRA Adaptation for Structured Financial Tasks](https://arxiv.org/abs/2610.08882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FinVision: Multimodal AI for Visualizing Financial Narratives](https://arxiv.org/abs/2611.19956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ForensicNet: Lightweight Attention-Enhanced MobileNetV2 for Automated Face Identification](https://doi.org/10.48084/etasr.18636) | 2026 | Engineering, Technology &amp;amp; Applied Science Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ForgeDreamer: Industrial Text-to-3D Generation with Multi-Expert LoRA and Cross-View Hypergraph](https://arxiv.org/abs/2603.09266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FORGE: Fine-grained Multimodal Evaluation for Manufacturing Scenarios](https://arxiv.org/abs/2604.07413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Forgetting-Resistant and Lesion-Aware Source-Free Domain Adaptive Fundus Image Analysis with Vision-Language Model](https://arxiv.org/abs/2602.19471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ForgeWM: Progressive Causal Training for Few-Step Action-Conditioned Video World Models](https://arxiv.org/abs/2608.14022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Forward Pass Domain Adaptation (Without Cross-Layer Backpropagation)](https://arxiv.org/abs/2608.14563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Foundation Model Guided Dual-Branch Co-Adaptation for Source-Free EEG Decoding](https://arxiv.org/abs/2605.00857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Foundation Model Guided Dual-Branch Co-Adaptation for Source-Free EEG Decoding](https://doi.org/10.1145/3767308.3835689) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Foundations and Architectures of Artificial Intelligence for Motor Insurance](https://arxiv.org/abs/2603.18508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FragFuse: Bypassing Access Control of Large Language Model Agents via Memory-Based Query Fragmentation and Fusion](https://arxiv.org/abs/2606.15609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frame2Freq: Spectral Adapters for Fine-Grained Video Understanding](https://arxiv.org/abs/2602.18977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FreeGNN: Continual Source-Free Graph Neural Network Adaptation for Renewable Energy Forecasting](https://arxiv.org/abs/2603.01657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Atoms to Chains: Divergence-Guided Reasoning Curriculum for Unlabeled LLM Domain Adaptation](https://arxiv.org/abs/2601.19588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Attribution to Abstention: Training-Free Attention-Based Auditing for Clinical Summarization](https://arxiv.org/abs/2601.16397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From DES to KiDS: Domain adaptation for cross-survey detection of low-surface-brightness galaxies](https://doi.org/10.1051/0004-6361/202659547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -172,15 +175,12 @@
 | [From matrix inversion to constraints: provably tighter confidence regions for importance weights in label shift](https://arxiv.org/abs/2609.14802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Physician Expertise to Clinical Agents: Preserving, Standardizing, and Scaling Physicians&#x27; Medical Expertise with Lightweight LLM](https://arxiv.org/abs/2603.23520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From raw data to neutrino candidates: a neural-network pipeline for Baikal-GVD](https://arxiv.org/abs/2605.11176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Scientific Crop Imagery to Agronomic Reasoning: A Multimodal LLM Benchmark for Plant Phenotyping](https://arxiv.org/abs/2604.09907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Signals to Transfer: A Factorised Study of Probe-Based Uncertainty Estimation in Large Language Models](https://arxiv.org/abs/2606.27679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Understanding to Engagement: Personalized pharmacy Video Clips via Vision Language Models (VLMs)](https://arxiv.org/abs/2601.05059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Virtual Environments to Real-World Trials: Emerging Trends in Autonomous Driving](https://arxiv.org/abs/2603.17714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FrontierMat: Benchmarking Language Models at the Frontier of Materials R&amp;D](https://arxiv.org/abs/2610.41162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frozen-Backbone Adaptation: An Empirical Study of Component Substitution in a Pretrained Deraining Network](https://arxiv.org/abs/2612.08290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FUSEP: A Multi-Center Benchmark for Diverse Tasks in Early Pregnancy Fetal Ultrasound Screening](https://arxiv.org/abs/2608.04766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GAIN: Multiplicative Modulation for Domain Adaptation](https://arxiv.org/abs/2604.04516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GAN-based Domain Adaptation for Image-aware Layout Generation in Advertising Poster Design](https://arxiv.org/abs/2604.07409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generating Data-Driven Reasoning Rubrics for Domain-Adaptive Reward Modeling](https://arxiv.org/abs/2602.06795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generation of Heterogeneous PET Images from Uniform Organ Activity Maps Using a Pretrained Domain-Adapted Diffusion Model](https://arxiv.org/abs/2605.20267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative artificial intelligence for reliable mechanistic reasoning for corrosion](https://arxiv.org/abs/2609.00099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

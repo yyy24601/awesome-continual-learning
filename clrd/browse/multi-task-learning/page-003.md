@@ -4,12 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Sparse Decisions to Dense Reasoning: A Multi-attribute Trajectory Paradigm for Multimodal Moderation](https://arxiv.org/abs/2602.02536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Supervision Scarcity to Scalable Practice: Structured LLM Feedback for Resistance-Aware Counselor Training](https://arxiv.org/abs/2612.13159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Fully Differentiable Bidirectional Dual-Task Synergistic Learning for Semi-Supervised 3D Medical Image Segmentation](https://doi.org/10.1016/j.eswa.2026.131439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FUN: A Focal U-Net Combining Reconstruction and Object Detection for Snapshot Spectral Imaging](https://arxiv.org/abs/2604.27653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FusionMMT: A Unified Multimodal and Multitask Learning Framework for Nuclear Fusion](https://arxiv.org/abs/2609.26095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GCond: Gradient Conflict Resolution via Accumulation-based Stabilization for Large-Scale Multi-Task Learning](https://doi.org/10.1109/access.2026.3673372) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Generalizable Multi-Task Learning for Wireless Networks Using Prompt Decision Transformers](https://arxiv.org/abs/2606.04328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalizable Multi-Task Learning for Wireless Networks Using Prompt Decision Transformers](https://doi.org/10.1109/meditcom67211.2026.11641113) | 2026 | IEEE International Mediterranean Conference on Communications and Networking (MeditCom) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generative Evolutionary Design of Voxel-Based Soft Robots with Provable Optimality](https://arxiv.org/abs/2609.29491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeoFormer: A Lightweight Swin Transformer for Joint Building Height and Footprint Estimation from Sentinel Imagery](https://arxiv.org/abs/2602.09932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Glass Surface Detection Grounded in 3D Visual Geometry](https://arxiv.org/abs/2608.26752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

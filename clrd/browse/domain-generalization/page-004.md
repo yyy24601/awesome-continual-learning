@@ -4,7 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [GenesisFunc: Multi-Agent Data Generation for Accurate and Generalizable Function-Calling](https://arxiv.org/abs/2605.28835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative multi-domain transfer learning for fault detection in data-scarce wind turbines](https://arxiv.org/abs/2608.30323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geographic Diversity Beats Data Volume for Cross-Domain Generalization in Zero-Label JEPA Driving World Models](https://arxiv.org/abs/2607.04500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Subspace Learning for Domain Generalization](https://arxiv.org/abs/2612.01377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Getting to the Point: Pointing Improves LVLMs at Counting](https://arxiv.org/abs/2603.21746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Controllable Singing Style Conversion with Boundary-Aware Information Bottleneck](https://doi.org/10.1109/ijcnn69854.2026.11729582) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Enhanced Graph Transformer with Serialized Graph Tokens](https://doi.org/10.1109/icassp55912.2026.11462856) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning in PINNs: Phase transition, diffusion equilibrium, and generalization](https://doi.org/10.1016/j.neunet.2025.107983) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mitigating label noise in graph learning with information bottleneck-guided aggregation and adversarial consistency](https://doi.org/10.1016/j.patcog.2026.114271) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Task-Agnostic Semantic Communications Relying on Information Bottleneck and Federated Meta-Learning](https://doi.org/10.1109/twc.2025.3632819) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -127,11 +129,9 @@
 | [Feature Selection under Class Imbalance: An Empirical Comparison of Correlation and Mutual Information](https://doi.org/10.15622/ia.25.5.4) | 2026 | Informatics and Automation | — | — | Metadata verified | metadata_api |
 | [Few Batches or Little Memory, But Not Both: Simultaneous Space and Adaptivity Constraints in Stochastic Bandits](https://arxiv.org/abs/2603.13742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ForensicsTok: Forensics-Guided Tokenized Modeling for Image Tampering Localization](https://arxiv.org/abs/2606.24538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Formal Verification of Learned Multi-Agent Communication Policies via Decision Tree Distillation](https://arxiv.org/abs/2606.19632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From atomic events to material degradation across metre and year scales](https://arxiv.org/abs/2611.28559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From independent patches to coordinated attention: Controlling information flow in vision transformers](https://arxiv.org/abs/2602.04784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Signals to Structure: How Memory Architecture Drives Language Emergence in LLM Agents](https://arxiv.org/abs/2607.00233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Verbatim to Gist: Distilling Pyramidal Multimodal Memory via Semantic Information Bottleneck for Long-Horizon Video Agents](https://arxiv.org/abs/2603.01455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Signals to Structure: How Memory Architecture Drives Language Emergence in LLM Agents](https://doi.org/10.1162/isal.a.1045) | 2026 | ALIFE : Proceedings of the  Artificial Life Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fundamental Analysis of Scalable Fluid Antenna Systems: Identifiability Limits, Information Theory, and Joint Processing](https://arxiv.org/abs/2604.00408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GDLAM: Group-Disentangled Latent Action Model for Highly Disentangled Embodied Pretraining](https://arxiv.org/abs/2609.26118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalization Bounds of Emergent Communications for Agentic AI Networking](https://arxiv.org/abs/2605.08613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

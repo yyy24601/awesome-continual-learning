@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EGiME: Entropy-Guided Model Evaluation in Few-Shot Learning](https://arxiv.org/abs/2610.27029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Electrodermal Activity (EDA) for Stress Detection: A Comprehensive Survey and Benchmark](https://arxiv.org/abs/2609.22622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emergence and Generalization of Neural Representations: From Learning to Unlearning](https://arxiv.org/abs/2612.08638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enabling Rapid Calibration of BCI Systems that Detect Movement-Related Cortical Potentials in Children with Cerebral Palsy](https://arxiv.org/abs/2607.19417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [English as an intermediary language in learning Spanish as a language other than English (LOTE): a learner-corpus study of errors by Chinese students](https://doi.org/10.15366/bibliotecababel2026.7.004) | 2026 | Biblioteca de Babel Revista de filología hispánica | — | — | Metadata verified | metadata_api |
@@ -73,10 +75,9 @@
 | [Forecasting Epileptic Seizures from Contactless Camera via Cross-Species Transfer Learning](https://arxiv.org/abs/2603.12887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Forecasting Multivariate Time Series under Predictive Heterogeneity: A Validation-Driven Clustering Framework](https://arxiv.org/abs/2604.13748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ForensicNet: Lightweight Attention-Enhanced MobileNetV2 for Automated Face Identification](https://doi.org/10.48084/etasr.18636) | 2026 | Engineering, Technology &amp;amp; Applied Science Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Forest-Chat: Adapting Vision-Language Agents for Interactive Forest Change Analysis](https://doi.org/10.1016/j.ecoinf.2026.103741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forest-Chat: Adapting Vision-Language Agents for Interactive Forest Change Analysis](https://doi.org/10.1016/j.ecoinf.2026.103741) | 2026 | Ecological Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Foundation Model Challenge for Ultrasound Image Analysis](https://arxiv.org/abs/2612.08724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Frequency-Corrupt Based Graph Self-Supervised Learning](https://arxiv.org/abs/2604.15699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frequency-Domain Multi-Modality Transportation Modeling](https://arxiv.org/abs/2607.08475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Frequency-Corrupt Based Graph Self-Supervised Learning](https://doi.org/10.1145/3774904.3792492) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fringe Projection Based Vision Pipeline for Autonomous Hard Drive Disassembly](https://arxiv.org/abs/2604.17231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From drift to adaptation to the failed ml model: Transfer Learning in Industrial MLOps](https://doi.org/10.69997/sct.170710) | 2026 | Systems and Control Transactions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Memory to Skills: Evidence-Grounded Co-Evolution Governance for Long-Horizon LLM Agents](https://arxiv.org/abs/2607.16621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -86,18 +87,18 @@
 | [From Raw Experience to Skill Consumption: A Systematic Study of Model-Generated Agent Skills](https://arxiv.org/abs/2605.23899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Regional to Global: Transfer Learning for Atmospheric Transport Emulators](https://arxiv.org/abs/2609.23838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From residual long short-term memory networks to continuous-time dynamics with memory](https://arxiv.org/abs/2612.07321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Sinhala to Dhivehi: Cross-Lingual Transfer Learning for Low-Resource Speech Recognition](https://arxiv.org/abs/2607.06289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Sinhala to Dhivehi: Cross-Lingual Transfer Learning for Low-Resource Speech Recognition](https://doi.org/10.1109/mercon71835.2026.11691501) | 2026 | Moratuwa Engineering Research Conference (MERCon) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Static to Dynamic: Exploring Self-supervised Image-to-Video Representation Transfer Learning](https://arxiv.org/abs/2603.26597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Task Mixtures to Specialized Experts](https://arxiv.org/abs/2610.00580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Traditional Taggers to LLMs: A Comparative Study of POS Tagging for Medieval Romance Languages](https://arxiv.org/abs/2605.09147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Transfer to Collaboration: A Federated Framework for Cross-Market Sequential Recommendation](https://arxiv.org/abs/2604.13573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Traditional Taggers to LLMs: A Comparative Study of POS Tagging for Medieval Romance Languages](https://doi.org/10.18653/v1/2026.nlp4dh-1.27) | 2026 | Proceedings of the 6th International Conference on Natural Language Processing for the Digital Humanities | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [From Transfer to Collaboration: A Federated Framework for Cross-Market Sequential Recommendation](https://doi.org/10.1145/3767308.3835464) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From $α$ decay to cluster decay: an extreme case of transfer learning](https://doi.org/10.1103/r796-y5tc) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FSCA-Net: Feature-Separated Cross-Attention Network for Robust Multi-Dataset Training](https://arxiv.org/abs/2602.01540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Functional Similarity Metric for Neural Networks: Overcoming Parametric Ambiguity via Activation Region Analysis](https://arxiv.org/abs/2604.16426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fundamental Limits of Honest Inference with Heterogeneous Transfer Sources](https://arxiv.org/abs/2611.14684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fusing Transferred Priors and Physics-based Decomposition for Underwater Image Enhancement](https://doi.org/10.1016/j.inffus.2026.104557) | 2026 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Gated Prototype Transfer for Zero-Support Medical Vision Language Model](https://arxiv.org/abs/2610.28350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GazeFlow: Personalized Ambient Soundscape Generation for Passive Strabismus Self-Monitoring](https://arxiv.org/abs/2602.19966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GazeFlow: Personalized Ambient Soundscape Generation for Passive Strabismus Self-Monitoring](https://doi.org/10.1145/3772363.3798882) | 2026 | Proceedings of the Extended Abstracts of the  CHI Conference on Human Factors in Computing Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GCT-MARL: Graph-Based Contrastive Transfer for Sample-Efficient Cooperative Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2606.25073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gecko: Fast Private Inference via Secure Public Encoder Offloading](https://arxiv.org/abs/2608.02378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeM-EA: A Generative and Meta-learning Enhanced Evolutionary Algorithm for Streaming Data-Driven Optimization](https://doi.org/10.1145/3795101.3805285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -106,13 +107,12 @@
 | [Generalized PINN-Based Inverse Estimation of Spatially Varying Heat Transfer Coefficients with Transfer Learning](https://arxiv.org/abs/2610.14008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative adversarial and diffusion models for cell microscopy: a review of quantitative applications and diagnostic potential](https://doi.org/10.3389/fdgth.2026.1953784) | 2026 | Frontiers in Digital Health | — | — | Metadata verified | metadata_api |
 | [Generative AI-enhanced Probabilistic Multi-Fidelity Surrogate Modeling Via Transfer Learning](https://arxiv.org/abs/2602.00072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative Chemical Language Models for Energetic Materials Discovery](https://arxiv.org/abs/2604.03304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative Data Transformation: From Mixed to Unified Data](https://arxiv.org/abs/2602.22743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative Chemical Language Models for Energetic Materials Discovery](https://doi.org/10.1021/acs.jcim.6c01013) | 2026 | Journal of Chemical Information and Modeling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Generative Data Transformation: From Mixed to Unified Data](https://doi.org/10.1145/3774904.3792124) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generative Interactions: Weaving Multiparty Human Motion with Bilevel Latent Dynamics](https://arxiv.org/abs/2609.37708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative multi-domain transfer learning for fault detection in data-scarce wind turbines](https://arxiv.org/abs/2608.30323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative vs. Encoder Models for Multilingual NER: A Comprehensive Empirical Study on Naamapadam](https://arxiv.org/abs/2608.29959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric-to-Semantic Spherical Transfer Learning for Cortical Sulci Labeling](https://arxiv.org/abs/2609.12627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GeoPhysAdapter: Scale-Matched Geophysical Adaptation for Cross-Domain Landslide Mapping with Vision Foundation Models](https://arxiv.org/abs/2608.09325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ghost Features and Spooky Transfer Learning for Hypercomplex-Valued Neural Networks](https://arxiv.org/abs/2608.07735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GLASS: Graph-Language Alignment with Spherical Scoring for Transferable Graph-Level Anomaly Detection](https://arxiv.org/abs/2609.05253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GMoT: Gated Motion-Aware Tokenization for Fine-Grained Micro-Gesture Video Reasoning with Multimodal LLMs](https://arxiv.org/abs/2607.16322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

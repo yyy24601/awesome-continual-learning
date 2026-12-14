@@ -175,11 +175,11 @@
 | [Fluctuations of subgraph counts in exponential random graphs](https://arxiv.org/abs/2610.28078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fragility of Minimum-Variance Portfolios](https://arxiv.org/abs/2607.18624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Manipulation to Abstraction: The Impact of Flexible Decomposition on Numerical Competence in Primary School](https://arxiv.org/abs/2604.13190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Functional linear regression from sparse to dense designs: a pooling-ridge method and minimax optimality](https://arxiv.org/abs/2608.25468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Functional linear regression from sparse to dense designs: a pooling-ridge method and minimax optimality](https://doi.org/10.1214/26-aos2666) | 2026 | The Annals of Statistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Functional Principal Component Analysis: Minimax Optimality from Sparse to Dense Designs and Beyond](https://arxiv.org/abs/2611.24228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gaussian comparison above the median](https://arxiv.org/abs/2607.06874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gaussian quantum reservoir computing with a hybrid cavity magnomechanical system](https://arxiv.org/abs/2609.22791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative and deterministic deep learning models comparison for fine-scale precipitation retrievals from infrared brightness temperature](https://arxiv.org/abs/2610.09859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative and deterministic deep learning models comparison for fine-scale precipitation retrievals from infrared brightness temperature](https://doi.org/10.1175/aies-d-26-0013.1) | 2026 | Artificial Intelligence for the Earth Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Geometry-Aware Langevin Sampling for Matrix-Valued Graph Learning](https://arxiv.org/abs/2603.24913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Global Testing of Gaussian Means by Combining Marginal and Conditional Evidence](https://arxiv.org/abs/2610.40899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hedging market risk and uncertainty via a robust portfolio approach](https://arxiv.org/abs/2604.02126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dual-Selection and Optimal Transport for Robust Incomplete and Unaligned Multi-view Clustering](https://doi.org/10.1016/j.patcog.2026.113990) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [Evaluating Test-Time Adaptation For Facial Expression Recognition Under Natural Cross-Dataset Distribution Shifts](https://doi.org/10.1109/icassp55912.2026.11464637) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FAFN: Feature alignment and filtering network for fine-grained few-shot image classification](https://doi.org/10.1016/j.patcog.2026.114386) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Optimal Transport-Based Distributional Pairing in Transfer Multiobjective Optimization](https://doi.org/10.1109/tevc.2025.3624132) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
 | [Sensor array and camera fusion via unbalanced optimal transport for 3D source localization](https://doi.org/10.1109/icassp55912.2026.11461674) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sinkhorn-CPD: Robust point cloud registration via unbalanced entropic optimal transport](https://doi.org/10.1016/j.cad.2026.104104) | 2026 | Computer-Aided Design | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [BehaviorBench: Benchmarking Foundation Models for Behavioral Science Tasks](https://arxiv.org/abs/2606.24162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking and Improving Monitors for Out-Of-Distribution Alignment Failure in LLMs](https://arxiv.org/abs/2605.21602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking scale, reference-population, and smoothness-frontier sensitivity in spatial cell-type colocalization](https://doi.org/10.64898/2026.12.06.771780) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
-| [Benchmark of Likelihood-Free Inference Methods based on Neural and Optimal Transport Approaches](https://arxiv.org/abs/2605.30516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Averages: Evaluating LLMs on Human Survey Replication at the Distributional Level](https://arxiv.org/abs/2606.09013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Dataset Distillation: Lossless Dataset Concentration via Diffusion-Assisted Distribution Alignment](https://arxiv.org/abs/2603.27987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

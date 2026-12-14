@@ -8,23 +8,23 @@ Browse paper titles, years, venue labels, provisional CCF/ICORE ranks and source
 
 | Topic | Records | Ranked | Formal venue unconfirmed* |
 |---|---:|---:|---:|
-| [Continual Learning](clrd/README.md) | 8,994 | 2,154 | 6,424 |
+| [Continual Learning](clrd/README.md) | 8,994 | 2,163 | 6,413 |
 
 ## RRL
 
 | Topic | Records | Ranked | Formal venue unconfirmed* |
 |---|---:|---:|---:|
-| [Multi Task Learning](multi-task-learning/README.md) | 1,885 | 268 | 1,522 |
+| [Multi Task Learning](multi-task-learning/README.md) | 1,885 | 269 | 1,520 |
 | [Few Shot Learning](few-shot-learning/README.md) | 1,851 | 531 | 988 |
-| [Transfer Learning](transfer-learning/README.md) | 2,282 | 231 | 1,808 |
+| [Transfer Learning](transfer-learning/README.md) | 2,282 | 232 | 1,798 |
 | [Meta Learning](meta-learning/README.md) | 1,980 | 477 | 1,179 |
-| [Domain Adaptation](domain-adaptation/README.md) | 2,871 | 327 | 2,361 |
-| [Federated Learning](federated-learning/README.md) | 3,665 | 410 | 2,969 |
-| [Online Learning](online-learning/README.md) | 2,143 | 253 | 1,745 |
-| [Self Supervised Learning](self-supervised-learning/README.md) | 2,696 | 376 | 2,169 |
-| [Reinforcement Learning](reinforcement-learning/README.md) | 2,804 | 488 | 2,069 |
-| [Graph Learning](graph-learning/README.md) | 2,809 | 273 | 2,289 |
-| [Domain Generalization](domain-generalization/README.md) | 1,862 | 264 | 1,503 |
+| [Domain Adaptation](domain-adaptation/README.md) | 2,871 | 331 | 2,355 |
+| [Federated Learning](federated-learning/README.md) | 3,665 | 412 | 2,962 |
+| [Online Learning](online-learning/README.md) | 2,143 | 254 | 1,743 |
+| [Self Supervised Learning](self-supervised-learning/README.md) | 2,696 | 383 | 2,155 |
+| [Reinforcement Learning](reinforcement-learning/README.md) | 2,804 | 496 | 2,054 |
+| [Graph Learning](graph-learning/README.md) | 2,809 | 282 | 2,271 |
+| [Domain Generalization](domain-generalization/README.md) | 1,862 | 266 | 1,497 |
 
 ## Mechanism
 
@@ -35,15 +35,15 @@ Browse paper titles, years, venue labels, provisional CCF/ICORE ranks and source
 | [Metric Learning](metric-learning/README.md) | 425 | 154 | 189 |
 | [Prototype Learning](prototype-learning/README.md) | 1,058 | 366 | 553 |
 | [Expert Routing](expert-routing/README.md) | 2,118 | 356 | 1,504 |
-| [Model Compression](model-compression/README.md) | 1,623 | 169 | 1,317 |
-| [Uncertainty Estimation](uncertainty-estimation/README.md) | 1,914 | 143 | 1,596 |
+| [Model Compression](model-compression/README.md) | 1,623 | 172 | 1,312 |
+| [Uncertainty Estimation](uncertainty-estimation/README.md) | 1,914 | 152 | 1,582 |
 | [Representation Similarity](representation-similarity/README.md) | 1,127 | 265 | 639 |
-| [Gradient Conflict](gradient-conflict/README.md) | 1,575 | 168 | 1,255 |
-| [Distribution Alignment](distribution-alignment/README.md) | 2,077 | 211 | 1,758 |
-| [Covariance Estimation](covariance-estimation/README.md) | 791 | 44 | 673 |
-| [Model Merging](model-merging/README.md) | 1,244 | 228 | 991 |
-| [Bayesian Learning](bayesian-learning/README.md) | 1,360 | 186 | 1,066 |
-| [Information Theory](information-theory/README.md) | 1,306 | 223 | 1,000 |
-| [Representation Learning](representation-learning/README.md) | 1,997 | 232 | 1,606 |
+| [Gradient Conflict](gradient-conflict/README.md) | 1,575 | 170 | 1,250 |
+| [Distribution Alignment](distribution-alignment/README.md) | 2,077 | 214 | 1,751 |
+| [Covariance Estimation](covariance-estimation/README.md) | 791 | 44 | 671 |
+| [Model Merging](model-merging/README.md) | 1,244 | 231 | 988 |
+| [Bayesian Learning](bayesian-learning/README.md) | 1,360 | 186 | 1,064 |
+| [Information Theory](information-theory/README.md) | 1,306 | 225 | 997 |
+| [Representation Learning](representation-learning/README.md) | 1,997 | 237 | 1,594 |
 
 *Includes unknown, arXiv-only and disputed labels. Other venue labels may still be unverified. Year uses confirmed publication year when available, otherwise the original record year; the venue-evidence column distinguishes official proceedings from provisional labels. See source metadata for evidence. CCF and ICORE ranks are 2026 third-party transcription matches, not independently verified official ranks.

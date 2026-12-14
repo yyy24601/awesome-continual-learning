@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ForensicZip: More Tokens are Better but Not Necessary in Forensic Vision-Language Models](https://arxiv.org/abs/2603.12208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forgotten but Recognizable: Erasing Classes from Released Features](https://arxiv.org/abs/2611.39710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forward Tangent-Centered Sinkhorn DRO: Exact Nominal Recovery from Optimal Transport to KL](https://arxiv.org/abs/2610.30144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Foundations of Schrödinger Bridges for Generative Modeling](https://arxiv.org/abs/2603.18992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FoundDP: Revisiting Weak Disparity Observability in Dual-Pixel Depth Estimation](https://arxiv.org/abs/2607.01900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Four Quadrants of Difficulty: A Simple Categorisation and its Limits](https://arxiv.org/abs/2601.01488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -11,9 +14,8 @@
 | [Free information geometry and the model theory of noncommutative stochastic processes](https://arxiv.org/abs/2604.12212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency Adapter with SAM for Generalized Medical Image Segmentation](https://arxiv.org/abs/2605.09925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency-Domain Regularized Adversarial Alignment for Transferable Attacks against Closed-Source MLLMs](https://arxiv.org/abs/2605.21541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FRFDet: Efficient UAV Small Object Detection with Symmetric Sampling and Scalable Fusion](https://arxiv.org/abs/2607.04125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FRFDet: Efficient UAV Small Object Detection with Symmetric Sampling and Scalable Fusion](https://doi.org/10.1109/icme66108.2026.11790752) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Cone Geometry to Monge Structure: Local Defects and Global Regret in High-Dimensional Optimal Transport](https://arxiv.org/abs/2606.04695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Few-Shot to Zero-Shot: Towards Generalist Graph Anomaly Detection](https://arxiv.org/abs/2602.18793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Inference to Adaptation: Vision-Language Model Test-Time Adaptation via a Unified Optimal Transport View](https://arxiv.org/abs/2608.18339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From MWM to iSLIP: A Linear-Algebraic Tutorial on Input-Queued Switch Scheduling](https://arxiv.org/abs/2606.14771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Optimal Transport to Optimal Quantization: A Variational Study of the Witsenhausen Counterexample](https://arxiv.org/abs/2609.18992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -48,7 +50,7 @@
 | [Generalized specific entropy on Wiener space with application to Martingale Optimal Transport](https://arxiv.org/abs/2605.22445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Couplings via Majorization-Minimization](https://arxiv.org/abs/2612.10032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Modeling on Metric Graphs via Neural Optimal Transport](https://arxiv.org/abs/2606.16273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative models for simulation based filtering: Formulations and Empirical Comparisons](https://arxiv.org/abs/2609.16317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative models for simulation based filtering: Formulations and Empirical Comparisons](https://doi.org/10.1109/lcsys.2026.3761387) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generative Model via Quantile Assignment](https://arxiv.org/abs/2602.18216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Molecular Morphing for Flexible-Size Design via Unbalanced Optimal Transport](https://arxiv.org/abs/2606.07239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative optimal transport via forward-backward HJB matching](https://arxiv.org/abs/2604.07762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -56,21 +58,19 @@
 | [GenoMorph: Pathway-Grounded Genomic Disease Reasoning via Adaptive Latent Computation](https://arxiv.org/abs/2609.34079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GenSpan: Generation-Calibrated Motion Span Priors for Multi-Verb Video Corpus Moment Retrieval](https://arxiv.org/abs/2603.22121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeoFunFlow-3D: A Physics-Guided Generative Flow Matching Framework for High-Fidelity 3D Aerodynamic Inference over Complex Geometries](https://arxiv.org/abs/2604.23350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GeoMAD: Geometry-Aware Multi-View Anomaly Detection via Deformable Fusion and Distributional Alignment](https://arxiv.org/abs/2608.26724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Decomposition of Entropy Production Based on General $f$-Divergences](https://arxiv.org/abs/2611.24024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Dictionary Learning of Dynamical Systems with Optimal Transport](https://arxiv.org/abs/2605.18276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Domain Adaptation via Optimal Transport for Linear Regression in R^2](https://arxiv.org/abs/2606.14023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Flow Matching for Molecular Conformation Generation via Manifold Decomposition](https://arxiv.org/abs/2605.25577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Refinement and Distributional Alignment for Sim2Real Roadside LiDAR Detection](https://arxiv.org/abs/2611.03936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Signatures of Compounding Error in Sequential Recommendation](https://arxiv.org/abs/2612.14596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Geometry-Aided Channel Deduction: A Robust Channel Acquisition Framework Utilizing Coarse Scenario Prompt](https://arxiv.org/abs/2605.07425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometry-Aided Channel Deduction: A Robust Channel Acquisition Framework Utilizing Coarse Scenario Prompt](https://doi.org/10.1109/pimrc69400.2026.11711606) | 2026 | IEEE 37th International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Geometry and Convergence of Quadratically Regularized Optimal Transport I](https://arxiv.org/abs/2609.20400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometry and Convergence of Quadratically Regularized Optimal Transport II](https://arxiv.org/abs/2610.02077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometry-aware deep learning for single-cell batch correction via explicit disentanglement and optimal transport](https://doi.org/10.1101/gr.282012.126) | 2026 | Genome Research | — | — | Metadata verified | metadata_api |
 | [Geometry-aware flow matching for molecular conformation generation](https://doi.org/10.21203/rs.3.rs-10722875/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Geometry-Aware Interpolation for Inverse Problems](https://arxiv.org/abs/2610.24687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometry-Aware Optimal Transport: Fast Intrinsic Dimension and Wasserstein Distance Estimation](https://arxiv.org/abs/2602.04335) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometry-First Generative Spatial Single-Cell Reconstruction](https://arxiv.org/abs/2605.28200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometry of Relaxed Fair Regression: A Unified Framework for Aware and Unaware Settings](https://arxiv.org/abs/2605.28233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeoMVGen: Joint Appearance-Geometry Modeling for Multi-View Video Generation in Robotic Manipulation](https://arxiv.org/abs/2611.31689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeoReader: Learning Latent Geometry for Spatial Reasoning in Vision-Language Models](https://arxiv.org/abs/2610.18694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -78,7 +78,7 @@
 | [GeoWorld-VLM: Geometry from World Models for Vision-Language Models](https://arxiv.org/abs/2605.16713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GFPL: Generative Federated Prototype Learning for Resource-Constrained and Data-Imbalanced Vision Task](https://arxiv.org/abs/2602.21873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GIBLy: Improving 3D Semantic Segmentation through an Architecture-Agnostic Lightweight Geometric Inductive Bias Layer](https://arxiv.org/abs/2605.24243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Give the Long-tail More SPACE: Promoting Provider Fairness in Next POI Recommendation](https://arxiv.org/abs/2608.07998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Give the Long-tail More SPACE: Promoting Provider Fairness in Next POI Recommendation](https://doi.org/10.1145/3773078.3831832) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GLASS: Global Latent Aggregation with Slot-based Set Decoding for Scalable All-Atom Crystal Generation](https://arxiv.org/abs/2609.37158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GLF-Q: Global-Local Feature-based Quantization for Vision Transformers](https://arxiv.org/abs/2609.34564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Global Convergence of Wasserstein Policy Gradient for Entropy-Regularized Reinforcement Learning](https://arxiv.org/abs/2605.26078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

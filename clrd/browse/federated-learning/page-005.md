@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EdgeDetect: Importance-Aware Gradient Compression with Homomorphic Aggregation for Federated Intrusion Detection](https://arxiv.org/abs/2604.14663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EdgeFaaS: A Function-based Framework for Edge Computing](https://doi.org/10.1109/edge72783.2026.00012) | 2026 | IEEE International Conference on Edge Computing and Communications (EDGE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Edge Intelligence-Driven LegalEdge Contracts for EV Charging Stations: A Fedrated Learning with Deep Q-Networks Approach](https://arxiv.org/abs/2603.06041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Edge Learning via Federated Split Decision Transformers for Metaverse Resource Allocation](https://doi.org/10.1109/icc59461.2026.11587994) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Edge-Native Embodied Intelligence for Action-Aware Wireless Edge Networks](https://arxiv.org/abs/2608.17774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Federated Learning on the American Science Cloud using APPFL](https://doi.org/10.1109/escience70237.2026.00095) | 2026 | IEEE International Conference on eScience (eScience) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Learning over Human-Body Communication for On-Body Edge Intelligence: A Survey, Taxonomy, and BODYFED-HBC Scheduling Vignette](https://arxiv.org/abs/2605.24062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning Strategies for Scalable Distributed Beamforming in LEO Satellite Networks](https://arxiv.org/abs/2612.11023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Federated Learning Under Temporal Drift -- Mitigating Catastrophic Forgetting via Experience Replay](https://arxiv.org/abs/2601.13456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning vs TabPFN: Does Data Federation Still Add Value for Rare Clinical Outcomes?](https://arxiv.org/abs/2612.08752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

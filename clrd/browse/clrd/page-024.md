@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Efficient 4D Gaussian Stream with Low Rank Adaptation](https://arxiv.org/abs/2502.16575) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Efficient Adaptation of Reinforcement Learning Agents to Sudden Environmental Change](https://arxiv.org/abs/2505.10330) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Efficient ASR for Low-Resource Languages: Leveraging Cross-Lingual Unlabeled Data](https://arxiv.org/abs/2512.07277) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Efficient Continual Adaptation of Pretrained Robotic Policy with Online Meta-Learned Adapters](https://arxiv.org/abs/2503.18684) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -149,6 +148,7 @@
 | [Foundations of a Developmental Design Paradigm for Integrated Continual Learning, Deliberative Behavior, and Comprehensibility](https://arxiv.org/abs/2502.13935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Foundation Time-Series AI Model for Realized Volatility Forecasting](https://arxiv.org/abs/2505.11163) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Foundation vs. Specialized Models: Evaluating Catastrophic Forgetting in Continual Time Series Forecasting](https://arxiv.org/abs/2510.00809) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [FrameScope: Temporal Data Valuation for Stream Active Learning in Autonomous Vehicle Systems](https://doi.org/10.1145/3769102.3770611) | 2025 | Proceedings of the Tenth ACM/IEEE Symposium on Edge Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Freeze and Cluster: A Simple Baseline for Rehearsal-Free Continual Category Discovery](https://arxiv.org/abs/2503.09106) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Fresh-CL: Feature Realignment through Experts on Hypersphere in Continual Learning](https://arxiv.org/abs/2501.02198) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [From 128K to 4M: Efficient Training of Ultra-Long Context Large Language Models](https://arxiv.org/abs/2504.06214) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

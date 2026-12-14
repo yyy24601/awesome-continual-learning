@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Rollout Truncation Based on Epistemic Uncertainty for Efficient Offline World Model Training](https://arxiv.org/abs/2609.21482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Sampling for Automated Post-Disaster Rapid Damage Assessment via Level-Set Cost-Aware Bayesian Optimization](https://arxiv.org/abs/2608.02868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Sampling for Spatiotemporal Anomaly Monitoring in Wireless Sensor Networks](https://doi.org/10.1109/issc70693.2026.11792288) | 2026 | 36th Irish Signals and Systems Conference (ISSC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Stopping for Multi-Turn LLM Reasoning](https://arxiv.org/abs/2604.01413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AdaptNC: Adaptive Nonconformity Scores for Conformal Prediction under Distribution Shift](https://arxiv.org/abs/2602.01629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AdaptNTK: Adaptive Uncertainty Quantification and Active Learning for Neural Network Potentials](https://arxiv.org/abs/2609.00488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A deep learning pipeline for PAM50 subtype classification using histopathology images and multi-objective patch selection](https://arxiv.org/abs/2604.01798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A dialogue policy for managing uncertainty in patient-facing conversational agents](https://doi.org/10.3389/frai.2026.2016355) | 2026 | Frontiers in Artificial Intelligence | — | — | Metadata verified | metadata_api |
+| [Advancing the Calibration-Compute Frontier of LLM Classifiers via Asymmetric Duos](https://arxiv.org/abs/2611.19020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Dynamic Learning Observatory Reveals the Rapid Salinization of Satkhira, Bangladesh](https://arxiv.org/abs/2604.23127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AEGIS: A Semantic GAN and Evidential Learning Frameworkfor Robust Adversarial Detection in Vision Sensors](https://doi.org/10.3390/s26154729) | 2026 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Aegis-VLA: Reliability-Gated Action Refinement via a Trajectory World Model for Dynamic Object Manipulation](https://arxiv.org/abs/2611.33993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AEM: Adaptive Entropy Modulation for Multi-Turn Agentic Reinforcement Learning](https://arxiv.org/abs/2605.00425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Beyond the Performance Illusion: Structure-Aware Stratified Partitioning and Curriculum Distributionally Robust Optimization for Spatially Correlated Domains](https://arxiv.org/abs/2607.02055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Uncertainty: Generalizable Failure Monitoring for Surgical Segmentation under Acquisition Degradation](https://arxiv.org/abs/2608.16748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bias Detection and Rotation-Robustness Mitigation in Vision-Language Models and Generative Image Models](https://arxiv.org/abs/2601.08860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Biased Dreams: Limitations to Epistemic Uncertainty Quantification in Latent Dynamics Models](https://arxiv.org/abs/2604.25416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Biases in the Determination of Correlations Between Underground Muon Flux and Atmospheric Temperature](https://doi.org/10.1088/1674-4527/aec8bc) | 2026 | Research in Astronomy and Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Bi Directional Feedback Fusion for Activity Aware Forecasting of Indoor CO2 and PM2.5](https://arxiv.org/abs/2603.06724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Binary Agreement for Efficient Unsupervised Confidence Calibration of Reasoning LLMs](https://arxiv.org/abs/2604.19444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bind-WAM: Binding-Uncertainty-Guided Selective Future Imagination in World Action Models](https://arxiv.org/abs/2611.15368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Black-Box Uncertainty Quantification for Large Language Models via Ensemble-of-Ensembles](https://arxiv.org/abs/2611.18453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Blackwell Approachability and Gradient Equilibrium are Equivalent](https://arxiv.org/abs/2606.27315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BLINC: Context-Specific Causal Learning for Automated RAN Configuration](https://arxiv.org/abs/2604.27084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Blockwise Advantage Estimation for Multi-Objective RL with Verifiable Rewards](https://arxiv.org/abs/2602.10231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BMDS-Net:Deployment-aware multi-modal brain tumor segmentation with adaptive fusion,decoder regularization,and Bayesian calibration](https://arxiv.org/abs/2601.17504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cascaded Transfer: Learning Many Tasks under Budget Constraints](https://arxiv.org/abs/2601.21513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cascading Gradient Inversion via LT-Code Inspired Peeling in Federated Learning](https://arxiv.org/abs/2609.09659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Catalog-Guided Federated Learning for Healthcare: A Reference Architecture for Data Discovery, Governance, and Model Coordination](https://doi.org/10.3390/biomedinformatics6060128) | 2026 | BioMedInformatics | — | — | Metadata verified | metadata_api |
 | [Causal Unlearning in Collaborative Optimization: Exact and Approximate Influence Reversal under Adversarial Contributions](https://arxiv.org/abs/2605.20341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Certified Unlearning in Decentralized Federated Learning](https://doi.org/10.1109/infocom59046.2026.11571416) | 2026 | IEEE INFOCOM  - IEEE Conference on Computer Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [ECLIPSE: Embedding-Centered Foundation-Model Federated Knowledge Transfer for Data-Free Edge Intelligence](https://arxiv.org/abs/2611.31527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Edge ai for 6g wireless communication](https://doi.org/10.5281/zenodo.25037800) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Edge-Cloud Collaborative Pothole Detection via Onboard Event Screening and Federated Temporal Segmentation](https://arxiv.org/abs/2605.10055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EdgeDetect: Importance-Aware Gradient Compression with Homomorphic Aggregation for Federated Intrusion Detection](https://arxiv.org/abs/2604.14663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EdgeFaaS: A Function-based Framework for Edge Computing](https://doi.org/10.1109/edge72783.2026.00012) | 2026 | IEEE International Conference on Edge Computing and Communications (EDGE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

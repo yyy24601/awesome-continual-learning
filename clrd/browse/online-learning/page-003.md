@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [COOPO: Cyclic Offline-Online Policy Optimization Algorithm](https://arxiv.org/abs/2605.18675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cost-Sensitive Online Window Size Selection for Portfolio Management](https://arxiv.org/abs/2609.29887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cost Trade-offs in Matrix Inversion Updates for Streaming Outlier Detection](https://doi.org/10.1016/j.array.2026.100737) | 2026 | Array | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Covariance-Guided Resource Adaptive Learning for Efficient Edge Inference](https://arxiv.org/abs/2603.14577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -120,14 +121,13 @@
 | [From Fairness to Efficiency in Repeated Bilateral Trade](https://arxiv.org/abs/2610.35141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Heuristics to Analytics: Forecasting Effort and Progress in Online Learning](https://arxiv.org/abs/2605.12788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Non-Convex to Strongly Convex: Curvature-Adaptive FTPL for Online Optimization](https://arxiv.org/abs/2606.02948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Novice to Expert: Cost-Aware Bandits for Evolving Worker Performance in Crowdsensing](https://arxiv.org/abs/2607.13546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Preference to Reciprocity: Decentralized Matching with Empirically Grounded LLM-agent Based Modeling](https://arxiv.org/abs/2609.34679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Switching to Dynamic Regret: A Simple Reduction via Unbiased Random Sequences](https://arxiv.org/abs/2609.20968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GaugeQuant: Online Learning of Quantization-Optimal Bases from LLM Symmetries](https://arxiv.org/abs/2607.20757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gaussian-Width Bounds for Offline-to-Online Linear Bandits](https://arxiv.org/abs/2610.12990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Pinsker Inequality for Bregman Divergences of Negative Tsallis Entropies](https://arxiv.org/abs/2602.05744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Prediction Set with Bandit Feedback](https://arxiv.org/abs/2611.20387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generalizing a Highly Configurable Analytics Pipeline to Replicate and Support Educational Research Across Multiple Domains](https://arxiv.org/abs/2605.30303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalizing a Highly Configurable Analytics Pipeline to Replicate and Support Educational Research Across Multiple Domains](https://doi.org/10.21125/edulearn.2026.1177) | 2026 | EDULEARN Proceedings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GenVLA: Execution-Conditioned Parameter Generation for Vision-Language-Action Policies](https://arxiv.org/abs/2611.39395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GNN-based Online Beamforming Design for HAPS-Assisted NTN](https://arxiv.org/abs/2606.00244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GPU-Parallel Linearization Error Bounds for Real-Time Robust Optimal Control of Nonlinear and Neural Network Dynamics](https://arxiv.org/abs/2607.01203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

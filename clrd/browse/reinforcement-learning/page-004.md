@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Aligning Medical Conversational AI through Online Reinforcement Learning with Information-Theoretic Rewards](https://arxiv.org/abs/2601.17828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aligning Microscopic Vehicle and Macroscopic Traffic Statistics: Reconstructing Driving Behavior from Partial Data](https://arxiv.org/abs/2601.22242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ALIVE: Awakening LLM Reasoning via Adversarial Learning and Instructive Verbal Evaluation](https://arxiv.org/abs/2602.05472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ALIVE: Making Streaming Video Models Interactive](https://arxiv.org/abs/2611.21366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AllocFlow: End-to-End Portfolio Trading Action Generation from Raw Market Data](https://arxiv.org/abs/2611.19937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [All-Quadrant Bounded Clipping GRPO: Closing the Unbounded Blind Spot for Stable and Generalizable Training](https://arxiv.org/abs/2601.03895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Almost Sure Convergence of Differential Temporal Difference Learning for Average Reward Markov Decision Processes](https://arxiv.org/abs/2602.16629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ALOE: Action-Level Off-Policy Evaluation for Vision-Language-Action Model Post-Training](https://arxiv.org/abs/2602.12691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ALORE: Autonomous Large-Object Rearrangement with a Legged Manipulator](https://arxiv.org/abs/2602.04214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ALPACA: A Reinforcement Learning Environment for Medication Repurposing and Treatment Optimization in Alzheimer&#x27;s Disease](https://arxiv.org/abs/2602.19298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Alpha-RF: Automated RF-Filter-Circuit Design with Neural Simulator and Reinforcement Learning](https://arxiv.org/abs/2603.00104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [CGL: Advancing Continual GUI Learning via Reinforcement Fine-Tuning](https://arxiv.org/abs/2603.02951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Challenge-Response Quantum Reinforcement Learning with Application to Quantum-Assisted Authentication](https://doi.org/10.1007/s42484-026-00424-2) | 2026 | Quantum Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CharacterFlywheel: Scaling Iterative Improvement of Engaging and Steerable LLMs in Production](https://arxiv.org/abs/2603.01973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Characterising Toxicity in Generative Large Language Models](https://arxiv.org/abs/2601.06700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Characterizing MARL for Energy Control: A Multi-KPI Benchmark on the CityLearn Environment](https://arxiv.org/abs/2602.19223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChatShopBuddy: Towards Reliable Conversational Shopping Agents via Reinforcement Learning](https://arxiv.org/abs/2603.06065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Chatting with Images for Introspective Visual Thinking](https://arxiv.org/abs/2602.11073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CHEHAB RL: Learning to Optimize Fully Homomorphic Encryption Computations](https://doi.org/10.1145/3779212.3790138) | 2026 | Proceedings of the 31st ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 2 | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ChemBART: Pre-training a Reaction Language Model for Comprehensive Synthesis Planning](https://arxiv.org/abs/2601.02915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CHIMERA: Compact Synthetic Data for Generalizable LLM Reasoning](https://arxiv.org/abs/2603.00889) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Choice-Model-Assisted Q-learning for Delayed-Feedback Revenue Management](https://arxiv.org/abs/2602.02283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
