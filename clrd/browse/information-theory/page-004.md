@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Dual Approach for Hierarchical Information-Theoretic Tree Abstractions](https://arxiv.org/abs/2512.01985) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Generalized Information Bottleneck Theory of Deep Learning](https://arxiv.org/abs/2509.26327) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AIF-SFDA: Autonomous Information Filter-driven Source-Free Domain Adaptation for Medical Image Segmentation](https://arxiv.org/abs/2501.03074) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning Task- and Reconstruction-Oriented Communications for Edge Intelligence](https://arxiv.org/abs/2502.15472) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -179,7 +180,6 @@
 | [Stable and Convexified Information Bottleneck Optimization via Symbolic Continuation and Entropy-Regularized Trajectories](https://arxiv.org/abs/2505.09239) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Subject Disentanglement Neural Network for Speech Envelope Reconstruction from EEG](https://arxiv.org/abs/2501.08693) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SyncDiff: Diffusion-based Talking Head Synthesis with Bottlenecked Temporal Visual Prior for Improved Synchronization](https://arxiv.org/abs/2503.13371) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-Agnostic Semantic Communications Relying on Information Bottleneck and Federated Meta-Learning](https://arxiv.org/abs/2504.21723) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Oriented Co-Design of Communication, Computing, and Control for Edge-Enabled Industrial Cyber-Physical Systems](https://arxiv.org/abs/2503.08661) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Oriented Low-Label Semantic Communication With Self-Supervised Learning](https://arxiv.org/abs/2505.19940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Oriented Semantic Compression for Localization at the Network Edge](https://arxiv.org/abs/2504.18317) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

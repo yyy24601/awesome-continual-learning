@@ -4,26 +4,24 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Motamot: A Dataset for Revealing the Supremacy of Large Language Models over Transformer Models in Bengali Political Sentiment Analysis](https://arxiv.org/abs/2407.19528) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MI-VisionShot: Few-shot adaptation of vision-language models for slide-level classification of histopathological images](https://arxiv.org/abs/2410.15881) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mixture-of-Prompt-Experts for Multi-modal Semantic Understanding](https://doi.org/10.63317/2tyy3fg49j7n) | 2024 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Mixture of Prompt Learning for Vision Language Models](https://arxiv.org/abs/2409.12011) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MLIP: Medical Language-Image Pre-training with Masked Local Representation Learning](https://doi.org/10.1109/isbi56570.2024.10635357) | 2024 | IEEE International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities](https://arxiv.org/abs/2408.07666) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Modularized Networks for Few-shot Hateful Meme Detection](https://doi.org/10.1145/3589334.3648145) | 2024 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Motamot: A Dataset for Revealing the Supremacy of Large Language Models over Transformer Models in Bengali Political Sentiment Analysis](https://doi.org/10.1109/tensymp61132.2024.10752197) | 2024 | IEEE Region 10 Symposium (TENSYMP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Agent RL-Based Industrial AIGC Service Offloading over Wireless Edge Networks](https://arxiv.org/abs/2405.02972) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal CLIP Inference for Meta-Few-Shot Image Classification](https://arxiv.org/abs/2405.10954) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective Optimization Using Adaptive Distributed Reinforcement Learning](https://doi.org/10.1109/tits.2024.3378007) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Step Reasoning with Large Language Models, a Survey](https://arxiv.org/abs/2407.11511) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MU-MAE: Multimodal Masked Autoencoders-Based One-Shot Learning](https://arxiv.org/abs/2408.04243) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MU-MAE: Multimodal Masked Autoencoders-Based One-Shot Learning](https://doi.org/10.1109/mipr62202.2024.00048) | 2024 | IEEE 7th International Conference on Multimedia Information Processing and Retrieval (MIPR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Music auto-tagging in the long tail: A few-shot approach](https://arxiv.org/abs/2409.07730) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MVREC: A General Few-shot Defect Classification Model Using Multi-View Region-Context](https://arxiv.org/abs/2412.16897) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Named Entity Recognition Under Domain Shift via Metric Learning for Life Sciences](https://arxiv.org/abs/2401.10472) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NAVCON: A Cognitively Inspired and Linguistically Grounded Corpus for Vision and Language Navigation](https://arxiv.org/abs/2412.13026) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Navigating Data Scarcity using Foundation Models: A Benchmark of Few-Shot and Zero-Shot Learning Approaches in Medical Imaging](https://arxiv.org/abs/2408.08058) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Navigating the Landscape of Large Language Models: A Comprehensive Review and Analysis of Paradigms and Fine-Tuning Strategies](https://arxiv.org/abs/2404.09022) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Near OOD Detection for Vision-Language Prompt Learning with Contrastive Logit Score](https://arxiv.org/abs/2405.16091) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NetMamba: Efficient Network Traffic Classification via Pre-training Unidirectional Mamba](https://arxiv.org/abs/2405.11449) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NetMamba: Efficient Network Traffic Classification via Pre-training Unidirectional Mamba](https://doi.org/10.1109/icnp61940.2024.10858569) | 2024 | IEEE 32nd International Conference on Network Protocols (ICNP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neural-Bayesian Program Learning for Few-shot Dialogue Intent Parsing](https://arxiv.org/abs/2410.06190) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Conformal Control for Time Series Forecasting](https://arxiv.org/abs/2412.18144) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Slot Interpreters: Grounding Object Semantics in Emergent Slot Representations](https://arxiv.org/abs/2403.07887) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neurocache: Efficient Vector Retrieval for Long-range Language Modeling](https://arxiv.org/abs/2407.02486) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NODE-Adapter: Neural Ordinary Differential Equations for Better Vision-Language Reasoning](https://arxiv.org/abs/2407.08672) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Non-negative Subspace Feature Representation for Few-shot Learning in Medical Imaging](https://arxiv.org/abs/2404.02656) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Npix2Cpix: A GAN-Based Image-to-Image Translation Network With Retrieval- Classification Integration for Watermark Retrieval From Historical Document Images](https://doi.org/10.1109/access.2024.3424662) | 2024 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Object Detection using Oriented Window Learning Vi-sion Transformer: Roadway Assets Recognition](https://arxiv.org/abs/2406.10712) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On-Chip Learning via Transformer In-Context Learning](https://arxiv.org/abs/2410.08711) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -118,6 +116,7 @@
 | [Self-Supervised Learning in Deep Networks: A Pathway to Robust Few-Shot Classification](https://arxiv.org/abs/2411.12151) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Supervised Skeleton-Based Action Representation Learning: A Benchmark and Beyond](https://arxiv.org/abs/2406.02978) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SELM: Enhancing Speech Emotion Recognition for Out-of-Domain Scenarios](https://arxiv.org/abs/2407.15300) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SEM-CLIP: Precise Few-Shot Learning for Nanoscale Defect Detection in Scanning Electron Microscope Image](https://doi.org/10.1145/3676536.3676752) | 2024 | Proceedings of the 43rd IEEE/ACM International Conference on Computer-Aided Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Semi-Supervised One-Shot Imitation Learning](https://arxiv.org/abs/2408.05285) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SGIA: Enhancing Fine-Grained Visual Classification with Sequence Generative Image Augmentation](https://arxiv.org/abs/2412.06138) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shopping MMLU: A Massive Multi-Task Online Shopping Benchmark for Large Language Models](https://arxiv.org/abs/2410.20745) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [WisPerMed at BioLaySumm: Adapting Autoregressive Large Language Models for Lay Summarization of Scientific Articles](https://arxiv.org/abs/2405.11950) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WisPerMed at &quot;Discharge Me!&quot;: Advancing Text Generation in Healthcare with Large Language Models, Dynamic Expert Selection, and Priming Techniques on MIMIC-IV](https://arxiv.org/abs/2405.11255) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [xCoT: Cross-lingual Instruction Tuning for Cross-lingual Chain-of-Thought Reasoning](https://arxiv.org/abs/2401.07037) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero-Shot Cross-Lingual Document-Level Event Causality Identification with Heterogeneous Graph Contrastive Transfer Learning](https://arxiv.org/abs/2403.02893) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

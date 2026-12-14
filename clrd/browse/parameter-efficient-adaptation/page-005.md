@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [How Finite-Rank Bottlenecks Shape the Low-Rank Adaptation Landscape](https://arxiv.org/abs/2610.23343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How LoRA Remembers? A Parametric Memory Law for LLM Finetuning](https://arxiv.org/abs/2605.30260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Many Ranks Does a Token Need? A Noise-Floor Squelch for Rank-One LoRA Experts](https://arxiv.org/abs/2610.19033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Meta-Learning Shapes LoRA Adapter Geometry in Speech Deepfake Detection](https://arxiv.org/abs/2607.22010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Measuring and Reducing Cross-Vendor Mismatch in Language Models](https://arxiv.org/abs/2610.05458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring consistency via ensemble margin and local prediction variability: Auditing decision systems in the presence of predictive multiplicity](https://arxiv.org/abs/2609.01397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mechanistically Eliciting Latent Behaviors in Language Models](https://arxiv.org/abs/2606.29604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mechanistically Guided LoRA Improves Paraphrase Consistency in Medical Vision-Language Models](https://arxiv.org/abs/2603.00148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

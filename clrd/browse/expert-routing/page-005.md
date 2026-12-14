@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EMO: Frustratingly Easy Progressive Training of Extendable MoE](https://arxiv.org/abs/2605.13247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EMO: Pretraining Mixture of Experts for Emergent Modularity](https://arxiv.org/abs/2605.06663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empathetic Motion Generation for Humanoid Educational Robots via Reasoning-Guided Vision--Language--Motion Diffusion Architecture](https://arxiv.org/abs/2603.18771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EMS-FL: Federated Tuning of Mixture-of-Experts in Satellite-Terrestrial Networks via Expert-Driven Model Splitting](https://arxiv.org/abs/2602.19485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [HARTS: A Prefix-Sharing Training System for Agentic RL with Hybrid-Attention Models](https://arxiv.org/abs/2608.28158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Harvesting Expert-Parallel Bubbles for Fine-Tuning](https://arxiv.org/abs/2611.24496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HBF Sucks? A Full-Stack Characterization of High-Bandwidth Flash for KV-Centric LLM Serving](https://arxiv.org/abs/2608.11668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HCRMap: Pressure-Aware Hot-Expert Residency Mapping for 3.5D MoE Chiplet Inference](https://arxiv.org/abs/2607.11586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

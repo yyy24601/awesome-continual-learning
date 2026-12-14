@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Pathology Foundation Models are Scanner Sensitive: Benchmark and Mitigation with Contrastive ScanGen Loss](https://arxiv.org/abs/2507.22092) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PeftCD: Leveraging Vision Foundation Models with Parameter-Efficient Fine-Tuning for Remote Sensing Change Detection](https://arxiv.org/abs/2509.09572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Per-Domain Generalizing Policies: On Validation Instances and Scaling Behavior](https://arxiv.org/abs/2505.00439) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Guided Image Dehazing Diffusion](https://arxiv.org/abs/2504.21385) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -54,7 +55,7 @@
 | [Rethinking Graph Out-Of-Distribution Generalization: A Learnable Random Walk Perspective](https://arxiv.org/abs/2505.05785) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Robustness in Machine Learning: A Posterior Agreement Approach](https://arxiv.org/abs/2503.16271) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Table Instruction Tuning](https://arxiv.org/abs/2501.14693) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking the Role of Operating Conditions for Learning-based Multi-condition Fault Diagnosis](https://arxiv.org/abs/2506.17740) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking the Role of Operating Conditions for Learning-based Multi-condition Fault Diagnosis](https://doi.org/10.1109/safeprocess67117.2025.11268179) | 2025 | CAA Symposium on Fault Detection, Supervision, and Safety for Technical Processes (SAFEPROCESS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Retro-Rank-In: A Ranking-Based Approach for Inorganic Materials Synthesis Planning](https://arxiv.org/abs/2502.04289) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REVEAL: Reasoning-Enhanced Forensic Evidence Analysis for Explainable AI-Generated Image Detection](https://arxiv.org/abs/2511.23158) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REVELIO: Universal Multimodal Task Load Estimation for Cross-Domain Generalization](https://doi.org/10.1080/10447318.2026.2766765) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -182,7 +183,6 @@
 | [TreeFedDG: Alleviating Global Drift in Federated Domain Generalization for Medical Image Segmentation](https://arxiv.org/abs/2510.18268) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trends and Challenges in Authorship Analysis: A Review of ML, DL, and LLM Approaches](https://arxiv.org/abs/2505.15422) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Two Facets of the Same Optimization Coin: Model Degradation and Representation Collapse in Graph Foundation Models](https://arxiv.org/abs/2509.08401) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UBMF: Uncertainty-Aware Bayesian Meta-Learning Framework for Fault Diagnosis with Imbalanced Industrial Data](https://arxiv.org/abs/2503.11774) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UCS: A Universal Model for Curvilinear Structure Segmentation](https://arxiv.org/abs/2504.04034) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ultralytics YOLO Evolution: An Overview of YOLO27, YOLO26, YOLO11, YOLOv8, and YOLOv5 Object Detectors for Computer Vision and Pattern Recognition](https://arxiv.org/abs/2510.09653) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Trajectory Prediction via Rule-Regularized Heteroscedastic Deep Classification](https://doi.org/10.15607/rss.2025.xxi.144) | 2025 | Robotics: Science and Systems XXI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-source Domain Adaptation for Semantic Segmentation](https://proceedings.neurips.cc/paper_files/paper/2019/hash/db9ad56c71619aeed9723314d1456037-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [PointDAN: A Multi-Scale 3D Domain Adaption Network for Point Cloud Representation](https://proceedings.neurips.cc/paper_files/paper/2019/hash/3341f6f048384ec73a7ba2e77d2db48b-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [CLDA: Contrastive Learning for Semi-Supervised Domain Adaptation](https://proceedings.neurips.cc/paper/2021/hash/288cd2567953f06e460a33951f55daaf-Abstract.html) | Unknown | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [Cross-domain Few-shot Object Detection with Multi-modal Textual Enrichment](https://doi.org/10.1007/s11263-026-02839-7) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -51,6 +52,7 @@
 | [SuperCM: Improving Semi-Supervised Learning and Domain Adaptation through differentiable clustering](https://doi.org/10.1016/j.patcog.2025.112117) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Target-specific Adaptation and Consistent Degradation Alignment for Cross-Domain Remaining Useful Life Prediction](https://doi.org/10.1109/tase.2025.3590839) | 2026 | IEEE Transactions on Automation Science and Engineering | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unsupervised domain adaptation for cross-modal volumetric medical image segmentation by synergistic alignment and decoupled learning](https://doi.org/10.1016/j.patcog.2026.114153) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [ViRefSAM: Visual Reference-Guided Segment Anything Model for Remote Sensing Segmentation](https://doi.org/10.1109/tgrs.2026.3659897) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VPRef: A Cross-Domain Benchmark for Referring Remote Sensing Image Segmentation](https://doi.org/10.1109/tgrs.2026.3757857) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-domain distillation for unsupervised domain adaptation with large vision-language models](https://doi.org/10.1016/j.patcog.2025.112985) | 2025 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Deep Joint Distribution Optimal Transport for Universal Domain Adaptation on Time Series](https://doi.org/10.1109/ijcnn64981.2025.11229152) | 2025 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -58,6 +60,7 @@
 | [Reinforced Domain Selection for Continuous Domain Adaptation](https://doi.org/10.1109/icassp49660.2025.10890287) | 2025 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Source-Free Time-Series Domain Adaptation With Prior Evaluation of Model Salience](https://doi.org/10.1109/tnnls.2025.3641830) | 2025 | TNNLS | B | — | Metadata verified | metadata_api |
 | [Source-free Video Domain Adaptation by Learning from Noisy Labels](https://doi.org/10.1016/j.patcog.2024.111328) | 2025 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Style Transfer with Diffusion Models for Synthetic-to-Real Domain Adaptation](https://doi.org/10.1016/j.cviu.2025.104445) | 2025 | Computer Vision and Image Understanding | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Unsupervised Domain Adaptation for Neural Networks via Moment Alignment](https://doi.org/10.1016/j.ins.2019.01.025) | 2019 | Information Sciences | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mind the Gap: Continuous Magnification Sampling for Pathology Foundation Models](https://doi.org/10.1016/j.media.2026.104327) | 2027 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Comprehensive Review of One-Pixel Attack: Research Status, Taxonomy, Applications, Regulation Policy and Future Directions](https://doi.org/10.1016/j.neucom.2026.134818) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
@@ -77,6 +80,7 @@
 | [SSMamba: A Self-Supervised Hybrid State Space Model for Pathological Image Classification](https://doi.org/10.1016/j.media.2026.104080) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TCSA-UDA: Text-Driven Cross-Semantic Alignment for Unsupervised Domain Adaptation in Medical Image Segmentation](https://doi.org/10.1016/j.neucom.2026.134808) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unsupervised Emotion Pattern Discovery in Long-Form Speech via Acoustic Clustering and Language Model Interpretation](https://doi.org/10.1007/s11042-026-21994-0) | 2026 | Multimedia Tools and Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [UP2D: Uncertainty-aware Progressive Pseudo-label Denoising for Source-Free Domain Adaptive Medical Image Segmentation](https://doi.org/10.1016/j.neucom.2026.132659) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A review of advancements in low-light image enhancement using deep learning](https://doi.org/10.1016/j.neucom.2025.131052) | 2025 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CLIP-aware Domain-Adaptive Super-Resolution](https://doi.org/10.1007/s00530-025-01849-8) | 2025 | Multimedia Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing maritime search and rescue: Incremental unsupervised domain adaptation with synthetic data and pseudo-labeling](https://doi.org/10.1016/j.eswa.2025.130864) | 2025 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [AutoAdapt: An Automated Domain Adaptation Framework for LLMs](https://arxiv.org/abs/2603.08181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoChecklist: Composable Pipelines for Checklist Generation and Scoring with LLM-as-a-Judge](https://arxiv.org/abs/2603.07019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated Analysis Framework for Multilingual Climate-Health Literature Based on Multi-Agent Large Language Model](https://arxiv.org/abs/2608.27998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automated assessment of outcome reporting bias and safety signals across clinical trials using a domain-adapted language model](https://arxiv.org/abs/2612.08747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automated Compliance Mapping in Cloud Security with Domain-Adapted Sentence Transformers](https://arxiv.org/abs/2607.06364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automated Regulatory Compliance Question Answering in Financial Services with Domain-Adapted Retrieval-Augmented Generation](https://arxiv.org/abs/2609.30009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automated rock joint trace mapping using a supervised learning model trained on synthetic data generated by parametric modelling](https://doi.org/10.1007/s00603-026-06119-1) | 2026 | Rock Mechanics and Rock Engineering | — | — | Metadata verified | metadata_api |

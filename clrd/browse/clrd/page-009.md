@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dynamic Few-Shot Visual Learning Without Forgetting](https://arxiv.org/abs/1804.09458) | 2018 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [End-to-End Incremental Learning](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Francisco_M._Castro_End-to-End_Incremental_Learning_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Fearnet: Brain-inspired model for incremental learning](https://arxiv.org/abs/1711.10563) | 2018 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Few-Shot Self Reminder to Overcome Catastrophic Forgetting](https://arxiv.org/abs/1812.00543) | 2018 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
@@ -152,6 +153,7 @@
 | [CGoFed: Constrained Gradient Optimization Strategy for Federated Class Incremental Learning](https://doi.org/10.1109/tkde.2025.3544605) | 2025 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | metadata_api |
 | [Continuous Learning for Children&#x27;s ASR: Overcoming Catastrophic Forgetting with Elastic Weight Consolidation and Synaptic Intelligence](https://doi.org/10.21437/interspeech.2025-2393) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CorpusBrain++: A Continual Generative Pre-Training Framework for Knowledge-Intensive Language Tasks](https://arxiv.org/abs/2402.16767) | 2025 | TOIS | A | — | Metadata verified | curated_label |
+| [Decoupled Prototype Learning for Reliable Test-Time Adaptation](https://doi.org/10.1109/tmm.2025.3535400) | 2025 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Matching to Generation: A Survey on Generative Information Retrieval](https://arxiv.org/abs/2404.14851) | 2025 | TOIS | A | — | Metadata verified | curated_label |
 | [HiDe-PET: Continual Learning via Hierarchical Decomposition of Parameter-Efficient Tuning](https://arxiv.org/abs/2407.05229) | 2025 | TPAMI | A | — | Metadata verified | curated_label |
 | [Listen, Analyze, and Adapt to Learn New Attacks: An Exemplar-Free Class Incremental Learning Method for Audio Deepfake Source Tracing](https://doi.org/10.21437/interspeech.2025-16) | 2025 | INTERSPEECH | B | A | Metadata verified | curated_label |
@@ -186,7 +188,7 @@
 | [Few-Shot Keyword-Incremental Learning with Total Calibration](https://doi.org/10.21437/interspeech.2024-1823) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Fully Few-shot Class-incremental Audio Classification Using Expandable Dual-embedding Extractor](https://doi.org/10.21437/interspeech.2024-1758) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Hierarchical Augmentation and Distillation for Class Incremental Audio-Visual Video Recognition](https://arxiv.org/abs/2401.06287) | 2024 | TPAMI | A | — | Metadata verified | curated_label |
-| [InsCL: A Data-efficient Continual Learning Paradigm for Fine-tuning Large Language Models with Instructions](https://arxiv.org/abs/2403.11435) | 2024 | NAACL | B | A | Metadata verified | curated_label |
+| [InsCL: A Data-efficient Continual Learning Paradigm for Fine-tuning Large Language Models with Instructions](https://doi.org/10.18653/v1/2024.naacl-long.37) | 2024 | NAACL | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Kaizen: Practical self-supervised continual learning with continual fine-tuning](https://arxiv.org/abs/2303.17235) | 2024 | WACV | — | A | Metadata verified | curated_label |
 | [Lifelong Learning MOS Prediction for Synthetic Speech Quality Evaluation](https://doi.org/10.21437/interspeech.2024-959) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [Online Class-Incremental Learning For Real-World Food Image Classification](https://arxiv.org/abs/2301.05246) | 2024 | WACV | — | A | Metadata verified | curated_label |
@@ -202,5 +204,3 @@
 | [Evolve: Enhancing Unsupervised Continual Learning With Multiple Experts](https://openaccess.thecvf.com/content/WACV2024/html/Yu_Evolve_Enhancing_Unsupervised_Continual_Learning_With_Multiple_Experts_WACV_2024_paper.html) | 2024 | WACV | — | A | Candidate | curated_label |
 | [InfoUCL: Learning Informative Representations for Unsupervised Continual Learning](https://ieeexplore.ieee.org/document/10553275) | 2024 | TMM | A | — | Candidate | curated_label |
 | [Plasticity-Optimized Complementary Networks for Unsupervised Continual](https://arxiv.org/abs/2309.06086) | 2024 | WACV | — | A | Conflict | curated_label |
-| [Adapter-Based Extension of Multi-Speaker Text-to-Speech Model for New Speakers](https://doi.org/10.21437/interspeech.2023-2313) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |
-| [Adapter Incremental Continual Learning of Efficient Audio Spectrogram Transformers](https://doi.org/10.21437/interspeech.2023-1189) | 2023 | INTERSPEECH | B | A | Metadata verified | metadata_api |

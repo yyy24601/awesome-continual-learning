@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [IntentRec: Predicting User Session Intent with Hierarchical Multi-Task Learning](https://arxiv.org/abs/2408.05353) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interact with me: Joint Egocentric Forecasting of Intent to Interact, Attitude and Social Actions](https://arxiv.org/abs/2412.16698) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InternLM-Math: Open Math Large Language Models Toward Verifiable Reasoning](https://arxiv.org/abs/2402.06332) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpetable Target-Feature Aggregation for Multi-Task Learning based on Bias-Variance Analysis](https://arxiv.org/abs/2406.07991) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interplay of Machine Translation, Diacritics, and Diacritization](https://arxiv.org/abs/2404.05943) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -33,7 +35,6 @@
 | [Leveraging Weak Supervision for Cell Localization in Digital Pathology Using Multitask Learning and Consistency Loss](https://arxiv.org/abs/2412.15392) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LibMOON: A Gradient-based MultiObjective OptimizatioN Library in PyTorch](https://arxiv.org/abs/2409.02969) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lifelong Reinforcement Learning via Neuromodulation](https://arxiv.org/abs/2408.08446) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LIMT: Language-Informed Multi-Task Visual World Models](https://arxiv.org/abs/2407.13466) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LinkedIn Post Embeddings: Industrial Scale Embedding Generation and Usage across LinkedIn](https://arxiv.org/abs/2405.11344) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LiSD: An Efficient Multi-Task Learning Framework for LiDAR Segmentation and Detection](https://arxiv.org/abs/2406.07023) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Location-guided Head Pose Estimation for Fisheye Image](https://arxiv.org/abs/2402.18320) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -122,7 +123,6 @@
 | [Multi-task learning via robust regularized clustering with non-convex group penalties](https://arxiv.org/abs/2404.03250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning with LLMs for Implicit Sentiment Analysis: Data-level and Task-level Automatic Weight Learning](https://arxiv.org/abs/2412.09046) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning with Multi-Task Optimization](https://arxiv.org/abs/2403.16162) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-task Magnetic Resonance Imaging Reconstruction using Meta-learning](https://arxiv.org/abs/2403.19966) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Multi-Fidelity Learning of Properties for Energetic Materials](https://arxiv.org/abs/2408.14488) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Neural Networks for Pain Intensity Estimation using Electrocardiogram and Demographic Factors](https://doi.org/10.1007/978-3-031-37496-8_17) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Representation Learning for Mixed Integer Linear Programming](https://arxiv.org/abs/2412.14409) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

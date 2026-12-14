@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Robust COVID-19 Detection from Cough Sounds using Deep Neural Decision Tree and Forest: A Comprehensive Cross-Datasets Evaluation](https://doi.org/10.1016/j.eswa.2026.131235) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Robust multi-task boosting using clustering and local ensembling](https://doi.org/10.1016/j.neucom.2026.134327) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TabNSA: Native Sparse Attention for Efficient Tabular Data Learning](https://doi.org/10.1016/j.neucom.2026.132928) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Tackling Small Sample Survival Analysis via Transfer Learning: A Study of Colorectal Cancer Prognosis](https://doi.org/10.1016/j.artmed.2026.103426) | 2026 | Artificial Intelligence in Medicine | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Universal Embedding Function for Traffic Classification via QUIC Domain Recognition Pretraining: A Transfer Learning Success](https://doi.org/10.1109/tnsm.2025.3642984) | 2026 | IEEE Transactions on Network and Service Management | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [BruNet: A Cross-Domain Transfer Framework for Bruise Segmentation](https://arxiv.org/abs/2609.11463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Budgeted Subset Selection with a Transferable Learned Value Model](https://arxiv.org/abs/2611.27751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Budget-Xfer: Budget-Constrained Source Language Selection for Cross-Lingual Transfer to African Languages](https://arxiv.org/abs/2603.27651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building2Building: A Large Scale Benchmark for Generalizable Real-World Reinforcement Learning](https://arxiv.org/abs/2607.16534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BuilDyn: Excitation-Driven Data Generation for Building Thermal Dynamics Modeling and Control](https://arxiv.org/abs/2605.29849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

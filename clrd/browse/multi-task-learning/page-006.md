@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Task Learning with Feature-Similarity Laplacian Graphs for Predicting Alzheimer&#x27;s Disease Progression](https://doi.org/10.1109/bibm66473.2025.11357078) | 2025 | IEEE International Conference on Bioinformatics and Biomedicine (BIBM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Task Learning with Multi-Annotation Triplet Loss for Improved Object Detection](https://doi.org/10.1109/igarss55030.2025.11242980.) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multitask LSTM for Arboviral Outbreak Prediction Using Public Health Data](https://arxiv.org/abs/2505.04566) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-task Magnetic Resonance Imaging Reconstruction using Meta-learning](https://doi.org/10.1016/j.mri.2024.110278) | 2025 | Magnetic Resonance Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Task Multi-Agent Reinforcement Learning via Skill Graphs](https://arxiv.org/abs/2507.06690) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multitask Multimodal Self-Supervised Learning for Medical Images](https://arxiv.org/abs/2510.23325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Offline Reinforcement Learning for Online Advertising in Recommender Systems](https://doi.org/10.1145/3711896.3737250) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Online Learning for Probabilistic Load Forecasting](https://arxiv.org/abs/2502.04163) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -127,7 +132,7 @@
 | [Supervised Learning with Evolving Tasks and Performance Guarantees](https://arxiv.org/abs/2501.05089) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SuRe: Surprise-Driven Prioritised Replay for Continual LLM Learning](https://arxiv.org/abs/2511.22367) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Surgical Video Understanding with Label Interpolation](https://arxiv.org/abs/2509.18802) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SwasthLLM: a Unified Cross-Lingual, Multi-Task, and Meta-Learning Zero-Shot Framework for Medical Diagnosis Using Contrastive Representations](https://arxiv.org/abs/2509.20567) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SwasthLLM: a Unified Cross-Lingual, Multi-Task, and Meta-Learning Zero-Shot Framework for Medical Diagnosis Using Contrastive Representations](https://doi.org/10.1109/bigdata66926.2025.11401675) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SwitchVLA: Execution-Aware Task Switching for Vision-Language-Action Models](https://arxiv.org/abs/2506.03574) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Symbiotic Cooperation for Web Agents: Harnessing Complementary Strengths of Large and Small LLMs](https://arxiv.org/abs/2502.07942) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TabMixNN: A Unified Deep Learning Framework for Structural Mixed Effects Modeling on Tabular Data](https://arxiv.org/abs/2512.23787) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Zero-shot Load Forecasting for Integrated Energy Systems: A Large Language Model-based Framework with Multi-task Learning](https://arxiv.org/abs/2502.16896) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D Object Visibility Prediction in Autonomous Driving](https://arxiv.org/abs/2403.03681) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [7th ABAW Competition: Multi-Task Learning and Compound Expression Recognition](https://arxiv.org/abs/2407.03835) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Case Study on Context-Aware Neural Machine Translation with Multi-Task Learning](https://arxiv.org/abs/2407.03076) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Accent Conversion with Articulatory Representations](https://arxiv.org/abs/2406.05947) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Accurate and Data-Efficient Micro-XRD Phase Identification Using Multi-Task Learning: Application to Hydrothermal Fluids](https://arxiv.org/abs/2403.10042) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Collaborative Content Moderation Framework for Toxicity Detection based on Conformalized Estimates of Annotation Disagreement](https://doi.org/10.1016/j.neucom.2025.130542) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [A Comparative Study on Multi-task Uncertainty Quantification in Semantic Segmentation and Monocular Depth Estimation](https://arxiv.org/abs/2405.17097) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

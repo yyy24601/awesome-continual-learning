@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Full-waveform variational inference with full common-image gathers and diffusion network](https://arxiv.org/abs/2504.15289) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gaussian Process Tilted Nonparametric Density Estimation using Fisher Divergence Score Matching](https://arxiv.org/abs/2504.03485) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gaussian Variational Inference with Non-Gaussian Factors for State Estimation: A UWB Localization Case Study](https://doi.org/10.1109/lra.2026.3653370) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Guarantees for Variational Inference in the Presence of Even and Elliptical Symmetry](https://arxiv.org/abs/2511.01064) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Uncertainty of Network Topology with Applications to Out-of-Distribution Detection](https://arxiv.org/abs/2511.18813) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Preserving QBNNs: Multi-Level Quantization of SVI-Based Bayesian Neural Networks for Image Classification](https://arxiv.org/abs/2512.10602) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty quantification for mixed membership in multilayer networks with degree heterogeneity using Gaussian variational inference](https://arxiv.org/abs/2512.08146) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty quantification of neural network models of evolving processes via Langevin sampling](https://arxiv.org/abs/2504.14854) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

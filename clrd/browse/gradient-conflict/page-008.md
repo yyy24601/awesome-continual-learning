@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VORTEX: Aligning Task Utility and Human Preferences through LLM-Guided Reward Shaping](https://arxiv.org/abs/2509.16399) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Warm-starting Strategies in Scalarization Methods for Multi-Objective Optimization](https://arxiv.org/abs/2507.21933) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wav2Arrest 2.0: Long-Horizon Cardiac Arrest Prediction with Time-to-Event Modeling, Identity-Invariance, and Pseudo-Lab Alignment](https://arxiv.org/abs/2509.21695) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weak Pareto Boundary: The Achilles&#x27; Heel of Evolutionary Multi-Objective Optimization](https://doi.org/10.1109/tevc.2025.3646963) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -121,7 +122,6 @@
 | [Multi-objective Optimization for Multi-UAV-assisted Mobile Edge Computing](https://arxiv.org/abs/2404.15292) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-objective Optimization of Cognitive Radio Networks](https://doi.org/10.1016/j.comnet.2020.107651) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Optimization of Consumer Group Autoscaling in Message Broker Systems](https://arxiv.org/abs/2402.06085) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective Optimization Using Adaptive Distributed Reinforcement Learning](https://doi.org/10.1109/tits.2024.3378007) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning with Multi-Task Optimization](https://arxiv.org/abs/2403.16162) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Noise-Aware and Equitable Urban Air Traffic Management: An Optimization Approach](https://arxiv.org/abs/2401.00806) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Non-unique detailed constructions of Curzon-Ahlborn cycle on thermodynamic plane](https://arxiv.org/abs/2403.10743) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

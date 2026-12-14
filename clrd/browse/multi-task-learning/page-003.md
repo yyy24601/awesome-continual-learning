@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FUN: A Focal U-Net Combining Reconstruction and Object Detection for Snapshot Spectral Imaging](https://arxiv.org/abs/2604.27653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FusionMMT: A Unified Multimodal and Multitask Learning Framework for Nuclear Fusion](https://arxiv.org/abs/2609.26095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GCond: Gradient Conflict Resolution via Accumulation-based Stabilization for Large-Scale Multi-Task Learning](https://doi.org/10.1109/access.2026.3673372) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Generalizable Multi-Task Learning for Wireless Networks Using Prompt Decision Transformers](https://arxiv.org/abs/2606.04328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Evolutionary Design of Voxel-Based Soft Robots with Provable Optimality](https://arxiv.org/abs/2609.29491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeoFormer: A Lightweight Swin Transformer for Joint Building Height and Footprint Estimation from Sentinel Imagery](https://arxiv.org/abs/2602.09932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Glass Surface Detection Grounded in 3D Visual Geometry](https://arxiv.org/abs/2608.26752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Teaching a Robot Dog New Tricks: Diverse Quadruped Skills via Combined Reinforcement and Imitation Learning with Adversarial Task Selection](https://arxiv.org/abs/2610.10601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teaching Robots to Interpret Social Interactions through Lexically-guided Dynamic Graph Learning](https://arxiv.org/abs/2604.10895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TempoNet: Learning Realistic Communication and Timing Patterns for Network Traffic Simulation](https://doi.org/10.1109/acsac67867.2025.00097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporally Consistent Label Interpolation for Robust Surgical Multi-Task Learning under Challenging Conditions](https://arxiv.org/abs/2606.26634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Bell Boundary of Shared Representations](https://arxiv.org/abs/2610.16828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Geometry of Multitask Learning: Sharp Rates for Shared Subspace Estimation](https://arxiv.org/abs/2610.40713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Information-Theoretic Benefit of Shared Representations under Orthogonality Constraints](https://arxiv.org/abs/2606.16028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

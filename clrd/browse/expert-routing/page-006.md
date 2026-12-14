@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HCRMap: Pressure-Aware Hot-Expert Residency Mapping for 3.5D MoE Chiplet Inference](https://arxiv.org/abs/2607.11586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HD-DinoMoE: A Class-Aware Hierarchical Dual Mixture-of-Experts Network for Scleral Anomaly Segmentation in Complex Acquisition Scenarios](https://arxiv.org/abs/2606.04888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HealthRouter: Routing Each Image to the Right Collection of Expert Models](https://arxiv.org/abs/2612.03678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HEBATRON: A Hebrew-Specialized Open-Weight Mixture-of-Experts Language Model](https://arxiv.org/abs/2605.11255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Machine Learning Interatomic Potentials: Advancing Open-Source Software for Efficient and Scalable Molecular Simulation](https://arxiv.org/abs/2605.22698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mach-Mind-4-Flash Technical Report](https://arxiv.org/abs/2607.09375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MACRO: Markov Chain Routing of Transformer Layers](https://arxiv.org/abs/2608.05872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Making MoE-based LLM Inference Resilient with Tarragon](https://arxiv.org/abs/2601.01310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

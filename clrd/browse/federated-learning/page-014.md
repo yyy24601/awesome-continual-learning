@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The More is not the Merrier: Investigating the Effect of Client Size on Federated Learning](https://arxiv.org/abs/2504.08198) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Other Side of the Coin: Unveiling the Downsides of Model Aggregation in Federated Learning from a Layer-peeled Perspective](https://arxiv.org/abs/2502.03231) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Robustness of Spiking Neural Networks in Federated Learning with Compression Against Non-omniscient Byzantine Attacks](https://doi.org/10.1109/vtc2025-spring65109.2025.11174863) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Transition from Centralized Machine Learning to Federated Learning for Mental Health in Education: A Survey of Current Methods and Future Directions](https://arxiv.org/abs/2501.11714) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -42,7 +43,7 @@
 | [Unveiling Client Privacy Leakage from Public Dataset Usage in Federated Distillation](https://arxiv.org/abs/2502.08001) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Update Estimation and Scheduling for Over-the-Air Federated Learning with Energy Harvesting Devices](https://doi.org/10.1109/iccworkshops67674.2025.11162338) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Use of Air Quality Sensor Network Data for Real-time Pollution-Aware POI Suggestion](https://arxiv.org/abs/2502.09155) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [User Behavior Analysis in Privacy Protection with Large Language Models: A Study on Privacy Preferences with Limited Data](https://arxiv.org/abs/2505.06305) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [User Behavior Analysis in Privacy Protection with Large Language Models: A Study on Privacy Preferences with Limited Data](https://doi.org/10.1109/icahn67688.2025.00020) | 2025 | International Conference on Artificial Intelligence, Human-Computer Interaction and Natural Language Processing (ICAHN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Using Federated Machine Learning in Predictive Maintenance of Jet Engines](https://arxiv.org/abs/2502.05321) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VerifBFL: Leveraging zk-SNARKs for A Verifiable Blockchained Federated Learning](https://arxiv.org/abs/2501.04319) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vertical Federated Continual Learning via Evolving Prototype Knowledge](https://arxiv.org/abs/2502.09152) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -89,7 +90,6 @@
 | [FedBiOT: LLM Local Fine-tuning in Federated Learning without Full Model](https://arxiv.org/abs/2406.17706) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FeDeRA:Efficient Fine-tuning of Language Models in Federated Learning Leveraging Weight Decomposition](https://arxiv.org/abs/2404.18848) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Data-Efficient Instruction Tuning for Large Language Models](https://arxiv.org/abs/2410.10926) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Domain Generalization via Prompt Learning and Aggregation](https://arxiv.org/abs/2411.10063) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated LoRA with Sparse Communication](https://arxiv.org/abs/2406.05233) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedHPL: Efficient Heterogeneous Federated Learning with Prompt Tuning and Logit Distillation](https://arxiv.org/abs/2405.17267) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedLPPA: Learning Personalized Prompt and Aggregation for Federated Weakly-supervised Medical Image Segmentation](https://arxiv.org/abs/2402.17502) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Reinforcement Learning for Scalable and Trustworthy Intelligent Systems](https://arxiv.org/abs/2605.08378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relative-Error Composite Federated Optimization with One Server-Side Proximal Step per Round](https://arxiv.org/abs/2611.04448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reliable Federated TinyML Deployment for IoT Security](https://arxiv.org/abs/2609.27202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Replacing Parameters with Preferences: Federated Alignment of Heterogeneous Vision-Language Models](https://arxiv.org/abs/2605.03426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [The Role of Artificial Intelligence in the SKA Era](https://arxiv.org/abs/2606.28493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Three Birds, One Stone: Solving the Communication-Memory-Privacy Trilemma in LLM Fine-tuning Over Wireless Networks with Zeroth-Order Optimization](https://arxiv.org/abs/2604.12401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TIGER: Inverting Transformer Gradients via Embedding-Subspace Distance Optimization](https://arxiv.org/abs/2606.18312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tiny Collaborative Inference for Occlusion-Robust Object Detection](https://arxiv.org/abs/2606.02894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

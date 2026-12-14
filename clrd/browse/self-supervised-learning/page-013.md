@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [NanoHTNet: Nano Human Topology Network for Efficient 3D Human Pose Estimation](https://doi.org/10.1109/tip.2025.3608662.) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [neuro2voc: Decoding Vocalizations from Neural Activity](https://arxiv.org/abs/2502.07800) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Noise-Robust Target-Speaker Voice Activity Detection Through Self-Supervised Pretraining](https://arxiv.org/abs/2501.03184) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NVS-SQA: Exploring Self-Supervised Quality Representation Learning for Neurally Synthesized Scenes without References](https://arxiv.org/abs/2501.06488) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Continual Learning: A Systematic Literature Review of Approaches, Challenges, and Benchmarks](https://arxiv.org/abs/2501.04897) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -20,7 +22,6 @@
 | [Reframing Dense Action Detection (RefDense): A Paradigm Shift in Problem Solving &amp; a Novel Optimization Strategy](https://arxiv.org/abs/2501.18509) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reliable Pseudo-labeling via Optimal Transport with Attention for Short Text Clustering](https://arxiv.org/abs/2501.15194) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Learning of Lab Values via Masked AutoEncoders](https://arxiv.org/abs/2501.02648) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking the Sample Relations for Few-Shot Classification](https://arxiv.org/abs/2501.13418) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Retrievals Can Be Detrimental: Unveiling the Backdoor Vulnerability of Retrieval-Augmented Diffusion Models](https://arxiv.org/abs/2501.13340) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revolutionizing Encrypted Traffic Classification with MH-Net: A Multi-View Heterogeneous Graph Model](https://arxiv.org/abs/2501.03279) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Single Object Tracking in LiDAR Point Clouds under Adverse Weather Conditions](https://arxiv.org/abs/2501.07133) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -43,7 +44,6 @@
 | [TACLR: A Scalable and Efficient Retrieval-based Method for Industrial Product Attribute Value Identification](https://arxiv.org/abs/2501.03835) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TACTIC: Task-Agnostic Contrastive pre-Training for Inter-Agent Communication](https://arxiv.org/abs/2501.02174) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TCMM: Token Constraint and Multi-Scale Memory Bank of Contrastive Learning for Unsupervised Person Re-identification](https://arxiv.org/abs/2501.09044) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temperature-Free Loss Function for Contrastive Learning](https://arxiv.org/abs/2501.17683) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$\texttt{InfoHier}$: Hierarchical Information Extraction via Encoding and Embedding](https://arxiv.org/abs/2501.08717) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards a Generalizable Speech Marker for Parkinson&#x27;s Disease Diagnosis](https://arxiv.org/abs/2501.03581) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Automated Self-Supervised Learning for Truly Unsupervised Graph Anomaly Detection](https://arxiv.org/abs/2501.14694) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

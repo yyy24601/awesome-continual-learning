@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Analysis of Various Manipulator Configurations Based on Multi-Objective Black-Box Optimization](https://doi.org/10.1080/01691864.2025.2607670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Educated Guess: Deriving Statistically Aligned Gradient Estimates for Zeroth-Order Optimisation](https://arxiv.org/abs/2611.08712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Efficient Evolutionary Algorithm for Few-for-Many Optimization](https://doi.org/10.1109/jas.2026.125852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Evolutionary Algorithm with Probabilistic Annealing for Large-scale Sparse Multi-objective Optimization](https://arxiv.org/abs/2603.11874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Fast optics-based modeling enabling large-scale optimization of the H4 and M2 beamlines in the CERN SPS North Area](https://arxiv.org/abs/2607.28370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feasibility Restoration under Conflicting STL Specifications with Pareto-Optimal Refinement](https://arxiv.org/abs/2603.06947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FederatedFactory: Generative One-Shot Learning for Extremely Non-IID Distributed Scenarios](https://arxiv.org/abs/2603.16370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedeRICo: Federated Region-Influenced Coupling for Traffic Flow Prediction](https://arxiv.org/abs/2609.20026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

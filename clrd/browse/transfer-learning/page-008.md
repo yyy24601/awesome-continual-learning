@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TransHands: Repurposing Human Pose Encoders as Hand Pose Encoders](https://arxiv.org/abs/2608.22341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Triangular Consistency as a Universal Constraint for Learning Optical Flow](https://arxiv.org/abs/2606.19938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TriDeliver: Cooperative Air-Ground Instant Delivery with UAVs, Couriers, and Crowdsourced Ground Vehicles](https://arxiv.org/abs/2604.09049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tri-Efficient Transfer Learning for Point Cloud Videos](https://arxiv.org/abs/2606.24175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TRN-R1-Zero: Text-rich Network Reasoning via LLMs with Reinforcement Learning Only](https://arxiv.org/abs/2604.19070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [BeST -- A Novel Source Selection Metric for Transfer Learning](https://arxiv.org/abs/2501.10933) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond English: Evaluating Automated Measurement of Moral Foundations in Non-English Discourse with a Chinese Case Study](https://doi.org/10.1609/icwsm.v20i1.42650) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Glucose-Only Assessment: Advancing Nocturnal Hypoglycemia Prediction in Children with Type 1 Diabetes](https://arxiv.org/abs/2504.09299) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Vanilla Fine-Tuning: Leveraging Multistage, Multilingual, and Domain-Specific Methods for Low-Resource Machine Translation](https://arxiv.org/abs/2503.22582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bias and Generalizability of Foundation Models across Datasets in Breast Mammography](https://arxiv.org/abs/2505.10579) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

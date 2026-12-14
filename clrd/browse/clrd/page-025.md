@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HERO: Preserving Structure and Semantics in Heterogeneous Continual Graph Learning](https://arxiv.org/abs/2505.17458) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Heterogeneous Adaptive Policy Optimization: Tailoring Optimization to Every Token&#x27;s Nature](https://arxiv.org/abs/2509.16591) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Hey, That&#x27;s My Data! Token-Only Dataset Inference in Large Language Models](https://arxiv.org/abs/2506.06057) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [HiCoLoRA: Addressing Context-Prompt Misalignment via Hierarchical Collaborative LoRA for Zero-Shot DST](https://arxiv.org/abs/2509.19742) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Hierarchical Bayesian estimation for continual learning during model-informed precision dosing](https://arxiv.org/abs/2505.20240) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Hierarchical Neural Collapse Detection Transformer for Class Incremental Object Detection](https://arxiv.org/abs/2506.08562) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Hierarchical Reinforcement Learning Framework for Adaptive Walking Control Using General Value Functions of Lower-Limb Sensor Signals](https://arxiv.org/abs/2507.16983) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Hierarchical Semantic Tree Anchoring for CLIP-Based Class-Incremental Learning](https://arxiv.org/abs/2511.15633) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Hierarchical Task Decomposition for Execution Monitoring and Error Recovery: Understanding the Rationale Behind Task Demonstrations](https://arxiv.org/abs/2505.04565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [High-dimensional Asymptotics of Generalization Performance in Continual Ridge Regression](https://arxiv.org/abs/2508.15494) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [High-Precision and High-Efficiency Trajectory Tracking for Excavators Based on Closed-Loop Dynamics](https://arxiv.org/abs/2509.17387) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [High Semantic Features for the Continual Learning of Complex Emotions: a Lightweight Solution](https://arxiv.org/abs/2510.13534) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [HMVLM: Human Motion-Vision-Lanuage Model via MoE LoRA](https://arxiv.org/abs/2511.01463) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Holistic Continual Learning under Concept Drift with Adaptive Memory Realignment](https://arxiv.org/abs/2507.02310) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -193,14 +204,3 @@
 | [Low-Resource Domain Adaptation for Speech LLMs via Text-Only Fine-Tuning](https://arxiv.org/abs/2506.05671) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LSEBMCL: A Latent Space Energy-Based Model for Continual Learning](https://arxiv.org/abs/2501.05495) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LTLZinc: a Benchmarking Framework for Continual Learning and Neuro-Symbolic Temporal Reasoning](https://arxiv.org/abs/2507.17482) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LVP-CLIP: Revisiting CLIP for Continual Learning with Label Vector Pool](https://arxiv.org/abs/2412.05840) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [M2RU: Memristive Minion Recurrent Unit for On-Chip Continual Learning at the Edge](https://arxiv.org/abs/2512.17299) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [M3S-UPD: Efficient Multi-Stage Self-Supervised Learning for Fine-Grained Encrypted Traffic Classification with Unknown Pattern Discovery](https://arxiv.org/abs/2505.21462) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MACE: A Hybrid LLM Serving System with Colocated SLO-aware Continuous Retraining Alignment](https://arxiv.org/abs/2510.03283) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MAC-Gaze: Motion-Aware Continual Calibration for Mobile Gaze Tracking](https://arxiv.org/abs/2505.22769) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MachineLearningLM: Scaling Many-shot In-context Learning via Continued Pretraining](https://arxiv.org/abs/2509.06806) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MADAR: Efficient Continual Learning for Malware Analysis with Distribution-Aware Replay](https://arxiv.org/abs/2502.05760) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MaintaAvatar: A Maintainable Avatar Based on Neural Radiance Fields by Continual Learning](https://arxiv.org/abs/2502.02372) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Making VLMs More Robot-Friendly: Self-Critical Distillation of Low-Level Procedural Reasoning](https://arxiv.org/abs/2507.08224) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [MalCL: Leveraging GAN-Based Generative Replay to Combat Catastrophic Forgetting in Malware Classification](https://arxiv.org/abs/2501.01110) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ManufactuBERT: Efficient Continual Pretraining for Manufacturing](https://arxiv.org/abs/2511.05135) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

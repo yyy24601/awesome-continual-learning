@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Variational inference and density estimation with non-negative tensor of hierarchical tucker format](https://arxiv.org/abs/2606.23949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference for Bayesian MIDAS Regression](https://arxiv.org/abs/2602.19610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference for Bird&#x27;s Eye View Segmentation in Autonomous Driving](https://arxiv.org/abs/2607.14710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference for Evidential Deep Learning](https://arxiv.org/abs/2605.26477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [From Deep Additive Kernel Learning to Last-Layer Bayesian Neural Networks via Induced Prior Approximation](https://arxiv.org/abs/2502.10540) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Overfitting to Reliability: Introducing the Hierarchical Approximate Bayesian Neural Network](https://arxiv.org/abs/2512.13111) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Tail Universality to Bernstein-von Mises: A Unified Statistical Theory of Semi-Implicit Variational Inference](https://arxiv.org/abs/2512.06107) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Full-waveform variational inference with full common-image gathers and diffusion network](https://arxiv.org/abs/2504.15289) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

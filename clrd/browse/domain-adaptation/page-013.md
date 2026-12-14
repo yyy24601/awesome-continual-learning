@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Synthetic Data for Robust Runway Detection](https://doi.org/10.1007/978-3-032-04968-1_25) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synthetic Data Matters: Re-training with Geo-typical Synthetic Labels for Building Detection](https://arxiv.org/abs/2507.16657) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synthetic Industrial Object Detection: GenAI vs. Feature-Based Methods](https://arxiv.org/abs/2511.23241) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synthetic-to-Real Camouflaged Object Detection](https://doi.org/10.1145/3746027.3755461) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [System Report for CCL25-Eval Task 10: Prompt-Driven Large Language Model Merge for Fine-Grained Chinese Hate Speech Detection](https://arxiv.org/abs/2512.09563) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -89,7 +91,6 @@
 | [Unsupervised Domain Adaptation with Dynamic Clustering and Contrastive Refinement for Gait Recognition](https://arxiv.org/abs/2501.16608) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Robust Domain Adaptation: Paradigm, Theory and Algorithm](https://arxiv.org/abs/2511.11009) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Source-Free Ranking of Biomedical Segmentation Models Under Distribution Shift](https://arxiv.org/abs/2503.00450) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UP2D: Uncertainty-aware Progressive Pseudo-label Denoising for Source-Free Domain Adaptive Medical Image Segmentation](https://arxiv.org/abs/2510.26826) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UrzaGPT: LoRA-Tuned Large Language Models for Card Selection in Collectible Card Games](https://arxiv.org/abs/2508.08382) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UWarp: A Whole Slide Image Registration Pipeline to Characterize Scanner-Induced Local Domain Shift](https://arxiv.org/abs/2503.20653) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VaCDA: Variational Contrastive Alignment-based Scalable Human Activity Recognition](https://doi.org/10.1109/icmla66185.2025.00160) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -103,7 +104,6 @@
 | [Video-Skill-CoT: Skill-based Chain-of-Thoughts for Domain-Adaptive Video Reasoning](https://arxiv.org/abs/2506.03525) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViLAaD: Enhancing &quot;Attracting and Dispersing&#x27;&#x27; Source-Free Domain Adaptation with Vision-and-Language Model](https://arxiv.org/abs/2503.23529) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VirDA: Reusing Backbone for Unsupervised Domain Adaptation with Visual Reprogramming](https://arxiv.org/abs/2510.01660) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViRefSAM: Visual Reference-Guided Segment Anything Model for Remote Sensing Segmentation](https://arxiv.org/abs/2507.02294) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Virtual Decision Boundary with Complementary Feature Alignment for Continual Test-Time Adaptation](https://doi.org/10.1109/icvrv67992.2025.00096) | 2025 | International Conference on Virtual Reality and Visualization | — | — | Metadata verified | metadata_api |
 | [VisCoP: Visual Probing for Video Domain Adaptation of Vision Language Models](https://arxiv.org/abs/2510.13808) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision-aware Multimodal Prompt Tuning for Uploadable Multi-source Few-shot Domain Adaptation](https://arxiv.org/abs/2503.06106) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -132,7 +132,7 @@
 | [YOLO-APD: Enhancing YOLOv8 for Robust Pedestrian Detection on Complex Road Geometries](https://doi.org/10.14445/22312803/ijctt-v73i6p108) | 2025 | International Journal of Computer Trends and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [You Only Crash Once v2: Perceptually Consistent Strong Features for One-Stage Domain Adaptive Detection of Space Terrain](https://arxiv.org/abs/2501.13725) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [zERExtractor:An Automated Platform for Enzyme-Catalyzed Reaction Data Extraction from Scientific Literature](https://arxiv.org/abs/2508.09995) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ZeroLog: Zero-Label Generalizable Cross-System Log-based Anomaly Detection](https://arxiv.org/abs/2511.05862) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ZeroLog: Zero-Label Generalizable Cross-System Log-based Anomaly Detection](https://doi.org/10.1109/issre66568.2025.00018) | 2025 | IEEE 36th International Symposium on Software Reliability Engineering (ISSRE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Zero-Shot Contextual Embeddings via Offline Synthetic Corpus Generation](https://arxiv.org/abs/2506.23662) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero Shot Domain Adaptive Semantic Segmentation by Synthetic Data Generation and Progressive Adaptation](https://arxiv.org/abs/2508.03300) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Shot Segmentation through Prototype-Guidance for Multi-Label Plant Species Identification](https://arxiv.org/abs/2512.19957) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Instability-Avoiding Active Learning for Cluster Expansions in Complex Multielement Materials](https://arxiv.org/abs/2607.16486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instrumental Transfer Learning for Solution Operators](https://arxiv.org/abs/2610.41262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instrumental Variable Analysis in Underrepresented Subpopulations Powered by Knowledge Transfer](https://arxiv.org/abs/2610.05680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intelligent Domain Adaptation for Power System Transient Stability Assessment Under Varying Operating Scenarios](https://arxiv.org/abs/2606.14291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intelligent Waste Detection Using Illumination-Enhanced Deep Learning From Trashnet Master Images](https://doi.org/10.4018/979-8-3373-9828-0.ch007) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [OmniCyRisk: Reliability-oriented Multi-Consequence Forecasting of Tropical Cyclone Impacts from Limited and Partially Observed Evidence](https://doi.org/10.1016/j.ress.2026.113935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OneRank: Unified Transformer-Native Ranking Architecture for Multi-Task Recommendation](https://arxiv.org/abs/2606.16838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-Step Generative Modeling via Wasserstein Gradient Flows](https://arxiv.org/abs/2605.11755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Evaluating Quantum Kernel Robustness for Low-Resource Cross-Corpus Audio Deepfake Detection](https://arxiv.org/abs/2610.00649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Sleep-Wake Disorder Identification from Polysomnographic Representations](https://arxiv.org/abs/2610.17451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

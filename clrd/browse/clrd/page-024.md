@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Few-Shot Continual Learning in Vision-Language Models](https://arxiv.org/abs/2502.04098) | 2025 | TMLR | — | — | Metadata verified | curated_label |
+| [Efficient Hate Speech Detection: A Three-Layer LoRA-Tuned BERTweet Framework](https://arxiv.org/abs/2511.06051) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Hyperparameter Search for Non-Stationary Model Training](https://arxiv.org/abs/2512.01258) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficiently Enhancing General Agents With Hierarchical-categorical Memory](https://arxiv.org/abs/2505.22006) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Machine Unlearning via Influence Approximation](https://arxiv.org/abs/2507.23257) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Model-Agnostic Continual Learning for Next POI Recommendation](https://arxiv.org/abs/2511.08941) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Online Continual Learning in Sensor-Based Human Activity Recognition](https://arxiv.org/abs/2511.05566) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Online Learning with Predictive Coding Networks: Exploiting Temporal Correlations](https://arxiv.org/abs/2510.25993) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Parameter Adaptation for Multi-Modal Medical Image Segmentation and Prognosis](https://arxiv.org/abs/2504.13645) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Precision-Scalable Hardware for Microscaling (MX) Processing in Robotics Learning](https://arxiv.org/abs/2505.22404) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Prompting for Continual Adaptation to Missing Modalities](https://arxiv.org/abs/2503.00528) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Efficient Reinforcement Learning by Reducing Forgetting with Elephant Activation Functions](https://arxiv.org/abs/2509.19159) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Efficient Toxicity Detection in Gaming Chats: A Comparative Study of Embeddings, Fine-Tuned Transformers and LLMs](https://arxiv.org/abs/2510.17924) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Effortless Vision-Language Model Specialization in Histopathology without Annotation](https://arxiv.org/abs/2508.07835) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -193,14 +204,3 @@
 | [HearFit+: Personalized Fitness Monitoring via Audio Signals on Smart Speakers](https://arxiv.org/abs/2503.23387) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [HEM: a margin-based loss for visual categorisation tasks](https://arxiv.org/abs/2501.12191) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [HERMAN: Hierarchical Representation Matching for CLIP-based Class-Incremental Learning](https://arxiv.org/abs/2509.22645) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [HERO: Preserving Structure and Semantics in Heterogeneous Continual Graph Learning](https://arxiv.org/abs/2505.17458) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Heterogeneous Adaptive Policy Optimization: Tailoring Optimization to Every Token&#x27;s Nature](https://arxiv.org/abs/2509.16591) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Hey, That&#x27;s My Data! Token-Only Dataset Inference in Large Language Models](https://arxiv.org/abs/2506.06057) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [HiCoLoRA: Addressing Context-Prompt Misalignment via Hierarchical Collaborative LoRA for Zero-Shot DST](https://arxiv.org/abs/2509.19742) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Hierarchical Bayesian estimation for continual learning during model-informed precision dosing](https://arxiv.org/abs/2505.20240) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Hierarchical Neural Collapse Detection Transformer for Class Incremental Object Detection](https://arxiv.org/abs/2506.08562) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Hierarchical Reinforcement Learning Framework for Adaptive Walking Control Using General Value Functions of Lower-Limb Sensor Signals](https://arxiv.org/abs/2507.16983) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Hierarchical Semantic Tree Anchoring for CLIP-Based Class-Incremental Learning](https://arxiv.org/abs/2511.15633) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Hierarchical Task Decomposition for Execution Monitoring and Error Recovery: Understanding the Rationale Behind Task Demonstrations](https://arxiv.org/abs/2505.04565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [High-dimensional Asymptotics of Generalization Performance in Continual Ridge Regression](https://arxiv.org/abs/2508.15494) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [High-Precision and High-Efficiency Trajectory Tracking for Excavators Based on Closed-Loop Dynamics](https://arxiv.org/abs/2509.17387) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

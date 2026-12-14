@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Optimal Transport-Based Domain Adaptation for Rotated Linear Regression](https://arxiv.org/abs/2505.09229) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal Transport for Machine Learners](https://arxiv.org/abs/2505.06589) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimizing Retrieval-Augmented Generation (RAG) for Colloquial Cantonese: A LoRA-Based Systematic Review](https://arxiv.org/abs/2508.08610) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Orthogonal Projection Subspace to Aggregate Online Prior-knowledge for Continual Test-time Adaptation](https://arxiv.org/abs/2506.19022) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OT Score: An OT based Confidence Score for Prototype-Assisted Source Free Unsupervised Domain Adaptation](https://arxiv.org/abs/2505.11669) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Out-of-Context Misinformation Detection via Variational Domain-Invariant Learning with Test-Time Training](https://arxiv.org/abs/2511.10213) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Overlap-Aware Feature Learning for Robust Unsupervised Domain Adaptation for 3D Semantic Segmentation](https://arxiv.org/abs/2504.01668) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -176,7 +180,6 @@
 | [Spatial Distillation based Distribution Alignment (SDDA) for Cross-Headset EEG Classification](https://doi.org/10.1109/tbme.2025.3631604) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatially-Delineated Domain-Adapted AI Classification: An Application for Oncology Data](https://arxiv.org/abs/2501.11695) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPEAR-MM: Selective Parameter Evaluation and Restoration via Model Merging for Efficient Financial LLM Adaptation](https://doi.org/10.1109/bigdata66926.2025.11402347) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Spectral Insights into Data-Oblivious Critical Layers in Large Language Models](https://arxiv.org/abs/2506.00382) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPILL: Domain-Adaptive Intent Clustering based on Selection and Pooling with Large Language Models](https://arxiv.org/abs/2503.15351) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpinalSAM-R1: A Vision-Language Multimodal Interactive System for Spine CT Segmentation](https://arxiv.org/abs/2511.00095) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPQR: A Multi-Dimensional Benchmark for Safety Alignment under Benign Model Adaptation](https://arxiv.org/abs/2511.19558) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +199,8 @@
 | [Structure-Attribute Transformations with Markov Chain Boost Graph Domain Adaptation](https://doi.org/10.1145/3746252.3761141) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structure-Augmented Reasoning Generation](https://arxiv.org/abs/2506.08364) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Style-Adaptive Detection Transformer for Single-Source Domain Generalized Object Detection](https://arxiv.org/abs/2504.20498) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Style Transfer with Diffusion Models for Synthetic-to-Real Domain Adaptation](https://doi.org/10.1016/j.cviu.2025.104445) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stylized Meta-Album: Group-bias injection with style transfer to study robustness against distribution shifts](https://arxiv.org/abs/2512.09773) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Subset Selection for Fine-Tuning: A Utility-Diversity Balanced Approach for Mathematical Domain Adaptation](https://arxiv.org/abs/2505.01523) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Survey of Specialized Large Language Model](https://arxiv.org/abs/2508.19667) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SWAT: Sliding Window Adversarial Training for Gradual Domain Adaptation](https://arxiv.org/abs/2501.19155) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SynDoc: A Hybrid Discriminative-Generative Framework for Enhancing Synthetic Domain-Adaptive Document Key Information Extraction](https://arxiv.org/abs/2509.23273) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Synthetic Data for Robust Runway Detection](https://doi.org/10.1007/978-3-032-04968-1_25) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Synthetic Data Matters: Re-training with Geo-typical Synthetic Labels for Building Detection](https://arxiv.org/abs/2507.16657) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

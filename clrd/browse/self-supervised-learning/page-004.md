@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cheeger--Hodge Contrastive Learning for Structurally Robust Graph Representation Learning](https://arxiv.org/abs/2604.26301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ChemCLIP: Bridging Organic and Inorganic Anticancer Compounds Through Contrastive Learning](https://arxiv.org/abs/2603.28575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChemoMAE: Self-Supervised Spectral Representation Learning Reveals Chemical Heterogeneity in Historical Wood](https://arxiv.org/abs/2611.34581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChemVD: Constructing Open-world Reaction Variable Spaces via Hierarchical Contrastive Alignment](https://arxiv.org/abs/2612.12286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Child-Centric Voice Anonymization in Single and Multi-Speaker Speech via Domain-Adapted SSL Models](https://arxiv.org/abs/2606.29897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [DELBERT-2: Pretrained Fingerprint Language Models for DEL Protein Binder Prediction](https://arxiv.org/abs/2611.00281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Delta2Gamma: Band-Wise Adaptive Contrastive Learning of EEG for Alzheimer&#x27;s Disease Detection](https://arxiv.org/abs/2608.17231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DenseTwins: Dense Modality Decoupling for Multimodal Self-Supervision](https://arxiv.org/abs/2611.04710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deploying Self-Supervised Learning for Real Seismic Data Denoising](https://arxiv.org/abs/2605.11109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Depth-Guided Contrastive Learning for 2D Representations with 3D Spatial Awareness](https://arxiv.org/abs/2609.28159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

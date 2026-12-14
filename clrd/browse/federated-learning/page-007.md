@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FWeb3: A Practical Incentive-Aware Federated Learning Framework](https://arxiv.org/abs/2603.00666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GAPSL: A Gradient-Aligned Parallel Split Learning over Data-Heterogeneous Edge Computing Systems](https://arxiv.org/abs/2603.18540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GCA: Global Centroid Alignment in Federated Learning](https://arxiv.org/abs/2608.22593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalizable Hyperparameter Optimization for Federated Learning on Non-IID Cancer Images](https://arxiv.org/abs/2601.12664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Non-Coherent Over-the-Air Federated Learning: Protocol, Convergence, and Device Scheduling](https://arxiv.org/abs/2609.08312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Novel Methods for Catheter and Guidewire Segmentation in X-ray Fluoroscopy under a Federated Learning Setting](https://arxiv.org/abs/2609.06876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OCT-FedSIR: Toward Trustworthy Federated Ophthalmic Learning under Annotation Noise](https://arxiv.org/abs/2609.14734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmniFM: Toward Modality-Robust and Task-Agnostic Federated Learning for Heterogeneous Medical Imaging](https://arxiv.org/abs/2603.21660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

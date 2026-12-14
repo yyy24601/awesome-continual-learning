@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AMFT: Aligning LLM Reasoners by Meta-Learning the Optimal Imitation-Exploration Balance](https://arxiv.org/abs/2508.06944) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Multi-Encoder Frozen-Decoder Approach for Fine-Tuning Large Language Models](https://arxiv.org/abs/2501.07818) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [An Adaptive Real-Time Forecasting Framework for Cryogenic Fluid Management in Space Systems](https://arxiv.org/abs/2508.21802) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [An Adaptive Resonance Theory-based Topological Clustering Algorithm with a Self-Adjusting Vigilance Parameter](https://arxiv.org/abs/2511.17983) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Analysis of Overparameterization in Continual Learning under a Linear Model](https://arxiv.org/abs/2502.10442) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Analytic Subspace Routing: How Recursive Least Squares Works in Continual Learning of Large Language Model](https://arxiv.org/abs/2503.13575) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Analytic Task Scheduler: Recursive Least Squares Based Method for Continual Learning in Embodied Foundation Models](https://arxiv.org/abs/2506.09623) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Analyzing and Internalizing Complex Policy Documents for LLM Agents](https://arxiv.org/abs/2510.11588) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [An Arbitration Control for an Ensemble of Diversified DQN variants in Continual Reinforcement Learning](https://arxiv.org/abs/2509.04815) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [An Attention-based Feature Memory Design for Energy-Efficient Continual Learning](https://arxiv.org/abs/2510.04660) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [An Autonomous Network Orchestration Framework Integrating Large Language Models with Continual Reinforcement Learning](https://doi.org/10.1109/mcom.001.2400526) | 2025 | IEEE Communications Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ancestral Mamba: Enhancing Selective Discriminant Space Model with Online Visual Prototype Learning for Efficient and Robust Discriminant Approach](https://arxiv.org/abs/2503.22729) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Efficient Continual Learning Framework for Multivariate Time Series Prediction Tasks with Application to Vehicle State Estimation](https://arxiv.org/abs/2503.01669) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An efficient forgetting-aware fine-tuning framework for pretrained universal machine-learning interatomic potentials](https://arxiv.org/abs/2506.15223) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -193,14 +204,3 @@
 | [Concept Unlearning by Modeling Key Steps of Diffusion Process](https://arxiv.org/abs/2507.06526) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Condensation-Concatenation Framework for Dynamic Graph Continual Learning](https://arxiv.org/abs/2512.11317) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Conditions for Catastrophic Forgetting in Multilingual Translation](https://arxiv.org/abs/2510.19546) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Conformal Uncertainty Indicator for Continual Test-Time Adaptation](https://arxiv.org/abs/2502.02998) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Confucius Code Agent: Scalable Agent Scaffolding for Real-World Codebases](https://arxiv.org/abs/2512.10398) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ConSense: Continually Sensing Human Activity with WiFi via Growing and Picking](https://arxiv.org/abs/2502.17483) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ConSurv: Multimodal Continual Learning for Survival Analysis](https://arxiv.org/abs/2511.09853) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Context-Free Synthetic Data Mitigates Forgetting](https://arxiv.org/abs/2505.13811) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Context Informed Incremental Learning Improves Myoelectric Control Performance in Virtual Reality Object Manipulation Tasks](https://arxiv.org/abs/2505.06064) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Contextual Attention Modulation: Towards Efficient Multi-Task Adaptation in Large Language Models](https://arxiv.org/abs/2510.17705) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Contextual Experience Replay for Self-Improvement of Language Agents](https://arxiv.org/abs/2506.06698) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Contextualized Multimodal Lifelong Person Re-Identification in Hybrid Clothing States](https://arxiv.org/abs/2509.11247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Action Quality Assessment via Adaptive Manifold-Aligned Graph Regularization](https://arxiv.org/abs/2510.06842) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Adaptation for Autonomous Driving with the Mixture of Progressive Experts Network](https://arxiv.org/abs/2502.05943) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

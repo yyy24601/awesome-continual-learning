@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Zero-Shot Cross-Lingual Document-Level Event Causality Identification with Heterogeneous Graph Contrastive Transfer Learning](https://arxiv.org/abs/2403.02893) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating Neural Self-Improvement via Bootstrapping](https://arxiv.org/abs/2305.01547) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active Learning Principles for In-Context Learning with Large Language Models](https://arxiv.org/abs/2305.14264) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive manifold for imbalanced transductive few-shot learning](https://arxiv.org/abs/2304.14281) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -44,6 +43,7 @@
 | [Cross-Cultural Transfer Learning for Chinese Offensive Language Detection](https://arxiv.org/abs/2303.17927) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dealing With Heterogeneous 3D MR Knee Images: A Federated Few-Shot Learning Method With Dual Knowledge Distillation](https://arxiv.org/abs/2303.14357) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decomposed Prototype Learning for Few-Shot Scene Graph Generation](https://arxiv.org/abs/2303.10863) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep learning based detection of collateral circulation in coronary angiographies](https://doi.org/10.1109/cbms58004.2023.00337) | 2023 | IEEE 36th International Symposium on Computer-Based Medical Systems (CBMS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Learning for Cross-Domain Few-Shot Visual Recognition: A Survey](https://arxiv.org/abs/2303.08557) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detail Reinforcement Diffusion Model: Augmentation Fine-Grained Visual Categorization in Few-Shot Conditions](https://arxiv.org/abs/2309.08097) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detect Everything with Few Examples](https://arxiv.org/abs/2309.12969) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

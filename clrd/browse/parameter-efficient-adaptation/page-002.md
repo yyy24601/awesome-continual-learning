@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VPRef: A Cross-Domain Benchmark for Referring Remote Sensing Image Segmentation](https://doi.org/10.1109/tgrs.2026.3757857) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generalization Analysis of Transformers in Distribution Regression](https://doi.org/10.1162/neco_a_01726) | 2025 | Neural Computation | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ThRIve: Thermally Robust CNN Inference via Low-Rank Adaptation in Heterogeneous PIM Architectures](https://doi.org/10.1145/3774328) | 2025 | ACM Transactions on Design Automation of Electronic Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Decoupled and Distilled: Task-Adaptive LoRA-Teachers with Ensemble Knowledge Transfer for Few-Shot Class-Incremental Learning](https://doi.org/10.1016/j.neucom.2026.135200) | 2027 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Bridging the Semantic-Utility Gap in Multimodal RAG via Generator-in-the-Loop Alignment](https://arxiv.org/abs/2609.08188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CACHE-UK: A Stability-Aware Memory Editor for Sequentially Updated Quantized LLMs in Finance](https://arxiv.org/abs/2607.28292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CADRE: Stable, Parameter Efficient Adaptation of Medical Vision Language Models with Bounded Forgetting and Prior Drift](https://arxiv.org/abs/2606.23487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibrated Adaptation: Bayesian Stiefel Manifold Priors for Reliable Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2602.17809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

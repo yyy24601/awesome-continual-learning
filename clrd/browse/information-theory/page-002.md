@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Domain‐Invariant Meta‐Hypernetworks for Zero‐Shot Cross‐Domain Spatiotemporal Forecasting](https://doi.org/10.1111/exsy.70526) | 2026 | Expert Systems | C | — | Metadata verified | metadata_api |
 | [IBCapsNet: Information Bottleneck Capsule Network for Noise-Robust Representation Learning](https://doi.org/10.1109/lsp.2026.3675909) | 2026 | IEEE Signal Processing Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Information Bottleneck-Guided Heterogeneous Graph Learning for Interpretable Neurodevelopmental Disorder Diagnosis](https://doi.org/10.1016/j.neucom.2026.133721) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dynamic Diffusion Graph Convolutional Network With Scene-Guided Gating for Trajectory Prediction in IoT-Based Intelligent Transportation Systems](https://doi.org/10.1109/jiot.2025.3647420) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [LLM as Graph Kernel: Rethinking Message Passing on Text-Rich Graphs](https://arxiv.org/abs/2603.14937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Global Games and Network Common Learning](https://arxiv.org/abs/2607.28821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lost in the Prompt Order: Revealing the Limitations of Causal Attention in Language Models](https://arxiv.org/abs/2601.14152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mask World Model: Predicting What Matters for Robust Robot Policy Learning](https://arxiv.org/abs/2604.19683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

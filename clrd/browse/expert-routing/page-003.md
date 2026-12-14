@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Affinity Is Not Enough: Recovering the Free Energy Principle in Mixture-of-Experts](https://arxiv.org/abs/2605.00604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Frozen 12B Beats Frontier Models on Verified Work: 100% Accuracy, 0 Tokens, Bit-Exact, Forever](https://arxiv.org/abs/2607.23806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Against the Monolithic Wireless World Model: Why NextG Needs Composable and Agentic Intelligence](https://arxiv.org/abs/2605.16689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A general framework for nonlocal traffic flow models on networks](https://arxiv.org/abs/2607.09227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Class-Aware Dynamic Routing for Triple-Decoder Fusion in Remote Sensing Semantic Segmentation](https://doi.org/10.3390/rs18244269) | 2026 | Remote Sensing | — | — | Metadata verified | metadata_api |
 | [CLEAR-MoE: Shared-Basis Expert Extraction from Frozen Vision Transformers via Calibration-Driven Layer Selection](https://arxiv.org/abs/2606.28516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closure-Validated Circuit Discovery in Attention Heads: Co-activation Proposes, Ablation Disposes](https://arxiv.org/abs/2606.09607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clover-35B-A3B-Preview Technical Report](https://arxiv.org/abs/2611.24636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

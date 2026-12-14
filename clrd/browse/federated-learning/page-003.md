@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AI-Driven Network Management: A Systematic Review of Architectures, Applications, Challenges, and Future Research Directions](https://doi.org/10.3390/network6040114) | 2026 | Network | — | — | Metadata verified | metadata_api |
 | [AI, IoT, Digital Twins, and Edge Computing in Transportation: A Comparative Bibliometric and Science-Mapping Analysis](https://doi.org/10.3390/info17121278) | 2026 | Information | — | — | Metadata verified | metadata_api |
 | [AI-Native Closed-Loop Security for 6G-Enabled Cyber-Physical Systems: From Edge Detection to Network-Wide Mitigation](https://arxiv.org/abs/2606.08173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AirGC-CD: Gaussian-Circulant Precoding for Exactly Debiasable PAPR Reduction in Over-the-Air Federated Learning](https://arxiv.org/abs/2609.23084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Combining Homomorphic Encryption and Differential Privacy in Federated Learning for Model Inspection and Availability](https://arxiv.org/abs/2610.01650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Commons-Governed Artificial Intelligence: A Taxonomy of Collective Governance](https://arxiv.org/abs/2606.15466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Agnostic Federated Learning via Faster Convergence and Compression](https://arxiv.org/abs/2609.36610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient and Privacy-Adaptable Mechanism -- a Federated Learning Scheme with Convergence Analysis](https://arxiv.org/abs/2601.10701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

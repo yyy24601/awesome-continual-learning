@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Uncertainty quantification of neural network models of evolving processes via Langevin sampling](https://arxiv.org/abs/2504.14854) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding the Trade-offs in Accuracy and Uncertainty Quantification: Architecture and Inference Choices in Bayesian Neural Networks](https://arxiv.org/abs/2503.11808) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unicorn: A Universal and Collaborative Reinforcement Learning Approach Towards Generalizable Network-Wide Traffic Signal Control](https://arxiv.org/abs/2503.11488) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unifying and extending Diffusion Models through PDEs for solving Inverse Problems](https://arxiv.org/abs/2504.07437) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -143,7 +144,6 @@
 | [Emotion-aware Personalized Music Recommendation with a Heterogeneity-aware Deep Bayesian Network](https://arxiv.org/abs/2406.14090) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empirical Bayes for Dynamic Bayesian Networks Using Generalized Variational Inference](https://arxiv.org/abs/2406.17831) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empowering Bayesian Neural Networks with Functional Priors through Anchored Ensembling for Mechanics Surrogate Modeling Applications](https://doi.org/10.1016/j.cma.2024.117645) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhance Vision-Language Alignment with Noise](https://arxiv.org/abs/2412.10817) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Dropout-based Bayesian Neural Networks with Multi-Exit on FPGA](https://arxiv.org/abs/2406.14593) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Exploration Efficiency using Uncertainty-Aware Information Prediction](https://arxiv.org/abs/2412.12825) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Exploration with Diffusion Policies in Hybrid Off-Policy RL: Application to Non-Prehensile Manipulation](https://arxiv.org/abs/2411.14913) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

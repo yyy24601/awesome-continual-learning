@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Incremental Few-Shot Semantic Segmentation via Embedding Adaptive-Update and Hyper-class Representation](https://doi.org/10.1145/3503161.3548218) | 2022 | ACM MM | A | A&#42; | Metadata verified | curated_label |
 | [Incremental Learning in Semantic Segmentation from Image Labels](https://openaccess.thecvf.com/content/CVPR2022/html/Cermelli_Incremental_Learning_in_Semantic_Segmentation_From_Image_Labels_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Incremental task learning with incremental rank updates](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/5778_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Incremental Transformer Structure Enhanced Image Inpainting with Masking Positional Encoding](https://openaccess.thecvf.com/content/CVPR2022/html/Dong_Incremental_Transformer_Structure_Enhanced_Image_Inpainting_With_Masking_Positional_Encoding_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Training networks in null space of feature covariance for continual learning](https://openaccess.thecvf.com/content/CVPR2021/html/Wang_Training_Networks_in_Null_Space_of_Feature_Covariance_for_Continual_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Trgp: Trust region gradient projection for continual learning](https://arxiv.org/abs/2202.02931) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Unsupervised Model Adaptation for Continual Semantic Segmentation](https://arxiv.org/abs/2009.12518) | 2021 | AAAI | A | A&#42; | Metadata verified | curated_label |
-| [Using hindsight to anchor past knowledge in continual learning](https://arxiv.org/abs/2002.08165) | 2021 | AAAI | A | A&#42; | Metadata verified | curated_label |

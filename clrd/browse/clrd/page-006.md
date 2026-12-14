@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DeDrift: Robust Similarity Search under Content Drift](https://openaccess.thecvf.com/content/ICCV2023/html/Baranchuk_DEDRIFT_Robust_Similarity_Search_under_Content_Drift_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Dense Network Expansion for Class Incremental Learning](https://openaccess.thecvf.com/content/CVPR2023/html/Hu_Dense_Network_Expansion_for_Class_Incremental_Learning_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [DFRD: Data-Free Robustness Distillation for Heterogeneous Federated Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/39ca8893ea38905a9d2ffe786e85af0f-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Diffusion-TTA: Test-time Adaptation of Discriminative Models via Generative Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/38e511a690709603d4cc3a1c52b4a9fd-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Generative negative text replay for continual vision-language pretraining](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1693_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Grow and Merge: A Unified Framework for Continuous Categories Discovery](https://proceedings.neurips.cc/paper_files/paper/2022/hash/afe37ac3ce109cd33a23a6b3ed0cfc21-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Improving Task-free Continual Learning by Distributionally Robust Memory Evolution](https://proceedings.mlr.press/v162/wang22v.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Incremental Few-Shot Semantic Segmentation via Embedding Adaptive-Update and Hyper-class Representation](https://doi.org/10.1145/3503161.3548218) | 2022 | ACM MM | A | A&#42; | Metadata verified | curated_label |

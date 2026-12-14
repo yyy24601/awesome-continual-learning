@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Nemotron 3 Super: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Model for Agentic Reasoning](https://arxiv.org/abs/2604.12374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nemotron 3 Ultra: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Model for Agentic Reasoning](https://arxiv.org/abs/2606.15007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NESTOR: A Nested MOE-based Neural Operator for Large-Scale PDE Pre-Training](https://arxiv.org/abs/2602.22059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Networked Intelligence: Active Shared Context Graphs for Human-AI Team Science](https://arxiv.org/abs/2607.13220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [RepSelect: Robust LLM Unlearning via Representation Selectivity](https://arxiv.org/abs/2606.17168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Residual-Calibrated Prediction with Expert Aggregation](https://doi.org/10.3390/math14244564) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |
 | [Residual-Guided Expert Specialization for Incomplete Multimodal Learning](https://arxiv.org/abs/2606.30355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Resilient Routing: Risk-Aware Dynamic Routing in Smart Logistics via Spatiotemporal Graph Learning](https://doi.org/10.1109/isccn69074.2026.11564154) | 2026 | International Conference on Intelligent Systems, Communications and Computer Networks (ISCCN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

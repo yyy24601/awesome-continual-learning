@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Why Flat Drafts Stay Flat: Region-Mean Latents Govern Texture in Flow-Based Image Generation](https://arxiv.org/abs/2611.25930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Why LoRA Resists Label Noise: A Theoretical Framework for Noise-Robust Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2602.00084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WILD-SAM: Phase-Aware Expert Adaptation of SAM for Landslide Detection in Wrapped InSAR Interferograms](https://arxiv.org/abs/2604.14540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WinFLoRA: Incentivizing Client-Adaptive Aggregation in Federated LoRA under Privacy Heterogeneity](https://doi.org/10.1145/3774904.3792295) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -29,7 +30,6 @@
 | [Parameter-Efficient VLMs for Gastrointestinal Endoscopy: Medical Image Generation and Clinical Visual Question Answering](https://doi.org/10.1109/bhi67747.2025.11269532) | 2025 | IEEE EMBS International Conference on Biomedical and Health Informatics (BHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [P-RAG: Prompt-Enhanced Parametric RAG with LoRA and Selective CoT for Biomedical and Multi-Hop QA](https://doi.org/10.54254/2755-2721/2025.ast28253) | 2025 | Applied and Computational Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards a Large Language-Vision Question Answering Model for MSTAR Automatic Target Recognition](https://doi.org/10.1117/12.3053859) | 2025 | Automatic Target Recognition XXXV | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Test-Time Prompt Tuning for Vision-Language Models](https://arxiv.org/abs/2408.05775) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Fine-Tuning of Large Pretrained Models for Instance Segmentation Tasks](https://doi.org/10.3390/make6040133) | 2024 | Machine Learning and Knowledge Extraction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Joint Representation Learning for Text and 3D Point Cloud](https://arxiv.org/abs/2301.07584) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

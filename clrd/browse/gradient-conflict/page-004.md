@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Objective Optimization of Electric Vehicle Charging: A Computational Framework for Balancing Electricity Cost and Battery Degradation under Grid Constraints](https://doi.org/10.5281/zenodo.25124436) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Multi-objective optimization of friction stir spot welded Al 6061-T6 incorporated with silicon carbide using hybrid Grey Rational Analysis-Taguchi technique](https://doi.org/10.1016/j.matpr.2022.12.086) | 2026 | Materials Today: Proceedings | — | — | Metadata verified | metadata_api |
 | [Multi-objective optimization of gradient obstacle channels for enhanced electrochemical performance of solid oxide fuel cells](https://doi.org/10.1007/s11581-026-07675-w) | 2026 | Ionics | — | — | Metadata verified | metadata_api |
 | [Multi-objective Optimization of Hybrid Photovoltaic-Wind Microgrids under Sahelian Climatic Conditions: Application to the Tafaghatt Mini-Grid, Niger](https://doi.org/10.9734/psij/2026/v30i61013) | 2026 | Physical Science International Journal | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Surrogate Ensemble in Expensive Multi-Objective Optimization via Deep Q-Learning](https://arxiv.org/abs/2602.00540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Suspicious Alignment of SGD: A Fine-Grained Step Size Condition Analysis](https://arxiv.org/abs/2601.11789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sustained Gradient Alignment Mediates Subliminal Learning in a Multi-Step Setting: Evidence from MNIST Auxiliary Logit Distillation Experiment](https://arxiv.org/abs/2604.25779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Symbiotic-MoE: Unlocking the Synergy between Generation and Understanding](https://arxiv.org/abs/2604.07753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

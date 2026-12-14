@@ -4,13 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Realized Volatility Forecasting for New Issues and Spin-Offs using Multi-Source Transfer Learning](https://arxiv.org/abs/2503.12648) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReasonBridge: Efficient Reasoning Transfer from Closed to Open-Source Language Models](https://arxiv.org/abs/2506.22865) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Twinning for Hybrid Control of Flapping-Wing Drones](https://arxiv.org/abs/2505.18201) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relation-Aware Graph Foundation Model](https://arxiv.org/abs/2505.12027) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Remote Sensing Image Classification Using Convolutional Neural Network (CNN) and Transfer Learning Techniques](https://doi.org/10.3844/jcssp.2025.635.645) | 2025 | Journal of Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Research on Cloud Platform Network Traffic Monitoring and Anomaly Detection System based on Large Language Models](https://arxiv.org/abs/2504.17807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Residual Learning Inspired Crossover Operator and Strategy Enhancements for Evolutionary Multitasking](https://arxiv.org/abs/2503.21347) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Membership Inference Attacks Against Transfer Learning](https://arxiv.org/abs/2501.11577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking the Role of Operating Conditions for Learning-based Multi-condition Fault Diagnosis](https://arxiv.org/abs/2506.17740) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking the Role of Operating Conditions for Learning-based Multi-condition Fault Diagnosis](https://doi.org/10.1109/safeprocess67117.2025.11268179) | 2025 | CAA Symposium on Fault Detection, Supervision, and Safety for Technical Processes (SAFEPROCESS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Revealing economic facts: LLMs know more than they say](https://arxiv.org/abs/2505.08662) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Euclidean Alignment for Transfer Learning in EEG-Based Brain-Computer Interfaces](https://doi.org/10.1088/1741-2552/addd49) | 2025 | Journal of Neural Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Revisiting Self-attention for Cross-domain Sequential Recommendation](https://arxiv.org/abs/2505.21811) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -57,7 +59,6 @@
 | [Skin Disease Detection and Classification of Actinic Keratosis and Psoriasis Utilizing Deep Transfer Learning](https://arxiv.org/abs/2501.13713) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sleep Position Classification using Transfer Learning for Bed-based Pressure Sensors](https://arxiv.org/abs/2505.08111) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Small Object Detection: A Comprehensive Survey on Challenges, Techniques and Real-World Applications](https://doi.org/10.1016/j.iswa.2025.200561) | 2025 | Intelligent Systems with Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SOLA-GCL: Subgraph-Oriented Learnable Augmentation Method for Graph Contrastive Learning](https://arxiv.org/abs/2503.10100) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Solving Euler equations with Multiple Discontinuities via Separation-Transfer Physics-Informed Neural Networks](https://arxiv.org/abs/2505.20361) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Source-free domain adaptation based on label reliability for cross-domain bearing fault diagnosis](https://arxiv.org/abs/2503.08749) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SparseJEPA: Sparse Representation Learning of Joint Embedding Predictive Architectures](https://arxiv.org/abs/2504.16140) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -96,14 +97,13 @@
 | [The Riemannian Means Field Classifier for EEG-Based BCI Data](https://doi.org/10.3390/s25072305) | 2025 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [These Are Not All the Features You Are Looking For: A Fundamental Bottleneck in Supervised Pretraining](https://arxiv.org/abs/2506.18221) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TinyR1-32B-Preview: Boosting Accuracy with Branch-Merge Distillation](https://arxiv.org/abs/2503.04872) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TMT: Cross-domain Semantic Segmentation with Region-adaptive Transferability Estimation](https://arxiv.org/abs/2504.05774) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TopoCL: Topological Contrastive Learning for Time Series](https://arxiv.org/abs/2502.02924) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topological derivative approach for deep neural network architecture adaptation](https://arxiv.org/abs/2502.06885) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [To Trust Or Not To Trust Your Vision-Language Model&#x27;s Prediction](https://arxiv.org/abs/2505.23745) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Robust Non-Transferable Learning: A Survey and Benchmark](https://arxiv.org/abs/2502.13593) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards a Universal Vibration Analysis Dataset: A Framework for Transfer Learning in Predictive Maintenance and Structural Health Monitoring](https://arxiv.org/abs/2504.11581) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Cultural Bridge by Bahnaric-Vietnamese Translation Using Transfer Learning of Sequence-To-Sequence Pre-training Language Model](https://arxiv.org/abs/2505.11421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Fair and Privacy-Aware Transfer Learning for Educational Predictive Modeling: A Case Study on Retention Prediction in Community Colleges](https://arxiv.org/abs/2501.06913) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Fair and Privacy-Aware Transfer Learning for Educational Predictive Modeling: A Case Study on Retention Prediction in Community Colleges](https://doi.org/10.1145/3706468.3706567) | 2025 | Proceedings of the 15th International Learning Analytics and Knowledge Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Human-in-the-Loop Onset Detection: A Transfer Learning Approach for Maracatu](https://arxiv.org/abs/2507.04858) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards On-Device Learning and Reconfigurable Hardware Implementation for Encoded Single-Photon Signal Processing](https://arxiv.org/abs/2504.09028) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Robust and Generalizable Lensless Imaging with Modular Learned Reconstruction](https://arxiv.org/abs/2502.01102) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -157,7 +157,7 @@
 | [Transfer learning via Regularized Linear Discriminant Analysis](https://arxiv.org/abs/2501.02411) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Neyman-Pearson Algorithm for Outlier Detection](https://arxiv.org/abs/2501.01525) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer of Structural Knowledge from Synthetic Languages](https://arxiv.org/abs/2505.15769) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transferring Graph Neural Networks for Soft Sensor Modeling using Process Topologies](https://arxiv.org/abs/2502.06826) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transferring Graph Neural Networks for Soft Sensor Modeling using Process Topologies](https://doi.org/10.69997/sct.185977) | 2025 | Systems and Control Transactions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transfer Risk Map: Mitigating Pixel-level Negative Transfer in Medical Segmentation](https://arxiv.org/abs/2502.02340) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TransNet: Transfer Knowledge for Few-shot Knowledge Graph Completion](https://arxiv.org/abs/2504.03720) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TransPCA for Large-dimensional Factor Analysis with Weak Factors: Power Enhancement via Knowledge Transfer](https://arxiv.org/abs/2503.08397) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -170,7 +170,7 @@
 | [Understand the Implication: Learning to Think for Pragmatic Understanding](https://arxiv.org/abs/2506.13559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniCrossAdapter: Multimodal Adaptation of CLIP for Radiology Report Generation](https://arxiv.org/abs/2503.15940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniGenX: a unified generative foundation model that couples sequence, structure and function to accelerate scientific design across proteins, molecules and materials](https://arxiv.org/abs/2503.06687) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UniGraph2: Learning a Unified Embedding Space to Bind Multimodal Graphs](https://arxiv.org/abs/2502.00806) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniGraph2: Learning a Unified Embedding Space to Bind Multimodal Graphs](https://doi.org/10.1145/3696410.3714818) | 2025 | Proceedings of the ACM on Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unsupervised optimal deep transfer learning for classification under general conditional shift](https://arxiv.org/abs/2502.12729) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Untangling the Influence of Typology, Data and Model Architecture on Ranking Transfer Languages for Cross-Lingual POS Tagging](https://arxiv.org/abs/2503.19979) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unveiling Factors for Enhanced POS Tagging: A Study of Low-Resource Medieval Romance Languages](https://arxiv.org/abs/2506.17715) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

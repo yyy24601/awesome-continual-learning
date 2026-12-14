@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Constraining Gaussian Process Implicit Surfaces for Robot Manipulation via Dataset Refinement](https://arxiv.org/abs/2410.00157) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contextual Restless Multi-Armed Bandits with Application to Demand Response Decision-Making](https://arxiv.org/abs/2403.15640) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continuous-Time Distributed Seeking for Variational Generalized Nash Equilibrium of Online Game](https://arxiv.org/abs/2409.04765) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contractual Reinforcement Learning: Pulling Arms with Invisible Hands](https://arxiv.org/abs/2407.01458) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Knowledge Distillation for Robust Multimodal Sentiment Analysis](https://arxiv.org/abs/2410.08692) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -30,12 +32,10 @@
 | [Distributed No-Regret Learning for Multi-Stage Systems with End-to-End Bandit Feedback](https://arxiv.org/abs/2404.04509) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributed Online Bandit Nonconvex Optimization with One-Point Residual Feedback via Dynamic Regret](https://arxiv.org/abs/2409.15680) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributed Online Optimization with Stochastic Agent Availability](https://arxiv.org/abs/2411.16477) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DK-SLAM: Monocular Visual SLAM with Deep Keypoint Learning, Tracking and Loop-Closing](https://arxiv.org/abs/2401.09160) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DMC-VB: A Benchmark for Representation Learning for Control with Visual Distractors](https://arxiv.org/abs/2409.18330) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Not Wait: Learning Re-Ranking Model Without User Feedback At Serving Time in E-Commerce](https://arxiv.org/abs/2406.14004) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Doubly-Bounded Queue for Constrained Online Learning: Keeping Pace with Dynamics of Both Loss and Constraint](https://arxiv.org/abs/2412.10703) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-State Personalized Knowledge Tracing with Emotional Incorporation](https://arxiv.org/abs/2405.16799) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Environment Responsive Online Meta-Learning with Fairness Awareness](https://arxiv.org/abs/2402.12319) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Human Digital Twin Deployment at the Edge for Task Execution: A Two-Timescale Accuracy-Aware Online Optimization](https://arxiv.org/abs/2401.16710) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Matching with Post-allocation Service and its Application to Refugee Resettlement](https://arxiv.org/abs/2410.22992) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EdgeLoc: A Communication-Adaptive Parallel System for Real-Time Localization in Infrastructure-Assisted Autonomous Driving](https://arxiv.org/abs/2405.12120) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

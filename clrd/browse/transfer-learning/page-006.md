@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On Evaluating Quantum Kernel Robustness for Low-Resource Cross-Corpus Audio Deepfake Detection](https://arxiv.org/abs/2610.00649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Sleep-Wake Disorder Identification from Polysomnographic Representations](https://arxiv.org/abs/2610.17451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data](https://arxiv.org/abs/2612.10226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Open-source, no-code AI for triage of paranasal sinus CT: external validation for worklist prioritization](https://doi.org/10.1186/s43055-026-01924-8) | 2026 | The Egyptian Journal of Radiology and Nuclear Medicine | — | — | Metadata verified | metadata_api |
 | [Open-Source Reproduction and Explainability Analysis of Corrective Retrieval Augmented Generation](https://arxiv.org/abs/2603.16169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Sign Language Recognition and Translation for Low-Resource Languages: Challenges and Pathways Forward](https://arxiv.org/abs/2605.12096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Silicon Language: A Robot-Native Knowledge Exchange Framework for Heterogeneous Robots](https://arxiv.org/abs/2610.07650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sim2Radar: Toward Bridging the Radar Sim-to-Real Gap with VLM-Guided Scene Reconstruction](https://arxiv.org/abs/2602.13314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sim2Real Deep Transfer for Per-Device CFO Calibration](https://arxiv.org/abs/2601.10264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SimCast-S2S: A Computationally Efficient Diffusion Model for Subseasonal Precipitation Forecasting](https://arxiv.org/abs/2608.26594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

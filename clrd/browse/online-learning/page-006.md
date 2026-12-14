@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Verify to Amplify: Improving Reasoning via Learned Chain-of-Thought Verification](https://arxiv.org/abs/2603.03538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Versatile On-device Adaptation at the Edge by Unifying Few-shot, Zero-shot, Continual, and In-context Learning](https://arxiv.org/abs/2607.29353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VESPER: Online Learning of Free Energies with a Multi-Tempered Variational Objective](https://arxiv.org/abs/2611.00401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViBA: Implicit Bundle Adjustment with Geometric and Temporal Consistency for Robust Visual Matching](https://arxiv.org/abs/2604.03377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision-Augmented On-Track System Identification for Autonomous Racing via Attention-Based Priors and Iterative Neural Correction](https://arxiv.org/abs/2603.09399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -88,6 +90,7 @@
 | [A Simple, Optimal and Efficient Algorithm for Online Exp-Concave Optimization](https://arxiv.org/abs/2512.23190) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Assessing a Single Student&#x27;s Concentration on Learning Platforms: A Machine Learning-Enhanced EEG-Based Framework](https://arxiv.org/abs/2502.15107) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Assessment of Personalized Learning in Immersive and Intelligent Virtual Classroom on Student Engagement](https://arxiv.org/abs/2501.07883) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey of Latent Factor Models in Recommender Systems](https://doi.org/10.1016/j.inffus.2024.102905) | 2025 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Theoretical Framework for Auxiliary-Loss-Free Load Balancing of Sparse Mixture-of-Experts in Large-Scale AI Models](https://arxiv.org/abs/2512.03915) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A tutorial overview of model predictive control for continuous crystallization: current possibilities and future perspectives](https://doi.org/10.1016/j.jprocont.2026.103630) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Augmenting Online RL with Offline Data is All You Need: A Unified Hybrid RL Algorithm Design and Analysis](https://arxiv.org/abs/2505.13768) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -165,6 +168,7 @@
 | [Distributed Forgetting-factor Regret-based Online Optimization over Undirected Connected Networks](https://arxiv.org/abs/2503.21498) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributed Online Economic Dispatch with Time-Varying Coupled Inequality Constraints](https://arxiv.org/abs/2512.16241) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributionally-Constrained Adversaries in Online Learning](https://arxiv.org/abs/2506.10293) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DK-SLAM: Monocular Visual SLAM with Deep Keypoint Learning, Tracking and Loop-Closing](https://doi.org/10.3390/app15147838) | 2025 | Applied Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DMA: Online RAG Alignment with Human Feedback](https://arxiv.org/abs/2511.04880) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do We Need Transformers to Play FPS Video Games?](https://arxiv.org/abs/2504.17891) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Draft, Verify, and Improve: Toward Training-Aware Speculative Decoding](https://arxiv.org/abs/2510.05421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Extension OL-MDISF: Online Learning from Mix-Typed, Drifted, and Incomplete Streaming Features](https://arxiv.org/abs/2507.10594) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Extracting the Structure of Press Releases for Predicting Earnings Announcement Returns](https://doi.org/10.1145/3768292.3770344) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast and Furious Symmetric Learning in Zero-Sum Games: Gradient Descent as Fictitious Play](https://arxiv.org/abs/2506.13086) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Feasibility of Embodied Dynamics Based Bayesian Learning for Continuous Pursuit Motion Control of Assistive Mobile Robots in the Built Environment](https://arxiv.org/abs/2511.17401) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FeatInsight: An Online ML Feature Management System on 4Paradigm Sage-Studio Platform](https://arxiv.org/abs/2504.00786) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Online Learning for Heterogeneous Multisource Streaming Data](https://arxiv.org/abs/2508.06652) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedRAIN-Lite: Federated Reinforcement Algorithms for Improving Idealised Numerical Weather and Climate Models](https://arxiv.org/abs/2508.14315) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EFIT-mini: An Embedded, Multi-task Neural Network-driven Equilibrium Inversion Algorithm](https://arxiv.org/abs/2503.19467) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EGSA-PT:Edge-Guided Spatial Attention with Progressive Training for Monocular Depth Estimation and Segmentation of Transparent Objects](https://arxiv.org/abs/2511.14970) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EMind: A Foundation Model for Multi-task Electromagnetic Signals Understanding](https://arxiv.org/abs/2508.18785) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EmoPerso: Enhancing Personality Detection with Self-Supervised Emotion-Aware Modelling](https://arxiv.org/abs/2509.02450) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emotion-Enhanced Multi-Task Learning with LLMs for Aspect Category Sentiment Analysis](https://arxiv.org/abs/2511.19122) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empirical Bayesian Multi-Bandit Learning](https://arxiv.org/abs/2510.26284) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EndoARSS: Adapting Spatially-Aware Foundation Model for Efficient Activity Recognition and Semantic Segmentation in Endoscopic Surgery](https://arxiv.org/abs/2506.06830) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Multi-task Learning with Active Learning for Arabic Offensive Speech Detection](https://arxiv.org/abs/2506.02753) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning with Covariate-Overlap Regularization](https://arxiv.org/abs/2505.24281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Learning with Extended Temporal Shift Module for Temporal Action Localization](https://arxiv.org/abs/2512.11189) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning with Feature-Similarity Laplacian Graphs for Predicting Alzheimer&#x27;s Disease Progression](https://doi.org/10.1109/bibm66473.2025.11357078) | 2025 | IEEE International Conference on Bioinformatics and Biomedicine (BIBM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-Task Learning with Multi-Annotation Triplet Loss for Improved Object Detection](https://doi.org/10.1109/igarss55030.2025.11242980.) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multitask LSTM for Arboviral Outbreak Prediction Using Public Health Data](https://arxiv.org/abs/2505.04566) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Multi-Agent Reinforcement Learning via Skill Graphs](https://arxiv.org/abs/2507.06690) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

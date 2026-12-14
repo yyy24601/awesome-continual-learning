@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Pref-GUIDE: Continual Policy Learning from Real-Time Human Feedback via Preference-Based Learning](https://arxiv.org/abs/2508.07126) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prior-informed optimization of treatment recommendation via bandit algorithms trained on large language model-processed historical records](https://arxiv.org/abs/2510.19014) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Private Learning of Littlestone Classes, Revisited](https://arxiv.org/abs/2510.00076) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Private List Learnability vs. Online List Learnability](https://arxiv.org/abs/2506.12856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Projection-free Algorithms for Online Convex Optimization with Adversarial Constraints](https://arxiv.org/abs/2501.16919) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PromptWise: Online Learning for Cost-Aware Prompt Assignment in Generative Models](https://arxiv.org/abs/2505.18901) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Protected Probabilistic Classification Library](https://arxiv.org/abs/2509.11267) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -112,7 +116,7 @@
 | [ZeroGUI: Automating Online GUI Learning at Zero Human Cost](https://arxiv.org/abs/2505.23762) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Shot Function Encoder-Based Differentiable Predictive Control](https://arxiv.org/abs/2511.05757) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zeroth-order Algorithms for Distributed Online Optimization against Byzantine Edge Attacks](https://arxiv.org/abs/2511.05104) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [12 mJ per Class On-Device Online Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2403.07851) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [12 mJ per Class On-Device Online Few-Shot Class-Incremental Learning](https://doi.org/10.23919/date58400.2024.10546598) | 2024 | Design, Automation &amp;amp;amp; Test in Europe Conference &amp;amp;amp; Exhibition (DATE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [6D Movable Antenna Enhanced Wireless Network Via Discrete Position and Rotation Optimization](https://arxiv.org/abs/2403.17122) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A CMDP-within-online framework for Meta-Safe Reinforcement Learning](https://arxiv.org/abs/2405.16601) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A comparison of RL-based and PID controllers for 6-DOF swimming robots: hybrid underwater object tracking](https://arxiv.org/abs/2401.16618) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -131,7 +135,6 @@
 | [Adjoint-based online learning of two-layer quasi-geostrophic baroclinic turbulence](https://arxiv.org/abs/2411.14106) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Network Optimization under Bandit Feedback: Maximizing Utility in Non-Stationary Multi-Hop Networks](https://arxiv.org/abs/2408.16215) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Online Learning with Temporal Feedback Graphs](https://arxiv.org/abs/2407.00571) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AFANet: Adaptive Frequency-Aware Network for Weakly-Supervised Few-Shot Semantic Segmentation](https://arxiv.org/abs/2412.17601) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Framework for Time-Varying Optimization via Derivative Estimation](https://arxiv.org/abs/2403.19088) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Age Optimal Sampling for Unreliable Channels under Unknown Channel Statistics](https://arxiv.org/abs/2412.18119) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agnostic Smoothed Online Learning without Knowledge of the Base Measure](https://arxiv.org/abs/2410.05124) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -157,8 +160,7 @@
 | [A Retrospective of the Tutorial on Opportunities and Challenges of Online Deep Learning](https://doi.org/10.1007/978-3-031-74630-7_25) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Risk-Averse Just-In-Time Scheme for Learning-Based Operation of Microgrids with Coupled Electricity-Hydrogen-Ammonia under Uncertainties](https://arxiv.org/abs/2410.20485) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Simple and Adaptive Learning Rate for FTRL in Online Learning with Minimax Regret of $Θ(T^{2/3})$ and its Application to Best-of-Both-Worlds](https://arxiv.org/abs/2405.20028) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey of Latent Factor Models in Recommender Systems](https://doi.org/10.1016/j.inffus.2024.102905) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey of Offline and Online Learning-Based Algorithms for Multirotor UAVs](https://arxiv.org/abs/2402.04418) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey of Offline and Online Learning-Based Algorithms for Multirotor UAVs](https://doi.org/10.3390/drones8040116) | 2024 | Drones | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Asynchronous Distributed Gaussian Process Regression for Online Learning and Dynamical Systems: Complementary Document](https://arxiv.org/abs/2412.11950) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Systems Theoretic Approach to Online Machine Learning](https://arxiv.org/abs/2404.03775) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Time and Place to Land: Online Learning-Based Distributed MPC for Multirotor Landing on Surface Vessel in Waves](https://arxiv.org/abs/2410.21674) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Computationally Efficient System Level Tube-MPC for Uncertain Systems](https://arxiv.org/abs/2406.12573) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ConceptThread: Visualizing Threaded Concepts in MOOC Videos](https://doi.org/10.1109/tvcg.2024.3361001) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conjectural Online Learning with First-order Beliefs in Asymmetric Information Stochastic Games](https://arxiv.org/abs/2402.18781) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constraining Gaussian Process Implicit Surfaces for Robot Manipulation via Dataset Refinement](https://arxiv.org/abs/2410.00157) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contextual Restless Multi-Armed Bandits with Application to Demand Response Decision-Making](https://arxiv.org/abs/2403.15640) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

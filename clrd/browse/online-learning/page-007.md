@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Feasibility of Embodied Dynamics Based Bayesian Learning for Continuous Pursuit Motion Control of Assistive Mobile Robots in the Built Environment](https://arxiv.org/abs/2511.17401) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FeatInsight: An Online ML Feature Management System on 4Paradigm Sage-Studio Platform](https://arxiv.org/abs/2504.00786) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Online Learning for Heterogeneous Multisource Streaming Data](https://arxiv.org/abs/2508.06652) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedRAIN-Lite: Federated Reinforcement Algorithms for Improving Idealised Numerical Weather and Climate Models](https://arxiv.org/abs/2508.14315) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Free-Order Online Selection for k-Systems](https://arxiv.org/abs/2511.04390) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency-Varying Optimization: A Control Framework for New Dynamic Frequency Response Services](https://doi.org/10.1109/tpwrs.2025.3611641) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Best Responses to Learning: Investment Efficiency in Dynamic Environment](https://arxiv.org/abs/2511.01157) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Playpen: An Environment for Exploring Learning Through Conversational Interaction](https://arxiv.org/abs/2504.08590) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [POSMAC: Powering Up In-Network AR/CG Traffic Classification with Online Learning](https://arxiv.org/abs/2502.00671) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Practical considerations when designing an online learning algorithm for an app-based mHealth intervention](https://arxiv.org/abs/2511.08719) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pref-GUIDE: Continual Policy Learning from Real-Time Human Feedback via Preference-Based Learning](https://arxiv.org/abs/2508.07126) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prior-informed optimization of treatment recommendation via bandit algorithms trained on large language model-processed historical records](https://arxiv.org/abs/2510.19014) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Private Learning of Littlestone Classes, Revisited](https://arxiv.org/abs/2510.00076) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Private List Learnability vs. Online List Learnability](https://arxiv.org/abs/2506.12856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
