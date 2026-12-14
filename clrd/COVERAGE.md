@@ -4,31 +4,31 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 
 | Metric | Count |
 |---|---:|
-| records | 8,994 |
-| metadata verified | 8,229 |
-| identity review | 275 |
-| venue review | 84 |
-| venue unresolved | 243 |
-| year unknown | 135 |
-| arxiv id | 8,171 |
-| doi | 462 |
-| paper url | 8,886 |
+| records | 9,010 |
+| metadata verified | 8,237 |
+| identity review | 293 |
+| venue review | 183 |
+| venue unresolved | 342 |
+| year unknown | 134 |
+| arxiv id | 8,179 |
+| doi | 488 |
+| paper url | 8,901 |
 
 ## Venue labels (provisional)
 
 | Name | Count |
 |---|---:|
-| arXiv | 6799 |
-| CVPR | 287 |
-| (unresolved) | 243 |
-| NeurIPS | 232 |
-| ICML | 215 |
-| ICLR | 199 |
-| ECCV | 104 |
-| ICCV | 85 |
+| arXiv | 6744 |
+| (unresolved) | 342 |
+| CVPR | 276 |
+| NeurIPS | 225 |
+| ICLR | 198 |
+| ICML | 195 |
+| ICCV | 83 |
 | AAAI | 72 |
+| ECCV | 56 |
 | ACL | 44 |
-| INTERSPEECH | 40 |
+| INTERSPEECH | 41 |
 | ICASSP | 39 |
 | EMNLP | 29 |
 | CVPR Workshop | 26 |
@@ -37,60 +37,65 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | IJCAI | 16 |
 | WACV | 15 |
 | NAACL | 13 |
+| Neurocomputing | 12 |
 | Neural Networks | 12 |
 | ICML Workshop | 12 |
 | CoLLAs | 11 |
-| Neurocomputing | 10 |
+| IJCNN | 11 |
+| Lecture Notes in Computer Science | 9 |
 | TMLR | 9 |
-| IJCNN | 9 |
-| TNNLS | 8 |
-| ICRA | 8 |
-| ICPR | 8 |
-| Lecture Notes in Computer Science | 7 |
+| TNNLS | 9 |
+| ICRA | 9 |
+| ICPR | 9 |
+| IROS | 8 |
 | KDD | 7 |
+| NeurIPS Workshop | 7 |
 | IEEE Internet of Things Journal | 7 |
-| IROS | 7 |
 | arXiv23 | 7 |
 | IEEE Access | 6 |
-| NeurIPS Workshop | 6 |
 | ECML PKDD | 5 |
 | BMVC | 5 |
 | IEEE Spoken Language Technology Workshop (SLT) | 5 |
 | COLING | 5 |
 | AISTATS | 5 |
+| Neural Computation | 5 |
 | Information Sciences | 4 |
+| IEEE Transactions on Audio, Speech and Language Processing | 4 |
 | Expert Systems with Applications | 4 |
 | Nature Machine Intelligence | 4 |
 | CIKM | 4 |
-| Neural Computation | 4 |
 | Connection Science | 4 |
 | Communications in Computer and Information Science | 3 |
 | SIGIR | 3 |
 | Pattern Recognition | 3 |
-| IEEE Transactions on Audio, Speech and Language Processing | 3 |
 | TOIS | 3 |
+| Knowledge-Based Systems | 3 |
 | ECIR | 3 |
 | TMM | 3 |
 | IEEE/ACM Transactions on Audio, Speech, and Language Processing | 3 |
 | Future Generation Computer Systems | 3 |
+| IEEE Transactions on Mobile Computing | 3 |
 | ICME | 3 |
 | CoRL | 3 |
 | Machine Learning | 3 |
-| CVIU | 3 |
 | arXiv22 | 3 |
+| IEEE 100th Vehicular Technology Conference (VTC2024-Fall) | 2 |
+| IEEE Transactions on Network Science and Engineering | 2 |
+| Crossref | 2 |
 | Information Fusion | 2 |
 | GRSL | 2 |
+| International Journal of Computer Vision | 2 |
 | IEEE Journal of Biomedical and Health Informatics | 2 |
 | IEEE Transactions on Knowledge and Data Engineering | 2 |
 | TCSVT | 2 |
 | Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC) | 2 |
 | WWW | 2 |
-| Knowledge-Based Systems | 2 |
 | IEEE Signal Processing Letters | 2 |
 | WASPAA | 2 |
 | CSUR | 2 |
+| Artificial Intelligence Review | 2 |
+| Journal of Physics: Conference Series | 2 |
 | 27th Conference of the Oriental COCOSDA International Committee for the Co-ordination and Standardisation of Speech Databases and Assessment Techniques (O-COCOSDA) | 2 |
-| IEEE Transactions on Mobile Computing | 2 |
 | Proceedings of the 32nd ACM International Conference on Multimedia | 2 |
 | ICCV Workshop | 2 |
 | IEEE Transactions on Multimedia | 2 |
@@ -99,17 +104,25 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | Proceedings of the 30th ACM International Conference on Multimedia | 2 |
 | IEEE Robotics and Automation Letters | 2 |
 | PRL | 2 |
+| IEEE Journal on Emerging and Selected Topics in Circuits and Systems | 2 |
+| CVIU | 2 |
+| Nature Communications | 2 |
+| Frontiers in Neuroscience | 2 |
 | IEEE Computational Intelligence Magazine | 2 |
 | Trends in Cognitive Sciences | 2 |
 | PLOS ONE | 2 |
+| American Journal of Physics | 2 |
 | ACM MM 22 | 2 |
 | Technical Report | 1 |
+| IEEE International Conference on Autonomic Computing and Self-Organizing Systems Companion (ACSOS-C) | 1 |
 | Advanced Engineering Informatics | 1 |
 | ECCV Workshop | 1 |
 | IEEE Transactions on Transportation Electrification | 1 |
 | Lecture Notes in Networks and Systems | 1 |
 | Reliability Engineering &amp; System Safety | 1 |
 | IEEE/ASME Transactions on Mechatronics | 1 |
+| Proceedings of the 34th ACM International Conference on the Foundations of Software Engineering | 1 |
+| Proceedings of the 5th ACM International Workshop on Multimedia AI against Disinformation | 1 |
 | Journal of Cardiothoracic and Vascular Anesthesia | 1 |
 | IEEE Journal of Solid-State Circuits | 1 |
 | ACM Transactions on Autonomous and Adaptive Systems | 1 |
@@ -127,7 +140,6 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | I2MTC | 1 |
 | Tunnelling and Underground Space Technology | 1 |
 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | 1 |
-| International Journal of Computer Vision | 1 |
 | IEEE Transactions on Cognitive and Developmental Systems | 1 |
 | RA-L | 1 |
 | Journal of Safety Science and Resilience | 1 |
@@ -136,10 +148,18 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | Geochemical Perspectives Letters | 1 |
 | International Conference on Localization and GNSS (ICL-GNSS) | 1 |
 | Zenodo preprint | 1 |
-| VR-TVCG | 1 |
+| IEEE International Conference on Web Services (ICWS) | 1 |
+| Journal of Manufacturing Systems | 1 |
+| IEEE 23rd Consumer Communications &amp;amp; Networking Conference (CCNC) | 1 |
+| 4th International Conference on Computer Technologies (ICCTech) | 1 |
+| IEEE Transactions on Visualization and Computer Graphics | 1 |
+| WIREs Computational Statistics | 1 |
 | IEEE 38th International Symposium on Computer-Based Medical Systems (CBMS) | 1 |
 | This paper has been accepted for publication in the Proceedings of | 1 |
+| Journal of Chemical Information and Modeling | 1 |
+| ISPRS Journal of Photogrammetry and Remote Sensing | 1 |
 | IEEE Communications Surveys &amp; Tutorials | 1 |
+| 3rd International Conference on Federated Learning Technologies and Applications (FLTA) | 1 |
 | Second International Conference on Computing, Machine Learning, and Data Science (CMLDS ) | 1 |
 | ISQED | 1 |
 | Computer Networks | 1 |
@@ -149,7 +169,6 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | Applied Intelligence | 1 |
 | ICSSIP | 1 |
 | TCCN | 1 |
-| IEEE Transactions on Network Science and Engineering | 1 |
 | ICIP | 1 |
 | 33rd European Signal Processing Conference (EUSIPCO) | 1 |
 | IEEE Transactions on Parallel and Distributed Systems | 1 |
@@ -168,8 +187,15 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | GLOBECOM  -  IEEE Global Communications Conference | 1 |
 | TENCON  -  IEEE Region 10 Conference (TENCON) | 1 |
 | IEEE Wireless Communications and Networking Conference (WCNC) | 1 |
+| Proceedings of the 28th International Conference on Evaluation and Assessment in Software Engineering | 1 |
 | International Journal of Networking and Computing | 1 |
+| Proceedings of the 33rd ACM International Conference on Information and Knowledge Management | 1 |
+| IEEE Transactions on Biomedical Circuits and Systems | 1 |
 | IEEE 20th International Conference on Automation Science and Engineering (CASE) | 1 |
+| Integrated Process Modeling, Advanced Control and Data Analytics for Optimizing Polyolefin Manufacturing | 1 |
+| International Journal of Scientific and Research Publications | 1 |
+| Proceedings of the 19th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications | 1 |
+| IEEE Transactions on Vehicular Technology | 1 |
 | A preliminary version of this work was presented at the Federated L | 1 |
 | JBCS | 1 |
 | IEEE International Conference on Acoustics, Speech, and Signal Processing Workshops (ICASSPW) | 1 |
@@ -196,14 +222,16 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | Communications in computer and information science | 1 |
 | Design, Automation &amp;amp; Test in Europe Conference &amp;amp; Exhibition (DATE) | 1 |
 | ICASSPW | 1 |
-| IEEE 100th Vehicular Technology Conference (VTC2024-Fall) | 1 |
 | Cognitive Computation | 1 |
 | Entropy | 1 |
 | Scientific Reports | 1 |
-| Artificial Intelligence Review | 1 |
+| International Database Engineered Applications Symposium Conference | 1 |
+| Information Processing &amp; Management | 1 |
+| Automation in Construction | 1 |
 | IEEE Transactions on Computers | 1 |
 | npj Digital Medicine | 1 |
 | Machine Learning: Science and Technology | 1 |
+| Frontiers in Neural Circuits | 1 |
 | Neural Computing and Applications | 1 |
 | TOMM | 1 |
 | IEEE/ACM TASLP | 1 |
@@ -220,7 +248,9 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | EURASIP Journal on Audio, Speech, and Music Processing | 1 |
 | IEEE Transactions on Machine Learning in Communications and Networking | 1 |
 | Multimedia Tools and Applications | 1 |
+| IEEE International Conference on Bioinformatics and Biomedicine (BIBM) | 1 |
 | Janarthanan Janarthanan and Sarath Chandar | 1 |
+| Computer Vision and Image Understanding | 1 |
 | ESANN | 1 |
 | ISSTA | 1 |
 | Science China Information Sciences | 1 |
@@ -239,11 +269,12 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | JAIR | 1 |
 | Journal of Artificial Intelligence Research | 1 |
 | Journal of Imaging | 1 |
+| IEEE/ACM International Workshop on Body of Knowledge for Software Sustainability (BoKSS) | 1 |
 | IEEE Internet of Things Magazine | 1 |
 | IEEE Computer Society Annual Symposium on VLSI (ISVLSI) | 1 |
 | arXiv21 | 1 |
 | 10th IFIP International Conference on New Technologies, Mobility and Security (NTMS) | 1 |
-| IEEE Journal on Emerging and Selected Topics in Circuits and Systems | 1 |
+| International Journal of Machine Learning and Cybernetics | 1 |
 | 30th European Signal Processing Conference (EUSIPCO) | 1 |
 | IJCAI Workshop | 1 |
 | Int. J. Comput. Vis | 1 |
@@ -255,18 +286,19 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | CVPRW 21 | 1 |
 | DAC | 1 |
 | International Conference on AI for People (CAIP) | 1 |
-| Nature Communications | 1 |
 | Mobile Information Systems | 1 |
 | Proceedings of the Web Conference | 1 |
 | Proceedings of the 15th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications | 1 |
 | IEEE Conference on Evolving and Adaptive Intelligent Systems (EAIS) | 1 |
+| KI - Künstliche Intelligenz | 1 |
 | RecSys | 1 |
+| Transportation Research Part C: Emerging Technologies | 1 |
 | Frontiers in Robotics and AI | 1 |
 | IEEE Software | 1 |
+| Journal of Computational Physics | 1 |
 | IEEE/CAA Journal of Automatica Sinica | 1 |
 | ICLR Workshop | 1 |
 | The Lancet Digital Health | 1 |
-| Frontiers in Neuroscience | 1 |
 | Proceedings of the Fifth Conference on Machine Translation | 1 |
 | ASRU | 1 |
 | ECAI | 1 |
@@ -274,6 +306,7 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | Theses | 1 |
 | Artificial Neural Networks and Machine Learning – ICANN : Deep Learning | 1 |
 | 2nd International Conference on Intelligent Autonomous Systems (ICoIAS) | 1 |
+| Proceedings of the VLDB Endowment | 1 |
 | Proceedings of the  SIAM International Conference on Data Mining | 1 |
 | bioRxiv | 1 |
 | RMIT University | 1 |
@@ -286,23 +319,28 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | IEEE Geoscience and Remote Sensing Letters | 1 |
 | ICMLW 19 | 1 |
 | Lecture Notes in Computer Science (Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) | 1 |
-| Journal of Physics: Conference Series | 1 |
+| Medical Image Analysis | 1 |
 | Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) | 1 |
+| Proceedings of the National Academy of Sciences | 1 |
 | IEEE Transactions on Evolutionary Computation | 1 |
 | Andreas S. Tolias. arXiv | 1 |
 | Yun Fu. arXiv | 1 |
 | Frontiers in Neurorobotics | 1 |
 | Synthesis Lectures on Artificial Intelligence and Machine Learning | 1 |
 | Jiwon Kim. arXiv | 1 |
+| Laurent Itti. arXiv | 1 |
 | Applications of Evolutionary Computation | 1 |
 | Yan Liu. arXiv | 1 |
 | PLoS ONE | 1 |
 | Frontiers of Computer Science | 1 |
 | PNAS | 1 |
 | Continual Learning and Deep Networks Workshop at the Neural Information Processing System Conference | 1 |
+| Alexander and Cem Karaoguz. Cognitive Computation | 1 |
 | ACCV Workshop | 1 |
+| Physics Procedia | 1 |
 | Jeff Dean. arXiv | 1 |
 | Conference on Biomimetic and Biohybrid Systems | 1 |
+| Communications of the Acm | 1 |
 | Frontiers in Psychology | 1 |
 | IEEE 55th International Midwest Symposium on Circuits and Systems (MWSCAS) | 1 |
 | Cognitive Neurodynamics | 1 |
@@ -316,14 +354,12 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | Springer | 1 |
 | University of Texas | 1 |
 | Proceedings  The First New Zealand International Two-Stream Conference on Artificial Neural Networks and Expert Systems | 1 |
+| David JC. Neural computation | 1 |
 | In Proceedings of the 13th Annual Cognitive Science Society Conference | 1 |
 | Computer | 1 |
 | Psychological Review | 1 |
-| Alexander and Cem Karaoguz. Cognitive Computation | 1 |
-| David JC. Neural computation | 1 |
 | ACM MM2021 | 1 |
 | ACM MM 23 | 1 |
-| Laurent Itti. arXiv | 1 |
 
 ## Publication years (provisional)
 
@@ -334,6 +370,7 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | 1989 | 1 |
 | 1990 | 1 |
 | 1991 | 1 |
+| 1992 | 1 |
 | 1993 | 2 |
 | 1994 | 1 |
 | 1995 | 3 |
@@ -353,48 +390,48 @@ Automatically generated bibliography statistics. Counts are candidate records, n
 | 2012 | 10 |
 | 2013 | 23 |
 | 2014 | 15 |
-| 2015 | 33 |
-| 2016 | 68 |
+| 2015 | 34 |
+| 2016 | 69 |
 | 2017 | 88 |
-| 2018 | 193 |
+| 2018 | 194 |
 | 2019 | 327 |
-| 2020 | 500 |
-| 2021 | 615 |
-| 2022 | 236 |
+| 2020 | 501 |
+| 2021 | 616 |
+| 2022 | 237 |
 | 2023 | 1100 |
 | 2024 | 1245 |
-| 2025 | 2018 |
-| 2026 | 2329 |
-| unknown | 135 |
+| 2025 | 2020 |
+| 2026 | 2337 |
+| unknown | 134 |
 
 ## Sources (overlapping)
 
 | Name | Count |
 |---|---:|
-| arXiv | 8035 |
-| xialeiliu/Awesome-Incremental-Learning | 1005 |
+| arXiv | 8040 |
+| xialeiliu/Awesome-Incremental-Learning | 1009 |
 | yyy24601/awesome-continual-learning | 599 |
 | lywang3081/Awesome-Continual-Learning | 512 |
-| ContinualAI/continual-learning-papers | 329 |
-| feifeiobama/Awesome-Continual-Learning | 324 |
-| Crossref | 273 |
+| Crossref | 338 |
+| ContinualAI/continual-learning-papers | 333 |
+| feifeiobama/Awesome-Continual-Learning | 325 |
 | Wang-ML-Lab/llm-continual-learning-survey | 205 |
 | lucaznguyen/Awesome-Federated-Continual-Learning | 168 |
 | swagshaw/Awesome-Speech-and-Audio-Continual-Learning | 156 |
 | Ghy0501/Awesome-Continual-Learning-in-Generative-Models | 127 |
 | jhairgallardo/awesome-continual-self-supervised-learning | 117 |
 | ECNU-ICALK/Foundation-LMs-based-Continual-Learning | 102 |
-| YuyangSunshine/Awesome-Continual-learning-of-Vision-Language-Models | 96 |
+| YuyangSunshine/Awesome-Continual-learning-of-Vision-Language-Models | 97 |
 | sun-hailong/Awesome-Incremental-Learning-with-Pre-trained-Models | 61 |
 | Sen1553/Awesome-Continual-Reinforcement-Learning | 55 |
 | LucyDYu/Awesome-Multimodal-Continual-Learning | 54 |
-| Songlin-Dong/Awesome-Embodied-Continual-Learning | 50 |
+| Songlin-Dong/Awesome-Embodied-Continual-Learning | 52 |
 | xjwangsjtu/Continual-Learning-Papers | 42 |
 | LouisDo2108/Awesome-Continual-Learning-for-Information-Retrieval | 40 |
 | prprbr/awesome-lifelong-continual-learning | 21 |
 | LAMDA-CL/CIL_Survey | 12 |
 | UConn-DSIS/Survey-of-Continual-Learning-on-Graphs | 10 |
-| OpenReview | 3 |
+| OpenReview | 7 |
 | erfanMhi/awesome-continual-representation-learning | 3 |
 | PepperJao/Survey-for-Continual-Learning-with-Domain-Shift | 3 |
 
@@ -404,11 +441,11 @@ No venue is an exclusion criterion. Rank matches, where available, are provision
 
 | Metric | Count |
 |---|---:|
-| with explicit audit | 2604 |
-| explicit exact matches | 2449 |
-| arxiv pending | 5764 |
-| crossref pending | 8734 |
-| ccf rank matches | 1603 |
-| icore rank matches | 1456 |
+| with explicit audit | 2956 |
+| explicit exact matches | 2798 |
+| arxiv pending | 5420 |
+| crossref pending | 8670 |
+| ccf rank matches | 1529 |
+| icore rank matches | 1373 |
 
 Rank matches are provisional, derived from the attributed 2026 transcriptions. No ranking-based exclusions.
