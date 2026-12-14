@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Unified Thinker: A General Reasoning Modular Core for Image Generation](https://arxiv.org/abs/2601.03127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UnifSrv: AP Selection for Achieving Uniformly Good Performance of CF-mMIMO in Realistic Urban Networks](https://arxiv.org/abs/2602.06780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unifying Hamilton-Jacobi Reachability and Reinforcement Learning](https://arxiv.org/abs/2601.08050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unifying Model-Free Efficiency and Model-Based Representations via Latent Dynamics](https://arxiv.org/abs/2602.12643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniMo: Unified Motion Generation and Understanding with Chain of Thought](https://arxiv.org/abs/2601.12126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -155,6 +153,8 @@
 | [Deep Reinforcement Learning based Control Design for Aircraft Recovery from Loss-of-Control Scenario](https://doi.org/10.1109/icc69100.2025.11372428) | 2025 | Eleventh Indian Control Conference (ICC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Reinforcement Learning for Hybrid RIS Assisted MIMO Communications](https://doi.org/10.1109/ieeeconf67917.2025.11443798) | 2025 | 59th Asilomar Conference on Signals, Systems, and Computers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Diverse Skill Discovery for Quadruped Robots via Unsupervised Learning](https://doi.org/10.1109/aihcir67580.2025.11405350) | 2025 | 4th International Conference on Artificial Intelligence, Human-Computer Interaction and Robotics (AIHCIR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Graph-Enhanced Deep Reinforcement Learning for Multi-Objective Unrelated Parallel Machine Scheduling](https://doi.org/10.1109/wsc68292.2025.11338986) | 2025 | Winter Simulation Conference (WSC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Graph Inference Towards ICD Coding](https://doi.org/10.1109/aiac68175.2025.11332401) | 2025 | 3rd International Conference on Artificial Intelligence and Automation Control (AIAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Quadrupedal Locomotion for a Heavy Hydraulic Robot Using an Actuator Model](https://doi.org/10.1109/lra.2025.3623024) | 2025 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mobile Edge Deployment and Resource Management for Maritime Wireless Networks](https://doi.org/10.1109/tvt.2024.3521393) | 2025 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Agent Reinforcement Learning for Dynamic Pricing: Balancing Profitability,Stability and Fairness](https://doi.org/10.21275/sr25927034247) | 2025 | International Journal of Science and Research (IJSR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

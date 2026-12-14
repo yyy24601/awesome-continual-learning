@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [IoT and AI Architectures for Environmental Monitoring: A Deployment-Aware Systematic Review on Desertification and Illegal Logging](https://doi.org/10.3390/iot7040108) | 2026 | IoT | C | — | Metadata verified | metadata_api |
 | [One-Shot Federated Clustering of Non-Independent Completely Distributed Data](https://doi.org/10.1109/jiot.2026.3650778) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Tradeoffs of On-Device Generative Models in Federated Predictive Maintenance Systems](https://doi.org/10.1109/jiot.2026.3739066) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PQS-BFL: A Post-Quantum Secure Blockchain-based Federated Learning Framework](https://doi.org/10.1016/j.eswa.2026.131449) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -14,6 +15,7 @@
 | [Electrical Load Forecasting over Multihop Smart Metering Networks with Federated Learning](https://doi.org/10.1109/jiot.2025.3586115) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Continual Learning: Concepts, Challenges, and Solutions](https://doi.org/10.1016/j.neucom.2025.130844) | 2025 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Modality-specific Encoders and Partially Personalized Fusion Decoder for Multimodal Brain Tumor Segmentation](https://doi.org/10.1016/j.media.2025.103759) | 2025 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hierarchical Federated Transfer Learning in Digital Twin-Based Vehicular Networks](https://doi.org/10.1016/j.hcc.2025.100303) | 2025 | High-Confidence Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Level Analyzation of Imbalance to Resolve Non-IID-Ness in Federated Learning](https://doi.org/10.1016/j.neucom.2025.129528) | 2025 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EasyFL: A Low-code Federated Learning Platform For Dummies](https://doi.org/10.1109/jiot.2022.3143842) | 2022 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Automatic Mind Wandering Detection in Educational Settings: A Systematic Review and Multimodal Benchmarking](https://doi.org/10.1016/j.compedu.2026.105781) | 2027 | Computers &amp;amp; Education | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [CA-HFP: Curvature-Aware Heterogeneous Federated Pruning with Model Reconstruction](https://doi.org/10.1109/icme66108.2026.11791936) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CALM: Class-wise Agreement and Label-gated Disagreement Modulation for Decentralized Federated Learning](https://arxiv.org/abs/2609.05884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Optimal Transport Improve Federated Inverse Reinforcement Learning?](https://arxiv.org/abs/2601.00309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Capacity Confounds and Coverage Guarantees in Adaptive Sub-model Federated Learning](https://arxiv.org/abs/2608.07157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CARVY-FL: Client Anticlustering for Robust Voting in Provably Secure Federated Learning](https://arxiv.org/abs/2608.28992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

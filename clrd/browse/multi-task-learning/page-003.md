@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Shots to Rallies to Sets: Hierarchy-Aligned Multi-Task Learning for Next-Shot Prediction in Racket Sports](https://arxiv.org/abs/2611.15529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Sparse Decisions to Dense Reasoning: A Multi-attribute Trajectory Paradigm for Multimodal Moderation](https://arxiv.org/abs/2602.02536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Supervision Scarcity to Scalable Practice: Structured LLM Feedback for Resistance-Aware Counselor Training](https://arxiv.org/abs/2612.13159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FUN: A Focal U-Net Combining Reconstruction and Object Detection for Snapshot Spectral Imaging](https://arxiv.org/abs/2604.27653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -12,7 +13,7 @@
 | [Generalizable Multi-Task Learning for Wireless Networks Using Prompt Decision Transformers](https://doi.org/10.1109/meditcom67211.2026.11641113) | 2026 | IEEE International Mediterranean Conference on Communications and Networking (MeditCom) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generative Evolutionary Design of Voxel-Based Soft Robots with Provable Optimality](https://arxiv.org/abs/2609.29491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeoFormer: A Lightweight Swin Transformer for Joint Building Height and Footprint Estimation from Sentinel Imagery](https://arxiv.org/abs/2602.09932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Glass Surface Detection Grounded in 3D Visual Geometry](https://arxiv.org/abs/2608.26752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Glass Surface Detection Grounded in 3D Visual Geometry](https://doi.org/10.1145/3767308.3836145) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GMF-EDPS: Emotion-Guided Decision Prediction from Physiological Signals via Gated Multimodal Fusion](https://doi.org/10.21203/rs.3.rs-11469010/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Goal-oriented Navigation Instruction Generation with Tour Video Priors](https://arxiv.org/abs/2608.08596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient-Based Latent Decomposition Reveals Mechanisms of Feature Degradation in Weakly Supervised Mammography](https://arxiv.org/abs/2607.24835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -23,7 +24,6 @@
 | [Heuristic Style Transfer for Real-Time, Efficient Weather Attribute Detection](https://arxiv.org/abs/2604.13947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Multi-Task Learning with Liquidity-Aware Signals for Stock Forecasting](https://arxiv.org/abs/2609.25617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Sparse Bayesian Multitask Learning for Disease Prediction in Pooled Microbiome Studies](https://doi.org/10.1186/s13040-026-00600-x) | 2026 | BioData Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Hierarchical Wasserstein Merging for Multi-Domain Multi-Task Learning: From Specialists to a Generalist](https://arxiv.org/abs/2609.06406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HiTxSE: a hierarchical two-stage framework integrating protein language models and multi-task learning for bacterial effector protein prediction](https://doi.org/10.3389/fcimb.2026.1989037) | 2026 | Frontiers in Cellular and Infection Microbiology | — | — | Metadata verified | metadata_api |
 | [HSEmotion Team at the 11th ABAW Challenge: Multi-Task Learning and Ambivalence/Hesitancy Video Recognition](https://arxiv.org/abs/2607.12774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HUMAID-NER: A Disaster Tweet Dataset for Joint Named Entity Recognition and Event Classification via Uncertainty-Weighted Multitask Learning](https://doi.org/10.62019/zabvxd97) | 2026 | The Asian Bulletin of Big Data Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

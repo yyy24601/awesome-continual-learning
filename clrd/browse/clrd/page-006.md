@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rapid Learning without Catastrophic Forgetting in the Morris Water Maze](https://proceedings.mlr.press/v235/wang24ab.html) | 2024 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [RCS-Prompt: Learning Prompt to Rearrange Class Space for Prompt-based Continual Learning](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6307_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Replay-and-Forget-Free Graph Class-Incremental Learning: A Task Profiling and Prompting Approach](https://proceedings.neurips.cc/paper_files/paper/2024/hash/a07e87ecfa8a651d62257571669b0150-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [SAFE: Slow and Fast Parameter-Efficient Tuning for Continual Learning with Pre-Trained Models](https://proceedings.neurips.cc/paper_files/paper/2024/hash/ce406fcba6401cd90cbded79567e2cf5-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Saliency-driven Experience Replay for Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/bb1e9f32181a8d6a834670d5b3e1c48d-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Semantically-Shifted Incremental Adapter-Tuning is A Continual ViTransformer](https://arxiv.org/abs/2403.19979) | 2024 | CVPR | A | A&#42; | Conflict | curated_label |
 | [Stabilizing Zero-Shot Prediction: A Novel Antidote to Forgetting in Continual Vision-Language Tasks](https://proceedings.neurips.cc/paper_files/paper/2024/hash/e7feb9dbd9a94b6c552fc403fcebf2ef-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | [Adaptive orthogonal projection for batch and online continual learning](https://doi.org/10.1609/aaai.v36i6.20634) | 2022 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [AirLoop: Lifelong Loop Closure Detection](https://doi.org/10.1109/icra46639.2022.9811658) | 2022 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ALIFE: Adaptive Logit Regularizer and Feature Replay for Incremental Semantic Segmentation](https://proceedings.neurips.cc/paper_files/paper/2022/hash/5d516fc09b53e9a7fade4fbad703e686-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Anti-retroactive interference for lifelong learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1179_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [A simple but strong baseline for online continual learning: Repeated Augmented Rehearsal](https://arxiv.org/abs/2209.13917) | 2022 | NeurIPS | A | A&#42; | Conflict | curated_label |
-| [Balancing stability and plasticity through advanced null space in continual learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/2753_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Beyond not-forgetting: Continual learning with backward knowledge transfer](https://proceedings.neurips.cc/paper_files/paper/2022/hash/6728fcf94660c59c938319a6833a6073-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Capacity Confounds and Coverage Guarantees in Adaptive Sub-model Federated Learning](https://arxiv.org/abs/2608.07157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CARVY-FL: Client Anticlustering for Robust Voting in Provably Secure Federated Learning](https://arxiv.org/abs/2608.28992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cascaded Transfer: Learning Many Tasks under Budget Constraints](https://arxiv.org/abs/2601.21513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cascading Gradient Inversion via LT-Code Inspired Peeling in Federated Learning](https://arxiv.org/abs/2609.09659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Catalog-Guided Federated Learning for Healthcare: A Reference Architecture for Data Discovery, Governance, and Model Coordination](https://doi.org/10.3390/biomedinformatics6060128) | 2026 | BioMedInformatics | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Dysco: Dynamic Subspace Boosting to Mitigate LoRA Interference in Federated Learning](https://arxiv.org/abs/2607.14367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Eavesdropping on Federated RF Fingerprinting: Leaking Transmitter Presence from Model Updates](https://arxiv.org/abs/2612.16021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ECLIPSE: Embedding-Centered Foundation-Model Federated Knowledge Transfer for Data-Free Edge Intelligence](https://arxiv.org/abs/2611.31527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Edge ai for 6g wireless communication](https://doi.org/10.5281/zenodo.25037800) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Edge-Cloud Collaborative Pothole Detection via Onboard Event Screening and Federated Temporal Segmentation](https://arxiv.org/abs/2605.10055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

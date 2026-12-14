@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [FedEFM: Federated Endovascular Foundation Model with Unseen Data](https://arxiv.org/abs/2501.16992) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedEMA: Federated Exponential Moving Averaging with Negative Entropy Regularizer in Autonomous Driving](https://arxiv.org/abs/2505.00318) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedEM: A Privacy-Preserving Framework for Concurrent Utility Preservation in Federated Learning](https://arxiv.org/abs/2503.06021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedEPA: Enhancing Personalization and Modality Alignment in Multimodal Federated Learning](https://arxiv.org/abs/2504.12025) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -161,6 +160,7 @@
 | [Gradient Purification: Defense Against Poisoning Attack in Decentralized Federated Learning](https://doi.org/10.1007/s11704-025-50240-3) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Federated Learning Based Proactive Content Caching in Edge Computing](https://arxiv.org/abs/2502.04760) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GreenDFL: a Framework for Assessing the Sustainability of Decentralized Federated Learning Systems](https://arxiv.org/abs/2502.20242) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Guarding the Middle: Protecting Intermediate Representations in Federated Split Learning](https://doi.org/10.1109/bigdata66926.2025.11401494) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Guided Model Merging for Hybrid Data Learning: Leveraging Centralized Data to Refine Decentralized Models](https://arxiv.org/abs/2503.20138) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Harmonizing Generalization and Personalization in Ring-topology Decentralized Federated Learning](https://arxiv.org/abs/2504.19103) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HEART: Achieving Timely Multi-Model Training for Vehicle-Edge-Cloud-Integrated Hierarchical Federated Learning](https://arxiv.org/abs/2501.09934) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

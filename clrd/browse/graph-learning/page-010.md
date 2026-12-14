@@ -4,10 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [On-Meter Graph Machine Learning: A Case Study of PV Power Forecasting for Grid Edge Intelligence](https://arxiv.org/abs/2604.19800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Preserving Geometrical Invariance for Superpixel Image Classification using Graph Transformer](https://arxiv.org/abs/2607.04262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Sparse Graph Limits for Neural Combinatorial Optimization](https://arxiv.org/abs/2611.01069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Surrogate Modeling of Static Response of AM Short-Fiber Thermoplastics Using Graph Neural Networks](https://arxiv.org/abs/2606.28996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Complexity of Optimal Graph Rewiring for Oversmoothing and Oversquashing in Graph Neural Networks](https://arxiv.org/abs/2603.26140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Effectiveness of Resampling for Supervised Graph Anomaly Detection](https://arxiv.org/abs/2611.32598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Expressive Power of the Transverse-Field Ising Model for Graph Learning](https://arxiv.org/abs/2608.17750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +200,7 @@
 | [RACE: Relation-Level Counterfactual Explanations for Heterogeneous Graph Neural Networks](https://arxiv.org/abs/2609.37650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RADAR: Closed-Loop Robotic Data Generation via Semantic Planning and Autonomous Causal Environment Reset](https://arxiv.org/abs/2603.11811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RaDAR: Relation-aware Diffusion-Asymmetric Graph Contrastive Learning for Recommendation](https://doi.org/10.1145/3774904.3792463) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [RAD: Rule-Augmented Relational Anomaly Detection](https://doi.org/10.1145/3799682.3841086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAFT: Redundancy-Aware Input Filtering for Temporal Graph Neural Network Training](https://arxiv.org/abs/2610.24875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAG-GFM: Overcoming In-Memory Bottlenecks in Graph Foundation Models via Retrieval-Augmented Generation](https://arxiv.org/abs/2601.15124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAG-GNN: Integrating Retrieved Knowledge with Graph Neural Networks for Precision Medicine](https://doi.org/10.3389/frai.2026.1851917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

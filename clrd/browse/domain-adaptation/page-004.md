@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DANTE: A Reference-Guided Unsupervised Pipeline for Extended-Transient Anomaly Characterization in LIGO O4a](https://arxiv.org/abs/2606.25702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DAPointRWKV: Domain Adaptive Vision RWKV for Point Cloud Completion](https://doi.org/10.1145/3767308.3834902) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DARE: Dual-Level Adversarial Learning with Domain-Aware Regularization for Whole Slide Image Classification](https://arxiv.org/abs/2611.30589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-Efficient Agentic Graph Domain Adaptation via Reliability-Aware Prototype Learning](https://arxiv.org/abs/2609.14045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-Efficient ConvNeXt Pretraining for High-Resolution Sentinel-1 GRD SAR Representation Learning](https://arxiv.org/abs/2610.21993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Efficient Multimodal Alignment for Histopathology-based Molecular Prediction](https://arxiv.org/abs/2606.29949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DataFoundry: Evolving Data Preparators via Recursive Self-Improvement](https://arxiv.org/abs/2608.29966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data Synthesis Improves 3D Myotube Instance Segmentation](https://doi.org/10.1515/cdbme-2026-0134) | 2026 | Current Directions in Biomedical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -197,10 +202,5 @@
 | [GOLD-BEV: GrOund and aeriaL Data for Dense Semantic BEV Mapping of Dynamic Scenes](https://arxiv.org/abs/2604.19411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradual Adversarial Transition Alignment for Robust Vision-Language Models](https://arxiv.org/abs/2612.09619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Domain Adaptation Does Not End with Representation Learning](https://arxiv.org/abs/2609.25692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Domain Adaptation via Homophily-Agnostic Reconstructing Structure](https://arxiv.org/abs/2602.07573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Inference Towards ICD Coding](https://arxiv.org/abs/2601.07496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Grounding User Preferences in Shared Multimodal Concepts for Recommendation](https://arxiv.org/abs/2611.34436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GSwap: Realistic Head Swapping with Dynamic Neural Gaussian Field](https://arxiv.org/abs/2603.23168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GUIDED Network-Agnostic Feature Initialization for Spatial Transferability in GNN-based Models](https://arxiv.org/abs/2607.19270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gumbel-BEARD: Automatic Layer Selection for Self-Supervised Adaptation of Whisper in Low-Resource Domains](https://arxiv.org/abs/2606.11429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [H2LooP Telecom Model v1: From Telecom Comprehension to Autonomous Issue and PR Resolution](https://arxiv.org/abs/2609.22241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

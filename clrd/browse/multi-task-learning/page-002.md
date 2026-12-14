@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Pseudo-task Augmentation: From Deep Multitask Learning to Intratask Sharing---and Back](https://proceedings.mlr.press/v80/meyerson18a.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Distral: Robust Multitask Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2017/hash/0abdc563a06105aee3c6136871c9f4d1-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Federated Multi-Task Learning](https://proceedings.neurips.cc/paper_files/paper/2017/hash/6211080fa89981f66b1a0c9d55c61d0f-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning multiple visual domains with residual adapters](https://proceedings.neurips.cc/paper_files/paper/2017/hash/e7b24b112a44fdd9ee93bdf998c6ca0e-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [From Boundaries to Semantics: Prompt-Guided Multi-Task Learning for Petrographic Thin-section Segmentation](https://arxiv.org/abs/2604.14805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Images to Decisions: Assistive Computer Vision for Non-Metallic Content Estimation in Scrap Metal](https://arxiv.org/abs/2602.07062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Monolingual to Multilingual: Evaluating Mamba for ASR in South African Languages](https://arxiv.org/abs/2607.01502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Shots to Rallies to Sets: Hierarchy-Aligned Multi-Task Learning for Next-Shot Prediction in Racket Sports](https://arxiv.org/abs/2611.15529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

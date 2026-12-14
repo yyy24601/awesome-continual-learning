@@ -4,16 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generative Molecular Morphing for Flexible-Size Design via Unbalanced Optimal Transport](https://arxiv.org/abs/2606.07239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative multi-domain transfer learning for fault detection in data-scarce wind turbines](https://arxiv.org/abs/2608.30323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geographic Diversity Beats Data Volume for Cross-Domain Generalization in Zero-Label JEPA Driving World Models](https://arxiv.org/abs/2607.04500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Subspace Learning for Domain Generalization](https://arxiv.org/abs/2612.01377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Getting to the Point: Pointing Improves LVLMs at Counting](https://arxiv.org/abs/2603.21746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ghost in the Kernel: In-Context Learning with Efficient Transformers via Domain Generalization](https://arxiv.org/abs/2607.00479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GIFT: Representation Geometry Matters for Single-Domain Generalized Object Detection](https://arxiv.org/abs/2610.35374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GNSS Anomaly Detection in Urban Canyons: A Comprehensive Survey of Multimodal Visibility Inference](https://doi.org/10.1109/maes.2026.3746915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GNSS Anomaly Detection in Urban Canyons: A Comprehensive Survey of Multimodal Visibility Inference](https://doi.org/10.1109/maes.2026.3746915) | 2026 | IEEE Aerospace and Electronic Systems Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GPR-ProvenanceBench: Provenance-Aware Evaluation and Deconfounded Cross-Domain Generalization Suite for Ground-Penetrating Radar Recognition](https://doi.org/10.5281/zenodo.24967286) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [GPT-4o Lacks Core Features of Theory of Mind](https://arxiv.org/abs/2602.12150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GPU-Accelerated Astrodynamics World Models for Spacecraft Rendezvous and Proximity Operations](https://arxiv.org/abs/2609.03067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GPU-Accelerated Astrodynamics World Models for Spacecraft Rendezvous and Proximity Operations](https://doi.org/10.64861/npsg8113) | 2026 | AMOS  Technical Papers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection](https://arxiv.org/abs/2612.16458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Granular Ball Guided Stable Latent Domain Discovery for Domain-General Crowd Counting](https://arxiv.org/abs/2603.24106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphThink: Graph-Enhanced LLM Thinking for Long-Horizon Embodied Task Planning](https://arxiv.org/abs/2608.07905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -21,7 +22,6 @@
 | [Group-Marginalized Self-Rewarding RL Drives Zero-Label Self-Evolving](https://arxiv.org/abs/2609.36750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Guess the Unified Model: How Much Can We Recover from Generated Images?](https://arxiv.org/abs/2605.25254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Habitat-GS: A High-Fidelity Navigation Simulator with Dynamic Gaussian Splatting](https://arxiv.org/abs/2604.12626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HALT: Hallucination Assessment via Log-probs as Time series](https://arxiv.org/abs/2602.02888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HeartBeatAI: An Interpretable and Robust Deep Learning Framework for Multi-Label ECG Arrhythmia Detection](https://arxiv.org/abs/2605.24588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Domain Generalization](https://arxiv.org/abs/2607.16528) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Personalized Federated Learning for Fine-Grained Intrusion Detection: A Multi-Class Analysis in Heterogeneous Attack Environments](https://arxiv.org/abs/2611.21970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

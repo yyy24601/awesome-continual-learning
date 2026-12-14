@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BoundAD: Boundary-Aware Negative Generation for Time Series Anomaly Detection](https://arxiv.org/abs/2603.18111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boundary-Aware Dynamic Graph Autoencoder for Hyperspectral Lithological Mapping](https://doi.org/10.3390/rs18244289) | 2026 | Remote Sensing | — | — | Metadata verified | metadata_api |
+| [Brain-CLIPLM: Semantic Compression for EEG-to-Text Decoding](https://doi.org/10.3389/fnins.2026.1899770) | 2026 | Frontiers in Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [BrainCodes: A Lightweight EEG Foundation Model over Discrete Neural Codes](https://arxiv.org/abs/2610.29320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BrainDINO: A Brain MRI Foundation Model for Generalizable Clinical Representation Learning](https://arxiv.org/abs/2604.27277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BrainNext: A General-Purpose Self-Supervised Foundation Model for Brain MRI Analysis](https://arxiv.org/abs/2607.17782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Brain-OF: An Omnifunctional Foundation Model for fMRI, EEG and MEG](https://arxiv.org/abs/2602.23410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [CSI-CLIP++: A Scalable Channel Foundation Model for Wireless Communication via CIR-CSI Consistency](https://arxiv.org/abs/2606.25714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CSI-MAE: A Masked Autoencoder-based Channel Foundation Model](https://arxiv.org/abs/2601.03789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curia-2: Scaling Self-Supervised Learning for Radiology Foundation Models](https://arxiv.org/abs/2604.01987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CURTAIN: Towards a Foundation Model for Neutrino Telescopes](https://arxiv.org/abs/2610.30894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CXR-LT 2026 Challenge: Projection-Aware Multi-Label and Zero-Shot Chest X-Ray Classification](https://doi.org/10.1109/isbi61048.2026.11515904) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DARE-EEG: A Foundation Model for Mining Dual-Aligned Representation of EEG](https://arxiv.org/abs/2605.18298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DASM: Domain-Aware Sharpness Minimization for Multi-Domain Voice Stream Steganalysis](https://arxiv.org/abs/2605.19955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

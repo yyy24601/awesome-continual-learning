@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Extension OL-MDISF: Online Learning from Mix-Typed, Drifted, and Incomplete Streaming Features](https://arxiv.org/abs/2507.10594) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Extracting the Structure of Press Releases for Predicting Earnings Announcement Returns](https://doi.org/10.1145/3768292.3770344) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast and Furious Symmetric Learning in Zero-Sum Games: Gradient Descent as Fictitious Play](https://arxiv.org/abs/2506.13086) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feasibility of Embodied Dynamics Based Bayesian Learning for Continuous Pursuit Motion Control of Assistive Mobile Robots in the Built Environment](https://arxiv.org/abs/2511.17401) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -25,6 +24,7 @@
 | [Generalized Assignment and Knapsack Problems in the Random-Order Model](https://arxiv.org/abs/2504.01486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient Equilibrium in Online Learning: Theory and Applications](https://arxiv.org/abs/2501.08330) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient Methods with Online Scaling Part I. Theoretical Foundations](https://arxiv.org/abs/2505.23081) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Driven Cross-Industry Real-Time Monitoring Framework for Anti-Money Laundering Detection in Converged Mobility-Energy Supply Chain Networks](https://doi.org/10.1145/3800000.3800132) | 2025 | Proceedings of the  6th International Conference on Big Data Economy and Information Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Green Deep Reinforcement Learning for IoT Edge Intrusion Detection](https://arxiv.org/abs/2511.18240) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Handling Students Dropouts in an LLM-driven Interactive Online Course Using Language Models](https://arxiv.org/abs/2508.17310) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Haphazard Inputs as Images in Online Learning](https://arxiv.org/abs/2504.02912) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

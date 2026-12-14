@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Decision-Focused Optimal Transport](https://arxiv.org/abs/2602.02800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoding cell signaling via optimal transport and information theory](https://arxiv.org/abs/2602.18028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decomposing Earth Embeddings with Sparse Autoencoders](https://arxiv.org/abs/2611.11398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoupled Motion Representation Learning for Moving Infrared Small Target Detection](https://arxiv.org/abs/2606.15286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoupled Structure-Feature Alignment via Alternating Optimization for Graph Learning](https://arxiv.org/abs/2607.11577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Barycentric Regression for Optimal Transport Map Estimation and Its Statistical Optimality](https://arxiv.org/abs/2609.06598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep kernel video approximation for unsupervised action segmentation](https://arxiv.org/abs/2604.21572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Demographic Parity Tails for Regression](https://arxiv.org/abs/2604.02017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Demographics of Close-In TESS Exoplanets Orbiting FGK Main-sequence Stars](https://doi.org/10.1093/mnras/stag022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Density-Level Backward Error for Low-NFE Generative Flows](https://arxiv.org/abs/2610.29475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Flow Matching for Probabilistic Monocular 3D Human Pose Estimation](https://arxiv.org/abs/2601.16763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow Matching from Viewpoint of Proximal Operators](https://arxiv.org/abs/2602.12683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fluctuations of the quadratic matching cost on the flat torus: dimensions two, three and four](https://arxiv.org/abs/2609.26597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fluid Mixing and Incompressible Optimal Transport](https://arxiv.org/abs/2610.09235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fluid-Spatiotemporal Stochastic Geometry: Information Flow in Non-Stationary Fields](https://arxiv.org/abs/2607.00616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FM-fMRI: Event Conditioned Flow Matching for Rest-to-Task fMRI Time-Series Synthesis](https://arxiv.org/abs/2605.26423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FMSNO: Scaling Surface Neural Operators by Learned Flow Matching Reparametrisation](https://arxiv.org/abs/2611.30341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FOCUS: First-Order Control Using Optimal Transport Supervision for Imitation from Observations](https://arxiv.org/abs/2610.41540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FocusOPD: Structure-Guided On-Policy Distillation for Diffusion Models](https://arxiv.org/abs/2610.21250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ForensicFormer: Hierarchical Multi-Scale Reasoning for Cross-Domain Image Forgery Detection](https://arxiv.org/abs/2601.08873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,10 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Signed Graph Pre-Training and Prompt Learning](https://arxiv.org/abs/2609.25722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [SIGNN++: Robust Graph Neural Star Identification on Earth](https://arxiv.org/abs/2610.30186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Simple Network Graph Comparative Learning](https://arxiv.org/abs/2601.10150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Single-Edge Node Injection Threats to GNN-Based Security Monitoring in Industrial Graph Systems](https://arxiv.org/abs/2602.01113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SiST-GNN: Simultaneous Spatial-Temporal Message Passing for Dynamic Graph Representation Learning](https://arxiv.org/abs/2605.25548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Size-Transferability of Graph Transformers with Convolutional Positional Encodings](https://arxiv.org/abs/2602.15239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SLAC: Access-Driven CPU-to-GPU Side-channel Attacks via System-Level Cache on Apple Silicon](https://arxiv.org/abs/2608.09075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +200,7 @@
 | [Topological Neural Tangent Kernel](https://arxiv.org/abs/2605.01110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Adaptive Hyperbolic Graph Attention Networks Guided by the Hyperbolic Sombor Index](https://arxiv.org/abs/2609.32275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Adaptive Seismic Response Prediction of Interconnected Structural Systems Using Reduced Order Model Embedded Graph Neural Network](https://arxiv.org/abs/2610.28378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topology-Aware Cooperative Beam-Hopping Scheduling for Efficient Resource Allocation in LEO Satellite Systems](https://arxiv.org/abs/2610.11103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topology-Aware Gaussian Graph Repair for Robust Graph Neural Networks](https://arxiv.org/abs/2606.03462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topology-Aware Graph Reinforcement Learning for Energy Storage Systems Optimal Dispatch in Distribution Networks](https://arxiv.org/abs/2603.26264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topology-Aware Multiscale Mixture of Experts for Efficient Molecular Property Prediction](https://arxiv.org/abs/2601.12637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

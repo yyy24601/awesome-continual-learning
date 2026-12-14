@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Edge ai for 6g wireless communication](https://doi.org/10.5281/zenodo.25037800) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Edge-Cloud Collaborative Pothole Detection via Onboard Event Screening and Federated Temporal Segmentation](https://arxiv.org/abs/2605.10055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EdgeDetect: Importance-Aware Gradient Compression with Homomorphic Aggregation for Federated Intrusion Detection](https://arxiv.org/abs/2604.14663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EdgeFaaS: A Function-based Framework for Edge Computing](https://doi.org/10.1109/edge72783.2026.00012) | 2026 | IEEE International Conference on Edge Computing and Communications (EDGE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Edge Intelligence-Driven LegalEdge Contracts for EV Charging Stations: A Fedrated Learning with Deep Q-Networks Approach](https://arxiv.org/abs/2603.06041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Federated Learning of Nonlinear Temporal Dynamics with Graph Attention-based Cross-Client Interpretability](https://arxiv.org/abs/2602.13485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning of Spiking Neural Networks under Heterogeneous Temporal Resolutions](https://arxiv.org/abs/2605.15355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning on the American Science Cloud using APPFL](https://doi.org/10.1109/escience70237.2026.00095) | 2026 | IEEE International Conference on eScience (eScience) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Federated Learning over Human-Body Communication for On-Body Edge Intelligence: A Survey, Taxonomy, and BODYFED-HBC Scheduling Vignette](https://arxiv.org/abs/2605.24062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning Strategies for Scalable Distributed Beamforming in LEO Satellite Networks](https://arxiv.org/abs/2612.11023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

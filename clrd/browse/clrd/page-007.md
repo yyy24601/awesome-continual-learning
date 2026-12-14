@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Anti-retroactive interference for lifelong learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1179_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [A simple but strong baseline for online continual learning: Repeated Augmented Rehearsal](https://arxiv.org/abs/2209.13917) | 2022 | NeurIPS | A | A&#42; | Conflict | curated_label |
+| [Balancing stability and plasticity through advanced null space in continual learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/2753_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Beyond not-forgetting: Continual learning with backward knowledge transfer](https://proceedings.neurips.cc/paper_files/paper/2022/hash/6728fcf94660c59c938319a6833a6073-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [CERT: Continual Pre-Training on Sketches for Library-Oriented Code Generation](https://doi.org/10.24963/ijcai.2022/329) | 2022 | IJCAI | B | A&#42; | Metadata verified | metadata_api |
 | [Class-Incremental Learning by Knowledge Distillation with Adaptive Feature Consolidation](https://openaccess.thecvf.com/content/CVPR2022/html/Kang_Class-Incremental_Learning_by_Knowledge_Distillation_With_Adaptive_Feature_Consolidation_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Class-incremental learning with cross-space clustering and controlled transfer](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/7500_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | [Gradient Regularized Contrastive Learning for Continual Domain Adaptation](https://arxiv.org/abs/2007.12942) | 2021 | AAAI | A | A&#42; | Conflict | curated_label |
 | [Gradient Regularized Contrastive Learning for Continual Domain Adaptation](https://arxiv.org/abs/2103.12294) | 2021 | AAAI | A | A&#42; | Conflict | curated_label |
 | [How well does self-supervised pre-training perform with streaming data?](https://arxiv.org/abs/2104.12081) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [IIRC: Incremental Implicitly-Refined Classification](https://openaccess.thecvf.com/content/CVPR2021/html/Abdelsalam_IIRC_Incremental_Implicitly-Refined_Classification_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Incremental Few-Shot Instance Segmentation](https://openaccess.thecvf.com/content/CVPR2021/html/Ganea_Incremental_Few-Shot_Instance_Segmentation_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Incremental Learning via Rate Reduction](https://openaccess.thecvf.com/content/CVPR2021/html/Wu_Incremental_Learning_via_Rate_Reduction_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Kernel Continual Learning](https://proceedings.mlr.press/v139/derakhshani21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AIMBio-Mat: An AI-Native FAIR Platform for Closed-Loop Materials Discovery and Biomedical Translation](https://arxiv.org/abs/2605.21083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Air-Side Design and Multi-Objective Optimization of Packaged Condensing Units](https://doi.org/10.5703/1288284318981) | 2026 | Purdue e-Pubs (Purdue University System) | — | — | Metadata verified | metadata_api |
 | [Algorithms and Differential Game Representations for Exploring Nonconvex Pareto Fronts in High Dimensions](https://arxiv.org/abs/2602.11515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligned and misaligned metallicity gradients in young stars and star-forming regions in the EAGLE discs](https://doi.org/10.1051/0004-6361/202556589) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AlignedHPO: Efficient Surrogate-Guided Loss Hyperparameter Optimization](https://arxiv.org/abs/2611.22658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong](https://arxiv.org/abs/2612.17272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fairness vs Performance: Characterizing the Pareto Frontier of Algorithmic Decision Systems](https://doi.org/10.1145/3805689.3812302) | 2026 | Proceedings of the  ACM Conference on Fairness, Accountability, and Transparency | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FAQNAS: FLOPs-aware Hybrid Quantum Neural Architecture Search using Genetic Algorithm](https://doi.org/10.23919/date69613.2026.11539209) | 2026 | Design, Automation &amp;amp;amp; Test in Europe Conference (DATE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Fast optics-based modeling enabling large-scale optimization of the H4 and M2 beamlines in the CERN SPS North Area](https://arxiv.org/abs/2607.28370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Feasibility Restoration under Conflicting STL Specifications with Pareto-Optimal Refinement](https://arxiv.org/abs/2603.06947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

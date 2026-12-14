@@ -4,9 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BCMDA: Bidirectional Correlation Maps Domain Adaptation for Mixed Domain Semi-Supervised Medical Image Segmentation](https://doi.org/10.1016/j.neunet.2026.108877) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Beyond Mapping : Domain-Invariant Representations via Spectral Embedding of Optimal Transport Plans](https://doi.org/10.1109/icassp55912.2026.11462413) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Characterizing the Feature Space Transformations Produced by Genetic Programming Using the Optimal Transport Dataset Distance](https://doi.org/10.1109/tevc.2025.3568748) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
+| [CONQUER: Context-Aware Representation with Query Enhancement for Text-Based Person Search](https://doi.org/10.1109/icassp55912.2026.11461248) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DiffFuseNet: Infrared-visible image fusion via diffusion-guided feature alignment and feature consistency alignment](https://doi.org/10.1016/j.patcog.2026.114259) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Dual-Selection and Optimal Transport for Robust Incomplete and Unaligned Multi-view Clustering](https://doi.org/10.1016/j.patcog.2026.113990) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Evaluating Test-Time Adaptation For Facial Expression Recognition Under Natural Cross-Dataset Distribution Shifts](https://doi.org/10.1109/icassp55912.2026.11464637) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FAFN: Feature alignment and filtering network for fine-grained few-shot image classification](https://doi.org/10.1016/j.patcog.2026.114386) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [Graph-Loc: Robust Graph-Based LiDAR Pose Tracking with Compact Structural Map Priors under Low Observability and Occlusion](https://doi.org/10.1109/tase.2026.3736380) | 2026 | IEEE Transactions on Automation Science and Engineering | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HA2F: Dual-module Collaboration-Guided Hierarchical Adaptive Aggregation Framework for Remote Sensing Change Detection](https://doi.org/10.1109/tgrs.2025.3650706) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimal Transport-Based Distributional Pairing in Transfer Multiobjective Optimization](https://doi.org/10.1109/tevc.2025.3624132) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
 | [Sensor array and camera fusion via unbalanced optimal transport for 3D source localization](https://doi.org/10.1109/icassp55912.2026.11461674) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sinkhorn-CPD: Robust point cloud registration via unbalanced entropic optimal transport](https://doi.org/10.1016/j.cad.2026.104104) | 2026 | Computer-Aided Design | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -197,10 +204,3 @@
 | [Barycenters in Disintegrated optimal transport](https://arxiv.org/abs/2601.14928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Barycentric Projections of Optimal Transport Plans on Riemannian Manifolds](https://arxiv.org/abs/2606.07926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Barycentric Weak Inner-Product Gromov-Wasserstein](https://arxiv.org/abs/2608.25145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bass martingales need not stretch](https://arxiv.org/abs/2611.06758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Additive Regression Tree Copula Processes for Scalable Distributional Prediction](https://arxiv.org/abs/2601.04913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BEACON: Cross-Domain Co-Training of Generative Robot Policies via Best-Effort Adaptation](https://arxiv.org/abs/2605.08571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Behavioral and Representational Evidence of Binomial Ordering Preferences in Large Language Models](https://arxiv.org/abs/2606.21645) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BehaviorBench: Benchmarking Foundation Models for Behavioral Science Tasks](https://arxiv.org/abs/2606.24162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking and Improving Monitors for Out-Of-Distribution Alignment Failure in LLMs](https://arxiv.org/abs/2605.21602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking scale, reference-population, and smoothness-frontier sensitivity in spatial cell-type colocalization](https://doi.org/10.64898/2026.12.06.771780) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |

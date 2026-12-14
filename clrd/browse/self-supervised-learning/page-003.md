@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ACL: Aligned Contrastive Learning Improves BERT and Multi-exit BERT Fine-tuning](https://arxiv.org/abs/2602.03563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comparative Study of Pretrained Transformer Models for Quranic ASR: Speech Representations, Label Formats, and Dataset Composition](https://arxiv.org/abs/2606.19747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comparison of SSL-Based Feature Extractors and Back-End Classifiers for Spoofing Detection: A Multi-Corpus Training and Cross-Linguistic Analysis](https://doi.org/10.21437/odyssey.2026-39) | 2026 | Odyssey | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Contrastive Learning Framework Empowered by Attention-based Feature Adaptation for Street-View Image Classification](https://arxiv.org/abs/2602.16590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Contrastive Learning Framework for Label-Efficient Gastric Cancer Detection and Intra-Tumour Progression Analysis](https://arxiv.org/abs/2610.30316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Contrastive Pre-trained Foundation Model for Deciphering Imaging Noisomics across Modalities](https://arxiv.org/abs/2601.17047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Controlled Study of Self-Supervised Image and Video Pretraining under Limited Resources](https://arxiv.org/abs/2608.13183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [BLARM: Animating 3D Objects from Video via Blending Latent Rigid Motion Primitives](https://arxiv.org/abs/2608.31113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bootstrap Your Own AV-Proxies: Adaptive Contrastive and Prototype Learning for Audio-Visual Segmentation](https://arxiv.org/abs/2611.09191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bottleneck Transformer-Based Approach for Improved Automatic STOI Score Prediction](https://arxiv.org/abs/2602.15484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BoundAD: Boundary-Aware Negative Generation for Time Series Anomaly Detection](https://arxiv.org/abs/2603.18111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boundary-Aware Dynamic Graph Autoencoder for Hyperspectral Lithological Mapping](https://doi.org/10.3390/rs18244289) | 2026 | Remote Sensing | — | — | Metadata verified | metadata_api |
-| [Brain-CLIPLM: Semantic Compression for EEG-to-Text Decoding](https://doi.org/10.3389/fnins.2026.1899770) | 2026 | Frontiers in Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [BrainCodes: A Lightweight EEG Foundation Model over Discrete Neural Codes](https://arxiv.org/abs/2610.29320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

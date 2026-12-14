@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [C-PTQ: Fisher-weighted Channel-wise Sensitivity for Post-training Quantization of MLLMs](https://arxiv.org/abs/2607.21076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRAD: Class-wise Reliability-Aware Distillation for Decentralized Heterogeneous Federated Learning](https://arxiv.org/abs/2609.00446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRIP: Channel Level Representation Injection for Personalized One-Shot Federated Learning](https://arxiv.org/abs/2608.02222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrisisKD: Five-Stage Knowledge Distillation for Aspect-Level Sentiment and Emotion Analysis in Crisis Discourse](https://arxiv.org/abs/2609.05757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Evaluation of Model Compression Techniques for Deploying Machine Learning in Resource-Constrained Environments](https://doi.org/10.61453/jods.v20260409) | 2026 | Journal of Data Sciences | — | — | Metadata verified | metadata_api |
 | [EVA-Net: Subject-Independent EEG Motor Decoding with Video-Derived Motor Priors](https://arxiv.org/abs/2606.01884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EviSlide-MIL: Multi-Query Pooling and Shared Prediction for Class-Incremental Whole-Slide Image Classification](https://arxiv.org/abs/2611.23212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EVL-ECG: Efficient ECG Interpretation With Multi-Aspect Heterogeneous Knowledge Distillation](https://arxiv.org/abs/2605.29977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

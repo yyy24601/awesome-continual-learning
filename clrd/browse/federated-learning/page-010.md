@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [TinyML for On-Device and Edge Analytics in Wireless Networks: A Survey of Deployments, Opportunities, and Concept-Drift Mitigation](https://arxiv.org/abs/2606.30843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TIP: Resisting Gradient Inversion via Targeted Interpretable Perturbation in Federated Learning](https://arxiv.org/abs/2602.11633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TITAN-FedAnil+: Trust-Based Adaptive Blockchain Federated Learning for Resource-Constrained Intelligent Enterprises](https://arxiv.org/abs/2606.04388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TL++: Accuracy and Privacy Preserving Traversal Learning for Distributed Intelligent Systems](https://arxiv.org/abs/2606.25627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [A Survey of Learning-Based Intrusion Detection Systems for In-Vehicle Network](https://arxiv.org/abs/2505.11551) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Model Extraction Attacks and Defenses in Distributed Computing Environments](https://arxiv.org/abs/2502.16065) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A survey on Clustered Federated Learning: Taxonomy, Analysis and Applications](https://arxiv.org/abs/2501.17512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey on Federated Fine-tuning of Large Language Models](https://arxiv.org/abs/2503.12016) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

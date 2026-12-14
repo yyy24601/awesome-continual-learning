@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities](https://arxiv.org/abs/2612.12438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Update the Unseen Only: Minimizing AoI for Collaborative Perception through Online Learning](https://arxiv.org/abs/2607.20967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Verify to Amplify: Improving Reasoning via Learned Chain-of-Thought Verification](https://arxiv.org/abs/2603.03538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Versatile On-device Adaptation at the Edge by Unifying Few-shot, Zero-shot, Continual, and In-context Learning](https://arxiv.org/abs/2607.29353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Examining Exams Using Rasch Models and Assessment of Measurement Invariance](https://doi.org/10.17713/ajs.v54i3.2055) | 2025 | Austrian Journal of Statistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring LLMs for Predicting Tutor Strategy and Student Outcomes in Dialogues](https://arxiv.org/abs/2507.06910) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Student Interactions with AI-Powered Learning Tools: A Qualitative Study Connecting Interaction Patterns to Educational Learning Theories](https://doi.org/10.5296/jet.v13i2.23228) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Extension OL-MDISF: Online Learning from Mix-Typed, Drifted, and Incomplete Streaming Features](https://arxiv.org/abs/2507.10594) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

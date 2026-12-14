@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Diffusion Policy through Conditional Proximal Policy Optimization](https://arxiv.org/abs/2603.04790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Digital-twin-based reinforcement learning for adaptive TEAS scheduling in perioperative sleep disturbance: a simulation study](https://doi.org/10.3389/fmed.2026.2025223) | 2026 | Frontiers in Medicine | — | — | Metadata verified | metadata_api |
+| [Digital-Twin Empowered Deep Reinforcement Learning For Site-Specific Radio Resource Management in NextG Wireless Aerial Corridor](https://arxiv.org/abs/2602.03801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Digital twins for safe and practical reinforcement learning in industrial decision-making](https://doi.org/10.1016/b978-0-443-44498-2.00008-x) | 2026 | Elsevier eBooks | — | — | Metadata verified | metadata_api |
+| [DIML: Differentiable Inverse Mechanism Learning from Behaviors of Multi-Agent Learning Trajectories](https://arxiv.org/abs/2601.17678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Directed Information: Estimation, Optimization and Applications in Communications and Causality](https://arxiv.org/abs/2602.09711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Direct Soft-Policy Sampling via Langevin Dynamics](https://arxiv.org/abs/2602.07873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discovering Multiagent Learning Algorithms with Large Language Models](https://arxiv.org/abs/2602.16928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discovering Programmatic Policies from Reinforcement Learning-Based Traffic Signal Controllers](https://arxiv.org/abs/2611.19951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discrete Model-Based Diffusion for Combinatorial Optimization in Multi-Robot Task Allocation](https://arxiv.org/abs/2611.13382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discriminative Perception via Anchored Description for Reasoning Segmentation](https://arxiv.org/abs/2603.04002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiSCTT: Consensus-Guided Self-Curriculum for Efficient Test-Time Adaptation in Reasoning](https://arxiv.org/abs/2603.05357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling perception and reasoning for improving data efficiency in learning cloth manipulation without demonstrations](https://arxiv.org/abs/2601.21713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [f-GRPO and Beyond: Divergence-Based Reinforcement Learning Algorithms for General LLM Alignment](https://arxiv.org/abs/2602.05946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-Grained RLAIF for Visual Safety: Learning to Zoom into Hazards for Multimodal Safety Alignment](https://arxiv.org/abs/2611.19786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-Tuning GPT-5 for GPU Kernel Generation](https://arxiv.org/abs/2602.11000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need](https://arxiv.org/abs/2611.23676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinEvo: From Isolated Backtests to Ecological Market Games for Multi-Agent Financial Strategy Evolution](https://arxiv.org/abs/2602.00948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finite-State Controllers for (Hidden-Model) POMDPs using Deep Reinforcement Learning](https://arxiv.org/abs/2602.08734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FireRed-Image-Edit-1.0 Technical Report](https://arxiv.org/abs/2602.13344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FireRed-OCR Technical Report](https://arxiv.org/abs/2603.01840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FIRE-VLM: A Vision-Language-Driven Reinforcement Learning Framework for UAV Wildfire Tracking in a Physics-Grounded Fire Digital Twin](https://arxiv.org/abs/2601.03449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [First-Order Softmax Weighted Switching Gradient Method for Distributed Stochastic Minimax Optimization with Stochastic Constraints](https://arxiv.org/abs/2603.05774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flexible Entropy Control in RLVR with a Gradient-Preserving Perspective](https://arxiv.org/abs/2602.09782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flexible Manufacturing Systems Intralogistics: Dynamic Optimization of AGVs and Tool Sharing Using Coloured-Timed Petri Nets and Actor-Critic RL with Actions Masking](https://doi.org/10.1016/j.jmsy.2025.06.017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FlexMARL: Graph-Driven Rollout-Training Co-Design for LLM-Based Multi-Agent Reinforcement Learning](https://doi.org/10.1145/3828523.3857118) | 2026 | Proceedings of the  ACM SIGOPS Annual Technical Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

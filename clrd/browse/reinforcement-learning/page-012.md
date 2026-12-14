@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Safe Reinforcement Learning with Hard Constraints: Policy Gradient Methods with Intersample Guarantees](https://arxiv.org/abs/2611.21987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SaFeR: Safety-Critical Scenario Generation for Autonomous Driving Test via Feasibility-Constrained Token Resampling](https://arxiv.org/abs/2603.04071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAFE: Stable Alignment Finetuning with Entropy-Aware Predictive Control for Reinforcement Learning from Human Feedback (RLHF)](https://arxiv.org/abs/2602.04651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safety as a Budget: Calibrating the Control Channel of Constrained GRPO for Vision-Language Models](https://arxiv.org/abs/2611.16628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safety-Critical Reinforcement Learning with Viability-Based Action Shielding for Hypersonic Longitudinal Flight](https://arxiv.org/abs/2602.03968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [Survival Dynamics of Neural and Programmatic Policies in Evolutionary Reinforcement Learning](https://arxiv.org/abs/2601.04365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SuS: Strategy-aware Surprise for Intrinsic Exploration](https://arxiv.org/abs/2601.10349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SWaRL: Safeguard Code Watermarking via Reinforcement Learning](https://arxiv.org/abs/2601.02602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SWARM: Self-Supervised Policy Composition for Heterogeneous Cloud Workloads](https://doi.org/10.1145/3861040.3862570) | 2026 | Unknown | — | — | Metadata verified | — |
+| [SWE-growth: Teacher-Guided Adaptive Self-Play for Software Engineering Agents](https://arxiv.org/abs/2611.23876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

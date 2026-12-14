@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Hybrid CNN-GNN Architecture for Monocular Depth Estimation](https://arxiv.org/abs/2605.10251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Perception in Automotive Detection and Tracking Using Neuromorphic Computing](https://arxiv.org/abs/2607.04921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Transfer Learning of Robot Dynamic Models Using Morphological Similarity](https://doi.org/10.1109/codit70676.2026.11631228) | 2026 | 12th International Conference on Control, Decision and Information Technologies (CoDIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EGiME: Entropy-Guided Model Evaluation in Few-Shot Learning](https://arxiv.org/abs/2610.27029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Electrodermal Activity (EDA) for Stress Detection: A Comprehensive Survey and Benchmark](https://arxiv.org/abs/2609.22622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emergence and Generalization of Neural Representations: From Learning to Unlearning](https://arxiv.org/abs/2612.08638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -115,14 +118,13 @@
 | [Geometric-to-Semantic Spherical Transfer Learning for Cortical Sulci Labeling](https://arxiv.org/abs/2609.12627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ghost Features and Spooky Transfer Learning for Hypercomplex-Valued Neural Networks](https://arxiv.org/abs/2608.07735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GLASS: Graph-Language Alignment with Spherical Scoring for Transferable Graph-Level Anomaly Detection](https://arxiv.org/abs/2609.05253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GMoT: Gated Motion-Aware Tokenization for Fine-Grained Micro-Gesture Video Reasoning with Multimodal LLMs](https://arxiv.org/abs/2607.16322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GMoT: Gated Motion-Aware Tokenization for Fine-Grained Micro-Gesture Video Reasoning with Multimodal LLMs](https://doi.org/10.1145/3767308.3835254) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Goal-Oriented Learning at the Edge: Graph Neural Networks Over-the-Air for Blockage Prediction](https://arxiv.org/abs/2603.13094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient-Energy Guided Block-Wise Perturbations for Sharpness-Aware Minimization](https://arxiv.org/abs/2607.18306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRAFT: Auditing Graph Neural Networks via Global Feature Attribution](https://arxiv.org/abs/2605.03377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Based Dynamic Expert Selection for Personalized Federated Learning](https://arxiv.org/abs/2603.28006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Based Inference and Topology-Aware Multi-Agent Reinforcement Learning for Large-Scale Railway Network Management](https://arxiv.org/abs/2609.30150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Neural Ordinary Differential Equations for Power System Identification with Transfer Learning Applications](https://arxiv.org/abs/2604.24210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraphScout: Empowering Large Language Models with Intrinsic Exploration Ability for Agentic Graph Reasoning](https://arxiv.org/abs/2603.01410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Theoretic Neural Network Fragmentation with Covariant Direct Molecular Force Learning: Enabling Coupled-Cluster Accuracy AIMD for Fluxional Systems](https://arxiv.org/abs/2607.21779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Transfer Learning via Shared Latent Geometry: Theory and Applications](https://arxiv.org/abs/2606.00716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [GRASP: Gradient-Aligned Sequential Parameter Transfer for Memory-Efficient Multi-Source Learning](https://arxiv.org/abs/2606.14900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -130,7 +132,6 @@
 | [GUIDED Network-Agnostic Feature Initialization for Spatial Transferability in GNN-based Models](https://arxiv.org/abs/2607.19270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Guided Uncertainty-Aware Robust Domain Transfer](https://arxiv.org/abs/2609.35654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gym-V: A Unified Vision Environment System for Agentic Vision Research](https://arxiv.org/abs/2603.15432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HAMSA: Scanning-Free Vision State Space Models via SpectralPulseNet](https://arxiv.org/abs/2604.14724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hard Negatives Reveal What Easy Negatives Hide: Cross-Lingual Harmfulness Representations Degrade with Resource Tier Under Hard Negatives](https://arxiv.org/abs/2609.27758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hardware-Software Co-Design for Float16 On-Device Training on RISC-V Single-Core](https://arxiv.org/abs/2607.21130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Harnessing Source Heterogeneity for Cluster-Structured Transfer Learning](https://arxiv.org/abs/2606.05258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -142,10 +143,9 @@
 | [Heterogeneous Ranking in Industrial-Scale Recommender Systems: A Case Study](https://doi.org/10.1145/3773078.3831848) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HGPTrans: Hierarchical Graph-Pooling Transolver for Automotive Aerodynamic Drag Coefficient Prediction](https://arxiv.org/abs/2609.31765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Curriculum Learning for Surgical Video Generation: Focusing on Bilateral Axillo-Breast Approach Robotic Thyroidectomy Datasets](https://arxiv.org/abs/2610.17684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Federated Transfer Learning in Digital Twin-Based Vehicular Networks](https://arxiv.org/abs/2608.11532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Molecular Representation Learning via Fragment-Based Self-Supervised Embedding Prediction](https://arxiv.org/abs/2602.20344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Projection for Adaptive Knowledge Transfer](https://arxiv.org/abs/2606.08691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High-Accuracy Molecular Simulations with Machine-Learning Potentials and Semiclassical Approximations to Quantum Dynamics](https://arxiv.org/abs/2602.19977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [High-Accuracy Molecular Simulations with Machine-Learning Potentials and Semiclassical Approximations to Quantum Dynamics](https://doi.org/10.2533/chimia.2026.292) | 2026 | CHIMIA | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [High-Dimensional Asymptotics and Dataset Selection for Private Transfer Learning](https://arxiv.org/abs/2610.02578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-dimensional transfer learning with unaligned ordinal responses](https://arxiv.org/abs/2611.20411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Fidelity Synthetic Transmission Electron Microscopy Image Generation Using Diffusion Probabilistic Models for Data-Limited Semiconductor Metrology](https://doi.org/10.1109/elmar71231.2026.11712233) | 2026 | International Symposium ELMAR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

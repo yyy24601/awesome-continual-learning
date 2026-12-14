@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond the Mean: Distribution-Aware Loss Functions for Bimodal Regression](https://arxiv.org/abs/2603.22328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the Performance Illusion: Structure-Aware Stratified Partitioning and Curriculum Distributionally Robust Optimization for Spatially Correlated Domains](https://arxiv.org/abs/2607.02055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Uncertainty: Generalizable Failure Monitoring for Surgical Segmentation under Acquisition Degradation](https://arxiv.org/abs/2608.16748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bias Detection and Rotation-Robustness Mitigation in Vision-Language Models and Generative Image Models](https://arxiv.org/abs/2601.08860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Biased Dreams: Limitations to Epistemic Uncertainty Quantification in Latent Dynamics Models](https://arxiv.org/abs/2604.25416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Biases in the Determination of Correlations Between Underground Muon Flux and Atmospheric Temperature](https://doi.org/10.1088/1674-4527/aec8bc) | 2026 | Research in Astronomy and Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bi Directional Feedback Fusion for Activity Aware Forecasting of Indoor CO2 and PM2.5](https://arxiv.org/abs/2603.06724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Conformal Risk Prediction for Non-Alcoholic Fatty Liver Disease Using Gradient Boosting with Distribution-Free Coverages](https://arxiv.org/abs/2606.09860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Robust Set Estimation](https://arxiv.org/abs/2604.18441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ConformalShift: Targeted Event Reordering Against Adaptive ECG Monitoring](https://arxiv.org/abs/2608.03628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Structure Optimisation under a Matched Guarantee](https://arxiv.org/abs/2612.00622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Tradeoffs: Operational Profiles Beyond Coverage](https://arxiv.org/abs/2602.18045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Uncertainty Calibration for 3D Gaussian Splatting](https://arxiv.org/abs/2612.15426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Uncertainty Quantification of a Normalizing Flow Surrogate for the FACET-II Two-Bunch Beam](https://arxiv.org/abs/2611.21902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

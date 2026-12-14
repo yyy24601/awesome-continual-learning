@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Base-Preserving Boundary Calibration for LLM-Enhanced Sequential Recommendation](https://arxiv.org/abs/2612.08653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BatMIL: Geometry-Embedding State Space Model for Whole-Slide Image Representation](https://arxiv.org/abs/2605.05164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayes-Sufficient Representations in Supervised Learning](https://arxiv.org/abs/2606.04045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BBOmix: A Tabular Benchmark for Hyperparameter Optimization of Unsupervised Biological Representation Learning](https://arxiv.org/abs/2606.05139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BEACON: A Multimodal Dataset for Learning Behavioral Fingerprints from Gameplay Data](https://arxiv.org/abs/2605.10867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beer-Lambert Autoencoder for Unsupervised Stain Representation Learning and Deconvolution in Multi-immunohistochemical Brightfield Histology Images](https://doi.org/10.1109/isbi61048.2026.11515674) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beer-Lambert Guided Representation Learning for Unsupervised Anomaly Detection in Sub-THz Food Inspection Images](https://doi.org/10.23919/iccas71419.2026.11813764) | 2026 | 26th International Conference on Control, Automation and Systems (ICCAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [CRMSurv: Learning Compact and Risk-discriminative Representations for Multimodal Cancer Survival Analysis](https://arxiv.org/abs/2611.35717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CroCoMAE: Cross-modal self-supervised collaborative representation learning for SAR-optical remote sensing data](https://arxiv.org/abs/2611.14124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Attention Fusion of Semantic and Texture Features for Fine-Grained Mineral Recognition](https://doi.org/10.3390/electronics15245798) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
-| [Cross-Camera Cow Identification via Disentangled Representation Learning](https://arxiv.org/abs/2602.07566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Fusion Distance: A Novel Metric for Measuring Fusion and Separability Between Data Groups in Representation Space](https://arxiv.org/abs/2601.22036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CrossHGL: A Text-Free Foundation Model for Cross-Domain Heterogeneous Graph Learning](https://arxiv.org/abs/2603.27685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Lingual Sentiment Misalignment: Auditing Multilingual Language Models for Inversion Risk, Dialectal Representation, and Affective Stability](https://arxiv.org/abs/2602.17469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

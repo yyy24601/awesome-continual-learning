@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Position: Modular Memory is the Key to Continual Learning Agents](https://proceedings.mlr.press/v306/dorovatas26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [PrePrompt: Predictive Prompting for Class Incremental Learning](https://arxiv.org/abs/2505.08586) | 2026 | KDD | — | A&#42; | Metadata verified | curated_label |
+| [Preserving Plasticity in Continual Learning via Dynamical Isometry](https://proceedings.mlr.press/v306/rosseau26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Pretrained Vision-Language-Action Models are Surprisingly Resistant to Forgetting in Continual Learning](https://proceedings.mlr.press/v306/liu26bu.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Principled Fast and Meta Knowledge Learners for Continual Reinforcement Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/2230ffcd5da10015ce0c6ce588fc2936-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Probing Factual Knowledge Transfer with Training Data Interventions](https://doi.org/10.18653/2026.emnlp-main.2445) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ProPerSim: Developing Proactive and Personalized AI Assistants through User-Assistant Simulation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b3bdc41d0b2387eabbb719956a38f295-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | [C2Prompt: Class-aware Client Knowledge Interaction for Federated Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2025/hash/3e8f5d2924f1bff724588eb0f8f5e62d-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [CALM: Culturally Self-Aware Language Models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/ab378fb084f313a204432f0a1e697bae-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Causal Disentanglement and Cross-Modal Alignment for Enhanced Few-Shot Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_Causal_Disentanglement_and_Cross-Modal_Alignment_for_Enhanced_Few-Shot_Learning_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [CD^2: Constrained Dataset Distillation for Few-Shot Class-Incremental Learning](https://doi.org/10.24963/ijcai.2025/530) | 2025 | IJCAI | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Chain of Execution Supervision Promotes General Reasoning in Large Language Models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/65ec8f5cbc66b6a192c40a3ef1c05702-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Class-aware Domain Knowledge Fusion and Fission for Continual Test-Time Adaptation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/50c456f7c4c22fc4f203f94eeb62fc3d-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Class-wise Balancing Data Replay for Federated Class-Incremental Learning](https://proceedings.neurips.cc/paper_files/paper/2025/hash/d611d06e3207330555fbc10810e70163-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

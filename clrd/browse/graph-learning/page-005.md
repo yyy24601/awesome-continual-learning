@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Design Space Exploration of Reinforcement Learning Configurations for Post-Legalization Placement](https://arxiv.org/abs/2610.20224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting Brick Kiln Infrastructure at Scale: Graph, Foundation, and Remote Sensing Models for Satellite Imagery Data](https://arxiv.org/abs/2602.13350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting False Data Injection and Unstable Operation in Smart Grid via System-Aware Graph Boundary Learning](https://arxiv.org/abs/2609.35506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting High-Potential SMEs with Heterogeneous Graph Neural Networks](https://doi.org/10.1145/3821966.3821986) | 2026 | Proceedings of the  3rd International Conference on Innovation Management and Information Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Detecting Information Channels in Congressional Trading via Temporal Graph Learning](https://arxiv.org/abs/2602.05514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting Miscitation on the Scholarly Web through LLM-Augmented Text-Rich Graph Learning](https://doi.org/10.1145/3774904.3792568) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Determining Atomic Structure from Spectroscopy via an Active Learning Framework](https://arxiv.org/abs/2602.20959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deterministic and probabilistic neural surrogates of global hybrid-Vlasov simulations](https://doi.org/10.1088/2632-2153/aead48) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DeTox-Fed: Detecting Toxic Conversations in the Fediverse with Federated Graph Neural Networks](https://arxiv.org/abs/2605.21054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DevoTG: Temporal Graph Neural Networks for Modeling C. elegans Developmental Connectomics](https://arxiv.org/abs/2606.21940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeXposure-FM: A Time-series, Graph Foundation Model for Credit Exposures and Stability on Decentralized Financial Networks](https://arxiv.org/abs/2602.03981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DFKI-Speech System for WildSpoof Challenge: A robust framework for SASV In-the-Wild](https://arxiv.org/abs/2602.02286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DG-CoLearn: An Efficient Collaborative Learning Framework for Dynamic Graphs](https://arxiv.org/abs/2605.31427) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DGPExplainer: Generating Prototype Sequence Explanations for Dynamic Graph Neural Networks](https://arxiv.org/abs/2611.15224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diagnosing GNN Failure Modes with Layer-Wise Probe Entropy](https://arxiv.org/abs/2610.22595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Difference-in-Differences using Double Negative Controls and Graph Neural Networks for Unmeasured Network Confounding](https://arxiv.org/abs/2601.00603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Difference-of-Convex Regularization for Graph Learning by Differentiable Programming](https://arxiv.org/abs/2608.12757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [Feature-Aware Anisotropic Local Differential Privacy for Utility-Preserving Graph Representation Learning in Metal Additive Manufacturing](https://arxiv.org/abs/2604.05077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature-Aware Edge Sampling for Approximate One-Step Laplacian Propagation](https://arxiv.org/abs/2611.16169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Graph AGI for Cross-Border Insider Threat Intelligence in Government Financial Schemes](https://arxiv.org/abs/2602.16109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Layer-Wise Exchange for Cross-Client Money Laundering Pattern Detection](https://arxiv.org/abs/2605.06433) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning-driven Beam Management in LEO 6G Non-Terrestrial Networks](https://arxiv.org/abs/2603.10983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Semi-Supervised Graph Neural Networks with Prototype-Guided Pseudo-Labeling for Privacy-Preserving Gestational Diabetes Mellitus Prediction](https://arxiv.org/abs/2605.01810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Transformer-GNN for Privacy-Preserving Brain Tumor Localization with Modality-Level Explainability](https://doi.org/10.5220/0014706700004070) | 2026 | Proceedings of the 19th International Joint Conference on Biomedical Engineering Systems and Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FedGraph-VASP: Privacy-Preserving Federated Graph Learning with Post-Quantum Security for Cross-Institutional Anti-Money Laundering](https://arxiv.org/abs/2601.17935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fed-Listing: Federated Label Distribution Inference in Graph Neural Networks](https://doi.org/10.1109/icccn69946.2026.11662767) | 2026 | 35th International Conference on Computer Communications and Networks (ICCCN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FedLSG: LLM-Enhanced Semantic Calibration for Federated Graph Backdoor Defense](https://arxiv.org/abs/2607.19674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedOGL: Combating Catastrophic Forgetting in Federated Open-World Multimodal Graph Learning](https://arxiv.org/abs/2607.27665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedRio: Personalized Federated Social Bot Detection via Cooperative Reinforced Contrastive Adversarial Distillation](https://arxiv.org/abs/2604.10678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FEM-Informed Hypergraph Neural Networks for Efficient Elastoplasticity](https://arxiv.org/abs/2602.07364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FEM-Validated Real-Time Modelling of Soft Tactile Deformation](https://arxiv.org/abs/2610.16667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-Shot Graph Topology Inference for IoT Deployments via Wasserstein Barycentric Robust Learning](https://arxiv.org/abs/2608.19914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FGPA-based advanced muon trigger algorithms for long-lived particle detection at the High-Luminosity LHC](https://arxiv.org/abs/2611.30394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fidelity-Aware Scheduling of Quantum Circuits on Multi-QPU Systems](https://arxiv.org/abs/2609.09980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [VitaTouch: Property-Aware Vision-Tactile-Language Model for Robotic Quality Inspection in Manufacturing](https://arxiv.org/abs/2604.03322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning](https://arxiv.org/abs/2603.14482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VLM2Rec: Resolving Modality Collapse in Vision-Language Models for Sequential Recommendation](https://arxiv.org/abs/2603.17450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms](https://arxiv.org/abs/2612.15175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -166,6 +165,7 @@
 | [Gradient-Free Adversarial Purification with Diffusion Models](https://arxiv.org/abs/2501.13336) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Based Multimodal Contrastive Learning for Chart Question Answering](https://arxiv.org/abs/2501.04303) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Contrastive Learning on Multi-label Classification for Recommendations](https://arxiv.org/abs/2501.06985) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Driven Cross-Industry Real-Time Monitoring Framework for Anti-Money Laundering Detection in Converged Mobility-Energy Supply Chain Networks](https://doi.org/10.1145/3800000.3800132) | 2025 | Proceedings of the  6th International Conference on Big Data Economy and Information Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HarmonyIQA: Pioneering Benchmark and Model for Image Harmonization Quality Assessment](https://arxiv.org/abs/2501.01116) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HECLIP: Histology-Enhanced Contrastive Learning for Imputation of Transcriptomics Profiles](https://arxiv.org/abs/2501.14948) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Time-Aware Mixture of Experts for Multi-Modal Sequential Recommendation](https://arxiv.org/abs/2501.14269) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

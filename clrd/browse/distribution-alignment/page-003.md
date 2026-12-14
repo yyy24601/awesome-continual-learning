@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bass martingales need not stretch](https://arxiv.org/abs/2611.06758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Additive Regression Tree Copula Processes for Scalable Distributional Prediction](https://arxiv.org/abs/2601.04913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BEACON: Cross-Domain Co-Training of Generative Robot Policies via Best-Effort Adaptation](https://arxiv.org/abs/2605.08571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Behavioral and Representational Evidence of Binomial Ordering Preferences in Large Language Models](https://arxiv.org/abs/2606.21645) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BehaviorBench: Benchmarking Foundation Models for Behavioral Science Tasks](https://arxiv.org/abs/2606.24162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking and Improving Monitors for Out-Of-Distribution Alignment Failure in LLMs](https://arxiv.org/abs/2605.21602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking scale, reference-population, and smoothness-frontier sensitivity in spatial cell-type colocalization](https://doi.org/10.64898/2026.12.06.771780) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
 | [Benchmark of Likelihood-Free Inference Methods based on Neural and Optimal Transport Approaches](https://arxiv.org/abs/2605.30516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Averages: Evaluating LLMs on Human Survey Replication at the Distributional Level](https://arxiv.org/abs/2606.09013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Dataset Distillation: Lossless Dataset Concentration via Diffusion-Assisted Distribution Alignment](https://arxiv.org/abs/2603.27987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [D-CLOT: Double Closed Loop Optimal Transport for Unsupervised Action Segmentation](https://arxiv.org/abs/2608.05877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Debiasing optimal transport: classical and entropic](https://arxiv.org/abs/2604.19981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [deblais: A Network Simplex for Exact Optimal Transport in Linear Memory](https://arxiv.org/abs/2612.10976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decision-Focused Optimal Transport](https://arxiv.org/abs/2602.02800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decoding cell signaling via optimal transport and information theory](https://arxiv.org/abs/2602.18028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decomposing Earth Embeddings with Sparse Autoencoders](https://arxiv.org/abs/2611.11398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decoupled Motion Representation Learning for Moving Infrared Small Target Detection](https://arxiv.org/abs/2606.15286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decoupled Structure-Feature Alignment via Alternating Optimization for Graph Learning](https://arxiv.org/abs/2607.11577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Barycentric Regression for Optimal Transport Map Estimation and Its Statistical Optimality](https://arxiv.org/abs/2609.06598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep kernel video approximation for unsupervised action segmentation](https://arxiv.org/abs/2604.21572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

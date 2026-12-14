@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Conformal Structure Optimisation under a Matched Guarantee](https://arxiv.org/abs/2612.00622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Tradeoffs: Operational Profiles Beyond Coverage](https://arxiv.org/abs/2602.18045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Uncertainty Calibration for 3D Gaussian Splatting](https://arxiv.org/abs/2612.15426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Uncertainty Quantification of a Normalizing Flow Surrogate for the FACET-II Two-Bunch Beam](https://arxiv.org/abs/2611.21902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformity-Based Bayesian Projective Prediction](https://arxiv.org/abs/2605.24601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformity Breaks Conformal Prediction](https://arxiv.org/abs/2609.04445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ConfTriage: A Calibration-Aware LLM Triage Framework for Pulmonary Nodule Malignancy with Selective Specialist Deferral](https://arxiv.org/abs/2608.10885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [E-QRGMM: Efficient Generative Metamodeling for Covariate-Dependent Uncertainty Quantification](https://arxiv.org/abs/2601.19256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Error Aware Distribution Prediction for Lightweight Implicit Neural Representations](https://arxiv.org/abs/2607.10068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimating Semantic Ambiguity via Gaussian Context Distributions for VLM-Driven Traversability Analysis](https://arxiv.org/abs/2609.08583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimating Uncertainty in Galaxy Morphology Classification](https://arxiv.org/abs/2608.08398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EU-Fusion: Conflict-Aware Evidential Fusion with Pixel-Wise Uncertainty for Clinical-Prompt-Guided Fundus Image Enhancement](https://arxiv.org/abs/2612.16763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [EulerLoRA: Rank-Driven Jump Dynamics for Calibrated Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2608.01142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating and Calibrating LLM Confidence on Questions with Multiple Correct Answers](https://arxiv.org/abs/2602.07842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

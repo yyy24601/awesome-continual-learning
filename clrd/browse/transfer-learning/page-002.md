@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Compositional Meta-Learning for Mitigating Task Heterogeneity in Physics-Informed Neural Networks](https://doi.org/10.1016/j.patcog.2026.113797) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Constraint-Driven Warm-Freeze for Efficient Transfer Learning in Photovoltaic Systems](https://doi.org/10.1109/ijcnn69854.2026.11729378) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Decentralized Federated Learning for Heterogeneous Multi-Task Semantic Communication](https://doi.org/10.1109/tcomm.2026.3725325) | 2026 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IoT Firmware Version Identification Using Transfer Learning with Twin Neural Networks](https://doi.org/10.1145/3799713) | 2026 | ACM Transactions on Internet Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimal Linear Crossover for Mitigating Negative Transfer in Evolutionary Multitasking](https://doi.org/10.1109/tevc.2024.3490174) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
@@ -34,6 +36,7 @@
 | [Universal Embedding Function for Traffic Classification via QUIC Domain Recognition Pretraining: A Transfer Learning Success](https://doi.org/10.1109/tnsm.2025.3642984) | 2026 | IEEE Transactions on Network and Service Management | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Advanced Deep Learning and Large Language Models: Comprehensive Insights for Cancer Detection](https://doi.org/10.1016/j.imavis.2025.105495) | 2025 | Image and Vision Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Contactless Estimation of Respiratory Frequency Using 3D-CNN on Thermal Images](https://doi.org/10.1109/jbhi.2025.3567141) | 2025 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hierarchical Federated Transfer Learning in Digital Twin-Based Vehicular Networks](https://doi.org/10.1016/j.hcc.2025.100303) | 2025 | High-Confidence Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Robust Deep Networks based Multi-Object MultiCamera Tracking System for City Scale Traffic](https://doi.org/10.1007/s11042-023-16243-7) | 2023 | Multimedia Tools and Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Visual Domain Adaptation: A Survey](https://doi.org/10.1016/j.neucom.2018.05.083) | 2018 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Survey on Fake Review Detection: From Pre-trained Language Models to Large Language Models](https://doi.org/10.1016/j.inffus.2026.104715) | 2027 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Beyond Representation Transfer: An Empirical Study of Strict Zero-Shot Intrusion Detection Across Heterogeneous Operating-System Logs](https://doi.org/10.3390/electronics15245762) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [Beyond Retention: Orchestrating Structural Safety and Plasticity in Continual Learning for LLMs](https://arxiv.org/abs/2601.18255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Self-Reflection: An Execute-Distill-Verify Framework for Agentic Experience Learning](https://arxiv.org/abs/2606.24428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Single-Source Cognitive Taskonomy:Multi-Source Task Relations through fMRI Transfer Learning](https://arxiv.org/abs/2606.26279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Source-Level Transfer: Sample-Level Learning for High-Dimensional Quantile Regression](https://arxiv.org/abs/2610.09722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond the Log-Linear Frontier: Pre-Asymptotic Analysis of Finite-Budget Neural Scaling Laws](https://arxiv.org/abs/2611.13534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

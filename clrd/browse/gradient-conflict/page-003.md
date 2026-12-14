@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fast optics-based modeling enabling large-scale optimization of the H4 and M2 beamlines in the CERN SPS North Area](https://arxiv.org/abs/2607.28370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feasibility Restoration under Conflicting STL Specifications with Pareto-Optimal Refinement](https://arxiv.org/abs/2603.06947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FederatedFactory: Generative One-Shot Learning for Extremely Non-IID Distributed Scenarios](https://arxiv.org/abs/2603.16370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedeRICo: Federated Region-Influenced Coupling for Traffic Flow Prediction](https://arxiv.org/abs/2609.20026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedHV: Low-Overhead Hypervolume Weighting for Federated Multi-Objective Optimization](https://arxiv.org/abs/2609.32790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -65,7 +67,6 @@
 | [Gradient affinity from a shared encoder guides multitask grouping of ADMET endpoints measured on largely disjoint compounds](https://doi.org/10.1038/s41598-026-79892-2) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Gradient-Aligned Pair Selection for Personalized Preference Optimization](https://arxiv.org/abs/2610.00061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient-Guided Decoupled Adaptation for Geospatial Vision-Language Models](https://arxiv.org/abs/2609.32737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradients Know What Outcomes Don&#x27;t: Unlocking Reinforcement Learning for LLM Reasoning with Gradient-Aligned Rewards](https://arxiv.org/abs/2609.03342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient Surgery for Physics-Informed Neural Networks](https://arxiv.org/abs/2609.30966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient-Update Mismatch: Rethinking Conflict-Free Training of Physics-Informed Neural Networks](https://arxiv.org/abs/2609.01558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRAIN: Group Aggregation via Min-Norm Objective](https://arxiv.org/abs/2606.22917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -76,14 +77,13 @@
 | [Guiding Diffusion-based Reconstruction with Contrastive Signals for Balanced Visual Representation](https://arxiv.org/abs/2603.04803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GUPO: Gradient Uncertainty-aware Policy Optimization for Post-Training Large Language Models](https://arxiv.org/abs/2608.17411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HABIB_TAZ at SemEval-2026 Task 11: Disentangling Formal Logic from Content via Synthetic Training and Multi-Objective Optimization](https://doi.org/10.18653/v1/2026.semeval-1.139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Harmonized Tabular-Image Fusion via Gradient-Aligned Alternating Learning](https://arxiv.org/abs/2604.01579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Harmonized Tabular-Image Fusion via Gradient-Aligned Alternating Learning](https://doi.org/10.1109/icme66108.2026.11790488) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Harmony Harness: Multi-Objective Self-Evolution of Agent Harnesses](https://arxiv.org/abs/2610.15150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HeterCSI: Channel-Adaptive Heterogeneous CSI Pretraining Framework for Generalized Wireless Foundation Models](https://arxiv.org/abs/2601.18200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Heterogeneous Knowledge Distillation via Geometry Decoupling and Momentum-Aware Gradient Regulation](https://arxiv.org/abs/2606.24557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Heterogeneous Mixture-of-Experts for Energy-Efficient Multimodal ISAC in Highly Mobile Networks](https://arxiv.org/abs/2604.06697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HeteroGrad-DT: Gradient Flow Transformer for heterogeneous multi-task offline reinforcement learning](https://doi.org/10.1371/journal.pone.0362298) | 2026 | PLoS ONE | — | — | Metadata verified | metadata_api |
-| [Hierarchical Acoustic-Semantic Modeling: Modality Separation and Semantic Coherence for Full-Duplex SLMs](https://arxiv.org/abs/2607.06540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Optimization Based Multi-objective Dynamic Regulation Scheme for VANET Topology](https://arxiv.org/abs/2601.14704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Optimization Based Multi-objective Dynamic Regulation Scheme for VANET Topology](https://doi.org/10.1016/j.dcan.2026.09.006) | 2026 | Digital Communications and Networks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hierarchical Reward Shaping for Constraint-Aware Cooling Control in a Residential House](https://doi.org/10.5703/1288284318822) | 2026 | Purdue e-Pubs (Purdue University System) | — | — | Metadata verified | metadata_api |
 | [Hierarchical Wireless Foundation Model for Multi-Task Optimization](https://arxiv.org/abs/2607.16877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Frequency Pricing at Scale for E-Commerce](https://arxiv.org/abs/2606.13741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

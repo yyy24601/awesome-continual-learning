@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Dependency-Aware Structured Pruning Pipeline for SwinIR-Lightweight: Efficiency Performance Trade-offs and Reproducibility Analysis](https://doi.org/10.5815/ijigsp.2026.06.09) | 2026 | International Journal of Image, Graphics and Signal Processing | — | — | Metadata verified | metadata_api |
 | [A Distribution-Matching Perspective on LLM Training Algorithms](https://arxiv.org/abs/2610.33740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AD-Mamba: Architecture-Complementary Knowledge Distillation for Efficient and Robust Audio Classification](https://arxiv.org/abs/2610.27713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ADS-C: Antidistillation Sampling for Classification](https://arxiv.org/abs/2607.15467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Correlation-Aware Reconstruction for Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2610.15250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Correlation-Aware Structured Pruning for Large Language Models](https://arxiv.org/abs/2609.22131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COSMOS: Model-Agnostic Personalized Federated Learning with Clustered Server Models and Pseudo-Label-Only Communication](https://arxiv.org/abs/2605.11165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [C-PTQ: Fisher-weighted Channel-wise Sensitivity for Post-training Quantization of MLLMs](https://arxiv.org/abs/2607.21076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

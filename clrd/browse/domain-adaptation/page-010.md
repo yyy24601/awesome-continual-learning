@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Domain Generalization for Improved Human Activity Recognition in Office Space Videos Using Adaptive Pre-processing](https://arxiv.org/abs/2503.12678) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization for Person Re-identification: A Survey Towards Domain-Agnostic Person Matching](https://arxiv.org/abs/2506.12413) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization for Semantic Segmentation: A Survey](https://arxiv.org/abs/2510.03540) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Incremental Semantic Segmentation for Autonomous Driving under Adverse Driving Conditions](https://arxiv.org/abs/2501.05246) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -163,6 +162,7 @@
 | [Graft: Integrating the Domain Knowledge via Efficient Parameter Synergy for MLLMs](https://arxiv.org/abs/2506.23940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Attention Network with Adversarial Domain Alignment for Robust Cross-Domain Facial Expression Recognition](https://arxiv.org/abs/2512.00641) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Based Cross-Domain Knowledge Distillation for Cross-Dataset Text-to-Image Person Retrieval](https://arxiv.org/abs/2501.15052) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Inference Towards ICD Coding](https://doi.org/10.1109/aiac68175.2025.11332401) | 2025 | 3rd International Conference on Artificial Intelligence and Automation Control (AIAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GraviBERT: Transformer-based inference for gravitational-wave time series](https://arxiv.org/abs/2512.21390) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GrInAdapt: Scaling Retinal Vessel Structural Map Segmentation Through Grounding, Integrating and Adapting Multi-device, Multi-site, and Multi-modal Fundus Domains](https://arxiv.org/abs/2503.05991) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Group Relative Policy Optimization for Speech Recognition](https://arxiv.org/abs/2509.01939) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Audio Deepfake Detection at the First Greeting: &quot;Hi!&quot;](https://doi.org/10.1109/icassp55912.2026.11463587) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [BAED: a New Paradigm for Few-shot Graph Learning with Explanation in the Loop](https://doi.org/10.1016/j.neunet.2026.108673) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BHyGNN+: Unsupervised Representation Learning for Heterophilic Hypergraphs](https://doi.org/10.1007/s10115-026-02834-x) | 2026 | Knowledge and Information Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CG-DMER: Hybrid Contrastive-Generative Framework for Disentangled Multimodal ECG Representation Learning](https://doi.org/10.1109/icassp55912.2026.11461612) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CLAIRE: Compressed Latent Autoencoder for Industrial Representation and Evaluation -- A Deep Learning Framework for Smart Manufacturing](https://doi.org/10.1109/tsmc.2026.3671163) | 2026 | IEEE Transactions on Systems, Man, and Cybernetics: Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -17,6 +19,8 @@
 | [EvoTSC: Evolving Feature Learning Models for Time Series Classification via Genetic Programming](https://doi.org/10.1109/tevc.2026.3760089) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FusionVul: A Multimodal Feature Fusion Framework for Source Code Vulnerability Detection](https://doi.org/10.1016/j.jss.2026.112992) | 2026 | Journal of Systems and Software | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GAT-NeRF: Geometry-Aware-Transformer Enhanced Neural Radiance Fields for High-Fidelity 4D Facial Avatars](https://doi.org/10.1145/3770086) | 2026 | ACM Transactions on Multimedia Computing, Communications, and Applications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GLEAM: A Multimodal Imaging Dataset and HAMM for Glaucoma Classification](https://doi.org/10.1109/tmi.2026.3692814) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HFMCA: Orthonormal Feature Learning for EEG-based Brain Decoding](https://doi.org/10.1109/icassp55912.2026.11464747) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hierarchical Vision-Language Interaction for Facial Action Unit Detection](https://doi.org/10.1109/taffc.2026.3665903) | 2026 | IEEE Transactions on Affective Computing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Human-in-the-loop Adaptation in Group Activity Feature Learning for Team Sports Video Retrieval](https://doi.org/10.1016/j.cviu.2025.104577) | 2026 | Computer Vision and Image Understanding | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hypergraph Reasoning and Clustering-based Aspect Enhancement for Explainable Recommendation](https://doi.org/10.1007/s10618-026-01289-6) | 2026 | Data Mining and Knowledge Discovery | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Back to Point: Exploring Point-Language Models for Zero-Shot 3D Anomaly Detection](https://arxiv.org/abs/2603.21511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Image Compression and Generation with Bootstrapped Tokenization](https://arxiv.org/abs/2606.05552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BALM: A Model-Agnostic Framework for Balanced Multimodal Learning under Imbalanced Missing Rates](https://arxiv.org/abs/2603.19718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Base-Preserving Boundary Calibration for LLM-Enhanced Sequential Recommendation](https://arxiv.org/abs/2612.08653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BatMIL: Geometry-Embedding State Space Model for Whole-Slide Image Representation](https://arxiv.org/abs/2605.05164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayes-Sufficient Representations in Supervised Learning](https://arxiv.org/abs/2606.04045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BBOmix: A Tabular Benchmark for Hyperparameter Optimization of Unsupervised Biological Representation Learning](https://arxiv.org/abs/2606.05139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

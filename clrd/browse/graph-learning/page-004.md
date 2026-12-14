@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bridging Semantics and Structure: A Theoretically Grounded Framework for Link Prediction on TAGs](https://arxiv.org/abs/2610.40192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Sequence and Graph Structure for Epigenetic Age Prediction](https://arxiv.org/abs/2605.10541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Broken neural scaling laws in materials science](https://doi.org/10.1103/wv8r-7zr1) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Building a hierarchical exchange into a graph neural network for power flow](https://arxiv.org/abs/2609.26603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ButterMamba: Butterworth-Enhanced Spatial-Temporal Mamba for Efficient Traffic Flow Prediction](https://arxiv.org/abs/2608.29658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [$C_4$-Equivariant Flow Matching on Anisotropic Power-Diagram Graphs for Microstructure Generation](https://arxiv.org/abs/2610.11549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CableRobotGraphSim: A Graph Neural Network for Modeling Partially Observable Cable-Driven Robot Dynamics](https://arxiv.org/abs/2602.21331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CacheDyG: Decoupling Temporal Propagation for Efficient Dynamic Graph Learning](https://arxiv.org/abs/2609.25814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAIRN: Cross-Room 3D Scene Understanding with Topology-Aware Large Multimodal Models](https://arxiv.org/abs/2607.06534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAMPA: Efficient and Aligned Multimodal Graph Learning via Decoupled Propagation and Aggregation](https://arxiv.org/abs/2605.11468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Deep Neural Networks Improve Compression of Very Large Scientific Data?](https://arxiv.org/abs/2606.14353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Graph Foundation Models Generalize Over Architecture?](https://arxiv.org/abs/2603.22984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Graph Learning Learn Circuits?](https://arxiv.org/abs/2608.08536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Graph Neural Networks Learn Colorful $k$-Path?](https://arxiv.org/abs/2612.05095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Graphs Help Vision SSMs See Better?](https://arxiv.org/abs/2605.11300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can LLMs Fool Graph Learning? Exploring Universal Adversarial Attacks on Text-Attributed Graphs](https://doi.org/10.1145/3774904.3792502) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Can Subgraph Explanations Be Weaponized to Steal Graph Neural Networks?](https://arxiv.org/abs/2605.30470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [DermKG: A Concept-Centric Knowledge Graph for Interpretable Skin Disease Diagnosis from Dermatological Morphology](https://arxiv.org/abs/2611.27283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Design and Over-the-Air Evaluation of a Digital Twin-Driven Site-Specific Neural Receiver for 5G NR on NVIDIA DGX Spark](https://arxiv.org/abs/2611.13490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing Active Tether-Net Systems for Space Debris Capture with Graph-Learning-Aided Mixed-Combinatorial Optimization](https://doi.org/10.2514/6.2026-4804) | 2026 | AIAA AVIATION  Forum | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Design Space Exploration of Reinforcement Learning Configurations for Post-Legalization Placement](https://arxiv.org/abs/2610.20224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detecting Brick Kiln Infrastructure at Scale: Graph, Foundation, and Remote Sensing Models for Satellite Imagery Data](https://arxiv.org/abs/2602.13350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detecting False Data Injection and Unstable Operation in Smart Grid via System-Aware Graph Boundary Learning](https://arxiv.org/abs/2609.35506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detecting High-Potential SMEs with Heterogeneous Graph Neural Networks](https://doi.org/10.1145/3821966.3821986) | 2026 | Proceedings of the  3rd International Conference on Innovation Management and Information Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Detecting Information Channels in Congressional Trading via Temporal Graph Learning](https://arxiv.org/abs/2602.05514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detecting Miscitation on the Scholarly Web through LLM-Augmented Text-Rich Graph Learning](https://doi.org/10.1145/3774904.3792568) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Determining Atomic Structure from Spectroscopy via an Active Learning Framework](https://arxiv.org/abs/2602.20959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deterministic and probabilistic neural surrogates of global hybrid-Vlasov simulations](https://doi.org/10.1088/2632-2153/aead48) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DeTox-Fed: Detecting Toxic Conversations in the Fediverse with Federated Graph Neural Networks](https://arxiv.org/abs/2605.21054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DevoTG: Temporal Graph Neural Networks for Modeling C. elegans Developmental Connectomics](https://arxiv.org/abs/2606.21940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeXposure-FM: A Time-series, Graph Foundation Model for Credit Exposures and Stability on Decentralized Financial Networks](https://arxiv.org/abs/2602.03981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DFKI-Speech System for WildSpoof Challenge: A robust framework for SASV In-the-Wild](https://arxiv.org/abs/2602.02286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DG-CoLearn: An Efficient Collaborative Learning Framework for Dynamic Graphs](https://arxiv.org/abs/2605.31427) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DGPExplainer: Generating Prototype Sequence Explanations for Dynamic Graph Neural Networks](https://arxiv.org/abs/2611.15224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
