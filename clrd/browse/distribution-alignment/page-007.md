@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [New Trends in the Stability of Sinkhorn Semigroups](https://doi.org/10.1007/s10959-026-01540-2) | 2026 | Journal of Theoretical Probability | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [NEXT: Reasoning-Driven Video Recommendation via a Vision-Language Model](https://arxiv.org/abs/2607.24789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [No-Go Theorems for Quantum Transport Metrics from Fixed Cost Operators](https://arxiv.org/abs/2607.28358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Noise-aware few-shot learning through bi-directional multi-view prompt alignment](https://arxiv.org/abs/2603.11617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Notes on generative modeling: flow matching, diffusion, optimal transport and Schr{ö}dinger bridge](https://arxiv.org/abs/2606.30053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Null-Calibrated Cycle Consistency of Cross-Human and Brain–AI Representation Alignment and Few-Shot Inductive Calibration](https://doi.org/10.5281/zenodo.24972211) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Oblique boundary value problems for n-1type augmented Hessian equations](https://arxiv.org/abs/2610.11400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Observable-Augmented Martingale Optimal Transport for Robust Pricing and Hedging of Multi-Asset Exotics](https://arxiv.org/abs/2612.02887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ODE-free Neural Flow Matching for One-Step Generative Modeling](https://arxiv.org/abs/2604.06413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ODSS-Net: Orthogonally Decoupled Shared-Specific Representations for Multi-Modal Object Re-Identification](https://arxiv.org/abs/2610.22922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ollivier-Ricci curvature for causal sets](https://arxiv.org/abs/2606.04910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Projected McKean--Vlasov Dynamics for Entropic Weak Optimal Transport](https://arxiv.org/abs/2605.30560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Projected Riemannian Gradient Descent for the Bures-Wasserstein Barycenter: Dimension-Independent Linear Convergence at Unit Step Size](https://arxiv.org/abs/2609.03762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoEEG: Structured Prototype Alignment for EEG Visual Decoding](https://arxiv.org/abs/2610.33065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototype Matters: Modality-unified Prototype Self-distillation for Unsupervised Visible-infrared Person Re-identification](https://doi.org/10.1145/3767308.3836534) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Pseudo Label NCF for Sparse OHC Recommendation: Dual Representation Learning and the Separability Accuracy Trade off](https://arxiv.org/abs/2603.24750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PsyBer-Agent: A Psychology-Driven User Agent for Recommender Systems](https://arxiv.org/abs/2610.13989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PsyWorld: Profile-Conditioned World Modeling for Human Behavior Prediction](https://arxiv.org/abs/2611.24999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PUMA: Probability-Constrained Sequential Interaction for Forensic Localization](https://arxiv.org/abs/2611.13621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [p-Wasserstein distances on networks and 3D to 1D convergence](https://arxiv.org/abs/2601.14457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PXtal: Learning to Align Powder X-Ray Diffraction and Crystal Structures under Information Asymmetry across Modalities](https://arxiv.org/abs/2610.10653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pyramids and Extended Metric Measure Spaces](https://arxiv.org/abs/2607.26626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

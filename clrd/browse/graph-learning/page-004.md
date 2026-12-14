@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Benchmarking bandgap prediction in semiconductors under experimental and realistic evaluation settings](https://arxiv.org/abs/2604.25568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Graph Neural Networks for AC Power Flow: The Role of Inductive Biases and Physical Constraints](https://arxiv.org/abs/2610.38985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Graph Neural Networks in Solving Hard Constraint Satisfaction Problems](https://arxiv.org/abs/2602.18419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Machine-Learning Interatomic Potentials for Dynamical Stability in Inorganic Semiconductor Nanocrystals: A CdSe Case Study](https://arxiv.org/abs/2609.15299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking machine-learning interatomic potentials using classical force fields](https://arxiv.org/abs/2610.14239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Sheaf Neural Networks for Inductive Tasks](https://arxiv.org/abs/2608.02558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BengaliMCQ: Automatic Generation and Answer Prediction of Academic Multiple-Choice Questions in a Low-Resource Language](https://arxiv.org/abs/2608.15547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Anatomy: Interpreting Graph-Based ASD Classification Across ABIDE Settings](https://arxiv.org/abs/2603.02518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Beryllium: AI-Accelerated Materials Discovery for Interstellar Spacecraft Shielding](https://arxiv.org/abs/2604.00571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Code Contributions: How Network Position, Temporal Bursts, and Code Review Activities Shape Contributor Influence in Large-Scale Open Source Ecosystems](https://arxiv.org/abs/2602.06426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [CSTS: A Canonical Security Telemetry Substrate for AI-Native Cyber Detection](https://arxiv.org/abs/2603.23459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CTQWformer: A CTQW-based Transformer for Graph Classification](https://arxiv.org/abs/2605.09486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CTS-Bench: Benchmarking Graph Coarsening Trade-offs for GNNs in Clock Tree Synthesis](https://arxiv.org/abs/2602.19330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cumulant Neural Networks](https://arxiv.org/abs/2612.07490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CUNO: Curriculum and Preference Optimization for Stable Graph Unlearning under Mass Deletion](https://arxiv.org/abs/2609.08244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Curriculum Learning with GNN-based Reinforcement Learning for Job Shop Scheduling](https://arxiv.org/abs/2609.28085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Curvature-Informed Potential Energy Surface for Protein-Ligand Binding Affinity Prediction](https://arxiv.org/abs/2606.14217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CurvFlow-DTA: dual-graph discrete Ricci curvature flow for drug--target affinity prediction](https://arxiv.org/abs/2609.22862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CyberGFM: Graph Foundation Models for Lateral Movement Detection in Enterprise Networks](https://arxiv.org/abs/2601.05988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dagger: Decoupling-based Model Stealing Attack against Graph Neural Networks](https://arxiv.org/abs/2609.37972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

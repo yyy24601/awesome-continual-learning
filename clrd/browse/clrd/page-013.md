@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BadGCL: Towards Persistent Backdoor Attack on Graph Continual Learning Systems](https://arxiv.org/abs/2611.19656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Bagging-Based Model Merging for Robust General Text Embeddings](https://arxiv.org/abs/2602.05787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Balancing Stability and Plasticity in Sequentially Trained Early-Exiting Neural Networks](https://doi.org/10.1109/icip61757.2026.11630078) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [BavGround: A Benchmark for Regional Cultural Grounding and Dialect Competence in Bavarian](https://arxiv.org/abs/2608.12894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Bayesian Expandable Ambient Magnetic Mapping: Continual Learning with a Physics-Constrained Bayesian Neural Network](https://arxiv.org/abs/2612.01925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Beam Search as Test-Time Self-Distillation via Counterfactual Contexts](https://arxiv.org/abs/2609.37041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Before We Adapt: The Zero-Shot Generalization Bottleneck in Continual World Models](https://arxiv.org/abs/2610.41041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Belief-Aware Influence and Trust (BAIT): Shaping Human Belief During Repeated Human-Robot Interaction](https://arxiv.org/abs/2607.25327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Benchmarking Continual Learning in Orchestration Agents](https://arxiv.org/abs/2612.00604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Benchmarking Parameter-Efficient Fine-Tuning of Large Language Models for Low-Resource Tajik Text Generation with the Tajik Web Corpus](https://arxiv.org/abs/2605.03742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Benchmarking World Models for Continual Learning on Compositional Tasks](https://arxiv.org/abs/2609.22055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond Dimensionality: Domain Shift and Catastrophic Forgetting in Single- vs. Multi-Vector Retrieval](https://arxiv.org/abs/2603.29519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -195,12 +204,3 @@
 | [Continual Reinforcement Learning with Neuroevolution](https://arxiv.org/abs/2610.01583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ContinualSkillBench: Can LLM Agents Truly Evolve Their Capabilities?](https://arxiv.org/abs/2608.03874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Test-Time Adaptation in Computer Vision: Methods, Benchmarks, and Future Directions](https://arxiv.org/abs/2607.08164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Test-Time Adaptation via Entropy Sensitivity-Guidance in Strict Online Setting](https://arxiv.org/abs/2608.29920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Test-Time learning in Supply Chain](https://arxiv.org/abs/2611.37206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Test-Time Learning with Evolution Strategies](https://arxiv.org/abs/2610.24137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Uncertainty Learning for Robust Control of Nonlinear Systems with Multiple Heterogeneous Uncertainties](https://arxiv.org/abs/2602.17174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Video-MLLM Adaptation over Evolving Domains](https://doi.org/10.1145/3767308.3835385) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Continual Vision-Language Learning for Remote Sensing: Benchmarking and Analysis](https://arxiv.org/abs/2604.00820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Visual and Verbal Learning Through a Child&#x27;s Egocentric Input](https://arxiv.org/abs/2606.05115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Visual Anomaly Detection on the Edge: Benchmark and Efficient Solutions](https://arxiv.org/abs/2604.06435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Continual Visual Learning under Evolving Semantic Concept Shift](https://arxiv.org/abs/2608.23903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

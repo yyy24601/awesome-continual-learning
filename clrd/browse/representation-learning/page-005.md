@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dual-Path Learning based on Frequency Structural Decoupling and Regional-Aware Fusion for Low-Light Image Super-Resolution](https://doi.org/10.1109/icme66108.2026.11791900) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DualPathOcc: Resolution-Aware BEV Encoding for Camera-Only 3D Occupancy Perception](https://doi.org/10.3390/electronics15245788) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
+| [Dual-Prompt CLIP with Hybrid Visual Encoders for Occluded Person Re-Identification](https://arxiv.org/abs/2605.19527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DuoFormer: Parallel Shared and Task-Specific Modeling for Industrial Multi-Task Recommendation](https://arxiv.org/abs/2611.35395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DuoWAM: Dual-Level Predictive Representation Learning for Robot Manipulation](https://arxiv.org/abs/2612.12636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DyMRL: Dynamic Multispace Representation Learning for Multimodal Event Forecasting in Knowledge Graph](https://arxiv.org/abs/2603.24636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Forcing: Learning Action-Grounded Sparse Dynamic Representations with Dense Future Guidance for World Action Models](https://arxiv.org/abs/2611.33799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Graph Structure Learning via Resistance Curvature Flow](https://arxiv.org/abs/2601.08149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Hypergraph Representation Learning for Multivariate Time Series without Prior Knowledge](https://arxiv.org/abs/2605.22540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Pondering Sparsity-aware Mixture-of-Experts Transformer for Event Stream based Visual Object Tracking](https://arxiv.org/abs/2605.06112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EASTAR: Event-Anchored Semantic and Task-Adaptive Region Representation Learning](https://arxiv.org/abs/2611.14990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ECG-biometrics-bench: A Unified Framework for Reproducible Benchmarking of ECG Biometrics](https://doi.org/10.5281/zenodo.19451890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ECG-NAT: A Self-supervised Neighborhood Attention Transformer for Multi-lead Electrocardiogram Classification](https://arxiv.org/abs/2605.13194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [GraphVec: Cross-Domain Graph Vectorization for Graph-Level Representation Learning](https://arxiv.org/abs/2602.04244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GreenPhase: A Green Learning Approach for Earthquake Phase Picking](https://arxiv.org/abs/2603.03344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Group Contrastive Learning for Weakly Paired Multimodal Data](https://arxiv.org/abs/2602.04021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GS-CLIP: Zero-shot 3D Anomaly Detection by Geometry-Aware Prompt and Synergistic View Representation Learning](https://arxiv.org/abs/2602.19206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GuardAgent: A Memory-Augmented Agentic Framework for Adaptive Detection of Adversarial Promotions in LLM-Based Recommendation](https://arxiv.org/abs/2611.22274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GyroViBA: Gyroscope-Guided Correspondence and Differentiable Bundle Adjustment for Visual Odometry](https://arxiv.org/abs/2612.03749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HAC: Parameter-Efficient Hyperbolic Adaptation of CLIP for Zero-Shot VQA](https://arxiv.org/abs/2604.23665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hamilton-Jacobi Networks: Unifying Conserved-Quantity Discovery and Symplectic Trajectory Prediction](https://arxiv.org/abs/2611.40029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hand-Object Contact Transition Detection in Egocentric Video](https://arxiv.org/abs/2611.13486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Harnessing Vision-Language Models for Federated Unsupervised Visual Recognition](https://arxiv.org/abs/2611.12187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HARP-VLA: Human-Robot Aligned Representation Learning for Vision-Language-Action Model](https://arxiv.org/abs/2605.31234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HAViT: Historical Attention Vision Transformer](https://doi.org/10.1109/cai68641.2026.11536489) | 2026 | IEEE Conference on Artificial Intelligence (CAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [HBA-Net: Frequent-Pattern Weighted Hypergraph with Bidirectional Attention for Set-to-Set Recommendation](https://doi.org/10.3390/sym18122081) | 2026 | Symmetry | — | — | Metadata verified | metadata_api |

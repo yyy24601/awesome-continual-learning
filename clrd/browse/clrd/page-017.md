@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LLMs Can&#x27;t Play Hangman: On the Necessity of a Private Working Memory for Language Agents](https://arxiv.org/abs/2601.06973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [LLMs Get Smarter from Targeted Synthetic Multilingual Data](https://arxiv.org/abs/2608.15964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Load Balancing Neurons: Firing-Rate Control Sustains Plasticity in Continual Learning](https://arxiv.org/abs/2611.32691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Local Margin Restoration for Test-Time Adaptation of Vision-Language Models](https://doi.org/10.1145/3767308.3835113) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Local Support Learning](https://arxiv.org/abs/2610.02126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [LoCA: Spatially-Aware Low-Rank Convolutional Adaptation of Vision Foundation Models](https://arxiv.org/abs/2607.06918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Locas: Your Models are Principled Initializers of Locally-Supported Parametric Memories](https://arxiv.org/abs/2602.05085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [LoRA-based Parameter-Efficient LLMs for Continuous Learning in Edge-based Malware Detection](https://arxiv.org/abs/2602.11655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Lost or Hidden? A Concept-Level Forgetting in Supervised Continual Learning](https://arxiv.org/abs/2605.16374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Low-Rank Adaptation Reduces Catastrophic Forgetting in Sequential Transformer Encoder Fine-Tuning: Controlled Empirical Evidence and Frozen-Backbone Representation Probes](https://arxiv.org/abs/2603.27707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Low-Rank Adapters Initialization via Gradient Surgery for Continual Learning](https://arxiv.org/abs/2605.12752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Low-Rank Weight Sharing for Neural Architecture Search](https://arxiv.org/abs/2611.39067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -195,12 +204,3 @@
 | [ORBIT: Preserving Foundational Language Capabilities in GenRetrieval via Origin-Regulated Merging](https://arxiv.org/abs/2605.12419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OrcaRouter: A Production-Oriented LLM Router with Hybrid Offline-Online Learning](https://arxiv.org/abs/2605.30736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Order parameters and phase transitions of continual learning in deep neural networks](https://doi.org/10.1073/pnas.2501899123) | 2026 | Proceedings of the National Academy of Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Organon : From Evolutionary Search to Recursive Self-Improving Agents for Scientific Discovery](https://arxiv.org/abs/2610.33046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Orion: Enabling Self-adaptive Memory Management for On-device Online Continual Learning](https://arxiv.org/abs/2605.26473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Orthogonal Knowledge Refreshing for Domain-Incremental Object Detection](https://arxiv.org/abs/2607.17340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [OrthoSkillVLA: Continual Skill Learning via Gradient-Informed Skill Subspace Adaptation](https://arxiv.org/abs/2608.19589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Out-of-Distribution Detection in Continual Learning](https://arxiv.org/abs/2610.25901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Overcoming Catastrophic Forgetting: Continual Learning for Radar Waveform Classification](https://arxiv.org/abs/2610.18404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Overcoming Catastrophic Forgetting in Visual Continual Learning with Reinforcement Fine-Tuning](https://arxiv.org/abs/2605.09640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Overcoming Forgetting in LLM Fine-Tuning with Evolution Strategies](https://arxiv.org/abs/2605.30148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [OverdoseMoE: A Multi-Expert Framework for Opioid Overdose Risk Prediction](https://arxiv.org/abs/2609.40108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

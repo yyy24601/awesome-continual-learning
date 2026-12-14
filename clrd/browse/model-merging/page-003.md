@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mashup Learning: Faster Finetuning by Remixing Past Checkpoints](https://arxiv.org/abs/2603.10156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Memory Merge DQN: Sensitivity Weighted Target Updates for Stable Value Learning](https://arxiv.org/abs/2607.19397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MemSifter: Offloading LLM Memory Retrieval via Outcome-Driven Proxy Reasoning](https://arxiv.org/abs/2603.03379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merge and Conquer: Instructing Multilingual Models by Adding Target Language Weights](https://doi.org/10.63317/4k6cgmb8djof) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MergeHEIR: Mitigating Multimodal Hallucinations as the Tax of Model Merging](https://arxiv.org/abs/2609.32422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -102,10 +104,8 @@
 | [SlimQwen: Exploring the Pruning and Distillation in Large MoE Model Pre-training](https://arxiv.org/abs/2605.08738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SMAT: Simple and Efficient Merge-Aware Training](https://arxiv.org/abs/2609.33437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SORU: Decoupled-Subtraction Unlearning for Text Sequences in Post-Activation Space](https://arxiv.org/abs/2612.12945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Sparse Recovery Bird&#x27;s-Eye View Model Soup for Robust Camera-Based 3D Object Detection](https://arxiv.org/abs/2610.34976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Task Vector Mixup with Hypernetworks for Efficient Knowledge Transfer in Whole-Slide Image Prognosis](https://arxiv.org/abs/2603.10526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparsity-Aware Evolution for Model Merging](https://arxiv.org/abs/2602.08218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparsity Curse: Understanding RLVR Model Parameter Space from Model Merging](https://arxiv.org/abs/2606.18521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Specializing Without Forgetting: Analyzing Knowledge Preservation in Multilingual Model Adaptation](https://arxiv.org/abs/2606.00284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spectral Components Require Distinct Coefficients](https://arxiv.org/abs/2612.05565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Spectral Rewiring for Exploration, Purification, and Model Merging](https://arxiv.org/abs/2607.03065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

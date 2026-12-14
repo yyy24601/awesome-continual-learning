@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FLOW: Feature-Level Optimal Warping for Generalized Remote Physiological Measurement](https://arxiv.org/abs/2609.38913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FLUXtrapolation: A benchmark on extrapolating ecosystem fluxes](https://arxiv.org/abs/2605.19812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FM SO.P: A Progressive Task Mixture Framework with Automatic Evaluation for Cross-Domain SOP Understanding](https://arxiv.org/abs/2602.09336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FOCUS: Bridging Fine-Grained Recognition and Open-World Discovery across Domains](https://arxiv.org/abs/2603.14240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Focus on Background: Exploring SAM&#x27;s Potential in Few-shot Medical Image Segmentation with Background-centric Prompting](https://arxiv.org/abs/2603.21287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions](https://arxiv.org/abs/2612.15683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FOTBCD: A Large-Scale Building Change Detection Benchmark from French Orthophotos and Topographic Data](https://arxiv.org/abs/2601.22596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Neural-POD: A Plug-and-Play Neural Operator Framework for Infinite-Dimensional Functional Nonlinear Proper Orthogonal Decomposition](https://arxiv.org/abs/2602.15632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Spline Flow Diffeomorphisms for Pullback Finite Element Methods on Complex Domains](https://arxiv.org/abs/2610.19092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural-Symbolic Integration for Depth-Wise Out-of-Distribution Generalization: Bottleneck Diagnosis and Verification-Guided Rule Reasoning in Large Language Models](https://doi.org/10.5281/zenodo.25076940) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Neural Symbollic Regression Using Deep Learning and Sparse Modelling](https://arxiv.org/abs/2609.01102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NeuroCodec: EEG-Guided Latent-Domain Generative Model for High-Fidelity Target Speaker Extraction](https://arxiv.org/abs/2610.29815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neuron-Aware Data Selection for Annotation-Free LLM Self-Distillation](https://arxiv.org/abs/2607.02460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neuro-symbolic AI for Predictive Maintenance (PdM) -- review and recommendations](https://arxiv.org/abs/2602.00731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Organon : From Evolutionary Search to Recursive Self-Improving Agents for Scientific Discovery](https://arxiv.org/abs/2610.33046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Orion: Enabling Self-adaptive Memory Management for On-device Online Continual Learning](https://arxiv.org/abs/2605.26473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Orthogonal Knowledge Refreshing for Domain-Incremental Object Detection](https://arxiv.org/abs/2607.17340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [OrthoSkillVLA: Continual Skill Learning via Gradient-Informed Skill Subspace Adaptation](https://arxiv.org/abs/2608.19589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Out-of-Distribution Detection in Continual Learning](https://arxiv.org/abs/2610.25901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Overcoming Catastrophic Forgetting: Continual Learning for Radar Waveform Classification](https://arxiv.org/abs/2610.18404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Overcoming Catastrophic Forgetting in Visual Continual Learning with Reinforcement Fine-Tuning](https://arxiv.org/abs/2605.09640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Overcoming Forgetting in LLM Fine-Tuning with Evolution Strategies](https://arxiv.org/abs/2605.30148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [OverdoseMoE: A Multi-Expert Framework for Opioid Overdose Risk Prediction](https://arxiv.org/abs/2609.40108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OverForge: Reasoning Through Strategies and Tactics Helps Cooperative Lifelong Adaptation](https://arxiv.org/abs/2609.39727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OvisOCR3 Technical Report](https://arxiv.org/abs/2610.33066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PA1-OPD: One-Step Prefix-Augmented On-Policy Distillation for Language Model Pretraining](https://arxiv.org/abs/2610.19601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -195,12 +204,3 @@
 | [Roadside units placement for total travel time minimization in I2X-enabled road networks based on a dynamic traffic flow model](https://arxiv.org/abs/2607.25717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [RoboBridge: A Self-Evolving Embodied Agent Framework for Sim-to-Real Transfer](https://arxiv.org/abs/2610.02717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [RoboEvolve: Co-Evolving Planner-Simulator for Robotic Manipulation with Limited Data](https://arxiv.org/abs/2605.13775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Robust by Design: A Continuous Monitoring and Data Integration Framework for Medical AI](https://doi.org/10.1109/isbi61048.2026.11515466) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Robust Dynamic Expansion for Continual Learning under Backdoor Attacks via Purification and Selective Recovery](https://arxiv.org/abs/2609.06346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Robust Embodied Perception in Dynamic Environments via Disentangled Weight Fusion](https://doi.org/10.1109/icme66108.2026.11790911) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [RobustNCL: Robustifying Neuromorphic Continual Learning under Transient Faults with Lightweight Detect-and-Cure Strategy](https://arxiv.org/abs/2610.31954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Robust Policy Optimization to Prevent Catastrophic Forgetting](https://arxiv.org/abs/2602.08813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RoHIL: Robust Human-in-the-Loop Robotic Reinforcement Learning Against Illumination Variations](https://arxiv.org/abs/2605.19924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Rolling Conformal Prediction in Sequential Model Training](https://arxiv.org/abs/2609.26951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ROSE: Risk-Aware Orthogonal Subspace Navigation for Lifelong Knowledge Editing in Multimodal Large Language Models](https://arxiv.org/abs/2611.09770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Rosetta: Composable Native Multimodal Pretraining](https://arxiv.org/abs/2607.00293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

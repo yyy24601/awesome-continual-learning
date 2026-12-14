@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Coverage Guarantees for Pseudo-Calibrated Conformal Prediction under Distribution Shift](https://arxiv.org/abs/2602.14913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CPDA: Class-Conditional Path Distribution Alignment for Unsupervised Time-Series Domain Adaptation](https://arxiv.org/abs/2608.09193) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CP-JDOT: Conformal Risk Minimization for Semi-Supervised Domain Adaptation via Optimal Transport](https://arxiv.org/abs/2608.23153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CRaFT-XDet: Causal and Robust Fusion Transformer for Dual-Energy X-ray Prohibited Item Detection](https://arxiv.org/abs/2611.00072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRISP: Constrained Refinement via Iterative Squeezing Process for Robust Medical Image Segmentation under Domain Shift](https://arxiv.org/abs/2607.15231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRISP: Rank-Guided Iterative Squeezing for Robust Medical Image Segmentation under Domain Shift](https://arxiv.org/abs/2604.05409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CROMPT: Adapting CLIP via Cross-Modal Prompting for Robust Zero-Shot Generalization under Adverse Weather](https://arxiv.org/abs/2611.24284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Foundation Model Guided Dual-Branch Co-Adaptation for Source-Free EEG Decoding](https://doi.org/10.1145/3767308.3835689) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Foundations and Architectures of Artificial Intelligence for Motor Insurance](https://arxiv.org/abs/2603.18508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FragFuse: Bypassing Access Control of Large Language Model Agents via Memory-Based Query Fragmentation and Fusion](https://arxiv.org/abs/2606.15609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frame2Freq: Spectral Adapters for Fine-Grained Video Understanding](https://arxiv.org/abs/2602.18977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Atoms to Chains: Divergence-Guided Reasoning Curriculum for Unlabeled LLM Domain Adaptation](https://arxiv.org/abs/2601.19588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Attribution to Abstention: Training-Free Attention-Based Auditing for Clinical Summarization](https://arxiv.org/abs/2601.16397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From DES to KiDS: Domain adaptation for cross-survey detection of low-surface-brightness galaxies](https://doi.org/10.1051/0004-6361/202659547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

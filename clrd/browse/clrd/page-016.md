@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hierarchical Response Preservation for Continual Adaptation of Zero-Shot Graph-Text Models](https://arxiv.org/abs/2609.33607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Hierarchical Sparse Attention Done Right: Toward Infinite Context Modeling](https://arxiv.org/abs/2607.02980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [HiFiC-G: Adapting HiFiC for Hi-C Contact Matrices](https://arxiv.org/abs/2608.21446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [HINT: Human-Intent Inception for Agentic Robot Manipulation](https://arxiv.org/abs/2609.02653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [HiP-LoRA: Budgeted Spectral Plasticity for Robust Low-Rank Adaptation](https://arxiv.org/abs/2604.17751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Historical Gradient Reconstruction for Adaptive Federated Continual Learning](https://arxiv.org/abs/2611.38490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [HiTS-CL: A Continual Learning Framework for Long-Horizon Temporal Knowledge Graph Extrapolation](https://doi.org/10.1145/3799682.3840860) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Homeostatic Continual Learning](https://arxiv.org/abs/2609.13771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [HOPD: Historical On-Policy Distillation for SAR MLLM Continual Learning](https://arxiv.org/abs/2611.25391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [How Language Models Organize Task Information](https://arxiv.org/abs/2610.27724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [(How) Learning Rates Regulate Catastrophic Overtraining](https://arxiv.org/abs/2604.13627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [How LoRA Remembers? A Parametric Memory Law for LLM Finetuning](https://arxiv.org/abs/2605.30260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -195,12 +204,3 @@
 | [LLM-Based Generative Retrieval for Snapchat Content Recommendation](https://arxiv.org/abs/2607.28895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LLM-Guided Compositional Continual Learning for Robot Manipulation with Gated Low-Rank Experts](https://arxiv.org/abs/2611.30667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LLMs as High-Dimensional Nonlinear Autoregressive Models with Attention: Training, Alignment and Inference](https://arxiv.org/abs/2602.00426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LLMs Can&#x27;t Play Hangman: On the Necessity of a Private Working Memory for Language Agents](https://arxiv.org/abs/2601.06973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LLMs Get Smarter from Targeted Synthetic Multilingual Data](https://arxiv.org/abs/2608.15964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Load Balancing Neurons: Firing-Rate Control Sustains Plasticity in Continual Learning](https://arxiv.org/abs/2611.32691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Local Margin Restoration for Test-Time Adaptation of Vision-Language Models](https://doi.org/10.1145/3767308.3835113) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Local Support Learning](https://arxiv.org/abs/2610.02126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LoCA: Spatially-Aware Low-Rank Convolutional Adaptation of Vision Foundation Models](https://arxiv.org/abs/2607.06918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Locas: Your Models are Principled Initializers of Locally-Supported Parametric Memories](https://arxiv.org/abs/2602.05085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LoRA-based Parameter-Efficient LLMs for Continuous Learning in Edge-based Malware Detection](https://arxiv.org/abs/2602.11655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lost or Hidden? A Concept-Level Forgetting in Supervised Continual Learning](https://arxiv.org/abs/2605.16374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

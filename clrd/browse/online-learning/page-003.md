@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Computationally Efficient Reinforcement Learning under Linear Bellman Completeness](https://arxiv.org/abs/2612.08768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Computationally Tractable Robust Nonlinear Model Predictive Control using DC Programming](https://arxiv.org/abs/2602.01164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compute-Aware Submodular Online Learning in Open Multi-Agent Systems](https://arxiv.org/abs/2611.34211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confidence-driven lightweight adaptive online deep learning for IoT intrusion detection](https://doi.org/10.1007/s44595-026-00001-9) | 2026 | Discover Telecommunications | — | — | Metadata verified | metadata_api |
 | [Conformal Prediction Algorithms for Time Series Forecasting: Methods and Benchmarking](https://arxiv.org/abs/2601.18509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Language Learning Principles](https://doi.org/10.1017/9781009875325.004) | 2026 | Cambridge University Press eBooks | — | — | Metadata verified | metadata_api |
 | [LAPS: Improving Incremental LiDAR Mapping using Active Pooling and Sampling for Neural Distance Fields](https://doi.org/10.1109/lra.2026.3699255) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Latent Geometry Beyond Search: Amortizing Planning in World Models](https://arxiv.org/abs/2605.08732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LayerCanvas: Infographic Generation in AI Learning Assistants via Hybrid Layer-Set Diffusion](https://arxiv.org/abs/2610.18763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lean 4 formalization of &quot;Curvature-Independent Regret Bounds for Distributed Online Optimization on Hadamard Manifolds&quot; (arxiv:2609.13646)](https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2609.13646) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |

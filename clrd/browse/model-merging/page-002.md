@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Training-Free Pretrained Model Merging](https://openaccess.thecvf.com/content/CVPR2024/html/Xu_Training-Free_Pretrained_Model_Merging_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Twin-Merging: Dynamic Integration of Modular Expertise in Model Merging](https://proceedings.neurips.cc/paper_files/paper/2024/hash/8fcd17eb91bae20d9826786d7d6be799-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Variational Learning is Effective for Large Deep Networks](https://proceedings.mlr.press/v235/shen24b.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [ZipIt! Merging Models from Different Tasks without Training](https://proceedings.iclr.cc/paper_files/paper/2024/hash/7dbb5bfab324e3b86af9bd0df15498dd-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -41,6 +42,7 @@
 | [GimmBO: Interactive Generative Image Model Merging via Bayesian Optimization](https://doi.org/10.1145/3811293) | 2026 | ACM Transactions on Graphics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Merging the Knowledge of LLMs for Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2026-2561) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PivotMerge: Bridging Heterogeneous Multimodal Pre-training via Post-Alignment Model Merging](https://doi.org/10.1109/tmm.2026.3756559) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Sparse Recovery Bird&#x27;s-Eye View Model Soup for Robust Camera-Based 3D Object Detection](https://doi.org/10.1109/iros61738.2026.11777121) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LoRA-Composer: Leveraging Low-Rank Adaptation for Multi-Concept Customization in Training-Free Diffusion Models](https://doi.org/10.1109/tip.2025.3633153) | 2025 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A parameter-efficient three-branch architecture for multimodal misinformation detection with limited annotations](https://doi.org/10.1016/j.cviu.2026.104929) | 2026 | Computer Vision and Image Understanding | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Data-driven Clustering and Merging of Adapters for On-device Large Language Models](https://doi.org/10.1109/icassp55912.2026.11463502) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Making Open-Source Text LLM Watermarks Durable Against Merging](https://arxiv.org/abs/2607.20435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Marginal utility, matrix factorization, and the Key-Value (KV) cache: a unified information-economic framework for sovereign geo-mining inference](https://arxiv.org/abs/2609.20068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Marked straight pieces in no-orphan lattice drawings](https://doi.org/10.5281/zenodo.25125458) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Mashup Learning: Faster Finetuning by Remixing Past Checkpoints](https://arxiv.org/abs/2603.10156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Memory Merge DQN: Sensitivity Weighted Target Updates for Stable Value Learning](https://arxiv.org/abs/2607.19397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LayerCanvas: Infographic Generation in AI Learning Assistants via Hybrid Layer-Set Diffusion](https://arxiv.org/abs/2610.18763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lean 4 formalization of &quot;Curvature-Independent Regret Bounds for Distributed Online Optimization on Hadamard Manifolds&quot; (arxiv:2609.13646)](https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2609.13646) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Lean 4 formalization of &quot;Online Optimization on Hadamard Manifolds: Curvature Independent Regret Bounds on Horospherically Convex Objectives&quot; (arXiv:2509.11236)](https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2509.11236) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Lean 4 formalization of &quot;Structure-Aware Online Optimization of the Age of Information with Unknown System Statistics&quot; (arXiv:2610.13142)](https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2610.13142) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Learning Adaptive SED for heterogeneous load balancing](https://arxiv.org/abs/2609.06881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Partially Lazy Gradient Descent for Smoothed Online Learning](https://arxiv.org/abs/2601.15984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Participation-Sensitive Convergence and the Fragment First, Converge Later Pattern in Asynchronous Online Learning: A Topological Analysis Across 22 OULAD Courses](https://arxiv.org/abs/2610.01738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PCap: Personalized Retrieval-Stage Diversity Capping in Facebook Marketplace](https://arxiv.org/abs/2609.16452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PDE-constrained optimization for virtual sensing in structural dynamics: Full-field displacement and force recovery from sparse sensors](https://arxiv.org/abs/2606.29349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Peng&#x27;s Q($λ$) for Conservative Value Estimation in Offline Reinforcement Learning](https://arxiv.org/abs/2605.14779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

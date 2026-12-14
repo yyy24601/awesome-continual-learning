@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Learning for Image-Based Camera Localization](https://openaccess.thecvf.com/content/ICCV2021/html/Wang_Continual_Learning_for_Image-Based_Camera_Localization_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual Learning for Task-oriented Dialogue System with Iterative Network Pruning, Expanding and Masking](https://arxiv.org/abs/2107.08173) | 2021 | ACL | A | A&#42; | Metadata verified | curated_label |
+| [Continual Learning in Recurrent Neural Networks](https://arxiv.org/abs/2006.12109) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Continual Learning in Task-Oriented Dialogue Systems](https://arxiv.org/abs/2012.15504) | 2021 | EMNLP | B | A&#42; | Metadata verified | curated_label |
+| [Continual Learning in the Teacher-Student Setup: Impact of Task Similarity](https://proceedings.mlr.press/v139/lee21e.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual Learning on Noisy Data Streams via Self-Purified Replay](https://openaccess.thecvf.com/content/ICCV2021/html/Kim_Continual_Learning_on_Noisy_Data_Streams_via_Self-Purified_Replay_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual Learning via Bit-Level Information Preserving](https://openaccess.thecvf.com/content/CVPR2021/html/Shi_Continual_Learning_via_Bit-Level_Information_Preserving_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual learning via local module composition](https://proceedings.neurips.cc/paper_files/paper/2021/hash/fe5e7cb609bdbe6d62449d61849c38b0-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual learning with recursive gradient optimization](https://arxiv.org/abs/2201.12522) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Continual Neural Mapping: Learning An Implicit Scene Representation from Sequential Observations](https://openaccess.thecvf.com/content/ICCV2021/html/Yan_Continual_Neural_Mapping_Learning_an_Implicit_Scene_Representation_From_Sequential_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -197,10 +204,3 @@
 | [Task-Agnostic Online Reinforcement Learning with an Infinite Mixture of Gaussian Processes](https://proceedings.neurips.cc/paper_files/paper/2020/hash/47951a40efc0d2f7da8ff1ecbfde80f4-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [T-GD: Transferable GAN-generated Images Detection Framework](https://proceedings.mlr.press/v119/jeon20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Training Binary Neural Networks using the Bayesian Learning Rule](https://proceedings.mlr.press/v119/meng20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Uncertainty-guided Continual Learning with Bayesian Neural Networks](https://arxiv.org/abs/1906.02425) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Understanding the role of training regimes in continual learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/518a38cc9a0173d0b2dc088166981cf8-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Unsupervised Model Personalization While Preserving Privacy and Scalability: An Open Problem](https://arxiv.org/abs/2003.13296) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
-| [Visually Grounded Continual Learning of Compositional Phrases](https://arxiv.org/abs/2005.00785) | 2020 | EMNLP | B | A&#42; | Metadata verified | curated_label |
-| [XtarNet: Learning to Extract Task-Adaptive Representation for Incremental Few-Shot Learning](https://proceedings.mlr.press/v119/yoon20b.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Calibrating cnns for lifelong learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/b3b43aeeacb258365cc69cdaf42a68af-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Class-Incremental Domain Adaptation](https://arxiv.org/abs/2107.11091) | 2020 | ECCV | B | A&#42; | Conflict | curated_label |

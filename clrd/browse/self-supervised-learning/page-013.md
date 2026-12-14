@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [neuro2voc: Decoding Vocalizations from Neural Activity](https://arxiv.org/abs/2502.07800) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Noise-Robust Target-Speaker Voice Activity Detection Through Self-Supervised Pretraining](https://arxiv.org/abs/2501.03184) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NVS-SQA: Exploring Self-Supervised Quality Representation Learning for Neurally Synthesized Scenes without References](https://arxiv.org/abs/2501.06488) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Continual Learning: A Systematic Literature Review of Approaches, Challenges, and Benchmarks](https://arxiv.org/abs/2501.04897) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -38,6 +37,7 @@
 | [S-KEY: Self-supervised Learning of Major and Minor Keys from Audio](https://doi.org/10.1109/icassp49660.2025.10890222) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Soft Knowledge Distillation with Multi-Dimensional Cross-Net Attention for Image Restoration Models Compression](https://arxiv.org/abs/2501.09321) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Solving the long-tailed distribution problem by exploiting the synergies and balance of different techniques](https://arxiv.org/abs/2501.13756) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SSC-UNet: UNet with Self-Supervised Contrastive Learning for Phonocardiography Noise Reduction](https://doi.org/10.1109/healthcom60686.2025.11343609) | 2025 | IEEE International Conference on E-health Networking, Application &amp;amp;amp; Services (Healthcom) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Strategic Base Representation Learning via Feature Augmentations for Few-Shot Class Incremental Learning](https://arxiv.org/abs/2501.09361) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Subject Representation Learning from EEG using Graph Convolutional Variational Autoencoders](https://arxiv.org/abs/2501.16626) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Systematic Literature Review of Machine Learning Models and Applications for Text Recognition](https://doi.org/10.1109/access.2025.3618109) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

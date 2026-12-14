@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [NEXUS-MI: Communication-Aware Federated Personalization for Gateway-Coordinated Motor-Imagery Brain-Computer Interfaces](https://arxiv.org/abs/2609.09786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NFSA: Non-Forward Secure Aggregation with One Server via Two Layer Secret Sharing](https://doi.org/10.1145/3830454.3832583) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [NOMAI: Scalable Federated Learning with Private Weights](https://arxiv.org/abs/2610.21059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [No More Guessing: a Verifiable Gradient Inversion Attack in Federated Learning](https://arxiv.org/abs/2604.15063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Non-Coherent Over-the-Air Federated Learning: Protocol, Convergence, and Device Scheduling](https://arxiv.org/abs/2609.08312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Novel Methods for Catheter and Guidewire Segmentation in X-ray Fluoroscopy under a Federated Learning Setting](https://arxiv.org/abs/2609.06876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OCT-FedSIR: Toward Trustworthy Federated Ophthalmic Learning under Annotation Noise](https://arxiv.org/abs/2609.14734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniFM: Toward Modality-Robust and Task-Agnostic Federated Learning for Heterogeneous Medical Imaging](https://arxiv.org/abs/2603.21660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [RegionFed: Federated Learning for Personalized Query Understanding in Heterogeneous Retail Environments](https://arxiv.org/abs/2609.05403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning for Scalable and Trustworthy Intelligent Systems](https://arxiv.org/abs/2605.08378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relative-Error Composite Federated Optimization with One Server-Side Proximal Step per Round](https://arxiv.org/abs/2611.04448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reliable Federated TinyML Deployment for IoT Security](https://arxiv.org/abs/2609.27202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Replacing Parameters with Preferences: Federated Alignment of Heterogeneous Vision-Language Models](https://arxiv.org/abs/2605.03426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representation-Aligned Multi-Scale Personalization for Federated Learning](https://arxiv.org/abs/2604.11278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reproducibility Package: Stability of Coverage Claims Across Starting Annotators in Federated Learning Benchmarks with Fixed Label Budgets](https://doi.org/10.5281/zenodo.25111094) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Reproduction Materials for Stage-Committed Recovery Obligations in Flower: Repairing a Secure Aggregation Dropout-Accounting Defect](https://doi.org/10.5281/zenodo.25096926) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Lifelong Histopathology Whole Slide Image Retrieval via Distance Consistency Rehearsal](https://arxiv.org/abs/2407.08153) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lifelong Intelligence Beyond the Edge using Hyperdimensional Computing](https://arxiv.org/abs/2403.04759) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lifelong Knowledge Editing for LLMs with Retrieval-Augmented Continuous Prompt Learning](https://arxiv.org/abs/2405.03279) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lifelong Learning and Selective Forgetting via Contrastive Strategy](https://arxiv.org/abs/2405.18663) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +203,4 @@
 | [Rehearsal-free Federated Domain-incremental Learning](https://arxiv.org/abs/2405.13900) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Rehearsal-Free Modular and Compositional Continual Learning for Language Models](https://arxiv.org/abs/2404.00790) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Reinforcement Learning-Based Adaptive Load Balancing for Dynamic Cloud Environments](https://arxiv.org/abs/2409.04896) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Reinforcement Learning for an Efficient and Effective Malware Investigation during Cyber Incident Response](https://arxiv.org/abs/2408.01999) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

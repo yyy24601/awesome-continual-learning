@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Connectivity-Aware Representations for Constrained Motion Planning via Multi-Scale Contrastive Learning](https://doi.org/10.1109/icra57385.2026.11695702.) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ConsensusTAS: Self-Supervised Temporal Action Segmentation for Long-Horizon Construction Videos](https://arxiv.org/abs/2608.24043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Consistency Beyond Contrast: Enhancing Open-Vocabulary Object Detection Robustness via Contextual Consistency Learning](https://arxiv.org/abs/2603.26179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Context-Aware Functional Modeling for Android Third-Party Library Detection](https://arxiv.org/abs/2609.31409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contextual Discrepancy-Aware Contrastive Learning for Robust Medical Time Series Diagnosis in Small-Sample Scenarios](https://arxiv.org/abs/2601.07548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contextualizing Biological Language Models across Modalities via Logit-Space Contrastive Alignment](https://arxiv.org/abs/2606.18703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ContraFM-S2O: Flow Matching-Based One-step SAR-to-Optical Image Translation Model with Contrastive Learning](https://arxiv.org/abs/2609.31378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ContraLog: Log File Anomaly Detection with Contrastive Learning and Masked Language Modeling](https://arxiv.org/abs/2602.03678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Adversarial Training for Robust Graph Neural Networks under Label Poisoning](https://arxiv.org/abs/2610.24685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive and Adaptive Multi-modal Masked Autoencoder for Spatial Transcriptomics](https://arxiv.org/abs/2606.21156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive and Multi-Task Learning on Noisy Brain Signals with Nonlinear Dynamical Signatures](https://arxiv.org/abs/2601.08549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Astromer: Two-Stage Contrastive Representation Learning for Astronomical Light Curve Classification](https://arxiv.org/abs/2611.00150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Bootstrap Representation Learning for Label-Efficient Agricultural Image Classification](https://arxiv.org/abs/2611.15610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Conformal Sets](https://arxiv.org/abs/2603.26261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Continual Learning for Model Adaptability in Internet of Things](https://arxiv.org/abs/2602.04881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive fine-tuning against stain and scanner bias improves robustness and downstream performance across pathology foundation models](https://arxiv.org/abs/2611.10093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [Efficient Application of Machine Learning to Biomedical Time-Series Data](https://trepo.tuni.fi/handle/10024/242564) | 2026 | Tampere University Institutional Repository (Tampere University) | — | — | Metadata verified | metadata_api |
 | [Efficient Chest X-ray Representation Learning via Semantic-Partitioned Contrastive Learning](https://arxiv.org/abs/2603.07113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Failure Management for Multi-Agent Systems with Reasoning Trace Representation](https://doi.org/10.1145/3803437.3805560) | 2026 | Proceedings of the 34th ACM International Conference on the Foundations of Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Generative Retrieval for E-commerce Search with Semantic Cluster IDs and Expert-Guided RL](https://doi.org/10.1145/3799682.3840110) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Quantization-Aware Distillation with Cross-Modal Alignment for Edge Vision-Language Models](https://arxiv.org/abs/2609.16689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Self-Supervised Adaptation of 3D Abdominal Vision-Language Model for Institution-Specific HCC Classification via Full Fine-Tuning and PEFT](https://arxiv.org/abs/2611.22504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EHR Representation Learning with Multi-Granularity Cauchy-Schwarz Contrastive Learning](https://arxiv.org/abs/2611.41419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EidosDoc: Implicit Structure Encoding for Cost-Effective Semi-Structured Document QA](https://arxiv.org/abs/2609.27784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ELVA: Exploring Ranking-Driven Universal Multimodal Retrieval](https://arxiv.org/abs/2606.20280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EmbedAnythingAV: Towards Omnimodal Embeddings for Autonomous Driving](https://arxiv.org/abs/2611.35159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Embedding NDRE Trajectories into Contrastive Learning for Label-Free, Physiology-Aware Crop-Stress Staging and DSS Outputs](https://arxiv.org/abs/2608.25888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Embedding Predictive Adaptation and Refinement for Multi-Modal Industrial Anomaly Detection](https://arxiv.org/abs/2611.09521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Emerging Flexible Designs for Geospatial Multimodal Foundation Models](https://doi.org/10.1145/3828541) | 2026 | ACM Transactions on Spatial Algorithms and Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Emotion Collider: Dual Hyperbolic Mirror Manifolds for Sentiment Recovery via Anti Emotion Reflection](https://arxiv.org/abs/2602.16161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Empowering Power Outage Prediction with Spatially Aware Hybrid Graph Neural Networks and Contrastive Learning](https://arxiv.org/abs/2604.04916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enabling self-supervised learned primal dual with Noise2Inverse](https://doi.org/10.3934/ammc.2026009) | 2026 | Applied Mathematics for Modern Challenges | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

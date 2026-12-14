@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hybrid Probabilistic Zonotopes for Identifiable and Refinable Predictive Uncertainty](https://arxiv.org/abs/2608.05454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hypergraph Neural Stochastic Diffusion: An SDE Framework for Uncertainty Estimation](https://arxiv.org/abs/2607.07330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HyperMC: Multi-Fidelity Hyperparameter Tuning for Stochastic Gradient MCMC](https://arxiv.org/abs/2609.02138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyper-V2X: Hypernetworks for Estimating Epistemic and Aleatoric Uncertainty in Cooperative Bird&#x27;s-Eye-View Semantic Segmentation](https://doi.org/10.1109/iv66570.2026.11624043) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IADD-TR: Intervention-Aware Dynamics Decoupling with Targeted Regularization for Model-Based Reinforcement Learning](https://arxiv.org/abs/2608.10634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IDDMBSE: Integrating Data-Driven and Model-Based Systems Engineering for Trusted Autonomous Cyber-Physical Systems](https://doi.org/10.1109/isse70179.2026.11762992) | 2026 | IEEE International Symposium on Systems Engineering (ISSE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Neyshekar: An Open Persian Read-Speech Corpus for Automatic Speech Recognition](https://arxiv.org/abs/2609.14542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Njord: A Probabilistic Graph Neural Network for Ensemble Ocean Forecasting](https://arxiv.org/abs/2605.15470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Non-Gaussian Uncertainty Estimation via Semi-nonparametric Density](https://arxiv.org/abs/2604.09375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Normalizing Flow-Based Bayesian Parameter Estimation for Noisy Quantum States](https://arxiv.org/abs/2609.19534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [No Single Metric Tells the Whole Story: A Multi-Dimensional Evaluation Framework for Uncertainty Attributions](https://arxiv.org/abs/2603.24524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Not All Claims Are Equally Risky: FACTOR for Adaptive Verification in Factual Long-Form Generation](https://arxiv.org/abs/2606.22474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Osmosis Distillation: Model Hijacking with the Fewest Samples](https://doi.org/10.1109/tdsc.2026.3749737) | 2026 | IEEE Transactions on Dependable and Secure Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Paired Geometric Supervision for Generalizable Deepfake Detection](https://doi.org/10.5244/c.40.163) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Parameter-Efficient Multi-Task Fine-Tuning in Code-Related Tasks](https://doi.org/10.1145/3860535) | 2026 | ACM Transactions on Software Engineering and Methodology | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Phonetic Error Analysis of Raw Waveform Acoustic Models](https://doi.org/10.21437/interspeech.2026-798) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Prior-Guided Implicit Neural Representations for Single-Subject Diffusion MRI Super-Resolution](https://doi.org/10.5244/c.40.161) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -24,12 +26,14 @@
 | [Decentralized Federated Learning for Heterogeneous Multi-Task Semantic Communication](https://doi.org/10.1109/tcomm.2026.3725325) | 2026 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IoT Firmware Version Identification Using Transfer Learning with Twin Neural Networks](https://doi.org/10.1145/3799713) | 2026 | ACM Transactions on Internet Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimal Linear Crossover for Mitigating Negative Transfer in Evolutionary Multitasking](https://doi.org/10.1109/tevc.2024.3490174) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
+| [Sim-MSTNet: sim2real based Multi-task SpatioTemporal Network Traffic Forecasting](https://doi.org/10.1109/icassp55912.2026.11463013) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TMT: Cross-domain Semantic Segmentation with Region-adaptive Transferability Estimation](https://doi.org/10.1109/icassp55912.2026.11463265) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transferable Physics-Informed Representations via Closed-Form Head Adaptation](https://doi.org/10.1109/ijcnn69854.2026.11729888) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bridging the Fairness Gap: Enhancing Pre-trained Models with LLM-Generated Sentences](https://doi.org/10.1109/icassp49660.2025.10889057) | 2025 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cued Speech Generation Leveraging a Pre-trained Audiovisual Text-to-Speech Model](https://doi.org/10.1109/icassp49660.2025.10888365) | 2025 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Adversarial Vulnerabilities of Transfer Learning in Remote Sensing](https://doi.org/10.1109/tgrs.2025.3614488) | 2025 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bidirectional Brain Image Translation using Transfer Learning from Generic Pre-trained Models](https://doi.org/10.1016/j.cviu.2024.104100) | 2024 | Computer Vision and Image Understanding | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Selective Transfer Learning of Cross-Modality Distillation for Monocular 3D Object Detection](https://doi.org/10.1109/tcsvt.2024.3405992) | 2024 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adversarial Teacher-Student Learning for Unsupervised Domain Adaptation](https://doi.org/10.1109/icassp.2018.8461682) | 2018 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Convolutional Neural Networks for Medical Image Analysis: Full Training or Fine Tuning?](https://doi.org/10.1109/tmi.2016.2535302) | 2016 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Humans: Multispecies Animal Face Recognition Using Transfer Learning](https://doi.org/10.1016/j.imavis.2026.106279) | 2027 | Image and Vision Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Battery detection of XRay images using transfer learning](https://doi.org/10.14428/esann/2022.es2022-60) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [bayesgrid: An Open-Source Python Tool for Generating Probabilistic Synthetic Transmission-Distribution Grids Using Bayesian Hierarchical Models](https://arxiv.org/abs/2603.04393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Distance-to-Set Models: from Latent Variable to Latent Projection](https://arxiv.org/abs/2604.10178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian transfer for offline Q-learning with multi-task Gaussian processes](https://arxiv.org/abs/2611.10965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BBOmix: A Tabular Benchmark for Hyperparameter Optimization of Unsupervised Biological Representation Learning](https://arxiv.org/abs/2606.05139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [B-CALM: Bias-Limited Bayesian Borrowing for RCT-Anchored Treatment Effects under Covariate Mismatch](https://arxiv.org/abs/2607.04036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beat-ssl: Capturing Local ECG Morphology through Heartbeat-level Contrastive Learning with Soft Targets](https://doi.org/10.1109/isbi61048.2026.11515777) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

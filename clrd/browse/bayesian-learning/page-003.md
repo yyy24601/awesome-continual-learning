@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Inferring Neural Activity Changes under Recording Uncertainty with Transformers and Variational Inference](https://arxiv.org/abs/2611.24767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information Geometry of Message Passing](https://arxiv.org/abs/2608.15922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information Theory, Inference, and Learning Algorithms (MacKay, 2003): summary, key models and critical review](https://doi.org/10.5281/zenodo.24976707) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Input-driven analysis in predicting nuclear charge radii using Monte Carlo dropout Bayesian neural network](https://arxiv.org/abs/2606.22937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instance-Adaptive Parametrization for Amortized Variational Inference](https://arxiv.org/abs/2604.06796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Latent Block Models into Variational Autoencoders for Disentangled Representation Learning](https://arxiv.org/abs/2611.20253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -132,20 +135,18 @@
 | [scMAVERICS: A Snakemake framework for integrating and analyzing large single-nuclei multiome datasets](https://doi.org/10.21203/rs.3.rs-12018687/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [SCOPE Before You Sample: Conformal Scores Guide Posterior Exploration for Fast and Calibrated Bayesian Predictive Inference](https://arxiv.org/abs/2610.17146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SE3D: Building a radiative transfer emulator to fit panchromatic resolved galaxy observations with 3D models of dust and stars](https://doi.org/10.1093/mnras/stag533) | 2026 | Monthly Notices of the Royal Astronomical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Self-Supervised Bootstrapping of Action-Predictive Embodied Reasoning](https://arxiv.org/abs/2602.08167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Supervised Bootstrapping of Action-Predictive Embodied Reasoning](https://doi.org/10.15607/rss.2026.xxii.064) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-Supervised Laplace Approximation for Bayesian Uncertainty Quantification](https://arxiv.org/abs/2605.12208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sentence-Level Topic Modeling with Lexical and Contextual Evidence](https://arxiv.org/abs/2610.23388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SGD for Variational Inference: Tackling Unbounded Variance via Preconditioning and Dynamic Batching](https://arxiv.org/abs/2605.07531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sharp Sample Complexity of KL-Regularized Reinforcement Learning](https://arxiv.org/abs/2611.13480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shifting ecological thresholds reveal dynamic grazing responses and climate -related degradation risks in the Hulunbuir grassland](https://doi.org/10.1016/j.ecolind.2026.115920) | 2026 | Ecological Indicators | — | — | Metadata verified | metadata_api |
-| [ShuffleFlow: Scalable Posterior Inference for Bayesian Inverse Imaging](https://arxiv.org/abs/2606.21099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Slack More, Predict Better: Proximal Relaxation for Probabilistic Latent Variable Model-based Soft Sensors](https://doi.org/10.1109/tii.2026.3674530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Soft Bayesian Context Tree Models for Real-Valued Time Series](https://arxiv.org/abs/2601.11079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ShuffleFlow: Scalable Posterior Inference for Bayesian Inverse Imaging](https://doi.org/10.1109/iccp69532.2026.11668872) | 2026 | IEEE International Conference on Computational Photography (ICCP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Soft Bayesian Context Tree Models for Real-Valued Time Series](https://doi.org/10.1109/isit62367.2026.11653977) | 2026 | IEEE International Symposium on Information Theory (ISIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sophisticated Policies from Epistemic Priors](https://arxiv.org/abs/2607.19518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Bayesian Neural Networks via Sticky Piecewise Deterministic Markov Processes](https://arxiv.org/abs/2610.32753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Directed Network Recovery From Multivariate Count Time Series](https://arxiv.org/abs/2610.39236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparsifying Stochasticity, Not Capacity: Partial Stochasticity via Deep Weight Factorization of Prior Scales](https://arxiv.org/abs/2610.09886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SphereVBx: Spherical Variational Bayes Clustering for Simplified EEND-VC Diarization](https://arxiv.org/abs/2606.24528) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spiking Sensory Networks](https://arxiv.org/abs/2611.10359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stability of Finite-Batch Particle Mean-Field Variational Inference Beyond Strong Convexity](https://arxiv.org/abs/2608.11486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stability of Sequential and Parallel Coordinate Ascent Variational Inference](https://arxiv.org/abs/2603.20929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -155,7 +156,6 @@
 | [SteinPnP: Non-Parametric Uncertainty Quantification in the Perspective-N-Point Problem](https://arxiv.org/abs/2611.15437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stein Variational Uncertainty-Adaptive Model Predictive Control](https://arxiv.org/abs/2604.01034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stepwise Variational Inference with Vine Copulas](https://arxiv.org/abs/2603.22959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STL-SVPIO: Signal Temporal Logic guided Stein Variational Path Integral Optimization](https://arxiv.org/abs/2603.13333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic Deep Learning: A Probabilistic Framework for Modeling Uncertainty in Structured Temporal Data](https://arxiv.org/abs/2601.05227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic Spiking Neuron Based SNN Can be Inherently Bayesian](https://arxiv.org/abs/2602.07037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic variational inference for electrical resistivity tomography and time-domain induced polarization with adjoint-state gradients](https://doi.org/10.1088/1361-6420/aecd19) | 2026 | Inverse Problems | — | — | Metadata verified | metadata_api |

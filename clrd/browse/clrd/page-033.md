@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Reinforcement Learning for an Efficient and Effective Malware Investigation during Cyber Incident Response](https://arxiv.org/abs/2408.01999) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Relay Decoding: Concatenating Large Language Models for Machine Translation](https://arxiv.org/abs/2405.02933) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ReLU-KAN: New Kolmogorov-Arnold Networks that Only Need Matrix Addition, Dot Multiplication, and ReLU](https://arxiv.org/abs/2406.02075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Remembering Transformer for Continual Learning](https://arxiv.org/abs/2404.07518) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -65,6 +64,7 @@
 | [Statistical Context Detection for Deep Lifelong Reinforcement Learning](https://arxiv.org/abs/2405.19047) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Step-size Optimization for Continual Learning](https://arxiv.org/abs/2401.17401) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [stl2vec: Semantic and Interpretable Vector Representation of Temporal Logic](https://arxiv.org/abs/2405.14389) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Streaming Continual Learning for Unified Adaptive Intelligence in Dynamic Environments](https://doi.org/10.1109/mis.2024.3479469) | 2024 | IEEE Intelligent Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Structural Knowledge Informed Continual Multivariate Time Series Forecasting](https://arxiv.org/abs/2402.12722) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Study of the Impact of the Big Data Era on Accounting and Auditing](https://arxiv.org/abs/2403.07180) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Sup3r: A Semi-Supervised Algorithm for increasing Sparsity, Stability, and Separability in Hierarchy Of Time-Surfaces architectures](https://arxiv.org/abs/2404.12402) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

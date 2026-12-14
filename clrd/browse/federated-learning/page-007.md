@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FoggyTrust: Robust Federated Learning with Hierarchical Trust Networks](https://arxiv.org/abs/2606.27622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forecasting Energy Availability in Local Energy Communities via LSTM Federated Learning](https://doi.org/10.1007/978-3-031-93598-5_2) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forensic Readiness for the Internet of Vehicles: A Review of Evidence Sources, Detection Signals, and Investigation Workflows](https://doi.org/10.5281/zenodo.25055957) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Forgetting to Witness: Efficient Federated Unlearning and Its Visible Evaluation](https://arxiv.org/abs/2604.04800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forget to Generalize: Iterative Adaptation for Generalization in Federated Learning](https://arxiv.org/abs/2602.04536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FORLER: Federated Offline Reinforcement Learning with Q-Ensemble and Actor Rectification](https://doi.org/10.1109/icc59461.2026.11586784) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FoundDSR: A Generalizable Foundation Model with Guided 2D Gaussian Splatting for Depth Super-Resolution](https://arxiv.org/abs/2609.32323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FPKIQA: Federated Prompt Learning with KAN-based Regression for Image Quality Assessment](https://doi.org/10.1145/3862739.3863358) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [Multi-Task Learning Framework for Reservoir Water Temperature Field Prediction Using Modal Decomposition and Federated Learning](https://doi.org/10.3390/su182211450) | 2026 | Sustainability | — | — | Metadata verified | metadata_api |
 | [Nautilus: A Verifiable Hierarchical Federated Learning Framework for Vehicular-Edge-Cloud Systems](https://arxiv.org/abs/2606.23017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NBCLT: Parameter-Agnostic Norm-Ball Clipped Local Training](https://arxiv.org/abs/2610.17913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NEXUS-MI: Communication-Aware Federated Personalization for Gateway-Coordinated Motor-Imagery Brain-Computer Interfaces](https://arxiv.org/abs/2609.09786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NFSA: Non-Forward Secure Aggregation with One Server via Two Layer Secret Sharing](https://doi.org/10.1145/3830454.3832583) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [NOMAI: Scalable Federated Learning with Private Weights](https://arxiv.org/abs/2610.21059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [No More Guessing: a Verifiable Gradient Inversion Attack in Federated Learning](https://arxiv.org/abs/2604.15063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Non-Coherent Over-the-Air Federated Learning: Protocol, Convergence, and Device Scheduling](https://arxiv.org/abs/2609.08312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

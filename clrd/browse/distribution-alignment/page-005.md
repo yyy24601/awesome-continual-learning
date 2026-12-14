@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [fdWasserstein: Optimal Transport Methods for Covariance Operators of Functional Data](https://arxiv.org/abs/2608.22921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feasible sub-replicating portfolios for basket options via the block rearrangement algorithm](https://arxiv.org/abs/2611.26119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feature-Aligned Speech Watermarking for Robustness to Reconstruction Distortions](https://doi.org/10.1109/icme66108.2026.11791693) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Feature, Alignment, and Supervision in Category Learning: A Comparative Approach with Children and Neural Networks](https://arxiv.org/abs/2602.03124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feature Alignment Determines Fusion Strategy: A Comparative Study of Cross-Attention and Concatenation in Multimodal Learning](https://arxiv.org/abs/2606.01207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedE2E: One-Shot Federated Learning for End-to-End Autonomous Driving with Closed-Loop Evaluation](https://arxiv.org/abs/2611.24254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedeRage: Provably Convergent Agnostic Federated Learning under General Client Drift](https://arxiv.org/abs/2609.21057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Transfer Learning for Medical Image Classification under Mixed Skew](https://arxiv.org/abs/2611.05035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedFiOT: Fisher-Weighted Optimal Transport for Model Merging in One-Shot and Few-Round Federated Learning](https://arxiv.org/abs/2611.06783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedGuide: Diffusion Prior Alignment and Value Baseline Guidance for Heterogeneous Federated Reinforcement Learning](https://arxiv.org/abs/2609.18964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedHypeVAE: Federated Learning with Hypernetwork Generated Conditional VAEs for Differentially Private Embedding Sharing](https://arxiv.org/abs/2601.00785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [InstructMontage: Beat-Aware Learning for Instruction-Guided Multi-Track Video Editing](https://arxiv.org/abs/2611.36998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Structure and Attributes for Transportation Network Partitioning via Optimal Transport](https://arxiv.org/abs/2607.24506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interplay of Electrode Coupling Engineering, Quasiperiodicity, and Magnetic Flux in Quantum Transport through a Su-Schrieffer-Heeger Ring](https://arxiv.org/abs/2606.28846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interpretable Multimodal Data Fusion via Optimal Transport Alignment and Feature Graph Embedding](https://arxiv.org/abs/2612.11624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Invariant Multi-Marginal Optimal Transport](https://arxiv.org/abs/2612.16592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Inverse Problems for the Monge-Ampère Equation: Linearization and Nonlinear Recovery](https://arxiv.org/abs/2606.13939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IUP-Pose: Decoupled Iterative Uncertainty Propagation for Real-time Relative Pose Regression via Implicit Dense Alignment v1](https://arxiv.org/abs/2603.19625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JEDI: JEPA-to-Edge Distillation for Efficient Cropland Segmentation from Satellite Imagery](https://arxiv.org/abs/2609.07915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JMT-YOLO: Multi-task Domain Adaptation via Segmentation-Guided Consistency Learning](https://arxiv.org/abs/2610.12901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Distribution Alignment for Universal Domain Adaptation](https://arxiv.org/abs/2608.24429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Latent Reasoning and Observation for Agentic Video Understanding](https://arxiv.org/abs/2610.35229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AdNGCL: Adaptive Negative Scheduling for Graph Contrastive Learning](https://arxiv.org/abs/2605.03076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AdsNet: A Graph Neural Network for Direct Adsorption Energy Prediction](https://arxiv.org/abs/2611.25646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adsorbate-Free Screening of Dissociative Water Adsorption on Nickel Nanoparticles via Graph Neural Networks](https://arxiv.org/abs/2611.20706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Dual Cross-Attention Graph Learning Framework For Multimodal MRI-Based Major Depressive Disorder Detection](https://arxiv.org/abs/2604.10116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Advances in Low-Energy Particle Track Reconstruction with Interaction Graph Neural Networks at the PANDA Experiment](https://doi.org/10.5281/zenodo.20695130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Advancing Edge Classification through High-Dimensional Causal Modeling of Node-Edge Interplay](https://doi.org/10.1145/3799682.3840593) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adversarial Attacks on Locally Private Graph Neural Networks](https://arxiv.org/abs/2603.20746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Graph Neural Network Benchmarks: Towards Practical and Fair Evaluation](https://arxiv.org/abs/2605.05534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Water-Filling: Theory, Algorithms, and a Domain-Specific Wireless Foundation Model](https://doi.org/10.1109/jstsp.2026.3753083) | 2026 | IEEE Journal of Selected Topics in Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AdvSynGNN: Structure-Adaptive Graph Neural Nets via Adversarial Synthesis and Self-Corrective Propagation](https://arxiv.org/abs/2602.17071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Behavior-Aware Dual-Channel Preference Learning for Heterogeneous Sequential Recommendation](https://arxiv.org/abs/2604.14581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Behavior-Centric Malware Classification with Fine-Grained Malicious Logic Localization](https://arxiv.org/abs/2609.38390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Belief or Circuitry? Causal Evidence for In-Context Graph Learning](https://arxiv.org/abs/2605.08405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking bandgap prediction in semiconductors under experimental and realistic evaluation settings](https://arxiv.org/abs/2604.25568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Graph Neural Networks for AC Power Flow: The Role of Inductive Biases and Physical Constraints](https://arxiv.org/abs/2610.38985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Graph Neural Networks in Solving Hard Constraint Satisfaction Problems](https://arxiv.org/abs/2602.18419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Machine-Learning Interatomic Potentials for Dynamical Stability in Inorganic Semiconductor Nanocrystals: A CdSe Case Study](https://arxiv.org/abs/2609.15299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking machine-learning interatomic potentials using classical force fields](https://arxiv.org/abs/2610.14239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Sheaf Neural Networks for Inductive Tasks](https://arxiv.org/abs/2608.02558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BengaliMCQ: Automatic Generation and Answer Prediction of Academic Multiple-Choice Questions in a Low-Resource Language](https://arxiv.org/abs/2608.15547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

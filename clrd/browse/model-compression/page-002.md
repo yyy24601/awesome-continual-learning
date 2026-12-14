@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Quantization-Aware Regularizers for Deep Neural Networks Compression](https://doi.org/10.1109/ijcnn69854.2026.11729681) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [S-SONDO: Self-Supervised Knowledge Distillation for General Audio Foundation Models](https://doi.org/10.1109/icassp55912.2026.11462257) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Synergistic knowledge distillation via reciprocal and self learning](https://doi.org/10.1016/j.patcog.2026.114112) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [Temporal multimodal knowledge distillation for modality-missing RGBT tracking](https://doi.org/10.1016/j.patcog.2026.113991) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [Contrastive Knowledge Distillation for Embedding Refinement in Personalized Speech Enhancement](https://doi.org/10.1109/icassp49660.2025.10887609) | 2025 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MemKD: Memory-Discrepancy Knowledge Distillation for Efficient Time Series Classification](https://doi.org/10.1109/icassp49660.2025.10888308) | 2025 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Selective Transfer Learning of Cross-Modality Distillation for Monocular 3D Object Detection](https://doi.org/10.1109/tcsvt.2024.3405992) | 2024 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Federated User Behavior Modeling for Privacy-Preserving LLM Recommendation](https://doi.org/10.1016/j.eswa.2026.135114) | 2027 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Lightweight Low-SNR-Robust Semantic Communication System for Autonomous Driving](https://doi.org/10.1016/j.adhoc.2026.104414) | 2027 | Ad Hoc Networks | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A two-stage framework for diffusion source localization via sensor-guided network pruning and temporal-topological alignment](https://doi.org/10.1016/j.eswa.2026.133098) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
+| [Contrastive Adapter Training and Consensus Knowledge Distillation for Multi-Source-Free Domain Adaptation in Skin Cancer Diagnosis](https://doi.org/10.1016/j.artmed.2026.103465) | 2026 | Artificial Intelligence in Medicine | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DistillVFL: A Knowledge Distillation-enhanced Vertical Federated Learning framework for scalable cross-silo collaboration](https://doi.org/10.1016/j.future.2026.108669) | 2026 | Future Generation Computer Systems | C | — | Metadata verified | metadata_api |
 | [Dual-mechanism knowledge distillation for imbalanced class-incremental industrial fault diagnosis](https://doi.org/10.1016/j.eswa.2026.133436) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Entropy-driven adaptive dual-level contrastive knowledge distillation for semi-supervised medical image segmentation](https://doi.org/10.1016/j.eswa.2026.133343) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [FedRASP: Federated resource-aware structured pruning via adaptive channel selection](https://doi.org/10.1016/j.neucom.2026.135790) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
@@ -192,15 +204,3 @@
 | [Channel-wise Dynamic Knowledge Distillation via Adaptive Sample Generation for Action Recognition](https://doi.org/10.1145/3767308.3836050) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Characterizing Learning in Deep Neural Networks using Tractable Algorithmic Complexity Analysis](https://arxiv.org/abs/2605.15551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CHASE: Channel-Aligned Structure Exploitation for Geometry-Aware Model Engineering](https://arxiv.org/abs/2610.09476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules](https://arxiv.org/abs/2612.13310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Chopping and distilling variational autoencoders for real-time anomaly detection in high energy physics](https://arxiv.org/abs/2606.14857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CL3DOD: Understanding the Stability-Plasticity Dilemma in Outdoor Class-Incremental 3D Object Detection](https://arxiv.org/abs/2611.03229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clean Data Can Still Carry Backdoors: Support-Persistent Backdoors for Model Reuse](https://arxiv.org/abs/2610.21208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLIMB: Centroid-Based Hierarchical Memory for Online Continual Self-Supervised Learning](https://arxiv.org/abs/2606.31275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Climbing the Design Ladder: Sequential Knowledge Distillation for Early-Stage Circuit Timing Prediction](https://arxiv.org/abs/2610.08457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLIP-RD: Relational Distillation for Efficient CLIP Knowledge Distillation](https://arxiv.org/abs/2603.25383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Closed-Loop Multi-Stage Construction for Intelligent Radio Maps](https://arxiv.org/abs/2611.34952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Close Shortcut Wins Long: Seeking Diverse and Stable Generators for Data-Free Knowledge Distillation](https://arxiv.org/abs/2608.22003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Closing the Semantic-Edge Gap: Tiny Language Models for 6G Wireless Intelligence](https://arxiv.org/abs/2609.03747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoCaRS: Correlation Calibration-Based Redundancy Suppression for Heterogeneous Knowledge Distillation](https://arxiv.org/abs/2607.27054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoCurve: Cross-Module Co-Pruning Curvature for Structured LLM Pruning](https://arxiv.org/abs/2607.17568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

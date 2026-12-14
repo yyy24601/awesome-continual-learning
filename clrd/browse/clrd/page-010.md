@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| Mining Unseen Classes via Regional Objectness: A Simple Baseline for Incremental Segmentation | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |
+| Model-based Lifelong Reinforcement Learning with Bayesian Exploration | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |
+| Non-Stationary Markov Decision Processes a Worst-Case Approach using Model-Based Reinforcement Learning | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |
+| Off-Policy Evaluation for Action-Dependent Non-stationary Environments | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |
+| Online Depth Learning against Forgetting in Monocular Videos | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
+| Optimizing for the Future in Non-Stationary MDPs | Unknown | ICML | A | A&#42; | Candidate | curated_label |
+| Optimizing Mode Connectivity for Class Incremental Learning | Unknown | ICML | A | A&#42; | Candidate | curated_label |
 | [&#96;PODNet&#96;: PODNet: Pooled Outputs Distillation for Small-Tasks Incremental Learning. ECCV2020](https://arxiv.org/abs/2004.13513) | Unknown | ECCV | B | A&#42; | Conflict | curated_label |
 | Policy and Value Transfer in Lifelong Reinforcement Learning | Unknown | ICML | A | A&#42; | Candidate | curated_label |
 | Preparing the Future for Continual Semantic Segmentation | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
@@ -51,6 +58,7 @@
 | [Restoring Without Forgetting: Continual Learning Across Image Degradations](https://doi.org/10.5244/c.40.261) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Reasoning Segmentation for Open-World MLLMs without Catastrophic Forgetting](https://doi.org/10.1007/s11263-026-03118-1) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | metadata_api |
 | [Scaling few-shot spoken word classification with generative meta-continual learning](https://doi.org/10.21437/interspeech.2026-408) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SELECT: SELEctive Context Transfer for Class-Incremental Semantic Segmentation](https://doi.org/10.5244/c.40.49) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TempRetriever: Fusion-based Temporal Dense Passage Retrieval for Time-Sensitive Questions](https://dl.acm.org/doi/10.1145/3773966.3777938) | 2026 | WSDM | B | A | Candidate | curated_label |
 | [Unsupervised Continual Clustering via Forward-Backward Knowledge Distillation](https://link.springer.com/chapter/10.1007/978-3-032-37657-2_4) | 2026 | ECML PKDD | B | A | Candidate | curated_label |
 | [A3-TTA: Adaptive Anchor Alignment Test-Time Adaptation for Image Segmentation](https://doi.org/10.1109/tip.2025.3644789) | 2025 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [Continual Learning with Knowledge Transfer for Sentiment Classification](https://www.cs.uic.edu/~liub/publications/ECML-PKDD-2020.pdf) | 2020 | ECML PKDD | B | A | Candidate | curated_label |
 | [RPSNet An Adaptive Random Path Selection Approach for Incremental Learning](https://arxiv.org/abs/1906.01120) | 2020 | TPAMI | A | — | Conflict | curated_label |
 | [Adaptive Compression-based Lifelong Learning](https://arxiv.org/abs/1907.09695) | 2019 | BMVC | C | A | Metadata verified | curated_label |
-| [Continual Learning for Sentence Representations Using Conceptors](https://arxiv.org/abs/1904.09187) | 2019 | NAACL | B | A | Metadata verified | curated_label |
-| [Continual Rare-Class Recognition with Emerging Novel Subclasses](https://arxiv.org/abs/1906.12218) | 2019 | ECML PKDD | B | A | Metadata verified | curated_label |
-| [An End-to-End Architecture for Class-Incremental Object Detection with Knowledge Distillation](https://ieeexplore.ieee.org/document/8784755/) | 2019 | ICME | B | A | Candidate | curated_label |
-| [Overcoming Catastrophic Forgetting During Domain Adaptation of Neural Machine Translation](https://www.aclweb.org/anthology/N19-1209) | 2019 | NAACL | B | A | Candidate | curated_label |
-| [A Functional Regression approach to Facial Landmark Tracking](https://doi.org/10.1109/tpami.2017.2745568) | 2018 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Exemplar-Supported Generative Reproduction for Class Incremental Learning](https://ieeexplore.ieee.org/document/9034001) | 2018 | BMVC | C | A | Candidate | curated_label |
-| [A Lifelong Learning Perspective for Mobile Robot Control](http://www.sciencedirect.com/science/article/pii/B9780444822505500153) | 1995 | IROS | C | A | Candidate | curated_label |
-| Adaptive Progressive Continual Learning | Unknown | TPAMI | A | — | Candidate | curated_label |

@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [UniRank: End-to-End Domain-Specific Reranking of Hybrid Text-Image Candidates](https://arxiv.org/abs/2603.29897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniRef-Image-Edit: Towards Scalable and Consistent Multi-Reference Image Editing](https://arxiv.org/abs/2602.14186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unitary fault-tolerant encoding of Pauli states in surface codes](https://doi.org/10.1038/s41534-026-01362-4) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unleashing the Potential of Diffusion Models for End-to-End Autonomous Driving](https://arxiv.org/abs/2602.22801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -163,6 +162,7 @@
 | [Reinforcement Learning for Dynamic Workflow Optimization in CI/CD Pipelines](https://doi.org/10.1109/cicn67655.2025.11367872) | 2025 | IEEE 17th International Conference on Computational Intelligence and Communication Networks (CICN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sizing of Battery Considering Renewable Energy Bidding Strategy with Reinforcement Learning](https://doi.org/10.1109/pesgm52009.2025.11225126) | 2025 | IEEE Power &amp;amp;amp; Energy Society General Meeting (PESGM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SliceWise: Traffic-Aware Multi-Agent RL with Temporal Encoding for Joint Slice Admission and Resource Orchestration in O-RAN](https://doi.org/10.1109/lnet.2025.3633686) | 2025 | IEEE Networking Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SRAS: A Lightweight Reinforcement Learning-based Document Selector for Edge-Native RAG Pipelines](https://doi.org/10.1109/icedge67252.2025.11412749) | 2025 | First International Conference on Intelligent Computing and Systems at the Edge (ICEdge) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SymbXRL: Symbolic Explainable Deep Reinforcement Learning for Mobile Networks](https://doi.org/10.1109/infocom55648.2025.11044492) | 2025 | IEEE INFOCOM  - IEEE Conference on Computer Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TDPNavigator-Placer: Thermal- and Wirelength-Aware Chiplet Placement in 2.5D Systems Through Multi-Agent Reinforcement Learning](https://doi.org/10.1109/eptc67330.2025.11392651) | 2025 | IEEE 27th Electronics Packaging Technology Conference (EPTC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Discovery of new antiviral agents through artificial intelligence: in vitro and in vivo results](https://doi.org/10.1016/j.antiviral.2024.105818) | 2024 | Antiviral Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

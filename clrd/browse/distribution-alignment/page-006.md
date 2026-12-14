@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Interpretable Multimodal Data Fusion via Optimal Transport Alignment and Feature Graph Embedding](https://arxiv.org/abs/2612.11624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Invariant Multi-Marginal Optimal Transport](https://arxiv.org/abs/2612.16592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Inverse Problems for the Monge-Ampère Equation: Linearization and Nonlinear Recovery](https://arxiv.org/abs/2606.13939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IUP-Pose: Decoupled Iterative Uncertainty Propagation for Real-time Relative Pose Regression via Implicit Dense Alignment v1](https://arxiv.org/abs/2603.19625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [JEDI: JEPA-to-Edge Distillation for Efficient Cropland Segmentation from Satellite Imagery](https://arxiv.org/abs/2609.07915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [JMT-YOLO: Multi-task Domain Adaptation via Segmentation-Guided Consistency Learning](https://arxiv.org/abs/2610.12901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Distribution Alignment for Universal Domain Adaptation](https://arxiv.org/abs/2608.24429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Latent Reasoning and Observation for Agentic Video Understanding](https://arxiv.org/abs/2610.35229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Learning of Factual and Counterfactual Worlds for Causal Prior-data Fitted Networks](https://arxiv.org/abs/2611.19710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Segmentation and Grading with Iterative Optimization for Multimodal Glaucoma Diagnosis](https://doi.org/10.1109/isbi61048.2026.11515543) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [JudgeMix: Judge-Guided Mixed-Rollout Data Synthesis for LLM Agents](https://arxiv.org/abs/2611.16174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Neural solver for Wasserstein Geodesics and optimal transport dynamics](https://doi.org/10.1007/s10915-026-03359-9) | 2026 | Journal of Scientific Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Newton Method for Fixed-Support Doubly Entropic Wasserstein Barycenter](https://arxiv.org/abs/2607.29109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Newton&#x27;s method for optimal transport problem on graphs](https://arxiv.org/abs/2605.07408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [New Trends in the Stability of Sinkhorn Semigroups](https://doi.org/10.1007/s10959-026-01540-2) | 2026 | Journal of Theoretical Probability | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [NEXT: Reasoning-Driven Video Recommendation via a Vision-Language Model](https://arxiv.org/abs/2607.24789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [No-Go Theorems for Quantum Transport Metrics from Fixed Cost Operators](https://arxiv.org/abs/2607.28358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Noise-aware few-shot learning through bi-directional multi-view prompt alignment](https://arxiv.org/abs/2603.11617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Notes on generative modeling: flow matching, diffusion, optimal transport and Schr{ö}dinger bridge](https://arxiv.org/abs/2606.30053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Null-Calibrated Cycle Consistency of Cross-Human and Brain–AI Representation Alignment and Few-Shot Inductive Calibration](https://doi.org/10.5281/zenodo.24972211) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Oblique boundary value problems for n-1type augmented Hessian equations](https://arxiv.org/abs/2610.11400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Observable-Augmented Martingale Optimal Transport for Robust Pricing and Hedging of Multi-Asset Exotics](https://arxiv.org/abs/2612.02887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

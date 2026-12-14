@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Flatness and Gradient Alignment Are Both Necessary: Spectral-Aware Gradient-Aligned Exploration for Multi-Distribution Learning](https://arxiv.org/abs/2605.07914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Food-R1: A Unified Multi-Task Food Vision-Language Model with Reinforcement Learning](https://arxiv.org/abs/2606.04986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Foundation Model Challenge for Ultrasound Image Analysis](https://arxiv.org/abs/2612.08724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FrameONE: Hierarchical Motion Modeling for Universal Multi-View Echocardiographic Keyframe Detection](https://arxiv.org/abs/2607.00748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency Switching Mechanism for Parameter-E!cient Multi-Task Learning](https://arxiv.org/abs/2603.21111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -171,20 +173,18 @@
 | [Scene-Conditioned Relation Routing for urban cellular activity forecasting](https://doi.org/10.1109/smc63593.2026.11788770) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [scMTNI: Leveraging cellular trajectory and context to infer dynamic GRNs from single-cell multi-omics data](https://arxiv.org/abs/2607.01508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Second-order Methods for Multiobjective Composite Optimization: Preconditioning Strategies, Subspace Variants and Inexact Solutions](https://arxiv.org/abs/2606.26792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SeerGuard: A Safety Framework for Mobile GUI Agents via World Model Prediction](https://arxiv.org/abs/2607.15550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SeerGuard: A Safety Framework for Mobile GUI Agents via World Model Prediction](https://doi.org/10.1145/3767308.3835406) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SEIS: Subspace-based Equivariance and Invariance Scores for Neural Representations](https://arxiv.org/abs/2602.04054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic Alignment across Ancient Egyptian Language Stages via Normalization-Aware Multitask Learning](https://arxiv.org/abs/2603.24258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semantic Alignment across Ancient Egyptian Language Stages via Normalization-Aware Multitask Learning](https://doi.org/10.63317/3v9kjvq9f3qp) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Semantic Aware Feature Extraction for Enhanced 3D Reconstruction](https://arxiv.org/abs/2603.13556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic representation and cross modal deep learning for building energy prediction and design optimization](https://doi.org/10.1007/s44163-026-02929-y) | 2026 | Discover Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [Semimage: HSV-Based Semantic Image Encoding for Disentangled Text Representation](https://doi.org/10.1109/icwr69602.2026.11513363) | 2026 | 12th International Conference on Web Research (ICWR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Semi-Supervised Multi-Task Learning for Interpretable Quality As- sessment of Fundus Images](https://doi.org/10.1016/j.bspc.2025.109167) | 2026 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SFT Conflicts, RL Coexists: A Theoretical and Empirical Analysis of Multi-Task Learning for LLMs](https://arxiv.org/abs/2608.03573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shared Representation for 3D Pose Estimation, Action Classification, and Progress Prediction from Tactile Signals](https://arxiv.org/abs/2603.25906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shared Representation Learning for Reference-Guided Targeted Sound Detection](https://arxiv.org/abs/2603.17025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SharedXNet integrates cross-task attention for simultaneous disease classification and lesion detection in chest X-rays](https://doi.org/10.1038/s41598-026-82487-6) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
-| [Sharpness-Aware Minimization for Generalized Embedding Learning in Federated Recommendation](https://arxiv.org/abs/2603.11503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sharpness-Aware Minimization for Generalized Embedding Learning in Federated Recommendation](https://doi.org/10.1145/3774904.3792579) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Short-Term Three-Phase Voltage Forecasting with EVD-Guided Multi-Task Mixture-of-Experts](https://doi.org/10.3390/en19246021) | 2026 | Energies | — | — | Metadata verified | metadata_api |
-| [Sim-MSTNet: sim2real based Multi-task SpatioTemporal Network Traffic Forecasting](https://arxiv.org/abs/2601.21384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SMART: A Spectral Transfer Approach to Multi-Task Learning](https://arxiv.org/abs/2604.20161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatial Multi-Task Learning for Breast Cancer Molecular Subtype Prediction from Single-Phase DCE-MRI](https://arxiv.org/abs/2601.07001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatio-Temporal Uncertainty-Modulated Physics-Informed Neural Networks for Solving Hyperbolic Conservation Laws with Strong Shocks](https://doi.org/10.1016/j.enganabound.2026.106971) | 2026 | Engineering Analysis with Boundary Elements | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

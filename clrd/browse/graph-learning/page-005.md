@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cumulant Neural Networks](https://arxiv.org/abs/2612.07490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CUNO: Curriculum and Preference Optimization for Stable Graph Unlearning under Mass Deletion](https://arxiv.org/abs/2609.08244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Curriculum Learning with GNN-based Reinforcement Learning for Job Shop Scheduling](https://arxiv.org/abs/2609.28085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Curvature-Informed Potential Energy Surface for Protein-Ligand Binding Affinity Prediction](https://arxiv.org/abs/2606.14217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CurvFlow-DTA: dual-graph discrete Ricci curvature flow for drug--target affinity prediction](https://arxiv.org/abs/2609.22862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CyberGFM: Graph Foundation Models for Lateral Movement Detection in Enterprise Networks](https://arxiv.org/abs/2601.05988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dagger: Decoupling-based Model Stealing Attack against Graph Neural Networks](https://arxiv.org/abs/2609.37972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAM: Accelerating Out-of-Core GNN Training by Co-Optimizing Feature Access Shaping and NVMe Command Formation](https://arxiv.org/abs/2612.16987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning](https://arxiv.org/abs/2611.30025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dancing Tokens on the Vocabulary Network from LLM Generation](https://arxiv.org/abs/2611.18248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Estimating Subgraph Importance with Structural Prior Domain Knowledge](https://arxiv.org/abs/2605.12009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ETHEREAL: A 25.6-$μ$s/inf. Low-latency Event-driven Graph-neural-network Processor for High-resolution Vision at the Edge](https://arxiv.org/abs/2608.17787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Euclidean Crowding-Driven Adaptive Euclidean-Hyperbolic Graph Learning](https://arxiv.org/abs/2610.37373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evacuation Traffic Prediction for Dynamic Transportation Networks over Multiple Hurricanes: A Generalized Graph Learning Approach](https://arxiv.org/abs/2611.34687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Assurance Cases as Text-Attributed Graphs for Structure and Provenance Analysis](https://arxiv.org/abs/2604.20577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating GNNs for Success Prediction in Artist Collaboration Networks](https://arxiv.org/abs/2609.02920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Graph Neural Networks for Change-Criticality Classification in Maritime Navigation Charts](https://doi.org/10.1109/igarss60577.2026.11731195) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Evaluating passing decision-making in professional football: An enhanced MPNN approach to Receiver Selection](https://arxiv.org/abs/2605.25696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluation of State-of-the-Art Deep Learning Architectures for Aerodynamical Predictions](https://arxiv.org/abs/2607.13866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Event-driven state-adaptive spiking GNNs for sparse temporal graph forecasting](https://arxiv.org/abs/2612.08878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

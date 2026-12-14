@@ -137,6 +137,7 @@
 | [SAOT: Self-Supervised Continual Graph Learning with Structure-Aware Optimal Transport](https://proceedings.mlr.press/v306/zhang26ds.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [SEMIR: Semantic Minor-Induced Representation Learning on Graphs for Visual Segmentation](https://proceedings.mlr.press/v306/miller26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Semi-Supervised Learning for Molecular Graphs via Ensemble Consensus](https://proceedings.mlr.press/v306/tirsgaard26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [SemStruct: Contextualizing Semantic Embeddings with Structural Information for Schema Matching](https://doi.org/10.1145/3770855.3817963) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sheaf Neural Networks on SPD Manifolds: Second-Order Geometric Representation Learning](https://proceedings.mlr.press/v306/peng26e.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Smoothness Errors in Dynamics Models and How to Avoid Them](https://proceedings.mlr.press/v306/berman26d.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Spatiotemporal Imputation with Graph-Informed Flow Matching](https://proceedings.mlr.press/v306/zhang26ao.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Scalable Graph Neural Networks via Bidirectional Propagation](https://proceedings.neurips.cc/paper_files/paper/2020/hash/a7789ef88d599b8df86bbee632b2994d-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Self-supervised Auxiliary Learning with Meta-paths for Heterogeneous Graphs](https://proceedings.neurips.cc/paper_files/paper/2020/hash/74de5f915765ea59816e770a8e686f38-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Self-Supervised Graph Transformer on Large-Scale Molecular Data](https://proceedings.neurips.cc/paper_files/paper/2020/hash/94aef38441efa3380a3bed3faf1f9d5d-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Simple and Deep Graph Convolutional Networks](https://proceedings.mlr.press/v119/chen20v.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

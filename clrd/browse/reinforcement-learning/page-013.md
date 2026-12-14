@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [SWE-Universe: Scale Real-World Verifiable Environments to Millions](https://arxiv.org/abs/2602.02361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Swimming Under Constraints: A Safe Reinforcement Learning Framework for Quadrupedal Bio-Inspired Propulsion](https://arxiv.org/abs/2603.04073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Swooper: Learning High-Speed Aerial Grasping With a Simple Gripper](https://doi.org/10.1109/lra.2025.3643298) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SymPlex: A Structure-Aware Transformer for Symbolic PDE Solving](https://arxiv.org/abs/2602.03816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Unifying Hamilton-Jacobi Reachability and Reinforcement Learning](https://arxiv.org/abs/2601.08050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unifying Model-Free Efficiency and Model-Based Representations via Latent Dynamics](https://arxiv.org/abs/2602.12643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniMo: Unified Motion Generation and Understanding with Chain of Thought](https://arxiv.org/abs/2601.12126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UniRank: End-to-End Domain-Specific Reranking of Hybrid Text-Image Candidates](https://arxiv.org/abs/2603.29897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

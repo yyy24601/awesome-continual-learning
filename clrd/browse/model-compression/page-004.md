@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dynamics of Learning under User Choice: Overspecialization and Peer-Model Probing](https://arxiv.org/abs/2602.23565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamics-preserving graph sparsification](https://arxiv.org/abs/2611.23176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [DySL-VLA: Efficient Vision-Language-Action Model Inference via Dynamic-Static Layer-Skipping for Robot Manipulation](https://doi.org/10.1145/3770743.3804375) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ECG Foundation Models and Medical LLMs for Agentic Cardiovascular Intelligence at the Edge: A Review and Outlook](https://arxiv.org/abs/2604.02501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Eco-xPD: Enhancing deep learning based Parkinson’s disease detection with domain adaptive knowledge distillation from high-cost imaging to low-cost modalities](https://doi.org/10.1016/j.inffus.2026.104563) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
+| [Eddy-VL 1.9B: Structural Pruning and Layered Distillation for Edge-Deployable Multimodal Embedding](https://arxiv.org/abs/2607.16316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Edge AI and TinyML for Resource-Constrained Agriculture: Hardware Platforms, Model Optimization, and Deployment Strategies](https://arxiv.org/abs/2603.15085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Edge AI for Automotive Vulnerable Road User Safety: Deployable Detection via Knowledge Distillation](https://doi.org/10.1109/smc63593.2026.11788240) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [EdgeCompress: Coupling Multidimensional Model Compression and Dynamic Inference for EdgeAI](https://doi.org/10.1109/tcad.2023.3276938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Edge-Efficient Joint RAW Image Compression and Restoration for Smart Wearable Devices](https://arxiv.org/abs/2611.24805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficiency-Performance Trade-offs in Neural Speaker Diarization via Structured Pruning and Low-Bit Quantization](https://arxiv.org/abs/2606.14030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient 3D Gaussian Head Avatars for Edge Devices](https://arxiv.org/abs/2610.09821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Audio-Visual Event Recognition via Knowledge Distillation and Dynamic INT8 Quantization of a Hybrid Cross-Attention Network](https://arxiv.org/abs/2607.16980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Cross-Architecture Knowledge Transfer for Large-Scale Online User Response Prediction](https://arxiv.org/abs/2602.01775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Deep Learning for Medical Imaging: Bridging the Gap Between High-Performance AI and Clinical Deployment](https://arxiv.org/abs/2602.00910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Implicit Neural Representation Facilitates Unified Universal Vision Encoding](https://arxiv.org/abs/2601.14256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ImplicitTerrainV2: Wavelet-Guided Spatially Adaptive Neural Terrain Representation](https://doi.org/10.1145/3841645.3843428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Importance-Aware Low-Rank Distillation of Diffusion Transformers](https://arxiv.org/abs/2609.04646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Imprinting: Knowledge Distillation Can Shift Student Behavior](https://arxiv.org/abs/2610.18517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improved Cross Tokenizer Distillation via Sequence Alignment Maximization](https://arxiv.org/abs/2612.16905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improved Knowledge Distillation for Land-Use Image Classification](https://doi.org/10.1109/igarss60577.2026.11730214) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Improving Diversity in Black-box Few-shot Knowledge Distillation](https://arxiv.org/abs/2604.25795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Low-Resolution Face Recognition under Limited Data: How Synthetic Data Generation Can Close the Domain Gap](https://doi.org/10.1109/ijcb69177.2026.11801786) | 2026 | IEEE International Joint Conference on Biometrics (IJCB) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Improving the Efficiency and Effectiveness of LLM Knowledge Distillation for Conversational Search](https://arxiv.org/abs/2606.04650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving the Performance of Compressed Transformers with Post-Hoc Embedding Alignment](https://arxiv.org/abs/2602.14635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incorporating the Knowledge Distillation to Improve the EfficientNet Transfer Learning Capability](https://doi.org/10.1109/icodsa50139.2020.9212994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InfGraND: An Influence-Guided GNN-to-MLP Knowledge Distillation](https://arxiv.org/abs/2601.08033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information-Theoretic Reliability--Safety Bounds and Finite-Alignment Dynamics in AI Knowledge Distillation](https://arxiv.org/abs/2610.38651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Input and Horizon Dependent Structural Fidelity in Chunk Coupled Spiking Networks](https://arxiv.org/abs/2611.12813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instance-Aware Knowledge Distillation for Semi-Supervised Learning of an On-Board Multi-Task Dense Prediction Model for Collision Avoidance System](https://arxiv.org/abs/2606.16414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

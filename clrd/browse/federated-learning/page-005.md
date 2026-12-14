@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Does Federated Training Degrade Explainability? A Comparative Analysis of Grad-CAM Faithfulness in Centralized vs. Federated Deepfake Detection](https://arxiv.org/abs/2610.39483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Does the Trust Boundary Hold over Time? A Long-Horizon Benchmark for Receiver-Directed Federated Learning](https://arxiv.org/abs/2611.03724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-Aware Hierarchical Federated Learning for UAV Swarms Across Heterogeneous Environments](https://arxiv.org/abs/2611.01812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-Skewed Federated Learning with Feature Decoupling and Calibration](https://arxiv.org/abs/2603.14238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Don&#x27;t Send What You Don&#x27;t Need: Question-Guided Token Pruning as a Privacy Defense for Vision-Language Models](https://arxiv.org/abs/2609.15671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Don&#x27;t Trust Us: A privacy-by-design android malware detection pipeline](https://arxiv.org/abs/2606.03714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Vision Models Truly Forget? New Findings from Representation-Level Certification of Visual Unlearning in Vertical Federated Learning](https://arxiv.org/abs/2605.20282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DP-CondFL: Differentially Private Client-Conditional Federated Learning for Heterogeneous Data](https://arxiv.org/abs/2612.03728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Federated Learning for Cross-Modality Medical Image Segmentation via Augmentation-Driven Generalization](https://arxiv.org/abs/2602.20773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning for Cross-Regional Epidemic Forecasting with Asynchronous Outbreaks](https://arxiv.org/abs/2611.14272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning for Distributed CNC Tool Wear Prediction](https://arxiv.org/abs/2608.11281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning for Early Prediction of EV Charging Demand](https://arxiv.org/abs/2605.04993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning for Global Carbon Emission Forecasting: A Hybrid Time-Series Approach with Statistical and Neural Models](https://arxiv.org/abs/2606.22618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning for LLMs over Mobile Networks: Issues and Solutions in the RAN Transport](https://arxiv.org/abs/2610.01304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning for Malware Image Classification under Data Heterogeneity](https://doi.org/10.5220/0015078800004103) | 2026 | Proceedings of the 23rd International Conference on Security and Cryptography | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Federated Learning for Multi-Center Sepsis Early Prediction with Privacy-Preserving](https://doi.org/10.1109/icaisisas68969.2026.11567674) | 2026 | Joint International Conference on Automation-Intelligence-Safety (ICAIS) &amp;amp;amp; International Symposium on Autonomous Systems (ISAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

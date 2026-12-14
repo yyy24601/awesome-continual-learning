@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Anchored Alignment: Preventing Positional Collapse in Multimodal Recommender Systems](https://arxiv.org/abs/2603.12726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AnchorFlow: Learning Anchor Placement for Faithful and Editable SVG Reconstruction](https://arxiv.org/abs/2605.19551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Anchoring the Eigengap: Cross-Modal Spectral Stabilization for Sample-Efficient Representation Learning](https://arxiv.org/abs/2605.08764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Emergent Variance Scale in Learned Representations of QCD Jets](https://arxiv.org/abs/2611.35092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Empirical Study of Handcrafted Feature Learning and Convolutional Neural Networks for Facial Expression Recognition](https://arxiv.org/abs/2607.15288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Energy-Based Perspective on Machine Learning](https://arxiv.org/abs/2611.14383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Ensembled Latent Factor Model via Differential Evolution and Gradient Descent Optimization](https://doi.org/10.1109/iccea69962.2026.11743679) | 2026 | 7th International Conference on Computer Engineering and Application (ICCEA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [An Ensemble Learning Approach towards Waste Segmentation in Cluttered Environment](https://arxiv.org/abs/2602.13681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A neuromorphic model of the insect visual system for natural image processing](https://arxiv.org/abs/2602.06405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An explainable hybrid deep learning–fuzzy decision framework for human-centered plant stress severity assessment](https://doi.org/10.1007/s10791-026-10562-7) | 2026 | Discover Computing | — | — | Metadata verified | metadata_api |
 | [An Illusion of Unlearning? Assessing Machine Unlearning Through Internal Representations](https://arxiv.org/abs/2604.08271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Improved CNN-LSTM Based Intrusion Detection System for IoT Networks](https://arxiv.org/abs/2606.05776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An inception-residual Sentinel-2 single-image super-resolution model for enhancing ecological analysis in Taiwan](https://doi.org/10.1080/10106049.2026.2765067) | 2026 | Geocarto International | — | — | Metadata verified | metadata_api |
@@ -194,13 +204,3 @@
 | [CLEF: EEG Foundation Model for Learning Clinical Semantics](https://arxiv.org/abs/2605.10817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clinical-Injection Transformer with Domain-Adapted MAE for Lupus Nephritis Prognosis Prediction](https://arxiv.org/abs/2603.05535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clinically-Grounded Counterfactual Reasoning for Medical Video Diagnosis](https://arxiv.org/abs/2605.26483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clinically-Informed Modeling for Pediatric Brain Tumor Classification from Whole-Slide Histopathology Images](https://doi.org/10.1109/ichi69079.2026.00070) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [C-LiTE: A Lightweight Foundation Model for Cellular feature learning in Histopathology](https://arxiv.org/abs/2611.26316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Closing the Alignment-Maturity Gap in Federated Prototype Learning](https://arxiv.org/abs/2606.02172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cluster-Aware Neural Collapse Prompt Tuning for Long-Tailed Generalization of Vision-Language Models](https://arxiv.org/abs/2605.11939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clustering-Guided Spatial-Spectral Mamba for Hyperspectral Image Classification](https://arxiv.org/abs/2601.16098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clustering High-dimensional Data: Balancing Abstraction and Representation Tutorial at AAAI 2026](https://arxiv.org/abs/2601.11160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLVAE: A Variational Autoencoder for Long-Term Customer Revenue Forecasting](https://arxiv.org/abs/2604.22636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CMR: Contractive Mapping Embeddings for Robust Humanoid Locomotion on Unstructured Terrains](https://arxiv.org/abs/2602.03511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CNNMIEMP: Convolutional Neural Network Medical Image Edge-Map Predictor](https://doi.org/10.70382/ajsede.v14i5.053) | 2026 | Journal of Systematic Evaluation and Diversity Engineering | — | — | Metadata verified | metadata_api |
-| [CoDCL: Counterfactual-Inspired Augmentation Contrastive Learning for Temporal Link Prediction in Social Networks](https://arxiv.org/abs/2601.22427) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

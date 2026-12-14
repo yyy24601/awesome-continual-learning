@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Improving Generalization and Uncertainty Quantification of Photometric Redshift Models](https://doi.org/10.3847/1538-3881/ae2ffe) | 2026 | The Astronomical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Improving Minimax Estimation Rates for Contaminated Mixture of Multinomial Logistic Experts via Expert Heterogeneity](https://arxiv.org/abs/2602.00939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Survival Prediction with Heterogeneous Auxiliary Information: A Concordance-Based Transfer Approach](https://arxiv.org/abs/2612.09510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving the accuracy of physics-informed neural networks via last-layer retraining](https://arxiv.org/abs/2603.04672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving the Dependency on Fine-Tuning Data in Transfer Learning for Speech Emotion Recognition](https://arxiv.org/abs/2610.38050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inclusive electron-nucleus cross section models from domain adaptation](https://arxiv.org/abs/2609.08463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Context Guidance: Learning Inter-Task Synergies via Numerical Foundational Models for Few-Shot Multitask Optimization](https://arxiv.org/abs/2609.25836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Not as Specialized as You Think: Auditing In-Domain Retention after VLM Post-Training](https://arxiv.org/abs/2611.38139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not Just How Much, But Where: Decomposing Epistemic Uncertainty into Per-Class Contributions](https://arxiv.org/abs/2602.21160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Novel bearing fault diagnosis model for wind turbine: PSR-CNN-DLSTM combined with transfer learning](https://doi.org/10.1016/j.cjme.2025.100204) | 2026 | Chinese Journal of Mechanical Engineering | — | — | Metadata verified | metadata_api |
-| [NPDR Detection System Using Deep Learning](https://doi.org/10.5281/zenodo.25080034) | 2026 | International Journal of Advance Engineering and Research Development | — | — | Metadata verified | metadata_api |
-| [Object Detection Using Quantum Transfer Learning](https://arxiv.org/abs/2609.15394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ODELoRA: Training Low-Rank Adaptation by Solving Ordinary Differential Equations](https://arxiv.org/abs/2602.07479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OkanNet: A Lightweight Deep Learning Architecture for Classification of Brain Tumor from MRI Images](https://arxiv.org/abs/2604.01264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

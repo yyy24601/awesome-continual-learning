@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Asymptotic and Finite-Time Guarantees for Langevin-Based Temperature Annealing in InfoNCE](https://arxiv.org/abs/2603.12552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A texture-based framework for foundational ultrasound models](https://arxiv.org/abs/2602.01444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Theoretical Framework for Masked Pretraining (MPT)](https://arxiv.org/abs/2609.06460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Theoretical Framework for Self-Play Theorem Proving Algorithms](https://arxiv.org/abs/2606.01861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Three-Phase Foundation Model for Tax-Aware Personalized Portfolio Management](https://arxiv.org/abs/2606.30997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Triple-Modal Contrastive Learning Framework with Sequence, Graph, and 3D Features for Drug-Target Interaction Prediction](https://arxiv.org/abs/2605.29926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attend what matters: Leveraging vision foundational models for breast cancer classification using mammograms](https://doi.org/10.1109/isbi61048.2026.11515344) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Attention-Based Chaotic Self-Supervision for Medical Image Classification](https://arxiv.org/abs/2605.04985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [&#96;Attention-Guided Cross-Temporal Clustering for Self-Supervised Video Object Segmentation](https://doi.org/10.1007/s11633-026-1648-7) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attention-Only White-Box Transformer via LeJEPA-Based Self-Supervised Pretraining](https://arxiv.org/abs/2608.04213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attribute-Prompted Kernel Hashing for Unsupervised Data-Efficient Cross-Modal Retrieval](https://arxiv.org/abs/2607.00379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AttriMem: Attribution-Guided Process Feedback for Agent Memory Construction](https://arxiv.org/abs/2607.21106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AudioFM: Towards General Purpose Audio Representation Learning](https://arxiv.org/abs/2610.34183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Audio-R1: Audio Reasoning through Reinforcement Learning on Self-Supervised Tasks](https://arxiv.org/abs/2610.34609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Augmentation Strategy for DINO in Glaucoma Classification](https://arxiv.org/abs/2610.32511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Augmenting representations with scientific papers](https://arxiv.org/abs/2603.04516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [Confidence-Aware Directed Patch-Pair Alignment for Fine-Grained Image-Text Retrieval](https://doi.org/10.1145/3862739.3863307) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [Confidence Without Competence in AI-Assisted Knowledge Work](https://doi.org/10.1145/3808045.3808055) | 2026 | Proceedings of the 5th Annual Symposium on Human-Computer Interaction for Work | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Conflict-Aware Meta-Learning for Generalizable Speech Deepfake Detection](https://arxiv.org/abs/2611.08758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Connectivity-Aware Representations for Constrained Motion Planning via Multi-Scale Contrastive Learning](https://doi.org/10.1109/icra57385.2026.11695702.) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ConsensusTAS: Self-Supervised Temporal Action Segmentation for Long-Horizon Construction Videos](https://arxiv.org/abs/2608.24043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Consistency Beyond Contrast: Enhancing Open-Vocabulary Object Detection Robustness via Contextual Consistency Learning](https://arxiv.org/abs/2603.26179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Context-Aware Functional Modeling for Android Third-Party Library Detection](https://arxiv.org/abs/2609.31409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contextual Discrepancy-Aware Contrastive Learning for Robust Medical Time Series Diagnosis in Small-Sample Scenarios](https://arxiv.org/abs/2601.07548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contextualizing Biological Language Models across Modalities via Logit-Space Contrastive Alignment](https://arxiv.org/abs/2606.18703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ContraFM-S2O: Flow Matching-Based One-step SAR-to-Optical Image Translation Model with Contrastive Learning](https://arxiv.org/abs/2609.31378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ContraLog: Log File Anomaly Detection with Contrastive Learning and Masked Language Modeling](https://arxiv.org/abs/2602.03678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Adversarial Training for Robust Graph Neural Networks under Label Poisoning](https://arxiv.org/abs/2610.24685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive and Adaptive Multi-modal Masked Autoencoder for Spatial Transcriptomics](https://arxiv.org/abs/2606.21156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive and Multi-Task Learning on Noisy Brain Signals with Nonlinear Dynamical Signatures](https://arxiv.org/abs/2601.08549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Astromer: Two-Stage Contrastive Representation Learning for Astronomical Light Curve Classification](https://arxiv.org/abs/2611.00150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Bootstrap Representation Learning for Label-Efficient Agricultural Image Classification](https://arxiv.org/abs/2611.15610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

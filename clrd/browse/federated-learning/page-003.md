@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AI-driven Intrusion Detection for UAV in Smart Urban Ecosystems: A Comprehensive Survey](https://doi.org/10.1016/j.comcom.2026.108435) | 2026 | Computer Communications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ARMOR: Adaptive Resilience Against Model Poisoning Attacks in Continual Federated Learning for Mobile Indoor Localization](https://doi.org/10.1016/j.pmcj.2026.102209) | 2026 | Pervasive and Mobile Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Robust Framework for Secure Cardiovascular Risk Prediction: An Architectural Case Study of Differentially Private Federated Learning](https://doi.org/10.1007/s12083-026-02265-z) | 2026 | Peer-to-Peer Networking and Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DFPL: Decentralized Federated Prototype Learning Across Heterogeneous Data Distributions](https://doi.org/10.1109/jiot.2025.3634124) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DriftGuard: Mitigating Asynchronous Data Drift in Federated Learning](https://doi.org/10.1109/jiot.2026.3749783) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DTQFL: A Digital Twin-Assisted Quantum Federated Learning Algorithm for Intelligent Diagnosis in 5G Mobile Network](https://doi.org/10.1109/jbhi.2023.3303401) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [Efficient Personalized Federated PCA with Manifold Optimization for IoT Anomaly Detection](https://doi.org/10.1109/jiot.2026.3701337) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FAROS: Robust Federated Learning with Adaptive Scaling against Backdoor Attacks](https://doi.org/10.1007/s11227-026-08527-0) | 2026 | The Journal of Supercomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [BLEND: Balancing Personalization vs. Generalization in Federated Vision-Language Models](https://arxiv.org/abs/2610.12907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Blind Transpiler: An open-source library for universally blind and homomorphic quantum computations](https://arxiv.org/abs/2607.17131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Blockchain-Enabled Artificial Intelligence and AI Agents for Secure Data Sharing and Cybersecurity Applications](https://doi.org/10.18535/ijsrm/v14i08.ec03) | 2026 | International Journal of Scientific Research and Management (IJSRM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [BlockGuard: Serverless Selective Homomorphic Encryption for Federated Learning](https://doi.org/10.1145/3861043.3861052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boosting Multimodal Federated Learning via Chained Modality Optimization](https://arxiv.org/abs/2606.01856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Breaking the Privacy Promise: Gradient Inversion Attacks on Federated Low-Rank Adapted Vision Transformers](https://arxiv.org/abs/2611.09652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Breaking the $\sqrt{d}$ Communication Barrier in Federated Sampling with Adaptive Hamiltonian Monte Carlo](https://arxiv.org/abs/2611.11744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging Compressed Communication and Local Steps via Spectral Method in Federated Learning](https://arxiv.org/abs/2610.23434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LLM Features Can Hurt GNNs: Concatenation Interference on Homophilous Graph Benchmarks](https://arxiv.org/abs/2606.17579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLM-GNN Co-Teaching for Few-Shot Graph Learning](https://arxiv.org/abs/2606.11583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLMs+Graphs: Toward Graph-Native, Synergistic AI Systems](https://arxiv.org/abs/2606.11560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LMP-GNN: Probabilistic Reconstruction of Missing Lane Counts for Signed Max-Pressure Traffic Signal Control](https://arxiv.org/abs/2608.21734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Local and Global Spectral Bounds for Hermitian $A_α$-Matrices](https://arxiv.org/abs/2610.02923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Local B-site chemistry controls oxygen-vacancy energetics in Ca-Ce-Ti-Mn perovskites for thermochemical hydrogen production](https://doi.org/10.1039/d6ta06895b) | 2026 | Journal of Materials Chemistry A | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Local-Global Geometric Insights for Graph Neural Networks via Entropic Curvature](https://arxiv.org/abs/2607.22381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local learnable coarsening of unstructured grids](https://arxiv.org/abs/2611.41646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Locating and Editing Factual Associations in Graph Transformers](https://arxiv.org/abs/2612.14774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Log-based vs Graph-based Approaches to Fault Diagnosis](https://arxiv.org/abs/2604.14019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [NVAITC AI Scientist: A Governed End-to-End Research System -- A Hypertension GWAS Case Study](https://arxiv.org/abs/2607.11084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Object-Centric World Models Meet Monte Carlo Tree Search](https://doi.org/10.1007/978-3-032-13612-1_42) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Observation-driven joint forecasts of urban weather and air pollution across China](https://arxiv.org/abs/2612.16758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Observation of single top-quark production in the $s$-channel in proton--proton collisions at $\sqrt{s}=13$ TeV with the ATLAS detector](https://arxiv.org/abs/2610.11465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OceanLight: Efficient Global Ocean Forecasting via Geometry-Adaptive Unstructured Mesh Representation](https://arxiv.org/abs/2608.16070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OCELOT: Direct Atmospheric Forecasting from Heterogeneous Earth Observations Using a Graph-Transformer Hybrid Model](https://arxiv.org/abs/2607.14196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OFA-MAS: One-for-All Multi-Agent System Topology Design based on Mixture-of-Experts Graph Generative Models](https://doi.org/10.1145/3774904.3792537) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Ollivier-Ricci Curvature of Riemannian Manifolds and Directed Graphs with Applications to Graph Neural Networks](https://arxiv.org/abs/2604.14211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmicsGBench: A Framework for Evaluating Graph Neural Networks on Omics Data](https://arxiv.org/abs/2605.15511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmniPMNet: Bridging discrete and gridded PM10 forecasts via omni-query neural processes](https://arxiv.org/abs/2607.11896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

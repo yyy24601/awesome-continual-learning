@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Conformal Prediction for Generative Models via Adaptive Cluster-Based Density Estimation](https://arxiv.org/abs/2601.22298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Prediction for Generative Surrogates of Particle Accelerator Beams at FACET-II](https://arxiv.org/abs/2612.08395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal prediction for high-dimensional functional time series: Applications to subnational mortality](https://arxiv.org/abs/2603.10674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction for Molecular Properties under Label Shift](https://arxiv.org/abs/2608.17678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction for Multi-Step Forecasting: Conditional Coverage and Sharp Score Calibration Rates](https://arxiv.org/abs/2611.12004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction for Neural Operators: Distribution-Free Uncertainty Quantification in Physics Simulation](https://arxiv.org/abs/2606.09923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [ELMO: An Uncertainty-Aware Simulation-to-Surrogate Workflow for Fast Pedestal Linear-Stability Prediction](https://arxiv.org/abs/2608.28763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Embedding Model-form Uncertainty in Probabilistic Calibration of Digital Twins for Bridges](https://arxiv.org/abs/2609.10171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?](https://arxiv.org/abs/2611.37053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EmoRouter: Adaptive Modality Cascading for Multimodal Emotion Recognition](https://arxiv.org/abs/2611.28960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Empirical Bayes 1-bit matrix completion](https://arxiv.org/abs/2605.09509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Empirical Bayes Conformal Prediction for Vision and Language Models](https://arxiv.org/abs/2605.23189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

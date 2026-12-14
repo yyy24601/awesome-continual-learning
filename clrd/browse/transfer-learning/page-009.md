@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Boosting multi-demographic federated learning for chest radiograph analysis using general-purpose self-supervised representations](https://doi.org/10.1016/j.ejrai.2025.100028) | 2025 | European Journal of Radiology Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Brain2Model Transfer: Training sensory and decision models with human neural activity as a teacher](https://arxiv.org/abs/2506.20834) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking the Clusters: Uniformity-Optimization for Text-Based Sequential Recommendation](https://arxiv.org/abs/2502.13530) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breast Lump Detection and Localization with a Tactile Glove Using Deep Learning](https://arxiv.org/abs/2502.15767) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BreathAI: Transfer Learning-Based Thermal Imaging for Automated Breathing Pattern Recognition](https://doi.org/10.1109/icip55913.2025.11084681) | 2025 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -204,3 +202,5 @@
 | [High-Resource Translation:Turning Abundance into Accessibility](https://arxiv.org/abs/2504.05914) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Histogram-based Parameter-efficient Tuning for Passive and Active Sonar Classification](https://arxiv.org/abs/2504.15214) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HMAE: Self-Supervised Few-Shot Learning for Quantum Spin Systems](https://doi.org/10.3233/faia251031) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hold On! Is My Feedback Useful? Evaluating the Usefulness of Code Review Comments](https://doi.org/10.1007/s10664-025-10617-1) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Can Multimodal Remote Sensing Datasets Transform Classification via SpatialNet-ViT?](https://doi.org/10.1109/igarss55030.2025.11243935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

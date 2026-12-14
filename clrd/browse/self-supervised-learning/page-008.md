@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Margin-Regularized Structured Semantic Alignment for Brain-Language Correspondence](https://arxiv.org/abs/2608.16975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MarineSet: Large-Scale Underwater Acoustic Data Curation and evaluation](https://arxiv.org/abs/2610.33080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mario: Multimodal Graph Reasoning with Large Language Models](https://arxiv.org/abs/2603.05181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Market-Conditioned JEPA: Learning from Unpredictable Market Shocks](https://arxiv.org/abs/2611.13572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Martingale-Consistent Self-Supervised Learning](https://arxiv.org/abs/2605.11846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Masked and Predictive Self-Supervised Pretraining for Brain MRI: Effects of Objective Design on Disease Detection](https://arxiv.org/abs/2606.13315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Masked Autoencoders as Universal Speech Enhancer](https://arxiv.org/abs/2602.02413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Masked Autoencoders Learn Perception-Relevant Representations from Resting State Neural Data](https://arxiv.org/abs/2607.22615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Masked Autoencoders with Limited Data: Does It Work? A Fine-Grained Bioacoustics Case Study](https://arxiv.org/abs/2605.14031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Masked BRep Autoencoder via Hierarchical Graph Transformer](https://arxiv.org/abs/2603.14927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Masked Swingers: Harnessing Data Augmentation to Advance Autoencoders for Self-Supervised Learning](https://arxiv.org/abs/2609.38278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Masked Topology Modeling for Self-Supervised Learning on Parametric CAD](https://arxiv.org/abs/2607.20642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mask What Matters: Saliency-Guided Video Self-Supervised Learning for Autonomous Driving](https://arxiv.org/abs/2608.17178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAST: Label-Efficient, Robust, and Generalizable Sound Detection for Biodiversity Monitoring via Masked Audio Pretraining and Self-Training](https://arxiv.org/abs/2609.15221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MatBind: A Shared Embedding Space for Multimodal Materials Characterization](https://doi.org/10.1038/s41524-026-02382-6) | 2026 | npj Computational Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MCDA: Multi-View Graph Contrastive Learning with Dynamic Topology Augmentation for Functional MRI Analysis](https://arxiv.org/abs/2610.26322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [PEIRA: Learning Predictive Encoders through Inter-View Regressor Alignment](https://arxiv.org/abs/2605.17671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Penguin-VL: Exploring the Efficiency Limits of VLM with LLM-based Vision Encoders](https://arxiv.org/abs/2603.06569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Peripheral prototypical contrastive loss for supervised medical image segmentation](https://doi.org/10.1109/isbi61048.2026.11515600) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [PerMix: Anomalous sound detection by predicting the perturbation ratio of mixed samples](https://arxiv.org/abs/2610.31434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Permute-then-Adapt: Weak-to-Strong Contrastive Image-Text Adaptation](https://arxiv.org/abs/2611.10714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PersonaGest: Personalized Co-Speech Gesture Generation with Semantic-Guided Hierarchical Motion Representation](https://arxiv.org/abs/2605.07252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Fall Detection by Balancing Data with Selective Feedback Using Contrastive Learning](https://doi.org/10.1109/compsac69091.2026.00458) | 2026 | IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Personalizing Incremental Video Search with Hybrid Text and ID Embeddings](https://doi.org/10.1145/3773078.3831896) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Phase-Constrained Self-Supervised Reconstruction and Denoising for Ultra-High-Resolution MRI](https://arxiv.org/abs/2611.11121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Phenotyping TPF via Self-Supervised Learning: A Label-Agnostic Framework with Expert Validation](https://arxiv.org/abs/2606.17295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Phishing Detection in Ethereum via Temporal Graph Contrastive Learning](https://arxiv.org/abs/2605.01207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Phoenix TTS: High-Fidelity Synthesis and Voice Conversion via Flow-Matching-Driven Speech Tokenization](https://arxiv.org/abs/2608.11737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PhotonJEPA: Self-Supervised Learning in Low Light with Single-Photon Cameras](https://arxiv.org/abs/2612.04983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physical probes expose and alleviate chemical-environment collapse in molecular representations](https://arxiv.org/abs/2605.10429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physical Self-Supervised Learning: IMU Sensing without Manual Labels](https://doi.org/10.1145/3745756.3809252) | 2026 | Proceedings of the 24th Annual International Conference on Mobile Systems, Applications and Services | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Physics-Aligned Self-Supervised Learning for Scientific Imaging](https://arxiv.org/abs/2607.28868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

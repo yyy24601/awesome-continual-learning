@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CPPO: Continual Learning for Reinforcement Learning with Human Feedback](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6246f93ebf4f2d76ad2bcb3158220d34-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Dissecting learning and forgetting in language model finetuning](https://proceedings.iclr.cc/paper_files/paper/2024/hash/c4de749a4bd8802f0b4033d09a7867db-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Dual-consistency Model Inversion for Non-exemplar Class Incremental Learning](https://openaccess.thecvf.com/content/CVPR2024/html/Qiu_Dual-Consistency_Model_Inversion_for_Non-Exemplar_Class_Incremental_Learning_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Dual-Enhanced Coreset Selection with Class-wise Collaboration for Online Blurry Class Incremental Learning](https://openaccess.thecvf.com/content/CVPR2024/html/Luo_Dual-Enhanced_Coreset_Selection_with_Class-wise_Collaboration_for_Online_Blurry_Class_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [DYSON: Dynamic Feature Space Self-Organization for Online Task-Free Class Incremental Learning](https://openaccess.thecvf.com/content/CVPR2024/html/He_DYSON_Dynamic_Feature_Space_Self-Organization_for_Online_Task-Free_Class_Incremental_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Effective Data Selection and Replay for Unsupervised Continual Learning](https://ieeexplore.ieee.org/document/10598102) | 2024 | ICDE | A | A&#42; | Candidate | curated_label |
+| [Empowering Large Language Model for Continual Video Question Answering with Collaborative Prompting](https://aclanthology.org/2024.emnlp-main.227.pdf) | 2024 | EMNLP | B | A&#42; | Candidate | curated_label |
 | [Enhancing Contrastive Learning with Noise-Guided Attack: Towards Continual Relation Extraction in the Wild](https://aclanthology.org/2024.acl-long.121.pdf) | 2024 | ACL | A | A&#42; | Candidate | curated_label |
 | [eTag: Class-Incremental Learning via Embedding Distillation and Task-Oriented Generation](https://ojs.aaai.org/index.php/AAAI/article/view/29153) | 2024 | AAAI | A | A&#42; | Candidate | curated_label |
 | [Evolving Parameterized Prompt Memory for Continual Learning](https://ojs.aaai.org/index.php/AAAI/article/view/29231) | 2024 | AAAI | A | A&#42; | Candidate | curated_label |
@@ -197,10 +204,3 @@
 | [ConStruct-VL: Data-Free Continual Structured VL Concepts Learning](https://openaccess.thecvf.com/content/CVPR2023/html/Smith_ConStruct-VL_Data-Free_Continual_Structured_VL_Concepts_Learning_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | Continual evaluation for lifelong learning: Identifying the stability gap | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | Continual Learning of Language Models | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
-| Continual Unsupervised Disentangling of Self-Organizing Representations | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
-| [Contrastive Continuity on Augmentation Stability Rehearsal for Continual Self-Supervised Learning](https://openaccess.thecvf.com/content/ICCV2023/html/Cheng_Contrastive_Continuity_on_Augmentation_Stability_Rehearsal_for_Continual_Self-Supervised_Learning_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [COOM: A game benchmark for continual reinforcement learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/d61d9f4fe4357296cb658795fd7999f0-Abstract-Datasets_and_Benchmarks.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| Cross-Modal Alternating Learning with Task-Aware Representations for Continual Learning | 2023 | ACM MM | A | A&#42; | Candidate | curated_label |
-| [DDGR: Continual Learning with Deep Diffusion-based Generative Replay](https://proceedings.mlr.press/v202/gao23e.html) | 2023 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| Decorate the Newcomers: Visual Domain Prompt for Continual Test Time Adaptation | 2023 | AAAI | A | A&#42; | Candidate | curated_label |
-| [Decoupling Learning and Remembering: A Bilevel Memory Framework With Knowledge Projection for Task-Incremental Learning](https://openaccess.thecvf.com/content/CVPR2023/html/Sun_Decoupling_Learning_and_Remembering_A_Bilevel_Memory_Framework_With_Knowledge_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |

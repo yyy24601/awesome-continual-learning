@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Leveraging Breath Cues and Feature Refinement for Generalizable Audio Deepfake Detection](https://arxiv.org/abs/2602.13596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Segmentation Representations for Efficient Classification: A Self-Configuring Framework Based on nnU-Net](https://arxiv.org/abs/2611.22380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lexical Tone is Hard to Quantize: Probing Discrete Speech Units in Mandarin and Yorùbá](https://doi.org/10.21437/speechprosody.2026-8) | 2026 | Speech Prosody | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [LIDARLearn: A Unified Deep Learning Library for 3D Point Cloud Classification, Segmentation, and Self-Supervised Representation Learning](https://arxiv.org/abs/2604.10780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lift, See, Act: Hierarchical Robot Policy Pretraining with 3D Foundation Models](https://arxiv.org/abs/2611.20481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lighting-Aware Representation Learning under Controllable Lighting Variation](https://arxiv.org/abs/2606.06899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Light-WAM: Efficient World Action Models with State-Fusion Action Decoding](https://arxiv.org/abs/2606.08242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Likelihood-Free Inference for Multivariate Generalized Pareto Models](https://arxiv.org/abs/2605.27694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LingSante-Pulse: Unified Physiological Pretraining through Random-Feature Prediction and Cross-Modal Alignment](https://arxiv.org/abs/2611.27206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLM-Conditioned Synthesis of Pathological Gaits via Structured Gait-Language Representations](https://arxiv.org/abs/2606.06048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LMK &gt; CLS: Landmark Pooling for Dense Embeddings](https://arxiv.org/abs/2601.21525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local EGOP for Continuous Index Learning](https://arxiv.org/abs/2601.07061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local-Global Multimodal Contrastive Learning for Molecular Property Prediction](https://arxiv.org/abs/2601.22610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Ordered HMM Pretraining](https://doi.org/10.5281/zenodo.25080170) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [ORGAN: Object-Centric Representation Learning using Cycle Consistent Generative Adversarial Networks](https://doi.org/10.1007/978-3-032-30612-8_7) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ortho2Policy: Two-Step 3D Manipulation through Orthogonal Coarse-to-Fine Generation](https://arxiv.org/abs/2612.10646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OrthoDiffusion: A Generalizable Multi-Task Diffusion Foundation Model for Musculoskeletal MRI Interpretation](https://arxiv.org/abs/2602.20752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Orthogonal Dual-Stalk White-Box Cellular Sheaf Networks for Joint IoT Emitter Authentication, Spoofing Defense, and Spatial Sensing](https://arxiv.org/abs/2612.12684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Orthogonal Self-Attention](https://arxiv.org/abs/2602.05996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Outcome-Guided Contrastive Learning for Survival Prediction from Histopathology Images](https://arxiv.org/abs/2612.08446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PaAno+: Multiscale Encoding and Cross-Variable Attention for Time Series Anomaly Detection](https://arxiv.org/abs/2606.20055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PAC-Bayesian Adversarially Robust Generalization for Message Passing Graph Neural Networks: A Sensitivity Analysis](https://arxiv.org/abs/2606.06293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PAIR: Depiction-Invariant Representation Learning for Optical Chemical Structure Recognition](https://arxiv.org/abs/2611.40395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PAIR: Proprioception-Aligned Image-Ray Representations for Viewpoint-Robust Manipulation](https://arxiv.org/abs/2611.11798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PAMod: Modeling Cyclical Shifts via Phase-Amplitude Modulation for Non-stationary Time Series Forecasting](https://arxiv.org/abs/2605.00466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PanDA: Unsupervised Domain Adaptation for Multimodal 3D Panoptic Segmentation in Autonomous Driving](https://arxiv.org/abs/2604.19379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

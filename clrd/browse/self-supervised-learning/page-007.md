@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HMGCLIP: Heterogeneous Multi-Granularity Contrastive Learning for E-commerce Representation Learning](https://arxiv.org/abs/2608.24467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Do Decoder-Only LLMs Perceive Users? Rethinking Attention Masking for User Representation Learning](https://arxiv.org/abs/2602.10622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Do Electrocardiogram Models Scale?](https://arxiv.org/abs/2605.17276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Many and How Much? Contrastive Learning with Negative Samples for Knowledge Graph Embedding](https://arxiv.org/abs/2610.37389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Well Do Self-Supervised Speech Models Encode Age and Gender in Children&#x27;s Speech? A Layer-Wise Analysis Across Multiple Architectures](https://arxiv.org/abs/2606.22177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HPE: Hallucinated Positive Entanglement for Backdoor Attacks in Federated Self-Supervised Learning](https://arxiv.org/abs/2602.02147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HP-JEPA: Hierarchical Partitioning for Multi-Resolution Graph Joint-Embedding Predictive Learning](https://arxiv.org/abs/2608.00491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HQCRF-Net revision pipeline: matched protocols, scene-disjoint evaluation, five-seed ablations, calibration, robustness, finite-shot/noise inference, and latency benchmarking.](https://doi.org/10.5281/zenodo.25119928) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [HSG: Hyperbolic Scene Graph](https://arxiv.org/abs/2604.17454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Human-Centric Topic Modeling with Goal-Prompted Contrastive Learning and Optimal Transport](https://arxiv.org/abs/2604.12663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid Gaussians for Robust Open-Vocabulary 3D Segmentation with Multi-View Object Association and Boundary Refinement](https://arxiv.org/abs/2609.27462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HyBridge: Bridge-Guided Self-Supervised Hyperbolic Hypergraph Representation Learning](https://arxiv.org/abs/2611.16351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HYDRA: Proactive Android Malware Drift Adaptation via Hierarchical Graph Contrastive Learning](https://doi.org/10.1145/3830454.3832684) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hyper3-CLIP: Hierarchy-Conditioned Hyperbolic Vision-Language Training](https://arxiv.org/abs/2608.29313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperbolic Contrastive Learning with Entailment for Spatial Transcriptomics](https://arxiv.org/abs/2609.16207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperPatch: Sequential Knowledge Editing Under n-ary Structural Drift](https://arxiv.org/abs/2606.03179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [MAM-CLIP: Vision-Language Pretraining on Mammography Atlases for BI-RADS Classification](https://arxiv.org/abs/2605.19359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Manekko: Training Small but Foundational 3D Medical Models by Mimicking Natural Vision Model Features](https://arxiv.org/abs/2611.37538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MapGCLR: Geospatial Contrastive Learning of Representations for Online Vectorized HD Map Construction](https://arxiv.org/abs/2603.10688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Margin-Regularized Structured Semantic Alignment for Brain-Language Correspondence](https://arxiv.org/abs/2608.16975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MarineSet: Large-Scale Underwater Acoustic Data Curation and evaluation](https://arxiv.org/abs/2610.33080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mario: Multimodal Graph Reasoning with Large Language Models](https://arxiv.org/abs/2603.05181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Market-Conditioned JEPA: Learning from Unpredictable Market Shocks](https://arxiv.org/abs/2611.13572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Martingale-Consistent Self-Supervised Learning](https://arxiv.org/abs/2605.11846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Masked and Predictive Self-Supervised Pretraining for Brain MRI: Effects of Objective Design on Disease Detection](https://arxiv.org/abs/2606.13315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Masked Autoencoders as Universal Speech Enhancer](https://arxiv.org/abs/2602.02413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Masked Autoencoders Learn Perception-Relevant Representations from Resting State Neural Data](https://arxiv.org/abs/2607.22615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Masked Autoencoders with Limited Data: Does It Work? A Fine-Grained Bioacoustics Case Study](https://arxiv.org/abs/2605.14031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Masked BRep Autoencoder via Hierarchical Graph Transformer](https://arxiv.org/abs/2603.14927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Masked Swingers: Harnessing Data Augmentation to Advance Autoencoders for Self-Supervised Learning](https://arxiv.org/abs/2609.38278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Masked Topology Modeling for Self-Supervised Learning on Parametric CAD](https://arxiv.org/abs/2607.20642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mask What Matters: Saliency-Guided Video Self-Supervised Learning for Autonomous Driving](https://arxiv.org/abs/2608.17178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

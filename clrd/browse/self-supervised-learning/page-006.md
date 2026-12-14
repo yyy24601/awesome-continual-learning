@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Generative Retrieval for E-commerce Search with Semantic Cluster IDs and Expert-Guided RL](https://doi.org/10.1145/3799682.3840110) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Efficient Quantization-Aware Distillation with Cross-Modal Alignment for Edge Vision-Language Models](https://arxiv.org/abs/2609.16689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Self-Supervised Adaptation of 3D Abdominal Vision-Language Model for Institution-Specific HCC Classification via Full Fine-Tuning and PEFT](https://arxiv.org/abs/2611.22504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EHR Representation Learning with Multi-Granularity Cauchy-Schwarz Contrastive Learning](https://arxiv.org/abs/2611.41419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EidosDoc: Implicit Structure Encoding for Cost-Effective Semi-Structured Document QA](https://arxiv.org/abs/2609.27784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ELVA: Exploring Ranking-Driven Universal Multimodal Retrieval](https://arxiv.org/abs/2606.20280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EmbedAnythingAV: Towards Omnimodal Embeddings for Autonomous Driving](https://arxiv.org/abs/2611.35159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Embedding NDRE Trajectories into Contrastive Learning for Label-Free, Physiology-Aware Crop-Stress Staging and DSS Outputs](https://arxiv.org/abs/2608.25888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Embedding Predictive Adaptation and Refinement for Multi-Modal Industrial Anomaly Detection](https://arxiv.org/abs/2611.09521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Emerging Flexible Designs for Geospatial Multimodal Foundation Models](https://doi.org/10.1145/3828541) | 2026 | ACM Transactions on Spatial Algorithms and Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Emotion Collider: Dual Hyperbolic Mirror Manifolds for Sentiment Recovery via Anti Emotion Reflection](https://arxiv.org/abs/2602.16161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Empowering Power Outage Prediction with Spatially Aware Hybrid Graph Neural Networks and Contrastive Learning](https://arxiv.org/abs/2604.04916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enabling self-supervised learned primal dual with Noise2Inverse](https://doi.org/10.3934/ammc.2026009) | 2026 | Applied Mathematics for Modern Challenges | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enabling Versatile Human Sensing through Wi-Fi Beamforming Feedback](https://arxiv.org/abs/2611.16185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EndoVLM: An Endoscopy Vision-Language Pre-training Model via Anatomy-Guided Sparsity and Progressive Alignment](https://arxiv.org/abs/2608.04472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-end Jordanian dialect speech-to-text self-supervised learning framework](https://doi.org/10.3389/frobt.2022.1090012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [HiPath: Hierarchical Vision-Language Alignment for Structured Pathology Report Prediction](https://arxiv.org/abs/2603.19957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HistoTx: Early fusion of H&amp;E images and spatial transcriptomics at varying spatial transcriptomics resolution with self-supervised learning](https://arxiv.org/abs/2611.02681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HMAR: Hierarchical Modality-Aware Expert and Dynamic Routing Medical Image Retrieval Architecture](https://arxiv.org/abs/2603.16679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HMGCLIP: Heterogeneous Multi-Granularity Contrastive Learning for E-commerce Representation Learning](https://arxiv.org/abs/2608.24467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Do Decoder-Only LLMs Perceive Users? Rethinking Attention Masking for User Representation Learning](https://arxiv.org/abs/2602.10622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Do Electrocardiogram Models Scale?](https://arxiv.org/abs/2605.17276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Many and How Much? Contrastive Learning with Negative Samples for Knowledge Graph Embedding](https://arxiv.org/abs/2610.37389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Well Do Self-Supervised Speech Models Encode Age and Gender in Children&#x27;s Speech? A Layer-Wise Analysis Across Multiple Architectures](https://arxiv.org/abs/2606.22177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HPE: Hallucinated Positive Entanglement for Backdoor Attacks in Federated Self-Supervised Learning](https://arxiv.org/abs/2602.02147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HP-JEPA: Hierarchical Partitioning for Multi-Resolution Graph Joint-Embedding Predictive Learning](https://arxiv.org/abs/2608.00491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HQCRF-Net revision pipeline: matched protocols, scene-disjoint evaluation, five-seed ablations, calibration, robustness, finite-shot/noise inference, and latency benchmarking.](https://doi.org/10.5281/zenodo.25119928) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [HSG: Hyperbolic Scene Graph](https://arxiv.org/abs/2604.17454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Human-Centric Topic Modeling with Goal-Prompted Contrastive Learning and Optimal Transport](https://arxiv.org/abs/2604.12663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Gaussians for Robust Open-Vocabulary 3D Segmentation with Multi-View Object Association and Boundary Refinement](https://arxiv.org/abs/2609.27462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HyBridge: Bridge-Guided Self-Supervised Hyperbolic Hypergraph Representation Learning](https://arxiv.org/abs/2611.16351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HYDRA: Proactive Android Malware Drift Adaptation via Hierarchical Graph Contrastive Learning](https://doi.org/10.1145/3830454.3832684) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PDE-constrained optimization for virtual sensing in structural dynamics: Full-field displacement and force recovery from sparse sensors](https://arxiv.org/abs/2606.29349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Peng&#x27;s Q($λ$) for Conservative Value Estimation in Offline Reinforcement Learning](https://arxiv.org/abs/2605.14779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Peran Guru PAK dalam Penggunaan Media Google Meet pada Pembelajaran Online di SD Negeri Osiloa Tarus Kabupaten Kupang](https://doi.org/10.55967/manthano.v1i2.16) | 2026 | Manthano: Jurnal Pendidikan Kristen | — | — | Metadata verified | metadata_api |
 | [Periodic Event-Triggered Explicit Reference Governor for Constrained Attitude Control on SO(3)](https://arxiv.org/abs/2604.04041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Permanent and Transient Representations for Continual Reinforcement Learning](https://arxiv.org/abs/2611.07327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -106,12 +108,11 @@
 | [Self-Play Enhancement via Advantage-Weighted Refinement in Online Federated LLM Fine-Tuning](https://arxiv.org/abs/2605.07977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sensor Drift Compensation via Olfactory system and Reservoir Computing](https://arxiv.org/abs/2608.24288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequential Probability Assignment against Smoothed Adversaries with Unknown Base Measure](https://arxiv.org/abs/2611.25514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SEVI: Safe Evidential Real-World Reinforcement Learning](https://arxiv.org/abs/2610.31829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shaping Wind-Tunnel Airflow for Unmanned Aerial Vehicles using Online Learning](https://arxiv.org/abs/2608.03378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SEVI: Safe Evidential Real-World Reinforcement Learning](https://doi.org/10.1109/lra.2026.3746125) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sharp Minimax Regret for General Classes with Unbounded Weights](https://arxiv.org/abs/2612.12938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sharp Root Anti-Concentration via Projective Incidence and Ordered Root Laws](https://arxiv.org/abs/2608.01670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shift from offline to online learning definitively reveals age-related changes in sequential learning.](https://doi.org/10.1037/xlm0001678) | 2026 | Journal of Experimental Psychology Learning Memory and Cognition | — | — | Metadata verified | metadata_api |
-| [Shooting Neutrons at Neurons: Radiation Testing of a Spiking Neural Network on Flash-Based FPGAs](https://arxiv.org/abs/2605.00030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Shooting Neutrons at Neurons: Radiation Testing of a Spiking Neural Network on Flash-Based FPGAs](https://doi.org/10.1109/ets69887.2026.11592023) | 2026 | IEEE European Test Symposium (ETS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Short-Term Forecasting of Energy Production and Consumption Using Extreme Learning Machine: A Comprehensive MIMO based ELM Approach](https://doi.org/10.1016/j.apenergy.2026.127599) | 2026 | Applied Energy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SIGMA: Symmetry-aware, Intelligent, Geometric, Multi-faced Adaptive Traffic Control for Reliable Intelligent Transportation Systems](https://arxiv.org/abs/2608.18263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simultaneous Coverage and Efficiency Guarantee in Online Conformal Prediction](https://arxiv.org/abs/2607.26577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -130,14 +131,13 @@
 | [Spectral bandits for smooth graph functions](https://arxiv.org/abs/2604.18420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spectral bandits for smooth graph functions with applications in recommender systems](https://arxiv.org/abs/2605.20552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spiker-LL: An Energy-Efficient FPGA Accelerator Enabling Adaptive Local Learning in Spiking Neural Networks](https://arxiv.org/abs/2605.18003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SpikON: A Dual-Parallel and Efficient Accelerator for Online Spiking Neural Networks Learning](https://arxiv.org/abs/2606.30926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SpikON: A Dual-Parallel and Efficient Accelerator for Online Spiking Neural Networks Learning](https://doi.org/10.1145/3816440.3818553) | 2026 | Proceedings of the ACM/IEEE International Symposium on Low Power Electronics and Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SPIN: Decentralized Swarm Control via Tensorized Policy Coordination](https://arxiv.org/abs/2606.07557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPLIT: Sparse Incremental Learning of Error Dynamics for Control-Oriented Modeling in Autonomous Vehicles](https://arxiv.org/abs/2602.13641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPO++: Stream-Aligned Policy Optimization for Asynchronous Agentic RL](https://arxiv.org/abs/2608.24870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPPAM: Signature Pattern Prediction and Access-Map Prefetcher](https://arxiv.org/abs/2602.04100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stabilization Limits of Payoff-Based Higher-Order Replicator Dynamics](https://arxiv.org/abs/2608.15308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stabilization Limits of Payoff-Based Higher-Order Replicator Dynamics](https://doi.org/10.1109/lcsys.2026.3759601) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Stable and Privacy-Preserving Synthetic Educational Data with Empirical Marginals: A Copula-Based Approach](https://arxiv.org/abs/2604.04195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stochastic Sequential Decision Making over Expanding Networks with Graph Filtering](https://arxiv.org/abs/2603.19501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Strategi Blended Learning sebagai Solusi Penurunan Motivasi Belajar PAI di Era Digital](https://doi.org/10.61132/hikmah.v3i4.2676) | 2026 | Hikmah Jurnal Studi Pendidikan Agama Islam | — | — | Metadata verified | metadata_api |
 | [Streaming Reinforcement Learning under Partial Observability with Real-Time Recurrent Learning](https://arxiv.org/abs/2605.24709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Streaming Virtual Metrology via Lightweight Adaptation under Temporal Distribution Shifts](https://arxiv.org/abs/2611.00806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

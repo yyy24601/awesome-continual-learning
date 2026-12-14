@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [ReasonBridge: Efficient Reasoning Transfer from Closed to Open-Source Language Models](https://arxiv.org/abs/2506.22865) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reinforcement Twinning for Hybrid Control of Flapping-Wing Drones](https://arxiv.org/abs/2505.18201) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relation-Aware Graph Foundation Model](https://arxiv.org/abs/2505.12027) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Remote Sensing Image Classification Using Convolutional Neural Network (CNN) and Transfer Learning Techniques](https://doi.org/10.3844/jcssp.2025.635.645) | 2025 | Journal of Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Research on Cloud Platform Network Traffic Monitoring and Anomaly Detection System based on Large Language Models](https://arxiv.org/abs/2504.17807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -53,6 +51,7 @@
 | [Sequential learning based PINNs to overcome temporal domain complexities in unsteady flow past flapping wings](https://doi.org/10.1016/j.jfluidstructs.2025.104421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequential PatchCore: Anomaly Detection for Surface Inspection using Synthetic Impurities](https://arxiv.org/abs/2501.09579) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shear-based Grasp Control for Multi-fingered Underactuated Tactile Robotic Hands](https://arxiv.org/abs/2503.17501) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sim2Real Deep Transfer for Per-Device CFO Calibration](https://doi.org/10.1109/globecom59602.2025.11432573) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Similarity-Informed Transfer Learning for Multivariate Functional Censored Quantile Regression](https://arxiv.org/abs/2503.18437) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single-Domain Generalized Object Detection by Balancing Domain Diversity and Invariance](https://arxiv.org/abs/2502.03835) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Skin Disease Detection and Classification of Actinic Keratosis and Psoriasis Utilizing Deep Transfer Learning](https://arxiv.org/abs/2501.13713) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -66,6 +65,7 @@
 | [Spatiotemporal Attention Learning Framework for Event-Driven Object Recognition](https://arxiv.org/abs/2504.00370) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Speaker Diarization for Low-Resource Languages Through Wav2vec Fine-Tuning](https://arxiv.org/abs/2504.18582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpecPT (Spectroscopy Pre-trained Transformer) Model for Extragalactic Spectroscopy: I. Architecture and Automated Redshift Measurement](https://doi.org/10.3847/1538-4357/ade053) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SpectroFusion-ViT: A Lightweight Transformer for Speech Emotion Recognition Using Harmonic Mel-Chroma Fusion](https://doi.org/10.1109/iccit68739.2025.11491231) | 2025 | 28th International Conference on Computer and Information Technology (ICCIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SPIRIT: Short-term Prediction of solar IRradIance for zero-shot Transfer learning using Foundation Models](https://arxiv.org/abs/2502.10307) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StARS DCM: A Sleep Stage-Decoding Forehead EEG Patch for Real-time Modulation of Sleep Physiology](https://arxiv.org/abs/2506.03442) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Statistical Deficiency for Task Inclusion Estimation](https://arxiv.org/abs/2503.05491) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

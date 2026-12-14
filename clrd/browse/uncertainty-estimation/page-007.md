@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Normalizing Flow-Based Bayesian Parameter Estimation for Noisy Quantum States](https://arxiv.org/abs/2609.19534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [No Single Metric Tells the Whole Story: A Multi-Dimensional Evaluation Framework for Uncertainty Attributions](https://arxiv.org/abs/2603.24524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Not All Claims Are Equally Risky: FACTOR for Adaptive Verification in Factual Long-Form Generation](https://arxiv.org/abs/2606.22474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not Every Input Needs Everything: Unifying Expert Gating, Model Cascades, and Agent Orchestration](https://arxiv.org/abs/2611.34112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nothing to Disagree About: Ensemble Disagreement as an Uncertainty Estimate in Frozen-Feature World Models](https://arxiv.org/abs/2611.38748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NRHJSur3dq8: a spectral numerical-relativity surrogate family for non-eccentric aligned-spin binary-black-hole waveforms](https://arxiv.org/abs/2609.09088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Reliability-Aware Hybrid-K Ensemble Selection for Cervical Cytology Classification: Integrating Discrimination, Calibration, and Selective Prediction](https://arxiv.org/abs/2609.09189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reliability-aware model-dependent uncertainty placement under data asymmetry for probabilistic load forecasting](https://doi.org/10.1016/j.segan.2026.102641) | 2026 | Sustainable Energy, Grids and Networks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reliability-calibrated deep residual full-waveform inversion using geometry-invariant physics encoding: synthetic validation and zero-shot Marmousi-2 testing](https://arxiv.org/abs/2607.28535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reliability of Deepfake Detection Under Unseen Conditions: A Review of Generalization, Robustness, Calibration, and Explainability](https://doi.org/10.5281/zenodo.24822809) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Reliability Scaling Laws for Quantized Large Language Models](https://arxiv.org/abs/2607.10855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reliable Automated Triage in Spanish Clinical Notes: A Hybrid Framework for Risk-Aware HIV Suspicion Identification](https://doi.org/10.18653/v1/2026.bionlp-1.8) | 2026 | BioNLP | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

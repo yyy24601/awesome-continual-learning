@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules](https://arxiv.org/abs/2612.13310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Chopping and distilling variational autoencoders for real-time anomaly detection in high energy physics](https://arxiv.org/abs/2606.14857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CL3DOD: Understanding the Stability-Plasticity Dilemma in Outdoor Class-Incremental 3D Object Detection](https://arxiv.org/abs/2611.03229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clean Data Can Still Carry Backdoors: Support-Persistent Backdoors for Model Reuse](https://arxiv.org/abs/2610.21208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLIMB: Centroid-Based Hierarchical Memory for Online Continual Self-Supervised Learning](https://arxiv.org/abs/2606.31275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Climbing the Design Ladder: Sequential Knowledge Distillation for Early-Stage Circuit Timing Prediction](https://arxiv.org/abs/2610.08457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLIP-RD: Relational Distillation for Efficient CLIP Knowledge Distillation](https://arxiv.org/abs/2603.25383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Closed-Loop Multi-Stage Construction for Intelligent Radio Maps](https://arxiv.org/abs/2611.34952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Close Shortcut Wins Long: Seeking Diverse and Stable Generators for Data-Free Knowledge Distillation](https://arxiv.org/abs/2608.22003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Closing the Semantic-Edge Gap: Tiny Language Models for 6G Wireless Intelligence](https://arxiv.org/abs/2609.03747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoCaRS: Correlation Calibration-Based Redundancy Suppression for Heterogeneous Knowledge Distillation](https://arxiv.org/abs/2607.27054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoCurve: Cross-Module Co-Pruning Curvature for Structured LLM Pruning](https://arxiv.org/abs/2607.17568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Codebook-Guided Cross-Modal Knowledge Distillation for Structurally Heterogeneous Features](https://arxiv.org/abs/2609.37243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CodePercept: Code-Grounded Visual STEM Perception for MLLMs](https://arxiv.org/abs/2603.10757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoDistill-GRPO: A Co-Distillation Recipe for Efficient Group Relative Policy Optimization](https://arxiv.org/abs/2605.08873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Dynamic Influence-Weighted Distillation for Single-IMU Activity Recognition](https://arxiv.org/abs/2608.24904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Merging Mutually-Distilled Multi-View Networks for RGB-Event-based Representation Learning](https://arxiv.org/abs/2611.00107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamics as Code: On Model Compression via Dynamic System](https://arxiv.org/abs/2610.11115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamics of Learning under User Choice: Overspecialization and Peer-Model Probing](https://arxiv.org/abs/2602.23565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamics-preserving graph sparsification](https://arxiv.org/abs/2611.23176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [DySL-VLA: Efficient Vision-Language-Action Model Inference via Dynamic-Static Layer-Skipping for Robot Manipulation](https://doi.org/10.1145/3770743.3804375) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ECG Foundation Models and Medical LLMs for Agentic Cardiovascular Intelligence at the Edge: A Review and Outlook](https://arxiv.org/abs/2604.02501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Eco-xPD: Enhancing deep learning based Parkinson’s disease detection with domain adaptive knowledge distillation from high-cost imaging to low-cost modalities](https://doi.org/10.1016/j.inffus.2026.104563) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
-| [Eddy-VL 1.9B: Structural Pruning and Layered Distillation for Edge-Deployable Multimodal Embedding](https://arxiv.org/abs/2607.16316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Edge AI and TinyML for Resource-Constrained Agriculture: Hardware Platforms, Model Optimization, and Deployment Strategies](https://arxiv.org/abs/2603.15085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Edge AI for Automotive Vulnerable Road User Safety: Deployable Detection via Knowledge Distillation](https://doi.org/10.1109/smc63593.2026.11788240) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [EdgeCompress: Coupling Multidimensional Model Compression and Dynamic Inference for EdgeAI](https://doi.org/10.1109/tcad.2023.3276938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Edge-Efficient Joint RAW Image Compression and Restoration for Smart Wearable Devices](https://arxiv.org/abs/2611.24805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficiency-Performance Trade-offs in Neural Speaker Diarization via Structured Pruning and Low-Bit Quantization](https://arxiv.org/abs/2606.14030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient 3D Gaussian Head Avatars for Edge Devices](https://arxiv.org/abs/2610.09821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

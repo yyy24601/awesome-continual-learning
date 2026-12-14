@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bayesian uncertainty estimation improves clinical decision making in medical AI agents](https://arxiv.org/abs/2607.20582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Believe Your Model: Distribution-Guided Confidence Calibration](https://arxiv.org/abs/2603.03872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Large Language Models for Linguistic Annotation](https://arxiv.org/abs/2611.21291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking LLM abilities on postdoc-level natural science problems](https://arxiv.org/abs/2611.24321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Machine Learning Emulators of Stellar Evolution for Precision Asteroseismology](https://doi.org/10.3847/1538-4357/aea14e) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmarking non-conformity score functions in conformal prediction](https://arxiv.org/abs/2605.24983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Conformal Prediction for Dyadic Regression Under Complex Missingness](https://arxiv.org/abs/2606.11136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal prediction for full and sparse polynomial chaos expansions](https://doi.org/10.1016/j.cma.2026.119244) | 2026 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Conformal prediction for functional time series: Application to age-specific mortality rates](https://doi.org/10.1007/s12546-026-09422-4) | 2026 | Journal of Population Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Conformal Prediction for Generative Models via Adaptive Cluster-Based Density Estimation](https://arxiv.org/abs/2601.22298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Prediction for Generative Surrogates of Particle Accelerator Beams at FACET-II](https://arxiv.org/abs/2612.08395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal prediction for high-dimensional functional time series: Applications to subnational mortality](https://arxiv.org/abs/2603.10674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Frame2Freq: Spectral Adapters for Fine-Grained Video Understanding](https://arxiv.org/abs/2602.18977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Atoms to Chains: Divergence-Guided Reasoning Curriculum for Unlabeled LLM Domain Adaptation](https://arxiv.org/abs/2601.19588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Attribution to Abstention: Training-Free Attention-Based Auditing for Clinical Summarization](https://arxiv.org/abs/2601.16397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From DES to KiDS: Domain adaptation for cross-survey detection of low-surface-brightness galaxies](https://doi.org/10.1051/0004-6361/202659547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Language Priors to Field Adaptation: Preference Learning for Traversability Estimation](https://arxiv.org/abs/2610.02974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From matrix inversion to constraints: provably tighter confidence regions for importance weights in label shift](https://arxiv.org/abs/2609.14802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Physician Expertise to Clinical Agents: Preserving, Standardizing, and Scaling Physicians&#x27; Medical Expertise with Lightweight LLM](https://arxiv.org/abs/2603.23520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [MixedPEFT: Combining Multiple PEFT Methods with Mixed Objectives for Unsupervised Domain Adaptation](https://doi.org/10.1109/ubmk71847.2026.11745289) | 2026 | 11th International Conference on Computer Science and Engineering (UBMK) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mixture Proportion Estimation and Weakly-supervised Kernel Test for Conditional Independence](https://arxiv.org/abs/2604.07191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoASE++: Mixture of Activation Sparsity Experts with Domain-Adaptive On-policy Distillation for Continual Test Time Adaptation](https://arxiv.org/abs/2605.17743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modalities Should Talk to Each Other: Dual-Stream Multimodal Learning for Long-Horizon Influenza Forecasting](https://arxiv.org/abs/2608.23373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model-Agnostic Online Certificate-Driven Calibration for Time Series Forecasting Under Distribution Shift](https://arxiv.org/abs/2609.31960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model-agnostic Retrieval-Augmented Extended Forecasting for time series](https://arxiv.org/abs/2608.14054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Models for Map-Guided Curriculum Domain Adaptation and Uncertainty-Aware Evaluation for Semantic Nighttime Image Segmentation](https://doi.org/10.3929/ethz-c-000811116) | 2026 | ETH Zürich Research Collection | — | — | Metadata verified | metadata_api |

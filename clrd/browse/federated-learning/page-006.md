@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Learning for Early Prediction of EV Charging Demand](https://arxiv.org/abs/2605.04993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning for Global Carbon Emission Forecasting: A Hybrid Time-Series Approach with Statistical and Neural Models](https://arxiv.org/abs/2606.22618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning for LLMs over Mobile Networks: Issues and Solutions in the RAN Transport](https://arxiv.org/abs/2610.01304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning for Malware Image Classification under Data Heterogeneity](https://doi.org/10.5220/0015078800004103) | 2026 | Proceedings of the 23rd International Conference on Security and Cryptography | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Federated Learning for Multi-Center Sepsis Early Prediction with Privacy-Preserving](https://doi.org/10.1109/icaisisas68969.2026.11567674) | 2026 | Joint International Conference on Automation-Intelligence-Safety (ICAIS) &amp;amp;amp; International Symposium on Autonomous Systems (ISAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Learning for Multivariate Time Series Anomaly Detection in Industrial Automation](https://arxiv.org/abs/2605.27486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning for Object Detection: Enabling Collaborative Drone Learning Without Centralizing Data](https://arxiv.org/abs/2607.02636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning for Personalized Micro Large Language Models](https://doi.org/10.4018/979-8-3373-8047-6.ch008) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [FL-Sailer: Efficient and Privacy-Preserving Federated Learning for Scalable Single-Cell Epigenetic Data Analysis via Adaptive Sampling](https://arxiv.org/abs/2605.04519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fluid Antenna-Enabled Hybrid NOMA and AirFL Networks Under Imperfect CSI and SIC](https://arxiv.org/abs/2605.11273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FMCL: Class-Aware Client Clustering with Foundation Model Representations for Heterogeneous Federated Learning](https://arxiv.org/abs/2604.27510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FoggyTrust: Robust Federated Learning with Hierarchical Trust Networks](https://arxiv.org/abs/2606.27622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Forecasting Energy Availability in Local Energy Communities via LSTM Federated Learning](https://doi.org/10.1007/978-3-031-93598-5_2) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Forensic Readiness for the Internet of Vehicles: A Review of Evidence Sources, Detection Signals, and Investigation Workflows](https://doi.org/10.5281/zenodo.25055957) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Forgetting to Witness: Efficient Federated Unlearning and Its Visible Evaluation](https://arxiv.org/abs/2604.04800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Forget to Generalize: Iterative Adaptation for Generalization in Federated Learning](https://arxiv.org/abs/2602.04536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

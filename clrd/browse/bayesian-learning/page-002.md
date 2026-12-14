@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Boltzmann-machine-enhanced Transformer For DNA Sequence Classification](https://arxiv.org/abs/2603.26465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accelerated Regularized Wasserstein Proximal Sampling Algorithms](https://arxiv.org/abs/2601.09848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Acceleration and its Limits in Gaussian Variational Inference](https://arxiv.org/abs/2610.21020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Collective Variational Principle Unifying Bayesian Inference, Game Theory, and Thermodynamics](https://arxiv.org/abs/2604.27942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Comprehensive Bayesian Approach to Entity Resolution for Data with Multiple Truths](https://arxiv.org/abs/2608.20601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cross-Domain Simulator and Benchmark for Uncertainty Quantification in Global 21-cm Inference](https://arxiv.org/abs/2611.30444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Improving Generalization and Uncertainty Quantification of Photometric Redshift Models](https://doi.org/10.3847/1538-3881/ae2ffe) | 2026 | The Astronomical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Indirect Variational Inference: Applications to Earnings Dynamics](https://arxiv.org/abs/2607.15168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inductive Inference of Cellular Automata](https://doi.org/10.4204/eptcs.451.16) | 2026 | Electronic Proceedings in Theoretical Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Inferring Neural Activity Changes under Recording Uncertainty with Transformers and Variational Inference](https://arxiv.org/abs/2611.24767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information Geometry of Message Passing](https://arxiv.org/abs/2608.15922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information Theory, Inference, and Learning Algorithms (MacKay, 2003): summary, key models and critical review](https://doi.org/10.5281/zenodo.24976707) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

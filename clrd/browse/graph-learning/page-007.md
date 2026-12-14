@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GNNVerifier: Graph-based Verifier for LLM Task Planning](https://arxiv.org/abs/2603.14730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GNSS Coordinate Residual Forecasting Under Consecutive Observation Outages via State Estimation and Adaptive Spatiotemporal Graph Learning](https://doi.org/10.3390/app162412173) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
+| [GOAL: Graph-based Objective-Aligned Diffusion Solvers for Dynamic Multi-Objective Optimization](https://arxiv.org/abs/2605.19119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Goal-Oriented Learning at the Edge: Graph Neural Networks Over-the-Air for Blockage Prediction](https://arxiv.org/abs/2603.13094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GORDON: Graph-based Object-centric Rewards for Decomposition of Long-Horizon Manipulation](https://arxiv.org/abs/2608.03753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [G-PARC: Graph-Physics Aware Recurrent Convolutional Neural Networks for Spatiotemporal Dynamics on Unstructured Meshes](https://doi.org/10.1038/s41598-026-59318-9) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GPAT: Graph Prompt and Adapter Tuning for Graph Transfer Learning](https://doi.org/10.1007/978-981-92-1926-1_3) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
 | [GPCR-Filter: a deep learning framework for efficient and precise GPCR modulator discovery](https://arxiv.org/abs/2601.19149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GPlaceRL: An Open-Source Graph Reinforcement Learning Framework for Detailed Placement](https://arxiv.org/abs/2610.06489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GQD-AdsNet: Graph Neural Networks Unlock Rapid Exploration of Transition Metal Adsorption on Graphene Quantum Dots](https://arxiv.org/abs/2607.18591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [HoloGraph: All-Optical Graph Learning via Light Diffraction](https://arxiv.org/abs/2602.07724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Homology Features for X-Ray Hyperspectral Images Segmentation](https://arxiv.org/abs/2611.06230) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Homomorphism Indistinguishability Beyond Graphs: Relational Weisfeiler--Leman and Hypertree Width](https://arxiv.org/abs/2607.07934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Homophily-aware Supervised Contrastive Counterfactual Augmented Fair Graph Neural Network](https://doi.org/10.1109/satml68715.2026.00011) | 2026 | IEEE Conference on Secure and Trustworthy Machine Learning (SaTML) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [HOPE: Heterophily-Aware Open-Set Node Classification with Pseudo-Extrapolation](https://arxiv.org/abs/2609.08685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HOPPER: Learnable Hop Extraction for Linearized Graph Sequence Models](https://arxiv.org/abs/2608.09031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HoTS: Homophily-Aware Temperature Scaling for Graph Neural Network Calibration](https://arxiv.org/abs/2609.32426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Expressive Are Graph Neural Networks in the Presence of Node Identifiers?](https://arxiv.org/abs/2601.21882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Much Does Message Passing Matter? A Drop-In Study of GNN Layers for Neural Network Graph Regression](https://arxiv.org/abs/2607.26404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Much Do Foundation Models Add to Gradient Boosting on Financial Event Sequences?](https://arxiv.org/abs/2611.18914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -70,7 +70,9 @@
 | [Scripts Through Time: A Survey of the Evolving Role of Transliteration in NLP](https://doi.org/10.18653/v1/2026.findings-acl.1176) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Semi-Supervised Noise Adaptation: Transferring Knowledge from Noise Domain](https://proceedings.mlr.press/v306/yao26m.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [SinBasis Networks: Matrix-Equivalent Feature Extraction for Wave-Like Optical Spectrograms](https://doi.org/10.1609/aaai.v40i16.38412) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Small Language Models as Judges for Rubric-Based Reinforcement Learning](https://doi.org/10.18653/2026.findings-emnlp.697) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sobolev Regularized Score Difference Estimation in Diffusion Models](https://proceedings.mlr.press/v306/xie26b.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [SpaCRD: Multimodal Deep Fusion of Histology and Spatial Transcriptomics for Cancer Region Detection](https://doi.org/10.1609/aaai.v40i14.38135) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Stable Localized Conformal Prediction via Transduction](https://proceedings.mlr.press/v306/min26d.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Structure Detection for Contextual Reinforcement Learning](https://doi.org/10.1609/aaai.v40i34.40137) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TextGaze: Prompting Gaze Target Estimation with Textual Scene Cues](https://doi.org/10.24963/ijcai.2026/177) | 2026 | IJCAI | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Hybrid Continual Learning for Low-Resource Australian Aboriginal Language Identification](https://doi.org/10.21437/interspeech.2026-1789) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MambAdapter: Lightweight Mamba-Based Adapters for Parameter-Efficient Transfer Learning in Speech and Audio](https://doi.org/10.21437/interspeech.2026-1522) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MEG-to-MEG Transfer Learning and Cross-Task Speech/Silence Detection with Limited Data](https://doi.org/10.21437/interspeech.2026-439) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Osmosis Distillation: Model Hijacking with the Fewest Samples](https://doi.org/10.1109/tdsc.2026.3749737) | 2026 | IEEE Transactions on Dependable and Secure Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Paired Geometric Supervision for Generalizable Deepfake Detection](https://doi.org/10.5244/c.40.163) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |

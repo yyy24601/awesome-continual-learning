@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-objective optimization for micro-EDM drilling of nitinol using particle swarm technique](https://doi.org/10.69598/sehs.20.26040009) | 2026 | Science, Engineering and Health Studies | — | — | Metadata verified | metadata_api |
 | [Multi-objective Optimization for Over-the-Air Federated Edge Learning-enabled Collaborative Integrated Sensing and Communications](https://arxiv.org/abs/2603.15783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Optimization for Synthetic-to-Real Style Transfer](https://arxiv.org/abs/2602.03625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Optimization of 6-Inch GaAs Diamond Wire Sawing Process Parameters Based on Orthogonal Experiments](https://doi.org/10.3390/cryst16120787) | 2026 | Crystals | — | — | Metadata verified | metadata_api |
@@ -161,8 +162,7 @@
 | [Searching the Pareto Front: Multi-Objective Retrieval for Heterogeneous Scientific Modalities](https://arxiv.org/abs/2611.23639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Secondary-flow persistence and multi-objective optimization of a shark-pin-fin composite cold plate for battery thermal management](https://doi.org/10.1016/j.icheatmasstransfer.2026.113329) | 2026 | International Communications in Heat and Mass Transfer | — | — | Metadata verified | metadata_api |
 | [Secure High-Resolution ISAC via Multi-Layer Intelligent Metasurfaces: A Layered Optimization Framework](https://arxiv.org/abs/2602.15209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SE-EE Tradeoff in Pinching-Antenna Systems: Waveguide Multiplexing or Waveguide Switching?](https://arxiv.org/abs/2601.04844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Seeing No Evil: Blinding Large Vision-Language Models to Safety Instructions via Adversarial Attention Hijacking](https://arxiv.org/abs/2604.10299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SE-EE Tradeoff in Pinching-Antenna Systems: Waveguide Multiplexing or Waveguide Switching?](https://doi.org/10.1109/tvt.2026.3738687) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SegMate: Asymmetric Attention-Based Lightweight Architecture for Efficient Multi-Organ Segmentation](https://arxiv.org/abs/2602.23903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Selective Knowledge Control for Continual Learning of GUI Agents over Application Streams](https://arxiv.org/abs/2609.06530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Self-Geometry: GT-Free and Plug-and-Play Test-Time Adaptation for Geometrically Consistent 3D Vision Foundation Models](https://arxiv.org/abs/2608.10708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -173,14 +173,14 @@
 | [Singularities in Multi-Objective Optimization and their Crossing during Continuation](https://arxiv.org/abs/2607.02803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Skill-Decoupled On-Policy Expert Distillation for Unified Vision-Language Models](https://arxiv.org/abs/2610.22217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SkillFormer: Skill-Decomposed Adaptation for Audio Language Models](https://arxiv.org/abs/2610.07533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SkillMOO: Multi-Objective Optimization of Agent Skills for Software Engineering](https://doi.org/10.1145/3832783.3834550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SkillMOO: Multi-Objective Optimization of Agent Skills for Software Engineering](https://doi.org/10.1145/3832783.3834550) | 2026 | Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SLAM-AGS: Slide-Label Aware Multi-Task Pretraining Using Adaptive Gradient Surgery in Computational Cytology](https://doi.org/10.1109/isbi61048.2026.11515859) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SliMOO: Interpretable Multi-Objective Evolutionary Search for LLM Depth Pruning](https://arxiv.org/abs/2610.27812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SMOG: Scalable Meta-Learning for Multi-Objective Bayesian Optimization](https://arxiv.org/abs/2601.22131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SMR: Scheduler with Multi-Channel Map-Encoded Reinforcement Learning for Radio Telescopes](https://arxiv.org/abs/2606.27021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SMR: Scheduler with Multi-Channel Map-Encoded Reinforcement Learning for Radio Telescopes](https://doi.org/10.3847/1538-3881/ae7c6a) | 2026 | The Astronomical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Socratic-SWE: Self-Evolving Coding Agents via Trace-Derived Agent Skills](https://arxiv.org/abs/2606.07412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Soft Spatial Reasoning](https://arxiv.org/abs/2609.38717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Some properties of sets, functions, and multi-objective optimization problems using p-convexity](https://arxiv.org/abs/2604.09882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Some properties of sets, functions, and multi-objective optimization problems using p-convexity](https://doi.org/10.1080/02331934.2026.2695730) | 2026 | Optimization | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sparse Phase Ansatzes for Resource-Efficient Qudit State Preparation via the SNAP-Displacement Protocol](https://arxiv.org/abs/2603.12203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpatialPC: Deep Computation with Sublinear Local Credit Propagation](https://arxiv.org/abs/2610.36139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatiotemporal Continual Federated Learning for Agentic Multi-UAV Edge Networks: Mitigating Catastrophic Forgetting](https://arxiv.org/abs/2601.21861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| Continual Unsupervised Disentangling of Self-Organizing Representations | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
+| [Contrastive Continuity on Augmentation Stability Rehearsal for Continual Self-Supervised Learning](https://openaccess.thecvf.com/content/ICCV2023/html/Cheng_Contrastive_Continuity_on_Augmentation_Stability_Rehearsal_for_Continual_Self-Supervised_Learning_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [COOM: A game benchmark for continual reinforcement learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/d61d9f4fe4357296cb658795fd7999f0-Abstract-Datasets_and_Benchmarks.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| Cross-Modal Alternating Learning with Task-Aware Representations for Continual Learning | 2023 | ACM MM | A | A&#42; | Candidate | curated_label |
+| [DDGR: Continual Learning with Deep Diffusion-based Generative Replay](https://proceedings.mlr.press/v202/gao23e.html) | 2023 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| Decorate the Newcomers: Visual Domain Prompt for Continual Test Time Adaptation | 2023 | AAAI | A | A&#42; | Candidate | curated_label |
+| [Decoupling Learning and Remembering: A Bilevel Memory Framework With Knowledge Projection for Task-Incremental Learning](https://openaccess.thecvf.com/content/CVPR2023/html/Sun_Decoupling_Learning_and_Remembering_A_Bilevel_Memory_Framework_With_Knowledge_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Direct preference optimization: Your language model is secretly a reward model](https://proceedings.neurips.cc/paper_files/paper/2023/hash/a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Does Continual Learning Meet Compositionality? New Benchmarks and An Evaluation Framework](https://proceedings.neurips.cc/paper_files/paper/2023/hash/6a42b45af2b72e6e5b5e3a6fe695809f-Abstract-Datasets_and_Benchmarks.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [DSI++: Updating Transformer Memory with New Documents](https://aclanthology.org/2023.emnlp-main.510) | 2023 | EMNLP | B | A&#42; | Candidate | curated_label |
@@ -197,10 +204,3 @@
 | [Continual Adaptation of Visual Representations via Domain Randomization and Meta-learning](https://openaccess.thecvf.com/content/CVPR2021/html/Volpi_Continual_Adaptation_of_Visual_Representations_via_Domain_Randomization_and_Meta-Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Auxiliary Task Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/68331ff0427b551b68e911eebe35233b-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Learning by Using Information of Each Class Holistically](https://doi.org/10.1609/aaai.v35i9.16952) | 2021 | AAAI | A | A&#42; | Metadata verified | metadata_api |
-| [Continual Learning for Image-Based Camera Localization](https://openaccess.thecvf.com/content/ICCV2021/html/Wang_Continual_Learning_for_Image-Based_Camera_Localization_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual Learning for Task-oriented Dialogue System with Iterative Network Pruning, Expanding and Masking](https://arxiv.org/abs/2107.08173) | 2021 | ACL | A | A&#42; | Metadata verified | curated_label |
-| [Continual Learning in Recurrent Neural Networks](https://arxiv.org/abs/2006.12109) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Continual Learning in Task-Oriented Dialogue Systems](https://arxiv.org/abs/2012.15504) | 2021 | EMNLP | B | A&#42; | Metadata verified | curated_label |
-| [Continual Learning in the Teacher-Student Setup: Impact of Task Similarity](https://proceedings.mlr.press/v139/lee21e.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual Learning on Noisy Data Streams via Self-Purified Replay](https://openaccess.thecvf.com/content/ICCV2021/html/Kim_Continual_Learning_on_Noisy_Data_Streams_via_Self-Purified_Replay_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual Learning via Bit-Level Information Preserving](https://openaccess.thecvf.com/content/CVPR2021/html/Shi_Continual_Learning_via_Bit-Level_Information_Preserving_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

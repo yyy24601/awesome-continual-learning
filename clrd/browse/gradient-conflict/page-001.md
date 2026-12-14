@@ -56,6 +56,7 @@
 | [Reward-free Alignment for Conflicting Objectives](https://proceedings.mlr.press/v306/chen26bl.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Safety-Utility Conflicts Are Not Global: Surgical Alignment via Head-Level Diagnosis](https://doi.org/10.18653/v1/2026.acl-long.340) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Scalable Multi-Task Low-Rank Model Adaptation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/791de7c35bb49cfca56744e67f90eef4-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Seeing No Evil: Blinding Large Vision-Language Models to Safety Instructions via Adversarial Attention Hijacking](https://doi.org/10.18653/v1/2026.acl-long.833) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SIMS: Scale-Invariant Merit-Function-Based Scalarization for Multi-Task Learning](https://doi.org/10.1145/3770855.3818042) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SORA: Free Second-Order Attacks in Fast Adversarial Training](https://proceedings.mlr.press/v306/teymourian26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Sparse Tokens Suffice: Jailbreaking Audio Language Models via Token-Aware Gradient Optimization](https://proceedings.mlr.press/v306/fang26r.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [A Decomposition-Based Framework for Joint Optimization and Spatial Packaging of Interconnected Systems with Physical Interactions](https://arxiv.org/abs/2607.06087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A distributed motion planning approach to cooperative underwater acoustic source tracking](https://doi.org/10.1016/j.oceaneng.2025.123305) | 2026 | Ocean Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adjoint inverse design of microresonator frequency combs](https://arxiv.org/abs/2605.23688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Advanced Materials for Automotive Braking Systems: A Critical Review](https://doi.org/10.30939/ijastech..2030882) | 2026 | International Journal of Automotive Science And Technology | — | — | Metadata verified | metadata_api |

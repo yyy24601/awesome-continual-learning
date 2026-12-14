@@ -78,6 +78,7 @@
 | [Saliency-Aware Model Merging](https://proceedings.mlr.press/v306/park26l.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Self-Soupervision: Cooking Model Soups without Labels](https://proceedings.mlr.press/v306/fuller26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Sharpness-aware Model Merging with Salience Recovery for LLM-based Cross-Domain Sequential Recommendation](https://doi.org/10.1145/3770855.3817945) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Sparsity Curse: Understanding RLVR Model Parameter Space from Model Merging](https://doi.org/10.1145/3770855.3817679) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SSR-Merge: Subspace Signal Routing for Training-Free LoRA Merging in Diffusion Models](https://proceedings.mlr.press/v306/wei26e.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [SyMerge: From Non-Interference to Synergistic Merging via Single-Layer Adaptation](https://proceedings.mlr.press/v306/jung26f.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Token-Level LLM Collaboration via FusionRoute](https://proceedings.mlr.press/v306/xiong26p.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [To Each (Textual Sequence) Its Own: Improving Memorized-Data Unlearning in Large Language Models](https://proceedings.mlr.press/v235/barbulescu24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Towards Diverse Device Heterogeneous Federated Learning via Task Arithmetic Knowledge Integration](https://proceedings.neurips.cc/paper_files/paper/2024/hash/e6d1d6195f6f3e32a930643e0ef46332-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Training-Free Model Merging for Multi-target Domain Adaptation](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6399_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Training-Free Pretrained Model Merging](https://openaccess.thecvf.com/content/CVPR2024/html/Xu_Training-Free_Pretrained_Model_Merging_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

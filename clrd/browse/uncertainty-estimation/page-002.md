@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Accuracy, confidence calibration, and discrimination of multimodal AI models on dental practical examination items](https://doi.org/10.1007/s10266-026-01632-9) | 2026 | Odontology | — | — | Metadata verified | metadata_api |
+| [Accurate and Efficient Hybrid-Ensemble Atmospheric Data Assimilation in Latent Space with Uncertainty Quantification](https://arxiv.org/abs/2603.04395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accurate and Reliable Uncertainty Estimates for Deterministic Predictions Extensions to Under and Overpredictions](https://arxiv.org/abs/2604.08755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accurate Battery Health Estimation with Uncertainty Awareness](https://arxiv.org/abs/2612.17076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ACE: Adaptive Calibration-Free Expert Skipping for MoE-based LLMs](https://arxiv.org/abs/2609.05228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Comparison of Uncertainty in AI and Dynamical Climate Ensembles](https://arxiv.org/abs/2611.31064) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Bayesian Scattering: A Principled Baseline for Uncertainty on Image Data](https://arxiv.org/abs/2603.20908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Semiparametric Regression for Count Data Using Zero Altered Moment Models](https://arxiv.org/abs/2611.17518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Transformer for Probabilistic Load Forecasting in Smart Grids](https://arxiv.org/abs/2603.07899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian uncertainty estimation improves clinical decision making in medical AI agents](https://arxiv.org/abs/2607.20582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Believe Your Model: Distribution-Guided Confidence Calibration](https://arxiv.org/abs/2603.03872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Large Language Models for Linguistic Annotation](https://arxiv.org/abs/2611.21291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
