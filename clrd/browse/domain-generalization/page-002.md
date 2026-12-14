@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VISTA: Visually Guided Acoustic Transfer Filtering for 360-Degree Video-to-Spatial-Audio Generation](https://doi.org/10.1109/tpami.2026.3761821) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
+| [Diff9D: Diffusion-Based Domain-Generalized Category-Level 9-DoF Object Pose Estimation](https://doi.org/10.1109/tpami.2025.3552132) | 2025 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GeneralizeFormer: Layer-Adaptive Model Generation across Test-Time Distribution Shifts](https://doi.org/10.1109/wacv61041.2025.00638) | 2025 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Seen Bounds: Class-Centric Polarization for Single-Domain Generalized Deep Metric Learning](https://doi.org/10.1016/j.patcog.2026.114746) | 2027 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Advancing federated domain generalization in ophthalmology: Vision enhancement and consistency assurance for multicenter fundus image segmentation](https://doi.org/10.1016/j.patcog.2025.111993) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
@@ -81,11 +83,11 @@
 | [A Nepali-Accented English Evaluation Dataset for Automatic Speech Recognition](https://doi.org/10.3126/east.v2i1.98619) | 2026 | Everest Advances in Science and Technology | — | — | Metadata verified | metadata_api |
 | [A New Dataset and Framework for Robust Road Surface Classification via Camera-IMU Fusion](https://arxiv.org/abs/2601.20847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An FPCA-enhanced Ensemble Learning Framework for Photometric Identification of Type Ia Supernovae](https://doi.org/10.3847/1538-4357/ae677b) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Anomaly-Aware Vision-Language Adapters for Zero-Shot Anomaly Detection](https://arxiv.org/abs/2605.12069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Anomaly-Aware Vision-Language Adapters for Zero-Shot Anomaly Detection](https://doi.org/10.1109/icip61757.2026.11629903) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Any2Poster: Any-Source Poster Generation Across Modalities and Domains](https://arxiv.org/abs/2606.02915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Any Resolution Any Geometry: From Multi-View To Multi-Patch](https://arxiv.org/abs/2603.03026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Any to Full: Prompting Depth Anything for Depth Completion in One Stage](https://arxiv.org/abs/2603.05711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Apnea Burden-Guided Framework: Enhancing Out-of-Distribution Generalization in PPG-Based Sleep Apnea Characterization](https://arxiv.org/abs/2608.12229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Apnea Burden-Guided Framework: Enhancing Out-of-Distribution Generalization in PPG-Based Sleep Apnea Characterization](https://doi.org/10.1109/access.2026.3727753) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Pre-Specified Construction-Confirmation Test of Operation-Level Causal Transfer Across Finite Isomorphic Symbolic Domains](https://arxiv.org/abs/2608.15809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AR-CoPO: Align Autoregressive Video Generation with Contrastive Policy Optimization](https://arxiv.org/abs/2603.17461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Real-World CAD Segmentation Benchmark: Comparing Rule-Based and Learning-Based Approaches through Hole Detection](https://arxiv.org/abs/2610.13466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -93,9 +95,7 @@
 | [Are We Making Progress in Multimodal Domain Generalization? A Comprehensive Benchmark Study](https://arxiv.org/abs/2605.06643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Argos: Adapt Rich Geometric Priors for Generalizable Online Scene-Change-Detection](https://arxiv.org/abs/2610.10181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Argument Structure Prediction in Online Conversations: A Comparative Study of Modeling Paradigms and Task Architectures](https://arxiv.org/abs/2609.39225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ARM: Role-Conditioned Neuron Transplantation for Training-Free Generalist LLM Agent Merging](https://arxiv.org/abs/2601.07309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artificial Intelligence in Social Media: Deep Learning Architectures, Transfer Learning, and Class Imbalance in Misinformation Detection](https://doi.org/10.48175/ijarsct-41812) | 2026 | International Journal of Advanced Research in Science Communication and Technology | — | — | Metadata verified | metadata_api |
-| [A Scalable Cross-Domain Event Extraction System via a Unified Generative Training Framework](https://arxiv.org/abs/2608.23261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASCoR: Asymmetric Semantic-Spatial Learning for Remote Sensing Domain Generalization](https://arxiv.org/abs/2611.03382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Self-supervised Temporal Deep Learning Framework with Diffusion-based Rebalancing and Causal Explainability for Student Performance Prediction in Learning Analytics](https://doi.org/10.22266/ijies2026.1130.68) | 2026 | International Journal of Intelligent Engineering and Systems | — | — | Metadata verified | metadata_api |
 | [ASKD-Whisper: Adaptive Self-knowledge Distillation for Efficient and Low-Latency Automatic Speech Recognition](https://arxiv.org/abs/2601.19919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

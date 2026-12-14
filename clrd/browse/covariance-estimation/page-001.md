@@ -64,7 +64,7 @@
 | [Algebraic Diversity: Group-Theoretic Spectral Estimation from Single Observations](https://arxiv.org/abs/2604.03634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Algorithms with Polynomially-Improved Approximation Factors for the $2 \rightarrow q$ Norm, and Applications](https://arxiv.org/abs/2605.25303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analytical method for computing the covariance matrix of cosmic shear two-point correlation function](https://arxiv.org/abs/2605.16186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A new class of functional conditional autoregressive models](https://arxiv.org/abs/2605.22595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A new class of functional conditional autoregressive models](https://doi.org/10.1093/biomet/asag040) | 2026 | Biometrika | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Isotropic Approach to Efficient Uncertainty Quantification with Gradient Norms](https://arxiv.org/abs/2603.29466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anomalous Sound Detection Using Separation Features and Paired-Mixture Representation Learning](https://arxiv.org/abs/2611.17895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARC: Adaptive Robust Joint State and Covariance Estimation](https://arxiv.org/abs/2606.20428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

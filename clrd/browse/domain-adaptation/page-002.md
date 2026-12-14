@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unsupervised Domain Adaptation for Semantic Segmentation of NIR Images through Generative Latent Search](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/6124_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Bridging Theory and Algorithm for Domain Adaptation](https://proceedings.mlr.press/v97/zhang19i.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Category Anchor-Guided Unsupervised Domain Adaptation for Semantic Segmentation](https://proceedings.neurips.cc/paper_files/paper/2019/hash/6da9003b743b65f4c0ccd295cc484e57-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Domain Agnostic Learning with Disentangled Representations](https://proceedings.mlr.press/v97/peng19b.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -33,6 +34,7 @@
 | [Video Object Segmentation under Aquatic Domain Shift: A Diagnostic Benchmark and Restoration Adapter](https://doi.org/10.1016/j.patcog.2026.115218) | 2027 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive and Balanced Re-initialization for Long-timescale Continual Test-time Domain Adaptation](https://doi.org/10.1109/icassp55912.2026.11462309) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Dual-Teacher Distillation with Subnetwork Rectification for Bridging Semantic Gaps in Black-Box Domain Adaptation](https://doi.org/10.1109/tcsvt.2026.3745811) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ARFT-Transformer: Modeling Metric Dependencies for Cross-Project Aging-Related Bug Prediction](https://doi.org/10.1016/j.jss.2026.112795) | 2026 | Journal of Systems and Software | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ARKG: Adversarially Residual Knowledge Generalization to Open-Set Domain Adaptation](https://doi.org/10.1109/tnnls.2026.3703349) | 2026 | TNNLS | B | — | Metadata verified | metadata_api |
 | [Attention Residual Fusion Network with Contrast for Source-free Domain Adaptation](https://doi.org/10.1109/tcsvt.2025.3626247) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bridging the synthetic-to-real gap in quantitative MRI mapping via frequency-guided domain adaptation](https://doi.org/10.1016/j.patcog.2026.114135) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
@@ -163,14 +165,13 @@
 | [Anatomy-Anchored Self-Supervision: Distilling Vision Foundation Models for Invariant Ultrasound Representation](https://arxiv.org/abs/2605.25402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anatomy-Aware Unsupervised Detection and Localization of Retinal Abnormalities in Optical Coherence Tomography](https://arxiv.org/abs/2604.22139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Efficient Heterogeneous Co-Design for Fine-Tuning on a Single GPU](https://doi.org/10.1145/3770743.3804125) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [An Empirical Study of On-Device Translation for Real-Time Live-Stream Chat on Mobile Devices](https://arxiv.org/abs/2601.02641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Enhanced Source-Free Unsupervised Domain Adaptation Framework for Cross-Dataset EEG Emotion Recognition via Predictive Coding and Test-Time Training](https://arxiv.org/abs/2606.28202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Example for Domain Adaptation Using CycleGAN](https://arxiv.org/abs/2601.08776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Expectation-Maximization Algorithm for Domain Adaptation in Gaussian Causal Models](https://arxiv.org/abs/2601.03459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Exploration-Analysis-Disambiguation Reasoning Framework for Word Sense Disambiguation with Low-Parameter LLMs](https://arxiv.org/abs/2603.05400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Exploration-Analysis-Disambiguation Reasoning Framework for Word Sense Disambiguation with Low-Parameter LLMs](https://doi.org/10.63317/3oun2fvikwt5) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ANN-Driven Electro-Thermal Degradation Prediction of Electric Vehicle Lithium-Ion Battery Packs Under High C-Rate Fast Charging](https://doi.org/10.3390/batteries12120551) | 2026 | Batteries | — | — | Metadata verified | metadata_api |
 | [Annular liquid jets: exact constraint absorption and finite-time loss of global admissibility](https://doi.org/10.1063/5.0355839) | 2026 | Physics of Fluids | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [An Underexplored Frontier: Large Language Models for Rare Disease Patient Education and Communication -- A scoping review](https://arxiv.org/abs/2604.14179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Underexplored Frontier: Large Language Models for Rare Disease Patient Education and Communication -- A scoping review](https://doi.org/10.1109/ichi69079.2026.00254) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Unsupervised Tensor-Based Domain Alignment](https://arxiv.org/abs/2601.18564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AnyGroundBench: A Multi-Domain Adaptation Benchmark for Video Grounding in VLMs](https://arxiv.org/abs/2607.02269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [APRIL: Ambiguity-Aware Expert Routing for Respiratory Sound Domain-Incremental Learning](https://arxiv.org/abs/2610.27942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -180,7 +181,6 @@
 | [Are LLMs Ready for Conflict Monitoring? Empirical Evidence from West Africa](https://arxiv.org/abs/2605.04177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are Pretrained Image Matchers Good Enough for SAR-Optical Satellite Registration?](https://arxiv.org/abs/2604.10217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Researcher&#x27;s Guide to Empirical Risk Minimization](https://arxiv.org/abs/2602.21501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ARFT-Transformer: Modeling Metric Dependencies for Cross-Project Aging-Related Bug Prediction](https://arxiv.org/abs/2601.14731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Robust Unsupervised Domain Adaptation Framework for Medical Image Classification Using RKHS-MMD](https://arxiv.org/abs/2605.03787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Arti-JEPA: Adapting Video World Model to Real-Time MRI of the Vocal Tract for Speech-Production Analysis](https://arxiv.org/abs/2609.09757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AscendKernelGen: A Systematic Study of LLM-Based Kernel Generation for Neural Processing Units](https://arxiv.org/abs/2601.07160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

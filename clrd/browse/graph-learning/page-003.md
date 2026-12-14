@@ -4,8 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Robust Watermark-based Fingerprint Framework for GNNs Ownership Verification](https://arxiv.org/abs/2609.04772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artemis: Anatomy-Resolved inTervention for Eliminating Multimodal NeuroImage confounderS](https://arxiv.org/abs/2606.18287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Articulated-Body Dynamics Network: Dynamics-Grounded Prior for Robot Learning](https://arxiv.org/abs/2603.19078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ArtifactLinker: Linking Scientific Artifacts for Automatic State-of-the-Art Discovery](https://arxiv.org/abs/2605.16902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artificial intelligence-driven personalized cancer therapeutics: from biomarker discovery to precision drug design](https://doi.org/10.3389/fonc.2026.1971509) | 2026 | Frontiers in Oncology | — | — | Metadata verified | metadata_api |
 | [Artificial Intelligence for Spatially Reconfigurable Antennas: Movable, Fluid, and Pinching Antenna Systems](https://arxiv.org/abs/2608.00255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

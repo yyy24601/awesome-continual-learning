@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [XY-Tokenizer: Mitigating the Semantic-Acoustic Conflict in Low-Bitrate Speech Codecs](https://arxiv.org/abs/2506.23325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [You Only Train Once: Differentiable Subset Selection for Omics Data](https://arxiv.org/abs/2512.17678) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-shot Load Forecasting for Integrated Energy Systems: A Large Language Model-based Framework with Multi-task Learning](https://arxiv.org/abs/2502.16896) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D Object Visibility Prediction in Autonomous Driving](https://arxiv.org/abs/2403.03681) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -49,6 +48,7 @@
 | [A Parameter Update Balancing Algorithm for Multi-task Ranking Models in Recommendation Systems](https://arxiv.org/abs/2410.05806) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Physics Informed Neural Network (PINN) Methodology for Coupled Moving Boundary PDEs](https://arxiv.org/abs/2409.10910) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Point-Based Approach to Efficient LiDAR Multi-Task Perception](https://arxiv.org/abs/2404.12798) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ArabFake: A multitask deep learning framework for Arabic fake news Detection, Categorization, and risk prediction](https://doi.org/10.1109/access.2024.3518204) | 2024 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Arcee&#x27;s MergeKit: A Toolkit for Merging Large Language Models](https://arxiv.org/abs/2403.13257) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Self-Supervised Task for Fault Detection in Satellite Multivariate Time Series](https://doi.org/10.5281/zenodo.13885595) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Generative Information Retrieval](https://arxiv.org/abs/2406.01197) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

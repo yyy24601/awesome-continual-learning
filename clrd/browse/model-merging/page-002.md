@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dart: Diversify aggregate-repeat training improves generalization of neural networks](https://openaccess.thecvf.com/content/CVPR2023/papers/Jain_DART_Diversify-Aggregate-Repeat_Training_Improves_Generalization_of_Neural_Networks_CVPR_2023_paper.pdf) | 2023 (hint) | CVPR | A | A&#42; | Candidate | publisher_url_hint |
+| [Explaining landscape connectivity of low-cost solutions for multilayer nets](https://proceedings.neurips.cc/paper_files/paper/2019/file/46a4378f835dc8040c8057beb6a2da52-Paper.pdf) | 2019 (hint) | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [Going beyond linear mode connectivity: The layerwise linear feature connectivity](https://papers.nips.cc/paper_files/paper/2023/file/bf3ee5a5422b0e2a88b0c9c6ed3b6144-Paper-Conference.pdf) | 2023 (hint) | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [Loss Surfaces, Mode Connectivity, and Fast Ensembling of DNNs](https://papers.nips.cc/paper_files/paper/2018/file/be3087e74e9100d4bc4c6268cdbe8456-Paper.pdf) | 2018 (hint) | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [Mean teachers are better role models: Weight-averaged consistency targets improve semi-supervised deep learning results](https://proceedings.neurips.cc/paper_files/paper/2017/file/68053af2923e00204c3ca7c6a3150cf7-Paper.pdf) | 2017 (hint) | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
@@ -37,8 +39,6 @@
 | [Anthropogenic Regional Adaptation in Multimodal Vision-Language Model](https://arxiv.org/abs/2604.11490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anytime Pretraining: Horizon-Free Learning-Rate Schedules with Weight Averaging](https://arxiv.org/abs/2602.03702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are we Merging the Right Models? Impact of Expert Training Duration on Model Merging for LLMs](https://arxiv.org/abs/2607.11997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ARM: Role-Conditioned Neuron Transplantation for Training-Free Generalist LLM Agent Merging](https://arxiv.org/abs/2601.07309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Single Suffix to Break Them All: Basin-Aware Jailbreaks for Merged Model Families](https://arxiv.org/abs/2608.26506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Spectral Framework for Universal Proxy Regularization in Model Merging](https://arxiv.org/abs/2611.17728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymmetric Collapse in Model Merging: When Refusal Overwrites Recognition](https://arxiv.org/abs/2607.27240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Athena-Brain Technical Report: An Efficient Robot Brain for General Intelligence and Embodied Interaction](https://arxiv.org/abs/2607.18985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

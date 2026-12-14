@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Human-Centered Privacy Approach (HCP) to AI](https://doi.org/10.1007/978-981-97-8440-0_116-1) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [AI-Based Smart Traffic Management Using Computer Vision and Deep Reinforcement Learning: A Review of Intelligent Transportation Systems, Traffic Prediction, and Adaptive Signal Control](https://doi.org/10.5281/zenodo.25036267) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [AIDAS: Toward an Adaptive, Privacy-Preserving and Explainable Network Intrusion Detection System - Architecture and Preliminary Baseline Study](https://doi.org/10.5281/zenodo.25100470) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [AI-Driven Multi-Objective Optimization of Biomass Supply Chains](https://doi.org/10.4018/979-8-2600-1167-6.ch002) | 2026 | Advances in computational intelligence and robotics book series | — | — | Metadata verified | metadata_api |
 | [AI-Driven Network Management: A Systematic Review of Architectures, Applications, Challenges, and Future Research Directions](https://doi.org/10.3390/network6040114) | 2026 | Network | — | — | Metadata verified | metadata_api |
@@ -39,11 +41,10 @@
 | [A Path Integral Surrogate for Multi-Step Gradient Inversion in Federated Learning](https://arxiv.org/abs/2610.03597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Practical Recipe for Semi-Supervised Federated ASR: Online Pseudo-Labels with Server Update Stabilization](https://arxiv.org/abs/2609.25471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Prediction--Correction Analysis of Two-Way Block Splitting in Distributed Learning](https://arxiv.org/abs/2609.27924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Privacy-Preserving Framework Using Remote Data Science for Inter-Institutional Student Retention Prediction](https://arxiv.org/abs/2606.12845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Privacy-Preserving Framework Using Remote Data Science for Inter-Institutional Student Retention Prediction](https://doi.org/10.1109/iri69576.2026.00035) | 2026 | IEEE International Conference on Information Reuse and Integration for Data Science (IRI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Proposed Biomedical Data Policy Framework to Reduce Fragmentation, Improve Quality, and Incentivize Sharing in Indian Healthcare in the era of Artificial Intelligence and Digital Health](https://arxiv.org/abs/2604.11125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ARES: Scalable and Practical Gradient Inversion Attack in Federated Learning through Activation Recovery](https://arxiv.org/abs/2603.17623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ARES: Scalable and Practical Gradient Inversion Attack in Federated Learning through Activation Recovery](https://doi.org/10.1109/sp63933.2026.00181) | 2026 | IEEE Symposium on Security and Privacy (SP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Review of Emerging Technologies for Secure Online Transaction Fraud Detection](https://doi.org/10.5281/zenodo.25084217) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [ARMOR: Adaptive Resilience Against Model Poisoning Attacks in Continual Federated Learning for Mobile Indoor Localization](https://arxiv.org/abs/2603.19594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artificial Intelligence-Driven Cyber Threat Intelligence Fusion and Dynamic Risk Assessment for IoT Security: A Systematic Literature Review](https://doi.org/10.33003/fjs-2026-1023-6727) | 2026 | FUDMA Journal of Sciences | — | — | Metadata verified | metadata_api |
 | [Artificial Intelligence in Cybersecurity: A Comprehensive Review of Emerging Threats, Intelligent Defense Mechanisms, and Future Challenges](https://doi.org/10.70445/gtst.2.6.2026.101-120) | 2026 | Global Trends in Science and Technology | — | — | Metadata verified | metadata_api |
 | [Artificial intelligence in malaria surveillance: promise, pitfalls, and pathways forward](https://doi.org/10.1186/s12936-026-06253-9) | 2026 | Malaria Journal | — | — | Metadata verified | metadata_api |
@@ -51,8 +52,7 @@
 | [A Second Opinion for Every Label: Federated Learning under Client-Specific Label Noise](https://arxiv.org/abs/2611.40390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Secure and Private Distributed Bayesian Federated Learning Design](https://arxiv.org/abs/2602.20003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AS-FedBridge: Pseudo-Spike Bridge Distillation for Heterogeneous ANN-SNN Federated Learning](https://arxiv.org/abs/2608.03324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ASFL: An Adaptive Model Splitting and Resource Allocation Framework for Split Federated Learning](https://arxiv.org/abs/2603.04437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Simulated Federated Analysis of MS-Induced Brain Lesions](https://arxiv.org/abs/2605.08223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Simulated Federated Analysis of MS-Induced Brain Lesions](https://doi.org/10.1109/cbms69103.2026.00235) | 2026 | IEEE 39th International Symposium on Computer-Based Medical Systems (CBMS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Asking the Crowd the Right Question: Bias-Cancelling Weights for Federated Learning](https://arxiv.org/abs/2610.04671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A solvable model for unsupervised federated learning](https://arxiv.org/abs/2606.13045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Assessing the Impacts of Imperfect Datasets on Client Selections in Federated Learning](https://arxiv.org/abs/2608.02250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

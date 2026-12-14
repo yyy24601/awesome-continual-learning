@@ -83,8 +83,6 @@
 | [An Analysis of Multi-Task Architectures for the Hierarchic Multi-Label Problem of Vehicle Model and Make Classification](https://arxiv.org/abs/2603.01746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [APEX: Large-scale Multi-task Aesthetic-Informed Popularity Prediction for AI-Generated Music](https://arxiv.org/abs/2605.03395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Proof-of-Concept Study of Multitask Learning for Cranial Synthetic CT Generation Across Heterogeneous MRI Field Strengths](https://doi.org/10.1002/mp.70429) | 2026 | Medical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [AQIFormer: A Transformer-Based Multi-View Architecture for Cross-City Air Quality Classification](https://doi.org/10.1145/3774521.3774577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ArabFake: A multitask deep learning framework for Arabic fake news Detection, Categorization, and risk prediction](https://doi.org/10.1109/access.2024.3518204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARCADE: A City-Scale Corpus for Fine-Grained Arabic Dialect Tagging](https://arxiv.org/abs/2601.02209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Argus: Metric Panoramic 3D Reconstruction for Indoor Scenes](https://arxiv.org/abs/2606.30047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Scalable Multi Task Learning Framework for Modeling Demographic Disagreements in Annotation Tasks](https://arxiv.org/abs/2611.21458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [From Boundaries to Semantics: Prompt-Guided Multi-Task Learning for Petrographic Thin-section Segmentation](https://arxiv.org/abs/2604.14805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Images to Decisions: Assistive Computer Vision for Non-Metallic Content Estimation in Scrap Metal](https://arxiv.org/abs/2602.07062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Monolingual to Multilingual: Evaluating Mamba for ASR in South African Languages](https://arxiv.org/abs/2607.01502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Shots to Rallies to Sets: Hierarchy-Aligned Multi-Task Learning for Next-Shot Prediction in Racket Sports](https://arxiv.org/abs/2611.15529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Sparse Decisions to Dense Reasoning: A Multi-attribute Trajectory Paradigm for Multimodal Moderation](https://arxiv.org/abs/2602.02536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

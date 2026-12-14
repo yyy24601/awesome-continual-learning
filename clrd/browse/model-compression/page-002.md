@@ -4,19 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AngelSlim: A more accessible, comprehensive, and efficient toolkit for large model compression](https://arxiv.org/abs/2602.21233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Angular Conditional Distillation: Overcoming Classifier Geometry Mismatch](https://arxiv.org/abs/2611.23941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An LLM-Guided Query-Aware Inference System for GNN Models on Large Knowledge Graphs](https://doi.org/10.1109/icde65706.2026.00128) | 2026 | IEEE 42nd International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Answer First, Reason Later: Aligning Search Relevance via Mode-Balanced Reinforcement Learning](https://arxiv.org/abs/2602.10006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Answer-then-Edit: Reasoning Skeleton Editing for Anti-Distillation with Preserved Utility](https://arxiv.org/abs/2607.20440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Antidistillation is Cheap: Lightweight Distillation-Resistance via Stylistic Corruption](https://arxiv.org/abs/2611.17772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Anti-Shortcut Distillation via Temporal Negative Knowledge Transfer](https://arxiv.org/abs/2608.11789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [APQF: Agentic Profiling-Guided Structured Pruning and Mixed-Precision Quantization with Adaptive Fine-Tuning](https://arxiv.org/abs/2608.05499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [APRIL-MedSeg: A Modular Medical Image Segmentation Toolbox Embracing Modern Paradigms](https://arxiv.org/abs/2606.30577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Prompt-Aware Structuring Framework for Reliable Reuse of AI-Generated Content in the Agentic Web](https://doi.org/10.1145/3774905.3795092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Public Theory of Distillation Resistance via Constraint-Coupled Reasoning Architectures](https://arxiv.org/abs/2603.25022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Replicability Study of XTR](https://arxiv.org/abs/2605.00646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Reproducible, License-Aware Distillation Recipe for CPUDeployable Safety Classification](https://arxiv.org/abs/2608.21570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARIA: Adaptive Region-Based Importance Allocation for Conditional Diffusion Distillation](https://arxiv.org/abs/2606.23898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARKD: Adaptive Reinforcement Learning-Guided Bidirectional KL Divergence Distillation for Text Generation](https://arxiv.org/abs/2606.29869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AROMMA: Unifying Olfactory Embeddings for Single Molecules and Mixtures](https://arxiv.org/abs/2601.19561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artificial intelligence-driven HYCON-RelAQS framework for robust image object detection in complex scenes](https://doi.org/10.1007/s42452-026-09976-1) | 2026 | Discover Applied Sciences | — | — | Metadata verified | metadata_api |
 | [Artificial Structure Function Search: Preserving Artificial Functional Connectivity for Structured Pruning](https://arxiv.org/abs/2609.24401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ArtisanCAD: An Industrial-Level CAD Agent with Expert-Grounded Knowledge Distillation](https://arxiv.org/abs/2607.05750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

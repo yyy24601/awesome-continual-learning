@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Conditional disentangled information bottleneck for multi-view molecular graph representation learning](https://doi.org/10.1016/j.eswa.2026.133312) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Federated Domain‐Invariant Meta‐Hypernetworks for Zero‐Shot Cross‐Domain Spatiotemporal Forecasting](https://doi.org/10.1111/exsy.70526) | 2026 | Expert Systems | C | — | Metadata verified | metadata_api |
 | [IBCapsNet: Information Bottleneck Capsule Network for Noise-Robust Representation Learning](https://doi.org/10.1109/lsp.2026.3675909) | 2026 | IEEE Signal Processing Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Information Bottleneck-Guided Heterogeneous Graph Learning for Interpretable Neurodevelopmental Disorder Diagnosis](https://doi.org/10.1016/j.neucom.2026.133721) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -35,7 +36,6 @@
 | [A Real-Time Privacy-Preserving Behavior Recognition System via Edge-Cloud Collaboration](https://arxiv.org/abs/2601.22938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are Hypergraph Benchmarks Truly Higher Order? An Information Theoretic Evaluation](https://arxiv.org/abs/2612.10327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artificial Agency Program: Curiosity, compression, and communication in agents](https://arxiv.org/abs/2602.24100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ArtNet: A JEPA-Like Articulatory Predictive Framework for Robust Zero-Shot Phoneme Recognition](https://arxiv.org/abs/2606.16595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASSS: A Differentiable Adversarial Framework for Task-Aware Data Reduction](https://arxiv.org/abs/2601.02081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Learn-to-Compute Paradigms for Rate-Distortion-Type Problems](https://arxiv.org/abs/2607.05417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymmetric Generative Recommendation via Kronecker Residual Bridge and Multi-Faceted Hierarchical Quantization](https://arxiv.org/abs/2605.14512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

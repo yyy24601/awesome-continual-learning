@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PolicyFlow: Policy Optimization with Continuous Normalizing Flow in Reinforcement Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/1529a05fdff470f4e7c239c80d85e28e-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Positive-Unlabeled Reinforcement Learning Distillation for On-Premise Small Models](https://proceedings.mlr.press/v306/kou26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Pragma-VL: Towards a Pragmatic Arbitration of Safety and Helpfulness in MLLMs](https://proceedings.iclr.cc/paper_files/paper/2026/hash/4054556fcaa934b0bf76da52cf4f92cb-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Predicting LLM Output Length via Entropy-Guided Representations](https://proceedings.iclr.cc/paper_files/paper/2026/hash/6eee1da520ac78c56f3a3e0353a5da34-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Principled Fast and Meta Knowledge Learners for Continual Reinforcement Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/2230ffcd5da10015ce0c6ce588fc2936-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -165,6 +167,7 @@
 | [Variational Autoencoder for Deep Learning of Images, Labels and Captions](https://proceedings.neurips.cc/paper_files/paper/2016/hash/eb86d510361fc23b59f18c1bc9802cc6-Abstract.html) | 2016 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Action-Conditional Video Prediction using Deep Networks in Atari Games](https://proceedings.neurips.cc/paper_files/paper/2015/hash/6ba3af5d7b2790e73f0de32e5c8c1798-Abstract.html) | 2015 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [AION: Aerial Indoor Object-Goal Navigation Using Dual-Policy Reinforcement Learning](https://doi.org/10.1109/iros61738.2026.11776698) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [APEX: Learning Adaptive High-Platform Traversal for Humanoid Robots](https://doi.org/10.1109/iros61738.2026.11777431) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Equilibrium between Feasible Zone and Uncertain Model in Safe Exploration](https://doi.org/10.1109/tpami.2026.3669907) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Advanced Scheduling Strategies for Distributed Quantum Computing Jobs](https://doi.org/10.1016/j.comnet.2026.112622) | 2026 | Computer Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Agile and Generalized Legged Locomotion via Attention-Based Neural Map Encoding](https://doi.org/10.1109/tro.2026.3742243) | 2026 | IEEE Transactions on Robotics | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [A Cognitive Framework for Autonomous Agents: Toward Human-Inspired Design](https://arxiv.org/abs/2601.16648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Collaborative Safety Shield for Safe and Efficient CAV Lane Changes in Congested On-Ramp Merging](https://doi.org/10.1109/iv66570.2026.11623996) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Comparison of Heuristic, Human-Sensitive, and Self-Play DRL Policies in Human-Agent Teaming](https://arxiv.org/abs/2611.23747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Controlled Study of Double DQN and Dueling DQN Under Cross-Environment Transfer](https://arxiv.org/abs/2602.09810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Acquiring Human-Like Data-Efficient Mechanics Prediction from Deep Reinforcement Learning](https://doi.org/10.1016/j.jmps.2026.106897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Action-Graph Policies: Learning Action Co-dependencies in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2602.17009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

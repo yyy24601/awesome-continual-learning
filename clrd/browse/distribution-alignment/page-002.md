@@ -88,7 +88,7 @@
 | [A new Geometric Setting for the Analysis of Partial Differential Equations](https://arxiv.org/abs/2608.18137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An exact and fast solution of the inverse Regularized Optimal Transport problem](https://arxiv.org/abs/2609.01278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An example of an optimal transport map on a sphere](https://arxiv.org/abs/2608.15021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An LLM-based Two-Stage Transformer Framework for Cross-Domain Bearing Fault Diagnosis with Limited Data](https://arxiv.org/abs/2606.24459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An LLM-based Two-Stage Transformer Framework for Cross-Domain Bearing Fault Diagnosis with Limited Data](https://doi.org/10.1109/aim65483.2026.11658248) | 2026 | IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Annealed Sinkhorn with Momentum: Certified Unregularized Optimal Transport in Linear Memory](https://arxiv.org/abs/2609.33814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Nonlinear Filtering Model of Cross-Frequency Coupling (CFC)](https://arxiv.org/abs/2612.15774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Optimal Transportation Approach for Improved Confidence Intervals](https://arxiv.org/abs/2606.22008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

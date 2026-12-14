@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A2I-VLA: A Two-Stage Vision-Language-Action model with Semantic-Physical Alignment and Integration](https://arxiv.org/abs/2611.29279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Backbone Benchmarking Study on Self-supervised Learning as a Auxiliary Task with Texture-based Local Descriptors for Face Analysis](https://doi.org/10.1007/s42979-026-04871-3) | 2026 | SN Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Basin-Selection Perspective on Grokking via Singular Learning Theory](https://arxiv.org/abs/2603.01192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Biased Nonnegative Block Term Tensor Decomposition Model for Dynamic QoS Prediction](https://doi.org/10.1109/iccea69962.2026.11743575) | 2026 | 7th International Conference on Computer Engineering and Application (ICCEA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accelerated Full Waveform Inversion by Deep Compressed Learning](https://doi.org/10.3390/s26061832) | 2026 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accelerating New Product Introduction for Visual Quality Inspection via Few-Shot Diffusion-Based Defect Synthesis](https://arxiv.org/abs/2604.22850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -82,11 +85,9 @@
 | [An Emergent Variance Scale in Learned Representations of QCD Jets](https://arxiv.org/abs/2611.35092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Empirical Study of Handcrafted Feature Learning and Convolutional Neural Networks for Facial Expression Recognition](https://arxiv.org/abs/2607.15288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Energy-Based Perspective on Machine Learning](https://arxiv.org/abs/2611.14383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Enhanced Geometric-Spectral Feature Learning Framework for Airborne Multispectral Point Cloud Classification](https://doi.org/10.1109/tgrs.2026.3739775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Ensembled Latent Factor Model via Differential Evolution and Gradient Descent Optimization](https://arxiv.org/abs/2606.04408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Ensembled Latent Factor Model via Differential Evolution and Gradient Descent Optimization](https://doi.org/10.1109/iccea69962.2026.11743679) | 2026 | 7th International Conference on Computer Engineering and Application (ICCEA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Ensemble Learning Approach towards Waste Segmentation in Cluttered Environment](https://arxiv.org/abs/2602.13681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A neuromorphic model of the insect visual system for natural image processing](https://arxiv.org/abs/2602.06405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An event-based sequence modeling approach to recognizing non-triad chords with oversegmentation minimization](https://arxiv.org/abs/2604.24386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An explainable hybrid deep learning–fuzzy decision framework for human-centered plant stress severity assessment](https://doi.org/10.1007/s10791-026-10562-7) | 2026 | Discover Computing | — | — | Metadata verified | metadata_api |
 | [An Illusion of Unlearning? Assessing Machine Unlearning Through Internal Representations](https://arxiv.org/abs/2604.08271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Improved CNN-LSTM Based Intrusion Detection System for IoT Networks](https://arxiv.org/abs/2606.05776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -97,7 +98,7 @@
 | [An Optimization Framework for Certain Separable Problems using Neural Networks](https://arxiv.org/abs/2606.19720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AnyContrast: Representing Anything with General-Purpose Contrastive Supervision](https://arxiv.org/abs/2612.11604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Any-to-All MRI Synthesis: A Unified Foundation Model for Nasopharyngeal Carcinoma and Its Downstream Applications](https://arxiv.org/abs/2602.08822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Partially Supervised Latent-Space Variational Autoencoder for Generating Neutron Star Equations of State](https://doi.org/10.1088/2632-2153/aea51c) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Partially Supervised Latent-Space Variational Autoencoder for Generating Neutron Star Equations of State](https://doi.org/10.1088/2632-2153/aea51c) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Physically-Grounded Attack and Adaptive Defense Framework for Real-World Low-Light Image Enhancement](https://arxiv.org/abs/2603.14304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A point-based residual Kolmogorov-Arnold network for haemodynamic parameter prediction under variable inflow conditions](https://arxiv.org/abs/2611.39467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Application Research of a Deep Learning Model Integrating CycleGAN and YOLO in PCB Infrared Defect Detection](https://arxiv.org/abs/2601.00237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -111,9 +112,8 @@
 | [ARMA-C3: A Contrastive ARMA Convolutional Framework for Unsupervised and Semi-supervised Classification](https://arxiv.org/abs/2605.25657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ArrowFlow: Hierarchical Machine Learning in the Space of Permutations](https://arxiv.org/abs/2604.04087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Articulation in Prime: Primitive-Based Articulated Object Understanding from a Single Casual Video](https://arxiv.org/abs/2605.18645) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Artificial Intelligence and Symmetries: Learning, Encoding, and Discovering Structure in Physical Data](https://arxiv.org/abs/2602.02351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Artificial Intelligence and Symmetries: Learning, Encoding, and Discovering Structure in Physical Data](https://doi.org/10.1142/s0217751x26300085) | 2026 | International Journal of Modern Physics A | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ASAP: Advancing Medical Volumetric Representation Learning with Anatomy-aware Semantically-adaptive Pre-training](https://arxiv.org/abs/2606.00602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A-SelecT: Automatic Timestep Selection for Diffusion Transformer Representation Learning](https://arxiv.org/abs/2603.25758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASMa: Asymmetric Spatio-temporal Masking for Skeleton Action Representation Learning](https://arxiv.org/abs/2602.06251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Specialized Importance-Aware Quantum Convolutional Neural Network with Ring-Topology (IA-QCNN) for MGMT Promoter Methylation Prediction in Glioblastoma](https://arxiv.org/abs/2604.22877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Spectral Framework for Closed-Form Relative Density Estimation](https://arxiv.org/abs/2605.10668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
