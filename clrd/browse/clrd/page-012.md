@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An Efficient Continual Learning Grasp Detection Method With Lightweight RGB-D Fusion and Automated Data Annotation for Kitchen Waste Sorting](https://doi.org/10.1109/tmech.2025.3650331) | 2026 | IEEE/ASME Transactions on Mechatronics | — | — | Metadata verified | metadata_api |
+| [An Empirical Analysis of Continual Learning for Heterogeneous Medical Visual Question Answering](https://arxiv.org/abs/2607.12048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [An Empirical Study on Stage-Information Interfaces for VLA Fine-Tuning](https://arxiv.org/abs/2607.13605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Impossibility Result for ETF Target Geometry, and an Equinorm Remedy for Imbalanced Analytic Continual Learning](https://arxiv.org/abs/2610.24844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Inclusive and Lightweight Approach to Federated Continual Learning for Cultural Heritage](https://doi.org/10.1109/ieee-ch69852.2026.11780254) | 2026 | IEEE International Conference on Cyber Humanities (IEEE-CH) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Industrial-Scale Insurance LLM Achieving Verifiable Domain Mastery and Hallucination Control without Competence Trade-offs](https://arxiv.org/abs/2603.14463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -30,7 +33,6 @@
 | [A Sensor-Adaptive Incremental Learning Framework for Artifact Detection in Satellite Precipitation Data](https://arxiv.org/abs/2609.01514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Simple Efficiency Incremental Learning Framework via Vision-Language Model with Nonlinear Multi-Adapters](https://arxiv.org/abs/2603.11211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Asking Less, Adapting Better: Feedback-Efficient Test-Time Adaptation for Vision-and-Language Navigation](https://arxiv.org/abs/2610.30643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Ask Only When Needed: Proactive Retrieval from Memory and Skills for Experience-Driven Lifelong Agents](https://arxiv.org/abs/2604.20572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Sovereign, Indic-First, Reasoning Model](https://arxiv.org/abs/2610.15371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Spectral Perspective on Catastrophic Forgetting](https://arxiv.org/abs/2611.38717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Assessing Robustness to Catastrophic Forgetting in Continual Deep Reinforcement Learning for Cyber-Physical Systems](https://doi.org/10.1007/978-3-032-45236-8_34) | 2026 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
@@ -45,17 +47,16 @@
 | [A Thermodynamic Theory of Learning Part II: History-Dependent Reachability and Continual Learning](https://arxiv.org/abs/2602.07950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ATLAS: Adaptive Topological Learning with Abstract Successors for Continual Learning](https://arxiv.org/abs/2608.04334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AtomicVLA: Unlocking the Potential of Atomic Skill Learning in Robots](https://arxiv.org/abs/2603.07648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Attention Retention for Continual Learning with Vision Transformers](https://arxiv.org/abs/2602.05454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AttentionSwitch: Jailbreak Defense for LLMs via Joint Learning of Sparse Attention-Head Selection and Scaling](https://arxiv.org/abs/2611.08752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Attractor Patch Networks: Reducing Catastrophic Forgetting with Routed Low-Rank Patch Experts](https://arxiv.org/abs/2602.06993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Attribution-Based Neuron Utility for Plasticity Restoration in Deep Networks](https://arxiv.org/abs/2605.06834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Attribution-Guided Continual Learning for Large Language Models](https://arxiv.org/abs/2605.05285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [At What Cost? Software Developers&#x27; Well-Being in the Age of GenAI](https://doi.org/10.1145/3803437.3805581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [At What Cost? Software Developers&#x27; Well-Being in the Age of GenAI](https://doi.org/10.1145/3803437.3805581) | 2026 | Proceedings of the 34th ACM International Conference on the Foundations of Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Audio-Visual Continual Test-Time Adaptation without Forgetting](https://doi.org/10.1007/978-3-032-37211-6_28) | 2026 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
 | [Audit Before You Distill: A Controlled Workflow for Reasoning Transfer into Compact Medical Language Models](https://arxiv.org/abs/2610.16713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Audit Before You Merge: Provenance, Probing, and Continual LoRA Composition](https://arxiv.org/abs/2611.10684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Augmenting Attention with Exponentially Decaying Memory Improves Query-Aware KV Sparsity](https://arxiv.org/abs/2605.28640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Augmenting Human Performance with an XR Agent Learning from Online Behavior and BCI Evidence](https://arxiv.org/abs/2608.30369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Augmenting Human Performance with an XR Agent Learning from Online Behavior and BCI Evidence](https://doi.org/10.1145/3830398.3830615) | 2026 | Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A unified foundational framework for knowledge injection and evaluation of Large Language Models in Combustion Science](https://arxiv.org/abs/2603.04452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AutoHebb: Self-Modifying Neural Networks that Zero-Shot Infer and Continually Learn](https://arxiv.org/abs/2610.40757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Automated In-the-Wild Data Collection for Continual AI Generated Image Detection](https://doi.org/10.1145/3810988.3812662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -64,7 +65,6 @@
 | [Autonomous Drift Learning in Data Streams: A Unified Perspective](https://arxiv.org/abs/2605.01295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AutoSkill: Experience-Driven Lifelong Learning via Skill Self-Evolution](https://arxiv.org/abs/2603.01145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Visual Dependence-Aware Framework for Multimodal Unsupervised Continual Post-Training](https://arxiv.org/abs/2608.26095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AWARe: Mitigating Catastrophic Forgetting via Activation-Weighted Adaptive REtention](https://arxiv.org/abs/2608.11758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AXIS: A Growable Community-Driven Data Engine for Scalable Robot Manipulation](https://arxiv.org/abs/2607.21588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Axle Sensor Fusion for Online Continual Wheel Fault Detection in Wayside Railway Monitoring](https://arxiv.org/abs/2602.16101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [BACC: Budget-Aware Calibration and Control for Horizontal Autoscaling](https://arxiv.org/abs/2606.20575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

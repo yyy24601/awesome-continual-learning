@@ -43,7 +43,7 @@
 | [Automatic discovery of optimal meta-solvers for time-dependent nonlinear PDEs](https://doi.org/10.1016/j.jcp.2026.115313) | 2026 | Journal of Computational Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Automatic Generation of Multi-Objective Optimization Benchmark Problems via Evolutionary Algorithms and Large Language Models](https://doi.org/10.1109/cec69861.2026.11727230) | 2026 | IEEE Congress on Evolutionary Computation (CEC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Automatic Testing of Interacting Autonomous Vehicles](https://arxiv.org/abs/2607.12452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automating UI Optimization through Multi-Agentic Reasoning](https://arxiv.org/abs/2602.13126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automating UI Optimization through Multi-Agentic Reasoning](https://doi.org/10.1145/3772318.3791444) | 2026 | Proceedings of the  CHI Conference on Human Factors in Computing Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Autonomous Optimization of Complex Oxides for Thermochemical Fuel Production](https://arxiv.org/abs/2608.06877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoQuREO: A Framework for Automated Quantum Resource Estimation and Optimization](https://arxiv.org/abs/2608.12936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Economic Cost and Disease Impact: Optimization Models for Wolbachia-Based Dengue Control](https://arxiv.org/abs/2601.10967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

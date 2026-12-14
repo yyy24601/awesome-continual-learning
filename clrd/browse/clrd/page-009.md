@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Progressive Memory Banks for Incremental Domain Adaptation](https://openreview.net/forum?id=BkepbpNFwr) | 2019 | ICLR | A | A&#42; | Candidate | curated_label |
+| [Random Path Selection for Incremental Learning](https://arxiv.org/abs/1906.01120) | 2019 | NeurIPS | A | A&#42; | Conflict | curated_label |
+| [RPSNet: Random Path Selection for Incremental Learning](https://arxiv.org/abs/1906.01120) | 2019 | NeurIPS | A | A&#42; | Conflict | curated_label |
 | [A Simple Unified Framework for Detecting Out-of-Distribution Samples and Adversarial Attacks](https://proceedings.neurips.cc/paper_files/paper/2018/hash/abdeb6f575ac5c6676b747bca8d09cc2-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Reinforcement Learning with Complex Synapses](https://proceedings.mlr.press/v80/kaplanis18a.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Differentiable Plasticity: Training Plastic Neural Networks with Backpropagation](https://proceedings.mlr.press/v80/miconi18a.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -147,7 +150,7 @@
 | [Adapting Text LLMs to Speech via Multimodal Depth Up-Scaling](https://doi.org/10.21437/interspeech.2026-2099) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Alleviating Regional Shortcuts for Few-Shot Class-Incremental Learning](https://doi.org/10.1109/tmm.2026.3727872) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Multihead Continual Learning Framework for Fine-Grained Fashion Image Retrieval with Contrastive Learning and Exponential Moving Average Distillation](https://doi.org/10.1109/tmm.2026.3685542) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Stationary (and Therefore Compatible) Representation is All You Need](https://doi.org/10.1109/tpami.2026.3692279) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
+| [A Stationary (and Therefore Compatible) Representation is All You Need](https://doi.org/10.1109/tpami.2026.3692279) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CORAL: Scalable Multi-Task Robot Learning via LoRA Experts](https://doi.org/10.1109/iros61738.2026.11777565) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Data-Free Class-Incremental Gesture Recognition with Prototype-Guided Pseudo Feature Replay](https://doi.org/10.1109/tip.2026.3671627) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generalizable and Adaptive Continual Learning Framework for AI-generated Image Detection](https://doi.org/10.1109/tmm.2026.3651067) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Kaizen: Practical self-supervised continual learning with continual fine-tuning](https://arxiv.org/abs/2303.17235) | 2024 | WACV | — | A | Metadata verified | curated_label |
 | [Lifelong Learning MOS Prediction for Synthetic Speech Quality Evaluation](https://doi.org/10.21437/interspeech.2024-959) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
 | [NTK-Guided Few-Shot Class Incremental Learning](https://doi.org/10.1109/tip.2024.3478854) | 2024 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Online Class-Incremental Learning For Real-World Food Image Classification](https://arxiv.org/abs/2301.05246) | 2024 | WACV | — | A | Metadata verified | curated_label |
-| [PIP: Prototypes-Injected Prompt for Federated Class Incremental Learning](https://doi.org/10.1145/3627673.3679794) | 2024 | CIKM | B | A | Metadata verified | curated_label |
-| [Plasticity-Optimized Complementary Networks for Unsupervised Continual Learning](https://arxiv.org/abs/2309.06086) | 2024 | WACV | — | A | Conflict | curated_label |

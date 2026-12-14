@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards continual reinforcement learning: A review and perspectives](https://arxiv.org/abs/2012.13490) | 2022 | Journal of Artificial Intelligence Research | B | — | Conflict | curated_label |
+| [Continual Few-shot Intent Detection](https://aclanthology.org/2022.coling-1.26/) | 2022 | COLING | B | B | Candidate | curated_label |
+| [Continual Learning in Robotics: Definition, Framework, Learning Strategies, Opportunities and Challenges](https://doi.org/10.1016/j.neunet.2022.02.016) | 2022 | Neural Networks | B | — | Conflict | curated_label |
 | [Efficient Perturbation Inference and Expandable Network for Continual Learning](https://www.sciencedirect.com/science/article/abs/pii/S0893608022004269) | 2022 | Neural Networks | B | — | Candidate | curated_label |
 | [Towards Continual Reinforcement Learning](https://arxiv.org/abs/2012.13490) | 2022 | JAIR | B | — | Conflict | curated_label |
 | [A Biologically Plausible Audio-Visual Integration Model for Continual Learning](https://arxiv.org/abs/2007.08855) | 2021 | IJCNN | C | B | Metadata verified | curated_label |
@@ -201,6 +204,3 @@
 | [An Architecture for Long-Horizon Agents: Levels, Ticks and Cascaded Intelligence](https://arxiv.org/abs/2609.19519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Anchor Behavior, Not Parameters: Rehearsal-Free Continual Learning with a Single Shared Prompt](https://arxiv.org/abs/2611.12777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Anchoring Bias: A Persistent Fairness Backdoor Attack against MLLMs under Continual Learning](https://doi.org/10.1145/3799682.3841079) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [An Efficient Continual Learning Grasp Detection Method With Lightweight RGB-D Fusion and Automated Data Annotation for Kitchen Waste Sorting](https://doi.org/10.1109/tmech.2025.3650331) | 2026 | IEEE/ASME Transactions on Mechatronics | — | — | Metadata verified | metadata_api |
-| [An Empirical Analysis of Continual Learning for Heterogeneous Medical Visual Question Answering](https://arxiv.org/abs/2607.12048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [An Empirical Study on Stage-Information Interfaces for VLA Fine-Tuning](https://arxiv.org/abs/2607.13605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

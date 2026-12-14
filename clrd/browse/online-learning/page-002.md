@@ -52,6 +52,7 @@
 | [A Knowledge-Based Multi-Agent Framework for Security Control Recommendation](https://doi.org/10.1016/j.knosys.2026.116558) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
 | [An Online Machine Learning Multi-resolution Optimization Framework for Energy System Design Limit of Performance Analysis](https://doi.org/10.1016/j.engappai.2026.116080) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | metadata_api |
 | [Online Learning Extreme Learning Machine with Low-Complexity Predictive Plasticity Rule and FPGA Implementation](https://doi.org/10.1016/j.neucom.2026.135019) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Automatic Mind Wandering Detection in Educational Settings: A Systematic Review and Multimodal Benchmarking](https://doi.org/10.1016/j.compedu.2026.105781) | 2027 | Computers &amp;amp; Education | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-Supervised Online Robot-Agnostic Traversability Estimation for Open-World Environments](https://doi.org/10.1109/lra.2026.3753831) | 2027 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ABC: Advantage-Based Control Variates for Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2609.36058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Benchmark Suite for Online Learning of Non-Stationary User Preferences in Recommender Systems](https://arxiv.org/abs/2612.10421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -130,11 +131,10 @@
 | [Attention Head Specialization: Phase Transitions in Sample Complexity](https://arxiv.org/abs/2611.26228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Augur: An Online Learning-based Hardware Data Prefetcher using Reservoir Computing](https://arxiv.org/abs/2611.10929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AUGUSTE: Online-Learning dApp for Predictive URLLC Scheduling](https://doi.org/10.1109/milcom67113.2026.11820190) | 2026 | IEEE Military Communications Conference (MILCOM) | — | — | Metadata verified | metadata_api |
-| [A Universal Policy Wrapper With Guarantees](https://arxiv.org/abs/2611.02888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Universal Policy Wrapper With Guarantees](https://doi.org/10.1109/access.2026.3747895) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Autodeleveraging as Online Learning](https://arxiv.org/abs/2602.15182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoHebb: Self-Modifying Neural Networks that Zero-Shot Infer and Continually Learn](https://arxiv.org/abs/2610.40757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automatic Mind Wandering Detection in Educational Settings: A Systematic Review and Multimodal Benchmarking](https://arxiv.org/abs/2604.09569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Autonomous atomistic-continuum coupling through uncertainty-aware active learning](https://arxiv.org/abs/2610.33272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Autonomous atomistic-continuum coupling through uncertainty-aware active learning](https://doi.org/10.1007/s41939-026-01283-x) | 2026 | Multiscale and Multidisciplinary Modeling, Experiments and Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Background and Overview of the Framework](https://doi.org/10.1017/9781009875325.002) | 2026 | Cambridge University Press eBooks | — | — | Metadata verified | metadata_api |
 | [Backpropagation-Free Local Unsupervised Learning on Recurrent Neural Circuits](https://arxiv.org/abs/2612.12218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bandit Convex Optimization with Gradient Prediction Adaptivity](https://arxiv.org/abs/2605.22191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

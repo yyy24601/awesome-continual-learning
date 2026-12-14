@@ -11,6 +11,7 @@
 | [A Replicability Study of XTR](https://doi.org/10.1145/3805713.3820423) | 2026 | SIGIR | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Attribution-Guided and Coverage-Maximized Pruning for Structural MoE Compression](https://proceedings.mlr.press/v306/ding26q.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A Unified Approach to Interpreting Knowledge Distillation for Large Language Models via Interactions](https://proceedings.mlr.press/v306/wang26gj.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [A Unified Per-Token Gating Family for On-Policy Distillation: FKL/RKL Mixing with Multi-Channel and Bias Coefficients](https://doi.org/10.18653/2026.findings-emnlp.1082) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Next-Token Alignment: Distilling Multimodal Large Language Models via Token Interactions](https://proceedings.mlr.press/v306/chen26gr.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Beyond Student: An Asymmetric Network for Neural Network Inheritance](https://proceedings.iclr.cc/paper_files/paper/2026/hash/661c37f3b098bdee53fd7d9c4ef6964a-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Cross-Modal Knowledge Distillation without Paired Data: Theoretical Foundation and Algorithm](https://proceedings.mlr.press/v306/tran26e.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [A Multi-Sensor Fusion Parking Barrier System with Lightweight Vision on Edge](https://arxiv.org/abs/2603.29126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AnalogDepth: Multi-view Geometry from FPV drones under Analog Video Transmission](https://arxiv.org/abs/2609.24312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Asynchronous Federated Learning Platform for Lung Adenocarcinoma Grading via Foundation Models and Structural Pruning](https://arxiv.org/abs/2611.14590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An efficient hybrid weld seam detection network based on knowledge distillation and model pruning](https://doi.org/10.1088/1361-6501/aeb95d) | 2026 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |

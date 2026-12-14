@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Agentic Federated Learning: The Future of Distributed Training Orchestration](https://arxiv.org/abs/2604.04895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agentic Trust Coordination for Federated Learning through Adaptive Thresholding and Autonomous Decision Making in Sustainable and Resilient Industrial Networks](https://arxiv.org/abs/2603.25334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AgentReputation: A Decentralized Agentic AI Reputation Framework](https://doi.org/10.1145/3803437.3805579) | 2026 | Proceedings of the 34th ACM International Conference on the Foundations of Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Hierarchical Sampling Framework for bounding the Generalization Error of Federated Learning](https://arxiv.org/abs/2605.03499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Human-Centered Privacy Approach (HCP) to AI](https://doi.org/10.1007/978-981-97-8440-0_116-1) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [AI-Based Smart Traffic Management Using Computer Vision and Deep Reinforcement Learning: A Review of Intelligent Transportation Systems, Traffic Prediction, and Adaptive Signal Control](https://doi.org/10.5281/zenodo.25036267) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [AIDAS: Toward an Adaptive, Privacy-Preserving and Explainable Network Intrusion Detection System - Architecture and Preliminary Baseline Study](https://doi.org/10.5281/zenodo.25100470) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -64,31 +68,27 @@
 | [A Survey on Foundation Models for Personalized Federated Intelligence](https://doi.org/10.1145/3844947) | 2026 | CSUR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Survey on Wi-Fi Sensing Generalizability: Taxonomy, Techniques, Datasets, and Future Research Prospects](https://doi.org/10.1109/comst.2026.3670854) | 2026 | IEEE Communications Surveys &amp;amp; Tutorials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Asynchronous Decentralized Federated Learning over Lossy Wireless Links via Reception- and Age-Aware Aggregation](https://arxiv.org/abs/2606.10774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Asynchronous Federated Unlearning with Invariance Calibration for Medical Imaging](https://arxiv.org/abs/2604.26809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Asynchronous Probability Ensembling for Federated Disaster Detection](https://arxiv.org/abs/2604.14450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AsynDBT: Asynchronous Distributed Bilevel Tuning for efficient In-Context Learning with Large Language Models](https://arxiv.org/abs/2602.17694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Asynchronous Probability Ensembling for Federated Disaster Detection](https://doi.org/10.1109/iscc70364.2026.11740103) | 2026 | IEEE Symposium on Computers and Communications (ISCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [AsynDBT: Asynchronous Distributed Bilevel Tuning for efficient In-Context Learning with Large Language Models](https://doi.org/10.1038/s41598-026-39582-5) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Theoretical Framework for Energy-Aware Gradient Pruning in Federated Learning](https://arxiv.org/abs/2603.22465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Trust-Network-Based Federated Learning Framework for Multi-Center Aging Clock Prediction](https://arxiv.org/abs/2609.10108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attention, Anomalies! Handling Attention Layers in Unsupervised Federated Outlier Detection](https://arxiv.org/abs/2608.04753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Auditable Session Admission for Cross-Silo Federated Learning](https://arxiv.org/abs/2607.16559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Auditable Session Admission for Cross-Silo Federated Learning](https://doi.org/10.1109/flics70075.2026.11621917) | 2026 | 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AuditFL: A Contract-Backed Clearing Layer for Open Federated Learning](https://arxiv.org/abs/2610.41278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Control Framework for Gradient Inversion Defense in Federated Learning](https://arxiv.org/abs/2611.32174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Evaluation of Privacy, Explainability, and Operational Efficiency in Federated IoT Cyberthreat Detection](https://doi.org/10.28991/esj-2026-010-06-027) | 2026 | Emerging Science Journal | — | — | Metadata verified | metadata_api |
 | [A Unified Framework for Gradient Aggregation in Multi-Objective Optimization](https://arxiv.org/abs/2605.30452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Framework for Training-Dataset Aggregation and Exact Machine Unlearning via Gibbs Probability Measures](https://arxiv.org/abs/2611.05544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Generalization Framework for Model Merging: Trade-offs, Non-Linearity, and Scaling Laws](https://arxiv.org/abs/2601.21690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [A Unified Masked Jigsaw Puzzle Framework for Vision and Language Models](https://arxiv.org/abs/2601.12051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Mathematical Framework for Distributed Data Fabrics: Categorical Hypergraph Models](https://arxiv.org/abs/2602.14708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified View of Distribution Shift in Machine Learning: From Classical Foundations to Foundation Models](https://arxiv.org/abs/2611.40336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Auto-FL-Research: Agentic Search for Federated Learning Algorithms](https://arxiv.org/abs/2607.01366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated Byzantine-Resilient Clustered Decentralized Federated Learning for Battery Intelligence in Connected EVs](https://arxiv.org/abs/2605.21115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automatic Mind Wandering Detection in Educational Settings: A Systematic Review and Multimodal Benchmarking](https://arxiv.org/abs/2604.09569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automating aggregation strategy selection in federated learning](https://arxiv.org/abs/2604.08056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Autonomous Collaborative Learning Among an Ensemble of Tsetlin Machines with Consensus-Based Inference](https://arxiv.org/abs/2607.20124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Autonomous CSI Prediction Framework for O-RAN-Enabled 5G mmWave Vehicular Networks](https://arxiv.org/abs/2607.21963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Autonomous CSI Prediction Framework for O-RAN-Enabled 5G mmWave Vehicular Networks](https://doi.org/10.1109/tvt.2026.3718162) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Autonomous Cyber Defense in Connected Vehicles: A Multi-Agent Approach to V2X Security](https://arxiv.org/abs/2608.19135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Van Trees Lower Bound for Fully Interactive Differentially Private Federated Learning](https://arxiv.org/abs/2605.19813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Wolf in Sheep&#x27;s Clothing: Targeted Routing Hijacking in Federated RAG](https://arxiv.org/abs/2605.28112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning](https://arxiv.org/abs/2612.11932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BackDFL: A Unified Benchmark For Backdoor Attacks and Defenses In Decentralized Federated Learning](https://arxiv.org/abs/2608.21137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backdoor Attacks on Decentralised Post-Training](https://arxiv.org/abs/2604.02372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

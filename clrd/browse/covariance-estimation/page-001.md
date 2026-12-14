@@ -76,7 +76,7 @@
 | [Asymptotic Distribution of Robust Effect Size Index](https://arxiv.org/abs/2601.19004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Taylor Series Approach to Correct Localization Errors in Robotic Field Mapping using Gaussian Processes](https://arxiv.org/abs/2601.20149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Temporal Spatial Minimax Rate for Smoothly-Varying Distributions in Wasserstein Space](https://arxiv.org/abs/2606.07325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Attention-Aided MMSE with Ridge Denoising: How to Train under Noisy Channel Samples](https://arxiv.org/abs/2608.15945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attention-Aided MMSE with Ridge Denoising: How to Train under Noisy Channel Samples](https://doi.org/10.1109/tvt.2026.3741785) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bandable Cumulant Tensors: Optimal Estimation and Applications in Non-Gaussian Data Modeling](https://arxiv.org/abs/2608.10161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Baselines and Score Centering in Policy Gradient Estimation](https://arxiv.org/abs/2610.22263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian DAG Structure Learning with Simultaneous Shrinkage Covariance Estimation under Scale-Mixture Error Distributions in the Proportional High-Dimensional Regime](https://arxiv.org/abs/2607.08428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Aligning Arm-Guided Prosthetic Hands with Latent Human Intent through Uncertainty-Aware Semantic Reasoning](https://arxiv.org/abs/2612.02685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aligning Validation with Deployment in Spatial Prediction: Target-Weighted Cross-Validation](https://arxiv.org/abs/2603.29981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Machine-Learning-Based Global Thermospheric Density Forecasting Model](https://doi.org/10.1029/2026sw004968) | 2026 | Space Weather | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Machine-Learning Framework for Efficient Ring-Polymer Instanton Rate Calculations](https://arxiv.org/abs/2602.16962) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AMDS: Attack-Aware Multi-Stage Defense System for Network Intrusion Detection with Two-Stage Adaptive Weight Learning](https://arxiv.org/abs/2603.00859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -82,7 +84,6 @@
 | [A Two-Step Spatio-Temporal Framework for Turbine-Height Wind Estimation at Unmonitored Sites from Sparse Meteorological Data](https://arxiv.org/abs/2602.19954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Audited Conformal Prediction for Classification under Unknown Distribution Shift](https://arxiv.org/abs/2606.14909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Auditing a Learned Simulator for Legged Robots: The Robotic World Model on ANYmal D](https://arxiv.org/abs/2611.23118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Audit Me If You Can: Query-Efficient Active Fairness Auditing of Black-Box LLMs](https://arxiv.org/abs/2601.03087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Evaluation Framework for Trustworthy Large Language Models, Agentic AI, and Multimodal Systems](https://arxiv.org/abs/2609.19524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Hierarchical Multi-Task Multi-Fidelity Framework for Data-Efficient Surrogate Modeling in Manufacturing](https://arxiv.org/abs/2603.09842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Perspective on Conformal Prediction and Wasserstein Distributionally Robust Optimization for Uncertainty Quantification](https://arxiv.org/abs/2608.29789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -98,7 +99,6 @@
 | [A Variational Latent-Space Framework for Uncertainty-Aware Spectral Image Emulation](https://arxiv.org/abs/2603.21911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AVCG: A Generalized Variational Framework for Counterfactual Generation under Hypothesis Distributions](https://arxiv.org/abs/2609.07917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A $Z_1^2$ framework for rotational-parameter estimation and uncertainty quantification in high-energy pulsars](https://arxiv.org/abs/2605.14348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Backpropagation-Free Test-Time Adaptation for Lightweight EEG-Based Brain-Computer Interfaces](https://arxiv.org/abs/2601.07556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BALD-SAM: Disagreement-based Active Prompting in Interactive Segmentation](https://arxiv.org/abs/2603.10828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BaLoRA: Bayesian Low-Rank Adaptation of Large Scale Models](https://arxiv.org/abs/2605.08110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bandwidth Selection in Kernel Density Estimation for Model Calibration](https://arxiv.org/abs/2606.29925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

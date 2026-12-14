@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [3D Modality-Aware Pre-training for Vision-Language Model in MRI Multi-organ Abnormality Detection](https://arxiv.org/abs/2602.23652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A 1000-hour EEG-EMG-audio dataset of Japanese speech production](https://arxiv.org/abs/2606.01264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A2I-VLA: A Two-Stage Vision-Language-Action model with Semantic-Physical Alignment and Integration](https://arxiv.org/abs/2611.29279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Backbone Benchmarking Study on Self-supervised Learning as a Auxiliary Task with Texture-based Local Descriptors for Face Analysis](https://doi.org/10.1007/s42979-026-04871-3) | 2026 | SN Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Basin-Selection Perspective on Grokking via Singular Learning Theory](https://arxiv.org/abs/2603.01192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -119,7 +121,6 @@
 | [A Spectral Framework for Closed-Form Relative Density Estimation](https://arxiv.org/abs/2605.10668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Assessing Multimodal Chronic Wound Embeddings with Expert Triplet Agreement](https://arxiv.org/abs/2603.29376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A state-space-enhanced network with boundary-aware cross-scale attention for liver tumor segmentation from CT images](https://doi.org/10.1186/s12880-026-03143-z) | 2026 | BMC Medical Imaging | — | — | Metadata verified | metadata_api |
-| [A Stationary (and Therefore Compatible) Representation is All You Need](https://arxiv.org/abs/2606.12488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Surface-based Multimodal Framework for Multitask Analysis in Alzheimer&#x27;s Disease](https://arxiv.org/abs/2606.15692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymmetric Hierarchical Anchoring for Robust Audio-Visual Cross-Modal Generalization](https://arxiv.org/abs/2602.03570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymmetric Multimodal Learning: The Alignment Redundancy Bound and Decomposed JEPAs](https://arxiv.org/abs/2611.16639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -133,17 +134,16 @@
 | [A Transport Geometry of Benign Overfitting](https://arxiv.org/abs/2604.08625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attention-based PCA](https://arxiv.org/abs/2605.18315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attention mechanisms in neural networks](https://arxiv.org/abs/2601.03329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Attribution-Driven Explainable Intrusion Detection with Encoder-Based Large Language Models](https://arxiv.org/abs/2604.06266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attribution-Driven Explainable Intrusion Detection with Encoder-Based Large Language Models](https://doi.org/10.1109/southeastcon63549.2026.11476386) | 2026 | SoutheastCon | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Attribution-Guided Shared-Private Decoupling for Noise-Reduced Audio-Visual Representation Learning](https://arxiv.org/abs/2611.19236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Tumor Aware DenseNet Swin Hybrid Learning with Boosted and Hierarchical Feature Spaces for Large-Scale Brain MRI Classification](https://arxiv.org/abs/2601.18330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Two-Stage Multitask Vision-Language Framework for Explainable Crop Disease Visual Question Answering](https://arxiv.org/abs/2601.05143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Audio Deepfake Detection at the First Greeting: &quot;Hi!&quot;](https://doi.org/10.1109/icassp55912.2026.11463587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Framework of Hyperbolic Graph Representation Learning Methods](https://arxiv.org/abs/2604.28070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AURORA: Contextual Orthogonalization for Geometric Representation Learning in Healthcare Foundation Models](https://arxiv.org/abs/2605.17765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Auto-Augmentation Contrastive Learning for Wearable-based Human Activity Recognition](https://arxiv.org/abs/2602.02542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Auto-BiRQ: Automatic Self-Label Selection Bilevel Random Quantization for Speech SSL](https://arxiv.org/abs/2612.00731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Autoencoders with Learnable Activation Achieve Optimal Reconstruction on Nonlinear Manifolds](https://arxiv.org/abs/2612.14268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automated Pronunciation Evaluation for Korean Toddler Speech using Speech Diarization and Self-Supervised Learning](https://arxiv.org/abs/2606.10213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automated Pronunciation Evaluation for Korean Toddler Speech using Speech Diarization and Self-Supervised Learning](https://doi.org/10.1109/iscc70364.2026.11740038) | 2026 | IEEE Symposium on Computers and Communications (ISCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Automated Segmentation and Tracking of Group Housed Pigs Using Foundation Models](https://arxiv.org/abs/2604.03426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated Vulnerability Detection in Source Code Using Deep Representation Learning](https://doi.org/10.1109/ccwc60891.2024.10427574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automatic feature identification in least-squares policy iteration using the Koopman operator framework](https://arxiv.org/abs/2603.26464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

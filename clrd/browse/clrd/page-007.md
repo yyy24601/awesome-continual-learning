@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Few-Shot Continual Active Learning by a Robot](https://proceedings.neurips.cc/paper_files/paper/2022/hash/c58437945392cec01e0c75ff6cef901a-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Forward Compatible Few-Shot Class-Incremental Learning](https://openaccess.thecvf.com/content/CVPR2022/html/Zhou_Forward_Compatible_Few-Shot_Class-Incremental_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Foster: Feature boosting and compression for class-incremental learning](https://arxiv.org/abs/2204.04662) | 2022 | ECCV | B | A&#42; | Conflict | curated_label |
 | [Gcr: Gradient coreset based replay buffer selection for continual learning](https://openaccess.thecvf.com/content/CVPR2022/html/Tiwari_GCR_Gradient_Coreset_Based_Replay_Buffer_Selection_for_Continual_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [General Incremental Learning with Domain-aware Categorical Representations](https://openaccess.thecvf.com/content/CVPR2022/html/Xie_General_Incremental_Learning_With_Domain-Aware_Categorical_Representations_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Generative negative text replay for continual vision-language pretraining](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1693_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [SpikeDyn: A Framework for Energy-Efficient Spiking Neural Networks with Continual and Unsupervised Learning Capabilities in Dynamic Environments](https://doi.org/10.1109/dac18074.2021.9586281) | 2021 | DAC | A | A&#42; | Metadata verified | curated_label |
 | [Split-and-Bridge: Adaptable Class Incremental Learning within a Single Neural Network](https://arxiv.org/abs/2107.01349) | 2021 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [Ss-il: Separated softmax for incremental learning](https://openaccess.thecvf.com/content/ICCV2021/html/Ahn_SS-IL_Separated_Softmax_for_Incremental_Learning_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [SSUL: Semantic Segmentation with Unknown Label for Exemplar-based Class-Incremental Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/5a9542c773018268fc6271f7afeea969-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Temporal Knowledge Consistency for Unsupervised Visual Representation Learning](https://openaccess.thecvf.com/content/ICCV2021/html/Feng_Temporal_Knowledge_Consistency_for_Unsupervised_Visual_Representation_Learning_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Total Recall: a Customized Continual Learning Method for Neural Semantic Parsers](https://arxiv.org/abs/2109.05186) | 2021 | EMNLP | B | A&#42; | Metadata verified | curated_label |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Certified Lazy Dynamic Programming Method for Discrete Adapted Optimal Transport and Barycenters on Scenario Trees](https://arxiv.org/abs/2612.07654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A characteristic mapping method for dissipative evolution equations](https://arxiv.org/abs/2611.08261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cognitive Distribution and Behavior-Consistent Framework for Black-Box Attacks on Recommender Systems](https://arxiv.org/abs/2602.10633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Collaborative Multi-Modality Interaction for VLA-based End-to-End Autonomous Driving](https://arxiv.org/abs/2608.20890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -146,8 +147,7 @@
 | [A universal support theorem for 1-Wasserstein optimal transport](https://arxiv.org/abs/2606.15249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoFFS: Adversarial Deformations for Facial Feminization Surgery Planning](https://arxiv.org/abs/2603.02288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoLumNet: Monotone Optimal Transport for Single-Shot Exposure Correction](https://arxiv.org/abs/2608.19860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automated BPMN Model Generation from Textual Process Descriptions: A Multi-Stage LLM-Driven Approach](https://arxiv.org/abs/2604.12105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AutoSew: A Geometric Approach to Stitching Prediction with Graph Neural Networks](https://arxiv.org/abs/2602.22052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automated BPMN Model Generation from Textual Process Descriptions: A Multi-Stage LLM-Driven Approach](https://doi.org/10.1109/syscon66367.2026.11503535) | 2026 | IEEE International Systems Conference (SysCon) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Auto-WHATMD : Automated Wasserstein-based High-dimensional feature extraction Analysis of Trajectories from Molecular Dynamics](https://arxiv.org/abs/2603.14414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A variational framework for variance reduction in lattice field theory](https://arxiv.org/abs/2609.28142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Variational Optimal Transport Operator on Incompressible Flow](https://arxiv.org/abs/2609.13729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

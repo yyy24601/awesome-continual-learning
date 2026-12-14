@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DPC: Dual-Prompt Collaboration for Tuning Vision-Language Models](https://openaccess.thecvf.com/content/CVPR2025/html/Li_DPC_Dual-Prompt_Collaboration_for_Tuning_Vision-Language_Models_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [DPCore: Dynamic Prompt Coreset for Continual Test-Time Adaptation](https://proceedings.mlr.press/v267/zhang25bf.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [DuET: Dual Incremental Object Detection via Exemplar-Free Task Arithmetic](https://openaccess.thecvf.com/content/ICCV2025/html/Monga_DuET_Dual_Incremental_Object_Detection_via_Exemplar-Free_Task_Arithmetic_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Dynamic Mixture of Curriculum LoRA Experts for Continual Multimodal Instruction Tuning](https://proceedings.mlr.press/v267/ge25d.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Dynamic Multimodal Prototype Learning in Vision-Language Models](https://openaccess.thecvf.com/content/ICCV2025/html/Zhu_Dynamic_Multimodal_Prototype_Learning_in_Vision-Language_Models_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Efficient Test-time Adaptive Object Detection via Sensitivity-Guided Pruning](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Efficient_Test-time_Adaptive_Object_Detection_via_Sensitivity-Guided_Pruning_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [Confusion-Driven Self-Supervised Progressively Weighted Ensemble Learning for Non-Exemplar Class Incremental Learning](https://proceedings.neurips.cc/paper_files/paper/2025/hash/6e1a97dfd2ce57ee4c006657ace4b9b6-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Continual Gaussian Mixture Distribution Modeling for Class Incremental Semantic Segmentation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/5987c4cb8acd2fe6922c24385458d551-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Continual Model Merging without Data: Dual Projections for Balancing Stability and Plasticity](https://proceedings.neurips.cc/paper_files/paper/2025/hash/37d9f19150fce07bced2a81fc87d47a6-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Continual Reinforcement Learning by Planning with Online World Models](https://arxiv.org/abs/2402.12908) | 2025 | ICML | A | A&#42; | Conflict | curated_label |
-| [Continual Unsupervised Generative Modelling via Online Optimal Transport](https://ojs.aaai.org/index.php/AAAI/article/view/34362) | 2025 | AAAI | A | A&#42; | Candidate | curated_label |
-| [Controlled Low-Rank Adaptation with Subspace Regularization for Continued Training on Large Language Models](https://aclanthology.org/2025.acl-long.940.pdf) | 2025 | ACL | A | A&#42; | Candidate | curated_label |

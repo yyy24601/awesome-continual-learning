@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Triangular Consistency as a Universal Constraint for Learning Optical Flow](https://arxiv.org/abs/2606.19938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TriDeliver: Cooperative Air-Ground Instant Delivery with UAVs, Couriers, and Crowdsourced Ground Vehicles](https://arxiv.org/abs/2604.09049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tri-Efficient Transfer Learning for Point Cloud Videos](https://arxiv.org/abs/2606.24175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TRN-R1-Zero: Text-rich Network Reasoning via LLMs with Reinforcement Learning Only](https://arxiv.org/abs/2604.19070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -184,6 +183,7 @@
 | [Attention on flow control: transformer-based reinforcement learning for lift regulation in highly disturbed flows](https://arxiv.org/abs/2506.10153) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attractor learning for spatiotemporally chaotic dynamical systems using echo state networks with transfer learning](https://arxiv.org/abs/2505.24099) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AugWard: Augmentation-Aware Representation Learning for Accurate Graph Classification](https://arxiv.org/abs/2503.21105) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automated brain tumor detection in MRI images using CNN and ResNet architectures](https://doi.org/10.62110/sciencein.jist.2026.v14.1504) | 2025 | Journal of Integrated Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Automated Classification of Volcanic Earthquakes Using Transformer Encoders: Insights into Data Quality and Model Interpretability](https://arxiv.org/abs/2507.01260) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated diagnosis of lung diseases using vision transformer: a comparative study on chest x-ray classification](https://arxiv.org/abs/2503.18973) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated grading and staging of ovarian cancer using deep learning on the transmission optical microscopy bright-field images of thin biopsy tissue samples](https://arxiv.org/abs/2505.09993) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

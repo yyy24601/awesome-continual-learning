@@ -7,6 +7,7 @@
 | [Accurate, private, secure, federated U-statistics with higher degree](https://proceedings.mlr.press/v306/sinh26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Adaptive Personalized Federated Learning via Multi-task Averaging of Kernel Mean Embeddings](https://proceedings.mlr.press/v306/fermanian26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [AdFL: In-Browser Federated Learning for Online Advertisement](https://doi.org/10.1609/icwsm.v20i1.42624) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Wolf in Sheep&#x27;s Clothing: Targeted Routing Hijacking in Federated RAG](https://doi.org/10.18653/2026.emnlp-main.668) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bayesian Network Structural Consensus via Greedy Min-Cut Analysis](https://doi.org/10.1609/aaai.v40i43.41000) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BESplit: Bias-Compensated Split Federated Learning with Evidential Aggregation](https://proceedings.mlr.press/v306/xie26s.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Breaking the Structural Identity: Personalized Federated LoRA Fine-tuning under Rank Heterogeneity](https://doi.org/10.18653/2026.findings-emnlp.608) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Federated Self-supervised Learning for Video Understanding](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/7693_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [FedNest: Federated Bilevel, Minimax, and Compositional Optimization](https://proceedings.mlr.press/v162/tarzanagh22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [FedNew: A Communication-Efficient and Privacy-Preserving Newton-Type Method for Federated Learning](https://proceedings.mlr.press/v162/elgabli22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [FedNL: Making Newton-Type Methods Applicable to Federated Learning](https://proceedings.mlr.press/v162/safaryan22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

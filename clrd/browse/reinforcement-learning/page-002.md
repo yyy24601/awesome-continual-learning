@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Phase-Aware Mixture of Experts for Agentic Reinforcement Learning](https://proceedings.mlr.press/v306/yang26aj.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [PISCES: Annotation-free Text-to-Video Post-Training via Optimal Transport-Aligned Rewards](https://proceedings.mlr.press/v306/le26d.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control](https://proceedings.mlr.press/v306/becktepe26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [PolicyFlow: Policy Optimization with Continuous Normalizing Flow in Reinforcement Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/1529a05fdff470f4e7c239c80d85e28e-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Positive-Unlabeled Reinforcement Learning Distillation for On-Premise Small Models](https://proceedings.mlr.press/v306/kou26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Pragma-VL: Towards a Pragmatic Arbitration of Safety and Helpfulness in MLLMs](https://proceedings.iclr.cc/paper_files/paper/2026/hash/4054556fcaa934b0bf76da52cf4f92cb-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -142,6 +145,7 @@
 | [WorldCompass: Reinforcement Learning for Long-Horizon World Models](https://proceedings.mlr.press/v306/wang26iu.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [You Can Learn Tokenization End-to-End with Reinforcement Learning](https://proceedings.mlr.press/v306/dauncey26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Zero-Shot Off-Policy Learning](https://proceedings.mlr.press/v306/asadulaev26b.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Attention-Based Offline Reinforcement Learning and Clustering for Interpretable Sepsis Treatment](https://doi.org/10.1109/icmla66185.2025.00021) | 2025 | ICML | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Controlling Underestimation Bias in Constrained Reinforcement Learning for Safe Exploration](https://proceedings.mlr.press/v267/gao25b.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Decoding Rewards in Competitive Games: Inverse Game Theory with Entropy Regularization](https://proceedings.mlr.press/v267/liao25i.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Eluder dimension: localise it!](https://proceedings.neurips.cc/paper_files/paper/2025/hash/59bca95ab37215769b3d53a04d076d86-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -185,6 +189,7 @@
 | [Intelligent onboard autonomous mission planning: A survey of deep reinforcement learning, neural multi-objective optimization, and deployment challenges](https://doi.org/10.1016/j.eswa.2026.135447) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Multiagent Reinforcement Learning in Enhancing Resilience of Microgrids under Extreme Weather Events](https://doi.org/10.1016/j.eswa.2025.129145) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [What Artificial Intelligence can do for High-Performance Computing systems?](https://doi.org/10.1016/j.engappai.2025.113248) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [AUV Trajectory Learning for Underwater Acoustic Energy Transfer and Age Minimization](https://doi.org/10.1109/jiot.2025.3547733) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sim-to-Real Transfer via a Style-Identified Cycle Consistent Generative Adversarial Network: Zero-Shot Deployment on Robotic Manipulators through Visual Domain Adaptation](https://doi.org/10.1016/j.engappai.2025.111510) | 2025 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multimodal Information Fusion for Chart Understanding: A Survey of MLLMs -- Evolution, Limitations, and Cognitive Enhancement](https://doi.org/10.1016/j.inffus.2026.104700) | 2027 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [1D-Bench: A Benchmark for Iterative UI Code Generation with Visual Feedback in Real-World](https://arxiv.org/abs/2602.18548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [ACDC: Adaptive Curriculum Planning with Dynamic Contrastive Control for Goal-Conditioned Reinforcement Learning in Robotic Manipulation](https://arxiv.org/abs/2603.02104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ACDZero: MCTS Agent for Mastering Automated Cyber Defense](https://arxiv.org/abs/2601.02196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AceGRPO: Adaptive Curriculum Enhanced Group Relative Policy Optimization for Autonomous Machine Learning Engineering](https://arxiv.org/abs/2602.07906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ACE-Step 1.5: Pushing the Boundaries of Open-Source Music Generation](https://arxiv.org/abs/2602.00744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AC-MASAC: An Attentive Curriculum Learning Framework for Heterogeneous UAV Swarm Coordination](https://arxiv.org/abs/2602.11735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Cognitive Framework for Autonomous Agents: Toward Human-Inspired Design](https://arxiv.org/abs/2601.16648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Collaborative Safety Shield for Safe and Efficient CAV Lane Changes in Congested On-Ramp Merging](https://doi.org/10.1109/iv66570.2026.11623996) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Comparison of Heuristic, Human-Sensitive, and Self-Play DRL Policies in Human-Agent Teaming](https://arxiv.org/abs/2611.23747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

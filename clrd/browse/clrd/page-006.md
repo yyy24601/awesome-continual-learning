@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Semantic Segmentation with Automatic Memory Sample Selection](https://openaccess.thecvf.com/content/CVPR2023/html/Zhu_Continual_Semantic_Segmentation_With_Automatic_Memory_Sample_Selection_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual Task Allocation in Meta-Policy Network via Sparse Prompting](https://proceedings.mlr.press/v202/yang23t.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual Vision-Language Representation Learning with Off-Diagonal Information](https://proceedings.mlr.press/v202/ni23c.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Coordinated Replay Sample Selection for Continual Federated Learning](https://doi.org/10.18653/v1/2023.emnlp-industry.32) | 2023 | EMNLP | B | A&#42; | Metadata verified | metadata_api |
 | [CUCL: Codebook for Unsupervised Continual Learning](https://doi.org/10.1145/3581783.3611713) | 2023 | ACM MM | A | A&#42; | Metadata verified | curated_label |
 | [DataDAM: Efficient Dataset Distillation with Attention Matching](https://openaccess.thecvf.com/content/ICCV2023/html/Sajedi_DataDAM_Efficient_Dataset_Distillation_with_Attention_Matching_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [Federated Continual Learning for Text Classification via Selective Inter-client Transfer](https://doi.org/10.18653/v1/2022.findings-emnlp.353) | 2022 | EMNLP | B | A&#42; | Metadata verified | metadata_api |
 | [Few-Shot Class Incremental Learning From an Open-Set Perspective](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/6366_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Few-Shot Class-Incremental Learning via Entropy-Regularized Data-Free Replay](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1029_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Few-Shot Continual Active Learning by a Robot](https://proceedings.neurips.cc/paper_files/paper/2022/hash/c58437945392cec01e0c75ff6cef901a-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Forward Compatible Few-Shot Class-Incremental Learning](https://openaccess.thecvf.com/content/CVPR2022/html/Zhou_Forward_Compatible_Few-Shot_Class-Incremental_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Foster: Feature boosting and compression for class-incremental learning](https://arxiv.org/abs/2204.04662) | 2022 | ECCV | B | A&#42; | Conflict | curated_label |

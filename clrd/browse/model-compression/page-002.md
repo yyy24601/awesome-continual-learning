@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An efficient hybrid weld seam detection network based on knowledge distillation and model pruning](https://doi.org/10.1088/1361-6501/aeb95d) | 2026 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
 | [AngelSlim: A more accessible, comprehensive, and efficient toolkit for large model compression](https://arxiv.org/abs/2602.21233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Angular Conditional Distillation: Overcoming Classifier Geometry Mismatch](https://arxiv.org/abs/2611.23941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An LLM-Guided Query-Aware Inference System for GNN Models on Large Knowledge Graphs](https://doi.org/10.1109/icde65706.2026.00128) | 2026 | IEEE 42nd International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -25,17 +26,16 @@
 | [Asking Back: Interaction-Layer Antidistillation Watermarks](https://arxiv.org/abs/2605.16462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASMa: Asymmetric Spatio-temporal Masking for Skeleton Action Representation Learning](https://arxiv.org/abs/2602.06251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [As Student Rollouts Continue, Visual Backdoors Keep Growing](https://arxiv.org/abs/2611.22446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Statistical Perspective on Knowledge Distillation: Foundations, Classical Methods, and Large Language Model Extensions](https://arxiv.org/abs/2609.33727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Statistical Perspective on Knowledge Distillation: Foundations, Classical Methods, and Large Language Model Extensions](https://doi.org/10.1146/annurev-statistics-043025-102547) | 2026 | Annual Review of Statistics and Its Application | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Study on Hidden Layer Distillation for Large Language Model Pre-Training](https://arxiv.org/abs/2605.11513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Study on the Integration of Case Studies from the Lightweight Visual Inspection Competition into Practical Training](https://doi.org/10.70088/wpccmg98) | 2026 | Education Insights | — | — | Metadata verified | metadata_api |
 | [Asymptotic Optimism for Tensor Regression Models with Applications to Neural Network Compression](https://arxiv.org/abs/2603.26048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AsymTalker: Identity-Consistent Long-Term Talking Head Generation via Asymmetric Distillation](https://arxiv.org/abs/2605.02948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attention-Only White-Box Transformer via LeJEPA-Based Self-Supervised Pretraining](https://arxiv.org/abs/2608.04213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Auditing Data Provenance in LLM Fine-tuning via Intrinsic Distributional Fingerprints](https://doi.org/10.1145/3830454.3832639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Auditing Data Provenance in LLM Fine-tuning via Intrinsic Distributional Fingerprints](https://doi.org/10.1145/3830454.3832639) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Auditing Privacy Leakage in Tabular Foundation Model Embeddings](https://arxiv.org/abs/2612.09163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Augmentation Strategy for DINO in Glaucoma Classification](https://arxiv.org/abs/2610.32511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Particle Filter LSTM for Data-Driven Process Simulation](https://arxiv.org/abs/2609.01967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Unified Per-Token Gating Family for On-Policy Distillation: FKL/RKL Mixing with Multi-Channel and Bias Coefficients](https://arxiv.org/abs/2609.11768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Revisit of Temperature in Classification-Based Knowledge Distillation](https://arxiv.org/abs/2603.02430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoCompress: Automated Hardware-Guided Model Compression](https://arxiv.org/abs/2611.08290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated Hybrid Architecture Optimization for Digital Signal Processing and Artificial Intelligence: A Neural Architecture Search- Driven Approach for Efficient Edge Deployment](https://doi.org/10.22153/kej.2026.07.002) | 2026 | Al-Khwarizmi Engineering Journal | — | — | Metadata verified | metadata_api |

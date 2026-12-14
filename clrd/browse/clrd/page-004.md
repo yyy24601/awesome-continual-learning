@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Reinforcement Learning by Planning with Online World Models](https://arxiv.org/abs/2402.12908) | 2025 | ICML | A | A&#42; | Conflict | curated_label |
+| [Continual Unsupervised Generative Modelling via Online Optimal Transport](https://ojs.aaai.org/index.php/AAAI/article/view/34362) | 2025 | AAAI | A | A&#42; | Candidate | curated_label |
+| [Controlled Low-Rank Adaptation with Subspace Regularization for Continued Training on Large Language Models](https://aclanthology.org/2025.acl-long.940.pdf) | 2025 | ACL | A | A&#42; | Candidate | curated_label |
 | [Coreset Selection via Reducible Loss in Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2025/hash/24a8d40f6656e542f3fd43bac678e71b-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [CoSMIC: Continual Self-supervised Learning for Multi-Domain Medical Imaging via Conditional Mutual Information Maximization](https://openaccess.thecvf.com/content/ICCV2025/html/Liu_CoSMIC_Continual_Self-supervised_Learning_for_Multi-Domain_Medical_Imaging_via_Conditional_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Data-Efficient Selection via Grammatical Complexity in Continual Pre-training of Domain-Specific LLMs](https://aclanthology.org/2025.emnlp-main.1121.pdf) | 2025 | EMNLP | B | A&#42; | Candidate | curated_label |
@@ -201,6 +204,3 @@
 | [Llemma: An Open Language Model For Mathematics](https://proceedings.iclr.cc/paper_files/paper/2024/hash/b225f5c7cd13615e9558c3931fa4e66f-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [LLM-Assisted Multi-Teacher Continual Learning for Visual Question Answering in Robotic Surgery](https://arxiv.org/abs/2402.16664) | 2024 | ICRA | B | A&#42; | Metadata verified | curated_label |
 | [Locality Sensitive Sparse Encoding for Learning World Models Online](https://proceedings.iclr.cc/paper_files/paper/2024/hash/eb5254c4ee813d05af9c098f2d9c5708-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Lookbehind-SAM: k steps back, 1 step forward](https://proceedings.mlr.press/v235/mordido24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [LOTUS: Continual Imitation Learning for Robot Manipulation Through Unsupervised Skill Discovery](https://arxiv.org/abs/2311.02058) | 2024 | ICRA | B | A&#42; | Metadata verified | curated_label |
-| [Low-rank Prompt Interaction for Continual Vision-language Retrieval](https://arxiv.org/abs/2501.14369) | 2024 | ACM MM | A | A&#42; | Metadata verified | curated_label |

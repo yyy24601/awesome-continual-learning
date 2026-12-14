@@ -36,8 +36,8 @@
 | [A Real-Time Privacy-Preserving Behavior Recognition System via Edge-Cloud Collaboration](https://arxiv.org/abs/2601.22938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are Hypergraph Benchmarks Truly Higher Order? An Information Theoretic Evaluation](https://arxiv.org/abs/2612.10327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artificial Agency Program: Curiosity, compression, and communication in agents](https://arxiv.org/abs/2602.24100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ASSS: A Differentiable Adversarial Framework for Task-Aware Data Reduction](https://arxiv.org/abs/2601.02081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey of Learn-to-Compute Paradigms for Rate-Distortion-Type Problems](https://arxiv.org/abs/2607.05417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ASSS: A Differentiable Adversarial Framework for Task-Aware Data Reduction](https://doi.org/10.1109/ciml69155.2026.11692775) | 2026 | International Conference on Computational Intelligence and Machine Learning (CIML) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Survey of Learn-to-Compute Paradigms for Rate-Distortion-Type Problems](https://doi.org/10.1109/mbits.2026.3708110) | 2026 | IEEE BITS the Information Theory Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Asymmetric Generative Recommendation via Kronecker Residual Bridge and Multi-Faceted Hierarchical Quantization](https://arxiv.org/abs/2605.14512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymmetric Hierarchical Anchoring for Robust Audio-Visual Cross-Modal Generalization](https://arxiv.org/abs/2602.03570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymmetric Multimodal Learning: The Alignment Redundancy Bound and Decomposed JEPAs](https://arxiv.org/abs/2611.16639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

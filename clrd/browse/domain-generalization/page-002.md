@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Human Knowledge Integrated Multi-modal Learning for Single Source Domain Generalization](https://doi.org/10.1109/wacv61042.2026.00235) | 2026 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [LEADER: Lightweight End-to-End Attention-Gated Dual Encoder-Decoder Network for Robust Minutiae Extraction](https://doi.org/10.1109/tifs.2026.3746873) | 2026 | IEEE Transactions on Information Forensics and Security | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Prompt Disentanglement via Language Guidance and Representation Alignment for Domain Generalization](https://doi.org/10.1109/tpami.2026.3661049) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VISTA: Visually Guided Acoustic Transfer Filtering for 360-Degree Video-to-Spatial-Audio Generation](https://doi.org/10.1109/tpami.2026.3761821) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Diff9D: Diffusion-Based Domain-Generalized Category-Level 9-DoF Object Pose Estimation](https://doi.org/10.1109/tpami.2025.3552132) | 2025 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GeneralizeFormer: Layer-Adaptive Model Generation across Test-Time Distribution Shifts](https://doi.org/10.1109/wacv61041.2025.00638) | 2025 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -100,17 +103,14 @@
 | [A Self-supervised Temporal Deep Learning Framework with Diffusion-based Rebalancing and Causal Explainability for Student Performance Prediction in Learning Analytics](https://doi.org/10.22266/ijies2026.1130.68) | 2026 | International Journal of Intelligent Engineering and Systems | — | — | Metadata verified | metadata_api |
 | [ASKD-Whisper: Adaptive Self-knowledge Distillation for Efficient and Low-Latency Automatic Speech Recognition](https://arxiv.org/abs/2601.19919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Sliced-Wasserstein Framework on Correlation Matrices for EEG Decoding](https://doi.org/10.1145/3770855.3818864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Aspect-Aware Content-Based Recommendations for Mathematical Research Papers](https://doi.org/10.1145/3805712.3809531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Assessing Distribution Shift in Human Activity Recognition for Domain Generalization](https://arxiv.org/abs/2606.24781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASTROLABE: A 3D Particle-Level Surrogate for Cosmology Simulation with Physical Flow Matching](https://arxiv.org/abs/2610.27068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A swap-adversarial framework for domain generalization in pre- and post-stimulation Parkinsonian state classification](https://arxiv.org/abs/2602.10528) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Asymmetric Adaptation-based Real-time Fault Diagnosis Under Transitional Operating Conditions](https://arxiv.org/abs/2605.24457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Systematic Analysis of Linguistic Features in AI-Generated English Text Detection Across Domains and Models](https://doi.org/10.18653/2026.findings-aacl.10) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A swap-adversarial framework for domain generalization in pre- and post-stimulation Parkinsonian state classification](https://doi.org/10.1038/s41598-026-77303-0) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Asymmetric Adaptation-based Real-time Fault Diagnosis Under Transitional Operating Conditions](https://doi.org/10.1109/icaisisas68969.2026.11567749) | 2026 | Joint International Conference on Automation-Intelligence-Safety (ICAIS) &amp;amp;amp; International Symposium on Autonomous Systems (ISAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Systematic Benchmark of Intensity Normalisation Methods for 3D Knee MRI Segmentation and Cross-Domain Generalisability](https://arxiv.org/abs/2607.20028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Theoretical Framework for Masked Pretraining (MPT)](https://arxiv.org/abs/2609.06460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Time-Frequency-Condition Multimodal Fusion Foundation Model for Universal Rotating-Machinery Fault Diagnosis under Multi-Element Heterogeneous Scenarios](https://arxiv.org/abs/2611.15051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ATLAS: Learning to Recommend Across Unseen Domains](https://arxiv.org/abs/2608.03899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Atlas: Orchestrating Heterogeneous Models and Tools for Multi-Domain Complex Reasoning](https://arxiv.org/abs/2601.03872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Transferable Machine Learning Approach to Predict Optimized Orbitals for Electronic Structure Problems](https://arxiv.org/abs/2605.04174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attention Drift Regularization with Adaptive Initialization for Domain-Robust Visual Recognition](https://arxiv.org/abs/2611.26234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Two-Stage Multi-Modal MRI Framework for Lifespan Brain Age Prediction](https://arxiv.org/abs/2604.16655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

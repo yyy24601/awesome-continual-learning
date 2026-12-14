@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedNL: Making Newton-Type Methods Applicable to Federated Learning](https://proceedings.mlr.press/v162/safaryan22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [FedProto: Federated Prototype Learning across Heterogeneous Clients](https://doi.org/10.1609/aaai.v36i8.20819) | 2022 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedScale: Benchmarking Model and System Performance of Federated Learning at Scale](https://proceedings.mlr.press/v162/lai22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [FedVLN: Privacy-preserving Federated Vision-and-Language Navigation](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/6298_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -83,6 +84,7 @@
 | [Adaptive Federated Fine-Tuning of Self-Supervised Speech Representations](https://doi.org/10.21437/interspeech.2026-2122) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Rank Allocation for Federated Parameter-Efficient Fine-Tuning of Language Models](https://doi.org/10.1109/tc.2026.3655161) | 2026 | IEEE Transactions on Computers | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ASFL: An Adaptive Model Splitting and Resource Allocation Framework for Split Federated Learning](https://doi.org/10.1109/tmc.2026.3708391) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Unified Masked Jigsaw Puzzle Framework for Vision and Language Models](https://doi.org/10.1109/tpami.2025.3621246) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedEFC: Federated Learning Using Enhanced Forward Correction Against Noisy Labels](https://doi.org/10.1109/wacv61042.2026.00781) | 2026 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Domain Generalization via Prompt Learning and Aggregation](https://doi.org/10.1109/tifs.2026.3655520) | 2026 | IEEE Transactions on Information Forensics and Security | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedFit: Federated Fine-Tuning of LLMs via Vector-Bank Parameterization and Quantization](https://doi.org/10.1109/jsac.2026.3742504) | 2026 | IEEE Journal on Selected Areas in Communications | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -108,6 +110,7 @@
 | [Age-of-Information Aware Federated Learning with Finite Speed Pinching Antenna](https://doi.org/10.1109/tcomm.2026.3747879) | 2026 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Analytically Characterized Optimal Power Control for Signal-Level-Integrated Sensing, Computing and Communication in Federated Learning](https://doi.org/10.1109/twc.2026.3747602) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Analytic Personalized Federated Meta-Learning](https://doi.org/10.1016/j.patcog.2026.113512) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Asynchronous Federated Unlearning with Invariance Calibration for Medical Imaging](https://doi.org/10.1109/ijcnn69854.2026.11728846) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Channel-Adaptive Robust Aggregation for Over-the-Air Federated Learning in Heterogeneous Networks](https://doi.org/10.1109/icassp55912.2026.11464541) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CO-DEFEND: Continuous Decentralized Federated Learning for Secure DoH-Based Threat Detection](https://doi.org/10.1016/j.comnet.2025.111961) | 2026 | Computer Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Decentralized Orchestration Architecture for Fluid Computing: A Secure Distributed AI Use Case](https://doi.org/10.1016/j.comnet.2026.112369) | 2026 | Computer Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -159,6 +162,7 @@
 | [Federated Continual Learning: Concepts, Challenges, and Solutions](https://doi.org/10.1016/j.neucom.2025.130844) | 2025 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Level Analyzation of Imbalance to Resolve Non-IID-Ness in Federated Learning](https://doi.org/10.1016/j.neucom.2025.129528) | 2025 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EasyFL: A Low-code Federated Learning Platform For Dummies](https://doi.org/10.1109/jiot.2022.3143842) | 2022 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Automatic Mind Wandering Detection in Educational Settings: A Systematic Review and Multimodal Benchmarking](https://doi.org/10.1016/j.compedu.2026.105781) | 2027 | Computers &amp;amp; Education | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A 65-nm Privacy-Preserving Neuromorphic Encoder With 7.13-nJ Efficiency, 2.38-Mb/mm^2 Item-Memory Density, and Federated Learning Support](https://arxiv.org/abs/2606.09460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Bayesian Vertical Federated Learning Framework for Multivariate Reduced-Rank High-Dimensional Regression](https://arxiv.org/abs/2609.22654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Behaviour-Aware Federated Forecasting Framework for Distributed Stand-Alone Wind Turbines](https://arxiv.org/abs/2603.05263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Age-Aware Edge-Blind Federated Learning via Over-the-Air Aggregation](https://doi.org/10.1109/icc59461.2026.11587676) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Agentic AI as a Network Control-Plane Intelligence Layer for Federated Learning over 6G](https://arxiv.org/abs/2603.09141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic Federated Learning: Rule-Based Client and Server Agents for Adaptive Training](https://arxiv.org/abs/2609.35914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Agentic Federated Learning: The Future of Distributed Training Orchestration](https://arxiv.org/abs/2604.04895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Agentic Trust Coordination for Federated Learning through Adaptive Thresholding and Autonomous Decision Making in Sustainable and Resilient Industrial Networks](https://arxiv.org/abs/2603.25334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AgentReputation: A Decentralized Agentic AI Reputation Framework](https://doi.org/10.1145/3803437.3805579) | 2026 | Proceedings of the 34th ACM International Conference on the Foundations of Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Hierarchical Sampling Framework for bounding the Generalization Error of Federated Learning](https://arxiv.org/abs/2605.03499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

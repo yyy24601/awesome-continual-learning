@@ -40,9 +40,9 @@
 | [A quantum-assisted latent surrogate model for Bayesian inversion of heterogeneous material properties on NISQ hardware](https://arxiv.org/abs/2610.18942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Short Review of Estimators for the GLM predictive of Laplace Bayesian Neural Networks](https://arxiv.org/abs/2607.00214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Stratified Shrinkage Estimation Method for Demand Forecasting in Small and Medium-Sized Enterprises Under Small-Sample Conditions](https://doi.org/10.21203/rs.3.rs-12043263/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [A Survey of Learn-to-Compute Paradigms for Rate-Distortion-Type Problems](https://arxiv.org/abs/2607.05417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey of Learn-to-Compute Paradigms for Rate-Distortion-Type Problems](https://doi.org/10.1109/mbits.2026.3708110) | 2026 | IEEE BITS the Information Theory Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Asymptotically Valid Laplace Variational Inference for Bayesian Nonparametric Clustering of Marked Point Patterns](https://arxiv.org/abs/2605.09562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Synonymous Variational Perspective on the Rate-Distortion-Perception Tradeoff](https://arxiv.org/abs/2604.14603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Synonymous Variational Perspective on the Rate-Distortion-Perception Tradeoff](https://doi.org/10.1109/jsait.2026.3730187) | 2026 | IEEE Journal on Selected Areas in Information Theory | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Three-Dimensional Tomographic Reconstruction of the Galactic Cosmic-Ray Proton Density](https://arxiv.org/abs/2605.22739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Tutorial on Bregman Projection in Statistics](https://arxiv.org/abs/2606.21714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Variational Spike-and-Slab Approach for Group Variable Selection](https://doi.org/10.1214/25-ba1537) | 2026 | Bayesian Analysis | — | — | Metadata verified | metadata_api |

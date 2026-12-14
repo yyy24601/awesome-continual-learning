@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Lookbehind-SAM: k steps back, 1 step forward](https://proceedings.mlr.press/v235/mordido24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [LOTUS: Continual Imitation Learning for Robot Manipulation Through Unsupervised Skill Discovery](https://arxiv.org/abs/2311.02058) | 2024 | ICRA | B | A&#42; | Metadata verified | curated_label |
+| [Low-rank Prompt Interaction for Continual Vision-language Retrieval](https://arxiv.org/abs/2501.14369) | 2024 | ACM MM | A | A&#42; | Metadata verified | curated_label |
 | [M2Distill: Multi-Modal Distillation for Lifelong Imitation Learning](https://arxiv.org/abs/2410.00064) | 2024 | ICRA | B | A&#42; | Metadata verified | curated_label |
 | [MagMax: Leveraging Model Merging for Seamless Continual Learning](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/11489_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [MAGR: Manifold-Aligned Graph Regularization for Continual Action Quality Assessment](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1775_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [Continual Learning in Linear Classification on Separable Data](https://proceedings.mlr.press/v202/evron23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Learning with Scaled Gradient Projection](https://arxiv.org/abs/2302.01386) | 2023 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [Continual pre-training of language models](https://arxiv.org/abs/2302.03241) | 2023 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Continual Semantic Segmentation with Automatic Memory Sample Selection](https://openaccess.thecvf.com/content/CVPR2023/html/Zhu_Continual_Semantic_Segmentation_With_Automatic_Memory_Sample_Selection_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual Task Allocation in Meta-Policy Network via Sparse Prompting](https://proceedings.mlr.press/v202/yang23t.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual Vision-Language Representation Learning with Off-Diagonal Information](https://proceedings.mlr.press/v202/ni23c.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
