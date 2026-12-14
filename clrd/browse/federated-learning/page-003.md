@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Agentic Federated Learning: Rule-Based Client and Server Agents for Adaptive Training](https://arxiv.org/abs/2609.35914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic Federated Learning: The Future of Distributed Training Orchestration](https://arxiv.org/abs/2604.04895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic Trust Coordination for Federated Learning through Adaptive Thresholding and Autonomous Decision Making in Sustainable and Resilient Industrial Networks](https://arxiv.org/abs/2603.25334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AgentReputation: A Decentralized Agentic AI Reputation Framework](https://doi.org/10.1145/3803437.3805579) | 2026 | Proceedings of the 34th ACM International Conference on the Foundations of Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -102,14 +103,13 @@
 | [Benchmarking Federated Learning in Edge Computing Environments: A Systematic Review and Performance Evaluation](https://doi.org/10.12720/jait.17.2.378-389) | 2026 | Journal of Advances in Information Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmarking Robust Aggregation in Gradient Data Marketplaces](https://doi.org/10.1145/3856319) | 2026 | Proceedings of the ACM on Management of Data | — | — | Metadata verified | metadata_api |
 | [Beyond Aggregate Drift: Optimal Client-Specific Windows in Federated Learning](https://arxiv.org/abs/2610.15543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Centralization: User-Controlled Federated Recommendations in Practice](https://arxiv.org/abs/2605.12527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Centralization: User-Controlled Federated Recommendations in Practice](https://doi.org/10.1145/3774935.3812710) | 2026 | Proceedings of the 34th ACM Conference on User Modeling, Adaptation and Personalization | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Conventional Federated Learning via High-Order Regularization](https://arxiv.org/abs/2609.09904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Corner Patches: Semantics-Aware Backdoor Attack in Federated Learning](https://arxiv.org/abs/2603.29328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Corner Patches: Semantics-Aware Backdoor Attack in Federated Learning](https://doi.org/10.1109/dsn69566.2026.00032) | 2026 | 56th Annual IEEE International Conference on Dependable Systems and Networks (DSN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Denial-of-Service: The Puppeteer&#x27;s Attack for Fine-Grained Control in Ranking-Based Federated Learning](https://arxiv.org/abs/2601.14687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Federated Learning: Decentralized Agentic Systems for Self-Evolving Clinical Intelligence](https://arxiv.org/abs/2610.35453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Fixed Rounds: Data-Free Early Stopping for Practical Federated Learning](https://arxiv.org/abs/2601.22669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Non-IID: Learner--Client Distribution Mismatch in Federated Learning](https://arxiv.org/abs/2608.27715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Parameter Space: NTK-Guided Personalized Aggregation for Robust Federated Learning](https://arxiv.org/abs/2608.12108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Passive Aggregation: Active Auditing and Topology-Aware Defense in Decentralized Federated Learning](https://arxiv.org/abs/2603.18538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond performance-wise Contribution Evaluation in Federated Learning](https://arxiv.org/abs/2602.22470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Rigid Alignment: Graph Federated Learning via Dual Manifold Calibration](https://arxiv.org/abs/2605.06260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

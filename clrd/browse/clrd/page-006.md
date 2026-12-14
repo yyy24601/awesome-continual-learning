@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Learners are Incremental Model Generalizers](https://proceedings.mlr.press/v202/yoon23b.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual Learning in Linear Classification on Separable Data](https://proceedings.mlr.press/v202/evron23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual Learning with Scaled Gradient Projection](https://arxiv.org/abs/2302.01386) | 2023 | AAAI | A | A&#42; | Metadata verified | curated_label |
+| [Continual pre-training of language models](https://arxiv.org/abs/2302.03241) | 2023 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Continual Semantic Segmentation with Automatic Memory Sample Selection](https://openaccess.thecvf.com/content/CVPR2023/html/Zhu_Continual_Semantic_Segmentation_With_Automatic_Memory_Sample_Selection_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Task Allocation in Meta-Policy Network via Sparse Prompting](https://proceedings.mlr.press/v202/yang23t.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Vision-Language Representation Learning with Off-Diagonal Information](https://proceedings.mlr.press/v202/ni23c.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | [ELLE: Efficient Lifelong Pre-training for Emerging Data](https://arxiv.org/abs/2203.06311) | 2022 | ACL | A | A&#42; | Conflict | curated_label |
 | [Energy-based latent aligner for incremental learning](https://openaccess.thecvf.com/content/CVPR2022/html/Joseph_Energy-Based_Latent_Aligner_for_Incremental_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Exploring Example Influence in Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2022/hash/ad2fa437f7c23e4e9875599c6065d18a-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Federated Class-Incremental Learning](https://openaccess.thecvf.com/content/CVPR2022/html/Dong_Federated_Class-Incremental_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Federated Continual Learning for Text Classification via Selective Inter-client Transfer](https://doi.org/10.18653/v1/2022.findings-emnlp.353) | 2022 | EMNLP | B | A&#42; | Metadata verified | metadata_api |
-| [Few-Shot Class Incremental Learning From an Open-Set Perspective](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/6366_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Few-Shot Class-Incremental Learning via Entropy-Regularized Data-Free Replay](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1029_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Assessing transfer admissibility from directional multi-view environmental support under leakage-safe, domain-aware inference](https://doi.org/10.1016/j.knosys.2026.117435) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
+| [A Transfer Learning-Driven Methodology for Efficient and Sustainable Indoor Localization Using VLC](https://doi.org/10.1109/jiot.2025.3633511) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Area Transfer Learning for VLC-based Indoor Localization with a Transfer Efficiency Score](https://doi.org/10.1109/jiot.2026.3697560) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Detecting Transportation Mode Using Dense Smartphone GPS Trajectories and Transformer Models](https://doi.org/10.1080/13658816.2026.2640213) | 2026 | International Journal of Geographical Information Science | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dual Variational Autoencoders for Efficient Sim-to-Real Transfer in Low-Cost Robotic Navigation](https://doi.org/10.1016/j.imavis.2026.106121) | 2026 | Image and Vision Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -163,7 +165,6 @@
 | [Beat-ssl: Capturing Local ECG Morphology through Heartbeat-level Contrastive Learning with Soft Targets](https://doi.org/10.1109/isbi61048.2026.11515777) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bee Detection and Tracking at Hive Entrance using YOLO11 and ByteTrack](https://arxiv.org/abs/2608.23213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Deep Learning and Vision Foundation Models for Atypical vs. Normal Mitosis Classification with Cross-Dataset Evaluation](https://doi.org/10.59275/j.melba.2026-6c1g) | 2026 | Machine Learning for Biomedical Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Benchmarking Few-shot Transferability of Pre-trained Models with Improved Evaluation Protocols](https://arxiv.org/abs/2603.00478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking for Practice: Few-Shot Time-Series Crop-Type Classification on the EuroCropsML Dataset](https://doi.org/10.1016/j.ophoto.2026.100117) | 2026 | ISPRS Open Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmarking Foundation Models and Parameter-Efficient Fine-Tuning for Prognosis Prediction in Medical Imaging](https://doi.org/10.1016/j.cmpb.2025.109196) | 2026 | Computer Methods and Programs in Biomedicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmarking Multi-fidelity Neural Operators on Complex PDE Problems with Non-trivial Fidelity Differences](https://arxiv.org/abs/2608.04708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -175,7 +176,6 @@
 | [Beyond Data-Driven: How Physics-Informed Neural Networks are Reshaping Multi-Physics Design and Discovery](https://arxiv.org/abs/2606.21945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Feature and Structure Alignment: Learning Transferable Propagation Knowledge for Graph Foundation Models](https://arxiv.org/abs/2607.28980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Hate: Differentiating Uncivil and Intolerant Speech in Multimodal Content Moderation](https://arxiv.org/abs/2603.22985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Humans: Multispecies Animal Face Recognition Using Transfer Learning](https://arxiv.org/abs/2606.09353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Non-IID: Learner--Client Distribution Mismatch in Federated Learning](https://arxiv.org/abs/2608.27715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Owls: Subliminal Learning Can Transfer Learned Capabilities and Backdoors](https://arxiv.org/abs/2610.10657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Pseudo-Labeling: Retrieval-Augmented Visual Tuning for Semi-Supervised Learning in the Wild](https://arxiv.org/abs/2612.03958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

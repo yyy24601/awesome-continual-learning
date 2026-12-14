@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Automatic Shortcut Removal for Self-Supervised Representation Learning](https://proceedings.mlr.press/v119/minderer20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Big Self-Supervised Models are Strong Semi-Supervised Learners](https://proceedings.neurips.cc/paper_files/paper/2020/hash/fcbc95ccdd551da181207c0c1400c655-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Bootstrap your own latent: A new approach to self-supervised Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/f3ada80d5c4ee70142b17b8192b2958e-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [CoMIR: Contrastive Multimodal Image Representation for Registration](https://proceedings.neurips.cc/paper_files/paper/2020/hash/d6428eecbe0f7dff83fc607c5044b2b9-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -70,6 +71,7 @@
 | [ArtNet: A JEPA-Like Articulatory Predictive Framework for Robust Zero-Shot Phoneme Recognition](https://doi.org/10.21437/interspeech.2026-304) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Unified Perspective for Learning Graph Representations Across Multi-Level Abstractions](https://doi.org/10.1109/tkde.2026.3681811) | 2026 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BEST-RQ-2: Contextualize-Then-Predict, a Two-Step Approach for Self-Supervised Audio Representations](https://doi.org/10.21437/interspeech.2026-2488) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Beyond Binary: Speech Representations Across the Cognitive Score Hierarchy](https://doi.org/10.21437/interspeech.2026-2725) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CLIP-Guided Adaptable Self-Supervised Learning for Human-Centric Visual Tasks](https://doi.org/10.1109/tmm.2026.3699038) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Feed-Forward Multi-view Multi-person Reconstruction with Contrastive Human-Aware 3D Representation](https://doi.org/10.1007/s11263-026-03000-0) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IntentQA: Intent Question Answering in Videos by Cognitive Context Reasoning](https://doi.org/10.1109/tpami.2026.3690561) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -87,6 +89,8 @@
 | [Ara-Best-RQ: Multi Dialectal Arabic SSL](https://doi.org/10.1109/icassp55912.2026.11464278) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Study of Data Selection Strategies for Pre-training Self-Supervised Speech Models](https://doi.org/10.1109/icassp55912.2026.11463465) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A unified framework for contrastive learning from a perspective of affinity matrix](https://doi.org/10.1016/j.patcog.2026.115510) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [Beyond Lips: Integrating Gesture and Lip Cues for Robust Audio-visual Speaker Extraction](https://doi.org/10.1109/icassp55912.2026.11463366) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [BHyGNN+: Unsupervised Representation Learning for Heterophilic Hypergraphs](https://doi.org/10.1007/s10115-026-02834-x) | 2026 | Knowledge and Information Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Consistency-Regularized GAN for Few-Shot SAR Target Recognition](https://doi.org/10.1109/tgrs.2026.3657831) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CurConMix+: A Unified Spatio-Temporal Framework for Hierarchical Surgical Workflow Understanding](https://doi.org/10.1109/tmi.2026.3745403) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Feature Projection Learning for Better Vision-Language Reasoning](https://doi.org/10.1109/icassp55912.2026.11463230) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -109,6 +113,7 @@
 | [Mockingjay: Unsupervised Speech Representation Learning with Deep Bidirectional Transformer Encoders](https://doi.org/10.1109/icassp40776.2020.9054458) | 2020 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unsupervised pretraining transfers well across languages](https://doi.org/10.1109/icassp40776.2020.9054548) | 2020 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Novel Contrastive Loss for Zero-Day Network Intrusion Detection](https://doi.org/10.1109/tnsm.2026.3652529) | 2026 | IEEE Transactions on Network and Service Management | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Beyond Sparse Supervision: Diffusion-Guided Learning for Few-Shot Graph Fraud Detection](https://doi.org/10.1016/j.neucom.2026.134570) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Contrastive Adapter Training and Consensus Knowledge Distillation for Multi-Source-Free Domain Adaptation in Skin Cancer Diagnosis](https://doi.org/10.1016/j.artmed.2026.103465) | 2026 | Artificial Intelligence in Medicine | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Contrastive learning-based video quality assessment-jointed video vision transformer for video recognition](https://doi.org/10.1007/s00521-026-11949-9) | 2026 | Neural Computing and Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Modal Anomaly-Bridged Instance and Feature Contrastive Learning for Social Bot Detection](https://doi.org/10.1109/tcss.2026.3660356) | 2026 | IEEE Transactions on Computational Social Systems | C | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [A multimodal vision foundation model for generalizable knee pathology](https://arxiv.org/abs/2601.18250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multiscale Network with Supervised Contrastive Learning for Real-Time Facial Emotion Recognition](https://arxiv.org/abs/2606.01069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Mutual Information Perspective on Combining Sample-Wise and Feature-Wise Contrastive Learning](https://arxiv.org/abs/2611.37018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An AI-assisted conditioning and geological interpretation workflow for usage in implicit geological modeling](https://arxiv.org/abs/2610.09871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AnalogRetriever: Learning Cross-Modal Representations for Analog Circuit Retrieval](https://arxiv.org/abs/2604.23195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Analysis of Self-supervised Pre-training with Dependent Samples](https://arxiv.org/abs/2609.05031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Anatomical Grounding and Leakage-Aware Multimodal Contrastive Learning for Alzheimer&#x27;s Disease Classification from Structural MRI](https://arxiv.org/abs/2609.15888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Anatomy-Anchored Self-Supervision: Distilling Vision Foundation Models for Invariant Ultrasound Representation](https://arxiv.org/abs/2605.25402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

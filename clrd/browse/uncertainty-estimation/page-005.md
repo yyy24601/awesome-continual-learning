@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Evidential Transformation Network: Turning Pretrained Models into Evidential Models for Post-hoc Uncertainty Estimation](https://arxiv.org/abs/2604.08627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EviDep: Uncertainty-Aware Multimodal Depression Estimation via Disentangled Evidential Learning](https://arxiv.org/abs/2604.16579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EviNAM: Intelligibility and Uncertainty via Evidential Neural Additive Models](https://arxiv.org/abs/2601.08556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EviRCOD: Evidence-Guided Probabilistic Decoding for Referring Camouflaged Object Detection](https://arxiv.org/abs/2604.10894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [In-Context Residual Calibration for Uncertainty Quantification of Energy Time Series over Graphs](https://arxiv.org/abs/2606.31804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inductive Venn-Abers and related regressors](https://arxiv.org/abs/2605.06646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference-Time Temporal Probability Smoothing for Stable Video Segmentation with SAM2 under Weak Prompts](https://arxiv.org/abs/2604.17115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inference-time Unlearning Using Conformal Prediction](https://arxiv.org/abs/2602.03787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Multi-Sensor Fusion Parking Barrier System with Lightweight Vision on Edge](https://arxiv.org/abs/2603.29126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AnalogDepth: Multi-view Geometry from FPV drones under Analog Video Transmission](https://arxiv.org/abs/2609.24312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Asynchronous Federated Learning Platform for Lung Adenocarcinoma Grading via Foundation Models and Structural Pruning](https://arxiv.org/abs/2611.14590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An efficient hybrid weld seam detection network based on knowledge distillation and model pruning](https://doi.org/10.1088/1361-6501/aeb95d) | 2026 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
 | [AngelSlim: A more accessible, comprehensive, and efficient toolkit for large model compression](https://arxiv.org/abs/2602.21233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Angular Conditional Distillation: Overcoming Classifier Geometry Mismatch](https://arxiv.org/abs/2611.23941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -48,11 +51,9 @@
 | [BASC : Behavior-Aligned Quantization and Pruning for Low-Bit Spiking Neural Networks](https://arxiv.org/abs/2608.19239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BEACON: Distilled Begin/End-Aware Structured Decoding for Continuous Sign Language Segmentation](https://arxiv.org/abs/2610.39553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BeFit: Shifting Complexity from Weights to Bernstein Activations for Resource-Constrained Sensing](https://arxiv.org/abs/2611.23520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Below the Noise Floor: Bimodal Seed Collapse and Distinct Failure Modes in Small-Model Knowledge Distillation](https://arxiv.org/abs/2608.27729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Distilled Language Models: Performance and Efficiency in Resource-Constrained Settings](https://arxiv.org/abs/2602.20164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Federated Learning and Knowledge Distillation for Point Cloud Classification](https://doi.org/10.1007/978-3-032-36987-1_34) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Model Compression Techniques Across Heterogeneous Edge Platforms: A Predictive Maintenance Use Case for Rotating Machinery](https://arxiv.org/abs/2610.30228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Trustworthiness of SLMs: Pre-trained vs. Compressed](https://arxiv.org/abs/2608.11981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bern2Edge: A Neurosymbolic Compiler for Edge Deployment via Bernstein Polynomial Networks](https://arxiv.org/abs/2608.20497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Dark Knowledge: Mixup-Based Distillation for Reliable Predictions](https://arxiv.org/abs/2606.12171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BEYOND FLOPS: A MEASUREMENT-DRIVEN STUDY OF EFFICIENT DEEP LEARNING ON EDGE HARDWARE](https://doi.org/10.55041/ijsrem69817) | 2026 | INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT | — | — | Metadata verified | metadata_api |
@@ -61,7 +62,6 @@
 | [Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference](https://arxiv.org/abs/2612.16326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond Statistical Priors: Architecture-Agnostic Data-Free Knowledge Distillation via Unified Explicit Semantics](https://arxiv.org/abs/2608.09287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Beep: Scalable Collision Anticipation and Real-Time Explainability with BADAS-2.0](https://arxiv.org/abs/2604.05767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BicKD: Bilateral Contrastive Knowledge Distillation](https://arxiv.org/abs/2602.01265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bielik-Minitron-7B: Compressing Large Language Models via Structured Pruning and Knowledge Distillation for the Polish Language](https://arxiv.org/abs/2603.11881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiFedKD: Bidirectional Federated Knowledge Distillation Framework for Non-IID and Long-Tailed ECG Monitoring](https://arxiv.org/abs/2605.14886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Big2Small: A Unifying Neural Network Framework for Model Compression](https://arxiv.org/abs/2603.29768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

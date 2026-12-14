@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [KING: Embodiment-Aware Kinematic Graph Neural Network for Unified Motion Representation of Legged and Wheeled Robots](https://doi.org/10.1109/iros61738.2026.11776580) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Phonation Graph Learning with Self-Supervised Speech Embeddings for ALS Detection and Progression Prediction](https://doi.org/10.21437/interspeech.2026-844) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Relation-aware heterogeneous graph learning for robust cell-type annotation transfer with scHetGTL](https://doi.org/10.1093/bioinformatics/btag911) | 2026 | Bioinformatics | A | — | Metadata verified | metadata_api |
 | [CCGL: Contrastive Cascade Graph Learning](https://doi.org/10.1109/tkde.2022.3151829) | 2022 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Modeling polypharmacy side effects with graph convolutional networks](https://doi.org/10.1093/bioinformatics/bty294) | 2018 | Bioinformatics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -13,6 +15,7 @@
 | [A Graph-Based Transfer Learning Approach for Short-Term Bus Passenger Flow Prediction](https://doi.org/10.1109/tits.2026.3675470) | 2026 | IEEE Transactions on Intelligent Transportation Systems | B | — | Metadata verified | metadata_api |
 | [An Efficient and Scalable Graph Condensation with Structure-Preserving](https://doi.org/10.1109/ijcnn69854.2026.11728596) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AOG-Net: Adaptive Ocean Graph Learning and Bidirectional Mamba Network for Sea Surface Temperature Forecasting](https://doi.org/10.1109/tgrs.2026.3756018) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [BAED: a New Paradigm for Few-shot Graph Learning with Explanation in the Loop](https://doi.org/10.1016/j.neunet.2026.108673) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Biosemantic graph transfer learning for cross-patient cell type annotation and cell–cell interaction analysis in tumor single-cell RNA sequencing](https://doi.org/10.1093/bib/bbag587) | 2026 | Briefings in Bioinformatics | B | — | Metadata verified | metadata_api |
 | [Cluster-based domain adaptation: toward fine-grained similarity-aware graph transfer learning](https://doi.org/10.1007/s10115-026-02869-0) | 2026 | Knowledge and Information Systems | B | — | Metadata verified | metadata_api |
 | [DMLG: Dynamic multi-scale logarithmic graph learning for continuous sign language recognition](https://doi.org/10.1016/j.patcog.2026.115450) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
@@ -32,6 +35,7 @@
 | [Against Political Polarization: A Unified Framework for Tracing Evolving Political Ideologies on Social Media](https://doi.org/10.1145/3841463) | 2026 | ACM Transactions on Intelligent Systems and Technology | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Hybrid DP-AGL-LSTM Framework for Accurate and Intelligent Software Bug Prediction](https://doi.org/10.1142/s1469026826500690) | 2026 | International Journal of Computational Intelligence and Applications | C | — | Metadata verified | metadata_api |
 | [AutoHGNN: Robust and Efficient Neural Architecture Search for Hypergraph Neural Networks](https://doi.org/10.1016/j.knosys.2026.116609) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Beyond Sparse Supervision: Diffusion-Guided Learning for Few-Shot Graph Fraud Detection](https://doi.org/10.1016/j.neucom.2026.134570) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ClouDens: Operational Context-Aware Anomaly Detection for Large-scale Cloud System Monitoring](https://doi.org/10.1109/tnsm.2026.3761553) | 2026 | IEEE Transactions on Network and Service Management | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Energy Efficiency Maximization for Integrated Sensing and Communication in IoT C-RAN](https://doi.org/10.1109/jiot.2026.3660286) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FastPFRec: A Fast Personalized Federated Recommendation with Secure Sharing](https://doi.org/10.1016/j.eswa.2026.132135) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [A PyTorch Library for Hyperspectral Image Models: Technical Report](https://arxiv.org/abs/2609.39871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ArborNet: Volume- and skeleton-aware completion of tree quantitative structure models from incomplete point clouds using anchor-conditioned graph learning](https://arxiv.org/abs/2611.29148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARCHITECTURAL, RELATIONAL, AND VALUE-BASED PARADIGMS IN MODERN DEEP LEARNING: PARAMETER-EFFICIENT ADAPTATION, REINFORCEMENT LEARNING, AND GRAPH NEURAL NETWORKS](https://doi.org/10.58532/nbennur3205c5) | 2026 | Iterative International Publishers eBooks | — | — | Metadata verified | metadata_api |
-| [Are LLM-Enhanced Graph Neural Networks Robust against Poisoning Attacks?](https://doi.org/10.1109/sp63933.2026.00212) | 2026 | IEEE Symposium on Security and Privacy (SP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Research Prototype for Closed-Loop Generative Design of Customized Foot Orthoses via Semantic-Physics Alignment](https://arxiv.org/abs/2607.16631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Review of Emerging Technologies for Secure Online Transaction Fraud Detection](https://doi.org/10.5281/zenodo.25084217) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [ARGON: A GNN-Empowered Compilation Framework for Scalable Neutral Atom Computing](https://arxiv.org/abs/2607.21216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [lpSpikeCon: Enabling Low-Precision Spiking Neural Network Processing for Efficient Unsupervised Continual Learning on Autonomous Agents](https://doi.org/10.1109/ijcnn55064.2022.9892948) | 2022 | IJCNN | C | B | Metadata verified | metadata_api |
+| [Progressive Continual Learning for Spoken Keyword Spotting](https://doi.org/10.1109/icassp43922.2022.9746488) | 2022 | ICASSP | B | — | Metadata verified | metadata_api |
+| [Self-training for class-incremental semantic segmentation](https://arxiv.org/abs/2012.03362) | 2022 | TNNLS | B | — | Metadata verified | curated_label |
+| [TaskDrop: A Competitive Baseline for Continual Learning of Sentiment Classification](https://doi.org/10.1016/j.neunet.2022.08.033) | 2022 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Time-Aware Language Models as Temporal Knowledge Bases](https://doi.org/10.1162/tacl_a_00459) | 2022 | TACL | B | — | Metadata verified | curated_label |
 | [Towards continual reinforcement learning: A review and perspectives](https://arxiv.org/abs/2012.13490) | 2022 | Journal of Artificial Intelligence Research | B | — | Conflict | curated_label |
 | [Continual Few-shot Intent Detection](https://aclanthology.org/2022.coling-1.26/) | 2022 | COLING | B | B | Candidate | curated_label |
 | [Continual Learning in Robotics: Definition, Framework, Learning Strategies, Opportunities and Challenges](https://doi.org/10.1016/j.neunet.2022.02.016) | 2022 | Neural Networks | B | — | Conflict | curated_label |
@@ -199,8 +204,3 @@
 | [An active-learning framework for real-time depth perception from monocular vision streams](https://arxiv.org/abs/2608.04917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An AI Monkey Gets Grapes for Sure -- Sphere Neural Networks for Reliable Decision-Making](https://arxiv.org/abs/2601.00142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Analysis of AWW (Anganwadi Workers) Training Content, ILA (Incremental Learning Approach) Modules Following CDT (Component Display Theory)](https://arxiv.org/abs/2604.19032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Analytic Drift Resister for Non-Exemplar Continual Graph Learning](https://arxiv.org/abs/2604.02633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [An Analysis of Streaming Deep Reinforcement Learning for Adaptive Continual Learning in Robotics](https://arxiv.org/abs/2609.28807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [An Architecture for Long-Horizon Agents: Levels, Ticks and Cascaded Intelligence](https://arxiv.org/abs/2609.19519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Anchor Behavior, Not Parameters: Rehearsal-Free Continual Learning with a Single Shared Prompt](https://arxiv.org/abs/2611.12777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Anchoring Bias: A Persistent Fairness Backdoor Attack against MLLMs under Continual Learning](https://doi.org/10.1145/3799682.3841079) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

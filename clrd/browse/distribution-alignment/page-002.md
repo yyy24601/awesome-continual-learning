@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Abstract Theory of Bogoliubov Linearizations with Application to Nonlinear Thermodynamic Formalism](https://arxiv.org/abs/2605.23576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accelerated Algorithm for Sparse Regularized Partial Optimal Transport](https://arxiv.org/abs/2609.40075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accelerating Sinkhorn for Entropy-Regularized Optimal Transport](https://arxiv.org/abs/2605.30267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Certified Lazy Dynamic Programming Method for Discrete Adapted Optimal Transport and Barycenters on Scenario Trees](https://arxiv.org/abs/2612.07654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A characteristic mapping method for dissipative evolution equations](https://arxiv.org/abs/2611.08261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cognitive Distribution and Behavior-Consistent Framework for Black-Box Attacks on Recommender Systems](https://arxiv.org/abs/2602.10633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -171,7 +174,6 @@
 | [Barycentric Weak Inner-Product Gromov-Wasserstein](https://arxiv.org/abs/2608.25145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bass martingales need not stretch](https://arxiv.org/abs/2611.06758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Additive Regression Tree Copula Processes for Scalable Distributional Prediction](https://arxiv.org/abs/2601.04913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BCMDA: Bidirectional Correlation Maps Domain Adaptation for Mixed Domain Semi-Supervised Medical Image Segmentation](https://doi.org/10.1016/j.neunet.2026.108877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BEACON: Cross-Domain Co-Training of Generative Robot Policies via Best-Effort Adaptation](https://arxiv.org/abs/2605.08571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Behavioral and Representational Evidence of Binomial Ordering Preferences in Large Language Models](https://arxiv.org/abs/2606.21645) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BehaviorBench: Benchmarking Foundation Models for Behavioral Science Tasks](https://arxiv.org/abs/2606.24162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -180,13 +182,12 @@
 | [Benchmark of Likelihood-Free Inference Methods based on Neural and Optimal Transport Approaches](https://arxiv.org/abs/2605.30516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Averages: Evaluating LLMs on Human Survey Replication at the Distributional Level](https://arxiv.org/abs/2606.09013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Dataset Distillation: Lossless Dataset Concentration via Diffusion-Assisted Distribution Alignment](https://arxiv.org/abs/2603.27987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Distance: Quantifying Point Cloud Dynamics with Persistent Homology and Dynamic Optimal Transport](https://arxiv.org/abs/2603.15683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Distance: Quantifying Point Cloud Dynamics with Persistent Homology and Dynamic Optimal Transport](https://doi.org/10.1098/rsta.2025.0375) | 2026 | Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Empirical Support: Structured Outlier Generation via Sinkhorn Optimal Transport](https://arxiv.org/abs/2609.31470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Expected Information Gain: Stable Bayesian Optimal Experimental Design with Integral Probability Metrics and Plug-and-Play Extensions](https://arxiv.org/abs/2604.21849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Feature and Structure Alignment: Learning Transferable Propagation Knowledge for Graph Foundation Models](https://arxiv.org/abs/2607.28980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Feature Space: Semantic-to-Parameter Generation for Zero-Shot Skeleton-based Action Recognition](https://arxiv.org/abs/2612.01155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Gradient Flow: Identifiability and Recovery from Distribution Snapshots](https://arxiv.org/abs/2609.35060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Mapping : Domain-Invariant Representations via Spectral Embedding of Optimal Transport Plans](https://arxiv.org/abs/2601.13350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Modeling Order: Dual-Path Spatiotemporal Representation Learning for Cross-Subject EEG Emotion Recognition](https://arxiv.org/abs/2610.35540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Points: Spherical Distributional Part Prototypes for Interpretable Classification](https://arxiv.org/abs/2606.27582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Random Couplings: Contrastive Noise Alignment in Generative Flows](https://arxiv.org/abs/2609.18488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,7 +197,6 @@
 | [Beyond Trajectory Matching: Reflow with Marginal Distribution Alignment](https://arxiv.org/abs/2606.29287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Transport Cost: Routing Differences between Flow Matching and Optimal Transport](https://arxiv.org/abs/2610.05921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bid--Ask Martingale Optimal Transport](https://arxiv.org/abs/2603.24605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bidirectional Adaptive Transformers for Multimodal Anomaly Detection](https://arxiv.org/abs/2610.14598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BindCLIP: One Balanced Coupling For Compositional Vision Language Scoring](https://arxiv.org/abs/2609.23717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BIT: Matching-based Bi-directional Interaction Transformation Network for Visible-Infrared Person Re-Identification](https://arxiv.org/abs/2603.14243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Block-Wise Differentiable Sinkhorn Attention: Tail-Refinement Gradients with a Gap-Aware Dustbin Bridge](https://arxiv.org/abs/2605.08123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

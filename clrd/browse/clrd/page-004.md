@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [C-CLIP: Multimodal Continual Learning for Vision-Language Model](https://proceedings.iclr.cc/paper_files/paper/2025/hash/72fb9ab442fc60b7ae5d53bf6b478273-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Confusion-Driven Self-Supervised Progressively Weighted Ensemble Learning for Non-Exemplar Class Incremental Learning](https://proceedings.neurips.cc/paper_files/paper/2025/hash/6e1a97dfd2ce57ee4c006657ace4b9b6-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Continual Gaussian Mixture Distribution Modeling for Class Incremental Semantic Segmentation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/5987c4cb8acd2fe6922c24385458d551-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Continual Model Merging without Data: Dual Projections for Balancing Stability and Plasticity](https://proceedings.neurips.cc/paper_files/paper/2025/hash/37d9f19150fce07bced2a81fc87d47a6-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Continual Reinforcement Learning by Planning with Online World Models](https://arxiv.org/abs/2402.12908) | 2025 | ICML | A | A&#42; | Conflict | curated_label |
 | [Continual Unsupervised Generative Modelling via Online Optimal Transport](https://ojs.aaai.org/index.php/AAAI/article/view/34362) | 2025 | AAAI | A | A&#42; | Candidate | curated_label |
 | [Controlled Low-Rank Adaptation with Subspace Regularization for Continued Training on Large Language Models](https://aclanthology.org/2025.acl-long.940.pdf) | 2025 | ACL | A | A&#42; | Candidate | curated_label |
@@ -200,7 +204,3 @@
 | [Learning in Deep Factor Graphs with Gaussian Belief Propagation](https://proceedings.mlr.press/v235/nabarro24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning Optimal Deterministic Policies with Stochastic Policy Gradients](https://proceedings.mlr.press/v235/montenegro24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning to Continually Learn with the Bayesian Principle](https://proceedings.mlr.press/v235/lee24j.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Learn to Memorize and to Forget: A Continual Learning Perspective of Dynamic SLAM](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9837_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Llemma: An Open Language Model For Mathematics](https://proceedings.iclr.cc/paper_files/paper/2024/hash/b225f5c7cd13615e9558c3931fa4e66f-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [LLM-Assisted Multi-Teacher Continual Learning for Visual Question Answering in Robotic Surgery](https://arxiv.org/abs/2402.16664) | 2024 | ICRA | B | A&#42; | Metadata verified | curated_label |
-| [Locality Sensitive Sparse Encoding for Learning World Models Online](https://proceedings.iclr.cc/paper_files/paper/2024/hash/eb5254c4ee813d05af9c098f2d9c5708-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

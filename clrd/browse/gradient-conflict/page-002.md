@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A multi-objective traveling salesman formulation for steel slab sequencing in hot rolling mills: A case study of Mobarekeh Steel Complex](https://doi.org/10.1080/19236026.2026.2759544) | 2026 | CIM Journal | — | — | Metadata verified | metadata_api |
+| [An Adaptive Algorithm for the Approximation of General Linear-Parametric Optimization Problems](https://arxiv.org/abs/2606.17552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Adaptive KKT-Based Indicator for Convergence Assessment in Multi-Objective Optimization](https://doi.org/10.22481/recic.v8i1.18743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Adaptive Projected-Gradient Algorithm for Sample-Average Approximations of Stochastic Multi-Objective Optimization](https://arxiv.org/abs/2609.02722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Educated Guess: Deriving Statistically Aligned Gradient Estimates for Zeroth-Order Optimisation](https://arxiv.org/abs/2611.08712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -47,19 +49,17 @@
 | [Autonomous Optimization of Complex Oxides for Thermochemical Fuel Production](https://arxiv.org/abs/2608.06877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoQuREO: A Framework for Automated Quantum Resource Estimation and Optimization](https://arxiv.org/abs/2608.12936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Economic Cost and Disease Impact: Optimization Models for Wolbachia-Based Dengue Control](https://arxiv.org/abs/2601.10967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Band Together: Untargeted Adversarial Training with Multimodal Coordination against Evasion-based Promotion Attacks](https://arxiv.org/abs/2605.06238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Barrier-enforced multi-objective optimization for direct point and sharp interval forecasting](https://arxiv.org/abs/2604.18492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BASIL: Bayesian Application for Scientific Iteration and Learning](https://arxiv.org/abs/2606.21092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Battery Separator Research and Development Enabled by Artificial Intelligence](https://doi.org/10.3390/electrochem7040050) | 2026 | Electrochem | — | — | Metadata verified | metadata_api |
 | [Bayesian Optimization for reanalysis and calibration of highly energetic sea state events simulated with a spectral third-generation wave model](https://doi.org/10.1016/j.apor.2026.105144) | 2026 | Applied Ocean Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmark, Ablation, and Case-Study Dataset for Multi-Objective Optimization of Robotic Manufacturing Cells (PC-TAN)](https://doi.org/10.17632/bdgn3hyjxf) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
-| [Benchmarking Continuous Dynamic Multi-Objective Optimization: Survey and Generalized Test Suite](https://doi.org/10.1016/j.swevo.2026.102361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Continuous Dynamic Multi-Objective Optimization: Survey and Generalized Test Suite](https://doi.org/10.1016/j.swevo.2026.102361) | 2026 | Swarm and Evolutionary Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmarking Realistic Synthetic Instances Against a Large-Scale District Heating Network: A Multi-Objective Optimization Study for Berlin](https://arxiv.org/abs/2606.02195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Stopping Criteria for Evolutionary Multi-objective Optimization](https://doi.org/10.1145/3795095.3805083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Attack-Based Accuracy: Rethinking Adversarial Robustness Evaluation Through Structural Gradient Alignment](https://arxiv.org/abs/2611.17377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Domain-Routed Supervision: Cross-Teacher Guarding for Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2610.13521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Layers: Position-Resolved Gradient Conflict and Position-Aware Modulation for Unified Multimodal Models](https://arxiv.org/abs/2609.38485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Sharpness: A Flatness Decomposition Framework for Efficient Continual Learning](https://arxiv.org/abs/2601.07636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Speedups: Hardware-Aware Evaluation of Evolutionary Algorithms on GPUs](https://arxiv.org/abs/2601.18446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bgolearn: a Unified Bayesian Optimization Framework for Accelerating Materials Discovery](https://doi.org/10.1038/s41524-026-02226-3) | 2026 | npj Computational Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bi-level Heterogeneous Learning for Time Series Foundation Models: A Federated Learning Approach](https://arxiv.org/abs/2604.06727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

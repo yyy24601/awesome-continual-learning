@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Class-Incremental Learning](https://openaccess.thecvf.com/content/CVPR2022/html/Dong_Federated_Class-Incremental_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Federated Continual Learning for Text Classification via Selective Inter-client Transfer](https://doi.org/10.18653/v1/2022.findings-emnlp.353) | 2022 | EMNLP | B | A&#42; | Metadata verified | metadata_api |
+| [Few-Shot Class Incremental Learning From an Open-Set Perspective](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/6366_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Few-Shot Class-Incremental Learning via Entropy-Regularized Data-Free Replay](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1029_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Few-Shot Continual Active Learning by a Robot](https://proceedings.neurips.cc/paper_files/paper/2022/hash/c58437945392cec01e0c75ff6cef901a-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Forward Compatible Few-Shot Class-Incremental Learning](https://openaccess.thecvf.com/content/CVPR2022/html/Zhou_Forward_Compatible_Few-Shot_Class-Incremental_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Foster: Feature boosting and compression for class-incremental learning](https://arxiv.org/abs/2204.04662) | 2022 | ECCV | B | A&#42; | Conflict | curated_label |
@@ -200,7 +204,3 @@
 | [Self-Promoted Prototype Refinement for Few-Shot Class-Incremental Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Zhu_Self-Promoted_Prototype_Refinement_for_Few-Shot_Class-Incremental_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Self-Supervised GANs with Label Augmentation](https://proceedings.neurips.cc/paper_files/paper/2021/hash/6cb5da3513bd26085ee3fad631ebb37a-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Semantic-aware Knowledge Distillation for Few-Shot Class-Incremental Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Cheraghian_Semantic-Aware_Knowledge_Distillation_for_Few-Shot_Class-Incremental_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [SPeCiaL: Self-Supervised Pretraining for Continual Learning](https://arxiv.org/abs/2106.09065) | 2021 | IJCAI | B | A&#42; | Metadata verified | curated_label |
-| [SpikeDyn: A Framework for Energy-Efficient Spiking Neural Networks with Continual and Unsupervised Learning Capabilities in Dynamic Environments](https://doi.org/10.1109/dac18074.2021.9586281) | 2021 | DAC | A | A&#42; | Metadata verified | curated_label |
-| [Split-and-Bridge: Adaptable Class Incremental Learning within a Single Neural Network](https://arxiv.org/abs/2107.01349) | 2021 | AAAI | A | A&#42; | Metadata verified | curated_label |
-| [Ss-il: Separated softmax for incremental learning](https://openaccess.thecvf.com/content/ICCV2021/html/Ahn_SS-IL_Separated_Softmax_for_Incremental_Learning_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

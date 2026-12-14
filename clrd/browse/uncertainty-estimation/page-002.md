@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Albireo: Adaptive, Energy-Efficient Inference Framework for Video Object Detection on the Edge](https://arxiv.org/abs/2609.29648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Leakage-Proof Benchmark and Conformal Selective Triage for Electrohysterogram-Based Preterm Birth Prediction](https://arxiv.org/abs/2608.17712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A level is not a rank: an empirical audit of quantile-to-index conversion in 10 released conformal-prediction libraries](https://arxiv.org/abs/2611.23329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Algorithm and Hardware Co-Design for Efficient Complex-Valued Uncertainty Estimation](https://doi.org/10.1145/3770743.3804197) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Lightning-Fast Three-Flavor Neutrino Oscillation Calculator in Constant-Density Matter with Built-In Uncertainty Propagation](https://arxiv.org/abs/2604.20275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning Arm-Guided Prosthetic Hands with Latent Human Intent through Uncertainty-Aware Semantic Reasoning](https://arxiv.org/abs/2612.02685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning Validation with Deployment in Spatial Prediction: Target-Weighted Cross-Validation](https://arxiv.org/abs/2603.29981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Machine-Learning-Based Global Thermospheric Density Forecasting Model](https://doi.org/10.1029/2026sw004968) | 2026 | Space Weather | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -99,25 +104,23 @@
 | [A Variational Latent-Space Framework for Uncertainty-Aware Spectral Image Emulation](https://arxiv.org/abs/2603.21911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AVCG: A Generalized Variational Framework for Counterfactual Generation under Hypothesis Distributions](https://arxiv.org/abs/2609.07917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A $Z_1^2$ framework for rotational-parameter estimation and uncertainty quantification in high-energy pulsars](https://arxiv.org/abs/2605.14348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BALD-SAM: Disagreement-based Active Prompting in Interactive Segmentation](https://arxiv.org/abs/2603.10828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BALD-SAM: Disagreement-based Active Prompting in Interactive Segmentation](https://doi.org/10.1109/access.2026.3748381) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BaLoRA: Bayesian Low-Rank Adaptation of Large Scale Models](https://arxiv.org/abs/2605.08110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bandwidth Selection in Kernel Density Estimation for Model Calibration](https://arxiv.org/abs/2606.29925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BaRA: Bayesian Adaptive Rank Allocation for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2606.29184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Barron-Wiener-Laguerre models](https://arxiv.org/abs/2602.13098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BaseCal: Unsupervised Confidence Calibration via Base Model Signals](https://arxiv.org/abs/2601.03042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BASIL-W: Scope-Aware Evidence for Text-to-SQL Selection](https://arxiv.org/abs/2611.36264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Batch-of-Thought: Cross-Instance Learning for Enhanced LLM Reasoning](https://arxiv.org/abs/2601.02950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BattVAE-GP: Generative Modeling of Long-Horizon Battery Degradation with Uncertainty Quantification](https://arxiv.org/abs/2607.11943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayes, E-values and Testing](https://arxiv.org/abs/2602.04146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian 3D Steerable CNNs: Enabling Equivariance and Uncertainty Quantification Simultaneously](https://arxiv.org/abs/2606.15479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Complete-Pooling in Cross-Subject Classification for Motor Imagery Electroencephalogram](https://arxiv.org/abs/2607.22980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Complete-Pooling in Cross-Subject Classification for Motor Imagery Electroencephalogram](https://doi.org/10.1088/2057-1976/aec567) | 2026 | Biomedical Physics &amp;amp; Engineering Express | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bayesian Conformal Prediction as a Decision Risk Problem](https://arxiv.org/abs/2602.03331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Doppler Imaging: Simultaneous Inference of Surface Maps and Geometric Parameters](https://arxiv.org/abs/2605.08544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Elicitation with LLMs: Model Size Helps, Extra &quot;Reasoning&quot; Doesn&#x27;t Always](https://arxiv.org/abs/2604.01896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian estimation of spectral parameters of the 6.7-GHz methanol maser G339.884-1.259 from GRAO observations](https://arxiv.org/abs/2606.00768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Doppler Imaging: Simultaneous Inference of Surface Maps and Geometric Parameters](https://doi.org/10.3847/1538-4357/ae6fa7) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Bayesian Elicitation with LLMs: Model Size Helps, Extra &quot;Reasoning&quot; Doesn&#x27;t Always](https://doi.org/10.1109/mipro70003.2026.11591918) | 2026 | 49th MIPRO ICT and Electronics Convention (MIPRO) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Bayesian estimation of spectral parameters of the 6.7-GHz methanol maser G339.884-1.259 from GRAO observations](https://doi.org/10.1093/mnras/stag1039) | 2026 | Monthly Notices of the Royal Astronomical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bayesian Generalized Network Autoregressive Model with Structured Shrinkage and Persistence Priors](https://arxiv.org/abs/2609.07257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Graphical Memory for Active Evidence Retrieval in Large Language Models](https://arxiv.org/abs/2612.01614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Inference for Extracting Barrier Distributions from Fusion Excitation Functions](https://arxiv.org/abs/2607.14422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Inference for Extracting Barrier Distributions from Fusion Excitation Functions](https://doi.org/10.1016/j.physletb.2026.141168) | 2026 | Physics Letters B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bayesian inference for ordinary differential equations models with heteroscedastic measurement error](https://arxiv.org/abs/2603.21549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Interpolating Neural Network (B-INN): a scalable and reliable Bayesian model for large-scale physical systems](https://arxiv.org/abs/2601.22860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian learning and data assimilation with differentiable glacier mass-balance models](https://arxiv.org/abs/2612.01539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -127,22 +130,18 @@
 | [Bayesian Neural Networks and Conventional Machine Learning for High-Entropy Alloy Phase Classification under Alloy-System Validation](https://doi.org/10.5281/zenodo.25036483) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Bayesian Optimization of a Multi-Product Chemical Reactor Using Composite Models and Partial Physics Knowledge](https://arxiv.org/abs/2606.08611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Rate Inference for Sequence Motif Dynamics in Systems of Reactive Nucleic Acids](https://arxiv.org/abs/2604.25701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Sampling of Structural Ensembles: The Role of Ensemble-Counting Measures](https://arxiv.org/abs/2606.18495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Sampling of Structural Ensembles: The Role of Ensemble-Counting Measures](https://doi.org/10.1063/5.0349150) | 2026 | The Journal of Chemical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bayesian Scattering: A Principled Baseline for Uncertainty on Image Data](https://arxiv.org/abs/2603.20908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Semiparametric Regression for Count Data Using Zero Altered Moment Models](https://arxiv.org/abs/2611.17518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian-Symbolic Integration for Uncertainty-Aware Parking Prediction](https://arxiv.org/abs/2603.27119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Transformer for Probabilistic Load Forecasting in Smart Grids](https://arxiv.org/abs/2603.07899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian uncertainty estimation improves clinical decision making in medical AI agents](https://arxiv.org/abs/2607.20582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Variational System Identification with Weak-Form Residual Likelihoods](https://arxiv.org/abs/2606.14942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Behavioral Latency as Weak Event-Time Supervision for EEG Reaction-Time Decoding](https://arxiv.org/abs/2608.29428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Believe Your Model: Distribution-Guided Confidence Calibration](https://arxiv.org/abs/2603.03872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Large Language Models for Linguistic Annotation](https://arxiv.org/abs/2611.21291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking LLM abilities on postdoc-level natural science problems](https://arxiv.org/abs/2611.24321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Machine Learning Emulators of Stellar Evolution for Precision Asteroseismology](https://arxiv.org/abs/2609.03004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Machine Learning Emulators of Stellar Evolution for Precision Asteroseismology](https://doi.org/10.3847/1538-4357/aea14e) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmarking non-conformity score functions in conformal prediction](https://arxiv.org/abs/2605.24983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Between the Layers Lies the Truth: Uncertainty Estimation in LLMs Using Intra-Layer Local Information Scores](https://arxiv.org/abs/2603.22299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Accuracy: Benchmarking Uncertainty Quantification in Retinal Disease Screening](https://arxiv.org/abs/2611.23344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Accuracy: Reliability and Uncertainty Estimation in Convolutional Neural Networks](https://arxiv.org/abs/2603.10731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Binary Correctness: A Surrogate for Confidence Learning in Large Language and Vision-Language Models](https://arxiv.org/abs/2611.30059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Boundary Noise: Aggregated Aleatoric Uncertainty Fails to Capture Presence Ambiguity in 3D Lung Nodule Segmentation](https://arxiv.org/abs/2608.14766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Car Sharing: Uncertainty-Aware Pooling of Vehicular Compute at the Network Edge](https://arxiv.org/abs/2607.17893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -150,7 +149,7 @@
 | [Beyond Data Splitting: Full-Data Conformal Prediction by Differential Privacy](https://arxiv.org/abs/2603.07522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond ECE: Calibrated Size Ratio, Risk Assessment, and Confidence-Weighted Metrics](https://arxiv.org/abs/2605.01796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Feature Fusion: Contextual Bayesian PEFT for Multimodal Uncertainty Estimation](https://arxiv.org/abs/2604.16615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Homoscedasticity: Decoupled Uncertainty Optimization for Deep Imbalanced Regression](https://arxiv.org/abs/2609.04995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Homoscedasticity: Decoupled Uncertainty Optimization for Deep Imbalanced Regression](https://doi.org/10.1145/3767308.3835898) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Marginal Validity: Finite-Sample Guarantees for Localized Conformal Prediction](https://arxiv.org/abs/2608.06206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Network Topology: Biological Evidence Integration and Reproducible Benchmarking for Protein Complex Detection](https://arxiv.org/abs/2606.03178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Point Estimates: Benchmarking Uncertainty Quantification Methods on the AION-1 Astronomical Foundation Model](https://arxiv.org/abs/2606.07771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -168,7 +167,7 @@
 | [Beyond Uncertainty: Generalizable Failure Monitoring for Surgical Segmentation under Acquisition Degradation](https://arxiv.org/abs/2608.16748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bias Detection and Rotation-Robustness Mitigation in Vision-Language Models and Generative Image Models](https://arxiv.org/abs/2601.08860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Biased Dreams: Limitations to Epistemic Uncertainty Quantification in Latent Dynamics Models](https://arxiv.org/abs/2604.25416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Biases in the Determination of Correlations Between Underground Muon Flux and Atmospheric Temperature](https://doi.org/10.1088/1674-4527/aec8bc) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Biases in the Determination of Correlations Between Underground Muon Flux and Atmospheric Temperature](https://doi.org/10.1088/1674-4527/aec8bc) | 2026 | Research in Astronomy and Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bi Directional Feedback Fusion for Activity Aware Forecasting of Indoor CO2 and PM2.5](https://arxiv.org/abs/2603.06724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Binary Agreement for Efficient Unsupervised Confidence Calibration of Reasoning LLMs](https://arxiv.org/abs/2604.19444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bind-WAM: Binding-Uncertainty-Guided Selective Future Imagination in World Action Models](https://arxiv.org/abs/2611.15368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Calibrating Probabilistic Object Detectors with Annotator Disagreement](https://arxiv.org/abs/2605.24722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrating Scientific Foundation Models with Inference-Time Stochastic Attention](https://arxiv.org/abs/2604.19530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrating the Evaluator: Does Probability Calibration Mitigate Preference Coupling in LLM Agent Feedback Loops?](https://arxiv.org/abs/2606.31371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Calibrating the Uncertainty of Self-Supervised Monocular Depth without Labels](https://arxiv.org/abs/2611.19188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

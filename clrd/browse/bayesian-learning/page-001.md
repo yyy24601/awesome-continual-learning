@@ -190,6 +190,7 @@
 | [Seeded Poisson Factorization: leveraging domain knowledge to fit topic models](https://doi.org/10.1016/j.knosys.2025.114116) | 2025 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Bayesian Active Learning-to-Rank with Relative Annotation for Estimation of Ulcerative Colitis Severity](https://doi.org/10.1016/j.media.2024.103262) | 2024 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Probabilistic Programming with Programmable Variational Inference](https://doi.org/10.1145/3656463) | 2024 | Proceedings of the ACM on Programming Languages | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Bayesian neural network correction of RANS turbulence models with uncertainty quantification in separated flows](https://doi.org/10.1016/j.compfluid.2026.107370) | 2027 | Computers &amp;amp; Fluids | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [System-level nonequivalence between integrated information and expected free energy in noisy permutation networks](https://doi.org/10.1016/j.neuroscience.2026.11.021) | 2027 | Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [4D Parallelism Unlocks Exascale Bayesian Neural Networks for High-Fidelity Atmospheric Modeling](https://arxiv.org/abs/2609.12815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A 185 TOPS/W/mm2 Bayesian Inference Engine with 640 aJ Write-Free FeFET GRNG for Uncertainty-Aware Aerial Search and Rescue](https://doi.org/10.1109/tcasai.2026.3707133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -203,4 +204,3 @@
 | [Active Inference for Physical AI Agents -- An Engineering Perspective](https://arxiv.org/abs/2603.20927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Exponential Integration for Stable Gaussian Mixture Black-Box Variational Inference](https://arxiv.org/abs/2601.14855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Functional Clustering with Structured Dependence via Variational Inference](https://arxiv.org/abs/2608.29619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive mixture variational inference for spike-and-slab regression](https://arxiv.org/abs/2609.38656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

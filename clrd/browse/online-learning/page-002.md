@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Tilting the Odds at the Lottery: the Interplay of Overparameterisation and Curricula in Neural Networks](https://proceedings.mlr.press/v235/mannelli24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Truly No-Regret Learning in Constrained MDPs](https://proceedings.mlr.press/v235/muller24b.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Understanding Adam Optimizer via Online Learning of Updates: Adam is FTRL in Disguise](https://proceedings.mlr.press/v235/ahn24b.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [What Will My Model Forget? Forecasting Forgotten Examples in Language Model Refinement](https://proceedings.mlr.press/v235/jin24d.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -147,7 +148,6 @@
 | [BayMOTH: Bayesian optiMizatiOn with meTa-lookahead -- a simple approacH](https://arxiv.org/abs/2604.12005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bet Imaginatively, not Historically in Independent-Data Sequential Testing](https://arxiv.org/abs/2611.15456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Decision Boundaries: Relational Geometry Attacks on Contrastive Embedding Manifolds](https://arxiv.org/abs/2608.10237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond ID Embeddings: Process-Grounded Language Modeling for Cognitive Diagnosis](https://arxiv.org/abs/2609.12403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Monotonicity: Stochastic Online Optimization under Semi-Bandit Feedback](https://arxiv.org/abs/2611.02739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond One-Size-Fits-All: Diagnosis-Driven Online Reinforcement Learning with Offline Priors](https://arxiv.org/abs/2606.25527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Retrieval: Scaffolding Children&#x27;s Online Learning](https://arxiv.org/abs/2609.15568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

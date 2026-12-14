@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive mixture variational inference for spike-and-slab regression](https://arxiv.org/abs/2609.38656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Multi-kernel Correntropy Kalman Filter: A Variational Bayesian Approach](https://arxiv.org/abs/2611.32679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive regularization parameter selection for high-dimensional inverse problems: A Bayesian approach with Tucker low-rank constraints](https://arxiv.org/abs/2603.16066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Uncertainty-Aware Modeling and Stochastic Radial Basis Function Predictive Control for Personalized Fluid Resuscitation](https://arxiv.org/abs/2609.21821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -57,7 +58,6 @@
 | [Bayesian Learning of (n,p) Reaction Cross Sections with Quantified Uncertainties](https://arxiv.org/abs/2603.04789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Lottery Ticket Hypothesis](https://arxiv.org/abs/2602.18825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Machine Learning Methods For Large Scale Demand Estimation](https://arxiv.org/abs/2610.08409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian neural network correction of RANS turbulence models with uncertainty quantification in separated flows](https://arxiv.org/abs/2604.23300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Neural Networks and Conventional Machine Learning for High-Entropy Alloy Phase Classification under Alloy-System Validation](https://doi.org/10.5281/zenodo.25036483) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Bayesian Neural Networks via Dirichlet Process Priors on the Data-Generating Distribution for Randomized Value Functions in Deep Reinforcement Learning](https://arxiv.org/abs/2610.27570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian neural network with autoencoder for model-based description of $α$-particle preformation factor](https://doi.org/10.1103/m1zc-cl7k) | 2026 | Physical Review C | — | — | Metadata verified | metadata_api |
@@ -65,7 +65,6 @@
 | [Bayesian PINNs for uncertainty-aware inverse problems (BPINN-IP)](https://arxiv.org/abs/2602.04459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Preference Learning for Test-Time Steerable Reward Models](https://arxiv.org/abs/2602.08819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Profile Regression using Variational Inference to Identify Clusters of Multiple Long-Term Conditions Conditioning on Mortality in Population-Scale Data](https://arxiv.org/abs/2602.24038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian-Symbolic Integration for Uncertainty-Aware Parking Prediction](https://arxiv.org/abs/2603.27119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Tensor Train Kernel Machines with Automatic Model Complexity Inference](https://arxiv.org/abs/2611.07129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian three-dimensional seismic travel-time tomography for active- and passive-source seismic data using physics-informed neural network](https://arxiv.org/abs/2606.21789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian variable selection via collapsed importance-weighted variational inference over discrete model spaces](https://arxiv.org/abs/2611.20683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Instance-Adaptive Parametrization for Amortized Variational Inference](https://arxiv.org/abs/2604.06796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Latent Block Models into Variational Autoencoders for Disentangled Representation Learning](https://arxiv.org/abs/2611.20253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inter-Cell Interference Suppression for Channel Estimation and Data Detection in MIMO-OFDM Systems via Score-Based Variational Inference](https://arxiv.org/abs/2610.15455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Investigating Batch Inference in a Sequential Monte Carlo Framework for Neural Networks](https://arxiv.org/abs/2601.21983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

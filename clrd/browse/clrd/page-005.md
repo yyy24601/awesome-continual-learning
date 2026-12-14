@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learn to Memorize and to Forget: A Continual Learning Perspective of Dynamic SLAM](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9837_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Llemma: An Open Language Model For Mathematics](https://proceedings.iclr.cc/paper_files/paper/2024/hash/b225f5c7cd13615e9558c3931fa4e66f-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [LLM-Assisted Multi-Teacher Continual Learning for Visual Question Answering in Robotic Surgery](https://arxiv.org/abs/2402.16664) | 2024 | ICRA | B | A&#42; | Metadata verified | curated_label |
+| [Locality Sensitive Sparse Encoding for Learning World Models Online](https://proceedings.iclr.cc/paper_files/paper/2024/hash/eb5254c4ee813d05af9c098f2d9c5708-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Lookbehind-SAM: k steps back, 1 step forward](https://proceedings.mlr.press/v235/mordido24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [LOTUS: Continual Imitation Learning for Robot Manipulation Through Unsupervised Skill Discovery](https://arxiv.org/abs/2311.02058) | 2024 | ICRA | B | A&#42; | Metadata verified | curated_label |
 | [Low-rank Prompt Interaction for Continual Vision-language Retrieval](https://arxiv.org/abs/2501.14369) | 2024 | ACM MM | A | A&#42; | Metadata verified | curated_label |
@@ -200,7 +204,3 @@
 | [Computationally Budgeted Continual Learning: What Does Matter?](https://openaccess.thecvf.com/content/CVPR2023/html/Prabhu_Computationally_Budgeted_Continual_Learning_What_Does_Matter_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [ConSlide: Asynchronous Hierarchical Interaction Transformer with Breakup-Reorganize Rehearsal for Continual Whole Slide Image Analysis](https://openaccess.thecvf.com/content/ICCV2023/html/Huang_ConSlide_Asynchronous_Hierarchical_Interaction_Transformer_with_Breakup-Reorganize_Rehearsal_for_Continual_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Detection Transformer for Incremental Object Detection](https://openaccess.thecvf.com/content/CVPR2023/html/Liu_Continual_Detection_Transformer_for_Incremental_Object_Detection_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual Learners are Incremental Model Generalizers](https://proceedings.mlr.press/v202/yoon23b.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual Learning in Linear Classification on Separable Data](https://proceedings.mlr.press/v202/evron23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual Learning with Scaled Gradient Projection](https://arxiv.org/abs/2302.01386) | 2023 | AAAI | A | A&#42; | Metadata verified | curated_label |
-| [Continual pre-training of language models](https://arxiv.org/abs/2302.03241) | 2023 | ICLR | A | A&#42; | Metadata verified | curated_label |

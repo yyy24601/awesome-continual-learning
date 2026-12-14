@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SPeCiaL: Self-Supervised Pretraining for Continual Learning](https://arxiv.org/abs/2106.09065) | 2021 | IJCAI | B | A&#42; | Metadata verified | curated_label |
+| [SpikeDyn: A Framework for Energy-Efficient Spiking Neural Networks with Continual and Unsupervised Learning Capabilities in Dynamic Environments](https://doi.org/10.1109/dac18074.2021.9586281) | 2021 | DAC | A | A&#42; | Metadata verified | curated_label |
+| [Split-and-Bridge: Adaptable Class Incremental Learning within a Single Neural Network](https://arxiv.org/abs/2107.01349) | 2021 | AAAI | A | A&#42; | Metadata verified | curated_label |
+| [Ss-il: Separated softmax for incremental learning](https://openaccess.thecvf.com/content/ICCV2021/html/Ahn_SS-IL_Separated_Softmax_for_Incremental_Learning_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [SSUL: Semantic Segmentation with Unknown Label for Exemplar-based Class-Incremental Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/5a9542c773018268fc6271f7afeea969-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Temporal Knowledge Consistency for Unsupervised Visual Representation Learning](https://openaccess.thecvf.com/content/ICCV2021/html/Feng_Temporal_Knowledge_Consistency_for_Unsupervised_Visual_Representation_Learning_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Total Recall: a Customized Continual Learning Method for Neural Semantic Parsers](https://arxiv.org/abs/2109.05186) | 2021 | EMNLP | B | A&#42; | Metadata verified | curated_label |
@@ -200,7 +204,3 @@
 | [Continual Learning with Bayesian Neural Networks for Non-Stationary Data](https://openreview.net/forum?id=SJlsFpVtDB) | 2019 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Incremental Learning Using Conditional Adversarial Networks](https://ieeexplore.ieee.org/document/9009031/) | 2019 | ICCV | A | A&#42; | Candidate | curated_label |
 | [Incremental Object Learning From Contiguous Views](https://openaccess.thecvf.com/content_CVPR_2019/html/Stojanov_Incremental_Object_Learning_From_Contiguous_Views_CVPR_2019_paper.html) | 2019 | CVPR | A | A&#42; | Candidate | curated_label |
-| Incremental Stochastic Factorization for Online Reinforcement Learning | 2019 | AAAI | A | A&#42; | Candidate | curated_label |
-| [Learning a unified classifier incrementally via rebalancing](http://openaccess.thecvf.com/content_CVPR_2019/papers/Hou_Learning_a_Unified_Classifier_Incrementally_via_Rebalancing_CVPR_2019_paper.pdf) | 2019 | CVPR | A | A&#42; | Candidate | curated_label |
-| [Online continual learning with maximal interfered retrieval](https://proceedings.neurips.cc/paper_files/paper/2019/hash/15825aee15eb335cc13f9b559f166ee8-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Overcoming Catastrophic Forgetting via Model Adaptation](https://openreview.net/forum?id=ryGvcoA5YX) | 2019 | ICLR | A | A&#42; | Candidate | curated_label |

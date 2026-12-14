@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Variational inference and density estimation with non-negative tensor of hierarchical tucker format](https://arxiv.org/abs/2606.23949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference for Bayesian MIDAS Regression](https://arxiv.org/abs/2602.19610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference for Bird&#x27;s Eye View Segmentation in Autonomous Driving](https://arxiv.org/abs/2607.14710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference for Evidential Deep Learning](https://arxiv.org/abs/2605.26477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -113,6 +112,7 @@
 | [Bayesian Physics Informed Neural Networks for Reliable Transformer Prognostics](https://doi.org/10.36001/phmconf.2025.v17i1.4344) | 2025 | Annual Conference of the PHM Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bayesian Sociality Models: A Scalable and Flexible Alternative for Network Analysis](https://arxiv.org/abs/2503.14697) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Surrogates for Risk-Aware Pre-Assessment of Aging Bridge Portfolios](https://arxiv.org/abs/2509.25031) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian-Symbolic Integration for Uncertainty-Aware Parking Prediction](https://doi.org/10.1109/itsc60802.2025.11423482) | 2025 | IEEE 28th International Conference on Intelligent Transportation Systems (ITSC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bayesian Topological Convolutional Neural Nets](https://arxiv.org/abs/2510.11704) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Variational Inference for Mixed Data Mixture Models](https://arxiv.org/abs/2507.16545) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking and optimizing organism wide single-cell RNA alignment methods](https://arxiv.org/abs/2503.20730) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

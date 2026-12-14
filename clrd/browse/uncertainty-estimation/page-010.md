@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Uncertainty Quantification for EO Regression Tasks: Building Height, Tree Canopy Height and Above-ground Biomass Estimation](https://arxiv.org/abs/2607.11412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty quantification for expectation-calibrated predictions](https://arxiv.org/abs/2608.26703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Quantification for Flow-Based Generalist Robot Policies](https://arxiv.org/abs/2606.18043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Quantification for Free Energy Calculations by Generalized Hierarchical Bayesian Inference](https://arxiv.org/abs/2607.22338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -101,6 +100,7 @@
 | [World Models for Cross-Machine CNC Transfer under Partial Sensor Overlap](https://arxiv.org/abs/2609.16071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [X-LIBS: Interpretable Soil Classification Using Explainable AI and Laser-Induced Breakdown Spectroscopy](https://arxiv.org/abs/2609.23204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Dimensional Attention Topology for Linguistic Acceptability](https://arxiv.org/abs/2611.22312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian-Symbolic Integration for Uncertainty-Aware Parking Prediction](https://doi.org/10.1109/itsc60802.2025.11423482) | 2025 | IEEE 28th International Conference on Intelligent Transportation Systems (ITSC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PDRNN: Modular Data-driven Pedestrian Dead Reckoning on Loosely Coupled Radio- and Inertial-Signalstreams](https://doi.org/10.1109/plans61210.2025.11028330) | 2025 | IEEE/ION Position, Location and Navigation Symposium (PLANS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TRIDENT: Efficient Triple-Task Learning of Dehazing, Depth, and Uncertainty Estimation for Underwater 3-D Robot Visual Perception](https://doi.org/10.1109/jsen.2024.3488495) | 2025 | IEEE Sensors Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification](https://arxiv.org/abs/2107.07511) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

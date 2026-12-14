@@ -5,6 +5,7 @@
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
 | [AREA: Attribute Extraction and Aggregation for CLIP-Based Class-Incremental Learning](https://proceedings.mlr.press/v306/xie26u.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Bandwidth-Efficient Multi-Agent Communication through Information Bottleneck and Vector Quantization](https://doi.org/10.1109/icra57385.2026.11696376) | 2026 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bottlenecked Transformers: Periodic KV Cache Consolidation for Generalised Reasoning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/478b06f60662d3cdc1d4f15d4587173a-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Can You Hear Me Now? A Benchmark for Long-Range Graph Propagation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/cae9ccf5c37be63bf509fc3fadda6363-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Concepts&#x27; Information Bottleneck Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/8555cf308efef02adacb0f9e09bd5f10-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Compressed Hierarchical Representations for Multi-Task Learning and Task Clustering](https://doi.org/10.1109/ijcnn55064.2022.9892342) | 2022 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HRel: Filter Pruning based on High Relevance between Activation Maps and Class Labels](https://doi.org/10.1016/j.neunet.2021.12.017) | 2022 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Low-complexity Voronoi shaping for the Gaussian channel](https://doi.org/10.1109/tcomm.2021.3130286) | 2022 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Aligned Information Bottleneck for Multimodal Social Sentiment Analysis](https://doi.org/10.1109/tcss.2026.3686434) | 2026 | IEEE Transactions on Computational Social Systems | C | — | Metadata verified | metadata_api |
