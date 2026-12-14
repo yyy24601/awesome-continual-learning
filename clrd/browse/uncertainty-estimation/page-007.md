@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [One Transit Is All You Need: Detecting Exoplanets Through Learned Stellar Behaviour with EXOVEIL](https://arxiv.org/abs/2606.02778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Conformal Prediction Beyond Feedback](https://arxiv.org/abs/2608.07139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Conformal Prediction: Enforcing monotonicity via Online Optimization](https://arxiv.org/abs/2605.12668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Conformal Prediction for Non-Exchangeable Panel Data](https://arxiv.org/abs/2605.17705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Conformal Prediction Methods for Sequential Loss Minimization](https://arxiv.org/abs/2611.38217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [Reliable Automated Triage in Spanish Clinical Notes: A Hybrid Framework for Risk-Aware HIV Suspicion Identification](https://arxiv.org/abs/2605.21256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reliable Brain Tumor Segmentation Based on Spiking Neural Networks with Efficient Training](https://arxiv.org/abs/2601.16652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reliable Conformal Prediction for Ordinal Classification Using the Ranked Probability Score](https://arxiv.org/abs/2606.24959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reliable Edge AI for Automated Waste Sorting: Confidence Calibration, Uncertainty-Aware Routing, and Embedded Deployment](https://doi.org/10.20944/preprints202612.1008.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
+| [Reliable Hierarchical Operating System Fingerprinting via Conformal Prediction](https://doi.org/10.1007/s10207-026-01293-3) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

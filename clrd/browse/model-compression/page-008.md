@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [TeleGate: Whole-Body Humanoid Teleoperation via Gated Expert Selection with Motion Prior](https://arxiv.org/abs/2602.09628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temperature-Adaptive Transformed Teacher Matching](https://arxiv.org/abs/2608.29099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporal Cross-Modal Knowledge-Distillation-Based Transfer-Learning for Gas Turbine Vibration Fault Detection](https://arxiv.org/abs/2604.14766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TempoVLA: Learning Speed-Controllable Vision-Language-Action Policies](https://arxiv.org/abs/2606.06491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -163,6 +162,7 @@
 | [BreathAI: Transfer Learning-Based Thermal Imaging for Automated Breathing Pattern Recognition](https://doi.org/10.1109/icip55913.2025.11084681) | 2025 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Edge Deep Learning in Computer Vision and Medical Diagnostics: A Comprehensive Survey](https://doi.org/10.1007/s10462-024-11033-5) | 2025 | Artificial Intelligence Review | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [End-to-End Simultaneous Dysarthric Speech Reconstruction with Frame-Level Adaptor and Multiple Wait-k Knowledge Distillation](https://doi.org/10.1109/apsipaasc65261.2025.11248992) | 2025 | Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Enhancing Indoor Occupancy Prediction via Sparse Query-Based Multi-Level Consistent Knowledge Distillation](https://doi.org/10.1109/lra.2025.3615532) | 2025 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ICARE: cross-domain text classification with incremental class-aware representation and distillation learning](https://doi.org/10.1007/s13042-025-02572-6) | 2025 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [KDPhys: An Attention Guided 3D to 2D Knowledge Distillation for Real-time Video-Based Physiological Measurement](https://doi.org/10.1016/j.bspc.2025.107797) | 2025 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimizing LSTM Neural Networks for Resource-Constrained Retail Sales Forecasting: A Model Compression Study](https://doi.org/10.1109/icuis67429.2025.11380599) | 2025 | 5th International Conference on Ubiquitous Computing and Intelligent Information Systems (ICUIS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

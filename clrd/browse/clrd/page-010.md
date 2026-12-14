@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Decoupled Prototype Learning for Reliable Test-Time Adaptation](https://doi.org/10.1109/tmm.2025.3535400) | 2025 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [From Matching to Generation: A Survey on Generative Information Retrieval](https://arxiv.org/abs/2404.14851) | 2025 | TOIS | A | — | Metadata verified | curated_label |
+| [HiDe-PET: Continual Learning via Hierarchical Decomposition of Parameter-Efficient Tuning](https://arxiv.org/abs/2407.05229) | 2025 | TPAMI | A | — | Metadata verified | curated_label |
+| [Listen, Analyze, and Adapt to Learn New Attacks: An Exemplar-Free Class Incremental Learning Method for Audio Deepfake Source Tracing](https://doi.org/10.21437/interspeech.2025-16) | 2025 | INTERSPEECH | B | A | Metadata verified | curated_label |
+| [Loci: Federated Continual Learning of Heterogeneous Tasks at Edge](https://doi.org/10.1109/tpds.2025.3531123) | 2025 | IEEE Transactions on Parallel and Distributed Systems | A | — | Metadata verified | metadata_api |
+| [MuseumMaker: Continual Style Customization without Catastrophic Forgetting](https://arxiv.org/abs/2404.16612) | 2025 | TIP | A | — | Metadata verified | curated_label |
+| [Parameter-Efficient Fine-Tuning for Low-Resource Text-to-Speech via Cross-Lingual Continual Learning](https://doi.org/10.21437/interspeech.2025-1344) | 2025 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [PASS++: A Dual Bias Reduction Framework for Non-Exemplar Class-Incremental Learning](https://arxiv.org/abs/2407.14029) | 2025 | TPAMI | A | — | Metadata verified | curated_label |
 | [PromptDSI: Prompt-based Rehearsal-free Continual Learning for Document Retrieval](https://arxiv.org/abs/2406.12593) | 2025 | ECML PKDD | B | A | Metadata verified | curated_label |
 | [RankAdaptor: Hierarchical Rank Allocation for Efficient Fine-Tuning Pruned LLMs via Performance Model](https://doi.org/10.18653/v1/2025.findings-naacl.321) | 2025 | NAACL | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rehearsal with Auxiliary-Informed Sampling for Audio Deepfake Detection](https://doi.org/10.21437/interspeech.2025-2298) | 2025 | INTERSPEECH | B | A | Metadata verified | curated_label |
@@ -196,11 +204,3 @@
 | [Bridging Inter-Task Gap of Continual Self-Supervised Learning With External Data](https://ieeexplore.ieee.org/document/11219200) | 2025 | TCSVT | B | — | Candidate | curated_label |
 | [CoLeCLIP: Continual Learning of CLIP with Contrastive Learning](https://ieeexplore.ieee.org/abstract/document/10950105/) | 2025 | TNNLS | B | — | Candidate | curated_label |
 | [Knowledge Refinement for Unsupervised Lifelong Person Re-Identification](https://ieeexplore.ieee.org/document/11084498) | 2025 | ICIP | C | B | Candidate | curated_label |
-| [Multi-Prototype Grouping for Continual Learning in Visual Question Answering](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10890400) | 2025 | ICASSP | B | — | Candidate | curated_label |
-| [Adversarially Diversified Rehearsal Memory (ADRM): Mitigating Memory Overfitting Challenge in Continual Learning](https://doi.org/10.1109/ijcnn60899.2024.10649925) | 2024 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Self-Organizing Clustering System for Unsupervised Distribution Shift Detection](https://doi.org/10.1109/ijcnn60899.2024.10650314) | 2024 | IJCNN | C | B | Metadata verified | metadata_api |
-| [A Survey on Few-Shot Class-Incremental Learning](https://doi.org/10.1016/j.neunet.2023.10.039) | 2024 | Neural Networks | B | — | Metadata verified | metadata_api |
-| [Class-Incremental Learning for Multi-Label Audio Classification](https://doi.org/10.1109/icassp48485.2024.10447952) | 2024 | ICASSP | B | — | Metadata verified | metadata_api |
-| [Cross-Domain Continual Learning via CLAMP](https://doi.org/10.1016/j.ins.2024.120813) | 2024 | Information Sciences | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Dynamic Environment Responsive Online Meta-Learning with Fairness Awareness](https://doi.org/10.1145/3648684) | 2024 | ACM Transactions on Knowledge Discovery from Data | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Dynamic Recognition of Speakers for Consent Management by Contrastive Embedding Replay](https://doi.org/10.1109/tnnls.2023.3317493) | 2024 | TNNLS | B | — | Metadata verified | metadata_api |

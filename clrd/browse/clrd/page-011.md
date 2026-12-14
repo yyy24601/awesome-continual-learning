@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Prototype Grouping for Continual Learning in Visual Question Answering](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10890400) | 2025 | ICASSP | B | — | Candidate | curated_label |
+| [Adversarially Diversified Rehearsal Memory (ADRM): Mitigating Memory Overfitting Challenge in Continual Learning](https://doi.org/10.1109/ijcnn60899.2024.10649925) | 2024 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Self-Organizing Clustering System for Unsupervised Distribution Shift Detection](https://doi.org/10.1109/ijcnn60899.2024.10650314) | 2024 | IJCNN | C | B | Metadata verified | metadata_api |
+| [A Survey on Few-Shot Class-Incremental Learning](https://doi.org/10.1016/j.neunet.2023.10.039) | 2024 | Neural Networks | B | — | Metadata verified | metadata_api |
+| [Class-Incremental Learning for Multi-Label Audio Classification](https://doi.org/10.1109/icassp48485.2024.10447952) | 2024 | ICASSP | B | — | Metadata verified | metadata_api |
+| [Cross-Domain Continual Learning via CLAMP](https://doi.org/10.1016/j.ins.2024.120813) | 2024 | Information Sciences | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Dynamic Environment Responsive Online Meta-Learning with Fairness Awareness](https://doi.org/10.1145/3648684) | 2024 | ACM Transactions on Knowledge Discovery from Data | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Dynamic Recognition of Speakers for Consent Management by Contrastive Embedding Replay](https://doi.org/10.1109/tnnls.2023.3317493) | 2024 | TNNLS | B | — | Metadata verified | metadata_api |
 | [FCIL-MSN: A Federated Class-Incremental Learning Method for Multisatellite Networks](https://doi.org/10.1109/tgrs.2024.3406817) | 2024 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | metadata_api |
 | [FusDom: Combining in-Domain and Out-of-Domain Knowledge for Continuous Self-Supervised Learning](https://doi.org/10.1109/icassp48485.2024.10448147) | 2024 | ICASSP | B | — | Metadata verified | metadata_api |
 | [GLIDE-RL: Grounded Language Instruction through DEmonstration in RL](https://doi.org/10.65109/jspm5155) | 2024 | International Joint Conference on Autonomous Agents and Multiagent Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -93,6 +101,7 @@
 | [CoMemNet: A Continual Memory Network with Drift-Aware Sampling for Traffic Prediction](https://doi.org/10.1109/tcss.2026.3737592) | 2026 | IEEE Transactions on Computational Social Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Contrastive Adapter Training and Consensus Knowledge Distillation for Multi-Source-Free Domain Adaptation in Skin Cancer Diagnosis](https://doi.org/10.1016/j.artmed.2026.103465) | 2026 | Artificial Intelligence in Medicine | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Debiased Schmidt Projection for Continual Learning](https://openreview.net/forum?id=8t5kcXQoO3) | 2026 | ACML | C | C | Metadata verified | curated_label |
+| [Drift-Aware Variational Autoencoder-based Anomaly Detection with Two-level Ensembling](https://doi.org/10.1016/j.neucom.2026.133061) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DriftGuard: Mitigating Asynchronous Data Drift in Federated Learning](https://doi.org/10.1109/jiot.2026.3749783) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedCapD: Federated class-incremental learning via capsule distillation and diffusion replay](https://doi.org/10.1016/j.neucom.2026.133365) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [Federated continual learning: A comprehensive survey on lifelong and privacy-preserving learning over distributed and non-stationary data](https://doi.org/10.1016/j.neucom.2026.133929) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -195,12 +204,3 @@
 | [A Distributionally Robust Reinforcement Learning Framework for Constrained Urban EV Dispatch](https://arxiv.org/abs/2604.25848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ADORN: Adaptive Drift handling for Open RAN using Reinforcement Learning](https://arxiv.org/abs/2607.08443) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Advantage-Driven Explicit Memory for Social Navigation](https://arxiv.org/abs/2608.25610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Dynamical Theory of LoRA in Continual Learning](https://arxiv.org/abs/2609.39367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AEGIS: Anchor-Enforced Gradient Isolation for Knowledge-Preserving Vision-Language-Action Fine-Tuning](https://arxiv.org/abs/2604.16067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AEGIS: An Operational Infrastructure for Post-Market Governance of Adaptive Medical AI Under US and EU Regulations](https://doi.org/10.1038/s41746-026-03290-1) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AeroTherm-GPT: A Verification-Centered LLM Framework for Thermal Protection System Engineering Workflows](https://arxiv.org/abs/2604.01738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AeroWeaver: An Embodied-Agent Harness for Weaving Aerial Skills into Distributed, Adaptive Swarm Execution](https://arxiv.org/abs/2609.18520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Affect and Effect: Limitations of regularisation-based continual learning in EEG-based emotion classification](https://arxiv.org/abs/2601.07858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Affordance-First Decomposition for Continual Learning in Video–Language Understanding](https://arxiv.org/abs/2512.00694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Against All Likelihood](https://arxiv.org/abs/2611.09385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Agent Collectives Should Not Detect Their Own Imposters: A Chess Case Study](https://arxiv.org/abs/2605.09027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

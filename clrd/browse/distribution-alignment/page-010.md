@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Thermodynamic geometry of friction on graphs: Resistance, commute times, and optimal transport](https://doi.org/10.1103/bhr1-lplt) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Thermodynamic Origin of Degree-Day Scaling in Phase-Change Systems](https://arxiv.org/abs/2602.05248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Role of Weight Decay in Training Data Reconstruction from Feature-Learning Networks](https://arxiv.org/abs/2612.09583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Schrödinger problem on metric graphs](https://arxiv.org/abs/2607.00655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,6 +199,7 @@
 | [Z-Loss Backward Geometry in Dense Output Heads and Sparse Routers](https://arxiv.org/abs/2609.16179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BVI-Mamba: Video Enhancement Using a Visual State-Space Model for Low-Light and Underwater Environments](https://doi.org/10.1117/12.3053998) | 2025 | Machine Learning from Challenging Data | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Energy-Efficient Prediction in Textile Manufacturing: Enhancing Accuracy and Data Efficiency With Ensemble Deep Transfer Learning](https://doi.org/10.1109/access.2025.3551798) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Enhancing Indoor Occupancy Prediction via Sparse Query-Based Multi-Level Consistent Knowledge Distillation](https://doi.org/10.1109/lra.2025.3615532) | 2025 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Privacy-Preserving Screening for Record Linkage](https://doi.org/10.1109/icde65448.2025.00280) | 2025 | IEEE 41st International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RepSFNet : A Single Fusion Network with Structural Reparameterization for Crowd Counting](https://doi.org/10.1109/avss65446.2025.11149882) | 2025 | IEEE International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimal Transport for Efficient, Unsupervised Anomaly Detection on Industrial Data](https://doi.org/10.1109/bigdata62323.2024.10825081) | 2024 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DFSAFNet: a dual-frequency domain and spatial feature cross-domain alignment fusion network for semantic segmentation](https://doi.org/10.1117/1.jrs.20.044511) | 2026 | Journal of Applied Remote Sensing | — | — | Metadata verified | metadata_api |
 | [DGCPath: Distribution-Aware Generative Contrastive Framework for Self-supervised Path Representation Learning -- Extended Version](https://arxiv.org/abs/2609.07316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diamond transports in quadratic-form and distorted optimal transport](https://arxiv.org/abs/2607.22589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiability and Convexity of the Solution Maps for Fully Non-linear Parabolic HJB Equations](https://arxiv.org/abs/2610.35476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -46,7 +47,7 @@
 | [Does Agreement with Clonal Fate Measure Inferred Cell Dynamics?](https://arxiv.org/abs/2611.36326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Feature Attributions Need Generative Flows? A Theoretical and Empirical Reality Check](https://arxiv.org/abs/2611.36030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Don&#x27;t Miss the Forest for the Trees: Zero-Shot Skeleton Action Recognition with Hyperbolic Hierarchical Semantic Prototypes](https://arxiv.org/abs/2611.31877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do We Really Need Multimodal Emotion Language Models Larger Than 1B Parameters?](https://arxiv.org/abs/2607.12787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Do We Really Need Multimodal Emotion Language Models Larger Than 1B Parameters?](https://doi.org/10.1145/3767308.3835072) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DQE-CIR: Distinctive Query Embeddings through Learnable Attribute Weights and Target Relative Negative Sampling in Composed Image Retrieval](https://arxiv.org/abs/2603.04037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DrainSinkhorn: Instance-Resident Batched Entropic Optimal Transport on GPUs](https://arxiv.org/abs/2607.24741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Drift-admissibility via Optimal Transport](https://arxiv.org/abs/2611.08505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -57,7 +58,6 @@
 | [Dual Agreement Consistency Learning for Semi-Supervised Fetal Ultrasound Segmentation](https://arxiv.org/abs/2606.25254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DualAnchor: Preserving Language Priors and Improving Lexical Fidelity in Gloss-Free Sign Language Translation](https://arxiv.org/abs/2607.27614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual Attainment in Multi-Period Multi-Asset Martingale Optimal Transport and Its Computation](https://arxiv.org/abs/2602.02996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-Exposure Imaging with Events](https://arxiv.org/abs/2604.10273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-guided Hierarchical Edge Localization for Large-scale Optimal Transport Across Dimensions](https://arxiv.org/abs/2609.13010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Duality for a Martingale Transport Problem with Moment Constraints](https://arxiv.org/abs/2609.03187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual Prototype-Conditioned Diffusion Model for Scalable Multi-Class Unsupervised Anomaly Detection in Large Category Spaces](https://arxiv.org/abs/2605.24402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -76,12 +76,12 @@
 | [Econometric Inference with Machine-Learned Proxies: Partial Identification via Data Combination](https://arxiv.org/abs/2604.10770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EDCR: Evidential Data Correction and Refinement for Robust Cross-Modal Retrieval](https://doi.org/10.1145/3862739.3863263) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [EEG-based Visual Retrieval and Reconstruction: From Neurally Visible Optimal Layer to Hierarchical Diffusion Generation](https://arxiv.org/abs/2609.02582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effective attractive and repulsive interactions behind lift synchronization](https://arxiv.org/abs/2604.00425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Effective attractive and repulsive interactions behind lift synchronization](https://doi.org/10.1038/s41598-026-71377-6) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Effective dynamics of the Sinkhorn algorithm in the regime of low entropy regularization](https://arxiv.org/abs/2607.00665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effects of Answer Format Variation on Gender Bias in Large Language Models](https://arxiv.org/abs/2608.17516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EFF-IBOT: Forgery Localization via Bidirectional Feedback of Information Bottleneck and Optimal Transport](https://doi.org/10.21203/rs.3.rs-11199961/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Efficient Distribution Learning with Error Bounds in Wasserstein Distance](https://arxiv.org/abs/2602.08063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Imputation for Patch-based Missing Single-cell Data via Cluster-regularized Optimal Transport](https://arxiv.org/abs/2601.14653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Imputation for Patch-based Missing Single-cell Data via Cluster-regularized Optimal Transport](https://doi.org/10.1145/3807503.3819480) | 2026 | Proceedings of the 17th ACM International Conference on Bioinformatics, Computational Biology and Health Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Refusal Ablation in LLM through Optimal Transport](https://arxiv.org/abs/2603.04355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Eliminating Propagation Delay: Attention-Based Spatial-Temporal Fusion Graph Convolution Network for Traffic Flow Prediction](https://arxiv.org/abs/2607.24885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Embedding large subsets of Wasserstein spaces into Banach spaces](https://arxiv.org/abs/2610.12029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -95,7 +95,6 @@
 | [Empowering Heterogeneous Graph Foundation Models via Decoupled Relation Alignment](https://arxiv.org/abs/2605.00731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EMS Coreset: An Efficient Expectation-Maximization Algorithm for Sinkhorn Coreset](https://arxiv.org/abs/2608.16101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-end Feature Alignment: A Simple CNN with Intrinsic Class Attribution](https://arxiv.org/abs/2603.25798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Indoor Occupancy Prediction via Sparse Query-Based Multi-Level Consistent Knowledge Distillation](https://arxiv.org/abs/2602.02318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing time-frequency resolution with optimal transport and barycentric fusion of multiple spectrogram](https://arxiv.org/abs/2604.15055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropic Martingale Optimal Transport with Wasserstein Relaxed Marginal Constraints](https://arxiv.org/abs/2611.08743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropic optimal transport need not select a zero-temperature limit](https://arxiv.org/abs/2607.16881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [ForensicFormer: Hierarchical Multi-Scale Reasoning for Cross-Domain Image Forgery Detection](https://arxiv.org/abs/2601.08873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ForensicZip: More Tokens are Better but Not Necessary in Forensic Vision-Language Models](https://arxiv.org/abs/2603.12208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Forgotten but Recognizable: Erasing Classes from Released Features](https://arxiv.org/abs/2611.39710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forward Tangent-Centered Sinkhorn DRO: Exact Nominal Recovery from Optimal Transport to KL](https://arxiv.org/abs/2610.30144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

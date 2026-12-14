@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Knowledge Cascade: Reverse Knowledge Distillation on Nonparametric Multivariate Functional Estimation](https://arxiv.org/abs/2606.25927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge-Centric Self-Improvement](https://arxiv.org/abs/2607.19592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation across Item and Code Spaces for Parallel Generative Recommendation](https://arxiv.org/abs/2610.32943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge distillation across teacher architectures for compact diabetic retinopathy grading](https://arxiv.org/abs/2610.35961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [MUOT_3M: A 3 Million Frame Multimodal Underwater Benchmark and the MUTrack Tracking Method](https://arxiv.org/abs/2602.18006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MuSID-KD: Multigranularity Knowledge Distillation for Generative Recommendation with Semantic IDs](https://arxiv.org/abs/2610.35218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NanoNet: Parameter-Efficient Learning with Label-Scarce Supervision for Lightweight Text Mining Model](https://arxiv.org/abs/2602.06093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NanoNet: Ultra-Lightweight Network for MRI Brain Tumor Classification toward Edge AI](https://arxiv.org/abs/2611.11071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

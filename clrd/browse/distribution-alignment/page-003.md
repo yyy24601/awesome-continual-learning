@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Points: Spherical Distributional Part Prototypes for Interpretable Classification](https://arxiv.org/abs/2606.27582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Random Couplings: Contrastive Noise Alignment in Generative Flows](https://arxiv.org/abs/2609.18488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Random Sampling: Distribution-Aware Alignment for Semi-Supervised Medical Image Segmentation](https://arxiv.org/abs/2607.04249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond SFT-to-RL: Pre-alignment via Black-Box On-Policy Distillation for Multimodal RL](https://arxiv.org/abs/2604.28123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Designing Information in a Forest: Algorithmic Aspects](https://arxiv.org/abs/2611.16327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DetailAnywhere: Fashion Detail Generation via Cross-Modal Feature Alignment Distillation](https://arxiv.org/abs/2607.02220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [D-FROST: Decentralized Federated pRompt-tuning via Optimal tranSporT for Non-IID and Imbalanced Data](https://arxiv.org/abs/2609.01802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DFSAFNet: a dual-frequency domain and spatial feature cross-domain alignment fusion network for semantic segmentation](https://doi.org/10.1117/1.jrs.20.044511) | 2026 | Journal of Applied Remote Sensing | — | — | Metadata verified | metadata_api |

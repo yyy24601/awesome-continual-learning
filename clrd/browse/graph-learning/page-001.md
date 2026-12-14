@@ -39,7 +39,9 @@
 | [DMFlow: Disordered Materials Generation by Flow Matching](https://doi.org/10.1145/3770855.3818866) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Does Graph Compression Preserve Signal Propagation?](https://doi.org/10.1109/icmla69890.2026.00219) | 2026 | ICML | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DREAM: Dual-Standard Semantic Homogeneity with Dynamic Optimization for Graph Learning with Label Noise](https://proceedings.mlr.press/v306/zhao26bg.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Dynamic Heterogeneous Graph Representation Learning: A Survey](https://doi.org/10.24963/ijcai.2026/881) | 2026 | IJCAI | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [E2Former-V2: On-the-Fly Equivariant Attention with Linear Activation Memory](https://proceedings.mlr.press/v306/huang26p.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [EAGLE: Edge-Aware Graph Learning for Proactive Delivery Delay Prediction in Smart Logistics Networks](https://doi.org/10.1145/3829441.3829533) | 2026 | ICML | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Code Analysis via Graph Representation Learning-Guided Large Language Models](https://proceedings.mlr.press/v306/gao26u.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Embodied Task Planning via Graph-Informed Action Generation with Large Language Models](https://proceedings.mlr.press/v306/li26id.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Empowering Credit Risk Detection in Weixin Pay with Billion-Scale Deep Graph Learning](https://doi.org/10.1145/3770855.3818397) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Stochastic Training of Graph Convolutional Networks with Variance Reduction](https://proceedings.mlr.press/v80/chen18p.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A simple neural network module for relational reasoning](https://proceedings.neurips.cc/paper_files/paper/2017/hash/e6acf4b0f69f6f6e60e9a815938aa1ff-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Geometric Matrix Completion with Recurrent Multi-Graph Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2017/hash/2eace51d8f796d04991c831a07059758-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Know-Evolve: Deep Temporal Reasoning for Dynamic Knowledge Graphs](https://proceedings.mlr.press/v70/trivedi17a.html) | 2017 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Neural Message Passing for Quantum Chemistry](https://proceedings.mlr.press/v70/gilmer17a.html) | 2017 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CLEVA-Compass: A Continual Learning Evaluation Assessment Compass to Promote Research Transparency and Comparability](https://arxiv.org/abs/2110.03331) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [CLiMB: A Continual Learning Benchmark for Vision-and-Language Tasks](https://proceedings.neurips.cc/paper_files/paper/2022/hash/bd3611971089d466ab4ca96a20f7ab13-Abstract-Datasets_and_Benchmarks.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Coarse-To-Fine Incremental Few-Shot Learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/5156_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [CoMPS: Continual Meta Policy Search](https://arxiv.org/abs/2112.04467) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Constrained Few-shot Class-incremental Learning](https://openaccess.thecvf.com/content/CVPR2022/html/Hersche_Constrained_Few-Shot_Class-Incremental_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [ConTinTin: Continual Learning from Task Instructions](https://arxiv.org/abs/2203.08512) | 2022 | ACL | A | A&#42; | Metadata verified | curated_label |
 | [Continual Federated Learning Based on Knowledge Distillation](https://doi.org/10.24963/ijcai.2022/303) | 2022 | IJCAI | B | A&#42; | Metadata verified | metadata_api |
 | [Continual Few-shot Relation Learning via Embedding Space Regularization and Data Augmentation](https://arxiv.org/abs/2203.02135) | 2022 | ACL | A | A&#42; | Metadata verified | curated_label |
 | [Continual learning: a feature extraction formalization, an efficient algorithm, and fundamental obstructions](https://proceedings.neurips.cc/paper_files/paper/2022/hash/b63a24a1832bd14fa945c71f535c0095-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -198,9 +204,3 @@
 | [Layerwise optimization by gradient decomposition for continual learning](https://openaccess.thecvf.com/content/CVPR2021/html/Tang_Layerwise_Optimization_by_Gradient_Decomposition_for_Continual_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning Compositional Radiance Fields of Dynamic Human Heads](https://openaccess.thecvf.com/content/CVPR2021/html/Wang_Learning_Compositional_Radiance_Fields_of_Dynamic_Human_Heads_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning the Superpixel in a Non-iterative and Lifelong Manner](https://openaccess.thecvf.com/content/CVPR2021/html/Zhu_Learning_the_Superpixel_in_a_Non-Iterative_and_Lifelong_Manner_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Learning where to learn: Gradient sparsity in meta and continual learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/2a10665525774fa2501c2c8c4985ce61-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Learning with Selective Forgetting](https://doi.org/10.24963/ijcai.2021/137) | 2021 | IJCAI | B | A&#42; | Metadata verified | metadata_api |
-| [Lifelong Infinite Mixture Model Based on Knowledge-Driven Dirichlet Process](https://openaccess.thecvf.com/content/ICCV2021/html/Ye_Lifelong_Infinite_Mixture_Model_Based_on_Knowledge-Driven_Dirichlet_Process_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Lifelong Person Re-Identification via Adaptive Knowledge Accumulation](https://openaccess.thecvf.com/content/CVPR2021/html/Pu_Lifelong_Person_Re-Identification_via_Adaptive_Knowledge_Accumulation_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Memory replay with data compression for continual learning](https://arxiv.org/abs/2202.06592) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Model zoo: A growing brain that learns continually](https://arxiv.org/abs/2106.03027) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |

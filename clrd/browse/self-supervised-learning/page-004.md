@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BRepJEPA: Predictive Self-Supervised Learning on Heterogeneous B-Rep Graphs](https://arxiv.org/abs/2611.35067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BRepMAE: Self-Supervised Masked BRep Autoencoders for Machining Feature Recognition](https://arxiv.org/abs/2602.22701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BRIDGE: Biological Evidence Refinement and Heterogeneous Dynamic Gating for Gene Regulatory Networks](https://arxiv.org/abs/2606.14734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging the Catalog-to-Real Gap: Scalable Product Recognition via Multi-Stage Contrastive Learning](https://arxiv.org/abs/2607.09888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging the EHR Divide: Asymmetric Contrastive Learning for Cross-National Medical Representation Transfer](https://arxiv.org/abs/2610.04946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building a User Foundation Model for the Open Web](https://doi.org/10.1145/3773078.3831931) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bypassing Direct Reconstruction: Speech Detection from MEG via Large-Scale Audio Retrieval](https://arxiv.org/abs/2605.13099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$C^3$ASD: Multi-Level Consistency-Driven Representation Learning for Robust Active Speaker Detection](https://arxiv.org/abs/2607.03018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [DaX: Learning General Pathology Representations Across Scales](https://arxiv.org/abs/2606.06983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DBHiCo: Dual-Branch Hierarchical Contrastive Learning for MRI Image Classification](https://arxiv.org/abs/2611.19511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DEAL: Dense Multi-Modal Alignment of Frozen Unimodal Encoders](https://arxiv.org/abs/2612.03913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decision Transformer with Task-Aware Representations for Offline Meta-Reinforcement Learning](https://arxiv.org/abs/2611.04010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decoding Insect Song: A Multitask Semisupervised Orthoptera Bioacoustic Classifier](https://arxiv.org/abs/2606.13236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeepCORO-CLIP: A Multi-View Foundation Model for Comprehensive Coronary Angiography Video-Text Analysis and External Validation](https://arxiv.org/abs/2603.17675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deepfake Synthesis vs. Detection: An Uneven Contest](https://arxiv.org/abs/2602.07986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeepInv: A Novel Self-supervised Learning Approach for Fast and Accurate Diffusion Inversion](https://arxiv.org/abs/2601.01487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

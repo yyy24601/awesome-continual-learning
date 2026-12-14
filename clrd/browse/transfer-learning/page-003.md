@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BrainFusionNet: a deep learning and XAI model to understand local, global, and sequential features of MRI images for improved brain tumour detection](https://doi.org/10.1186/s40708-026-00303-3) | 2026 | Brain Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Breaking the Information Silo: Semantic Personas for Cross-Domain Recommendation](https://arxiv.org/abs/2606.01783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Data Gaps in Structural Fragility Modeling through Transfer Learning: Methodology and Case Studies](https://arxiv.org/abs/2606.18567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Structured Knowledge and Data: A Unified Framework with Finance Applications](https://arxiv.org/abs/2604.00987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -184,20 +185,19 @@
 | [DSSCNet: A Transfer Learning Framework for Cross-Corpus Dysarthric Speech Severity Classification](https://arxiv.org/abs/2606.22178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DSVTLA: Deep Swin Vision Transformer-Based Transfer Learning Architecture for Multi-Type Cancer Histopathological Cancer Image Classification](https://arxiv.org/abs/2604.09468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Attention and Adversarial Transfer Networks for Sim-to-Real Cross-Orientation Wireless Sensing](https://arxiv.org/abs/2608.05664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DuDi: Dual-Signal Distillation with Cross-Lingual Verbalizer](https://arxiv.org/abs/2606.04694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DUST: Directional Uncertainty-aware and Scale-invariant Transfer Learning](https://arxiv.org/abs/2611.31948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamics Creation through Neural Dynamical Transfer Learning](https://arxiv.org/abs/2609.09739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamics Creation through Neural Dynamical Transfer Learning](https://doi.org/10.1103/ccgv-hgjb) | 2026 | Physical Review Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DyTransRM: A Unified Simulation-to-Real Framework for Dynamic Radio Map Prediction](https://arxiv.org/abs/2611.19430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E2E-Fly: An Integrated Training-to-Deployment System for End-to-End Quadrotor Autonomy](https://arxiv.org/abs/2604.12916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EBL: Efficient Broad Learning for Distributed Adaptive Harmonic Analysis](https://arxiv.org/abs/2609.16358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EDM-ARS: A Domain-Specific Multi-Agent System for Automated Educational Data Mining Research](https://arxiv.org/abs/2603.18273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EduPluginBench: Executable Assurance for AI-Generated Educational Plugins](https://arxiv.org/abs/2608.00739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effective-dimension estimation of a minimal turbulent channel flow via IRMAE-WD](https://arxiv.org/abs/2611.25631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Data Selection for Multimodal Models via Incremental Optimization Utility](https://arxiv.org/abs/2605.07488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Data Selection for Multimodal Models via Incremental Optimization Utility](https://doi.org/10.1145/3767308.3836581) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient, Equivariant Predictions of Distributed Charge Models](https://arxiv.org/abs/2602.07234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Hybrid CNN-GNN Architecture for Monocular Depth Estimation](https://arxiv.org/abs/2605.10251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Perception in Automotive Detection and Tracking Using Neuromorphic Computing](https://arxiv.org/abs/2607.04921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Transfer Learning of Robot Dynamic Models Using Morphological Similarity](https://arxiv.org/abs/2607.05665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Transfer Learning of Robot Dynamic Models Using Morphological Similarity](https://doi.org/10.1109/codit70676.2026.11631228) | 2026 | 12th International Conference on Control, Decision and Information Technologies (CoDIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EGiME: Entropy-Guided Model Evaluation in Few-Shot Learning](https://arxiv.org/abs/2610.27029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Electrodermal Activity (EDA) for Stress Detection: A Comprehensive Survey and Benchmark](https://arxiv.org/abs/2609.22622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emergence and Generalization of Neural Representations: From Learning to Unlearning](https://arxiv.org/abs/2612.08638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

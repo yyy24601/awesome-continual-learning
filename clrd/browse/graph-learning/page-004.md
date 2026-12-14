@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Causal Mediation Analysis for Network Data with Graph Neural Network](https://arxiv.org/abs/2608.13274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal Neighbourhood Learning for Invariant Graph Representations](https://arxiv.org/abs/2602.17934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal--Structural Dynamic Graph Learning for Online Transient Stability Trajectory Prediction in Power Systems](https://doi.org/10.1109/smartgridcomm69338.2026.11801330) | 2026 | IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CCMamba: Topologically-Informed Selective State-Space Networks on Combinatorial Complexes for Higher-Order Graph Learning](https://arxiv.org/abs/2601.20518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cellular-Communication-Level Interpretability for Pathology Foundation Models via Graph Distillation on Microenvironment](https://arxiv.org/abs/2609.26073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders](https://arxiv.org/abs/2612.11630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CFL-aware edge design for graph neural solvers of hyperbolic transport](https://arxiv.org/abs/2610.33769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CFRecs: Counterfactual Recommendations on Real Estate User Listing Interaction Graphs](https://arxiv.org/abs/2602.05861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Discovering new photovoltaics using optimal transport theory](https://doi.org/10.1039/d6fd00016a) | 2026 | Faraday Discussions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Disentangled Dual-Branch Graph Learning for Conversational Emotion Recognition](https://arxiv.org/abs/2604.14204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling Homophily and Rarity: Explaining Failure in Graph Neural Networks](https://arxiv.org/abs/2608.14823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentangling multispecific antibody function with graph neural networks](https://arxiv.org/abs/2601.23212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dissecting flavor tagging with graph neural networks](https://arxiv.org/abs/2610.33757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distance-Aware Joint Spatio-Temporal Graph Contrastive Learning for Major Depressive Disorder Diagnosis](https://arxiv.org/abs/2605.24066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distance-Preserving Embeddings in Inhomogeneous Random Graphs](https://arxiv.org/abs/2607.10074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diversity Curves for Graph Representation Learning](https://arxiv.org/abs/2605.06466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

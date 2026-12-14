@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Tiny Collaborative Inference for Occlusion-Robust Object Detection](https://arxiv.org/abs/2606.02894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tiny-DroNeRF: Tiny Neural Radiance Fields aboard Federated Learning-enabled Nano-drones](https://arxiv.org/abs/2603.01850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TinyGuard:A lightweight Byzantine Defense for Resource-Constrained Federated Learning via Statistical Update Fingerprints](https://arxiv.org/abs/2602.02615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TinyML for On-Device and Edge Analytics in Wireless Networks: A Survey of Deployments, Opportunities, and Concept-Drift Mitigation](https://arxiv.org/abs/2606.30843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [A Selective Homomorphic Encryption Approach for Faster Privacy-Preserving Federated Learning](https://doi.org/10.1109/ccnc65079.2026.11366371) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A State Alignment-Centric Approach to Federated System Identification: The FedAlign Framework](https://doi.org/10.1016/j.asoc.2025.113800) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A study on performance limitations in Federated Learning](https://arxiv.org/abs/2501.03477) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey of Learning-Based Intrusion Detection Systems for In-Vehicle Network](https://arxiv.org/abs/2505.11551) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

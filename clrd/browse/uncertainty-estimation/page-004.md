@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Contrastive Conformal Sets](https://arxiv.org/abs/2603.26261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Control Barrier--Value Functions under Partial Observability: Safety Guarantees via Conformal Prediction](https://arxiv.org/abs/2608.13819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Controllable Diversity in Normalization-Based Implicit Ensembles via Softmax-Temperature Modulation](https://arxiv.org/abs/2607.23860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convolutionally Low-Rank Models with Modified Quantile Regression for Interval Time Series Forecasting](https://arxiv.org/abs/2604.15791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convolution Smoothed Quantile Regression for XGBoost](https://arxiv.org/abs/2608.15290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cooperative contextual MARL for adaptive context selection and uncertainty calibration in station-level EV load forecasting](https://doi.org/10.1016/j.apenergy.2026.129512) | 2026 | Applied Energy | — | — | Metadata verified | metadata_api |
@@ -121,18 +124,16 @@
 | [Do Vision-Language Models See Dwarf Galaxies the Way We Do?](https://arxiv.org/abs/2606.07779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Draining Fictitious Knots: Restoring Distance-Awareness Guarantees for High-Dimensional Spline Networks](https://arxiv.org/abs/2609.15274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Drift-Aware Spectral Conformal Prediction for Non-Exchangeable Streaming Data: A Controlled Evaluation](https://arxiv.org/abs/2606.15953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Drift Localization using Conformal Predictions](https://doi.org/10.14428/esann/2026.es2026-198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Drift Localization using Conformal Predictions](https://doi.org/10.14428/esann/2026.es2026-198) | 2026 | ESANN  proceesdings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DRIVE-C: A Controlled Corruption Dataset for Autonomous Driving](https://arxiv.org/abs/2605.09774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Side Uncertainty Estimation: Calibrating Data and Model Uncertainty into a Shared Probability Space](https://arxiv.org/abs/2611.29284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Space Discrepancy Sampling for Explainable Federated Active Learning](https://arxiv.org/abs/2612.09536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dual-space posterior sampling for Bayesian inference in constrained inverse problems](https://arxiv.org/abs/2603.00393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DualStake: Dual-Path Confidence Calibration in Deep Research Agents](https://arxiv.org/abs/2609.00935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DualTCN: A Physics-Constrained Temporal Convolutional Network for 2 Time-Domain Marine CSEM Inversion](https://arxiv.org/abs/2605.04997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DUD: Decoupled Update Dynamics for Reliable Uncertainty Quantification in Large Language Models](https://arxiv.org/abs/2608.03411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DVD: Discrete Voxel Diffusion for 3D Generation and Editing](https://arxiv.org/abs/2605.07971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Distribution-Aware Uncertainty Tracking in Vision-Language Representation Learning](https://arxiv.org/abs/2608.09011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Distribution-Aware Uncertainty Tracking in Vision-Language Representation Learning](https://doi.org/10.1145/3767308.3836486) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dynamic Regime-Aware Conformal Calibration for Reliable Economic Forecast Intervals under Multiple Distribution Shifts](https://arxiv.org/abs/2608.17079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [E2A-Bench: Benchmarking Evidence-to-Action Reliability in Financial Chart Reasoning](https://arxiv.org/abs/2609.14302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E2-Conditioned Finite-Horizon Effective Capacity for Public-Safety MCX over Shared O-RAN](https://arxiv.org/abs/2608.25442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E$^2$DT: Efficient and Effective Decision Transformer with Experience-Aware Sampling for Robotic Manipulation](https://arxiv.org/abs/2605.00159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Early-Warning Learner Satisfaction Forecasting in MOOCs via Temporal Event Transformers and LLM Text Embeddings](https://arxiv.org/abs/2604.13241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -152,7 +153,7 @@
 | [Efficient Post-hoc Calibration in Object Detection without Held-Out Data](https://arxiv.org/abs/2612.01529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Robust Optimization via an Adaptive Mono-Level Gaussian Process Surrogate](https://arxiv.org/abs/2611.22467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Electromagnetic Twin: From Sparse Measurements to Persistent Wireless Intelligence](https://arxiv.org/abs/2609.27895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Elements of Conformal Prediction](https://arxiv.org/abs/2603.23923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Elements of Conformal Prediction](https://doi.org/10.1146/annurev-statistics-042925-071657) | 2026 | Annual Review of Statistics and Its Application | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ELMO: An Uncertainty-Aware Simulation-to-Surrogate Workflow for Fast Pedestal Linear-Stability Prediction](https://arxiv.org/abs/2608.28763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Embedding Model-form Uncertainty in Probabilistic Calibration of Digital Twins for Bridges](https://arxiv.org/abs/2609.10171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?](https://arxiv.org/abs/2611.37053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -162,15 +163,13 @@
 | [ENCP: Episode-Normalized Conformal Prediction for Vision-and-Language Navigation](https://arxiv.org/abs/2609.17499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-End Differentiable Predictive Control with Probabilistic Constraint-Satisfaction Guarantees for Building Demand Response](https://arxiv.org/abs/2603.22104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy-Aware NECO for Single-Pass Pixel-wise Out-of-Distribution Detection in Semantic Segmentation](https://arxiv.org/abs/2605.29773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EnergyMamba: An Uncertainty-Aware Graph-Enhanced Selective State Space Model for Energy Consumption Prediction](https://doi.org/10.1145/3770855.3818841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy Score-Guided Neural Gaussian Mixture Model for Predictive Uncertainty Quantification](https://arxiv.org/abs/2603.27672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EngressionTS: Turning Deep Time Series Models into Probabilistic Forecasters](https://arxiv.org/abs/2611.35695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced Data-Driven Product Development via Gradient Based Optimization and Conformalized Monte Carlo Dropout Uncertainty Estimation](https://arxiv.org/abs/2601.00932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced localized conformal prediction with imperfect auxiliary information](https://arxiv.org/abs/2606.08551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced Multi-model Online Conformal Prediction](https://arxiv.org/abs/2601.01692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhanced Data-Driven Product Development via Gradient Based Optimization and Conformalized Monte Carlo Dropout Uncertainty Estimation](https://doi.org/10.5220/0014447900004052) | 2026 | Proceedings of the 18th International Conference on Agents and Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Enhanced localized conformal prediction with imperfect auxiliary information](https://doi.org/10.1080/01621459.2026.2687844) | 2026 | Journal of the American Statistical Association | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing Bayesian Optimization and Active Learning Through Kernel Diversity](https://arxiv.org/abs/2608.24721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Clinician Decision-Making via Uncertainty-Aware Multi-Expert Fusion for Stroke Rehabilitation](https://arxiv.org/abs/2606.24960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Confidence Estimation in Telco LLMs via Twin-Pass CoT-Ensembling](https://arxiv.org/abs/2604.13271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Confidence Estimation in Telco LLMs via Twin-Pass CoT-Ensembling](https://doi.org/10.1109/vtc2026-fall68024.2026.11758253) | 2026 | IEEE 104th Vehicular Technology Conference (VTC2026-Fall) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing Tabular Anomaly Detection via Pseudo-Label-Guided Generation](https://arxiv.org/abs/2604.18266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing the Reliability of Medical AI through Expert-guided Uncertainty Modeling](https://arxiv.org/abs/2604.01898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ensemble-Based Dirichlet Modeling for Predictive Uncertainty and Selective Classification](https://arxiv.org/abs/2604.06032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -178,7 +177,6 @@
 | [Ensemble Graph Neural Networks for Probabilistic Sea Surface Temperature Forecasting via Input Perturbations](https://doi.org/10.3390/electronics15081583) | 2026 | Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ensemble World Models for Multi-Agent Reinforcement Learning in Cooperative Robotics](https://arxiv.org/abs/2612.09071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EnSol: an environment-aware graph neural network for molecular solubility prediction](https://arxiv.org/abs/2609.21151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Entropy-Based Data Selection for Language Models](https://arxiv.org/abs/2602.17465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropy-Guided k-Guard Sampling for Long-Horizon Autoregressive Video Generation](https://arxiv.org/abs/2601.19488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropy-Tree: Tree-Based Decoding with Entropy-Guided Exploration](https://arxiv.org/abs/2601.15296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EnTrust: Modeling Inter-Modal Conflict for Trustworthy Multimodal Medical Image Analysis](https://arxiv.org/abs/2606.21384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [Evidential Neural Radiance Fields](https://arxiv.org/abs/2602.23574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evidential Perfusion Physics-Informed Neural Networks with Residual Uncertainty Quantification](https://arxiv.org/abs/2603.09359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evidential Transformation Network: Turning Pretrained Models into Evidential Models for Post-hoc Uncertainty Estimation](https://arxiv.org/abs/2604.08627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EviDep: Uncertainty-Aware Multimodal Depression Estimation via Disentangled Evidential Learning](https://arxiv.org/abs/2604.16579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EviNAM: Intelligibility and Uncertainty via Evidential Neural Additive Models](https://arxiv.org/abs/2601.08556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

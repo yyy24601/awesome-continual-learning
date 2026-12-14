@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An Efficient High-Degree, High-Order Equivariant Graph Neural Network for Direct Crystal Structure Optimization](https://arxiv.org/abs/2603.23941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Enhanced Adaptive Graph Neural Network (AGNN) for Hardware Trojan Identification](https://arxiv.org/abs/2611.40534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A New Workflow for Materials Discovery Bridging the Gap Between Experimental Databases and Graph Neural Networks](https://doi.org/10.1016/j.jmmm.2026.174131) | 2026 | Journal of Magnetism and Magnetic Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [An Explainable GNN Framework for Component-Level Anomaly Diagnosis](https://arxiv.org/abs/2608.09246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Integrated Framework for Robotic Assembly Sequence Discovery with Gripper-Aware Feasibility and Force-Guided Execution](https://arxiv.org/abs/2612.04597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Intelligent Machine Learning Driven Framework for Personalized Seller Recommendation using User Behavioral Patterns in E-Commerce](https://doi.org/10.14445/22315381/ijett-v74i11p111) | 2026 | International Journal of Engineering Trends and Technology | — | — | Metadata verified | metadata_api |
 | [An interpretable closed form for entanglement entropy from bitstrings, guided by a graph neural network](https://arxiv.org/abs/2606.22713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An LLM-Guided Query-Aware Inference System for GNN Models on Large Knowledge Graphs](https://doi.org/10.1109/icde65706.2026.00128) | 2026 | IEEE 42nd International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [CausalGraphX: A Counterfactual Graph Neural Network Framework for Explainable Systemic Risk Assessment](https://arxiv.org/abs/2607.14416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causality-Driven Disentangled Representation Learning in Multiplex Graphs](https://arxiv.org/abs/2603.24105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causally-Constrained Probabilistic Forecasting for Time-Series Anomaly Detection](https://arxiv.org/abs/2604.17998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Mediation Analysis for Network Data with Graph Neural Network](https://arxiv.org/abs/2608.13274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Neighbourhood Learning for Invariant Graph Representations](https://arxiv.org/abs/2602.17934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal--Structural Dynamic Graph Learning for Online Transient Stability Trajectory Prediction in Power Systems](https://doi.org/10.1109/smartgridcomm69338.2026.11801330) | 2026 | IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CCMamba: Topologically-Informed Selective State-Space Networks on Combinatorial Complexes for Higher-Order Graph Learning](https://arxiv.org/abs/2601.20518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cellular-Communication-Level Interpretability for Pathology Foundation Models via Graph Distillation on Microenvironment](https://arxiv.org/abs/2609.26073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

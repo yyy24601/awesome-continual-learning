@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Data Admission and Retention for Streaming Federated Learning](https://arxiv.org/abs/2607.23987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Determinantal Client Scheduling in Federated Learning](https://arxiv.org/abs/2609.23843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Dual-Weighting Framework for Federated Learning via Out-of-Distribution Detection](https://arxiv.org/abs/2602.01039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Federated Optimization Across Smooth and Nonsmooth Regimes](https://arxiv.org/abs/2610.39716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Heterogeneous Compression for Resource-Efficient Federated Knowledge Distillation](https://arxiv.org/abs/2608.15660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Meta-Aggregation Federated Learning for Intrusion Detection in Heterogeneous Internet of Things](https://arxiv.org/abs/2602.12541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Selection of LoRA Components in Privacy-Preserving Federated Learning](https://arxiv.org/abs/2605.05769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Data-Free Membership Inference Attack on Federated Learning in Hardware Assurance](https://doi.org/10.1109/isqed69900.2026.11534734) | 2026 | 27th International Symposium on Quality Electronic Design (ISQED) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [CLW-HFL: Task-Decomposed Hierarchical Federated Learning for Privacy-Preserving Network Intrusion Detection](https://arxiv.org/abs/2612.09677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CM-FTL: Federated Transfer Learning for Cross-Metric Trajectory Similarity Computation in Road Networks](https://arxiv.org/abs/2612.07453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CoASFL: Coupled Consistency Optimization for Asynchronous Split Federated Learning](https://arxiv.org/abs/2610.26992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoCo-Fed: A Unified Framework for Memory- and Communication-Efficient Federated Learning at the Wireless Edge](https://arxiv.org/abs/2601.00549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoCoFL: Continual Computing for Federated Learning over Intermittent Satellite-Ground Links](https://arxiv.org/abs/2609.05997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Code, derived data and frozen specifications: climate-aware multi-source corn yield prediction in Iowa and Kansas (2019-2025)](https://doi.org/10.5281/zenodo.25078446) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Coding-Enforced Resilient and Secure Aggregation for Hierarchical Federated Learning](https://doi.org/10.1109/icc59461.2026.11587757) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CoeF-SFL: Preserving Collaborative Server-Client Learning with Enhanced Communication Efficiency](https://arxiv.org/abs/2609.34360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

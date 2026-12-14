@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Agile Reinforcement Learning through Separable Neural Architecture and Applications](https://arxiv.org/abs/2601.23225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AGQ: Action-Guided Ultra-Low-Bit Quantization for Vision-Language-Action Models](https://arxiv.org/abs/2610.33074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Graphical Framework for Knowledge Exchange Between Humans and Neural Networks](https://doi.org/10.3390/jimaging12120622) | 2026 | Journal of Imaging | — | — | Metadata verified | metadata_api |
+| [AgriKD: Cross-Architecture Knowledge Distillation for Efficient Leaf Disease Classification](https://arxiv.org/abs/2605.01355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Hardware-Aware Evaluation of Knowledge Distillation, Structured Pruning, and INT8 Quantization for Efficient Leukemia Detection on Edge-IoT Devices](https://doi.org/10.59746/4fyy6p44) | 2026 | Journal of Al-Farabi for Engineering Sciences | — | — | Metadata verified | metadata_api |
+| [A Heterogeneous Long-Micro Scale Cascading Architecture for General Aviation Health Management](https://arxiv.org/abs/2603.22885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Hierarchical End-of-Turn Model with Primary Speaker Segmentation for Real-Time Conversational AI](https://doi.org/10.1109/cai68641.2026.11536259) | 2026 | IEEE Conference on Artificial Intelligence (CAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Hierarchical Importance-Guided Multi-objective Evolutionary Framework for Deep Neural Network Pruning](https://doi.org/10.1016/j.cor.2026.107602) | 2026 | Computers &amp;amp; Operations Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Hippocampus for Linear Attention: An Exact Memory for What the Recurrent State Forgets](https://arxiv.org/abs/2607.02303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AHMAD: Adaptive Hybrid Multi-task Vision Learning with Assisted Distillation for Keypoint Detection](https://arxiv.org/abs/2609.35490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Cross-Modal Knowledge Distillation from Spatial Transcriptomics to Histology](https://arxiv.org/abs/2604.09076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Paradigm Knowledge Distillation: A Comprehensive Study of Bidirectional Transfer Between Random Forests and Deep Neural Networks for Big Data Applications](https://arxiv.org/abs/2605.19299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossWave enables reduced-sensing microscopy through cross-wavelength knowledge distillation](https://arxiv.org/abs/2612.12060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Crowd Counting on Resource-Constrained Edge Devices Using Attention-Based Structural Asymmetric Contrastive Knowledge Distillation](https://jutif.if.unsoed.ac.id/index.php/jurnal/article/view/6073) | 2026 | Jurnal Teknik Informatika (Jutif) | — | — | Metadata verified | metadata_api |
-| [CS3: Efficient Online Capability Synergy for Two-Tower Recommendation](https://arxiv.org/abs/2604.22761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [CS3: Efficient Online Capability Synergy for Two-Tower Recommendation](https://arxiv.org/abs/2604.19269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [CSCWD: Cross-Scale Channel-wise Knowledge Distillation for Lightweight Tiny Object Detection on Edge Devices](https://arxiv.org/abs/2609.30395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CTC-Based Token-to-Frame Knowledge Distillation for End-to-End Speech Translation](https://arxiv.org/abs/2612.14442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Curriculum Learning-Guided Progressive Distillation in Large Language Models](https://arxiv.org/abs/2605.11260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CutClean: Neural Network Pruning for Privacy-Preserving Inference](https://doi.org/10.1007/978-3-032-31452-9_30) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

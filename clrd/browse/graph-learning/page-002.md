@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Know-Evolve: Deep Temporal Reasoning for Dynamic Knowledge Graphs](https://proceedings.mlr.press/v70/trivedi17a.html) | 2017 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Neural Message Passing for Quantum Chemistry](https://proceedings.mlr.press/v70/gilmer17a.html) | 2017 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [VAIN: Attentional Multi-agent Predictive Modeling](https://proceedings.neurips.cc/paper_files/paper/2017/hash/748ba69d3e8d1af87f84fee909eef339-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Convolutional Neural Networks on Graphs with Fast Localized Spectral Filtering](https://proceedings.neurips.cc/paper_files/paper/2016/hash/04df4d434d481c5bb723be1b6df1ee65-Abstract.html) | 2016 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Diffusion-Convolutional Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2016/hash/390e982518a50e280d8e2b535462ec1f-Abstract.html) | 2016 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -37,8 +39,11 @@
 | [Data-Driven Graph Filters via Adaptive Spectral Shaping](https://doi.org/10.1109/icassp55912.2026.11460649) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Decentralized Learning Strategies for Estimation Error Minimization with Graph Neural Networks](https://doi.org/10.1109/icassp55912.2026.11464262) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DMLG: Dynamic multi-scale logarithmic graph learning for continuous sign language recognition](https://doi.org/10.1016/j.patcog.2026.115450) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [EEG-SeeGraph: Interpreting functional connectivity disruptions in dementias via sparse-explanatory dynamic EEG-graph learning](https://doi.org/10.1109/icassp55912.2026.11461426) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Graph Neural Networks for Multicarrier Wideband Hybrid Beamforming Optimization](https://doi.org/10.1109/twc.2026.3732590) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [engGNN: A Dual-Graph Neural Network for Omics-Based Disease Classification and Feature Selection](https://doi.org/10.1093/bib/bbag481) | 2026 | Briefings in Bioinformatics | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Enhanced Graph Neural Networks using K-Hop Gaussian Diffusion](https://doi.org/10.1109/icassp55912.2026.11462070) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Enhanced Graph Transformer with Serialized Graph Tokens](https://doi.org/10.1109/icassp55912.2026.11462856) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evaluation of cross-silo federated graph learning under data heterogeneity](https://doi.org/10.1007/s11704-025-50666-9) | 2026 | Frontiers of Computer Science | B | — | Metadata verified | metadata_api |
 | [Evolutionary Knowledge Transfer via Graph Learning for Many-Task Heterogeneous Routing Problems](https://doi.org/10.1109/tevc.2025.3649317) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
 | [Graph Representation Learning in the Large Model Era: Foundations, Limitations, and Future Directions](https://doi.org/10.1145/3872810) | 2026 | ACM Transactions on Knowledge Discovery from Data | B | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [An Attention-Driven Heterogeneous GNN Model for Credit Card Fraud Detection](https://arxiv.org/abs/2609.32106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Attention-Guided Graph Neural Network Surrogate for Boundary Integral Computation in Physical Field Reconstruction](https://arxiv.org/abs/2610.15590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AnchorRM: Parallel Intra-Batch State Reconstruction with Anchor-Based Residual Memory for Temporal Graph Neural Networks](https://arxiv.org/abs/2610.27558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Efficient High-Degree, High-Order Equivariant Graph Neural Network for Direct Crystal Structure Optimization](https://arxiv.org/abs/2603.23941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Enhanced Adaptive Graph Neural Network (AGNN) for Hardware Trojan Identification](https://arxiv.org/abs/2611.40534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A New Workflow for Materials Discovery Bridging the Gap Between Experimental Databases and Graph Neural Networks](https://doi.org/10.1016/j.jmmm.2026.174131) | 2026 | Journal of Magnetism and Magnetic Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [An Explainable GNN Framework for Component-Level Anomaly Diagnosis](https://arxiv.org/abs/2608.09246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Integrated Framework for Robotic Assembly Sequence Discovery with Gripper-Aware Feasibility and Force-Guided Execution](https://arxiv.org/abs/2612.04597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

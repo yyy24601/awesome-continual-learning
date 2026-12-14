@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Reliable Edge AI for Automated Waste Sorting: Confidence Calibration, Uncertainty-Aware Routing, and Embedded Deployment](https://doi.org/10.20944/preprints202612.1008.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
-| [Reliable Hierarchical Operating System Fingerprinting via Conformal Prediction](https://doi.org/10.1007/s10207-026-01293-3) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reliable Narrowband Interference Detection via Backward Conformal Prediction](https://arxiv.org/abs/2605.02486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reliable Near-Field Multi-User Positioning Informed by Two-Stage MUSIC](https://arxiv.org/abs/2609.09409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reliable Near-Field Source Enumeration and Positioning Informed by Two-Stage MUSIC](https://arxiv.org/abs/2611.15722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [Task-Specific Multimodal Question Answering Agents via Confidence Calibration and Incremental Reasoning for QANTA 2026](https://arxiv.org/abs/2607.09623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teacher Should Think Ahead: Adaptive Continuations for Reliable On-Policy Distillation](https://arxiv.org/abs/2609.22254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teger: Spatiotemporal Covariance for Probabilistic Traffic Forecasting](https://arxiv.org/abs/2605.18068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temperature Scaling Attack Disrupting Model Confidence in Federated Learning](https://arxiv.org/abs/2602.06638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temporal Graph Prototype-conditioned Conformal Prediction for Fraud Detection](https://doi.org/10.1145/3770855.3818061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

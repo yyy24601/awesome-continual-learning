@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning where to learn: Gradient sparsity in meta and continual learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/2a10665525774fa2501c2c8c4985ce61-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Learning with Selective Forgetting](https://doi.org/10.24963/ijcai.2021/137) | 2021 | IJCAI | B | A&#42; | Metadata verified | metadata_api |
+| [Lifelong Infinite Mixture Model Based on Knowledge-Driven Dirichlet Process](https://openaccess.thecvf.com/content/ICCV2021/html/Ye_Lifelong_Infinite_Mixture_Model_Based_on_Knowledge-Driven_Dirichlet_Process_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Lifelong Person Re-Identification via Adaptive Knowledge Accumulation](https://openaccess.thecvf.com/content/CVPR2021/html/Pu_Lifelong_Person_Re-Identification_via_Adaptive_Knowledge_Accumulation_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Memory replay with data compression for continual learning](https://arxiv.org/abs/2202.06592) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Model zoo: A growing brain that learns continually](https://arxiv.org/abs/2106.03027) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Natural continual learning: success is a journey, not (just) a destination](https://proceedings.neurips.cc/paper_files/paper/2021/hash/ec5aa0b7846082a2415f0902f0da88f2-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Neural Architecture Search of Deep Priors: Towards Continual Learning Without Catastrophic Interference](https://arxiv.org/abs/2104.06788) | 2021 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [On learning the geodesic path for incremental learning](https://openaccess.thecvf.com/content/CVPR2021/html/Simon_On_Learning_the_Geodesic_Path_for_Incremental_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -198,9 +204,3 @@
 | [Incremental Learning from Scratch for Task-Oriented Dialogue Systems](https://arxiv.org/abs/1906.04991) | 2019 | ACL | A | A&#42; | Metadata verified | curated_label |
 | [Large Scale Incremental Learning](https://arxiv.org/abs/1905.13260) | 2019 | CVPR | A | A&#42; | Conflict | curated_label |
 | [Learning to Remember: A Synaptic Plasticity Driven Framework for Continual Learning](https://arxiv.org/abs/1904.03137) | 2019 | CVPR | A | A&#42; | Metadata verified | curated_label |
-| [Learning without memorizing](https://arxiv.org/abs/1811.08051) | 2019 | CVPR | A | A&#42; | Metadata verified | curated_label |
-| [Learn to Grow: A Continual Structure Learning Framework for Overcoming Catastrophic Forgetting](https://proceedings.mlr.press/v97/li19m.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Lifelong gan: Continual learning for conditional image generation](https://arxiv.org/abs/1907.10107) | 2019 | ICCV | A | A&#42; | Metadata verified | curated_label |
-| [Lifelong Learning with a Changing Action Set](https://arxiv.org/abs/1906.01770) | 2019 | AAAI | A | A&#42; | Metadata verified | curated_label |
-| [Memory Efficient Experience Replay for Streaming Learning](https://arxiv.org/abs/1809.05922) | 2019 | ICRA | B | A&#42; | Metadata verified | curated_label |
-| [Meta-Learning Representations for Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2019/hash/f4dd765c12f2ef67f98f3558c282a9cd-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

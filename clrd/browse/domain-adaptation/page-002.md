@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Heuristic Domain Adaptation](https://proceedings.neurips.cc/paper_files/paper/2020/hash/555d6702c950ecb729a966504af0a635-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Implicit Class-Conditioned Domain Alignment for Unsupervised Domain Adaptation](https://proceedings.mlr.press/v119/jiang20d.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Instance Adaptive Self-Training for Unsupervised Domain Adaptation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/5406_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Label Propagation with Augmented Anchors: A Simple Semi-Supervised Learning baseline for Unsupervised Domain Adaptation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2763_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Multitask Learning Strengthens Adversarial Robustness](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3047_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Online Meta-Learning for Multi-Source and Semi-Supervised Domain Adaptation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2561_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [APRIL: Ambiguity-Aware Expert Routing for Respiratory Sound Domain-Incremental Learning](https://arxiv.org/abs/2610.27942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [APRIL-MedSeg: A Modular Medical Image Segmentation Toolbox Embracing Modern Paradigms](https://arxiv.org/abs/2606.30577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Architecture-Adaptive Uncertainty Fusion for Deepfake Detection](https://arxiv.org/abs/2606.06666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Realizability-Based Kinetic-Fluid Domain Decomposition Method for Single-Temperature Gas Mixtures](https://arxiv.org/abs/2611.18068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Are LLMs Ready for Conflict Monitoring? Empirical Evidence from West Africa](https://arxiv.org/abs/2605.04177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Are Pretrained Image Matchers Good Enough for SAR-Optical Satellite Registration?](https://arxiv.org/abs/2604.10217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

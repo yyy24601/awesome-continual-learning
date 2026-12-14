@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cost-Sensitive Online Window Size Selection for Portfolio Management](https://arxiv.org/abs/2609.29887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cost Trade-offs in Matrix Inversion Updates for Streaming Outlier Detection](https://doi.org/10.1016/j.array.2026.100737) | 2026 | Array | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Covariance-Guided Resource Adaptive Learning for Efficient Edge Inference](https://arxiv.org/abs/2603.14577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Band Movable-Antenna Communications under Frequency-Dependent Multipath](https://arxiv.org/abs/2610.33535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Presentation Generalization and Deployment Reliability in Early Academic Risk Prediction: A Time-Forward Evaluation on OULAD](https://doi.org/10.3390/app162412264) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [CS3: Efficient Online Capability Synergy for Two-Tower Recommendation](https://arxiv.org/abs/2604.22761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [CS3: Efficient Online Capability Synergy for Two-Tower Recommendation](https://arxiv.org/abs/2604.19269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -53,10 +57,9 @@
 | [Dueling over Multiple Pieces of Dessert](https://arxiv.org/abs/2602.11486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Bayesian Predictive Stacking via Markovian Spatiotemporal Propagation](https://arxiv.org/abs/2602.08544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Optimistic Constrained OCO with Memory via Delay Equivalence](https://arxiv.org/abs/2611.08302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Quantum-Assisted Co-Design of Controller and Lyapunov Candidate Parameters for Nonlinear Systems](https://arxiv.org/abs/2605.04296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Quantum-Assisted Co-Design of Controller and Lyapunov Candidate Parameters for Nonlinear Systems](https://doi.org/10.1109/tcst.2026.3746627) | 2026 | IEEE Transactions on Control Systems Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dynamics and Convergences for Markov Coevolutionary Opinion Formation Games in Dynamic Social Networks](https://arxiv.org/abs/2607.05580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EARCP: Self-Regulating Coherence-Aware Ensemble Architecture for Sequential Decision Making -- Ensemble Auto-Regule par Coherence et Performance](https://arxiv.org/abs/2603.14651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Early Classification of Time Series in Non-Stationary Cost Regimes](https://arxiv.org/abs/2602.00918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Educational impact of a structured online learning program on ethics-related outcomes in physiotherapy students: A quasi-experimental study](https://doi.org/10.1097/md.0000000000051871) | 2026 | Medicine | — | — | Metadata verified | metadata_api |
 | [Educational Influencers, Brand Trust, and Online Learning Apps Using Intent: The Role of Positive Attitude Mediation](https://doi.org/10.23960/e3j.v9.i1.156-166) | 2026 | Economic Education and Entrepreneurship Journal | — | — | Metadata verified | metadata_api |
 | [Effectiveness of Continuing Education Interventions in Improving Dentists&#x27; Proficiency in Oral Cancer Screening: A Systematic Review and Quality Appraisal](https://doi.org/10.5281/zenodo.25116053) | 2026 | Journal of Daoist studies | — | — | Metadata verified | metadata_api |
@@ -68,16 +71,13 @@
 | [Efficient Online Learning in Interacting Particle Systems](https://arxiv.org/abs/2602.20875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Online Proportional Sampling with Applications to Smoothed Online Learning](https://arxiv.org/abs/2607.10963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Online Robotic Reinforcement Learning with Explicit Manifold Alignment](https://doi.org/10.1109/lra.2026.3728323) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Policy Adaptation for Voltage Control Under Unknown Topology Changes](https://arxiv.org/abs/2602.10355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Receding Horizon Control for Stabilizing 2D Navier--Stokes Flows with Finitely Many Localized Actuators and POD Acceleration](https://arxiv.org/abs/2604.15846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E-Learning Strategies in Higher Education and Academic Performance Based on Artificial intelligence: Comparing the Synchronous and Asynchronous Online Learning](https://doi.org/10.56830/cnkn9070) | 2026 | International Journal of Green Management and Business Studies | — | — | Metadata verified | metadata_api |
 | [Electricity Price Forecasting: Bridging Linear Models, Neural Networks and Online Learning](https://arxiv.org/abs/2601.02856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enactive Drift Regulation and the Emergence Machine: A Framework for Coherent Adaptation Through Regulated Interaction](https://arxiv.org/abs/2607.03834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-End Differentiable Predictive Control with Probabilistic Constraint-Satisfaction Guarantees for Building Demand Response](https://arxiv.org/abs/2603.22104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-End Stability of Online Active Learning in Large-Scale Neural Systems](https://arxiv.org/abs/2611.02488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy-Efficient Federated Edge Learning For Small-Scale Datasets in Large IoT Networks](https://doi.org/10.1109/twc.2026.3683911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy-Efficient Online Scheduling for Wireless Powered Mobile Edge Computing Networks](https://arxiv.org/abs/2603.07984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Bandit Algorithms with LLMs for Time-varying User Preferences in Streaming Recommendations](https://arxiv.org/abs/2602.08067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ensemble Incremental Online Learning for Transferring Data-Driven Magnetotelluric Inversion to New Geologic Settings](https://arxiv.org/abs/2612.08342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Epistemic Social Learning: Latent Behavioral Structure under Endogenous Multi-Agent Interaction](https://arxiv.org/abs/2611.27545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimating Item Difficulty with Large Language Models as Experts](https://arxiv.org/abs/2605.18562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

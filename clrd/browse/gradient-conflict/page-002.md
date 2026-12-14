@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Mission Engineering Framework for Uncrewed Aerial Vehicle Design in GNSS-Denied Environments for Intelligence, Surveillance, and Reconnaissance Mission Sets](https://arxiv.org/abs/2602.22380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Modular Agentic Framework for Synthetically Constrained Multi-Objective Hit-to-Lead Optimization](https://arxiv.org/abs/2608.11483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Modular, Microservices-Based Digital Twin Architecture for Positive Energy Districts: Integrating Cadastral Data, Energy Simulations, and Unreal Engine 3D Visualization](https://doi.org/10.3390/land15122422) | 2026 | Land | — | — | Metadata verified | metadata_api |
 | [A Multi-Agent System for Motor Design Optimization via an FEA-AI Hybrid Approach](https://arxiv.org/abs/2606.09037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -163,7 +164,6 @@
 | [Dynamic Important Example Mining for Reinforcement Finetuning](https://arxiv.org/abs/2608.29252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Shaping: Acquiring Interfaces and Constructing Execution over Frozen Pretrained Components](https://arxiv.org/abs/2611.20573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EasyNanoDuo: gradient consensus for dual-objective protein design](https://arxiv.org/abs/2612.07752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ECO: Energy-Constrained Optimization with Reinforcement Learning for Humanoid Walking](https://arxiv.org/abs/2602.06445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effective Front-Descent Algorithms with Convergence Guarantees](https://doi.org/10.1137/25m1726856) | 2026 | SIAM Journal on Optimization | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Effects of Objective Normalization on Regions of Interest in Preference-Based Evolutionary Multi-Objective Optimization](https://arxiv.org/abs/2606.16382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effects of optimized piston bowl geometry on the combustion performance enhancement and emission reduction of the ammonia-diesel dual-fuel engines based on multi-objective optimization](https://doi.org/10.1016/j.fuel.2026.142457) | 2026 | Fuel | — | — | Metadata verified | metadata_api |

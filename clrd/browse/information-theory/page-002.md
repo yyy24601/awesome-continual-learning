@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Deep Generative Models for Spatial Networks via Spanning Tree Sampler](https://doi.org/10.1145/3774416) | 2025 | ACM Transactions on Knowledge Discovery from Data | B | — | Metadata verified | metadata_api |
+| [Interpretable High-order Knowledge Graph Neural Network for Predicting Synthetic Lethality in Human Cancers](https://doi.org/10.1093/bib/bbaf142) | 2025 | Briefings in Bioinformatics | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Augmentation-Free Graph Contrastive Learning of Invariant-Discriminative Representations](https://doi.org/10.1109/tnnls.2023.3248871) | 2024 | TNNLS | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multimodal Information Bottleneck for Deep Reinforcement Learning with Multiple Sensors](https://doi.org/10.1016/j.neunet.2024.106347) | 2024 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accelerated Intravascular Ultrasound Imaging using Deep Reinforcement Learning](https://doi.org/10.1109/icassp43922.2022.9746591) | 2022 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -105,17 +107,15 @@
 | [DualMem: Bypassing the Objectness Bottleneck for Calibrated Unknown-Stream Filtering in Open-World Object Detection](https://arxiv.org/abs/2605.23634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Space Discrepancy Sampling for Explainable Federated Active Learning](https://arxiv.org/abs/2612.09536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DuoGesture: Motion-Grounded Semantic Conditioning and Biomechanical Beat Priors for Co-Speech Gesture Generation](https://arxiv.org/abs/2605.26236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Interaction-Aware and Causality-Disentangled Framework for Multimodal Sentiment Analysis](https://arxiv.org/abs/2605.30994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Interaction-Aware and Causality-Disentangled Framework for Multimodal Sentiment Analysis](https://doi.org/10.1109/ainit70033.2026.11557593) | 2026 | 7th International Seminar on Artificial Intelligence, Networking and Information Technology (AINIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dynamics Aware Past-Future Information Bottleneck](https://arxiv.org/abs/2611.08426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Edge-Assisted Multimodal UAV Localization with Resource-Efficient Compression and Robust Fusion](https://doi.org/10.1109/tmc.2026.3742778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Edge-Assisted Multi-View Localization for Low-Altitude Economy under GPS-Challenged Environments](https://arxiv.org/abs/2609.35173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Generative Video Compression with Causal Latent Modeling](https://arxiv.org/abs/2612.05520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [EIB-Net: Entropy-Guided Information Bottleneck for Generalizable AI-Generated Image Detection](https://arxiv.org/abs/2609.29064) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EIB-Net: Entropy-Guided Information Bottleneck for Generalizable AI-Generated Image Detection](https://doi.org/10.1109/icme66108.2026.11791719) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Elite Proxies, Algorithmic Bottlenecks, and Multi-Platform Information Cascades in the 2026 Iran War](https://arxiv.org/abs/2607.09676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emergent Generalization by Representation Learning in Artificial Neural Networks](https://arxiv.org/abs/2607.10430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emergent Sparsity in Frozen Random CNN Feature Extractors for Deep Reinforcement Learning](https://arxiv.org/abs/2607.26059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EMPURPLE: A Free Lunch for Diffusion Distillation based on the Information Bottleneck](https://arxiv.org/abs/2607.04276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced Graph Transformer with Serialized Graph Tokens](https://arxiv.org/abs/2602.09065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimating Mutual Information between Time Series and Temporal Event Sequences Across Diverse Analysis Tasks](https://doi.org/10.1145/3770855.3817693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EST: Towards Efficient Scaling Laws in Click-Through Rate Prediction via Unified Modeling](https://arxiv.org/abs/2602.10811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Eve Infini-XOR U-Sensing: A Novel Mathematical Principle of Higher-Order Information Detection, Exponential Sensor-Alphabet Separation, and Discontinuous Optimal-Encoding Transitions](https://doi.org/10.5281/zenodo.24800360) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

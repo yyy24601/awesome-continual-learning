@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Curriculum reinforcement learning with measurable task representation learning](https://doi.org/10.1016/j.neunet.2026.109019) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Depth-induced bipolar neural collapse for privacy-preserving face verification](https://doi.org/10.1016/j.neunet.2026.109224) | 2026 | Neural Networks | B | — | Metadata verified | metadata_api |
+| [Dual-space residual representation learning for physics-enhanced predictive maintenance with agent-in-the-loop reasoning](https://doi.org/10.1016/j.aei.2026.105585) | 2026 | Advanced Engineering Informatics | B | — | Metadata verified | metadata_api |
 | [DuMeta++: Spatiotemporal Dual Meta-Learning for Generalizable Few-Shot Brain Tissue Segmentation Across Diverse Ages](https://doi.org/10.1109/tmi.2026.3748792) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dynamic High-frequency Convolution for Infrared Small Target Detection](https://doi.org/10.1109/tcsvt.2026.3661285) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hierarchical Vision-Language Interaction for Facial Action Unit Detection](https://doi.org/10.1109/taffc.2026.3665903) | 2026 | IEEE Transactions on Affective Computing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -20,6 +23,7 @@
 | [Bi-directional digital twin prototype anchoring with multi-periodicity learning for few-shot fault diagnosis](https://doi.org/10.1109/jiot.2026.3748376) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Causal Representation Learning from Disentangled EEG Signals for Cross-Subject Intention Recognition](https://doi.org/10.1142/s0129065727500468) | 2026 | International Journal of Neural Systems | C | — | Metadata verified | metadata_api |
 | [Deep Representation Learning for Open Vocabulary Electroencephalography-to-Text Decoding](https://doi.org/10.1109/jbhi.2024.3416066) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
+| [Dual-Branch Adaptation of Geospatial Foundation Models for Satellite Image Time Series](https://doi.org/10.1109/lgrs.2026.3762390) | 2026 | IEEE Geoscience and Remote Sensing Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [H-SemiS: Hierarchical Fusion of Semi and Self-Supervised Learning for Knee Osteoarthritis Severity Grading](https://doi.org/10.1016/j.eswa.2026.132279) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hybrid Imbalanced Regression Through Unified Data-Level and Algorithm-Level Balancing](https://doi.org/10.1016/j.eswa.2026.131908) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IBCapsNet: Information Bottleneck Capsule Network for Noise-Robust Representation Learning](https://doi.org/10.1109/lsp.2026.3675909) | 2026 | IEEE Signal Processing Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Benchmarking Wireless Representations: High-Dimensional vs. Compressed Embeddings for Efficiency and Robustness](https://arxiv.org/abs/2605.02009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benefit of Structured Representations: When Equivariance Helps in Image Classification](https://arxiv.org/abs/2611.34140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BEVLM: Distilling Semantic Knowledge from LLMs into Bird&#x27;s-Eye View Representations](https://arxiv.org/abs/2603.06576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Be Wary of Your Time Series Preprocessing](https://arxiv.org/abs/2602.17568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Eigenfunctions: Divergence Principal Functions for Representation Learning](https://arxiv.org/abs/2612.05914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond identifiability: Learning causal representations with few environments and finite samples](https://arxiv.org/abs/2603.25796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Independent Frames: Latent Attention Masked Autoencoders for Multi-View Echocardiography](https://arxiv.org/abs/2604.15096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

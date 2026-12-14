@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TMT: Cross-domain Semantic Segmentation with Region-adaptive Transferability Estimation](https://doi.org/10.1109/icassp55912.2026.11463265) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transferable Physics-Informed Representations via Closed-Form Head Adaptation](https://doi.org/10.1109/ijcnn69854.2026.11729888) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bridging the Fairness Gap: Enhancing Pre-trained Models with LLM-Generated Sentences](https://doi.org/10.1109/icassp49660.2025.10889057) | 2025 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cued Speech Generation Leveraging a Pre-trained Audiovisual Text-to-Speech Model](https://doi.org/10.1109/icassp49660.2025.10888365) | 2025 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [BiTro: Bidirectional Transfer Learning Enhances Bulk and Spatial Transcriptomics Prediction in Cancer Pathological Images](https://arxiv.org/abs/2603.14897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Borrowing Strength Across Stores: Transfer Learning for Choice-Based Revenue Management](https://arxiv.org/abs/2610.28708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boundary-Aligned Contribution Routing for Robust Optical--SAR Object Detection](https://arxiv.org/abs/2608.15261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BrainFusionNet: a deep learning and XAI model to understand local, global, and sequential features of MRI images for improved brain tumour detection](https://doi.org/10.1186/s40708-026-00303-3) | 2026 | Brain Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
