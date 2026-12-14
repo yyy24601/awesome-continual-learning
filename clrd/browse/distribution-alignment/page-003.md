@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A simple proof of the Slicing Theorem via Gaussian transport](https://arxiv.org/abs/2611.41211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A singular profile for the relativistic heat cost and the special Lagrangian curvature equation](https://arxiv.org/abs/2607.26970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASMa: Asymmetric Spatio-temporal Masking for Skeleton Action Representation Learning](https://arxiv.org/abs/2602.06251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Source Domain is All You Need: Source-Only Cross-OS Transfer Learning for APT Anomaly Detection via Semantic Alignment and Optimal Transport](https://arxiv.org/abs/2606.10216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Convergence of potential-preserving annealed Sinkhorn algorithm](https://arxiv.org/abs/2611.30984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convergence of the Sinkhorn Riemannian metric for finitely supported measures](https://arxiv.org/abs/2609.14651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convergence Rates for Distribution Matching with Sliced Optimal Transport](https://arxiv.org/abs/2602.10691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Convex extensions and optimal transport](https://hal.science/hal-05413245) | 2026 | HAL | — | — | Metadata verified | metadata_api |

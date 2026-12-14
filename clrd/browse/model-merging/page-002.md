@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Self-Guiding Exploration for Combinatorial Problems](https://proceedings.neurips.cc/paper_files/paper/2024/hash/eb9120be0dcaac0aec66d2e75deb69dd-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Sparse Model Soups: A Recipe for Improved Pruning via Model Averaging](https://proceedings.iclr.cc/paper_files/paper/2024/hash/feba5bd8409030db8384d877bda98888-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [The Empirical Impact of Neural Parameter Symmetries, or Lack Thereof](https://proceedings.neurips.cc/paper_files/paper/2024/hash/31d1946b6bccf54bdd4a811bedd9626b-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [To Each (Textual Sequence) Its Own: Improving Memorized-Data Unlearning in Large Language Models](https://proceedings.mlr.press/v235/barbulescu24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Towards Diverse Device Heterogeneous Federated Learning via Task Arithmetic Knowledge Integration](https://proceedings.neurips.cc/paper_files/paper/2024/hash/e6d1d6195f6f3e32a930643e0ef46332-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Training-Free Model Merging for Multi-target Domain Adaptation](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6399_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Training-Free Pretrained Model Merging](https://openaccess.thecvf.com/content/CVPR2024/html/Xu_Training-Free_Pretrained_Model_Merging_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Twin-Merging: Dynamic Integration of Modular Expertise in Model Merging](https://proceedings.neurips.cc/paper_files/paper/2024/hash/8fcd17eb91bae20d9826786d7d6be799-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Variational Learning is Effective for Large Deep Networks](https://proceedings.mlr.press/v235/shen24b.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -43,6 +49,7 @@
 | [Merging the Knowledge of LLMs for Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2026-2561) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PivotMerge: Bridging Heterogeneous Multimodal Pre-training via Post-Alignment Model Merging](https://doi.org/10.1109/tmm.2026.3756559) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sparse Recovery Bird&#x27;s-Eye View Model Soup for Robust Camera-Based 3D Object Detection](https://doi.org/10.1109/iros61738.2026.11777121) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Analyzing Mitigation Strategies for Catastrophic Forgetting in End-to-End Training of Spoken Language Models](https://doi.org/10.21437/interspeech.2025-409) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LoRA-Composer: Leveraging Low-Rank Adaptation for Multi-Concept Customization in Training-Free Diffusion Models](https://doi.org/10.1109/tip.2025.3633153) | 2025 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A parameter-efficient three-branch architecture for multimodal misinformation detection with limited annotations](https://doi.org/10.1016/j.cviu.2026.104929) | 2026 | Computer Vision and Image Understanding | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Data-driven Clustering and Merging of Adapters for On-device Large Language Models](https://doi.org/10.1109/icassp55912.2026.11463502) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -63,6 +70,7 @@
 | [All-in-One: A Composable Attack on LLM Transformations](https://arxiv.org/abs/2610.33298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Altair-Nidhogg: Which Model-Merging Theories Hold for a One-Pass Decision Encoder? Soups, Task Arithmetic, TIES and DARE Against Joint Training and Prediction Ensembling](https://arxiv.org/abs/2611.27550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AMARIS: Merging Generalist and Specialist LLMs via Adaptive Subspace Inheritance](https://arxiv.org/abs/2611.27369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AMELIA: A Family of Multi-task End-to-end Language Models for Argumentation](https://doi.org/10.1177/19462174251413169) | 2026 | Argument &amp;amp; Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Model Merging Approach for Continual MLLM Unlearning](https://arxiv.org/abs/2608.04548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Additive MLP-GNN Framework for Characterizing Chemical and Structural Contributions to Aqueous Solubility](https://arxiv.org/abs/2607.02212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Agentic Generative Large Language Model for Treatment Planning of Colorectal Cancer](https://arxiv.org/abs/2608.09142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -70,6 +78,7 @@
 | [An Exact Generate - Transform Decomposition of Small-LLM Team Scaling Across Orchestration Architectures](https://arxiv.org/abs/2609.36104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anthropogenic Regional Adaptation in Multimodal Vision-Language Model](https://arxiv.org/abs/2604.11490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anytime Pretraining: Horizon-Free Learning-Rate Schedules with Weight Averaging](https://arxiv.org/abs/2602.03702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Are Robust LLM Fingerprints Adversarially Robust?](https://doi.org/10.1109/satml68715.2026.00026) | 2026 | IEEE Conference on Secure and Trustworthy Machine Learning (SaTML) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Are we Merging the Right Models? Impact of Expert Training Duration on Model Merging for LLMs](https://arxiv.org/abs/2607.11997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Spectral Framework for Universal Proxy Regularization in Model Merging](https://arxiv.org/abs/2611.17728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymmetric Collapse in Model Merging: When Refusal Overwrites Recognition](https://arxiv.org/abs/2607.27240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Lie-Algebraic Subspace Quantization for Zero-Shot Quantum Learning and Barren-Plateau Mitigation](https://arxiv.org/abs/2607.11174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lifelong Representations: A Survey on Continual Self-Supervised Learning for Vision Models](https://doi.org/10.1109/eais69050.2026.11759761) | 2026 | IEEE International Conference on Evolving and Adaptive Intelligent Systems (EAIS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LightOnOCR: A 1B End-to-End Multilingual Vision-Language Model for State-of-the-Art OCR](https://arxiv.org/abs/2601.14251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Linear Model Merging Unlocks Simple and Scalable Multimodal Data Mixture Optimization](https://arxiv.org/abs/2602.04937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLMOrbit: A Circular Taxonomy of Large Language Models -From Scaling Walls to Agentic AI Systems](https://arxiv.org/abs/2601.14053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LoRAccord: Label-Free Model Merging of LoRA Adapters for Vision-Language Models Trained on Data That Cannot Be Shared](https://arxiv.org/abs/2611.35640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low-Rank Hierarchical Merging for Efficient Long-to-Short Reasoning](https://arxiv.org/abs/2611.03834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [M2A: Synergizing Mathematical and Agentic Reasoning in Large Language Models](https://arxiv.org/abs/2605.09879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine Unlearning for Speech Question Answering in Large Audio-Language Models](https://arxiv.org/abs/2609.13195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Making Open-Source Text LLM Watermarks Durable Against Merging](https://arxiv.org/abs/2607.20435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Marginal utility, matrix factorization, and the Key-Value (KV) cache: a unified information-economic framework for sovereign geo-mining inference](https://arxiv.org/abs/2609.20068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Marked straight pieces in no-orphan lattice drawings](https://doi.org/10.5281/zenodo.25125458) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

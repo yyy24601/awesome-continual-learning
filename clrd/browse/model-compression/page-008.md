@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Task-oriented neural FOA encoding for SELD from irregular microphone arrays](https://arxiv.org/abs/2609.18040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Performance Routing for Multi-Teacher Distillation in CT Medical Image Segmentation](https://arxiv.org/abs/2610.41362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Specific Knowledge Distillation via Intermediate Probes](https://arxiv.org/abs/2603.12270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TASSO: TAsk-Specific Subspace Optimization for Continual Learning of Vision-Language Models](https://arxiv.org/abs/2608.21487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -126,7 +127,6 @@
 | [What Survives Distillation? A Mechanistic Interpretability Study of GPT-2 and DistilGPT-2](https://arxiv.org/abs/2610.37157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What the Abstention Option Measures: Refusal Loss, Sampling Churn, and Option Capture in Distilled Small Language Models](https://arxiv.org/abs/2607.28639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Bigger Becomes Brittle: Why Compression Hurts More as Language Models Scale](https://arxiv.org/abs/2611.07891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Does Knowledge Distillation Hurt? Reliability-Aware Distillation for Low-Resource Language Summarization](https://arxiv.org/abs/2607.19956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Evidence Vanishes: Distilling Visual-Evidence Dependency in Medical Vision-Language Models](https://arxiv.org/abs/2610.23469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Generative Models Act as Simulators](https://arxiv.org/abs/2610.12847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Less Data Favors Smaller Teachers: Rethinking Teacher Capacity and Data Selection for Knowledge Distillation](https://arxiv.org/abs/2609.34489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -144,7 +144,7 @@
 | [Write What Matters: Disentangling Token Selection from Slot Allocation in Recurrent Memory](https://arxiv.org/abs/2610.34180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wrong Before Right: Late Rescue and Interface Failure in Aligned Language Models](https://arxiv.org/abs/2607.04640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WUSPruner: Second-Moment-Optimal Transforms for Structured Pruning](https://arxiv.org/abs/2610.15394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [X-Distill: Cross-Architecture Vision Distillation for Visuomotor Learning](https://arxiv.org/abs/2601.11269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [X-Distill: Cross-Architecture Vision Distillation for Visuomotor Learning](https://doi.org/10.1109/lra.2026.3711479) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [xModel-KD: Cross-modal Knowledge Distillation for 3D Scene Perception using LiDAR](https://arxiv.org/abs/2605.30111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XTinyU-Net: Training-Free U-Net Scaling via Initialization-Time Sensitivity](https://arxiv.org/abs/2605.09639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [X-Token: Projection-Guided Cross-Tokenizer Knowledge Distillation](https://arxiv.org/abs/2605.21699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Disentangling Shared and Task-Specific Representations from Multi-Modal Clinical Data](https://arxiv.org/abs/2605.03570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disordered Dynamics in High Dimensions: Connections to Random Matrices and Machine Learning](https://arxiv.org/abs/2601.01010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DisRFM: Polar Riemannian Flow Matching for Structure-Preserving Graph Domain Adaptation](https://arxiv.org/abs/2602.00656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distance-Aware Joint Spatio-Temporal Graph Contrastive Learning for Major Depressive Disorder Diagnosis](https://arxiv.org/abs/2605.24066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distance learning from projective measurements as an information-geometric probe of many-body physics](https://arxiv.org/abs/2603.13485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distilling Genomic Models for Efficient mRNA Representation Learning via Embedding Matching](https://arxiv.org/abs/2604.08574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distilling Vision Transformers for Distortion-Robust Representation Learning](https://arxiv.org/abs/2604.22529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Geometric and Dynamic Scaling in Deep Transformers](https://arxiv.org/abs/2601.01014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Dictionary Learning of Dynamical Systems with Optimal Transport](https://arxiv.org/abs/2605.18276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Mixture-of-Experts with Curvature-Guided Adaptive Routing for Graph Representation Learning](https://arxiv.org/abs/2603.22317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometric Pareto Control: Physics-Supervised Pareto Representation Learning via Riemannian Energy-Gradient Flow](https://arxiv.org/abs/2605.09824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometry-Aware Post-Hoc Uncertainty Quantification in Operator Learning](https://arxiv.org/abs/2606.17513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometry-Consistent Endoscopic Representations for Image-Guided Navigation via Structured Foundation Model Adaptation](https://arxiv.org/abs/2606.17340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GeoRoPE: Ground-Aware Rotary Adaptation for Remote Sensing Foundation Models](https://arxiv.org/abs/2606.14760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

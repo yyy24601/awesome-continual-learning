@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mnemonics training: Multi-class incremental learning without forgetting](https://doi.org/10.1109/cvpr42600.2020.01226) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
+| [Modeling the Background for Incremental Learning in Semantic Segmentation](https://arxiv.org/abs/2002.00718) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
+| [Mutual exclusivity as a challenge for deep neural networks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/a378383b89e6719e15cd1aa45478627c-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Neural Topic Modeling with Continual Lifelong Learning](https://proceedings.mlr.press/v119/gupta20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Online Continual Learning under Extreme Memory Constraints](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/6425_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Online learned continual compression with adaptive quantization modules](https://proceedings.mlr.press/v119/caccia20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Optimal Continual Learning has Perfect Memory and is NP-HARD](https://proceedings.mlr.press/v119/knoblauch20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Overcoming catastrophic forgetting by neuron-level plasticity control](https://arxiv.org/abs/1907.13322) | 2020 | AAAI | A | A&#42; | Metadata verified | curated_label |
+| [Piggyback GAN: Efficient Lifelong Learning for Image Conditioned Generation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3751_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Podnet: Pooled outputs distillation for small-tasks incremental learning](https://arxiv.org/abs/2004.13513) | 2020 | ECCV | B | A&#42; | Conflict | curated_label |
 | [RATT: Recurrent Attention to Transient Tasks for Continual Image Captioning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/c2964caac096f26db222cb325aa267cb-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Remembering for the right reasons: Explanations reduce catastrophic forgetting](https://arxiv.org/abs/2010.01528) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Remind your neural network to prevent catastrophic forgetting](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/609_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -194,13 +204,3 @@
 | Discrete Key-Value Bottleneck | Unknown | ICML | A | A&#42; | Candidate | curated_label |
 | Distribution-aware Knowledge Prototyping for Non-exemplar Lifelong Person Re-identification | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | DKT: Diverse Knowledge Transfer Transformer for Class Incremental Learning | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
-| Dynamic Regret of Policy Optimization in Non-stationary Environments | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |
-| Efficient Test-Time Model Adaptation without Forgetting | Unknown | ICML | A | A&#42; | Candidate | curated_label |
-| Exploring Orthogonality in Open World Object Detection | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
-| Factored Adaptation for Non-Stationary Reinforcement Learning | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |
-| [&#96;GEM&#96;: Gradient Episodic Memory for Continual Learning. NIPS2017](https://arxiv.org/abs/1706.08840) | Unknown | NeurIPS | A | A&#42; | Conflict | curated_label |
-| Generalisation in Lifelong Reinforcement Learning through Logical Composition | Unknown | ICLR | A | A&#42; | Candidate | curated_label |
-| Generalising without Forgetting for Lifelong Person Re-Identification | Unknown | AAAI | A | A&#42; | Candidate | curated_label |
-| Generating Instance-level Prompts for Rehearsal-free Continual Learning | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
-| Geometry and Uncertainty-Aware 3D Point Cloud Class-Incremental Semantic Segmentation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
-| GFM: Building Geospatial Foundation Models via Continual Pretraining | Unknown | ICCV | A | A&#42; | Candidate | curated_label |

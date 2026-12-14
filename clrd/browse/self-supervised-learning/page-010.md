@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Revisiting Over-refusal in Safety-aligned Large Language Models: A Representation and Optimization Perspective](https://arxiv.org/abs/2610.39802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting Triplet Contrastive Learning for 3D Shape Understanding](https://arxiv.org/abs/2610.19519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rhamba: Region-Aware Hybrid Attention-Mamba Framework for Self-Supervised Learning in Resting-State fMRI](https://doi.org/10.1016/j.compbiomed.2026.111941) | 2026 | Computers in Biology and Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [RI-Mamba: Rotation-Invariant Mamba for Robust Text-to-Shape Retrieval](https://arxiv.org/abs/2602.11673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RINO: Renormalization Group Distillation with No Labels](https://arxiv.org/abs/2610.15919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RL-BioAug: Label-Efficient Reinforcement Learning for Self-Supervised EEG Representation Learning](https://arxiv.org/abs/2601.13964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RNDP-MAE: Multi-scale Contrastive 3D Representation Learning from Point Clouds and RGB-D Images with Masked Autoencoders](https://arxiv.org/abs/2612.05486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RoAD Benchmark: How LiDAR Models Fail under Coupled Domain Shifts and Label Evolution](https://arxiv.org/abs/2601.07855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Road Maps as Free Geometric Priors: Weather-Invariant Drone Geo-Localization with GeoFuse](https://arxiv.org/abs/2605.14925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RoboKA: KAN Informed Multimodal Learning for RoboCall Surveillance System](https://arxiv.org/abs/2605.00156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust and Generalizable Atrial Fibrillation Detection from ECG Using Time-Frequency Fusion and Supervised Contrastive Learning](https://doi.org/10.1038/s41598-026-64715-1) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Audio-Text Retrieval via Cross-Modal Attention and Hybrid Loss](https://arxiv.org/abs/2604.23323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Cross-Domain Generalization Using Unlabeled Target Data with Source-Domain Supervision](https://doi.org/10.1016/j.compbiomed.2026.111788) | 2026 | Computers in Biology and Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -194,13 +204,3 @@
 | [Staged Contrastive Pretraining of Heterogeneous Pathology Cohorts: Aligning H&amp;E with IHC, Transcriptomics, and Proteomics](https://arxiv.org/abs/2611.37768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Standalone DINOv3 for Training-Free Open-Vocabulary Semantic Segmentation in Remote Sensing](https://arxiv.org/abs/2608.03023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StarCLR: Contrastive Learning Representation for Astronomical Light Curves](https://doi.org/10.3847/1538-4357/ae64ef) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [STAR: Semantic-Tuned and Tail-Adaptive Retriever for Graph-Augmented Generation](https://arxiv.org/abs/2605.18765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [State-Assisted Guidance for Efficient Visual Reinforcement Learning](https://arxiv.org/abs/2612.11022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Static and Dynamic Graph Alignment Network for Temporal Video Grounding](https://arxiv.org/abs/2605.00684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STELLAR: Spatio-Temporal Environmental Learning with Latent Alignment and Refinement for Long-Tailed Species Distribution Modeling](https://arxiv.org/abs/2606.08484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StreamSplit: Continuous Audio Representation Learning via Uncertainty-Guided Adaptive Splitting](https://doi.org/10.1145/3745756.3809189) | 2026 | Proceedings of the 24th Annual International Conference on Mobile Systems, Applications and Services | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [StrokeTimer: Robust Representation Learning for Ischemic Stroke Onset-Time Estimation from Non-contrast CT](https://arxiv.org/abs/2606.04722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StructGeo: Beyond Element Similarity via Scene Structure Consistency for UAV-Satellite Geo-Localization](https://arxiv.org/abs/2612.11223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structural Hierarchy and Geometry in Molecular Representation Learning](https://arxiv.org/abs/2608.29886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structured Visual Target Learning For Cross-Subject eeg-to-image retrieval](https://arxiv.org/abs/2609.36971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structure-Guided Diffusion Model for EEG-Based Visual Cognition Reconstruction](https://arxiv.org/abs/2604.22649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Pretrained Multilingual Transformers Reveal Quantitative Distance Between Human Languages](https://arxiv.org/abs/2603.17912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Price-impact Martingale optimal transport](https://arxiv.org/abs/2611.17247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Primal-Dual Adaptive Subgradient Methods](https://arxiv.org/abs/2610.28300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRiSM: Prototype Regularization for Few-Shot VLMs](https://arxiv.org/abs/2607.17820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Semantic Prompt and Frozen-Attention Spatio-Temporal LLM for Traffic Prediction](https://doi.org/10.5281/zenodo.24915562) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Semi-discrete Optimal Transport for Time-Varying Multi-Agent Coverage Control](https://arxiv.org/abs/2601.21753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SemiGDA: Generative Dual-distribution Alignment for Semi-Supervised Medical Image Segmentation](https://arxiv.org/abs/2604.23274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SEMIKHORN: Globally balanced affinities for mmWave Localization in MU mMIMO systems](https://doi.org/10.1109/icc59461.2026.11587399) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

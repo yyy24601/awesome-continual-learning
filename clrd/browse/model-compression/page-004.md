@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Domain-Incremental Remote Sensing Change Detection via Difference-Guided Adaptation and Frequency-Decoupled Distillation](https://arxiv.org/abs/2607.12934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Specific Specialization in Low-Resource Settings: The Efficacy of Offline Response-Based Knowledge Distillation in Large Language Models](https://arxiv.org/abs/2601.16219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Student LLMs Inherit OOD Robustness? Invariance-Weighted Distillation for Reliable Knowledge Transfer](https://arxiv.org/abs/2609.22566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do We Really Need KL Divergence for On-Policy Distillation of Large Language Models?](https://arxiv.org/abs/2609.33791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Hilbert Operator for Progressive Encoding (HOPE): A Mathematical Framework for Deconstructing Learned Representations in Deep Networks](https://arxiv.org/abs/2607.21366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HilDA: Hierarchical Distillation with Diffusion for Advancing Self-Supervised LiDAR Pre-training](https://arxiv.org/abs/2606.20189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HintKD: Hint Knowledge Distillation for Bandwidth-Constrained Cloud-Edge Inference](https://arxiv.org/abs/2610.08412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HiPP-Prune: Hierarchical Preference-Conditioned Structured Pruning for Vision-Language Models](https://arxiv.org/abs/2603.06270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

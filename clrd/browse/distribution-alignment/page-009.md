@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SEMIKHORN: Globally balanced affinities for mmWave Localization in MU mMIMO systems](https://doi.org/10.1109/icc59461.2026.11587399) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Semimartingale Optimal Transport with Jumps: A General Framework and Equivalent Formulations](https://arxiv.org/abs/2606.27078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semiparametric Efficiency for Entropic Optimal Transport under Structured Distribution Shift](https://arxiv.org/abs/2611.27261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semismooth Newton methods for degenerate polyhedral projection](https://arxiv.org/abs/2607.12551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [The Monge-Kantorovich tangent bundle to a measure](https://arxiv.org/abs/2609.29401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Monge Optimal Transport Barycenter Problem with Adaptive Features](https://arxiv.org/abs/2611.34494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Null Energy Condition through the Lens of Optimal Transport: Smooth and Non-Smooth Spacetimes](https://arxiv.org/abs/2609.16942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Observable Wasserstein Distance](https://arxiv.org/abs/2605.09916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

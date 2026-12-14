@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Integrated Sensing and Communication for Segmented Waveguide-Enabled Pinching Antenna Systems](https://doi.org/10.1109/tvt.2026.3742761) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Integrating Action Prefix Prediction and Alignment Across Modalities for Multimodal Reinforcement Learning](https://arxiv.org/abs/2611.13782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrating LTL Constraints into PPO for Safe Reinforcement Learning](https://arxiv.org/abs/2603.01292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrating Multi-Armed Bandit, Active Learning, and Distributed Computing for Scalable Optimization](https://arxiv.org/abs/2601.00615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Intelligent Distribution Network Dispatch Based on DRL Integrating Physics Guidance and Operation Scenario Generation](https://doi.org/10.3390/en19246031) | 2026 | Energies | — | — | Metadata verified | metadata_api |
 | [Intelligent Front-End Personalization: AI-Driven UI Adaptation](https://doi.org/10.1109/acdsa67686.2026.11467738) | 2026 | International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Intelligent resource allocation in wireless networks via deep reinforcement learning](https://arxiv.org/abs/2601.04842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intelligent Singularity Avoidance in UR10 Robotic Arm Path Planning Using Hybrid Fuzzy Logic and Reinforcement Learning](https://arxiv.org/abs/2601.05836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Manifold-Constrained Energy-Based Transition Models for Offline Reinforcement Learning](https://arxiv.org/abs/2602.02900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MARE: Multimodal Alignment and Reinforcement for Explainable Deepfake Detection via Vision-Language Models](https://doi.org/10.1145/3767308.3835666) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Margin-Guided Token Credit for Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2611.14015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MARLEM: A Multi-Agent Reinforcement Learning Simulation Framework for Implicit Cooperation in Decentralized Local Energy Markets](https://doi.org/10.1016/j.apenergy.2026.127546) | 2026 | Applied Energy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MARS: Dynamic Routing of Reinforcement-Learned Atomic Skills for Multi-Stage Robotic Manipulation](https://arxiv.org/abs/2611.19324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MARTI-MARS$^2$: Scaling Multi-Agent Self-Search via Reinforcement Learning for Code Generation](https://arxiv.org/abs/2602.07848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MARVL: Multi-Stage Guidance for Robotic Manipulation via Vision-Language Models](https://arxiv.org/abs/2602.15872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MASC: Metal-Aware Sampling and Correction via Reinforcement Learning for Accelerated MRI](https://arxiv.org/abs/2602.00348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

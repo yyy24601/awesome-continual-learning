@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dynamic Regime-Aware Conformal Calibration for Reliable Economic Forecast Intervals under Multiple Distribution Shifts](https://arxiv.org/abs/2608.17079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E2-Conditioned Finite-Horizon Effective Capacity for Public-Safety MCX over Shared O-RAN](https://arxiv.org/abs/2608.25442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E$^2$DT: Efficient and Effective Decision Transformer with Experience-Aware Sampling for Robotic Manipulation](https://arxiv.org/abs/2605.00159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Early-Warning Learner Satisfaction Forecasting in MOOCs via Temporal Event Transformers and LLM Text Embeddings](https://arxiv.org/abs/2604.13241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Hidden Axis of Uncertainty: Latent-Posterior Alignment in Graph Neural Networks with Bayesian Output Layers](https://arxiv.org/abs/2608.20758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring](https://arxiv.org/abs/2605.30834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Contrastive Learning for Multi-Domain Protein-Ligand Binding](https://arxiv.org/abs/2605.19902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HierarchicalDAEW: Domain-Aware Edge-Weighted Graph Convolution with Evidential Uncertainty for Multi-Section Spatial Gene Expression Prediction from H&amp;E Histology](https://arxiv.org/abs/2607.20896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

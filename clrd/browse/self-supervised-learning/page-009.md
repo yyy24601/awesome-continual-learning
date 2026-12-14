@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering](https://arxiv.org/abs/2612.15629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights](https://arxiv.org/abs/2612.02432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OpenVision 3: A Family of Unified Visual Encoder for Both Understanding and Generation](https://arxiv.org/abs/2601.15369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Open World Knowledge Aided Single-Cell Foundation Model with Robust Cross-Modal Cell-Language Pre-training](https://arxiv.org/abs/2601.05648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Operator-Mismatch Contrastive Learning for World-Relative Trajectory Coherence](https://arxiv.org/abs/2610.25360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Opportunities of Self Supervised Learning for GNSS: Evaluation of a Deep Learning-Enhanced PVT Algorithm](https://arxiv.org/abs/2608.25674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal Representations for Generalized Contrastive Learning with Imbalanced Datasets](https://arxiv.org/abs/2605.11291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal Transport-based Semantic Alignment for LLM-based Audio-Visual Speech Recognition](https://arxiv.org/abs/2607.09001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal-Transport Contrastive Learning for Centrality Determination in Heavy-Ion Collisions](https://arxiv.org/abs/2611.07465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal VC Dimension of Contrastive Learning with Margin](https://arxiv.org/abs/2609.38834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimized Multi-Contrast Self-Supervised MRI Reconstruction using Learned k-space Partitioning](https://doi.org/10.1109/tbme.2026.3713846) | 2026 | IEEE Transactions on Biomedical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimizing EEG Graph Structure for Seizure Detection: An Information Bottleneck and Self-Supervised Learning Approach](https://doi.org/10.1109/ichi69079.2026.00035) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimizing Multi-Modal Models for Image-Based Shape Retrieval: The Role of Pre-Alignment and Hard Contrastive Learning](https://arxiv.org/abs/2603.06982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [REVEAL++: Differentiable Phenotypic Grouping for Vision-Language Retinal Modeling of Alzheimer&#x27;s Disease Risk](https://arxiv.org/abs/2606.19522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REVEAL: Multimodal Vision-Language Alignment of Retinal Morphometry and Clinical Risks for Incident AD and Dementia Prediction](https://arxiv.org/abs/2604.18757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Compositionality in Dual-Encoder Vision-Language Models: The Role of Inference](https://arxiv.org/abs/2604.11496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Revisiting Over-refusal in Safety-aligned Large Language Models: A Representation and Optimization Perspective](https://arxiv.org/abs/2610.39802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Revisiting Triplet Contrastive Learning for 3D Shape Understanding](https://arxiv.org/abs/2610.19519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rhamba: Region-Aware Hybrid Attention-Mamba Framework for Self-Supervised Learning in Resting-State fMRI](https://doi.org/10.1016/j.compbiomed.2026.111941) | 2026 | Computers in Biology and Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [RI-Mamba: Rotation-Invariant Mamba for Robust Text-to-Shape Retrieval](https://arxiv.org/abs/2602.11673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RINO: Renormalization Group Distillation with No Labels](https://arxiv.org/abs/2610.15919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RL-BioAug: Label-Efficient Reinforcement Learning for Self-Supervised EEG Representation Learning](https://arxiv.org/abs/2601.13964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RNDP-MAE: Multi-scale Contrastive 3D Representation Learning from Point Clouds and RGB-D Images with Masked Autoencoders](https://arxiv.org/abs/2612.05486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RoAD Benchmark: How LiDAR Models Fail under Coupled Domain Shifts and Label Evolution](https://arxiv.org/abs/2601.07855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Road Maps as Free Geometric Priors: Weather-Invariant Drone Geo-Localization with GeoFuse](https://arxiv.org/abs/2605.14925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RoboKA: KAN Informed Multimodal Learning for RoboCall Surveillance System](https://arxiv.org/abs/2605.00156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

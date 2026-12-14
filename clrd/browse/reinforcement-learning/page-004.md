@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mixing Expert Knowledge: Bring Human Thoughts Back To the Game of Go](https://proceedings.neurips.cc/paper_files/paper/2025/hash/87e4f12ba93d03011deb2a9d15535045-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Near-Optimal Sample Complexity for Online Constrained MDPs](https://proceedings.neurips.cc/paper_files/paper/2025/hash/445500190fe42e9f58f65199d2bd70d1-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Reinforcement Learning with Backtracking Feedback](https://proceedings.neurips.cc/paper_files/paper/2025/hash/9db8126778ee4cd324172b26522c790c-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Spatiotemporal Wildfire Prediction and Reinforcement Learning for Helitack Suppression](https://doi.org/10.1109/icmla66185.2025.00111) | 2025 | ICML | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks](https://proceedings.mlr.press/v97/tan19a.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Addressing Function Approximation Error in Actor-Critic Methods](https://proceedings.mlr.press/v80/fujimoto18a.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor](https://proceedings.mlr.press/v80/haarnoja18b.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -37,6 +41,7 @@
 | [The Interspeech 2026 Audio Reasoning Challenge: Evaluating Reasoning Process Quality for Audio Reasoning Models and Agents](https://doi.org/10.21437/interspeech.2026-118) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ULTRA: Unified Multimodal Control for Autonomous Humanoid Whole-Body Loco-Manipulation](https://doi.org/10.1109/iros61738.2026.11776051) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Walk the PLANC: Physics-Guided RL for Agile Humanoid Locomotion on Constrained Footholds](https://doi.org/10.1109/iros61738.2026.11776947) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [X-OPD: Cross-Modal On-Policy Distillation for Capability Alignment in Speech LLMs](https://doi.org/10.21437/interspeech.2026-861) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VLingNav: Embodied Navigation with Adaptive Reasoning and Visual-Assisted Linguistic Memory](https://doi.org/10.1109/tro.2026.3747248) | 2027 | IEEE Transactions on Robotics | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Advanced Scheduling Strategies for Distributed Quantum Computing Jobs](https://doi.org/10.1016/j.comnet.2026.112622) | 2026 | Computer Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Agile and Generalized Legged Locomotion via Attention-Based Neural Map Encoding](https://doi.org/10.1109/tro.2026.3742243) | 2026 | IEEE Transactions on Robotics | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [AI-Driven Robotic Prosthetics](https://doi.org/10.25394/pgs.35258098) | 2026 | Purdue | — | — | Metadata verified | metadata_api |
 | [A Latent Space Framework for Modeling Transient Engine Emissions Using Joint Embedding Predictive Architectures](https://doi.org/10.4271/2026-01-0423) | 2026 | SAE Technical Paper Series | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Aletheia: What Makes RLVR For Code Verifiers Tick?](https://arxiv.org/abs/2601.12186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Algorithm Distillation for Safe In-Context Reinforcement Learning](https://arxiv.org/abs/2611.21524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Algorithmic and Psychological Drivers: Echo Chambers, Social Comparison, and FOMO on University Campuses](https://doi.org/10.55041/ijcope.ngtdac.080) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Conflict | metadata_api |
-| [Algorithmic and Psychological Drivers: Echo Chambers, Social Comparison, and FOMO on University Campuses](https://doi.org/10.55041/ijcope.ngtdac.075) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Conflict | metadata_api |
-| [Algorithmic Collusion at Test Time: A Meta-game Design and Evaluation](https://arxiv.org/abs/2602.17203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Aligning Medical Conversational AI through Online Reinforcement Learning with Information-Theoretic Rewards](https://arxiv.org/abs/2601.17828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

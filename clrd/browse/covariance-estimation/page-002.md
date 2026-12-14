@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Impulse Response Inference for Matrix Autoregressions](https://arxiv.org/abs/2610.05405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference for conditional Fréchet means via Riemannian Robust Bias Correction](https://arxiv.org/abs/2611.01857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference for High-Dimensional Network Data](https://arxiv.org/abs/2608.26522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference for High-Dimensional Sparse Spectral Precision Matrices](https://arxiv.org/abs/2606.07986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -160,7 +161,6 @@
 | [When Does Combining Software-Effort Estimates Help? Evidence from Four Public Project Datasets](https://arxiv.org/abs/2611.06948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [When Is the Trace Bound Sharp for Robust Mean Estimation?](https://doi.org/10.5281/zenodo.25130958) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [WRAP: Wasserstein-Robust Adaptive Plug-in for Robot Localization](https://arxiv.org/abs/2608.09807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Invariant Extended Kalman Filter for Legged Robot State Estimation](https://arxiv.org/abs/2510.16755) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A fast and slightly robust covariance estimator](https://arxiv.org/abs/2502.20708) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Fast Iterative Robust Principal Component Analysis Method](https://arxiv.org/abs/2506.16013) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analysis of the Unscented Transform for Cooperative Localization with Ranging-Only Information](https://arxiv.org/abs/2504.07242) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

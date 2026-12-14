@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LIDAR-AD: A Decoder-Free Latent-Interaction Dreamer with Action-Residual Chains for Autonomous Driving](https://arxiv.org/abs/2607.11964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LiDAR-Anchored Collaborative Distillation for Robust 2D Representations](https://doi.org/10.1109/lra.2026.3717193) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Lifelong Representations: A Survey on Continual Self-Supervised Learning for Vision Models](https://doi.org/10.1109/eais69050.2026.11759761) | 2026 | IEEE International Conference on Evolving and Adaptive Intelligent Systems (EAIS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Lighting-Aware Representation Learning under Controllable Lighting Variation](https://arxiv.org/abs/2606.06899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lightweight Contrastive Learning for Human Activity Recognition via Transformer-Free Architecture](https://doi.org/10.48084/etasr.20891) | 2026 | Engineering Technology &amp; Applied Science Research | — | — | Metadata verified | metadata_api |
+| [Linear Complexity Self-Supervised Learning for Music Understanding with Random Quantizer](https://doi.org/10.1145/3748522.3779786) | 2026 | Proceedings of the 41st ACM/SIGAPP Symposium on Applied Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Linguistically Informed Graph Model and Semantic Contrastive Learning for Korean Short Text Classification](https://arxiv.org/abs/2603.03652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Linking spatial biology and clinical histology via Haiku](https://arxiv.org/abs/2605.00925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Listening Forward: Next Patch Embedding Prediction Enables Scalable Audio Learners](https://arxiv.org/abs/2608.19863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLM2Vec-Gen: Generative Embeddings from Large Language Models](https://arxiv.org/abs/2603.10913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM-Based Generative Retrieval for Snapchat Content Recommendation](https://arxiv.org/abs/2607.28895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM-Enhanced Multi-Hypergraph Diffusion Network for API Recommendation](https://arxiv.org/abs/2612.07840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLMs are Few-Shot Decision-Makers: Generalized Context-Aware Microgrid Frequency Control through Prompt Decision Transformer](https://arxiv.org/abs/2608.21858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [On the Properties of Feature Attribution for Supervised Contrastive Learning](https://arxiv.org/abs/2604.22540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Robustness of Audio Deepfake Detection under Audio Watermarking](https://arxiv.org/abs/2608.24159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Role of the Projector in Contrastive Self-Supervised Learning: Last-Layer Rank Dynamics Drive Representation Quality](https://arxiv.org/abs/2609.26334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering](https://arxiv.org/abs/2612.15629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights](https://arxiv.org/abs/2612.02432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OpenVision 3: A Family of Unified Visual Encoder for Both Understanding and Generation](https://arxiv.org/abs/2601.15369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Open World Knowledge Aided Single-Cell Foundation Model with Robust Cross-Modal Cell-Language Pre-training](https://arxiv.org/abs/2601.05648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Operator-Mismatch Contrastive Learning for World-Relative Trajectory Coherence](https://arxiv.org/abs/2610.25360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Opportunities of Self Supervised Learning for GNSS: Evaluation of a Deep Learning-Enhanced PVT Algorithm](https://arxiv.org/abs/2608.25674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Representations for Generalized Contrastive Learning with Imbalanced Datasets](https://arxiv.org/abs/2605.11291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transport-based Semantic Alignment for LLM-based Audio-Visual Speech Recognition](https://arxiv.org/abs/2607.09001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal-Transport Contrastive Learning for Centrality Determination in Heavy-Ion Collisions](https://arxiv.org/abs/2611.07465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal VC Dimension of Contrastive Learning with Margin](https://arxiv.org/abs/2609.38834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

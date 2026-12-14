@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Real-Time Semantic Segmentation with Optimized RetinaNet Architectures for Embedded Automotive Systems](https://arxiv.org/abs/2607.22714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reasoning as a Distribution: Generative Plan Latents for Vision-Language-Action Models](https://arxiv.org/abs/2610.28166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReCal: Calibrating Structured Pruning for On-Policy Distillation Recovery](https://arxiv.org/abs/2610.11332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReCCur: A Recursive Corner-Case Curation Framework for Robust Vision-Language Understanding in Open and Edge Scenarios](https://arxiv.org/abs/2601.03011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Task-Aware Hybrid QUBO Optimization for Structured Neural Network Pruning](https://doi.org/10.1109/access.2026.3733819) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Task-Oriented Communication with Hybrid-Precision Models](https://arxiv.org/abs/2607.16766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-oriented Framework for Communication-Efficient Federated Learning: From Isolated Optimization to Holistic Synergy](https://doi.org/10.1109/miot.2026.3707892) | 2026 | IEEE Internet of Things Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Task-oriented neural FOA encoding for SELD from irregular microphone arrays](https://arxiv.org/abs/2609.18040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

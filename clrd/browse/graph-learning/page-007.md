@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GNN-Accelerated Mixed-Integer Dual MPC for Interactive Driving](https://arxiv.org/abs/2609.18679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GNN-Aided Joint Uplink-Downlink Fronthaul Bit Allocation for Cell-Free Massive MIMO](https://arxiv.org/abs/2611.37213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GNN-Based Global CSI Reconstruction for Fronthaul-Limited Distributed MIMO Systems](https://arxiv.org/abs/2609.23365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GNN Based Joint Beamforming Design for Extremely Large-Scale RIS Assisted Near-Field ISAC Systems](https://arxiv.org/abs/2603.01379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GNN-Based Joint Split Processing and Fronthaul Bit Allocation for Cell-Free Massive MIMO](https://arxiv.org/abs/2611.37192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GNN-based Multi-Agent Control of Traffic Shockwaves in Sparse Vehicular Ad-hoc Networks](https://doi.org/10.1109/instcon69741.2026.11691795) | 2026 | IEEE 1st International Conference on Instrumentation (INSTCon) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Hide and Find: A Distributed Adversarial Attack on Federated Graph Learning](https://arxiv.org/abs/2603.07743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Attention-based Graph Neural Network with Relevance-driven Pruning](https://arxiv.org/abs/2605.09308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical GNN-Based Multi-Agent Learning for Dynamic Queue-Jump Lane and Emergency Vehicle Corridor Formation](https://arxiv.org/abs/2601.04177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Graph Learning for Calendar Spread Strategies in Commodity Futures Markets](https://arxiv.org/abs/2606.25811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Graph Representation Learning with Pooling-Induced Substructures](https://arxiv.org/abs/2611.14126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Multi-Scale Graph Learning with Knowledge-Guided Attention for Whole-Slide Image Survival Analysis](https://doi.org/10.1109/isbi61048.2026.11515563) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

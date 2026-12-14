@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [First-Order Softmax Weighted Switching Gradient Method for Distributed Stochastic Minimax Optimization with Stochastic Constraints](https://arxiv.org/abs/2603.05774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flexible Entropy Control in RLVR with a Gradient-Preserving Perspective](https://arxiv.org/abs/2602.09782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flexible Manufacturing Systems Intralogistics: Dynamic Optimization of AGVs and Tool Sharing Using Coloured-Timed Petri Nets and Actor-Critic RL with Actions Masking](https://doi.org/10.1016/j.jmsy.2025.06.017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FlexMARL: Graph-Driven Rollout-Training Co-Design for LLM-Based Multi-Agent Reinforcement Learning](https://doi.org/10.1145/3828523.3857118) | 2026 | Proceedings of the  ACM SIGOPS Annual Technical Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Flow-Factory: A Unified Framework for Reinforcement Learning in Flow-Matching Models](https://arxiv.org/abs/2602.12529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow Matching for Offline Reinforcement Learning with Discrete Actions](https://arxiv.org/abs/2602.06138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlowPortrait: Reinforcement Learning for Audio-Driven Portrait Video Generation](https://arxiv.org/abs/2603.00159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlowSteer: Towards Agents Designing Agentic Workflows via Reinforced Progressive Canvas Editing](https://arxiv.org/abs/2602.01664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Infrastructure-Based Multi-Agent Reinforcement Learning with Attention for Highway Ramp Merging](https://arxiv.org/abs/2611.20078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Innovator-VL: A Multimodal Large Language Model for Scientific Discovery](https://arxiv.org/abs/2601.19325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Institutional AI: A Governance Framework for Distributional AGI Safety](https://arxiv.org/abs/2601.10599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrated Sensing and Communication for Segmented Waveguide-Enabled Pinching Antenna Systems](https://doi.org/10.1109/tvt.2026.3742761) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Integrating Action Prefix Prediction and Alignment Across Modalities for Multimodal Reinforcement Learning](https://arxiv.org/abs/2611.13782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating LTL Constraints into PPO for Safe Reinforcement Learning](https://arxiv.org/abs/2603.01292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating Multi-Armed Bandit, Active Learning, and Distributed Computing for Scalable Optimization](https://arxiv.org/abs/2601.00615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intelligent Distribution Network Dispatch Based on DRL Integrating Physics Guidance and Operation Scenario Generation](https://doi.org/10.3390/en19246031) | 2026 | Energies | — | — | Metadata verified | metadata_api |

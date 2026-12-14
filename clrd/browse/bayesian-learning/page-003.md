@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HiBRIDGE: A Hierarchical Bayesian Neural Network Framework for Interpretable Dialogue Management in Group-Robot Interaction](https://arxiv.org/abs/2609.08678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hidden Axis of Uncertainty: Latent-Posterior Alignment in Graph Neural Networks with Bayesian Output Layers](https://arxiv.org/abs/2608.20758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Bayesian physics-augmented neural networks for populations of hyperelastic laws: specimen variability and uncertainty from scarce, noisy data](https://arxiv.org/abs/2611.17892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Sparse Bayesian Multitask Learning for Disease Prediction in Pooled Microbiome Studies](https://doi.org/10.1186/s13040-026-00600-x) | 2026 | BioData Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hierarchical Variational Kalman Filtering](https://arxiv.org/abs/2607.00877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How to Approximate Inference with Subtractive Mixture Models](https://arxiv.org/abs/2604.16714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Human population dynamics as a Bayesian inverse transport problem](https://doi.org/10.1103/nrg2-2xj9) | 2026 | Physical Review E | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HyperMC: Multi-Fidelity Hyperparameter Tuning for Stochastic Gradient MCMC](https://arxiv.org/abs/2609.02138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Identifying cross-species communication with XenoComm](https://doi.org/10.1186/s13059-026-04381-8) | 2026 | Genome biology | — | — | Metadata verified | metadata_api |
+| [Impact of Gaia-Sausage-Enceladus merger revealed by a single cosmic clock: thick-to-thin disc transition, gas disc shrinking and bar formation](https://arxiv.org/abs/2610.30237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Implicit and explicit reparameterizations of the Folded Normal and Rice distributions](https://arxiv.org/abs/2610.17151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Implicit Variational Rejection Sampling](https://arxiv.org/abs/2606.14235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ImprovedVBGS: Real-time Continual Variational Bayes Gaussian Splatting](https://arxiv.org/abs/2607.15542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Uncertainty-aware Machine Learning Interatomic Potentials via Learned Functional Perturbations](https://arxiv.org/abs/2605.19939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncovering Latent Reasoning Strategies in Language Models](https://arxiv.org/abs/2607.17674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding Gradient Dynamics of Restricted Boltzmann Machines for Variational Inference](https://arxiv.org/abs/2612.05267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Universal Latent Homeomorphic Manifolds: A Framework for Cross-Domain Representation Unification](https://arxiv.org/abs/2601.09025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Universal sampling of spin systems across quenched disorder](https://arxiv.org/abs/2609.11336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UQMIA: An Open, Hands-On Tutorial on Uncertainty Quantification in Medical Imaging Analysis with Large Language Model-Based Assessment of Educational Content](https://arxiv.org/abs/2609.23241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Using Variational Inference to Improve the Efficiency of MCMC Algorithms](https://arxiv.org/abs/2606.29205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VampPrior Unleashed](https://arxiv.org/abs/2610.27322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational and Monte Carlo Methods for Bayesian Inversion of Dynamic Subsurface Flow Simulations Using Seismic and Fluid Pressure Data](https://doi.org/10.1029/2025wr042519) | 2026 | Water Resources Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Variational Approach for Job Shop Scheduling](https://doi.org/10.1016/j.jmsy.2026.08.015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational approximate penalized credible regions for Bayesian grouped regression](https://arxiv.org/abs/2601.16585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Blind Equalization for Dual-Polarization Free-Space Quantum Communications](https://arxiv.org/abs/2610.27358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Consensus Monte Carlo for Bayesian Mixture](https://arxiv.org/abs/2606.19643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

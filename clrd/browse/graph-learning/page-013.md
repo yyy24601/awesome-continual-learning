@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Topology-Aware Graph Reinforcement Learning for Energy Storage Systems Optimal Dispatch in Distribution Networks](https://arxiv.org/abs/2603.26264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topology-Aware Multiscale Mixture of Experts for Efficient Molecular Property Prediction](https://arxiv.org/abs/2601.12637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topology-Aware PAC-Bayesian Generalization Analysis for Graph Neural Networks](https://arxiv.org/abs/2604.10553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Aware Query Selection for Surgical Instrument Instance Segmentation](https://arxiv.org/abs/2608.11607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Aware Reasoning over Incomplete Knowledge Graph with Graph-Based Soft Prompting](https://arxiv.org/abs/2604.12503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-induced Operators Reveal Complementary Graph Representations without Training](https://arxiv.org/abs/2609.08152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -153,18 +156,16 @@
 | [When Links Mislead: Label-Free Structural Polarity for Zero-Shot Classification of Web Pages](https://arxiv.org/abs/2610.41464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Missingness Follows the Graph: Beyond Feature Propagation for Missing Features](https://arxiv.org/abs/2610.18113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When the Tool Decides: LLM Agents Defer Blindly to Graph Neural Network Tools, and Stronger Backbones Defer More](https://arxiv.org/abs/2606.14476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Vision Meets Graphs: A Survey on Graph Reasoning and Learning](https://arxiv.org/abs/2609.03816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Zero Is Competitive: A Descriptive Pilot of Transformer and Gate-Graph Surrogates on Random-Angle Quantum Circuits](https://arxiv.org/abs/2611.19985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Where LLM Annotators Fail: Label-Free Learning on Graphs with LLMs](https://doi.org/10.18653/2026.findings-emnlp.1231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where Modal Logic Meets Machine Learning: Graph Neural Networks](https://arxiv.org/abs/2612.02011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Where Privacy Belongs: Placement Diagnosis and Certified Selection for Private Counterfactual Explanations on Graphs](https://arxiv.org/abs/2609.37667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Which alloy composition,what process parameters? Inferring the recipe from optimized metallic microstructure and texture](https://arxiv.org/abs/2610.08165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Which Graph Shift Operator? A Spectral Answer to an Empirical Question](https://arxiv.org/abs/2602.06557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Who Should Teach? Confidence-Aware Dual-Teacher Learning for Few-Shot Node Classification on Text-Attributed Graphs](https://arxiv.org/abs/2608.22127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Who Should Teach? Confidence-Aware Dual-Teacher Learning for Few-Shot Node Classification on Text-Attributed Graphs](https://doi.org/10.1145/3799682.3839917) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Why Does Graph Learning Fail to Fully Benefit from a Text Teacher?](https://arxiv.org/abs/2608.25741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Why Multi-Layer Message Passing Works: Completeness Theory for Graph Neural Network Interatomic Potentials](https://arxiv.org/abs/2609.00528) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Why Self-Inconsistency Arises in GNN Explanations and How to Exploit It](https://arxiv.org/abs/2605.07527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Will the Carbon Border Adjustment Mechanism Impact European Electricity Prices? A GNN-Based Network Analysis](https://arxiv.org/abs/2605.03304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Will the Carbon Border Adjustment Mechanism Impact European Electricity Prices? A GNN-Based Network Analysis](https://doi.org/10.1109/pesgm58988.2026.11693804) | 2026 | IEEE Power &amp;amp; Energy Society General Meeting (PESGM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Wireless Power Control Based on Large Language Models](https://arxiv.org/abs/2603.00474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WOMBAT: Whitebox Oracle for Molecular Benchmarking and Attribution Testing](https://arxiv.org/abs/2610.00713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Work Function and High-Coverage Adsorption Energy as Hydrogen-Evolution Descriptors on Ag-Au-Pd-Pt Alloys](https://arxiv.org/abs/2608.28347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -172,7 +173,6 @@
 | [XANE(3): An E(3)-Equivariant Graph Neural Network for Accurate Prediction of XANES Spectra from Atomic Structures](https://arxiv.org/abs/2604.12140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [X-Box: Hierarchical Cross-Embodiment Boxing for Humanoid Robots](https://arxiv.org/abs/2611.40488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XIMP: Cross Graph Inter-Message Passing for Molecular Property Prediction](https://arxiv.org/abs/2601.19037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [xLightGCN: Explainable Graph Neural Network Based Recommendation Systems with Most Influential Peers](https://arxiv.org/abs/2610.19446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [X-LogSMask: Expand Transformer for Graph-Structured Data](https://arxiv.org/abs/2607.01553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ZAGNet: Zone-Aware Graph Aggregation Network for Patient-Level Lung Ultrasound Diagnosis](https://arxiv.org/abs/2610.02263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-shot Prediction of Novel Drug-Target Interactions via Multi-task Joint Graph Representation Learning Framework](https://doi.org/10.1109/tcbbio.2026.3758926) | 2026 | IEEE Transactions on Computational Biology and Bioinformatics | — | — | Metadata verified | metadata_api |

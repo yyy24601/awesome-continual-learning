@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hybrid Probabilistic Forecasting of Under-Five Malaria Admissions in Ghana: A Gaussian Process Regression with Holt-Winters Smoothing](https://doi.org/10.1016/j.artmed.2026.103508) | 2026 | Artificial Intelligence in Medicine | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Implicit Multi-Camera System Calibration Using Gaussian Processes](https://doi.org/10.1007/s00138-026-01920-y) | 2026 | Machine Vision and Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Radiomics-Driven Diffusion Model and Monte Carlo Compression Sampling for Reliable Medical Image Synthesis](https://doi.org/10.1109/jbhi.2025.3602674) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bayesian Variational System Identification with Weak-Form Residual Likelihoods](https://doi.org/10.1016/j.cma.2026.119612) | 2027 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [BaRA: Bayesian Adaptive Rank Allocation for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2606.29184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Barron-Wiener-Laguerre models](https://arxiv.org/abs/2602.13098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BASIL-W: Scope-Aware Evidence for Text-to-SQL Selection](https://arxiv.org/abs/2611.36264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BattVAE-GP: Generative Modeling of Long-Horizon Battery Degradation with Uncertainty Quantification](https://arxiv.org/abs/2607.11943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

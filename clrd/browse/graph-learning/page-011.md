@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [QAOA-Predictor: Forecasting Success Probabilities and Minimal Depths for Efficient Fixed-Parameter Optimization](https://arxiv.org/abs/2603.02990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QCap: a physics-corrected graph neural network for the capacitance matrix of any planar superconducting device layout](https://arxiv.org/abs/2611.22057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QT-Net: Rethinking Evaluation of AI Models in Atomic Chemical Space](https://arxiv.org/abs/2605.10458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying Explanation Quality in Graph Neural Networks using Out-of-Distribution Generalization](https://arxiv.org/abs/2602.07708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantized SO(3)-Equivariant Graph Neural Networks for Efficient Molecular Property Prediction](https://arxiv.org/abs/2601.02213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum-Circuit Residuals for Receptor Functional Potency Prediction: Predictive Gains and Quadratic Structure](https://arxiv.org/abs/2610.13037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Sequence Diffusion Model for Temporal Link Prediction in Continuous-Time Dynamic Graph](https://arxiv.org/abs/2601.23233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequence-Structured Decision Learning for Branch-and-Bound in Mixed-Integer Linear Programming](https://arxiv.org/abs/2610.14835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequential Learner Modeling Using Multi-Relational Graph Convolutional Networks](https://arxiv.org/abs/2607.19253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SevenNet-Polar for MultiTask Prediction of Energy, Forces, Stress, and Born Effective Charges: Development and Application to ZrO$_2$, Li$_3$PO$_4$, and Perovskites](https://arxiv.org/abs/2607.14827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SGR3 Model: Scene Graph Retrieval-Reasoning Model in 3D](https://arxiv.org/abs/2603.04614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shallow- and Deep-fake Image Manipulation Localization Using Vision Mamba and Guided Graph Neural Network](https://arxiv.org/abs/2601.02566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

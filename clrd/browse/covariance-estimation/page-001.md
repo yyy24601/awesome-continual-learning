@@ -47,6 +47,7 @@
 | [Robust Gaussian Covariance Estimation in Nearly-Matrix Multiplication Time](https://proceedings.neurips.cc/paper_files/paper/2020/hash/9529fbba677729d3206b3b9073d1e9ca-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Joint Learning of Covariance Estimation and White Noise Gain for Robust MVDR Beamforming](https://doi.org/10.21437/interspeech.2026-2212) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Tyler’s M-estimator Through the Lens of Convex-Concave Programming](https://proceedings.mlr.press/v300/cederberg26a.html) | 2026 | AISTATS | C | A | Metadata verified | metadata_api |
+| [Adaptive Invariant Extended Kalman Filter for Legged Robot State Estimation](https://doi.org/10.1109/iros60139.2025.11247138) | 2025 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EqDeepRx: Learning a Scalable and Interference Mitigating MIMO Receiver](https://doi.org/10.1109/twc.2026.3747193) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Median-of-Means as an Extremal Convex Estimator and a Nonconvex Route to the Trimmed Oracle](https://doi.org/10.1007/s10994-026-07101-2) | 2026 | Machine Learning | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neural Network-Based Time-Frequency-Bin-Wise Linear Combination of Beamformers for Underdetermined Target Source Extraction](https://doi.org/10.1109/icassp55912.2026.11464475) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Identifying and estimating sparsest representations of linear Gaussian causal models with hidden confounding](https://arxiv.org/abs/2611.39959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [If at First You Don&#x27;t Succeed, Trispectrum: I. Estimating the Matter Power Spectrum Covariance with Higher-Order Statistics](https://arxiv.org/abs/2604.18581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Private Sparse Covariance Estimation with Multiscale Threshold Tests](https://arxiv.org/abs/2609.22783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Impulse Response Inference for Matrix Autoregressions](https://arxiv.org/abs/2610.05405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

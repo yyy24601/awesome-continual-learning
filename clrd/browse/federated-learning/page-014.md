@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [The More is not the Merrier: Investigating the Effect of Client Size on Federated Learning](https://arxiv.org/abs/2504.08198) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Other Side of the Coin: Unveiling the Downsides of Model Aggregation in Federated Learning from a Layer-peeled Perspective](https://arxiv.org/abs/2502.03231) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Robustness of Spiking Neural Networks in Federated Learning with Compression Against Non-omniscient Byzantine Attacks](https://doi.org/10.1109/vtc2025-spring65109.2025.11174863) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Transition from Centralized Machine Learning to Federated Learning for Mental Health in Education: A Survey of Current Methods and Future Directions](https://arxiv.org/abs/2501.11714) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tool-Aided Evolutionary LLM for Generative Policy Toward Efficient Resource Management in Wireless Federated Learning](https://arxiv.org/abs/2505.11570) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -61,6 +59,7 @@
 | [Whispers of Data: Unveiling Label Distributions in Federated Learning Through Virtual Client Simulation](https://arxiv.org/abs/2504.21436) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Will LLMs Scaling Hit the Wall? Breaking Barriers via Distributed Resources on Massive Edge Devices](https://arxiv.org/abs/2503.08223) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XAI-Driven Client Selection for Federated Learning in Scalable 6G Network Slicing](https://arxiv.org/abs/2503.12435) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XAI FL-IDS: A Federated Learning and SHAP-Based Explainable Framework for Distributed Intrusion Detection Systems](https://doi.org/10.1109/icspis68676.2025.11551742) | 2025 | 11th International Conference on Signal Processing and Intelligent Systems (ICSPIS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Zero-Knowledge Proof-Based Consensus for Blockchain-Secured Federated Learning](https://arxiv.org/abs/2503.13255) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$γ$-FedHT: Stepsize-Aware Hard-Threshold Gradient Compression in Federated Learning](https://arxiv.org/abs/2505.12479) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Critical Look into Threshold Homomorphic Encryption for Private Average Aggregation](https://doi.org/10.1109/flta63145.2024.10840167) | 2024 | 2nd International Conference on Federated Learning Technologies and Applications (FLTA) | — | — | Metadata verified | metadata_api |
@@ -149,6 +148,7 @@
 | [A Game-theoretic Framework for Privacy-preserving Federated Learning](https://arxiv.org/abs/2304.05836) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AGIEval: A Human-Centric Benchmark for Evaluating Foundation Models](https://arxiv.org/abs/2304.06364) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Hybrid Federated Learning Based Ensemble Approach for Lung Disease Diagnosis Leveraging Fusion of SWIN Transformer and CNN](https://doi.org/10.1007/978-981-99-3243-6_77) | 2023 | Lecture Notes in Networks and Systems | — | — | Metadata verified | metadata_api |
+| [An Adaptive Clustering Scheme for Client Selections in Communication-Efficient Federated Learning](https://doi.org/10.1109/apwcs60142.2023.10234043) | 2023 | VTS Asia Pacific Wireless Communications Symposium (APWCS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An analysis of parton distributions in a pion with Bézier parametrizations](https://arxiv.org/abs/2311.08447) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A review on the charging station planning and fleet operation for electric freight vehicles](https://arxiv.org/abs/2311.16419) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Baize: An Open-Source Chat Model with Parameter-Efficient Tuning on Self-Chat Data](https://arxiv.org/abs/2304.01196) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

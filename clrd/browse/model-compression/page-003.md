@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CADENCE: Closing the Reasoning Gap via Coverage-Adaptive On-Policy Distillation](https://arxiv.org/abs/2607.16955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CalibCause: A Quality-Gated, Interpretable and Calibrated Deep Learning Framework for Diabetic Retinopathy Grading](https://arxiv.org/abs/2610.40699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Caliber: Cross-Architecture Extraction-Cost Control for Score-Returning APIs](https://arxiv.org/abs/2608.01023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CANAL: Channel-Aware Noise Allocation for Differentially Private Feature Distillation in Medical Image Segmentation](https://arxiv.org/abs/2609.13271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Does Slightly Mean Somewhat? Measuring Vague Intensity Words in LLM Numeric Actions](https://arxiv.org/abs/2605.21827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do LLMs Share Human-Like Biases? Causal Reasoning Under Prior Knowledge, Irrelevant Context, and Varying Compute Budgets](https://arxiv.org/abs/2602.02983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Aware Pruning: Sparsity and Domain Generalization via Regularized Probabilistic Masking](https://arxiv.org/abs/2608.08624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Incremental Remote Sensing Change Detection via Difference-Guided Adaptation and Frequency-Decoupled Distillation](https://arxiv.org/abs/2607.12934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

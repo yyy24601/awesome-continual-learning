@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing Web Application Firewalls with BERT-GNN for SQL Injection Detection](https://arxiv.org/abs/2608.28882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EnsembleEGNN: Set-Based Graph Learning for Thermodynamic Ensembles of Cyclic Peptides](https://arxiv.org/abs/2607.21561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ensemble Graph Neural Networks for Probabilistic Sea Surface Temperature Forecasting via Input Perturbations](https://doi.org/10.3390/electronics15081583) | 2026 | Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EnSol: an environment-aware graph neural network for molecular solubility prediction](https://arxiv.org/abs/2609.21151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EO-Agents: A Three-Agent LLM Pipeline for Earth Observation Hypothesis Generation](https://arxiv.org/abs/2607.01584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EpiDiffVO: Geometry-Aware Epipolar Diffusion for Robust Visual Odometry](https://arxiv.org/abs/2605.19556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Global Communication or Graph-Specific Memory?](https://arxiv.org/abs/2610.05874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Globally Localizing Lunar Rover in Pixels via Graph Alignment](https://arxiv.org/abs/2606.10602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GNBAN: Graph Neural Basis Attention Networks for Long-Horizon Forecasting over Large Entity Sets](https://arxiv.org/abs/2606.27863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GNN-Accelerated Mixed-Integer Dual MPC for Interactive Driving](https://arxiv.org/abs/2609.18679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GNN-Aided Joint Uplink-Downlink Fronthaul Bit Allocation for Cell-Free Massive MIMO](https://arxiv.org/abs/2611.37213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GNN-Based Global CSI Reconstruction for Fronthaul-Limited Distributed MIMO Systems](https://arxiv.org/abs/2609.23365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

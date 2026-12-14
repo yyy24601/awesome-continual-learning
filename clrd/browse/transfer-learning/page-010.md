@@ -4,12 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [How Weight Resampling and Optimizers Shape the Dynamics of Continual Learning and Forgetting in Neural Networks](https://arxiv.org/abs/2507.01559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Human Fall Detection using Transfer Learning-based 3D CNN](https://doi.org/10.1007/978-3-031-81935-3_9) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Human Genome Book: Words, Sentences and Paragraphs](https://arxiv.org/abs/2501.16982) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Humble your Overconfident Networks: Unlearning Overfitting via Sequential Monte Carlo Tempered Deep Ensembles](https://arxiv.org/abs/2505.11671) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HyBattNet: Hybrid Framework for Predicting the Remaining Useful Life of Lithium-Ion Batteries](https://arxiv.org/abs/2505.16664) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid deep convolution model for lung cancer detection with transfer learning](https://arxiv.org/abs/2501.02785) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid Quantum-Classical Generative Adversarial Networks with Transfer Learning](https://arxiv.org/abs/2507.09706) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperparameters in Score-Based Membership Inference Attacks](https://arxiv.org/abs/2502.06374) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperspectral Image Restoration and Super-resolution with Physics-Aware Deep Learning for Biomedical Applications](https://arxiv.org/abs/2503.02908) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +198,9 @@
 | [Realized Volatility Forecasting for New Issues and Spin-Offs using Multi-Source Transfer Learning](https://arxiv.org/abs/2503.12648) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReasonBridge: Efficient Reasoning Transfer from Closed to Open-Source Language Models](https://arxiv.org/abs/2506.22865) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Twinning for Hybrid Control of Flapping-Wing Drones](https://arxiv.org/abs/2505.18201) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Relation-Aware Graph Foundation Model](https://arxiv.org/abs/2505.12027) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Remote Sensing Image Classification Using Convolutional Neural Network (CNN) and Transfer Learning Techniques](https://doi.org/10.3844/jcssp.2025.635.645) | 2025 | Journal of Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Research on Cloud Platform Network Traffic Monitoring and Anomaly Detection System based on Large Language Models](https://arxiv.org/abs/2504.17807) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Residual Learning Inspired Crossover Operator and Strategy Enhancements for Evolutionary Multitasking](https://arxiv.org/abs/2503.21347) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Membership Inference Attacks Against Transfer Learning](https://arxiv.org/abs/2501.11577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking the Role of Operating Conditions for Learning-based Multi-condition Fault Diagnosis](https://doi.org/10.1109/safeprocess67117.2025.11268179) | 2025 | CAA Symposium on Fault Detection, Supervision, and Safety for Technical Processes (SAFEPROCESS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

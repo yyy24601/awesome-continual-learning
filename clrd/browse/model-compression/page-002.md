@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Remote Sensing Instance Segmentation with Linear-Time State Space Distilled Visual Foundation Models](https://doi.org/10.1109/tgrs.2026.3696104) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing deep learning models for time series classification via knowledge distillation](https://doi.org/10.1007/s10115-026-02818-x) | 2026 | Knowledge and Information Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedDetox: Robust Federated SLM Alignment via On-Device Data Sanitization](https://doi.org/10.1109/ijcnn69854.2026.11729361) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedMTFI: Feature Importance Based Optimized Multi Teacher Knowledge Distillation in Heterogeneous Federated Learning Environment](https://doi.org/10.1109/ijcnn69854.2026.11729429) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [$C^3$ASD: Multi-Level Consistency-Driven Representation Learning for Robust Active Speaker Detection](https://arxiv.org/abs/2607.03018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CABS+: Efficient and Scalable Model Merging via Conflict-Aware Sparsification and Adaptive Weight Allocation](https://arxiv.org/abs/2608.12842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cached LLM Probability Retrieval for Speech Recognition](https://arxiv.org/abs/2608.16023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CADENCE: Closing the Reasoning Gap via Coverage-Adaptive On-Policy Distillation](https://arxiv.org/abs/2607.16955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

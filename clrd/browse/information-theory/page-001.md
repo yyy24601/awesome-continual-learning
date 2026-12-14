@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Accommodate Knowledge Conflicts in Retrieval-augmented LLMs: Towards Robust Response Generation in the Wild](https://doi.org/10.1609/aaai.v40i39.40641) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AREA: Attribute Extraction and Aggregation for CLIP-Based Class-Incremental Learning](https://proceedings.mlr.press/v306/xie26u.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Bandwidth-Efficient Multi-Agent Communication through Information Bottleneck and Vector Quantization](https://doi.org/10.1109/icra57385.2026.11696376) | 2026 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bottlenecked Transformers: Periodic KV Cache Consolidation for Generalised Reasoning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/478b06f60662d3cdc1d4f15d4587173a-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -69,7 +70,9 @@
 | [VIB-Probe: Detecting and Mitigating Hallucinations in Vision-Language Models via Variational Information Bottleneck](https://doi.org/10.18653/v1/2026.acl-long.1078) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [What Information Matters? Graph Out-of-Distribution Detection via Tri-Component Information Decomposition](https://proceedings.mlr.press/v306/wang26gl.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Abstain Mask Retain Core: Time Series Prediction by Adaptive Masking Loss with Representation Consistency](https://proceedings.neurips.cc/paper_files/paper/2025/hash/8f7ce7c30c62e92cad90cfaefdb5962c-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [AIF-SFDA: Autonomous Information Filter-driven Source-Free Domain Adaptation for Medical Image Segmentation](https://doi.org/10.1609/aaai.v39i5.32498) | 2025 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Aligning Multimodal Representations through an Information Bottleneck](https://proceedings.mlr.press/v267/almudevar25a.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [A Variational Approach for Mitigating Entity Bias in Relation Extraction](https://doi.org/10.18653/v1/2025.acl-short.53) | 2025 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bitrate-Controlled Diffusion for Disentangling Motion and Content in Video](https://openaccess.thecvf.com/content/ICCV2025/html/Li_Bitrate-Controlled_Diffusion_for_Disentangling_Motion_and_Content_in_Video_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [BrainOOD: Out-of-distribution Generalizable Brain Network Analysis](https://proceedings.iclr.cc/paper_files/paper/2025/hash/9379ea6ba7a61a402c7750833848b99f-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Calibrating LLMs with Information-Theoretic Evidential Deep Learning](https://proceedings.iclr.cc/paper_files/paper/2025/hash/0cbdd1e6613c42fe975337671790f406-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [Robust Predictable Control](https://proceedings.neurips.cc/paper_files/paper/2021/hash/e9f85782949743dcc42079e629332b5f-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Robust Representation Learning via Perceptual Similarity Metrics](https://proceedings.mlr.press/v139/taghanaki21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Self-Supervised Learning with Kernel Dependence Maximization](https://proceedings.neurips.cc/paper_files/paper/2021/hash/83004190b1793d7aa15f8d0d49a13eba-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Unsupervised Skill Discovery with Bottleneck Option Learning](https://proceedings.mlr.press/v139/kim21j.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [ArtNet: A JEPA-Like Articulatory Predictive Framework for Robust Zero-Shot Phoneme Recognition](https://doi.org/10.21437/interspeech.2026-304) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [BlindU: Blind Machine Unlearning without Revealing Erasing Data](https://doi.org/10.1109/tpami.2026.3654093) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fast Time-Varying Exponentiated Convolution Methods for Generative Direction Dependent Reverberation](https://arxiv.org/abs/2609.24809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FCUS-rPPG: A Fast-Converging Unsupervised Framework for Remote Photoplethysmography via Gradient Oscillation Suppression](https://arxiv.org/abs/2606.03050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedBPrompt: Federated Domain Generalization Person Re-Identification via Body Distribution Aware Visual Prompts](https://arxiv.org/abs/2603.12912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedCausal-Dyn: A Causal-Dynamic Paradigm for Federated Learning under Dynamic Feature Drift](https://arxiv.org/abs/2607.09695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedCFM: Federated Continual Domain Generalization for Fake Speech Detection via Conditional Flow Matching](https://arxiv.org/abs/2610.01242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedCGR: Federated Cross-Domain Generative Recommendation](https://doi.org/10.1145/3799682.3840895) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FedSAP: Federated Learning with Structured Adaptive Partitioning for Multi-Domain Heterogeneous Edge Devices](https://arxiv.org/abs/2610.01638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedStain: Modeling Higher-Order Stain Statistics for Federated Domain Generalization in Computational Pathology](https://arxiv.org/abs/2605.14590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedUDG: Federated Domain Generalization with Unlabeled Clients](https://arxiv.org/abs/2611.01498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FGML-DG: Feynman-Inspired Cognitive Science Paradigm for Cross-Domain Medical Image Segmentation](https://doi.org/10.3233/faia251276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Findings of the Counter Turing Test: AI-Generated Text Detection](https://arxiv.org/abs/2605.20761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Multi-modal cross-domain mixed fusion model with dual disentanglement for fault diagnosis under unseen working conditions](https://doi.org/10.1016/j.ymssp.2026.114693) | 2026 | Mechanical Systems and Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multiple Domain Generalization Using Category Information Independent of Domain Differences](https://arxiv.org/abs/2604.07175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Sensor Matching with HyperNetworks](https://arxiv.org/abs/2601.12325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Fine-Tuning Enables Robust Out-of-Distribution Generalization in Atomistic Models](https://arxiv.org/abs/2601.08486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MuRA: Multi-Rank Adaptation for Efficient and Effective Test-Time Vision-Language Generalization](https://doi.org/10.1145/3767308.3835061) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning](https://arxiv.org/abs/2611.41423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Muses: Designing, Composing, Generating Nonexistent Fantasy 3D Creatures without Training](https://arxiv.org/abs/2601.03256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MVOFormer: Flow-Semantic Transformer for Robust Monocular Visual Odometry](https://doi.org/10.1109/lra.2026.3707361) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [NADI 2026: The Second Multidialectal Arabic Speech Processing Shared Task](https://doi.org/10.18653/2026.arabicnlp-sharedtasks.1) | 2026 | Proceedings of The Fourth Arabic Natural Language Processing Conference: Shared Tasks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Need for Speed: Zero-Shot Depth Completion with Single-Step Diffusion](https://arxiv.org/abs/2603.10584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

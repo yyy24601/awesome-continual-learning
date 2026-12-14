@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BridgeCodec: Mamba Enhanced Neural Audio Codec with Schrödinger Bridge at Low Bitrate](https://doi.org/10.21437/interspeech.2026-1338) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BridgeFlow: Fast and Robust SE(2)-Equivariant Motion Planning with Flow Matching](https://doi.org/10.1109/iros61738.2026.11776681) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CAPE-JEPA - Cross-modal Adversarial Probabilistic Embedding JEPA](https://doi.org/10.5244/c.40.174) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross360: 360° Monocular Depth Estimation via Cross Projections Across Scales](https://doi.org/10.1109/tip.2026.3659033) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [A Separation Principle for Cooperative Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2611.09644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A sharp hypocoercive entropy decay estimate for underdamped Langevin dynamics](https://arxiv.org/abs/2605.01933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Sheaf-Theoretic and Topological Perspective on Complex Network Modeling and Attention Mechanisms in Graph Neural Models](https://arxiv.org/abs/2601.21207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A simple proof of the Slicing Theorem via Gaussian transport](https://arxiv.org/abs/2611.41211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

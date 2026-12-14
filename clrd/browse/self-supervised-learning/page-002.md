@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bridging Mini-Batch and Asymptotic Analysis in Contrastive Learning: From InfoNCE to Kernel-Based Losses](https://proceedings.mlr.press/v235/koromilas24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [DEFT: Distribution-guided Efficient Fine-Tuning for Human Alignment](https://doi.org/10.18653/v1/2024.findings-emnlp.898) | 2024 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Information Flow in Self-Supervised Learning](https://proceedings.mlr.press/v235/tan24e.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Leveraging Imperfect Restoration for Data Availability Attack](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9216_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Matrix Information Theory for Self-Supervised Learning](https://proceedings.mlr.press/v235/zhang24bi.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +203,4 @@
 | [VeRe-Flow: Guiding Flow Matching toward Clean Speech via Velocity Contrastive Regularization and Representation Alignment for Noise-Robust Bandwidth Expansion](https://doi.org/10.21437/interspeech.2026-712) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Vernata: Self-Supervised Learning of LiDAR Point Representations](https://doi.org/10.1109/iros61738.2026.11777369) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [wav2tok 2.0: Scalable Audio Tokenization Maintaining Explicit Pairwise Token Alignment for Efficient Audio Retrieval](https://doi.org/10.21437/interspeech.2026-141) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Zero-Shot Respiratory Sound Classification through LLM-Augmented Audio-Text Alignment](https://doi.org/10.21437/interspeech.2026-2235) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ACE: Anatomically Consistent Embeddings in Composition and Decomposition](https://doi.org/10.1109/wacv61041.2025.00376) | 2025 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Enhancing Acoustic-to-Articulatory Inversion with Multi-Target Pretraining for Low-Resource Settings](https://doi.org/10.21437/interspeech.2025-1519) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [When AUC Meets Generative Reconstruction: A Unified Principle for Balanced Visual Representation Learning](https://doi.org/10.1109/tpami.2026.3754040) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

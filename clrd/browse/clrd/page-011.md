@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adapting BERT for Continual Learning of a Sequence of Aspect Sentiment Classification Tasks](https://arxiv.org/abs/2112.03271) | 2021 | NAACL | B | A | Metadata verified | curated_label |
+| [A Theoretical Analysis of Catastrophic Forgetting through the NTK Overlap Matrix](https://arxiv.org/abs/2010.04003) | 2021 | AISTATS | C | A | Metadata verified | curated_label |
+| [Continual Learning for Fake Audio Detection](https://doi.org/10.21437/interspeech.2021-794) | 2021 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Continual Learning for Text Classification with Information Disentanglement Based Regularization](https://arxiv.org/abs/2104.05489) | 2021 | NAACL | B | A | Metadata verified | curated_label |
+| [Continual Learning using a Bayesian Nonparametric Dictionary of Weight Factors](https://arxiv.org/abs/2004.10098) | 2021 | AISTATS | C | A | Conflict | curated_label |
+| [CRIL: Continual Robot Imitation Learning via Generative and Prediction Model](https://arxiv.org/abs/2106.09422) | 2021 | IROS | C | A | Metadata verified | curated_label |
+| [Do Not Forget to Attend to Uncertainty While Mitigating Catastrophic Forgetting](https://arxiv.org/abs/2102.01906) | 2021 | WACV | — | A | Metadata verified | curated_label |
+| [Multi-Domain Incremental Learning for Semantic Segmentation](https://arxiv.org/abs/2110.12205) | 2021 | WACV | — | A | Metadata verified | curated_label |
+| [Online Continual Adaptation with Active Self-Training](https://arxiv.org/abs/2106.06526) | 2021 | AISTATS | C | A | Metadata verified | curated_label |
+| [Provable Continual Learning via Sketched Jacobian Approximations](https://arxiv.org/abs/2112.05095) | 2021 | AISTATS | C | A | Metadata verified | curated_label |
+| [Real-world Cross-modal Retrieval via Sequential Learning](https://doi.org/10.1109/tmm.2020.3002177) | 2021 | IEEE Transactions on Multimedia | A | — | Metadata verified | metadata_api |
+| [Self-Supervised Training Enhances Online Continual Learning](https://arxiv.org/abs/2103.14010) | 2021 | BMVC | C | A | Conflict | curated_label |
+| [Studying Catastrophic Forgetting in Neural Ranking Models](https://arxiv.org/abs/2101.06984) | 2021 | ECIR | C | A | Metadata verified | curated_label |
+| [Towards Continual Learning for Multilingual Machine Translation via Vocabulary Substitution](https://arxiv.org/abs/2103.06799) | 2021 | NAACL | B | A | Metadata verified | curated_label |
 | [Towards Lifelong Learning of End-to-end ASR](https://doi.org/10.21437/interspeech.2021-563) | 2021 | INTERSPEECH | B | A | Metadata verified | curated_label |
 | [Continual Learning for Neural Machine Translation](https://aclanthology.org/2021.naacl-main.310/) | 2021 | NAACL | B | A | Candidate | curated_label |
 | [ADER: Adaptively Distilled Exemplar Replay Towards Continual Learning for Session-based Recommendation](https://arxiv.org/abs/2007.12000) | 2020 | RecSys | B | A | Metadata verified | curated_label |
@@ -36,6 +50,7 @@
 | [Adaptive Data Compression and Reconstruction for Memory-Bounded EEG Continual Learning](https://doi.org/10.1016/j.ins.2026.123997) | 2027 | Information Sciences | B | — | Metadata verified | metadata_api |
 | [P2L-CA: An Effective Parameter Tuning Framework for Rehearsal-Free Multi-Label Class-Incremental Learning](https://doi.org/10.1016/j.patcog.2026.115121) | 2027 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A federated class-incremental learning framework with dynamic client participation and evolution for machine fault diagnosis](https://doi.org/10.1016/j.aei.2026.104700) | 2026 | Advanced Engineering Informatics | B | — | Metadata verified | metadata_api |
+| [AFT: An Exemplar-Free Class Incremental Learning Method for Environmental Sound Classification](https://doi.org/10.1109/icassp55912.2026.11460616) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Analytic Incremental Learning for Sound Source Localization with Imbalance Rectification](https://doi.org/10.1109/icassp55912.2026.11461645) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
 | [A Stabilized Hybrid Active Noise Control Algorithm of GFANC and FxNLMS with Online Clustering](https://doi.org/10.1109/icassp55912.2026.11460979) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BBPE16: UTF-16-based byte-level byte-pair encoding for improved multilingual speech recognition](https://doi.org/10.1109/icassp55912.2026.11460641) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -72,6 +87,8 @@
 | [Understanding Textual Capability Degradation in Speech LLMs via Parameter Importance Analysis](https://doi.org/10.1109/icassp55912.2026.11461684) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
 | [Confusion distillation for Continual Self-Supervised Learning](https://www.sciencedirect.com/science/article/pii/S0031320326010368) | 2026 | Pattern Recognition | B | — | Candidate | curated_label |
 | [Lamer-SSL: Layer-aware Mixture of LoRA Experts for Continual Multilingual Expansion of Self-supervised Models without Forgetting](https://ieeexplore.ieee.org/document/11460741) | 2026 | ICASSP | B | — | Candidate | curated_label |
+| [Agential AI for Integrated Continual Learning, Deliberative Behavior, and Comprehensible Models](https://doi.org/10.65109/fuap3173) | 2025 | International Joint Conference on Autonomous Agents and Multiagent Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Autonomous Generation of Sub-goals for Lifelong Learning in Robots](https://doi.org/10.1109/ijcnn64981.2025.11227663) | 2025 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Branch-Tuning: Balancing Stability and Plasticity for Continual Self-Supervised Learning](https://doi.org/10.1109/tnnls.2025.3579928) | 2025 | TNNLS | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Class Incremental Learning with Self-Supervised Pre-Training and Prototype Learning](https://doi.org/10.1016/j.patcog.2024.110943) | 2025 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Continual Gesture Learning without Data via Synthetic Feature Sampling](https://doi.org/10.1109/ijcnn64981.2025.11229215) | 2025 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -187,20 +204,3 @@
 | [Decoupled and Distilled: Task-Adaptive LoRA-Teachers with Ensemble Knowledge Transfer for Few-Shot Class-Incremental Learning](https://doi.org/10.1016/j.neucom.2026.135200) | 2027 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FreeGNN: Continual Source-Free Graph Neural Network Adaptation for Renewable Energy Forecasting](https://doi.org/10.1016/j.eswa.2026.133456) | 2027 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Network Intrusion Detection Adaptability under Spurious Labels: A Noise-Aware Few-Shot Class-Incremental Learning Framework](https://doi.org/10.1109/tnsm.2026.3752751) | 2027 | IEEE Transactions on Network and Service Management | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Parameter-free Adaptive Resonance Theory-based Topological Clustering Algorithm Capable of Continual Learning](https://doi.org/10.1007/s00521-026-11907-5) | 2026 | Neural Computing and Applications | C | — | Metadata verified | metadata_api |
-| [A Practical Guide to Streaming Continual Learning](https://doi.org/10.1016/j.neucom.2026.132951) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ARMOR: Adaptive Resilience Against Model Poisoning Attacks in Continual Federated Learning for Mobile Indoor Localization](https://doi.org/10.1016/j.pmcj.2026.102209) | 2026 | Pervasive and Mobile Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Causality-Adjusted Data Augmentation for Domain Continual Medical Image Segmentation](https://doi.org/10.1109/jbhi.2025.3584068) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Chameleons do not Forget: Prompt-Based Online Continual Learning for Next Activity Prediction](https://doi.org/10.1142/s0218843026500036) | 2026 | International Journal of Cooperative Information Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CoMemNet: A Continual Memory Network with Drift-Aware Sampling for Traffic Prediction](https://doi.org/10.1109/tcss.2026.3737592) | 2026 | IEEE Transactions on Computational Social Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Contrastive Adapter Training and Consensus Knowledge Distillation for Multi-Source-Free Domain Adaptation in Skin Cancer Diagnosis](https://doi.org/10.1016/j.artmed.2026.103465) | 2026 | Artificial Intelligence in Medicine | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Debiased Schmidt Projection for Continual Learning](https://openreview.net/forum?id=8t5kcXQoO3) | 2026 | ACML | C | C | Metadata verified | curated_label |
-| [Drift-Aware Variational Autoencoder-based Anomaly Detection with Two-level Ensembling](https://doi.org/10.1016/j.neucom.2026.133061) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DriftGuard: Mitigating Asynchronous Data Drift in Federated Learning](https://doi.org/10.1109/jiot.2026.3749783) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FedCapD: Federated class-incremental learning via capsule distillation and diffusion replay](https://doi.org/10.1016/j.neucom.2026.133365) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
-| [Federated continual learning: A comprehensive survey on lifelong and privacy-preserving learning over distributed and non-stationary data](https://doi.org/10.1016/j.neucom.2026.133929) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Federated continual learning for task-incremental and class-incremental problems: A survey](https://doi.org/10.1016/j.eswa.2025.129278) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
-| [Federated continual learning meets digital twins: A survey on methods, intersections and perspectives](https://doi.org/10.1016/j.neucom.2026.133366) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
-| [FSE: Continual Learning for Named Entity Recognition by Fast-Slow Experts](https://doi.org/10.1016/j.patrec.2026.07.027) | 2026 | Pattern Recognition Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Gated Adaptation for Continual Learning in Human Activity Recognition](https://doi.org/10.1109/jiot.2026.3717877) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Local Updates, Global Learning (LUGL): Playing Games with non-incremental Learners](https://doi.org/10.1109/tg.2026.3728111) | 2026 | IEEE Transactions on Games | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

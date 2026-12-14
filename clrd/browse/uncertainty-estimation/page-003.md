@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BattVAE-GP: Generative Modeling of Long-Horizon Battery Degradation with Uncertainty Quantification](https://arxiv.org/abs/2607.11943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayes, E-values and Testing](https://arxiv.org/abs/2602.04146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian 3D Steerable CNNs: Enabling Equivariance and Uncertainty Quantification Simultaneously](https://arxiv.org/abs/2606.15479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Complete-Pooling in Cross-Subject Classification for Motor Imagery Electroencephalogram](https://doi.org/10.1088/2057-1976/aec567) | 2026 | Biomedical Physics &amp;amp; Engineering Express | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Conformal calibration and look-elsewhere effect in anomaly detection for new-physics searches](https://arxiv.org/abs/2606.13780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Candidate Certification for Offline Model-Based Optimization](https://arxiv.org/abs/2606.15217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Cascade: Distribution-Free Accuracy Guarantees for Multi-Tier LLM Inference](https://arxiv.org/abs/2607.25018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal confidence intervals with an application to small area estimation](https://arxiv.org/abs/2608.02766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

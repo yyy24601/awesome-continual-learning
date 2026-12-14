@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Algorithm Distillation for Safe In-Context Reinforcement Learning](https://arxiv.org/abs/2611.21524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Algorithmic and Psychological Drivers: Echo Chambers, Social Comparison, and FOMO on University Campuses](https://doi.org/10.55041/ijcope.ngtdac.080) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Conflict | metadata_api |
+| [Algorithmic and Psychological Drivers: Echo Chambers, Social Comparison, and FOMO on University Campuses](https://doi.org/10.55041/ijcope.ngtdac.075) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Conflict | metadata_api |
+| [Algorithmic Collusion at Test Time: A Meta-game Design and Evaluation](https://arxiv.org/abs/2602.17203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aligning Medical Conversational AI through Online Reinforcement Learning with Information-Theoretic Rewards](https://arxiv.org/abs/2601.17828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning Microscopic Vehicle and Macroscopic Traffic Statistics: Reconstructing Driving Behavior from Partial Data](https://arxiv.org/abs/2601.22242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ALIVE: Awakening LLM Reasoning via Adversarial Learning and Instructive Verbal Evaluation](https://arxiv.org/abs/2602.05472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ALIVE: Making Streaming Video Models Interactive](https://arxiv.org/abs/2611.21366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Cells on Autopilot: Adaptive Cell (Re)Selection via Reinforcement Learning](https://doi.org/10.23919/wiopt71098.2026.11568224) | 2026 | 24th International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (WiOpt) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Certified Nash Equilibrium Learning for Nonzero-Sum Jump-Diffusion Games: Policy Iteration and Off-Policy Q-Learning](https://arxiv.org/abs/2611.21272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Certified Policy Updates for Evolving Agents: Bounding Behaviour Change Before Training in Continual Learning](https://arxiv.org/abs/2611.11979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Certifying Hamilton-Jacobi Reachability Learned via Reinforcement Learning](https://arxiv.org/abs/2602.16475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CGL: Advancing Continual GUI Learning via Reinforcement Fine-Tuning](https://arxiv.org/abs/2603.02951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Challenge-Response Quantum Reinforcement Learning with Application to Quantum-Assisted Authentication](https://doi.org/10.1007/s42484-026-00424-2) | 2026 | Quantum Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CharacterFlywheel: Scaling Iterative Improvement of Engaging and Steerable LLMs in Production](https://arxiv.org/abs/2603.01973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Characterising Toxicity in Generative Large Language Models](https://arxiv.org/abs/2601.06700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

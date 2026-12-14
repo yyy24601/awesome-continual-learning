@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Training Graph Neural Networks with 1000 Layers](https://proceedings.mlr.press/v139/li21o.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Transfer Learning of Graph Neural Networks with Ego-graph Information Maximization](https://proceedings.neurips.cc/paper_files/paper/2021/hash/0dd6049f5fa537d41753be6d37859430-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Beyond Homophily in Graph Neural Networks: Current Limitations and Effective Designs](https://proceedings.neurips.cc/paper_files/paper/2020/hash/58ae23d878a47004366189884c2f8440-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Contrastive Multi-View Representation Learning on Graphs](https://proceedings.mlr.press/v119/hassani20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Design Space for Graph Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/c5c3d4fe6b2cc463c7d7ecba17cc9de7-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [GNNGuard: Defending Graph Neural Networks against Adversarial Attacks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/690d83983a63aa1818423fd6edd3bfdb-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [A Comparative Study of Counterfactual Explainers for Graph Neural Networks Enabling Multiple Types of Graph Edit](https://arxiv.org/abs/2609.05113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Comparative Study of Graph Neural Network Layer Selection for Interaction Modelling in Driving Trajectory Prediction](https://doi.org/10.1109/ivworkshops71735.2026.11624111) | 2026 | IEEE Intelligent Vehicles Symposium Workshops (IV Workshops) | — | — | Metadata verified | metadata_api |
 | [A complete discussion on fully reconfigurable, digital, scalable, graph and sparsity-aware near-memory accelerator for graph neural networks](https://arxiv.org/abs/2605.19405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Completion-Aware Framework for Impactful Counterfactual Explainability in Graph Neural Networks](https://arxiv.org/abs/2606.22033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Constraint-Aware Generative Framework for Synthetic Origin-Destination Demand in Logistics Networks](https://arxiv.org/abs/2609.04345) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AcOrch: Accelerating Sampling-based GNN Training under CPU-NPU Heterogeneous Environments](https://doi.org/10.1007/s11704-025-50893-0) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

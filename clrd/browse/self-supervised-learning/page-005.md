@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Classifying Core-Collapse Supernova Gravitational Waves using Supervised Contrastive Learning](https://arxiv.org/abs/2601.01376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLEAR: A Contrastive-Masked Foundation Model for BESIII Event Understanding](https://arxiv.org/abs/2611.33223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLEAR: Cross-Lingual Enhancement in Alignment via Reverse-training](https://arxiv.org/abs/2604.05821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLIFO: A clinically guided foundation model for multi-level analysis of retinal optical coherence tomography](https://arxiv.org/abs/2612.05558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLIMB: Centroid-Based Hierarchical Memory for Online Continual Self-Supervised Learning](https://arxiv.org/abs/2606.31275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clinically-Informed Modeling for Pediatric Brain Tumor Classification from Whole-Slide Histopathology Images](https://doi.org/10.1109/ichi69079.2026.00070) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CLIP Architecture for Abdominal CT Image-Text Alignment and Zero-Shot Learning: Investigating Batch Composition and Data Scaling](https://arxiv.org/abs/2604.13561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLIP Is Shortsighted: Paying Attention Beyond the First Sentence](https://arxiv.org/abs/2602.22419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLIPO: Contrastive Learning in Policy Optimization Generalizes RLVR](https://arxiv.org/abs/2603.10101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CliPPER: Contextual Video-Language Pretraining on Long-form Intraoperative Surgical Procedures for Event Recognition](https://arxiv.org/abs/2603.24539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clock Distribution Network with Backside Clock Mesh in BSPDN Architecture](https://doi.org/10.1145/3840404.3848262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closing the Confusion Loop: CLIP-Guided Alignment for Source-Free Domain Adaptation](https://arxiv.org/abs/2602.08730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLRM: Cross-Layer Relation Modeling for Audio Deepfake Detection](https://arxiv.org/abs/2611.05678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Does a Shared Temperature Imply a Shared Angular Scale in Probabilistic Contrastive Learning?](https://arxiv.org/abs/2609.38784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does Vision-Language Pretraining Granularity Matter? A Controlled Evaluation of Vision-Language Objectives Across Chest X-Ray Interpretation Tasks](https://arxiv.org/abs/2609.31985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dolph2Vec: Self-Supervised Representations of Dolphin Vocalizations](https://arxiv.org/abs/2606.12503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Adaptive and Scalable Dense Retrieval for Content-Based Recommendation](https://arxiv.org/abs/2602.00899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Adaptive Deep Joint Source-Channel Coding for Image Classification](https://arxiv.org/abs/2607.28907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Aware Hierarchical Contrastive Learning for Semi-Supervised Generalization Fault Diagnosis](https://arxiv.org/abs/2604.20928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Specific Self-Supervised Learning for Cuneiform Sign Representation](https://arxiv.org/abs/2611.28712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Specific Self-Supervised Representation Learning for Retinal Fundus Classification](https://arxiv.org/abs/2608.26686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DomusFM: A Foundation Model for Event-Based Behavioral Monitoring in Smart-Homes](https://arxiv.org/abs/2602.01910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do Reasoning Models Enhance Embedding Models?](https://arxiv.org/abs/2601.21192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DQE-CIR: Distinctive Query Embeddings through Learnable Attribute Weights and Target Relative Negative Sampling in Composed Image Retrieval](https://arxiv.org/abs/2603.04037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DREAM: Deep-Reparametrization of Adaptive Regularization Maps for Fast Zero-Shot Self-Supervised Learning](https://arxiv.org/abs/2609.04019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DREAM: Dynamic Refinement of Early Assignment Mappings](https://arxiv.org/abs/2606.06947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

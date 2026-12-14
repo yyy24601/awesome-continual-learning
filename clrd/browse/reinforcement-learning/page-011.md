@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PCGRL for Complex Platformers: Synthesizing Playable and Diverse Levels via Inflated Envelopes and Forward Curricula](https://arxiv.org/abs/2611.22250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PCL-Reasoner-V1.5: Advancing Math Reasoning with Offline Reinforcement Learning](https://arxiv.org/abs/2601.14716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching](https://arxiv.org/abs/2611.37622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [PEARL: Plan Exploration and Adaptive Reinforcement Learning for Multihop Tool Use](https://arxiv.org/abs/2601.20439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pencil Puzzle Bench: A Benchmark for Multi-Step Verifiable Reasoning](https://arxiv.org/abs/2603.02119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Perceptive Humanoid Parkour: Chaining Dynamic Human Skills via Motion Matching](https://doi.org/10.15607/rss.2026.xxii.020) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Periodic Regularized Q-Learning](https://arxiv.org/abs/2602.03301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PersonaAct: Simulating Short-Video Users with Personalized Agents for Counterfactual Filter Bubble Auditing](https://arxiv.org/abs/2601.22547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Research on Improvement of Intelligent Traffic Path Planning Algorithm Based on Deep Reinforcement Learning](https://doi.org/10.4271/2026-99-3120) | 2026 | SAE technical papers on CD-ROM/SAE technical paper series | — | — | Metadata verified | metadata_api |
 | [Research on Optimal Power Grid Scheduling Based on Transfer Reinforcement Learning](https://doi.org/10.7716/aem.v15i3.3220) | 2026 | Advanced Electromagnetics | — | — | Metadata verified | metadata_api |
 | [ReShap: Interpretable Reinforcement Learning for High-Dimensional Multi-Action Settings](https://arxiv.org/abs/2611.15507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Residual-Guided Lightweight Reinforcement Learning for Risk-Aware Trajectory Selection with a Frozen World Model](https://arxiv.org/abs/2611.22998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Residual Reinforcement Learning for Visual Servo Control with Zero-Shot Sim-to-Real Transfer](https://arxiv.org/abs/2611.19318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Residual Reinforcement Learning for Waste-Container Lifting Using Large-Scale Cranes with Underactuated Tools](https://arxiv.org/abs/2602.05895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Resilience Optimization in 6G and Beyond Integrated Satellite-Terrestrial Networks: A Deep Reinforcement Learning Approach](https://doi.org/10.1109/icc59461.2026.11587796) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Resilient Topology-Aware Coordination for Dynamic 3D UAV Networks under Node Failure](https://arxiv.org/abs/2602.10029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

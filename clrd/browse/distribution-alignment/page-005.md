@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FADA: Accessible fetal ultrasound interpretation and annotation with a selectively distilled unified vision-language model](https://arxiv.org/abs/2606.11106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FA-DETR: A Structure-Prior and Feature-Alignment-Enhanced Real-Time Detection Transformer for Small-Object Detection in UAV Imagery](https://doi.org/10.3390/electronics15235725) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [Failure of ambient closed-set large-deviation upper bounds in entropic optimal transport](https://arxiv.org/abs/2604.20827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FairDiff: Mitigating the Self-Reinforcing Matthew Effect in Diffusion Recommender Models](https://arxiv.org/abs/2609.36671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Ill-Conditioning in Dictionary-Based Dynamic-Equation Learning: A Systems Biology Case Study](https://arxiv.org/abs/2603.11330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Image Editing Models are Numerical Solvers](https://arxiv.org/abs/2607.18787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Immersed Boundary Electrodiffusion in the Wasserstein Gradient Flow Formalism: Global Well-Posedness, Non-Equilibrium Thermodynamics, and Singular Asymptotics](https://arxiv.org/abs/2610.40942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IMPACT-Seg: Consistent Anatomical Segmentation and Representation Learning Across CT, CBCT, and MRI](https://arxiv.org/abs/2611.32903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

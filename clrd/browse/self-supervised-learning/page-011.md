@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [STAR: Semantic-Tuned and Tail-Adaptive Retriever for Graph-Augmented Generation](https://arxiv.org/abs/2605.18765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [State-Assisted Guidance for Efficient Visual Reinforcement Learning](https://arxiv.org/abs/2612.11022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Static and Dynamic Graph Alignment Network for Temporal Video Grounding](https://arxiv.org/abs/2605.00684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [STELLAR: Spatio-Temporal Environmental Learning with Latent Alignment and Refinement for Long-Tailed Species Distribution Modeling](https://arxiv.org/abs/2606.08484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [StreamSplit: Continuous Audio Representation Learning via Uncertainty-Guided Adaptive Splitting](https://doi.org/10.1145/3745756.3809189) | 2026 | Proceedings of the 24th Annual International Conference on Mobile Systems, Applications and Services | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [StrokeTimer: Robust Representation Learning for Ischemic Stroke Onset-Time Estimation from Non-contrast CT](https://arxiv.org/abs/2606.04722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [StructGeo: Beyond Element Similarity via Scene Structure Consistency for UAV-Satellite Geo-Localization](https://arxiv.org/abs/2612.11223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structural Hierarchy and Geometry in Molecular Representation Learning](https://arxiv.org/abs/2608.29886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structured Visual Target Learning For Cross-Subject eeg-to-image retrieval](https://arxiv.org/abs/2609.36971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Structure-Guided Diffusion Model for EEG-Based Visual Cognition Reconstruction](https://arxiv.org/abs/2604.22649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structure-guided molecular design with contrastive 3D protein-ligand learning](https://arxiv.org/abs/2604.19562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structure Observation Driven Image-Text Contrastive Learning for Computed Tomography Report Generation](https://doi.org/10.1007/978-3-031-96625-5_15) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structure-Preserving Graph Contrastive Learning for Mathematical Information Retrieval](https://arxiv.org/abs/2603.08012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Virtual Category-Guided Continual Generalized Category Discovery](https://arxiv.org/abs/2607.04984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vis2Reg: Visibility-Aware Landmark-Free Geometric 3D--2D Registration for Liver Laparoscopy](https://arxiv.org/abs/2607.17810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViSA: Visited-State Augmentation for Goal-Space Generalization in Contrastive Reinforcement Learning](https://doi.org/10.1109/lra.2026.3761578) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [VIScore: Diagnosing Planning-Relevant Quality in Latent World Models](https://arxiv.org/abs/2608.11174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision-Core Guided Contrastive Learning for Balanced Multi-modal Prognosis Prediction of Stroke](https://arxiv.org/abs/2605.14710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision Foundation Models as Generalist Tokenizers for Image Generation](https://arxiv.org/abs/2605.18390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision Foundation Models in Radiology: A Scoping Review of Data, Methodology, Evaluation and Clinical Translation](https://arxiv.org/abs/2607.07219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision Pretraining for Efficient Online Reinforcement Learning](https://arxiv.org/abs/2611.38518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vision-TTT: Efficient and Expressive Visual Representation Learning with Test-Time Training](https://arxiv.org/abs/2603.00518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VISReg: Variance-Invariance-Sketching Regularization for JEPA training](https://arxiv.org/abs/2606.02572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViTAE: Towards Bridging the Visual-Tactile Gap Through Cross-Prompted Context Prediction](https://arxiv.org/abs/2612.04844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViTAMINS: An Empirical Study of Training Self-Supervised Vision Transformers with Synthetic Hard Negatives](https://arxiv.org/abs/2609.01041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VitaTouch: Property-Aware Vision-Tactile-Language Model for Robotic Quality Inspection in Manufacturing](https://arxiv.org/abs/2604.03322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

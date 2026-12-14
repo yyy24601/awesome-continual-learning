@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Scale Fruit Capsules: Dilated Convolutions and Dynamic Routing for In-the-Wild Explainable Fruit Recognition](https://arxiv.org/abs/2608.21454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Source Domain Transfer Learning for Accurate Property Prediction in Two-Dimensional Materials](https://arxiv.org/abs/2605.24455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Source Transfer Learning of Sparse Single-Index Models](https://arxiv.org/abs/2606.29658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task and Transfer Learning for Federated Learning Applications](https://doi.org/10.1109/tetci.2025.3637797) | 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | metadata_api |
+| [Multitask Conditional Generative Adversarial Network Enables Automatic Whole Knee Cartilage and Menisci Segmentation and Reliable $T_{1ρ}$ and $T_2$ Quantification Without High-Resolution Morphological Images](https://arxiv.org/abs/2610.06602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multitask Interactions in Recurrent Dynamics across 100 Cognitive Tasks](https://arxiv.org/abs/2610.33926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Multi-Task Learning for Heterogeneous Prediction from Video Game State with Transfer Learning](https://doi.org/10.1109/cog67430.2026.11778820) | 2026 | IEEE Conference on Games (CoG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Task Learning for Sparsely-Labeled Time Series: A Case Study on Cold-Hardiness Modeling](https://arxiv.org/abs/2609.09062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning of Conditional Mean Operators: applications to dynamical systems and uncertainty quantification](https://arxiv.org/abs/2609.35429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NakshiKanthaBD: A dataset of Bangladeshi nakshi kantha embroidery motif images for multi-class classification](https://doi.org/10.17632/p5j8hvt6k7) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
+| [NanoNet: Parameter-Efficient Learning with Label-Scarce Supervision for Lightweight Text Mining Model](https://arxiv.org/abs/2602.06093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Nearest-Neighbour Matching on Unbounded Supports and Covariate Shift Transfer](https://arxiv.org/abs/2605.16027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Nepali Currency Denomination Classification Using Convolutional Neural Networks (CNNs) and MobileNetV2: An Experimental Comparison](https://arxiv.org/abs/2611.33713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Net4Meows: A Lightweight Convolutional Architecture for Cat Vocalization Classification on Real-Time Embedded Applications](https://doi.org/10.3390/ani16243968) | 2026 | Animals | — | — | Metadata verified | metadata_api |
+| [Network sampling: a comparative review](https://arxiv.org/abs/2611.18736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Cellular Automata Learn General Features in their Hidden Channels](https://arxiv.org/abs/2609.21870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural ensemble Kalman filter: Data assimilation for compressible flows with shocks](https://doi.org/10.1016/j.jcp.2026.115136) | 2026 | Journal of Computational Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neural Network Conversion of Machine Learning Pipelines](https://arxiv.org/abs/2603.25699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,18 +204,3 @@
 | [Scattering-state theory of open Floquet lattices: transfer matrices, branch openness, and robust asymmetry](https://arxiv.org/abs/2601.19991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SegMoTE: Token-Level Mixture of Experts for Medical Image Segmentation](https://arxiv.org/abs/2602.19213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SEGPrompt: Structural Entropy Guided Graph Prompt Learning for Multi-Domain Pre-Training](https://arxiv.org/abs/2612.16182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Selective Hypergraph Refinement for Frozen Graph Clustering](https://arxiv.org/abs/2609.03265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Selective Time Series Forecasting via Metalearning](https://arxiv.org/abs/2606.23448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Selective Transfer Learning for Groundwater Level Anomaly Forecasting: Accuracy-Risk Trade-offs](https://arxiv.org/abs/2610.37733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Selective Verification of Transferred Evidence-Interaction Explanations in Retrieval-Augmented Language Models](https://arxiv.org/abs/2611.38190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Selectivity Matters: Source Node Influence Pruning for Unsupervised Graph Domain Adaptation](https://arxiv.org/abs/2607.17668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-Evolving Multimedia Verification through Memory Consolidation of Contestation Experiences](https://arxiv.org/abs/2609.27175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-supervised learning for zebrafish embryo phenotype evaluation: Systematic comparison of algorithms, label-efficient classification, and transfer learning](https://arxiv.org/abs/2611.20269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic-Aware Task Clustering for Constructive and Cooperative Multi-Tasking](https://arxiv.org/abs/2607.21426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SEMASIA: A Large-Scale Dataset of Semantically Structured Latent Representations](https://arxiv.org/abs/2605.09485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semiparametric Transfer Learning for Estimation and Inference in Cox Models](https://arxiv.org/abs/2612.12217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semi supervised GAN for smart microscopy, fast and data efficient cell cycle classification](https://arxiv.org/abs/2604.20615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SenCos-GEM: SENet-Calibrated and Law-of-Cosines-Constrained Geometry-Enhanced Molecular Representation for Property Prediction](https://arxiv.org/abs/2607.20551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SenFlow: Inter-Sentence Flow Modeling for AI-Generated Text Detection in Hybrid Documents](https://arxiv.org/abs/2606.18946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sentence Specificity Scores for Collaborative Technical Documentation: A Domain-Transfer Study](https://arxiv.org/abs/2610.01046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sequential Transfer Learning for Plant Disease Recognition Across Perennial Crop Domains Using MobileNetV2-CBAM](https://arxiv.org/abs/2611.00080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

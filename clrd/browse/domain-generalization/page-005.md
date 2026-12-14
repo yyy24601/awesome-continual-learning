@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Task Fine-Tuning Enables Robust Out-of-Distribution Generalization in Atomistic Models](https://arxiv.org/abs/2601.08486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MuRA: Multi-Rank Adaptation for Efficient and Effective Test-Time Vision-Language Generalization](https://doi.org/10.1145/3767308.3835061) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning](https://arxiv.org/abs/2611.41423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Muses: Designing, Composing, Generating Nonexistent Fantasy 3D Creatures without Training](https://arxiv.org/abs/2601.03256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MVOFormer: Flow-Semantic Transformer for Robust Monocular Visual Odometry](https://doi.org/10.1109/lra.2026.3707361) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [NADI 2026: The Second Multidialectal Arabic Speech Processing Shared Task](https://doi.org/10.18653/2026.arabicnlp-sharedtasks.1) | 2026 | Proceedings of The Fourth Arabic Natural Language Processing Conference: Shared Tasks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Need for Speed: Zero-Shot Depth Completion with Single-Step Diffusion](https://arxiv.org/abs/2603.10584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeighborDiv: Training-free Zero-shot Generalist Graph Anomaly Detection via Neighbor Diversity](https://arxiv.org/abs/2605.20879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Certificate Pricing for Combinatorial Optimization Problems](https://arxiv.org/abs/2607.01185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural operator preconditioning from mixed dataset for the Helmholtz equations: Application to transcranial ultrasound](https://arxiv.org/abs/2607.16906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Spectral Gradient Surgery for Domain-Generalizable Dataset Distillation](https://arxiv.org/abs/2605.18836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spectral Rewiring for Exploration, Purification, and Model Merging](https://arxiv.org/abs/2607.03065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spoofing-Aware Speaker Verification via Wavelet Prompt Tuning and Multi-Model Ensembles](https://arxiv.org/abs/2601.17557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SPRINT: Single-Step Generative Recommendation via Average Probability Velocity](https://arxiv.org/abs/2609.34306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [stable-worldmodel: A Platform for Reproducible World Modeling Research and Evaluation](https://arxiv.org/abs/2605.21800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STAMP: Predicting Out-of-Distribution Generalization without Target Data](https://arxiv.org/abs/2609.32672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Standardizing Medical Images at Scale for AI](https://arxiv.org/abs/2603.15980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Step-Level Visual Grounding Faithfulness Predicts Out-of-Distribution Generalization in Long-Horizon Vision-Language Models](https://arxiv.org/abs/2603.06828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STIndex: A Context-Aware Multi-Dimensional Spatiotemporal Information Extraction System](https://arxiv.org/abs/2604.08597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stress-Testing Visual Recognition and Reasoning in the Goldilocks Zone](https://arxiv.org/abs/2611.39918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structural Priors Enhance Gait Recognition with Large Vision Models](https://arxiv.org/abs/2612.08814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

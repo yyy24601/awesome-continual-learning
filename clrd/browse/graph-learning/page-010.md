@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [NodeGround: A Node Classification Benchmark in the Graph Foundation Model Era](https://arxiv.org/abs/2609.39673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Node-level Graph Neural Architecture Search Framework](https://arxiv.org/abs/2610.09297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [No-Free-Graph: Learning When Multimodal Data Should Be Graphified](https://arxiv.org/abs/2610.02768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Noisy isomorphism: Robust expressivity of graph neural networks](https://arxiv.org/abs/2612.10158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Non-Adaptive Learning of Sparse Erdős--Rényi Graphs via Affine Splitting](https://arxiv.org/abs/2609.33704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Non-Intrusive Graph-Based Bot Detection for E-Commerce Using Inductive Graph Neural Networks](https://doi.org/10.1109/aiita69518.2026.11567218) | 2026 | 6th International Conference on Artificial Intelligence and Industrial Technology Applications (AIITA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Pulmonary Embolism Risk Stratification from CTPA and Medical Records: Vascular Graphs Are Not All You Need](https://doi.org/10.1007/978-3-032-38172-9_47) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PULSE: Socially-Aware User Representation Modeling Toward Parameter-Efficient Graph Collaborative Filtering](https://doi.org/10.1145/3774904.3792228) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Q-AGNN: Quantum-Enhanced Attentive Graph Neural Network for Intrusion Detection](https://arxiv.org/abs/2603.22365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QAOA-Predictor: Forecasting Success Probabilities and Minimal Depths for Efficient Fixed-Parameter Optimization](https://arxiv.org/abs/2603.02990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QCap: a physics-corrected graph neural network for the capacitance matrix of any planar superconducting device layout](https://arxiv.org/abs/2611.22057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QT-Net: Rethinking Evaluation of AI Models in Atomic Chemical Space](https://arxiv.org/abs/2605.10458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

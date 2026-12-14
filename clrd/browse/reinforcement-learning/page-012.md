@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Residual-Guided Lightweight Reinforcement Learning for Risk-Aware Trajectory Selection with a Frozen World Model](https://arxiv.org/abs/2611.22998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Residual Reinforcement Learning for Visual Servo Control with Zero-Shot Sim-to-Real Transfer](https://arxiv.org/abs/2611.19318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Residual Reinforcement Learning for Waste-Container Lifting Using Large-Scale Cranes with Underactuated Tools](https://arxiv.org/abs/2602.05895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Resilience Optimization in 6G and Beyond Integrated Satellite-Terrestrial Networks: A Deep Reinforcement Learning Approach](https://doi.org/10.1109/icc59461.2026.11587796) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Resilient Topology-Aware Coordination for Dynamic 3D UAV Networks under Node Failure](https://arxiv.org/abs/2602.10029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReSPEC: A Framework for Online Multispectral Sensor Reconfiguration in Dynamic Environments](https://arxiv.org/abs/2602.10547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReSyn: Autonomously Scaling Synthetic Environments for Reasoning Models](https://arxiv.org/abs/2602.20117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Retell, Reward, Repeat: Reinforcement Learning for Narrative Theory-Informed Story Retelling](https://arxiv.org/abs/2601.17226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Spectral Rank and Step-Direction Dynamics in Language-Model Post-Training](https://arxiv.org/abs/2611.11752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Speculative Sampling with Reinforcement Learning](https://arxiv.org/abs/2601.12212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpiderCat: Optimal Fault-Tolerant Cat State Preparation](https://arxiv.org/abs/2603.05391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spiking Neural Networks for Communication Systems: Encoding Schemes, Learning Algorithms, and Equalization&#126;Techniques](https://doi.org/10.5445/ir/1000189486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SplitCom: Communication-efficient Split Federated Fine-tuning of LLMs via Temporal Compression](https://arxiv.org/abs/2602.10564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spreads Don&#x27;t Price a Rival Market Maker&#x27;s Information](https://doi.org/10.1145/3858063.3858747) | 2026 | Proceedings of the 7th ACM International Conference on AI in Finance | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Squint: Fast Visual Reinforcement Learning for Sim-to-Real Robotics](https://doi.org/10.1109/lra.2026.3730387) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SRT: Accelerating Reinforcement Learning via Speculative Rollout with Tree-Structured Cache](https://arxiv.org/abs/2601.09083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

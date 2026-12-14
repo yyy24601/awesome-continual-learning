@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mutually c-Conjugate Potentials in Multimarginal Optimal Transport: Dual Representation and Stability](https://arxiv.org/abs/2601.17171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MViewRouter: Internalizing Geometric Equivariance via Multi-view Alternating Attention for Combinatorial Routing](https://arxiv.org/abs/2606.01084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Möbius transport on spheres](https://arxiv.org/abs/2607.29280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NAGDiff: Pixel-Space Diffusion with Null-Space Guidance and Adaptive Token Granularity for Image Super-Resolution](https://arxiv.org/abs/2612.12848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Predicting Program Comprehension with Foundation Models of Human Cognition](https://arxiv.org/abs/2607.11372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PrefO2O: Zero-Shot Preference-Based Reinforcement Learning via Offline-to-Online Latent Preference Transfer](https://arxiv.org/abs/2610.31812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Preliminary analysis of RGB-NIR Image Registration techniques for off-road forestry environments](https://arxiv.org/abs/2603.11952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pretrained Multilingual Transformers Reveal Quantitative Distance Between Human Languages](https://arxiv.org/abs/2603.17912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Meeting SLOs, Slashing Hours: Automated Enterprise LLM Optimization with OptiKIT](https://arxiv.org/abs/2601.20408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Memorization Dynamics in Knowledge Distillation for Language Models](https://arxiv.org/abs/2601.15394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Memory-Efficient EDA Denoising via Knowledge Distillation for Wearable IoT Under Severe Motion Artifacts and Underwater Conditions](https://arxiv.org/abs/2605.05246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Memory Efficient Tabular Foundation Models](https://arxiv.org/abs/2607.27546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Real Image Denoising with Knowledge Distillation for High-Performance Mobile NPUs](https://arxiv.org/abs/2605.03680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REALM: Retrospective Encoder Alignment for LFP Modeling](https://arxiv.org/abs/2605.14867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Hybrid Performance-MIDI-to-Score Transcription with Offline-to-Online Knowledge Distillation](https://arxiv.org/abs/2611.38049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Real-Time Semantic Segmentation with Optimized RetinaNet Architectures for Embedded Automotive Systems](https://arxiv.org/abs/2607.22714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

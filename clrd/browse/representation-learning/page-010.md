@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The balance between feature learning and collapse in dynamical systems-based generative models](https://arxiv.org/abs/2611.12156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Chronicles of Radio Frequency Fingerprinting](https://arxiv.org/abs/2606.10031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Dark Matter of Clinical Data: An Identification Limit on Disentangling Physiology from Care Process in electronic health records](https://arxiv.org/abs/2611.11726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Gait Signature of Frailty: Transfer Learning based Deep Gait Models for Scalable Frailty Assessment](https://arxiv.org/abs/2603.24434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Geometric Structure of Models Learning Sparse Data](https://arxiv.org/abs/2605.08464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The geometry of forgetting and plasticity in continual learning: A boundary-anchored three-protocol analysis framework](https://arxiv.org/abs/2611.38487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [The Good, the Better, and the Best: Improving the Discriminability of Face Embeddings through Attribute-aware Learning](https://arxiv.org/abs/2603.15062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -156,8 +160,6 @@
 | [What Do Students Learn? A Feature-Level Analysis of Dark Knowledge](https://arxiv.org/abs/2606.03052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Remains After Concept Erasure? Sparse Autoencoder Probes for Auditing Diffusion Models](https://arxiv.org/abs/2611.30117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Should World Models Plan Over? Learning Geometry-Aligned Representations of Body Motion](https://arxiv.org/abs/2611.29759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When AUC Meets Generative Reconstruction: A Unified Principle for Balanced Visual Representation Learning](https://arxiv.org/abs/2611.22094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Neural Collapse Fails to Route: Routing Drift in Continual Learning](https://arxiv.org/abs/2611.22429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Prompting Meets Spiking: Graph Sparse Prompting via Spiking Graph Prompt Learning](https://arxiv.org/abs/2601.02662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Should a Model Change Its Mind? An Energy-Based Theory and Regularizer for Concept Drift in Electrocardiogram (ECG) Signals](https://arxiv.org/abs/2602.22294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When to Align, When to Predict: A Phase Diagram for Multimodal Learning](https://arxiv.org/abs/2606.11190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -171,12 +173,10 @@
 | [WiFo-MiWorld: Multimodal Sensing and Communication World Model with Wireless Foundation Model](https://arxiv.org/abs/2612.04901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WindINR: Latent-State INR for Fast Local Wind Query and Correction in Complex Terrain](https://arxiv.org/abs/2605.09511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WiSER: A Wireless Scene Encoder for Geometry-Grounded Multi-View Wireless Prediction](https://arxiv.org/abs/2606.04770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Wisteria: A Unified Multi-Scale Feature Learning Framework for DNA Language Model](https://arxiv.org/abs/2605.05913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WISTERIA: Learning Clinical Representations from Noisy Supervision via Multi-View Consistency in Electronic Health Records](https://arxiv.org/abs/2605.09765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [World Properties without World Models: Distributional Associations and the Interpretation of Decoding Results from Language Models](https://arxiv.org/abs/2603.04317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wrong Code, Right Structure: Learning Netlist Representations from Imperfect LLM-Generated RTL](https://arxiv.org/abs/2603.09161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WSDD11: A Comprehensive Benchmark Dataset and Baseline for Wheat Disease Recognition](https://arxiv.org/abs/2612.05085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WS-Net: Weak-Signal Representation Learning and Gated Abundance Reconstruction for Hyperspectral Unmixing via State-Space and Weak Signal Attention Fusion](https://arxiv.org/abs/2603.09037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XFACTORS: Disentangled Information Bottleneck via Contrastive Supervision](https://arxiv.org/abs/2601.21688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [YOLO26: An Analysis of NMS-Free End to End Framework for Real-Time Object Detection](https://arxiv.org/abs/2601.12882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [You Don&#x27;t Need Feature Learning to Do In-Context Learning](https://arxiv.org/abs/2611.13431) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

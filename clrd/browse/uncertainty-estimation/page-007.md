@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Decadal Effective Decline of Chlordecone in Martinique Soils: Bayesian Inference from Left-Censored Monitoring Data](https://doi.org/10.1016/j.envpol.2026.129598) | 2026 | Environmental Pollution | — | — | Metadata verified | metadata_api |
 | [Multifidelity Monte Carlo for Efficient Estimation of Drag-Coefficient Statistics in Rarefied Satellite Aerodynamics](https://arxiv.org/abs/2604.21943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Fidelity Quantile Regression](https://arxiv.org/abs/2605.10406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Granularity Conformal Prediction for Reliable Neural-Operator Automotive Aerodynamic Surrogates](https://arxiv.org/abs/2607.17297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [RAMA: A Representation-Aware Modulation Architecture for Multimodal Sentiment Analysis](https://doi.org/10.1007/s12559-026-10670-y) | 2026 | Cognitive Computation | — | — | Metadata verified | metadata_api |
 | [Random forest-guided trust-region Bayesian optimisation for constrained structural design in mixed-variable, conditional design spaces](https://arxiv.org/abs/2612.00459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Random Forests as Statistical Procedures: Design, Variance, and Dependence](https://arxiv.org/abs/2602.13104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Randomized neural operator for parametric PDEs with fast training and conformal uncertainty quantification](https://arxiv.org/abs/2606.29440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

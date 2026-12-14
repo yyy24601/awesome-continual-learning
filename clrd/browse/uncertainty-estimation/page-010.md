@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Uncertainty Quantification for Computer-Use Agents: A Benchmark across Vision-Language Models and GUI Grounding Datasets](https://arxiv.org/abs/2606.25760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Quantification for EO Regression Tasks: Building Height, Tree Canopy Height and Above-ground Biomass Estimation](https://arxiv.org/abs/2607.11412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty quantification for expectation-calibrated predictions](https://arxiv.org/abs/2608.26703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Quantification for Flow-Based Generalist Robot Policies](https://arxiv.org/abs/2606.18043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -78,8 +79,8 @@
 | [When Should a Language Model Trust Itself? Same-Model Self-Verification as a Conditional Confidence Signal](https://arxiv.org/abs/2605.02915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Should LLMs Be Less Specific? Selective Abstraction for Reliable Long-Form Text Generation](https://arxiv.org/abs/2602.11908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra](https://arxiv.org/abs/2603.10950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When to Act, Ask, or Learn: Uncertainty-Aware Policy Steering](https://arxiv.org/abs/2602.22474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When to Answer and When to Defer: A Decision Framework for Reliable Code Predictions](https://arxiv.org/abs/2605.19369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When to Act, Ask, or Learn: Uncertainty-Aware Policy Steering](https://doi.org/10.15607/rss.2026.xxii.142) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [When to Answer and When to Defer: A Decision Framework for Reliable Code Predictions](https://doi.org/10.1145/3786582.3786845) | 2026 | Proceedings of the IEEE/ACM 48th International Conference on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [When Too Many Cooks Spoil the Broth: Three Failure Modes of Multi-Agent LLM Reliability](https://doi.org/10.1145/3847307) | 2026 | ACM AI Letters | — | — | Metadata verified | metadata_api |
 | [When to Think Fast and Slow? AMOR: Adaptive Entropy Gate for Hybrid Models](https://arxiv.org/abs/2602.13215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Uncertainty Fails to Localize Error: Voxel-Wise Reliability for Sparse-View CT Reconstruction](https://arxiv.org/abs/2607.13682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -90,7 +91,6 @@
 | [Why not to use the Gaussian kernel](https://arxiv.org/abs/2608.26974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WildFlow: Monocular Dynamic SLAM via Online Flow Residual Learning](https://arxiv.org/abs/2612.03881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wind Speed Forecasting Using a Spatio-Temporal Hybrid Model: A Case Study of South African Wind Stations](https://arxiv.org/abs/2611.28729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [World Model Failure Classification and Anomaly Detection for Autonomous Inspection](https://arxiv.org/abs/2602.16182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [World Models for Cross-Machine CNC Transfer under Partial Sensor Overlap](https://arxiv.org/abs/2609.16071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [X-LIBS: Interpretable Soil Classification Using Explainable AI and Laser-Induced Breakdown Spectroscopy](https://arxiv.org/abs/2609.23204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Dimensional Attention Topology for Linguistic Acceptability](https://arxiv.org/abs/2611.22312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

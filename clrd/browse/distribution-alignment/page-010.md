@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Observable Wasserstein Distance](https://arxiv.org/abs/2605.09916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The optimal isoperimetric inequality for varifolds](https://arxiv.org/abs/2609.24716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The optimal rate of convergence in mean field control via recoupled shadow flows](https://arxiv.org/abs/2607.11062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The optimal-transport cartogram: world population as a Brenier map](https://arxiv.org/abs/2609.14089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -177,7 +178,6 @@
 | [What Should an Experiment Measure? Combining a Short-Term Experiment with Confounded Observational Data to Identify Long-Term Treatment Effects](https://arxiv.org/abs/2611.30599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When and How Long? The Readout-Mediator Angle in Temporal Reasoning](https://arxiv.org/abs/2605.29126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Are Two SAE Latents the Same Feature?](https://arxiv.org/abs/2611.05655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [When Calibration Rankings Reverse: Accuracy-Controlled Evaluation for Fair Comparison of LLMs](https://arxiv.org/abs/2606.30814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When does BDRS converge? Counterexamples and convergence theorems for matrix scaling and optimal transport](https://arxiv.org/abs/2612.15340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [When Does Discrete Ricci Curvature Help? An Edge-Level Analysis of Curvature-Enhanced GCNs for PPI Prediction](https://arxiv.org/abs/2611.21849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Fine-Tuning Hurts: Cross-Benchmark Generalization of Learned Clone Detectors (Replication Package)](https://doi.org/10.5281/zenodo.25072488) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

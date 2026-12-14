@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unsupervised Skill Discovery with Bottleneck Option Learning](https://proceedings.mlr.press/v139/kim21j.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [ArtNet: A JEPA-Like Articulatory Predictive Framework for Robust Zero-Shot Phoneme Recognition](https://doi.org/10.21437/interspeech.2026-304) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [BlindU: Blind Machine Unlearning without Revealing Erasing Data](https://doi.org/10.1109/tpami.2026.3654093) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Causal Tracing of Audio-Text Fusion in Large Audio Language Models](https://doi.org/10.21437/interspeech.2026-1118) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distilling Transitional Patterns to Multimodal Large Language Models for Session-based Recommendation](https://doi.org/10.1145/3856985) | 2026 | ACM Transactions on Information Systems | A | — | Metadata verified | metadata_api |
 | [Edge-Assisted Multimodal UAV Localization with Resource-Efficient Compression and Robust Fusion](https://doi.org/10.1109/tmc.2026.3742778) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -15,6 +18,9 @@
 | [StyleStream: Real-Time Zero-Shot Voice Style Conversion](https://doi.org/10.21437/interspeech.2026-404) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Super Agents and Confounders: Influence of surrounding agents on vehicle trajectory prediction](https://doi.org/10.1109/iros61738.2026.11777389) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VIB-AVSR: Variational Information Bottleneck for Noise-Robust LLM-Based Audio-Visual Speech Recognition](https://doi.org/10.21437/interspeech.2026-1903) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [What Do Neural Networks Learn for TDOA Estimation? A Cross-Architecture Probing Study](https://doi.org/10.21437/interspeech.2026-3246) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Zero-VC: Zero-Lookahead Streaming Voice Conversion via Speaker Anonymization](https://doi.org/10.21437/interspeech.2026-1340) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Aligning Task- and Reconstruction-Oriented Communications for Edge Intelligence](https://doi.org/10.1109/jsac.2025.3559121) | 2025 | IEEE Journal on Selected Areas in Communications | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Embracing the Power of Known Class Bias in Open Set Recognition From a Reconstruction Perspective](https://doi.org/10.1109/tip.2025.3644791) | 2025 | IEEE Transactions on Image Processing | A | — | Metadata verified | metadata_api |
 | [Learning Subgraph-Based Normality for Interpretable Graph-Level Anomaly Detection](https://doi.org/10.1109/tifs.2025.3647221) | 2025 | IEEE Transactions on Information Forensics and Security | A | — | Metadata verified | metadata_api |
 | [Semantic Covert Communication: Concealing Sensitive Image Information via Covertness-Oriented Artificial Noise](https://doi.org/10.1109/jsac.2025.3648706) | 2025 | IEEE Journal on Selected Areas in Communications | A | — | Metadata verified | metadata_api |
@@ -23,6 +29,7 @@
 | [Learning in PINNs: Phase transition, diffusion equilibrium, and generalization](https://doi.org/10.1016/j.neunet.2025.107983) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mitigating label noise in graph learning with information bottleneck-guided aggregation and adversarial consistency](https://doi.org/10.1016/j.patcog.2026.114271) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Task-Agnostic Semantic Communications Relying on Information Bottleneck and Federated Meta-Learning](https://doi.org/10.1109/twc.2025.3632819) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Pluggable Multi-Task Learning Framework for Sentiment-Aware Financial Relation Extraction](https://doi.org/10.1109/ijcnn64981.2025.11228742) | 2025 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Deep Generative Models for Spatial Networks via Spanning Tree Sampler](https://doi.org/10.1145/3774416) | 2025 | ACM Transactions on Knowledge Discovery from Data | B | — | Metadata verified | metadata_api |
 | [Interpretable High-order Knowledge Graph Neural Network for Predicting Synthetic Lethality in Human Cancers](https://doi.org/10.1093/bib/bbaf142) | 2025 | Briefings in Bioinformatics | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Augmentation-Free Graph Contrastive Learning of Invariant-Discriminative Representations](https://doi.org/10.1109/tnnls.2023.3248871) | 2024 | TNNLS | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -59,6 +66,7 @@
 | [A neuromorphic vision system for open-world visual intelligence](https://arxiv.org/abs/2607.10066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Information Bottleneck for Post-hoc Memorization Mitigation in LLMs](https://arxiv.org/abs/2611.07669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An information-theoretic framework for quantifying coherence in the cosmic density field](https://arxiv.org/abs/2601.02351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Information-Theoretic Framework for Robust Large Language Model Editing](https://doi.org/10.1038/s44387-026-00114-1) | 2026 | npj Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ANTIOCH-VS: From Sequence to Hits with Modular, Open-Source Ensemble Virtual Screening](https://arxiv.org/abs/2611.14287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Poisson Transition and Bias Law for KSG Mutual-Information Estimation](https://arxiv.org/abs/2610.37941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Approximation and connected-instance hardness for graph-endpoint information bottlenecks](https://doi.org/10.6084/m9.figshare.35203843) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
@@ -196,11 +204,3 @@
 | [Introns and Templates Matter: Rethinking Linkage in GP-GOMEA](https://doi.org/10.1145/3795095.3805139) | 2026 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IronMan: Information-Constrained Video-Action Learning for Robot Manipulation](https://arxiv.org/abs/2610.07961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is One Token All It Takes? Graph Pooling Tokens for LLM-based GraphQA](https://doi.org/10.63317/5fjja5d5fw33) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Is Text All You Need? Text as a Universal Information Bottleneck for Speech LLMs](https://arxiv.org/abs/2606.09366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JEDI: Joint Embedding Diffusion World Model for Online Model-Based Reinforcement Learning](https://arxiv.org/abs/2605.13013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KEEP-Bench: Evaluating Evidence Preservation in Context Compression](https://arxiv.org/abs/2610.26827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LaMe: a Joint Latent Mediation Framework for High-Dimensional Systems](https://arxiv.org/abs/2611.18180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Layer-wise Input Recoverability in Deep Neural Networks](https://arxiv.org/abs/2610.14290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LDGuid: A Framework for Robust Change Detection via Latent Difference Guidance](https://doi.org/10.1109/igarss60577.2026.11730797) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Lean 4 formalization of &quot;Discriminative Mutual Information Estimation for the Design of Channel Capacity Driven Autoencoders&quot; (arXiv:2111.07606)](https://github.com/google-deepmind/formal-papers-2021/tree/main/arxiv/2111.07606) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
-| [Lean 4 formalization of &quot;Mutual Information Estimation via Score-to-Fisher Bridge for Nonlinear Gaussian Noise Channels&quot; (arXiv:2510.05496)](https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2510.05496) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |

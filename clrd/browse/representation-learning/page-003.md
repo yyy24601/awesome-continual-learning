@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Agentic AI for Remote Sensing: Technical Challenges and Research Directions](https://arxiv.org/abs/2604.24919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agentic AI in Remote Sensing: Foundations, Taxonomy, and Emerging Systems](https://arxiv.org/abs/2601.01891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Age Predictors Through the Lens of Generalization, Bias Mitigation, and Interpretability: Reflections on Causal Implications](https://arxiv.org/abs/2603.16377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AG-JEPA: Anatomically Guided Joint Embedding Predictive Architecture for Neurodegenerative Representation Learning](https://arxiv.org/abs/2611.18097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AGOP as Explanation: From Feature Learning to Per-Sample Attribution in Image Classifiers](https://arxiv.org/abs/2605.12816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A graphformer fusion network with ocotillo optimization detects facial paralysis using landmark graphs and transformer features](https://doi.org/10.1038/s41598-026-79608-6) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Agree to Disagree: Multimodal Autonomous Negotiation and Calibration for Entity Representation Learning](https://arxiv.org/abs/2611.36986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [CascadeJEPA: Enhancing 3D Geometric Representations via Spatially Coupled Cascaded Prediction](https://arxiv.org/abs/2611.22686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cauchy-Riemann Regularization for Extrapolation and Structured Representations](https://arxiv.org/abs/2612.17177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal and Federated Multimodal Learning for Cardiovascular Risk Prediction under Heterogeneous Populations](https://arxiv.org/abs/2601.06140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Disentanglement-Inspired Degradation Representation Learning for Full-Reference Image Quality Assessment](https://arxiv.org/abs/2604.21654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causality-Driven Disentangled Representation Learning in Multiplex Graphs](https://arxiv.org/abs/2603.24105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causality is Key for Interpretability Claims to Generalise](https://arxiv.org/abs/2602.16698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Manifold Fairness: Enforcing Geometric Invariance in Representation Learning](https://arxiv.org/abs/2601.03032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

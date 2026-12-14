@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Is Text All You Need? Text as a Universal Information Bottleneck for Speech LLMs](https://arxiv.org/abs/2606.09366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [JEDI: Joint Embedding Diffusion World Model for Online Model-Based Reinforcement Learning](https://arxiv.org/abs/2605.13013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KEEP-Bench: Evaluating Evidence Preservation in Context Compression](https://arxiv.org/abs/2610.26827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LaMe: a Joint Latent Mediation Framework for High-Dimensional Systems](https://arxiv.org/abs/2611.18180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Layer-wise Input Recoverability in Deep Neural Networks](https://arxiv.org/abs/2610.14290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LDGuid: A Framework for Robust Change Detection via Latent Difference Guidance](https://doi.org/10.1109/igarss60577.2026.11730797) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Lean 4 formalization of &quot;Discriminative Mutual Information Estimation for the Design of Channel Capacity Driven Autoencoders&quot; (arXiv:2111.07606)](https://github.com/google-deepmind/formal-papers-2021/tree/main/arxiv/2111.07606) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
+| [Lean 4 formalization of &quot;Mutual Information Estimation via Score-to-Fisher Bridge for Nonlinear Gaussian Noise Channels&quot; (arXiv:2510.05496)](https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2510.05496) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Lean 4 formalization of &quot;Tight Mutual Information Estimation With Contrastive Fenchel-Legendre Optimization&quot; (arXiv:2107.01131)](https://github.com/google-deepmind/formal-papers-2021/tree/main/arxiv/2107.01131) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Learn Before Represent: Bridging Generative and Contrastive Learning for Domain-Specific LLM Embeddings](https://arxiv.org/abs/2601.11124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning 1-Bit LiDAR-based Localization with Auxiliary Objective](https://arxiv.org/abs/2606.27729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -182,7 +190,6 @@
 | [VNDUQE: Information-Theoretic Novelty Detection using Deep Variational Information Bottleneck](https://arxiv.org/abs/2605.11551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WaterVIB: Learning Minimal Sufficient Watermark Representations via Variational Information Bottleneck](https://arxiv.org/abs/2602.21508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Breaks in Multi-Image Schema Application? Factorial Oracle Interventions Reveal an Instance-Information Bottleneck](https://doi.org/10.23919/fruct72713.2026.11787757) | 2026 | 40th Conference of Open Innovations Association (FRUCT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [What Do Neural Networks Learn for TDOA Estimation? A Cross-Architecture Probing Study](https://arxiv.org/abs/2606.22020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Fits (Into Few Tokens) Doesn&#x27;t Overfit: Compression and Generalization in ML Research Agents](https://arxiv.org/abs/2606.11045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Should an Information Bottleneck Encoder Learn? Separating Representation Learning from Rate Control](https://arxiv.org/abs/2610.36255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Can You Trust Neural Critics? Auditing Mutual Information Estimates of Higher-Order Epistasis in Protein Language Models](https://arxiv.org/abs/2611.09046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +202,5 @@
 | [XFACTORS: Disentangled Information Bottleneck via Contrastive Supervision](https://arxiv.org/abs/2601.21688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Your Probabilistic JEPA Is Secretly a Hidden Markov Model: A State-Space Interpretation of Joint-Embedding Predictive Learning](https://arxiv.org/abs/2608.13621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-Shot Skeleton-Based Action Anticipation](https://arxiv.org/abs/2608.14243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero-VC: Zero-Lookahead Streaming Voice Conversion via Speaker Anonymization](https://arxiv.org/abs/2606.20218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Accommodate Knowledge Conflicts in Retrieval-augmented LLMs: Towards Robust Response Generation in the Wild](https://arxiv.org/abs/2504.12982) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cross-Modal Rumor Detection Scheme via Contrastive Learning by Exploring Text and Image internal Correlations](https://arxiv.org/abs/2508.11141) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Ensemble Aggregation for Actor-Critics](https://arxiv.org/abs/2507.23501) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Redundancy Regulation for Balanced Multimodal Information Refinement](https://arxiv.org/abs/2511.13755) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Data-driven Approach to Industrial Process Analysis and Quality Assurance in Steel Manufacturing Company Using Machine Learning Techniques](https://doi.org/10.1109/icspis68676.2025.11551711) | 2025 | 11th International Conference on Signal Processing and Intelligent Systems (ICSPIS) | — | — | Metadata verified | metadata_api |
-| [Addressing Noise and Stochasticity in Fraud Detection for Service Networks](https://arxiv.org/abs/2505.00946) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Deep Bayesian Nonparametric Framework for Robust Mutual Information Estimation](https://arxiv.org/abs/2503.08902) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Dual Approach for Hierarchical Information-Theoretic Tree Abstractions](https://arxiv.org/abs/2512.01985) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Completion-Aware Framework for Impactful Counterfactual Explainability in Graph Neural Networks](https://arxiv.org/abs/2606.22033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Constraint-Aware Generative Framework for Synthetic Origin-Destination Demand in Logistics Networks](https://arxiv.org/abs/2609.04345) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AcOrch: Accelerating Sampling-based GNN Training under CPU-NPU Heterogeneous Environments](https://doi.org/10.1007/s11704-025-50893-0) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A covariance-based reduced-order framework for solving acoustic scattering problems](https://arxiv.org/abs/2609.07083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Covariance Matching Approach to Graph Topology Identification](https://arxiv.org/abs/2601.15999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Critical Audit of Spatiotemporal Forecasting Benchmark Datasets and Models](https://arxiv.org/abs/2608.20980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Autotuning T-PaiNN: Enabling Data-Efficient GNN Interatomic Potential Development via Classical-to-Quantum Transfer Learning](https://arxiv.org/abs/2603.24752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A variational physics-informed graph neural network for heterogeneous solid mechanics](https://arxiv.org/abs/2609.10983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Avoiding Over-smoothing in Social Media Rumor Detection with Pre-trained Propagation Tree Transformer](https://arxiv.org/abs/2603.22854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Weisfeiler-Leman Characterization of Global-Attention Graph Transformers for Mixed-Integer Linear Programs](https://arxiv.org/abs/2607.17570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A zone-based training approach for last-mile routing using Graph Neural Networks and Pointer Networks](https://arxiv.org/abs/2601.04705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Backend-Aware Graph Learning for Denoising Outcome Distributions in Quantum Program Testing](https://arxiv.org/abs/2607.23211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

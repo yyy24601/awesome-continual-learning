@@ -4,12 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [VORTEX: Aligning Task Utility and Human Preferences through LLM-Guided Reward Shaping](https://arxiv.org/abs/2509.16399) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Warm-starting Strategies in Scalarization Methods for Multi-Objective Optimization](https://arxiv.org/abs/2507.21933) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wav2Arrest 2.0: Long-Horizon Cardiac Arrest Prediction with Time-to-Event Modeling, Identity-Invariance, and Pseudo-Lab Alignment](https://arxiv.org/abs/2509.21695) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weak Pareto Boundary: The Achilles&#x27; Heel of Evolutionary Multi-Objective Optimization](https://doi.org/10.1109/tevc.2025.3646963) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Motion Learns to Listen: Diffusion-Prior Lyapunov Actor-Critic Framework with LLM Guidance for Stable and Robust AUV Control in Underwater Tasks](https://arxiv.org/abs/2511.16900) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When UAV Swarm Meets IRS: Collaborative Secure Communications in Low-altitude Wireless Networks](https://arxiv.org/abs/2510.22117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Where to Split? A Pareto-Front Analysis of DNN Partitioning for Edge Inference](https://doi.org/10.1109/edgecom66327.2025.00012) | 2025 | IEEE 11th International Conference on Edge Computing and Scalable Cloud (EdgeCom) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Wisdom of Crowds Through Myopic Self-Confidence Adaptation](https://arxiv.org/abs/2506.18195) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Worst-case complexity analysis of derivative-free methods for multi-objective optimization](https://arxiv.org/abs/2505.17594) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [YINYANG-ALIGN: Benchmarking Contradictory Objectives and Proposing Multi-Objective Optimization based DPO for Text-to-Image Alignment](https://arxiv.org/abs/2502.03512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

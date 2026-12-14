@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MARLEM: A Multi-Agent Reinforcement Learning Simulation Framework for Implicit Cooperation in Decentralized Local Energy Markets](https://doi.org/10.1016/j.apenergy.2026.127546) | 2026 | Applied Energy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MARS: Dynamic Routing of Reinforcement-Learned Atomic Skills for Multi-Stage Robotic Manipulation](https://arxiv.org/abs/2611.19324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MARTI-MARS$^2$: Scaling Multi-Agent Self-Search via Reinforcement Learning for Code Generation](https://arxiv.org/abs/2602.07848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MARVL: Multi-Stage Guidance for Robotic Manipulation via Vision-Language Models](https://arxiv.org/abs/2602.15872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MASC: Metal-Aware Sampling and Correction via Reinforcement Learning for Accelerated MRI](https://arxiv.org/abs/2602.00348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MASTARS: Multi-Agent Sequential Trajectory Augmentation with Return-Conditioned Subgoals](https://arxiv.org/abs/2611.17793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mastering the Game of Go with Self-play Experience Replay](https://arxiv.org/abs/2601.03306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Materials Informatics: Emergence To Autonomous Discovery In The Age Of AI](https://doi.org/10.1002/adma.202515941) | 2026 | Advanced Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [PathReasoner-R1: Instilling Structured Reasoning into Pathology Vision-Language Model via Knowledge-Guided Policy Optimization](https://arxiv.org/abs/2601.21617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Paying Less Generalization Tax: A Cross-Domain Generalization Study of RL Training for LLM Agents](https://arxiv.org/abs/2601.18217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PC2P: Multi-Agent Path Finding via Personalized-Enhanced Communication and Crowd Perception](https://doi.org/10.1109/iros60139.2025.11247630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PCGRL for Complex Platformers: Synthesizing Playable and Diverse Levels via Inflated Envelopes and Forward Curricula](https://arxiv.org/abs/2611.22250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PCL-Reasoner-V1.5: Advancing Math Reasoning with Offline Reinforcement Learning](https://arxiv.org/abs/2601.14716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching](https://arxiv.org/abs/2611.37622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [PEARL: Plan Exploration and Adaptive Reinforcement Learning for Multihop Tool Use](https://arxiv.org/abs/2601.20439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pencil Puzzle Bench: A Benchmark for Multi-Step Verifiable Reasoning](https://arxiv.org/abs/2603.02119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

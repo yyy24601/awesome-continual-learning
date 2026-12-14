@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HierarchicalDAEW: Domain-Aware Edge-Weighted Graph Convolution with Evidential Uncertainty for Multi-Section Spatial Gene Expression Prediction from H&amp;E Histology](https://arxiv.org/abs/2607.20896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Rank Aggregation: A Unified Framework for Conformal Prediction](https://arxiv.org/abs/2612.14238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchy-Aware Supervised Uncertainty Estimation for Black-box LLM Taxonomic Reasoning](https://arxiv.org/abs/2608.22839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Higgs boson pair production in HEFT and SMEFT: NLO QCD cross sections as functions of Wilson coefficients](https://arxiv.org/abs/2612.11206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Multi-Agent Framework for Audit Risk Assessment with Explicit Uncertainty and Evidence Conflict Modeling](https://doi.org/10.1145/3844275.3844321) | 2026 | Proceedings of the  2nd International Conference on Artificial Intelligence and Digital Finance | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Channel Feature Fusion and Monte Carlo Dropout for Uncertainty-Aware Diabetic Retinopathy Grading](https://arxiv.org/abs/2608.15234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi‐Criteria Dynamic Weighting for Batch Mode Active Learning in Aero‐Engine Remaining Useful Life Prediction](https://doi.org/10.1002/qre.70549) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
-| [Multi-Decadal Effective Decline of Chlordecone in Martinique Soils: Bayesian Inference from Left-Censored Monitoring Data](https://doi.org/10.1016/j.envpol.2026.129598) | 2026 | Environmental Pollution | — | — | Metadata verified | metadata_api |

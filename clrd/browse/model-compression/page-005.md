@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HiPP-Prune: Hierarchical Preference-Conditioned Structured Pruning for Vision-Language Models](https://arxiv.org/abs/2603.06270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HKD-ACPA: Heterogeneous Knowledge Distillation Adversarial Cyber-Physical Attacks in Power Grids](https://arxiv.org/abs/2611.29418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HME-PFD: Heterogeneous Mixture-of-Experts Privileged Feature Distillation](https://arxiv.org/abs/2611.29094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HOPE: Hessian-Optimized Structured Pruning of LLMs for Efficient Inference](https://openreview.net/forum?id=YlMvm5k5Vv) | 2026 | TMLR | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [MedCore: Boundary-Preserving Medical Core Pruning for MedSAM](https://arxiv.org/abs/2605.13688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedThink: Enhancing Diagnostic Accuracy in Small Models via Teacher-Guided Reasoning Correction](https://arxiv.org/abs/2605.08094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedTimeQ: Query-guided fusion of time-series foundation models and LLMs for multi-lead ECG classification](https://arxiv.org/abs/2611.29690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meeting SLOs, Slashing Hours: Automated Enterprise LLM Optimization with OptiKIT](https://arxiv.org/abs/2601.20408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

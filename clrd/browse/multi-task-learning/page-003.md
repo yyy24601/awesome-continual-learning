@@ -4,6 +4,24 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Encoder-Sharing Hierarchical Federated Multi-Task Learning for VANETs](https://arxiv.org/abs/2609.36157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [End-to-End Fairness Optimization with Fair Decision-Focused Learning](https://arxiv.org/abs/2607.29441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enerzyme: A Framework for Efficient Training of Reactive Neural Network Potentials for Enzyme Catalysis with Application to Methyltransferases](https://arxiv.org/abs/2607.01362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Multi-Corpus Training in SSL-Based Anti-Spoofing Models: Domain-Invariant Feature Extraction](https://arxiv.org/abs/2603.18657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Science Classroom Discourse Analysis through Joint Multi-Task Learning for Reasoning-Component Classification](https://arxiv.org/abs/2604.21137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Equitable Multi-Task Learning for AI-RANs](https://doi.org/10.1109/icc59461.2026.11587793) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Essential Subspace Merging for Multi-Task Learning](https://arxiv.org/abs/2606.19164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EvoSkillRec: Skill-Genome Evolution for Recommender Architecture Discovery](https://arxiv.org/abs/2609.34552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exascale Multi-Task Graph Foundation Models for Imbalanced, Multi-Fidelity Atomistic Data](https://arxiv.org/abs/2604.15380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainability by Design: Structured Kolmogorov-Arnold Networks over Probabilistic Attributes for Speech Deepfake Source Tracing](https://doi.org/10.2139/ssrn.7170780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainable and Generalisable LLM-based Cognitive Decline Detection with Spontaneous Speech](https://arxiv.org/abs/2609.34217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainable Multi-Task Retinal Imaging Reveals Microvascular Signals for Systemic Risk Stratification in Type 2 Diabetes: A Pilot Study](https://arxiv.org/abs/2605.24913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FAAR: Efficient Frequency-Aware Multi-Task Fine-Tuning via Automatic Rank Selection](https://arxiv.org/abs/2603.20403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fair-Eye Net: A Fair, Trustworthy, Multimodal Integrated Glaucoma Full Chain AI System](https://arxiv.org/abs/2601.18464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Multi-Task Learning for Bladder Tumor Segmentation and MIBC Classification Using a Hybrid CNN-Transformer Architecture](https://arxiv.org/abs/2608.30458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedMust: Semi-supervised Multi-task Student-Teacher Federated Learning for Multi-organ CT Segmentation](https://arxiv.org/abs/2609.24627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feed m Birds with One Scone: Accelerating Multi-task Gradient Balancing via Bi-level Optimization](https://arxiv.org/abs/2603.07389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Few-shot Multi-Task Learning of Linear Invariant Features with Meta Subspace Pursuit](https://doi.org/10.4208/csiam-am.so-2024-0040) | 2026 | CSIAM Transactions on Applied Mathematics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FiLMMeD: Feature-wise Linear Modulation for Cross-Problem Multi-Depot Vehicle Routing](https://arxiv.org/abs/2604.28102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finch: Toxicity Dose Response Curve Prediction of Chemical Compounds and Mixtures](https://arxiv.org/abs/2608.23821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-Tuning a Large Vision-Language Model for Artwork&#x27;s Scoring and Critique](https://arxiv.org/abs/2602.13306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -186,21 +204,3 @@
 | [Semimage: HSV-Based Semantic Image Encoding for Disentangled Text Representation](https://doi.org/10.1109/icwr69602.2026.11513363) | 2026 | 12th International Conference on Web Research (ICWR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Semi-Supervised Multi-Task Learning for Interpretable Quality As- sessment of Fundus Images](https://doi.org/10.1016/j.bspc.2025.109167) | 2026 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SFT Conflicts, RL Coexists: A Theoretical and Empirical Analysis of Multi-Task Learning for LLMs](https://arxiv.org/abs/2608.03573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shared Representation for 3D Pose Estimation, Action Classification, and Progress Prediction from Tactile Signals](https://arxiv.org/abs/2603.25906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SharedXNet integrates cross-task attention for simultaneous disease classification and lesion detection in chest X-rays](https://doi.org/10.1038/s41598-026-82487-6) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
-| [Sharpness-Aware Minimization for Generalized Embedding Learning in Federated Recommendation](https://doi.org/10.1145/3774904.3792579) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Short-Term Three-Phase Voltage Forecasting with EVD-Guided Multi-Task Mixture-of-Experts](https://doi.org/10.3390/en19246021) | 2026 | Energies | — | — | Metadata verified | metadata_api |
-| [SMART: A Spectral Transfer Approach to Multi-Task Learning](https://arxiv.org/abs/2604.20161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spatial Multi-Task Learning for Breast Cancer Molecular Subtype Prediction from Single-Phase DCE-MRI](https://arxiv.org/abs/2601.07001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spatio-Temporal Uncertainty-Modulated Physics-Informed Neural Networks for Solving Hyperbolic Conservation Laws with Strong Shocks](https://doi.org/10.1016/j.enganabound.2026.106971) | 2026 | Engineering Analysis with Boundary Elements | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [STProtein: predicting spatial protein expression from multi-omics data](https://arxiv.org/abs/2602.05811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structure-Aware Graph Multi-Task Learning for Dynamic Sparse OD Demand Prediction](https://arxiv.org/abs/2606.21022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SUM: Unified Geometric Surgery on Spatio-Temporal Adaptation Vectors for Federated Class Incremental Learning](https://arxiv.org/abs/2607.19384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SurGPT: A Multi-Task Foundation Model for Robotic Surgical Skills Assessment and Gesture Recognition](https://arxiv.org/abs/2610.25426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Syntax Without Semantics: Teaching Large Language Models to Code in an Unseen Language](https://arxiv.org/abs/2605.15607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TabPFN-MT: A Natively Multitask In-Context Learner for Tabular Data](https://arxiv.org/abs/2605.20234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-Aware LoRA Adapter Composition via Similarity Retrieval in Vector Databases](https://arxiv.org/abs/2602.21222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-Blind No MORE: Multi-Task Information Flow in Unified Ranking Backbones](https://doi.org/10.1145/3799682.3840113) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Task-Routed Mixture-of-Experts with Cognitive Appraisal for Implicit Sentiment Analysis](https://arxiv.org/abs/2605.20916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task Specialization Fine-Tuning for Contextual Reinforcement Learning](https://arxiv.org/abs/2608.17180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-Specific Feature Fusion Method for Multi-Task Affective Behavior Analysis](https://arxiv.org/abs/2607.13986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

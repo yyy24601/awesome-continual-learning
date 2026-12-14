@@ -4,17 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Redundancy Regulation for Balanced Multimodal Information Refinement](https://arxiv.org/abs/2511.13755) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Data-driven Approach to Industrial Process Analysis and Quality Assurance in Steel Manufacturing Company Using Machine Learning Techniques](https://doi.org/10.1109/icspis68676.2025.11551711) | 2025 | 11th International Conference on Signal Processing and Intelligent Systems (ICSPIS) | — | — | Metadata verified | metadata_api |
+| [Addressing Noise and Stochasticity in Fraud Detection for Service Networks](https://arxiv.org/abs/2505.00946) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Deep Bayesian Nonparametric Framework for Robust Mutual Information Estimation](https://arxiv.org/abs/2503.08902) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Dual Approach for Hierarchical Information-Theoretic Tree Abstractions](https://arxiv.org/abs/2512.01985) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Generalized Information Bottleneck Theory of Deep Learning](https://arxiv.org/abs/2509.26327) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AIF-SFDA: Autonomous Information Filter-driven Source-Free Domain Adaptation for Medical Image Segmentation](https://arxiv.org/abs/2501.03074) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Aligning Task- and Reconstruction-Oriented Communications for Edge Intelligence](https://arxiv.org/abs/2502.15472) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Neural Difference-of-Entropies Estimator for Mutual Information](https://arxiv.org/abs/2502.13085) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Information Bottleneck Asset Pricing Model](https://arxiv.org/abs/2507.23218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Information-Theoretic Framework for Feature Construction in Out-of-Distribution Detection](https://arxiv.org/abs/2506.14194) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Information-Theoretic Framework for Robust Large Language Model Editing](https://arxiv.org/abs/2512.16227) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Non-Monotonic Relationship: An Empirical Analysis of Hybrid Quantum Classifiers for Unseen Ransomware Detection](https://arxiv.org/abs/2509.07924) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Pluggable Multi-Task Learning Framework for Sentiment-Aware Financial Relation Extraction](https://arxiv.org/abs/2506.12452) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Two-Phase Perspective on Deep Learning Dynamics](https://doi.org/10.1103/3l3p-vkf2) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Variational Approach for Mitigating Entity Bias in Relation Extraction](https://arxiv.org/abs/2506.11381) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Fidelity and Plasticity: Aligning Mixed-Precision Fine-Tuning with Linguistic Hierarchies](https://arxiv.org/abs/2505.03802) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiVM: Accurate Binarized Neural Network for Efficient Video Matting](https://arxiv.org/abs/2507.04456) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BMFM-RNA: whole-cell expression decoding improves transcriptomic foundation models](https://arxiv.org/abs/2506.14861) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

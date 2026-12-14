@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Optimal Rates for Learning with Monotone Adversaries](https://arxiv.org/abs/2608.06337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal Regret for Communication-Efficient Decentralized Online Learning](https://arxiv.org/abs/2610.38334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal Regret for Online Market Making with Limit Order Book](https://arxiv.org/abs/2610.09691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal training-conditional regret for online conformal prediction](https://arxiv.org/abs/2602.16537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimistic Online Learning for Coding Agents with Aggregate Feedback](https://arxiv.org/abs/2611.30405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimization-Free Constrained Control with Guaranteed Recursive Feasibility: A CBF-Based Reference Governor Approach](https://arxiv.org/abs/2604.04001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimizing Digital Therapeutic Interventions: Online Learning under Endogenous Adherence](https://arxiv.org/abs/2605.24261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Oracle-Efficient and Parameter-Free Agnostic Smoothed Online Learning](https://arxiv.org/abs/2610.10499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Oracle Noise: Faster Semantic Spherical Alignment for Interpretable Latent Optimization](https://doi.org/10.1145/3767308.3832557) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [OrcaRouter: A Production-Oriented LLM Router with Hybrid Offline-Online Learning](https://arxiv.org/abs/2605.30736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OSIL: Learning Offline Safe Imitation Policies with Safety Inferred from Non-preferred Trajectories](https://arxiv.org/abs/2602.11018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PAC Learning to Sample: On Computational Aspects of Language Generation](https://arxiv.org/abs/2611.33464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Robust MPPI for Safe Online Learning of Unknown Parameters](https://doi.org/10.1109/lra.2026.3662531) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Parameter Update Laws for Adaptive Control with Affine Equality Parameter Constraints](https://arxiv.org/abs/2602.18376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Partial Feedback Online Learning](https://arxiv.org/abs/2601.21462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Partially Lazy Gradient Descent for Smoothed Online Learning](https://arxiv.org/abs/2601.15984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Participation-Sensitive Convergence and the Fragment First, Converge Later Pattern in Asynchronous Online Learning: A Topological Analysis Across 22 OULAD Courses](https://arxiv.org/abs/2610.01738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [Towards Online Adaptive LLM-based Semantic Filtering](https://arxiv.org/abs/2611.24518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Online Malware Detection using Process Resource Utilization Metrics](https://doi.org/10.1109/saner67736.2026.00077) | 2026 | IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Tracking in a Pneumatic Soft Robot with Learned Koopman Controllers: An Experimental Comparison](https://arxiv.org/abs/2612.09952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Training with (Swap) Regret Loss in a Single-Layer Self-Attention Model: A Case Study on the Probability Simplex](https://arxiv.org/abs/2607.23333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trajectory Optimization for Unknown Maneuvering Target Tracking with Bearing-only Measurements](https://doi.org/10.1016/j.oceaneng.2025.123308) | 2026 | Ocean Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Trajectory-Triggered Sparse Collaborative Decoding](https://arxiv.org/abs/2610.23613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning Approach to Predicting Operating Conditions During Wind Tunnel Tests](https://doi.org/10.2514/1.j066225) | 2026 | AIAA Journal | — | — | Metadata verified | metadata_api |
-| [TRIAGE: Three-level Routing and Intelligent Agent Guidance for Efficient Execution](https://arxiv.org/abs/2609.01428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trivium: Temporal Regret as a First-Class Objective for Causal-Memory Controllers](https://arxiv.org/abs/2606.04421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tropical Gaussian Anticoncentration: Optimal Instance-Dependent Bounds for Online Learning in Extensive-Form Games](https://arxiv.org/abs/2611.11877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Truthful Reverse Auctions for Adaptive Selection via Contextual Multi-Armed Bandits](https://arxiv.org/abs/2602.14476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [tttLRM: Test-Time Training for Long Context and Autoregressive 3D Reconstruction](https://arxiv.org/abs/2602.20160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tube-Based Robust Data-Driven Predictive Control for Linear Time-Invariant Systems](https://arxiv.org/abs/2604.15252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TwinBridge: Digital Twin-Driven Policy and Reward Transfer for Real-World Reinforcement Learning in Laboratory Robotics](https://arxiv.org/abs/2611.06442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TwinLoop: Simulation-in-the-Loop Digital Twins for Online Multi-Agent Reinforcement Learning](https://doi.org/10.1109/mdm71479.2026.00092) | 2026 | 27th IEEE International Conference on Mobile Data Management (MDM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [UniFlow-RS: Unified Generative Prediction for Heterogeneous Remote-Sensing Tasks](https://arxiv.org/abs/2611.14281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Universal Decision Learners](https://arxiv.org/abs/2605.30694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Convex extensions and optimal transport](https://hal.science/hal-05413245) | 2026 | HAL | — | — | Metadata verified | metadata_api |
 | [Convex Potential Learning for Optimal Transport Between Medical Images](https://arxiv.org/abs/2610.37844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convex Relaxations for the Optimization of Markov Processes](https://arxiv.org/abs/2607.09423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Copulas farthest from independence in quadratic Wasserstein distance](https://arxiv.org/abs/2609.23940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Exponential convergence of Sinkhorn algorithm for entropy martingale optimal transport](https://arxiv.org/abs/2609.18850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exponential Convergence of the Sinkhorn Algorithm for the Schrödinger Bridge with Regime Switching](https://arxiv.org/abs/2607.19176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Extension of coupling via the Projection of Optimal Transport](https://arxiv.org/abs/2603.27535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FADA: Accessible fetal ultrasound interpretation and annotation with a selectively distilled unified vision-language model](https://arxiv.org/abs/2606.11106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CAROL: Context-Aware Online Learning for Fuzzer Scheduling](https://arxiv.org/abs/2609.06772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal Online Learning of Safe Regions in Cloud Radio Access Networks](https://arxiv.org/abs/2602.05280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CHANGING LEARNING STYLES IN THE DIGITAL AGE: TRENDS, PREFERENCES, AND IMPLICATIONS FOR HIGHER EDUCATION](https://doi.org/10.66582/ckw6mp31) | 2026 | ШИХИХУТУГ СЭТГҮҮЛ | — | — | Metadata verified | metadata_api |
+| [Characterizing Online and Private Learnability under Distributional Constraints via Generalized Smoothness](https://arxiv.org/abs/2602.20585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CheckDistill: Adaptive Checklist Distillation for Efficient Distributional Reward Modeling in Image Editing](https://arxiv.org/abs/2610.26740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CIVA: Critic-Induced Value-Subspace Attacks on Visual World-Model Agents](https://arxiv.org/abs/2608.21114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLaaS: Continual learning as a service for sample efficient online learning](https://arxiv.org/abs/2606.05559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLASP: An online learning algorithm for Convex Losses And Squared Penalties](https://arxiv.org/abs/2601.16072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Closed-form Action Projection for Constrained World Model Planning in Robotics](https://arxiv.org/abs/2611.38921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Co-Designing Digital Humans for Online Learning: A Framework for Human-AI Pedagogical Integration](https://doi.org/10.1007/978-3-032-30784-2_34) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [COEVO: Co-Evolving Context and Parameters for Recursive Self-Improvement](https://arxiv.org/abs/2609.33398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cogentic: Multi-Agent Orchestration for Automated Proof Discovery](https://arxiv.org/abs/2609.40324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [COIN-GP: Cooperative Online Learning in Networked Distributed Systems with Partial Measurements via Gaussian Process Regression](https://arxiv.org/abs/2609.20598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cold-Start Pricing of LLM Services under Two-Sided Learning](https://arxiv.org/abs/2611.03199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ColorFM: An Optimization-to-Learning Framework for Color Transfer via Flow Matching](https://arxiv.org/abs/2607.07119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Combinatorial Allocation Bandits with Nonlinear Arm Utility](https://arxiv.org/abs/2603.07005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compositional Online Learning for Multi-Objective System Co-Design](https://arxiv.org/abs/2604.22624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [Integrating a one-dimensional convolutional neural network with nonlinear model predictive control for slug flow modeling and control](https://arxiv.org/abs/2611.28023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interactive Distributionally Robust Multi-Agent Learning with General Function Approximation](https://arxiv.org/abs/2609.32048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Exercise Recommendation through Stochastic Control](https://arxiv.org/abs/2612.07250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Introduction](https://doi.org/10.4324/9781003623601-2) | 2026 | Routledge eBooks | — | — | Metadata verified | metadata_api |
-| [INTRODUCTION TO MACHINE LEARNING AND ITS APPLICATIONS](https://doi.org/10.58532/nbennuramls2b8p2c3) | 2026 | Iterative International Publishers eBooks | — | — | Metadata verified | metadata_api |
-| [IPD: Iterative-Prompt Distillation for Online Domain Adaptation](https://arxiv.org/abs/2612.10844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ISO 17025 Internal Auditor Training: Building Laboratory Auditing Skills in Australia](https://doi.org/10.5281/zenodo.25088126) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Jailbreaking for the Average Jane: Choosing Optimal Jailbreaks via Bandit Algorithms for Automatically Enhanced Queries](https://arxiv.org/abs/2606.26936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Angle Estimation with Customized Wristband Based on Online Incremental Learning](https://arxiv.org/abs/2605.29771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Movable Antenna Positioning and Precoding for ISAC via a Two-Timescale Model-Based GNN](https://arxiv.org/abs/2611.19178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JOVE: Joint Execution and Verification for Resource-Aware LLM Task Graphs](https://arxiv.org/abs/2610.03296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Kairos: Numerically Robust News Recommendation under Item Cold-Start via Cholesky-based LinUCB](https://doi.org/10.18420/skill2026_03) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KAN-Koopman Based Rapid Detection Of Battery Thermal Anomalies With Diagnostics Guarantees](https://arxiv.org/abs/2602.21155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Koopman-based NMPC for Virtually Coupled Train Control System](https://arxiv.org/abs/2606.11858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Koopman-Based Robust Model Predictive Control for Nonlinear Systems with Stochastic Intermittent Measurements](https://arxiv.org/abs/2609.02079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Koopman Model-Based Reinforcement Learning](https://arxiv.org/abs/2611.14186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [K-prop: Deep Online Learning by Backpropagating Temporal Kernels](https://arxiv.org/abs/2611.12530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
