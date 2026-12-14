@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Revisiting Compositionality in Dual-Encoder Vision-Language Models: The Role of Inference](https://arxiv.org/abs/2604.11496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Over-refusal in Safety-aligned Large Language Models: A Representation and Optimization Perspective](https://arxiv.org/abs/2610.39802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Triplet Contrastive Learning for 3D Shape Understanding](https://arxiv.org/abs/2610.19519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rhamba: Region-Aware Hybrid Attention-Mamba Framework for Self-Supervised Learning in Resting-State fMRI](https://doi.org/10.1016/j.compbiomed.2026.111941) | 2026 | Computers in Biology and Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Stabilizing Neural-to-Image Retrieval with Frequency-Domain Priors and Adaptive Supervision](https://arxiv.org/abs/2611.24163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Staged Contrastive Pretraining of Heterogeneous Pathology Cohorts: Aligning H&amp;E with IHC, Transcriptomics, and Proteomics](https://arxiv.org/abs/2611.37768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Standalone DINOv3 for Training-Free Open-Vocabulary Semantic Segmentation in Remote Sensing](https://arxiv.org/abs/2608.03023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StarCLR: Contrastive Learning Representation for Astronomical Light Curves](https://doi.org/10.3847/1538-4357/ae64ef) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

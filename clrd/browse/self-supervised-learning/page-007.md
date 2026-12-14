@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GMS-CAVP: Improving Audio-Video Correspondence with Multi-Scale Contrastive and Generative Pretraining](https://arxiv.org/abs/2601.19606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GPA-VGGT:Adapting VGGT to Large Scale Localization by Self-Supervised Learning with Geometry and Physics Aware Loss](https://doi.org/10.1145/3767308.3835672) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GP-DHT: A Dual-Head Transformer with Contras-tive Learning for Predicting Gene Regulatory Rela-tionships across Species from Single-Cell Data](https://arxiv.org/abs/2601.10995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient based Severity Labeling for Biomarker Classification in OCT](https://arxiv.org/abs/2602.19907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Leveraging Contrastive Learning for a Similarity-Guided Tampered Document Data Generation Pipeline](https://arxiv.org/abs/2602.17322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging unlabelled data for generalizable neural population decoding](https://arxiv.org/abs/2607.14086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LeVLJEPA: End-to-End Vision-Language Pretraining Without Negatives](https://arxiv.org/abs/2607.00784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lexical Tone is Hard to Quantize: Probing Discrete Speech Units in Mandarin and Yorùbá](https://doi.org/10.21437/speechprosody.2026-8) | 2026 | Speech Prosody | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

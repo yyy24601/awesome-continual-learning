@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RFPrompt: Prompt-Based Expert Adaptation of the Large Wireless Model for Modulation Classification](https://arxiv.org/abs/2605.03279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RGB-Pointmap Pretraining for Unified 3D Scene Understanding](https://arxiv.org/abs/2604.02546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rhamba: Region-Aware Hybrid Attention-Mamba Framework for Self-Supervised Learning in Resting-State fMRI](https://doi.org/10.1016/j.compbiomed.2026.111941) | 2026 | Computers in Biology and Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [RiemannGL: Riemannian Geometry Changes Graph Deep Learning](https://arxiv.org/abs/2602.10982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RiT: Vanilla Diffusion Transformers Suffice in Representation Space](https://arxiv.org/abs/2605.21981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RL-BioAug: Label-Efficient Reinforcement Learning for Self-Supervised EEG Representation Learning](https://arxiv.org/abs/2601.13964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RNDP-MAE: Multi-scale Contrastive 3D Representation Learning from Point Clouds and RGB-D Images with Masked Autoencoders](https://arxiv.org/abs/2612.05486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Tensorized Automata: Algebraically Informed Representation Learning for Sequential Decision Making](https://arxiv.org/abs/2611.21514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TerraFlow: Multimodal, Multitemporal Representation Learning for Earth Observation](https://arxiv.org/abs/2603.12762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test-Time Selective Adaptation for Cross-Modal UAV Object Tracking with Token Shift](https://arxiv.org/abs/2611.15059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Text-Phase Synergy Network with Dual Priors for Unsupervised Cross-Domain Image Retrieval](https://arxiv.org/abs/2603.12711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [T-Gated Adapter: A Lightweight Temporal Adapter for Vision-Language Medical Segmentation](https://arxiv.org/abs/2604.08167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The 2nd EReL@MIR Workshop on Efficient Representation Learning for Multimodal Information Retrieval](https://arxiv.org/abs/2605.26941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Amplifying Mirror: Locating and Steering the Partisan Direction inside a Large Language Model](https://arxiv.org/abs/2606.08792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

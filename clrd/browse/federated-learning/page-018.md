@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Substra: a framework for privacy-preserving, traceable and collaborative Machine Learning](https://arxiv.org/abs/1910.11567) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Non-IID Data Quagmire of Decentralized Machine Learning](https://arxiv.org/abs/1910.00189) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [The Tradeoff Between Privacy and Accuracy in Anomaly Detection Using Federated XGBoost](https://arxiv.org/abs/1907.07157) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tighter Theory for Local SGD on Identical and Heterogeneous Data](https://arxiv.org/abs/1909.04746) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward an Automated Auction Framework for Wireless Federated Learning Services Market](https://arxiv.org/abs/1912.06370) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Deep Federated Defenses Against Malware in Cloud Ecosystems](https://arxiv.org/abs/1912.12370) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Towards Effective Device-Aware Federated Learning](https://arxiv.org/abs/1908.07420) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Fair and Privacy-Preserving Federated Deep Models](https://arxiv.org/abs/1906.01167) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Federated Graph Learning for Collaborative Financial Crimes Detection](https://arxiv.org/abs/1909.12946) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Federated Learning at Scale: System Design](https://arxiv.org/abs/1902.01046) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Two-stage Federated Phenotyping and Patient Representation Learning](https://arxiv.org/abs/1908.05596) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Federated Multi-Task Learning](https://arxiv.org/abs/1906.06268) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Information-Theoretic Bounds on the Generalization Error and Privacy Leakage in Federated Learning. 2020-05-05](https://arxiv.org/abs/2005.02503) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Intermittent Pulling with Local Compensation for Communication-Efficient Federated Learning. 2020-01-22](https://arxiv.org/abs/2001.08277) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Inverting Gradients - How easy is it to break privacy in federated learning? 2020-03-31](https://arxiv.org/abs/2003.14053) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [LDP-Fed: Federated Learning with Local Differential Privacy. EdgeSys 2020. 2020-04-01](https://arxiv.org/abs/2006.03637) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Learning to Detect Malicious Clients for Robust Federated Learning. 2020-02-01](https://arxiv.org/abs/2002.00211) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Learn to Forget: User-Level Memorization Elimination in Federated Learning. 2020-03-24](https://arxiv.org/abs/2003.10933) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Life Long Learning: FedFMC: Sequential Efficient Federated Learning on Non-iid Data. 2020](https://arxiv.org/abs/2006.10937) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [LoAdaBoost:Loss-Based AdaBoost Federated Machine Learning on medical Data](https://arxiv.org/abs/1811.12629) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Local Differential Privacy based Federated Learning for Internet of Things. 2020-04-09](https://arxiv.org/abs/2004.08856) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [(&#42;) Local Model Poisoning Attacks to Byzantine-Robust Federated Learning. 2019-11-26](https://arxiv.org/abs/1911.11815) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [MD-GAN: Multi-Discriminator Generative Adversarial Networks for Distributed Datasets. 2018-11-09](https://arxiv.org/abs/1811.03850) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Mitigating Sybils in Federated Learning Poisoning. 2018-08-14. RAID 2020](https://arxiv.org/abs/1808.04866) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

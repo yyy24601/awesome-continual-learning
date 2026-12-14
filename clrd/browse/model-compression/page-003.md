@@ -52,6 +52,7 @@
 | [Compact SO(3) Equivariant Atomistic Foundation Models via Structural Pruning](https://arxiv.org/abs/2605.08885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compatibility-Conditioned Policy Preservation for Continual Vision-Language-Action Learning](https://arxiv.org/abs/2611.38725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compete Then Collaborate: Frontier AI Teachers Build a Verifiable Curriculum to Improve a Coding Student Beyond Imitation](https://arxiv.org/abs/2607.08255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Complexity-aware Training of Deep Neural Networks for Optimal Structure Discovery](https://doi.org/10.1145/3838716) | 2026 | ACM Transactions on Probabilistic Machine Learning | — | — | Metadata verified | metadata_api |
 | [Complexity Horizons of Compressed Models in Analog Circuit Analysis](https://arxiv.org/abs/2605.02285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ComplianceNLP: Knowledge-Graph-Augmented RAG for Multi-Framework Regulatory Gap Detection](https://arxiv.org/abs/2604.23585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Component-Aware Pruning Framework for Neural Network Controllers via Gradient-Based Importance Estimation](https://arxiv.org/abs/2601.19794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Does Representation Matching Make Refusal Harder to Ablate? A Controlled Study of Iterated Linear Attacks](https://arxiv.org/abs/2611.38228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does Slightly Mean Somewhat? Measuring Vague Intensity Words in LLM Numeric Actions](https://arxiv.org/abs/2605.21827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do LLMs Share Human-Like Biases? Causal Reasoning Under Prior Knowledge, Irrelevant Context, and Varying Compute Budgets](https://arxiv.org/abs/2602.02983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Aware Pruning: Sparsity and Domain Generalization via Regularized Probabilistic Masking](https://arxiv.org/abs/2608.08624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LiDAR Remote Sensing Meets Weak Supervision: Concepts, Methods, and Perspectives](https://doi.org/10.1016/j.isprsjprs.2026.03.004) | 2026 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Light Entropic Optimal Transport on Riemannian Manifolds](https://arxiv.org/abs/2610.03085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Light-FMP: Lightweight Feature and Model Pruning for Enhanced Deep Recommender Systems](https://arxiv.org/abs/2605.06441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight Adaptation of EEG Foundation Models for Stroke Motor Imagery Decoding: Domain Shift and Subject-Level Robustness](https://arxiv.org/abs/2609.00282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linnaeus: A Hierarchical, Multi-Label Framework for Autonomous System Classification](https://arxiv.org/abs/2603.13649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM4EHR: Aligning Clinical Time Series with Medical Event Sequences via Large Language Models](https://arxiv.org/abs/2607.15447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Reliable Neural Collapse Approximation for Open-World Test-Time Adaptation](https://arxiv.org/abs/2608.19890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReMaD: Tuning-free Domain Adaptation for Classification and Out-of-Distribution Detection](https://arxiv.org/abs/2610.05718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RePer-360: Releasing Perspective Priors for 360$^\circ$ Depth Estimation via Self-Modulation](https://arxiv.org/abs/2603.05999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RESCAST-100K: A Comprehensive Dataset for Cross-Domain Residential Load and Indoor Temperature Forecasting](https://arxiv.org/abs/2606.02852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Residual Expert Routing for Text-Only Domain Adaptation of Factorized Transducer ASR](https://arxiv.org/abs/2610.32637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Residual SODAP: Residual Self-Organizing Domain-Adaptive Prompting with Structural Knowledge Preservation for Continual Learning](https://arxiv.org/abs/2603.12816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

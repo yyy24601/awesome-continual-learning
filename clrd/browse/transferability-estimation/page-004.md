@@ -140,6 +140,7 @@
 | [Beyond Knowledge Silos: Task Fingerprinting for Democratization of Medical Imaging AI](https://arxiv.org/abs/2412.08763) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Mud: Datasets and Benchmarks for Computer Vision in Off-Road Racing](https://arxiv.org/abs/2402.08025) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Brain MRI detection by Sematic Segmentation models- Transfer Learning approach](https://arxiv.org/abs/2405.14886) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridge the Modality and Capability Gaps in Vision-Language Model Selection](https://arxiv.org/abs/2403.13797) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Class-based Subset Selection for Transfer Learning under Extreme Label Shift](https://arxiv.org/abs/2501.00162) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoLe and LYS at BioASQ MESINESP8 Task: similarity based descriptor assignment in Spanish](https://arxiv.org/abs/2402.01916) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Behavioral Credit Modeling: transferability from private to central data](https://arxiv.org/abs/2401.09778) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,6 +188,7 @@
 | [Step-wise Distribution Alignment Guided Style Prompt Tuning for Source-free Cross-domain Few-shot Learning](https://arxiv.org/abs/2411.10070) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Aware Harmony Multi-Task Decision Transformer for Offline Reinforcement Learning](https://arxiv.org/abs/2411.01146) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TextMachina: Seamless Generation of Machine-Generated Text Datasets](https://doi.org/10.1016/j.procs.2024.09.462) | 2024 | Procedia Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [The Inter-Intra Modal Measure: A Predictive Lens on Fine-Tuning Outcomes in Vision-Language Models](https://arxiv.org/abs/2407.15731) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Theoretical Insights into Overparameterized Models in Multi-Task and Replay-Based Continual Learning](https://arxiv.org/abs/2408.16939) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Assessing the Synthetic-to-Measured Adversarial Vulnerability of SAR ATR](https://doi.org/10.1016/j.isprsjprs.2024.06.004) | 2024 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Automated Knowledge Transfer in Evolutionary Multitasking via Large Language Models](https://arxiv.org/abs/2409.04270) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [What is the Right Notion of Distance between Predict-then-Optimize Tasks?](https://arxiv.org/abs/2409.06997) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Which Model to Transfer? A Survey on Transferability Estimation](https://arxiv.org/abs/2402.15231) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accordion: A Communication-Aware Machine Learning Framework for Next Generation Networks](https://doi.org/10.1109/mcom.001.2200358) | 2023 | IEEE Communications Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [AC-Norm: Effective Tuning for Medical Image Analysis via Affine Collaborative Normalization](https://arxiv.org/abs/2307.15282) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Cross-institutional Evaluation on Breast Cancer Phenotyping NLP Algorithms on Electronic Health Records](https://doi.org/10.1016/j.csbj.2023.08.018) | 2023 | Computational and Structural Biotechnology Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

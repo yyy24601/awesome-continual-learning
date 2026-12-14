@@ -4,6 +4,26 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Transformer-Based Multipath Congestion Control: A Decoupled Approach for Wireless Uplinks](https://arxiv.org/abs/2603.04550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transformer-Based Reinforcement Learning for Autonomous Orbital Collision Avoidance in Partially Observable Environments](https://arxiv.org/abs/2602.06088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TranslateGemma Technical Report](https://arxiv.org/abs/2601.09012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TreeAdv: Tree-Structured Advantage Redistribution for Group-Based RL](https://arxiv.org/abs/2601.03703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TRE: Encouraging Exploration in the Trust Region](https://arxiv.org/abs/2602.03635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TRUER: Test-Time Reward Correction Using an Error-Aware Rectifier for Reinforcement Learning](https://arxiv.org/abs/2611.13714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Truncated Step-Level Sampling with Process Rewards for Retrieval-Augmented Reasoning](https://arxiv.org/abs/2602.23440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trust, Don&#x27;t Trust, or Flip: Robust Preference-Based Reinforcement Learning with Multi-Expert Feedback](https://arxiv.org/abs/2601.18751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TSC: Topology-Conditioned Stackelberg Coordination for Multi-Agent Reinforcement Learning in Interactive Driving](https://arxiv.org/abs/2602.23896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TSR: Trajectory-Search Rollouts for Multi-Turn RL of LLM Agents](https://arxiv.org/abs/2602.11767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TSSR: Two-Stage Swap-Reward-Driven Reinforcement Learning for Character-Level SMILES Generation](https://arxiv.org/abs/2601.04521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [T$^\star$: Progressive Block Scaling for Masked Diffusion Language Models Through Trajectory Aware Reinforcement Learning](https://arxiv.org/abs/2601.11214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Turning Multi-Agent Communication into Token-Level Credit with On Policy Self Distillation](https://arxiv.org/abs/2611.16206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TwinRL: Digital Twin-Driven Reinforcement Learning for Real-World Robotic Manipulation](https://doi.org/10.1145/3767308.3835436) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Two-Bridge: Exclusive Objectives and Extended Horizon StarCraft II Benchmark](https://arxiv.org/abs/2603.06608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two-Layer Reinforcement Learning-Assisted Joint Beamforming and Trajectory Optimization for Multi-UAV Downlink Communications](https://arxiv.org/abs/2601.12659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Two-Stage Active Distribution Network Voltage Control via LLM-RL Collaboration: A Hybrid Knowledge-Data-Driven Approach](https://doi.org/10.1109/tsg.2026.3710392) | 2026 | IEEE Transactions on Smart Grid | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [UAV-Assisted Joint Data Collection and Wireless Power Transfer for Batteryless Sensor Networks](https://doi.org/10.1109/wcnc65185.2026.11555180) | 2026 | IEEE Wireless Communications and Networking Conference (WCNC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [UAV Trajectory Optimization via Improved Noisy Deep Q-Network](https://arxiv.org/abs/2602.05644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UI-Mem: Self-Evolving Experience Memory for Online Reinforcement Learning in Mobile GUI Agents](https://arxiv.org/abs/2602.05832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UI-Venus-1.5 Technical Report](https://arxiv.org/abs/2602.09082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UltraLogic: Enhancing LLM Reasoning through Large-Scale Data Synthesis and Bipolar Float Reward](https://arxiv.org/abs/2601.03205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Hybrid Offline Reinforcement Learning with Online Action Selection Enabled by Sparse Gaussian-Process Critics](https://arxiv.org/abs/2611.14374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -184,23 +204,3 @@
 | [PathNet: Evolution Channels Gradient Descent in Super Neural Networks](https://arxiv.org/abs/1701.08734) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Progressive Growing of GANs for Improved Quality, Stability, and Variation](https://arxiv.org/abs/1710.10196) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Proximal Policy Optimization Algorithms](https://arxiv.org/abs/1707.06347) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Time-Contrastive Networks: Self-Supervised Learning from Video](https://arxiv.org/abs/1704.06888) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An overview of gradient descent optimization algorithms](https://arxiv.org/abs/1609.04747) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Densely Connected Convolutional Networks](https://arxiv.org/abs/1608.06993) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fully Convolutional Instance-aware Semantic Segmentation](https://arxiv.org/abs/1611.07709) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Xception: Deep Learning with Depthwise Separable Convolutions](https://arxiv.org/abs/1610.02357) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Neural Algorithm of Artistic Style](https://arxiv.org/abs/1508.06576) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Continuous control with deep reinforcement learning](https://arxiv.org/abs/1509.02971) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Reinforcement Learning with Double Q-learning](https://arxiv.org/abs/1509.06461) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incentivizing Exploration In Reinforcement Learning With Deep Predictive Models](https://arxiv.org/abs/1507.00814) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Policy Distillation](https://arxiv.org/abs/1511.06295) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prioritized Experience Replay](https://arxiv.org/abs/1511.05952) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SSD: Single Shot MultiBox Detector](https://doi.org/10.1007/978-3-319-46448-0_2) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trust Region Policy Optimization](https://arxiv.org/abs/1502.05477) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [U-Net: Convolutional Networks for Biomedical Image Segmentation](https://arxiv.org/abs/1505.04597) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks](https://arxiv.org/abs/1511.06434) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [You Only Look Once: Unified, Real-Time Object Detection](https://arxiv.org/abs/1506.02640) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative Adversarial Networks](https://arxiv.org/abs/1406.2661) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Going Deeper with Convolutions](https://arxiv.org/abs/1409.4842) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Very Deep Convolutional Networks for Large-Scale Image Recognition](https://arxiv.org/abs/1409.1556) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Novel Hierarchical Integration Method for Efficient Model Merging in Medical LLMs](https://doi.org/10.1109/smartiot66867.2025.00031) | 2025 | IEEE International Conference on Smart Internet of Things (SmartIoT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [AP-BMM: Approximating Capability-Cost Pareto Sets of LLMs via Asynchronous Prior-Guided Bayesian Model Merging](https://arxiv.org/abs/2512.09972) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Pipeline to Assess Merging Methods via Behavior and Internals](https://arxiv.org/abs/2509.19476) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AstroMLab 4: Benchmark-Topping Performance in Astronomy Q&amp;A with a 70B-Parameter Domain-Specialized Reasoning Model](https://arxiv.org/abs/2505.17592) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Systematic Study of In-the-Wild Model Merging for Large Language Models](https://arxiv.org/abs/2511.21437) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Aya Vision: Advancing the Frontier of Multilingual Multimodality](https://arxiv.org/abs/2505.08751) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backdoor Vectors: a Task Arithmetic View on Backdoor Attacks and Defenses](https://arxiv.org/abs/2510.08016) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BADTV: Unveiling Backdoor Threats in Third-Party Task Vectors](https://doi.org/10.1145/3830454.3832640) | 2025 | ACM SIGSAC Conference on Computer and Communications Security (CCS) | — | — | Metadata verified | metadata_api |
 | [Balanced Actor Initialization: Stable RLHF Training of Distillation-Based Reasoning Models](https://arxiv.org/abs/2509.00309) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -16,6 +22,7 @@
 | [Breach in the Shield: Unveiling the Vulnerabilities of Large Language Models](https://arxiv.org/abs/2504.03714) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking Language Barriers in Visual Language Models via Multilingual Textual Regularization](https://arxiv.org/abs/2503.22577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking the Aggregation Bottleneck in Federated Recommendation: A Personalized Model Merging Approach](https://arxiv.org/abs/2508.12386) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Breaking the Likelihood-Quality Trade-off in Diffusion Models by Merging Pretrained Experts](https://arxiv.org/abs/2511.19434) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Bridging Training and Merging Through Momentum-Aware Optimization](https://doi.org/10.1016/j.ins.2026.123402) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BTS: Harmonizing Specialized Experts into a Generalist LLM](https://arxiv.org/abs/2502.00075) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLUES: Collaborative High-Quality Data Selection for LLMs via Training Dynamics](https://arxiv.org/abs/2507.03004) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -57,6 +64,8 @@
 | [FedMerge: Federated Personalization via Model Merging](https://arxiv.org/abs/2504.06768) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedRPCA: Enhancing Federated LoRA Aggregation Using Robust PCA](https://arxiv.org/abs/2506.01194) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine, I’ll Merge It Myself: A Multi-Fidelity Framework for Automated Model Merging](https://arxiv.org/abs/2502.04030) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forget About It: Mitigating Forgetting Without Replay or Auxiliary Objectives](https://arxiv.org/abs/2501.05559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Forget Forgetting: Continual Learning in a World of Abundant Memory](https://arxiv.org/abs/2502.07274) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Forgetting of task-specific knowledge in model merging-based continual learning](https://arxiv.org/abs/2507.23311) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Coefficients to Directions: Rethinking Model Merging with Directional Alignment](https://arxiv.org/abs/2512.00391) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FroM: Frobenius Norm-Based Data-Free Adaptive Model Merging](https://arxiv.org/abs/2506.02478) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -64,6 +73,7 @@
 | [From Task-Specific Models to Unified Systems: A Review of Model Merging Approaches](https://arxiv.org/abs/2503.08998) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FuseChat-3.0: Preference Optimization Meets Heterogeneous Model Fusion](https://arxiv.org/abs/2503.04222) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Representational Learning of Foundation Models for Recommendation](https://arxiv.org/abs/2506.11999) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GLAM: Efficient Continual Learning at Scale via Grouped LoRA Adapter Merging](https://arxiv.org/abs/2509.13211) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [GNNMERGE: Merging of GNN Models Without Accessing Training Data](https://arxiv.org/abs/2503.03384) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graft: Integrating the Domain Knowledge via Efficient Parameter Synergy for MLLMs](https://arxiv.org/abs/2506.23940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Granite Embedding Models](https://arxiv.org/abs/2502.20204) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -158,6 +168,7 @@
 | [OpenMarkX: An Extensible Platform for Watermarking Open-Source Model and Agent Outputs](https://arxiv.org/abs/2510.23891) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenThaiGPT 1.6 and R1: Thai-Centric Open Source and Reasoning Large Language Models](https://arxiv.org/abs/2504.01789) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Brain Iterative Merging: Mitigating Interference in LLM Merging](https://arxiv.org/abs/2502.12217) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Outgrowing the Curse of Multilinguality: Scaling Strategies for Efficient Language Adaptation](https://doi.org/10.18653/2026.findings-aacl.221) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Pangu Embedded: An Efficient Dual-system LLM Reasoner with Metacognition](https://arxiv.org/abs/2505.22375) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter Averaging in Link Prediction](https://doi.org/10.1145/3731443.3771365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Checkpoint Merging via Metrics-Weighted Averaging](https://arxiv.org/abs/2504.18580) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [RzenEmbed: Towards Comprehensive Multimodal Retrieval](https://arxiv.org/abs/2510.27350) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SafeMERGE: Preserving Safety Alignment in Fine-Tuned Large Language Models via Selective Layer-Wise Model Merging](https://doi.org/10.18653/v1/2026.findings-acl.1761) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Scalable Strategies for Continual Learning with Replay](https://arxiv.org/abs/2505.12512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SEA-LION: Southeast Asian Languages in One Network](https://arxiv.org/abs/2504.05747) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Selecting and Merging: Towards Adaptable and Scalable Named Entity Recognition with Large Language Models](https://arxiv.org/abs/2506.22813) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Selective Attention Merging for low resource tasks: A case study of Child ASR](https://arxiv.org/abs/2501.08468) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Self-supervised Normality Learning and Divergence Vector-guided Model Merging for Zero-shot Congenital Heart Disease Detection in Fetal Ultrasound Videos](https://arxiv.org/abs/2503.07799) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SE-Merging: A Self-Enhanced Approach for Dynamic Model Merging](https://arxiv.org/abs/2506.18135) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SeMe: Training-Free Language Model Merging via Semantic Alignment](https://arxiv.org/abs/2505.20144) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sens-Merging: Sensitivity-Guided Parameter Balancing for Merging Large Language Models](https://arxiv.org/abs/2502.12420) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SeWA: Selective Weight Average via Probabilistic Masking](https://arxiv.org/abs/2502.10119) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Single-Input Multi-Output Model Merging: Leveraging Foundation Models for Dense Multi-Task Learning](https://arxiv.org/abs/2504.11268) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Skill Expansion and Composition in Parameter Space](https://arxiv.org/abs/2502.05932) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Souper-Model: How Simple Arithmetic Unlocks State-of-the-Art LLM Performance](https://arxiv.org/abs/2511.13254) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

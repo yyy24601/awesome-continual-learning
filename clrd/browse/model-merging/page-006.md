@@ -4,9 +4,38 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Retraining-Free Merging of Sparse MoE via Hierarchical Clustering](https://arxiv.org/abs/2410.08589) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Revisiting Weight Averaging for Model Merging](https://arxiv.org/abs/2412.12153) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReVLA: Reverting Visual Domain Limitation of Robotic Foundation Models](https://arxiv.org/abs/2409.15250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Safeguard Fine-Tuned LLMs Through Pre- and Post-Tuning Model Merging](https://arxiv.org/abs/2412.19512) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Safety Arithmetic: A Framework for Test-time Safety Alignment of Language Models by Steering Parameters and Activations](https://arxiv.org/abs/2406.11801) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SALSA: Soup-based Alignment Learning for Stronger Adaptation in RLHF](https://arxiv.org/abs/2411.01798) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scalable Ensemble Diversification for OOD Generalization and Detection](https://arxiv.org/abs/2409.16797) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scaling Up Personalized Image Aesthetic Assessment via Task Vector Customization](https://arxiv.org/abs/2407.07176) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-Data Distillation for Recovering Quality in Pruned Large Language Models](https://arxiv.org/abs/2410.09982) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Self-MoE: Towards Compositional Large Language Models with Self-Specialized Experts](https://arxiv.org/abs/2406.12034) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SELMA: Learning and Merging Skill-Specific Text-to-Image Experts with Auto-Generated Data](https://arxiv.org/abs/2403.06952) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SLIM: Let LLM Learn More and Forget Less with Soft LoRA and Identity Mixture](https://arxiv.org/abs/2410.07739) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SMILE: Zero-Shot Sparse Mixture of Low-Rank Experts Construction From Pre-Trained Foundation Models](https://arxiv.org/abs/2408.10174) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Split, Unlearn, Merge: Leveraging Data Attributes for More Effective Unlearning in LLMs](https://arxiv.org/abs/2406.11780) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SQL-GEN: Bridging the Dialect Gap for Text-to-SQL Via Synthetic Data And Model Merging](https://arxiv.org/abs/2408.12733) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [State Soup: In-Context Skill Learning, Retrieval and Mixing](https://arxiv.org/abs/2406.08423) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Subgraph Clustering and Atom Learning for Improved Image Classification](https://arxiv.org/abs/2407.14772) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SuperMerge: An Approach For Gradient-Based Model Merging](https://arxiv.org/abs/2412.10416) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SurgeryV2: Bridging the Gap Between Model Merging and Multi-Task Learning with Deep Representation Surgery](https://arxiv.org/abs/2410.14389) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Surgical, Cheap, and Flexible: Mitigating False Refusal in Language Models via Single Vector Ablation](https://arxiv.org/abs/2410.03415) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task Arithmetic can Mitigate Synthetic-to-Real Gap in Automatic Speech Recognition](https://arxiv.org/abs/2406.02925) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task Arithmetic for Language Expansion in Speech Translation](https://arxiv.org/abs/2409.11274) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task Arithmetic Through The Lens Of One-Shot Federated Learning](https://arxiv.org/abs/2411.18607) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task Prompt Vectors: Effective Initialization through Multi-Task Soft-Prompt Transfer](https://doi.org/10.1007/978-3-662-72243-5_5) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Construction of Instruction-tuned LLMs for Finance without Instruction Data Using Continual Pretraining and Model Merging](https://arxiv.org/abs/2409.19854) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Empirical and Radiative Transfer Hybrid (EaRTH) Disk Model: Merging Analyses of Protoplanetary Dust Disk Mineralogy and Structure](https://arxiv.org/abs/2405.11061) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Non-Local Model Merging Problem: Permutation Symmetries and Variance Collapse](https://arxiv.org/abs/2410.12766) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Comprehensive Post Safety Alignment of Large Language Models via Safety Patching](https://arxiv.org/abs/2405.13820) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Efficient Pareto Set Approximation via Mixture of Experts Based Model Fusion](https://arxiv.org/abs/2406.09770) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards General Industrial Intelligence: A Survey of Continual Large Models in Industrial IoT](https://arxiv.org/abs/2409.01207) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Modular LLMs by Building and Reusing a Library of LoRAs](https://arxiv.org/abs/2405.11157) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Safer Large Language Models through Machine Unlearning](https://arxiv.org/abs/2402.10058) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tracking Universal Features Through Fine-Tuning and Model Merging](https://arxiv.org/abs/2410.12391) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training-free Heterogeneous Model Merging](https://arxiv.org/abs/2501.00061) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training-Free Mitigation of Language Reasoning Degradation After Multimodal Instruction Tuning](https://arxiv.org/abs/2412.03467) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -15,13 +44,18 @@
 | [Unlocking Tuning-Free Few-Shot Adaptability in Visual Foundation Models by Recycling Pre-Tuned LoRAs](https://arxiv.org/abs/2412.02220) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vanishing Feature: Diagnosing Model Merging and Beyond](https://arxiv.org/abs/2402.05966) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Variational Model Merging for Pareto Front Estimation in Multitask Finetuning](https://arxiv.org/abs/2412.08147) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [WARP: On the Benefits of Weight Averaged Rewarded Policies](https://arxiv.org/abs/2406.16768) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WASH: Train your Ensemble with Communication-Efficient Weight Shuffling, then Average](https://arxiv.org/abs/2405.17517) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weighted-reward preference optimization for implicit model fusion](https://arxiv.org/abs/2412.03187) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weight Scope Alignment: A Frustratingly Easy Method for Model Merging](https://arxiv.org/abs/2408.12237) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Matters for Model Merging at Scale?](https://arxiv.org/abs/2410.03617) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XFT: Unlocking the Power of Code Instruction Tuning by Simply Merging Upcycled Mixture-of-Experts](https://arxiv.org/abs/2404.15247) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdapterSoup: Weight Averaging to Improve Generalization of Pretrained Language Models](https://arxiv.org/abs/2302.07027) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analysis of Climate Campaigns on Social Media using Bayesian Model Averaging](https://arxiv.org/abs/2305.06174) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Empirical Study of Multimodal Model Merging](https://arxiv.org/abs/2304.14933) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Chat Vector: A Simple Approach to Equip LLMs with Instruction Following and Model Alignment in New Languages](https://arxiv.org/abs/2310.04799) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [ComPEFT: Compression for Communicating Parameter Efficient Updates via Sparsification and Quantization](https://arxiv.org/abs/2311.13171) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Composing Parameter-Efficient Modules with Arithmetic Operations](https://arxiv.org/abs/2306.14870) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Concrete Subspace Learning based Interference Elimination for Multi-task Model Fusion](https://arxiv.org/abs/2312.06173) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Model Fusion: A Survey](https://arxiv.org/abs/2309.15698) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do the Frankenstein, or how to achieve better out-of-distribution performance with manifold mixing model soup](https://arxiv.org/abs/2309.08610) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -29,10 +63,12 @@
 | [Elastic Weight Removal for Faithful and Abstractive Dialogue Generation](https://arxiv.org/abs/2303.17574) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Experts Weights Averaging: A New General Training Scheme for Vision Transformers](https://arxiv.org/abs/2308.06093) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedSoup: Improving Generalization and Personalization in Federated Learning via Selective Model Interpolation](https://arxiv.org/abs/2307.10507) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forgetting before Learning: Utilizing Parametric Arithmetic for Knowledge Updating in Large Language Models](https://arxiv.org/abs/2311.08011) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [ForkMerge: Mitigating Negative Transfer in Auxiliary-Task Learning](https://arxiv.org/abs/2301.12618) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Fraunhofer SIT at CheckThat! 2023: Tackling Classification Uncertainty Using Model Souping on the Example of Check-Worthiness Classification](https://arxiv.org/abs/2307.02377) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fuse to Forget: Bias Reduction and Selective Memorization through Model Fusion](https://arxiv.org/abs/2311.07682) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Language and Task Arithmetic with Parameter-Efficient Layers for Zero-Shot Summarization](https://arxiv.org/abs/2311.09344) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning from models beyond fine-tuning](https://doi.org/10.1038/s42256-024-00961-0) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models](https://arxiv.org/abs/2304.01933) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lm-cocktail: Resilient tuning of language models via model merging](https://arxiv.org/abs/2311.13534) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoraHub: Efficient Cross-Task Generalization via Dynamic LoRA Composition](https://arxiv.org/abs/2307.13269) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -54,8 +90,12 @@
 | [Soft merging of experts with adaptive routing](https://arxiv.org/abs/2306.03745) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SOLAR 10.7B: Scaling Large Language Models with Simple yet Effective Depth Up-Scaling](https://arxiv.org/abs/2312.15166) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task Arithmetic with LoRA for Continual Learning](https://arxiv.org/abs/2311.02428) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-Specific Skill Localization in Fine-tuned Language Models](https://arxiv.org/abs/2302.06600) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Token-Level Adaptation of LoRA Adapters for Downstream Task Generalization](https://arxiv.org/abs/2311.10847) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Data Efficient Model Merging between Different Datasets without Performance Degradation](https://arxiv.org/abs/2306.05641) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transformer fusion with optimal transport](https://arxiv.org/abs/2310.05719) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UnIVAL: Unified Model for Image, Video, Audio and Language Tasks](https://arxiv.org/abs/2307.16184) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ZipLoRA: Any Subject in Any Style by Effectively Merging LoRAs](https://arxiv.org/abs/2311.13600) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [π-Tuning: Transferring Multimodal Foundation Models with Optimal Multi-task Interpolation](https://arxiv.org/abs/2304.14381) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [1st Place Solution to NeurIPS 2022 Challenge on Visual Domain Adaptation](https://arxiv.org/abs/2211.14596) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bag of Tricks for Domain Adaptive Multi-Object Tracking](https://arxiv.org/abs/2205.15609) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -70,6 +110,7 @@
 | [Multiple Object Tracking Challenge Technical Report for Team MT_IoT](https://arxiv.org/abs/2212.03586) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Student Knows All Experts Know: From Sparse to Dense](https://arxiv.org/abs/2201.10890) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter Distributions of Binary Black Hole Mergers Near Supermassive Black Holes as Seen by Advanced Gravitational Wave Detectors](https://doi.org/10.1093/mnras/stac3612) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Patching open-vocabulary models by interpolating weights](https://arxiv.org/abs/2208.05592) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Plateau in Monotonic Linear Interpolation--A &quot;Biased&quot; View of Loss Landscape for Deep Networks](https://arxiv.org/abs/2210.01019) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting adapters with adversarial training](https://arxiv.org/abs/2210.04886) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Upcycling: Training Mixture-of-Experts from Dense Checkpoints](https://arxiv.org/abs/2212.05055) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -82,6 +123,7 @@
 | [Guide Field Effects on the Distribution of Plasmoids in Multiple Scale Reconnection](https://doi.org/10.1063/5.0059017) | 2021 | Physics of Plasmas | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Domain-Specific Edit Operations from Model Repositories with Frequent Subgraph Mining](https://arxiv.org/abs/2108.01001) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Cross-Layer Alignment for Model Fusion of Heterogeneous Neural Networks](https://arxiv.org/abs/2110.15538) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What can linear interpolation of neural network loss landscapes tell us?](https://arxiv.org/abs/2106.16004) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning with Matched Averaging](https://arxiv.org/abs/2002.06440) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural networks with late-phase weights](https://arxiv.org/abs/2007.12927) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic Weight Averaging in Parallel: Large-Batch Training That Generalizes Well](https://arxiv.org/abs/2001.02312) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -92,6 +134,7 @@
 | [Learning Private Neural Language Modeling with Attentive Aggregation](https://doi.org/10.1109/ijcnn.2019.8852464) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Learning of Deep Networks from Decentralized Data](https://arxiv.org/abs/1602.05629) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Parallelizing stochastic gradient descent for least squares regression: mini-batching, averaging, and model misspecification](https://arxiv.org/abs/1610.03774) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Train faster, generalize better: Stability of stochastic gradient descent](https://arxiv.org/abs/1509.01240) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3DM: Distill, Dynamic Drop, and Merge for Debiasing Multi-modal Large Language Models](https://aclanthology.org/2025.findings-acl.722.pdf) | 2025 (hint) | Unknown | — | — | Candidate | — |
 | [ABC: Towards a Universal Code Styler through Model Merging](https://dl.acm.org/doi/pdf/10.1145/3763104) | 2025 (hint) | Unknown | — | — | Candidate | — |
 | [Adapting Chat Language Models Using Only Target Unlabeled Language Data](https://openreview.net/pdf?id=6IdoIKowfe) | 2025 (hint) | Unknown | — | — | Candidate | — |
@@ -161,46 +204,3 @@
 | [LLM Merging Competition Technical Report for NeurIPS 2024: Efficiently Building Large Language Models through Merging](https://openreview.net/attachment?id=rJ1miae6PJ&name=pdf) | 2024 (hint) | Unknown | — | — | Candidate | — |
 | [lo-fi: distributed fine-tuning without communication](https://openreview.net/pdf?id=1U0aPkBVz0) | 2023 (hint) | Unknown | — | — | Candidate | — |
 | [Lookaround Optimizer: 𝑘 steps around, 1 step average](https://openreview.net/pdf?id=k1Xy5zCNOJ) | 2023 (hint) | Unknown | — | — | Candidate | — |
-| [LoRA-as-an-Attack! Piercing LLM Safety Under The Share-and-Play Scenario](https://arxiv.org/abs/2403.00108) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Loss Surface Simplexes for Mode Connecting Volumes and Fast Ensembling](https://proceedings.mlr.press/v139/benton21a/benton21a.pdf) | 2021 (hint) | Unknown | — | — | Candidate | — |
-| [LS-Merge: Merging Language Models in Latent Space](https://openreview.net/pdf?id=VSDV0SWwOC) | 2026 (hint) | Unknown | — | — | Candidate | — |
-| [MAny: Merge Anything for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2604.14016) | 2026 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [MergePrint: Robust Fingerprinting against Merging Large Language Models](https://arxiv.org/abs/2410.08604) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [MergeVLA: Cross-Skill Model Merging Toward a Generalist Vision-Language-Action Agent](https://arxiv.org/abs/2511.19434) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Merging by Matching Models in Task Subspaces](https://arxiv.org/abs/2312.04339) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Merging models with fisher-weighted averaging](https://openreview.net/pdf?id=LSKlp_aceOC) | 2022 (hint) | Unknown | — | — | Candidate | — |
-| [MergOPT: A Merge-Aware Optimizer for Robust Model Merging](https://openreview.net/forum?id=C21rz8mo65) | 2026 (hint) | Unknown | — | — | Candidate | — |
-| [MLM: Multi-linguistic LoRA Merging](https://openreview.net/attachment?id=VAnFWVbYxG&name=pdf) | 2025 (hint) | Unknown | — | — | Candidate | — |
-| [Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities. ACM Computing Surveys, 2026](https://arxiv.org/abs/2408.07666) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Model Merging using Geometric Median of Task Vectors](https://openreview.net/pdf?id=4VD2jMqJbN) | 2024 (hint) | Unknown | — | — | Candidate | — |
-| [Model ratatouille: Recycling diverse models for out-of-distribution generalization](https://proceedings.mlr.press/v202/rame23a/rame23a.pdf) | 2023 (hint) | Unknown | — | — | Candidate | — |
-| [Model soup for better rlhf: Weight space averaging to improve alignment in llms](https://openreview.net/forum?id=QNW3Z3f5SD) | 2024 (hint) | Unknown | — | — | Candidate | — |
-| [Model Trip: Enhancing Privacy and Fairness in Model Fusion Across Multi-Federations for Trustworthy Global Healthcare](https://ieeexplore.ieee.org/document/10597838/) | 2024 (hint) | Unknown | — | — | Candidate | — |
-| [MoLE: Mixture of LoRA Experts](https://arxiv.org/abs/2404.13628) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Multi-Task Model Fusion via Adaptive Merging](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10887718) | 2025 (hint) | Unknown | — | — | Candidate | — |
-| [NegMerge: Consensual Weight Negation for Strong Machine Unlearning](https://arxiv.org/abs/2410.05583) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [One Size Does Not Fit All: A Distribution-Aware Sparsification for More Precise Model Merging](https://arxiv.org/abs/2508.06163) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [On the Emergence of Cross-Task Linearity in Pretraining-Finetuning Paradigm](https://arxiv.org/abs/2402.03660) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Orientation, not magnitude: the causal structure of task-vector interference in merged language models](https://arxiv.org/abs/2608.11797) | 2026 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [PAINT: Patching open-vocabulary models by interpolating weights](https://arxiv.org/abs/2208.05592) | 2022 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Parameter Efficient Merging for Multimodal Large Language Models with Complementary Parameter Adaptation](https://arxiv.org/abs/2502.17159) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [POSTER: Investigating Transferability of Adversarial Examples in Model Merging](https://dl.acm.org/doi/abs/10.1145/3708821.3735347) | 2025 (hint) | Unknown | — | — | Candidate | — |
-| [PrivFusion: Privacy-Preserving Model Fusion via Decentralized Federated Graph Matching](https://ieeexplore.ieee.org/document/10643309/) | 2024 (hint) | Unknown | — | — | Candidate | — |
-| [Purifying Task Vectors in Knowledge-Aware Subspace for Model Merging](https://arxiv.org/abs/2510.14697) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [RankMean: Module-Level Importance Score for Merging Fine-tuned Large Language Models](https://aclanthology.org/2024.findings-acl.104.pdf) | 2024 (hint) | Unknown | — | — | Candidate | — |
-| [Real-Aware Residual Model Merging for Deepfake Detection](https://arxiv.org/abs/2509.24367) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Reasoning Pattern Alignment Merging for Adaptive Reasoning](https://arxiv.org/abs/2601.03506) | 2026 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Reasoning Resides in Layers: Restoring Temporal Reasoning in Video-Language Models with Layer-Selective Merging](https://arxiv.org/abs/2604.11399) | 2026 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [RegCL: Continual Adaptation of Segment Anything Model via Model Merging](https://arxiv.org/abs/2507.12297) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [REMEDY: Recipe Merging Dynamics in Large Vision-Language Models](https://openreview.net/pdf?id=iX7eHHE5Tx) | 2025 (hint) | Unknown | — | — | Candidate | — |
-| [REPAIR: REnormalizing Permuted Activations for Interpolation Repair](https://openreview.net/pdf?id=gU5sJ6ZggcX) | 2023 (hint) | Unknown | — | — | Candidate | — |
-| [Representation Surgery in Model Merging with Probabilistic Modeling](https://openreview.net/pdf?id=a02CH43z1G) | 2025 (hint) | Unknown | — | — | Candidate | — |
-| [Resolving Interference (RI): Disentangling Models for Improved Model Merging](https://arxiv.org/abs/2603.13467) | 2026 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Resolving Interference When Merging Models](https://openreview.net/pdf?id=xtaX3WyCj1) | 2023 (hint) | Unknown | — | — | Candidate | — |
-| [Rethinking Expert Training for Model Merging with Prompt Learning](https://arxiv.org/abs/2607.24465) | 2026 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Rethink Model Re-Basin and the Linear Mode Connectivity](https://arxiv.org/abs/2402.05966) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Retraining-Free Merging of Sparse Mixture-of-Experts via Hierarchical Clustering](https://arxiv.org/abs/2410.08589) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [SafeMERGE: Preserving Safety Alignment in Fine-Tuned LLMs via Selective Layer-Wise Model Merging](https://arxiv.org/abs/2503.17239) | 2025 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [SafetyDPO: Scalable Safety Alignment for Text-to-Image Generation](https://arxiv.org/abs/2412.10493) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Scalable Learned Model Soup on a Single GPU: An Efficient Subspace Training Strategy](https://arxiv.org/abs/2407.03641) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Simple Llama Merge: What Kind of LLM Do We Need?](https://openreview.net/attachment?id=VndTgXbAgz&name=pdf) | 2024 (hint) | Unknown | — | — | Candidate | — |

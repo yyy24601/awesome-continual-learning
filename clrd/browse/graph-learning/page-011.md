@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Provably Communication-Efficient and Privacy-Preserving Federated Graph Neural Networks](https://arxiv.org/abs/2605.26243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pro-ZD: A Transferable Graph Neural Network Approach for Proactive Zero-Day Threats Mitigation](https://arxiv.org/abs/2602.07073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PSD-GRN: Pseudotime-Enhanced Signed Directed Graph Learning for Gene Regulatory Network](https://arxiv.org/abs/2611.40324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pulmonary Embolism Risk Stratification from CTPA and Medical Records: Vascular Graphs Are Not All You Need](https://doi.org/10.1007/978-3-032-38172-9_47) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PULSE: Socially-Aware User Representation Modeling Toward Parameter-Efficient Graph Collaborative Filtering](https://doi.org/10.1145/3774904.3792228) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Q-AGNN: Quantum-Enhanced Attentive Graph Neural Network for Intrusion Detection](https://arxiv.org/abs/2603.22365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QAOA-Predictor: Forecasting Success Probabilities and Minimal Depths for Efficient Fixed-Parameter Optimization](https://arxiv.org/abs/2603.02990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QCap: a physics-corrected graph neural network for the capacitance matrix of any planar superconducting device layout](https://arxiv.org/abs/2611.22057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QT-Net: Rethinking Evaluation of AI Models in Atomic Chemical Space](https://arxiv.org/abs/2605.10458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -124,6 +130,7 @@
 | [Robust Multi-Target Bioactivity Prediction for Bone Disease Therapeutics Through Scaffold-Constrained Machine Learning](https://doi.org/10.21203/rs.3.rs-11353018/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Robustness of Spatio-temporal Graph Neural Networks for Fault Location in Partially Observable Distribution Grids](https://arxiv.org/abs/2604.20403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robustness of the Sinkhorn-Knopp Algorithm to Information Degradation in Visual Localization Tasks](https://doi.org/10.31861/bmj2026.02.10) | 2026 | Bukovinian Mathematical Journal | — | — | Metadata verified | metadata_api |
+| [Robust reinforcement learning with graph neural networks for stochastic urban rail daily maintenance scheduling](https://doi.org/10.1016/j.ress.2026.112888) | 2026 | Reliability Engineering &amp;amp; System Safety | — | — | Metadata verified | metadata_api |
 | [Role-Aware Morgan Fingerprints for Reaction Yield Prediction](https://arxiv.org/abs/2609.22167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RopeDreamer: A Kinematic Recurrent State Space Model for Dynamics of Flexible Deformable Linear Objects](https://arxiv.org/abs/2604.28161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rotation-invariant graph message passing enables acquisition protocol generalisation in learning-based brain microstructure estimation](https://arxiv.org/abs/2603.06496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [SEMA-GUARD: Semantic and Graph-Based Vulnerability Detection in Assembly Code](https://arxiv.org/abs/2609.17254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantically Enriching Investor Micro-blogs for Opinion-Aware Emotion Analysis: A Practical Approach](https://arxiv.org/abs/2605.03092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic-Aware Subgraph State Space Model for WSI Classification in Histopathology](https://arxiv.org/abs/2609.03689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction](https://arxiv.org/abs/2612.11173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semi-supervised Instruction Tuning for Large Language Models on Text-Attributed Graphs](https://arxiv.org/abs/2601.12807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semi-Supervised Learning on Graphs using Graph Neural Networks](https://arxiv.org/abs/2602.17115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Separating charm and bottom decay electrons with point-cloud deep learning on the charged-hadron environment](https://arxiv.org/abs/2607.02225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sequence Diffusion Model for Temporal Link Prediction in Continuous-Time Dynamic Graph](https://arxiv.org/abs/2601.23233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sequence-Structured Decision Learning for Branch-and-Bound in Mixed-Integer Linear Programming](https://arxiv.org/abs/2610.14835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sequential Learner Modeling Using Multi-Relational Graph Convolutional Networks](https://arxiv.org/abs/2607.19253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

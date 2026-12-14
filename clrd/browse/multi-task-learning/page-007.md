@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [XMusic: Towards a Generalized and Controllable Symbolic Music Generation Framework](https://arxiv.org/abs/2501.08809) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XY-Tokenizer: Mitigating the Semantic-Acoustic Conflict in Low-Bitrate Speech Codecs](https://arxiv.org/abs/2506.23325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [You Only Train Once: Differentiable Subset Selection for Omics Data](https://arxiv.org/abs/2512.17678) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-shot Load Forecasting for Integrated Energy Systems: A Large Language Model-based Framework with Multi-task Learning](https://arxiv.org/abs/2502.16896) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D Object Visibility Prediction in Autonomous Driving](https://arxiv.org/abs/2403.03681) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [7th ABAW Competition: Multi-Task Learning and Compound Expression Recognition](https://arxiv.org/abs/2407.03835) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Human Detection in Realistic Through-the-Wall Environments using Raw Radar ADC Data and Parametric Neural Networks](https://arxiv.org/abs/2403.15468) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human Insights Driven Latent Space for Different Driving Perspectives: A Unified Encoder for Efficient Multi-Task Inference](https://arxiv.org/abs/2409.10095) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperLoader: Integrating Hypernetwork-Based LoRA and Adapter Layers into Multi-Task Transformers for Sequence Labelling](https://arxiv.org/abs/2407.01411) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HyperMoE: Towards Better Mixture of Experts via Transferring Among Experts](https://arxiv.org/abs/2402.12656) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Identifying Task Groupings for Multi-Task Learning Using Pointwise V-Usable Information](https://arxiv.org/abs/2410.12774) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IITK at SemEval-2024 Task 4: Hierarchical Embeddings for Detection of Persuasion Techniques in Memes](https://arxiv.org/abs/2404.04520) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

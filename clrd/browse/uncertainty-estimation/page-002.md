@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fully Differentiable Bidirectional Dual-Task Synergistic Learning for Semi-Supervised 3D Medical Image Segmentation](https://doi.org/10.1016/j.eswa.2026.131439) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hybrid Probabilistic Forecasting of Under-Five Malaria Admissions in Ghana: A Gaussian Process Regression with Holt-Winters Smoothing](https://doi.org/10.1016/j.artmed.2026.103508) | 2026 | Artificial Intelligence in Medicine | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Implicit Multi-Camera System Calibration Using Gaussian Processes](https://doi.org/10.1007/s00138-026-01920-y) | 2026 | Machine Vision and Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Radiomics-Driven Diffusion Model and Monte Carlo Compression Sampling for Reliable Medical Image Synthesis](https://doi.org/10.1109/jbhi.2025.3602674) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -92,6 +93,7 @@
 | [AI-assisted modeling and Bayesian inference of unpolarized quark transverse momentum distributions from Drell-Yan data](https://arxiv.org/abs/2604.14133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-Assisted Spectroscopy and Molecular Structure Elucidation: Recent Progress, Challenges, and Future Research Directions](https://doi.org/10.82471/afyv7-fds15) | 2026 | mVedra | — | — | Metadata verified | metadata_api |
 | [AI-Based Snake Species Identification System](https://doi.org/10.5281/zenodo.25012045) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [AI Driven MedFusion -X: An Extended Multimodal CNN–Transformer Framework for Biomedical Image and Clinical Data Fusion](https://doi.org/10.25258/ijddt.16.79s.118) | 2026 | International Journal of Drug Delivery Technology | — | — | Metadata verified | metadata_api |
 | [AI, Metacognition, and the Verification Bottleneck: A Three-Wave Longitudinal Study of Human Problem-Solving](https://doi.org/10.1109/haxd70072.2026.11621047) | 2026 | 2nd International Conference on Human-AI Interaction and Experience Design (HAXD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AI Observability for Large Language Model Systems: A Multi-Layer Analysis of Monitoring Approaches from Confidence Calibration to Infrastructure Tracing](https://arxiv.org/abs/2604.26152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI YOU Town: Make Friends and Money with Your Digital Twin](https://arxiv.org/abs/2607.10539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [BaLoRA: Bayesian Low-Rank Adaptation of Large Scale Models](https://arxiv.org/abs/2605.08110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bandwidth Selection in Kernel Density Estimation for Model Calibration](https://arxiv.org/abs/2606.29925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BaRA: Bayesian Adaptive Rank Allocation for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2606.29184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Barron-Wiener-Laguerre models](https://arxiv.org/abs/2602.13098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BASIL-W: Scope-Aware Evidence for Text-to-SQL Selection](https://arxiv.org/abs/2611.36264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PathNet: Evolution Channels Gradient Descent in Super Neural Networks](https://arxiv.org/abs/1701.08734) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Routing Networks: Adaptive Selection of Non-linear Functions for Multi-Task Learning](https://arxiv.org/abs/1711.01239) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Joint Many-Task Model: Growing a Neural Network for Multiple NLP Tasks](https://arxiv.org/abs/1611.01587) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Stitch Networks for Multi-task Learning](https://arxiv.org/abs/1604.03539) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Multi-task Representation Learning: A Tensor Factorisation Approach](https://arxiv.org/abs/1605.06391) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fully-adaptive Feature Sharing in Multi-Task Networks with Applications in Person Attribute Classification](https://arxiv.org/abs/1611.05377) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Modular Neural Network Policies for Multi-Task and Multi-Robot Transfer](https://arxiv.org/abs/1609.07088) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -18,7 +22,6 @@
 | [A Unified Perspective on Multi-Domain and Multi-Task Learning](https://arxiv.org/abs/1412.7489) | 2014 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Convex Formulation for Learning Task Relationships in Multi-Task Learning](https://arxiv.org/abs/1203.3536) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Task Grouping and Overlap in Multi-task Learning](https://arxiv.org/abs/1206.6417) | 2012 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [12-in-1: Multi-Task Vision and Language Representation Learning](https://openaccess.thecvf.com/content_CVPR_2020/papers/Lu_12-in-1_Multi-Task_Vision_and_Language_Representation_Learning_CVPR_2020_paper.pdf) | 2020 (hint) | Unknown | — | — | Candidate | — |
 | [A Comparison of Loss Weighting Strategies for Multi task Learning in Deep Neural Networks](https://ieeexplore.ieee.org/document/8848395) | 2019 (hint) | Unknown | — | — | Candidate | — |
 | [AdaLoss&#93;&#42;&#42; Hu, H., Dey, D., Hebert, M., &amp; Bagnell, J. A. &#91;Learning Anytime Predictions in Neural Networks via Adaptive Loss Balancing](https://arxiv.org/abs/1708.06832) | 2017 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Asymmetric Multi-task Learning based on Task Relatedness and Confidence](http://proceedings.mlr.press/v48/leeb16.pdf) | 2016 (hint) | Unknown | — | — | Candidate | — |

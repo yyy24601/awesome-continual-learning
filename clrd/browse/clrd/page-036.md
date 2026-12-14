@@ -22,11 +22,13 @@
 | [Intelligent machines work in unstructured environments by differential neuromorphic computing](https://arxiv.org/abs/2309.08835) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Interactive and Incremental Learning of Spatial Object Relations from Human Demonstrations](https://arxiv.org/abs/2305.09551) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Intrinsically Motivated Hierarchical Policy Learning in Multi-objective Markov Decision Processes](https://arxiv.org/abs/2308.09733) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Introducing Language Guidance in Prompt-based Continual Learning](https://arxiv.org/abs/2308.15827) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Investigating Continuous Learning in Spiking Neural Networks](https://arxiv.org/abs/2310.05343) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Investigating Forgetting in Pre-Trained Representations Through Continual Learning](https://arxiv.org/abs/2305.05968) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Investigating the Impact of Weight Sharing Decisions on Knowledge Transfer in Continual Learning](https://arxiv.org/abs/2311.09506) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [IOB: Integrating Optimization Transfer and Behavior Transfer for Multi-Policy Reuse](https://arxiv.org/abs/2308.07351) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [iPINNs: Incremental learning for Physics-informed neural networks](https://arxiv.org/abs/2304.04854) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Isolation and Impartial Aggregation: A Paradigm of Incremental Learning without Interference](https://arxiv.org/abs/2211.15969) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ISSTAD: Incremental Self-Supervised Learning Based on Transformer for Anomaly Detection and Localization](https://arxiv.org/abs/2303.17354) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [It&#x27;s all about you: Personalized in-Vehicle Gesture Recognition with a Time-of-Flight Camera](https://arxiv.org/abs/2310.01659) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Jointly Exploring Client Drift and Catastrophic Forgetting in Dynamic Learning](https://arxiv.org/abs/2309.00688) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -51,6 +53,7 @@
 | [Learning a Single Policy for Diverse Behaviors on a Quadrupedal Robot using Scalable Motion Imitation](https://arxiv.org/abs/2303.15331) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning Continually on a Sequence of Graphs -- The Dynamical System Way](https://arxiv.org/abs/2305.12030) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning domain-heterogeneous speaker recognition systems with personalized continual federated learning](https://doi.org/10.1186/s13636-023-00299-2) | 2023 | EURASIP Journal on Audio, Speech, and Music Processing | — | — | Metadata verified | metadata_api |
+| [Learning Expressive Prompting With Residuals for Vision Transformers](https://arxiv.org/abs/2303.15591) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Near-Optimal Intrusion Responses Against Dynamic Attackers](https://arxiv.org/abs/2301.06085) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning Non-linguistic Skills without Sacrificing Linguistic Proficiency](https://arxiv.org/abs/2305.08246) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning Representations on the Unit Sphere: Investigating Angular Gaussian and von Mises-Fisher Distributions for Online Continual Learning](https://arxiv.org/abs/2306.03364) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -200,7 +203,4 @@
 | [Peer-to-Peer Federated Continual Learning for Naturalistic Driving Action Recognition](https://doi.org/10.1109/cvprw59228.2023.00553) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Person Re-Identification for Robot Person Following with Online Continual Learning](https://arxiv.org/abs/2309.11727) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PILOT: A Pre-Trained Model-Based Continual Learning Toolbox](https://doi.org/10.1007/s11432-024-4276-4) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Platform-Independent and Curriculum-Oriented Intelligent Assistant for Higher Education](https://arxiv.org/abs/2302.09294) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [PMC-LLaMA: Towards Building Open-source Language Models for Medicine](https://arxiv.org/abs/2304.14454) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PointCLIMB: An Exemplar-Free Point Cloud Class Incremental Benchmark](https://arxiv.org/abs/2304.06775) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [PolyTask: Learning Unified Policies through Behavior Distillation](https://arxiv.org/abs/2310.08573) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [PIVOT: Prompting for Video Continual Learning](https://arxiv.org/abs/2212.04842) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

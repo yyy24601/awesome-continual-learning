@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Text-Phase Synergy Network with Dual Priors for Unsupervised Cross-Domain Image Retrieval](https://arxiv.org/abs/2603.12711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [T-Gated Adapter: A Lightweight Temporal Adapter for Vision-Language Medical Segmentation](https://arxiv.org/abs/2604.08167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The 2nd EReL@MIR Workshop on Efficient Representation Learning for Multimodal Information Retrieval](https://arxiv.org/abs/2605.26941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Amplifying Mirror: Locating and Steering the Partisan Direction inside a Large Language Model](https://arxiv.org/abs/2606.08792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The balance between feature learning and collapse in dynamical systems-based generative models](https://arxiv.org/abs/2611.12156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Chronicles of Radio Frequency Fingerprinting](https://arxiv.org/abs/2606.10031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Dark Matter of Clinical Data: An Identification Limit on Disentangling Physiology from Care Process in electronic health records](https://arxiv.org/abs/2611.11726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,8 +200,7 @@
 | [A General Framework for Generative Self-supervised Learning in Non-invasive Estimation of Physiological Parameters Using Photoplethysmography](https://doi.org/10.1016/j.bspc.2024.106788) | 2024 | Biomedical Signal Processing and Control | — | — | Metadata verified | metadata_api |
 | [Deep Image Clustering Based on Curriculum Learning and Density Information](https://doi.org/10.1145/3652583.3658081) | 2024 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DINOv2: Learning Robust Visual Features without Supervision](https://arxiv.org/abs/2304.07193) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prevalence of Neural Collapse during the Terminal Phase of Deep Learning Training](https://doi.org/10.1073/pnas.2015509117) | 2020 | Proceedings of the National Academy of Sciences | — | — | Metadata verified | metadata_api |
-| [VideoBERT: A Joint Model for Video and Language Representation Learning](https://arxiv.org/abs/1904.01766) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VL-BERT: Pre-training of Generic Visual-Linguistic Representations](https://arxiv.org/abs/1908.08530) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Adversarial Training of Neural Networks](https://arxiv.org/abs/1505.07818) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bottleneck Transformers for Visual Recognition](https://arxiv.org/abs/2101.11605) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CPTR: Full Transformer Network for Image Captioning](https://arxiv.org/abs/2101.10804) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Line Segment Detection Using Transformers without Edges](https://arxiv.org/abs/2101.01909) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pyramid Vision Transformer: A Versatile Backbone for Dense Prediction without Convolutions](https://arxiv.org/abs/2102.12122) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

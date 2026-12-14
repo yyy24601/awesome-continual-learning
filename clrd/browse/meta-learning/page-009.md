@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Pediatric Pneumonia Detection from Chest X-Rays:A Comparative Study of Transfer Learning and Custom CNNs](https://arxiv.org/abs/2601.00837) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Personalized Federated Learning via Learning Dynamic Graphs](https://arxiv.org/abs/2503.05474) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Personalized Multi-Interest Modeling for Cross-Domain Recommendation to Cold-Start Users](https://doi.org/10.1109/icde65448.2025.00305) | 2025 | IEEE 41st International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Perturbed Gradient Descent via Convex Quadratic Approximation for Nonconvex Bilevel Optimization](https://arxiv.org/abs/2504.17215) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phishing Detection System: An Ensemble Approach Using Character-Level CNN and Feature Engineering](https://arxiv.org/abs/2512.16717) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PlatMetaX: An Integrated MATLAB platform for Meta-Black-Box Optimization](https://arxiv.org/abs/2503.22722) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Domain Generalization through Meta-Learning: A Survey](https://doi.org/10.1007/s10462-024-10922-z) | 2024 | Artificial Intelligence Review | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dual Dynamic Threshold Adjustment Strategy for Deep Metric Learning](https://arxiv.org/abs/2404.19282) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dyadic Interaction Modeling for Social Behavior Generation](https://arxiv.org/abs/2403.09069) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Indoor Fingerprinting Localization based on Few-Shot Meta-Learning with CSI Images](https://arxiv.org/abs/2401.05711) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Neural Control Flow Execution: An Agent-Based Deep Equilibrium Approach for Binary Vulnerability Detection](https://doi.org/10.1145/3627673.3679726) | 2024 | Proceedings of the 33rd ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Automatic Tuning for Data-driven Model Predictive Control via Meta-Learning](https://arxiv.org/abs/2404.00232) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

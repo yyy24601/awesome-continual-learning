@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PTR: Prompt Tuning with Rules for Text Classification](https://doi.org/10.1016/j.aiopen.2022.11.003) | 2022 | AI Open | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Tab2KG: Semantic Table Interpretation with Lightweight Semantic Profiles](https://doi.org/10.3233/sw-222993) | 2022 | Semantic Web | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Compositional Fine-Grained Low-Shot Learning](https://arxiv.org/abs/2105.10438) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Entailment as Few-Shot Learner](https://arxiv.org/abs/2104.14690) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Free Lunch for Few-shot Learning: Distribution Calibration](https://arxiv.org/abs/2101.06395) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GPT Understands, Too](https://arxiv.org/abs/2103.10385) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-DETR: Image-Level Few-Shot Object Detection with Inter-Class Correlation Exploitation](https://arxiv.org/abs/2103.11731) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-Learning with Fewer Tasks through Task Interpolation](https://arxiv.org/abs/2106.02695) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

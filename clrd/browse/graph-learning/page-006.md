@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing Pauli Correlation Encoding for quantum optimization via systematic expressivity analysis](https://arxiv.org/abs/2609.09718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing speech representation learning with cross-modal knowledge transfer with HGNN under low resource settings: the case study of Yemba](https://arxiv.org/abs/2609.23194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Web Application Firewalls with BERT-GNN for SQL Injection Detection](https://arxiv.org/abs/2608.28882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EnsembleEGNN: Set-Based Graph Learning for Thermodynamic Ensembles of Cyclic Peptides](https://arxiv.org/abs/2607.21561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ensemble Graph Neural Networks for Probabilistic Sea Surface Temperature Forecasting via Input Perturbations](https://doi.org/10.3390/electronics15081583) | 2026 | Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -170,6 +172,7 @@
 | [Generalization Bounds for Spectral GNNs via Fourier Domain Analysis](https://arxiv.org/abs/2604.00918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalized Linear Graph Representation: A Compact Operator Space for Graph Signal Processing and Graph Neural Networks](https://arxiv.org/abs/2606.14107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalizing Deformation and Force Prediction Across Material Stiffness and Geometry Using Soft Tissue Phantoms](https://arxiv.org/abs/2608.20967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalizing graph neural network tracking to displaced particles](https://doi.org/10.5281/zenodo.25145739) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [General Semantic Knowledge Infusion for Spatio-Temporal Traffic Forecasting](https://doi.org/10.1109/mdm71479.2026.00016) | 2026 | 27th IEEE International Conference on Mobile Data Management (MDM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generating adversarial inputs for a graph neural network model of AC power flow](https://arxiv.org/abs/2602.17975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching](https://arxiv.org/abs/2611.37801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [GLI: Graph Learned Index for Dynamic Graph Search](https://arxiv.org/abs/2612.04893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GLIP: Graph and LLM Joint Pretraining for Graph-Level Tasks](https://arxiv.org/abs/2606.29773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GL-LFGNN:A Global-Local Dual-branch Causal Graph Neural Network Based on Liang-Kleeman Information Flow for EEG Emotion Recognition](https://arxiv.org/abs/2605.25061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Global Communication or Graph-Specific Memory?](https://arxiv.org/abs/2610.05874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Globally Localizing Lunar Rover in Pixels via Graph Alignment](https://arxiv.org/abs/2606.10602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GNBAN: Graph Neural Basis Attention Networks for Long-Horizon Forecasting over Large Entity Sets](https://arxiv.org/abs/2606.27863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

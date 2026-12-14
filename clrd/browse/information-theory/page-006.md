@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Explainable Recommender with Geometric Information Bottleneck](https://arxiv.org/abs/2305.05331) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainable Spatio-Temporal Graph Neural Networks](https://arxiv.org/abs/2310.17149) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Label Skews in Federated Learning with Model Concatenation](https://arxiv.org/abs/2312.06290) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the Role of Audio in Video Captioning](https://arxiv.org/abs/2306.12559) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expression Syntax Information Bottleneck for Math Word Problems](https://arxiv.org/abs/2310.15664) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Training quantum neural networks using the Quantum Information Bottleneck method](https://arxiv.org/abs/2212.02600) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Entropy Bottleneck: Learning Sequence to Sequence Information Transfer](https://arxiv.org/abs/2211.16607) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Triangular Dropout: Variable Network Width without Retraining](https://arxiv.org/abs/2205.01235) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Domain Adaptation for Cardiac Segmentation: Towards Structure Mutual Information Maximization](https://arxiv.org/abs/2204.09334) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Domain Adaptation for Video Transformers in Action Recognition](https://arxiv.org/abs/2207.12842) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [TSSDA: An Autonomous Agent for Constructing a Time-Series Text-to-SQL Benchmark](https://arxiv.org/abs/2611.02132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tunable Domain Adaptation Using Unfolding](https://doi.org/10.1109/tai.2026.3679328) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TurnFSM for Full-Duplex Dialogue System: Internalizing State-Machine Logic for Streaming Semantic Voice Activity Detection and Utterance-Level Rejection](https://arxiv.org/abs/2609.04240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tutoring Large Language Models to be Domain-adaptive, Precise, and Safe](https://arxiv.org/abs/2602.13860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Tutoring Large Language Models to be Domain-adaptive, Precise and Safe](https://arxiv.org/abs/2609.23071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Two-Stage Bengali Sentiment Classification: Domain Adaptation Through Continual Learning and Parameter-Efficient Fine-Tuning](https://doi.org/10.1109/isai-nlp66160.2025.11320544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [BioBridge: Bridging Proteins and Language for Enhanced Biological Reasoning with LLMs](https://doi.org/10.1109/bibm66473.2025.11356714) | 2025 | IEEE International Conference on Bioinformatics and Biomedicine (BIBM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BioClinical ModernBERT: A State-of-the-Art Long-Context Encoder for Biomedical and Clinical NLP](https://arxiv.org/abs/2506.10896) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Biomed-DPT: Dual Modality Prompt Tuning for Biomedical Vision-Language Models](https://arxiv.org/abs/2505.05189) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Black-Box Time-Series Domain Adaptation via Cross-Prompt Foundation Models](https://arxiv.org/abs/2510.00487) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BlendCLIP: Bridging Synthetic and Real Domains for Zero-Shot 3D Object Classification with Multimodal Pretraining](https://arxiv.org/abs/2510.18244) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bluetooth Fingerprint Identification Under Domain Shift Through Transient Phase Derivative](https://arxiv.org/abs/2510.09940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

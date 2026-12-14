@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Global Communication or Graph-Specific Memory?](https://arxiv.org/abs/2610.05874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Globally Localizing Lunar Rover in Pixels via Graph Alignment](https://arxiv.org/abs/2606.10602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GNBAN: Graph Neural Basis Attention Networks for Long-Horizon Forecasting over Large Entity Sets](https://arxiv.org/abs/2606.27863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GNN-Accelerated Mixed-Integer Dual MPC for Interactive Driving](https://arxiv.org/abs/2609.18679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GNN-Aided Joint Uplink-Downlink Fronthaul Bit Allocation for Cell-Free Massive MIMO](https://arxiv.org/abs/2611.37213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GNN-Based Global CSI Reconstruction for Fronthaul-Limited Distributed MIMO Systems](https://arxiv.org/abs/2609.23365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [HGAT: Addressing Node Integration Skewness in Graph Neural Networks Using Hop-Wise Attention](https://arxiv.org/abs/2612.05389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HGRP: Heterogeneous Graph Neural Network for Routability Prediction](https://arxiv.org/abs/2610.20209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hidden Axis of Uncertainty: Latent-Posterior Alignment in Graph Neural Networks with Bayesian Output Layers](https://arxiv.org/abs/2608.20758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hide and Find: A Distributed Adversarial Attack on Federated Graph Learning](https://arxiv.org/abs/2603.07743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Attention-based Graph Neural Network with Relevance-driven Pruning](https://arxiv.org/abs/2605.09308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical GNN-Based Multi-Agent Learning for Dynamic Queue-Jump Lane and Emergency Vehicle Corridor Formation](https://arxiv.org/abs/2601.04177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

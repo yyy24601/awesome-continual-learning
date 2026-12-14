@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CACHE-UK: A Stability-Aware Memory Editor for Sequentially Updated Quantized LLMs in Finance](https://arxiv.org/abs/2607.28292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CADRE: Stable, Parameter Efficient Adaptation of Medical Vision Language Models with Bounded Forgetting and Prior Drift](https://arxiv.org/abs/2606.23487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrated Adaptation: Bayesian Stiefel Manifold Priors for Reliable Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2602.17809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrated Closed-Form Direct Knowledge Editing in Language Models](https://arxiv.org/abs/2612.06650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,6 +190,7 @@
 | [ECGJev: Question-Conditioned Option Scoring for 12-Lead ECG Interpretation](https://arxiv.org/abs/2611.02041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ECGQuest: Benchmarking and Fine-Tuning Language Models for Electrocardiography](https://arxiv.org/abs/2608.30893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Echo-LoRA: Parameter-Efficient Fine-Tuning via Cross-Layer Representation Injection](https://arxiv.org/abs/2605.08177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ECS: Error-Clustered Steering for Post-Training Correction of Language Models](https://arxiv.org/abs/2612.17915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Edge-Deployable LLM Fine-Tuning on a Single GPU for Telecom Network Troubleshooting](https://arxiv.org/abs/2607.02523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Edit2Interp: Adapting Image Foundation Models from Spatial Editing to Video Frame Interpolation with Few-Shot Learning](https://arxiv.org/abs/2603.15003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effective LoRA Adapter Routing using Task Representations](https://arxiv.org/abs/2601.21795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Efficient Handwriting-Based Alzheimer,s Disease Diagnosis Using a Low-Rank Mixture of Experts Deep Learning Framework](https://arxiv.org/abs/2605.04079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Multi-View 3D Object Detection by Dynamic Token Selection and Fine-Tuning](https://doi.org/10.1109/access.2026.3747583) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient PEFT Methods with Adaptive Checkpointing for Vision Models and VLMs on Resource Constrained Consumer-GPUs](https://arxiv.org/abs/2607.02158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Self-Supervised Adaptation of 3D Abdominal Vision-Language Model for Institution-Specific HCC Classification via Full Fine-Tuning and PEFT](https://arxiv.org/abs/2611.22504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EG-ARSA: An Expert-Grounded Open Model for Visual Road Safety Auditing in Low-Resource Settings](https://arxiv.org/abs/2608.23563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

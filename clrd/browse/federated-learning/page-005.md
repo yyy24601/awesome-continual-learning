@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Development of an Effective Federated Learning-Based Defense System Against Phishing Attacks on Mobile Platforms](https://arxiv.org/abs/2611.28245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Device Association and Resource Allocation for Hierarchical Split Federated Learning in Space-Air-Ground Integrated Network](https://arxiv.org/abs/2601.13817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Device-Induced Mobility Heterogeneity and Its Impact on Federated Next-Location Prediction](https://arxiv.org/abs/2610.39791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Device-Tier Heterogeneity in Federated Health-Risk Scoring: A Measured Study on Consumer Edge Nodes](https://doi.org/10.1109/aibthings71029.2026.11771430) | 2026 | IEEE 4th International Conference on Artificial Intelligence, Blockchain, and Internet of Things (AIBThings) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [D-FROST: Decentralized Federated pRompt-tuning via Optimal tranSporT for Non-IID and Imbalanced Data](https://arxiv.org/abs/2609.01802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DG-FedReuse: Proxy-Gradient-Gated Cached-Update Reuse with Matched Sparse Uplink Accounting](https://arxiv.org/abs/2608.05358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Federated Compositional Muon Optimizer for Matrix-Wise Models](https://arxiv.org/abs/2608.12710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Computing as Code (FCaC): Sovereignty-aware Systems by Design](https://doi.org/10.2139/ssrn.6354918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Concept-Based Models: Interpretable models with distributed supervision](https://arxiv.org/abs/2602.04093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Continual Learning for Privacy-Preserving Hospital Imaging Classification](https://arxiv.org/abs/2601.06742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Coreset Subsampling for Distributed Memory Banks](https://arxiv.org/abs/2610.16425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Customization of Large Models: Approaches, Experiments, and Insights](https://doi.org/10.1109/mnet.2025.3648812) | 2026 | IEEE Network | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HyperMoE: Towards Better Mixture of Experts via Transferring Among Experts](https://arxiv.org/abs/2402.12656) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Identifying Task Groupings for Multi-Task Learning Using Pointwise V-Usable Information](https://arxiv.org/abs/2410.12774) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IITK at SemEval-2024 Task 4: Hierarchical Embeddings for Detection of Persuasion Techniques in Memes](https://arxiv.org/abs/2404.04520) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Content Recommendation: Knowledge Graph-Based Semantic Contrastive Learning for Diversity and Cold-Start Users](https://arxiv.org/abs/2403.18667) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Vessel Segmentation with Multi-Task Learning and Auxiliary Data Available Only During Model Training](https://doi.org/10.1016/j.compmedimag.2024.102369) | 2024 | Computerized Medical Imaging and Graphics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Inferring redshift and galaxy properties via a multi-task neural net with probabilistic outputs: An application to simulated MOONS spectra](https://doi.org/10.1051/0004-6361/202452799) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Semi-Supervised Multi-Task Learning Based Framework for Power System Security Assessment](https://arxiv.org/abs/2407.08886) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SEQ+MD: Learning Multi-Task as a SEQuence with Multi-Distribution Data](https://arxiv.org/abs/2408.13357) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequential Recommendation for Optimizing Both Immediate Feedback and Long-term Retention](https://doi.org/10.1145/3626772.3657829) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SEvenLLM: Benchmarking, Eliciting, and Enhancing Abilities of Large Language Models in Cyber Threat Intelligence](https://arxiv.org/abs/2405.03446) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SGW-based Multi-Task Learning in Vision Tasks](https://arxiv.org/abs/2410.03778) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sifting through the Chaff: On Utilizing Execution Feedback for Ranking the Generated Code Candidates](https://arxiv.org/abs/2408.13976) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

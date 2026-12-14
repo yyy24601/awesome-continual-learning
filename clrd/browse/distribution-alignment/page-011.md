@@ -4,18 +4,43 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Optimal Transport for Efficient, Unsupervised Anomaly Detection on Industrial Data](https://doi.org/10.1109/bigdata62323.2024.10825081) | 2024 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [P$^2$OT: Progressive Partial Optimal Transport for Deep Imbalanced Clustering](https://arxiv.org/abs/2401.09266) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Reflected Schrödinger Bridge for Constrained Generative Modeling](https://arxiv.org/abs/2401.03228) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SP$^2$OT: Semantic-Regularized Progressive Partial Optimal Transport for Imbalanced Clustering](https://arxiv.org/abs/2404.03446) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Unsupervised Cross-Domain Image Retrieval via Prototypical Optimal Transport](https://arxiv.org/abs/2402.18411) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Characterizing Out-of-Distribution Error via Optimal Transport](https://arxiv.org/abs/2305.15640) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [DAOT: Domain-Agnostically Aligned Optimal Transport for Domain-Adaptive Crowd Counting](https://doi.org/10.1145/3581783.3611793) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Decentralized Entropic Optimal Transport for Distributed Distribution Comparison](https://arxiv.org/abs/2301.12065) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Diffusion Bridge Mixture Transports, Schrödinger Bridge Problems and Generative Modeling](https://arxiv.org/abs/2304.00917) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy-guided Entropic Neural Optimal Transport](https://arxiv.org/abs/2304.06094) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Improving and generalizing flow-based generative models with minibatch optimal transport](https://arxiv.org/abs/2302.00482) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Novel Class Discovery for Long-tailed Recognition](https://arxiv.org/abs/2308.02989) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [OTMatch: Improving Semi-Supervised Learning with Optimal Transport](https://arxiv.org/abs/2310.17455) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Recent Advances in Optimal Transport for Machine Learning](https://arxiv.org/abs/2306.16156) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Scalable Optimal Transport Methods in Machine Learning: A Contemporary Survey](https://doi.org/10.1109/tpami.2024.3379571) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Training-free Linear Image Inverses via Flows](https://arxiv.org/abs/2310.04432) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncovering Challenges of Solving the Continuous Gromov-Wasserstein Problem](https://arxiv.org/abs/2303.05978) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual Diffusion Implicit Bridges for Image-to-Image Translation](https://arxiv.org/abs/2203.08382) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow Matching for Generative Modeling](https://arxiv.org/abs/2210.02747) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow](https://arxiv.org/abs/2209.03003) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Optimal Transport with General Cost Functionals](https://arxiv.org/abs/2205.15403) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Orchestra: Unsupervised Federated Learning via Globally Consistent Clustering](https://arxiv.org/abs/2205.11506) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [The Schrödinger Bridge between Gaussian Measures has a Closed Form](https://arxiv.org/abs/2202.05722) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Free Lunch for Few-shot Learning: Distribution Calibration](https://arxiv.org/abs/2101.06395) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Mini-batch Optimal Transport via Partial Transportation](https://arxiv.org/abs/2108.09645) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Unbalanced minibatch Optimal Transport; applications to Domain Adaptation](https://arxiv.org/abs/2103.03606) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Open Set Domain Adaptation using Optimal Transport](https://arxiv.org/abs/2010.01045) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Computational Optimal Transport](https://doi.org/10.1561/9781680835519) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Differentiable Deep Clustering with Cluster Size Constraints](https://arxiv.org/abs/1910.09036) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [DeepJDOT: Deep Joint distribution optimal transport for unsupervised domain adaptation](https://arxiv.org/abs/1803.10081) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Optimal Transport for Multi-source Domain Adaptation under Target Shift](https://arxiv.org/abs/1803.04899) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Joint distribution optimal transportation for domain adaptation](https://arxiv.org/abs/1705.08848) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Wasserstein GAN](https://arxiv.org/abs/1701.07875) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep CORAL: Correlation Alignment for Deep Domain Adaptation](https://doi.org/10.1007/978-3-319-49409-8_35) | 2016 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [Scaling Algorithms for Unbalanced Transport Problems](https://arxiv.org/abs/1607.05816) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Optimal Transport for Domain Adaptation](https://arxiv.org/abs/1507.00504) | 2015 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Iterative Bregman Projections for Regularized Transportation Problems](https://arxiv.org/abs/1412.5154) | 2014 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [AAAI 2018&#93; Label Distribution Learning by Optimal Transport&#91;&#91;pdf](https://dl.acm.org/doi/pdf/10.5555/3504035.3504587) | Unknown | Unknown | — | — | Candidate | — |
 | [AAAI 2020&#93; Sequence Generation with Optimal-Transport-Enhanced Reinforcement Learning&#91;&#91;pdf](https://ojs.aaai.org/index.php/AAAI/article/view/6249) | Unknown | Unknown | — | — | Candidate | — |
 | [AAAI 2021&#93; Learning to Count via Unbalanced Optimal Transport &#91;&#91;pdf](https://ojs.aaai.org/index.php/AAAI/article/view/16332) | Unknown | Unknown | — | — | Candidate | — |
@@ -26,13 +51,13 @@
 | [ACM MM 2022&#93; Weakly-Supervised Temporal Action Alignment Driven by Unbalanced Spectral Fused Gromov-Wasserstein Distance&#91;&#91;pdf](https://dl.acm.org/doi/abs/10.1145/3503161.3548067) | Unknown | Unknown | — | — | Candidate | — |
 | [ACM MM 2023&#93; DAOT: Domain-Agnostically Aligned Optimal Transport for Domain-Adaptive Crowd Counting &#91;&#91;pdf](https://arxiv.org/abs/2308.05311) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [AISTATS 2019&#93; Optimal transport for multi-source domain adaptation under target shift &#91;&#91;pdf](https://arxiv.org/abs/1803.04899) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 2019&#93; Differentiable Deep Clustering with Cluster Size Constraints&#91;&#91;pdf](https://arxiv.org/abs/1910.09036) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [arXiv 2301&#93; Decentralized Entropic Optimal Transport for Privacy-preserving Distributed Distribution Comparison &#91;&#91;pdf](https://arxiv.org/abs/2301.12065) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [arXiv 2305&#93; Earth Movers in The Big Data Era: A Review of Optimal Transport in Machine Learning &#91;&#91;pdf](https://arxiv.org/abs/2305.05080) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [arXiv 2306&#93; Recent Advances in Optimal Transport for Machine Learning &#91;&#91;pdf](https://arxiv.org/abs/2306.16156) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [arXiv 2310&#93; OTMatch: Improving Semi-Supervised Learning with Optimal Transport &#91;&#91;pdf](https://arxiv.org/abs/2310.17455) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [arXiv 2402&#93; Align Your Intents: Offline Imitation Learning via Optimal Transport&#91;&#91;pdf](https://arxiv.org/abs/2402.13037) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [arXiv 2404&#93; SP^2OT: Semantic-Regularized Progressive Partial Optimal Transport for Imbalanced Clustering &#91;&#91;pdf](https://arxiv.org/abs/2404.03446) | Unknown | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
+| [arXiv 2019&#93; Differentiable Deep Clustering with Cluster Size Constraints&#91;&#91;pdf](https://arxiv.org/abs/1910.09036) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 2301&#93; Decentralized Entropic Optimal Transport for Privacy-preserving Distributed Distribution Comparison &#91;&#91;pdf](https://arxiv.org/abs/2301.12065) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 2305&#93; Earth Movers in The Big Data Era: A Review of Optimal Transport in Machine Learning &#91;&#91;pdf](https://arxiv.org/abs/2305.05080) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 2306&#93; Recent Advances in Optimal Transport for Machine Learning &#91;&#91;pdf](https://arxiv.org/abs/2306.16156) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 2310&#93; OTMatch: Improving Semi-Supervised Learning with Optimal Transport &#91;&#91;pdf](https://arxiv.org/abs/2310.17455) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 2402&#93; Align Your Intents: Offline Imitation Learning via Optimal Transport&#91;&#91;pdf](https://arxiv.org/abs/2402.13037) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 2404&#93; SP^2OT: Semantic-Regularized Progressive Partial Optimal Transport for Imbalanced Clustering &#91;&#91;pdf](https://arxiv.org/abs/2404.03446) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [CVPR 2019&#93; Learning with batch-wise optimal transport loss for 3d shape recognition&#91;&#91;pdf](https://openaccess.thecvf.com/content_CVPR_2019/papers/Xu_Learning_With_Batch-Wise_Optimal_Transport_Loss_for_3D_Shape_Recognition_CVPR_2019_paper.pdf) | Unknown | Unknown | — | — | Candidate | — |
 | [CVPR 2020&#93; Reliable weighted optimal transport for unsupervised domain adaptation &#91;&#91;pdf](https://openaccess.thecvf.com/content_CVPR_2020/papers/Xu_Reliable_Weighted_Optimal_Transport_for_Unsupervised_Domain_Adaptation_CVPR_2020_paper.pdf) | Unknown | Unknown | — | — | Candidate | — |
 | [CVPR 2020&#93; Synchronizing Probability Measures on Rotations via Optimal Transport&#91;&#91;pdf](https://openaccess.thecvf.com/content_CVPR_2020/papers/Birdal_Synchronizing_Probability_Measures_on_Rotations_via_Optimal_Transport_CVPR_2020_paper.pdf) | Unknown | Unknown | — | — | Candidate | — |

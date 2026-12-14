@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Barron-Wiener-Laguerre models](https://arxiv.org/abs/2602.13098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BASIL-W: Scope-Aware Evidence for Text-to-SQL Selection](https://arxiv.org/abs/2611.36264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BattVAE-GP: Generative Modeling of Long-Horizon Battery Degradation with Uncertainty Quantification](https://arxiv.org/abs/2607.11943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayes, E-values and Testing](https://arxiv.org/abs/2602.04146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian 3D Steerable CNNs: Enabling Equivariance and Uncertainty Quantification Simultaneously](https://arxiv.org/abs/2606.15479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Conformal Blindness: A Note on $A$-Cryptic change-points](https://arxiv.org/abs/2601.01147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Cache: Reliable Proxy-Discrepancy Caching for Fast Generative Inference](https://arxiv.org/abs/2611.37574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal calibration and look-elsewhere effect in anomaly detection for new-physics searches](https://arxiv.org/abs/2606.13780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Candidate Certification for Offline Model-Based Optimization](https://arxiv.org/abs/2606.15217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Cascade: Distribution-Free Accuracy Guarantees for Multi-Tier LLM Inference](https://arxiv.org/abs/2607.25018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

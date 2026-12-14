@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CoViG: Coarsened Vision GNN for Image Classification](https://arxiv.org/abs/2610.21321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CPGRec+: A Balance-oriented Framework for Personalized Video Game Recommendations](https://doi.org/10.1145/378926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Crash Assessment via Mesh-Based Graph Neural Networks and Physics-Aware Attention](https://arxiv.org/abs/2605.11784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CREST: A Hardware-Aware GNN-Based Framework for High-Fidelity and Robust Superconducting Quantum Compilation](https://arxiv.org/abs/2611.24886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Crop Recommendation and Agricultural Query Answering System Using Spatio-Temporal Graph Neural Networks and Hybrid Retrieval Augmentation](https://arxiv.org/abs/2606.09160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Enhancing Imbalanced Node Classification via Curriculum-Guided Feature Learning and Three-Stage Attention Network](https://arxiv.org/abs/2602.03808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Mixed Oil Length Prediction through Graph Representation Learning](https://arxiv.org/abs/2611.20660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Multi-Step Chemical Mechanism Prediction with Graph-Guided Preference Data](https://arxiv.org/abs/2611.12013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Pauli Correlation Encoding for quantum optimization via systematic expressivity analysis](https://arxiv.org/abs/2609.09718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing speech representation learning with cross-modal knowledge transfer with HGNN under low resource settings: the case study of Yemba](https://arxiv.org/abs/2609.23194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

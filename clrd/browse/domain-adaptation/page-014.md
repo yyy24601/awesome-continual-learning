@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BoMuDANet: Unsupervised Adaptation for Visual Scene Understanding in Unstructured Driving Environments](https://arxiv.org/abs/2010.03523) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Bridging the Theoretical Bound and Deep Algorithms for Open Set Domain Adaptation](https://arxiv.org/abs/2006.13022) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative Training of Balanced Random Forests for Open Set Domain Adaptation](https://arxiv.org/abs/2002.03642) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative Unsupervised Domain Adaptation for Medical Image Diagnosis](https://doi.org/10.1109/tip.2020.3006377) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contradictory Structure Learning for Semi-supervised Domain Adaptation](https://arxiv.org/abs/2002.02545) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Cross-Domain Medical Image Translation by Shared Latent Gaussian Mixture Model](https://arxiv.org/abs/2007.07230) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [arXiv 06 Dec 2020](https://arxiv.org/abs/2012.03358) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv 10 Jun 2019](https://arxiv.org/abs/1906.04053) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv 10 May 2019](https://arxiv.org/abs/1905.04094) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 10 Oct 2018](https://arxiv.org/abs/1810.04472) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [arXiv 10 Sep 2018](https://arxiv.org/abs/1809.03625) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Arxiv 11 Aug 2023](https://arxiv.org/abs/2308.05988) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

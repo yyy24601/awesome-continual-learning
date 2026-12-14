@@ -180,7 +180,7 @@
 | [Rethinking Medical Landmark Localization with Prototype Learning-based Progressive Offset Correction](https://arxiv.org/abs/2608.09182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking One-Shot Federated Graph Learning: Training-Free Statistical Estimation](https://arxiv.org/abs/2609.06154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Rethinking Prototype-based Similarity Learning for Few-Shot Object Detection](https://arxiv.org/abs/2606.23069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Revisiting Continual Learning in Language Models: A Three-Interface Diagnosis of Stability and Plasticity](https://arxiv.org/abs/2611.30151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting Continual Learning in Language Models: A Three-Interface Diagnosis of Stability and Plasticity](https://arxiv.org/abs/2611.30151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Robotic Strawberry Harvesting with Robust Vision and Deep Reinforcement Learning based Sim-to-Real Control](https://arxiv.org/abs/2605.23863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Activation Map Rectification for Weakly Supervised Volumetric Segmentation: Temporal Coherence as a Free Lunch](https://arxiv.org/abs/2607.19877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Dynamic Expansion for Continual Learning under Backdoor Attacks via Purification and Selective Recovery](https://arxiv.org/abs/2609.06346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

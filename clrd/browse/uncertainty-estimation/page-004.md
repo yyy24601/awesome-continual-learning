@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Conformal Candidate Certification for Offline Model-Based Optimization](https://arxiv.org/abs/2606.15217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Cascade: Distribution-Free Accuracy Guarantees for Multi-Tier LLM Inference](https://arxiv.org/abs/2607.25018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal confidence intervals with an application to small area estimation](https://arxiv.org/abs/2608.02766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Constraint Tightening for Chance-Constrained Motion Planning with Unknown Dynamics](https://doi.org/10.1109/lcsys.2026.3746351) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Conformal Graph Prediction with Z-Gromov-Wasserstein Distances](https://arxiv.org/abs/2603.02460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Dual-space posterior sampling for Bayesian inference in constrained inverse problems](https://arxiv.org/abs/2603.00393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DualStake: Dual-Path Confidence Calibration in Deep Research Agents](https://arxiv.org/abs/2609.00935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DualTCN: A Physics-Constrained Temporal Convolutional Network for 2 Time-Domain Marine CSEM Inversion](https://arxiv.org/abs/2605.04997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DVD: Discrete Voxel Diffusion for 3D Generation and Editing](https://arxiv.org/abs/2605.07971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Distribution-Aware Uncertainty Tracking in Vision-Language Representation Learning](https://doi.org/10.1145/3767308.3836486) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

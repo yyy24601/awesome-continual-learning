@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dynamic Indoor Fingerprinting Localization based on Few-Shot Meta-Learning with CSI Images](https://arxiv.org/abs/2401.05711) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Neural Control Flow Execution: An Agent-Based Deep Equilibrium Approach for Binary Vulnerability Detection](https://doi.org/10.1145/3627673.3679726) | 2024 | Proceedings of the 33rd ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Efficient Automatic Tuning for Data-driven Model Predictive Control via Meta-Learning](https://arxiv.org/abs/2404.00232) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Meta-Learning Enabled Lightweight Multiscale Few-Shot Object Detection in Remote Sensing Images](https://arxiv.org/abs/2404.18426) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empowering Small-Scale Knowledge Graphs: A Strategy of Leveraging General-Purpose Knowledge Graphs for Enriched Embeddings](https://doi.org/10.63317/25o44g8g4w3c) | 2024 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing Spatio-temporal Quantile Forecasting with Curriculum Learning: Lessons Learned](https://doi.org/10.1145/3678717.3691216) | 2024 | Proceedings of the 32nd ACM International Conference on Advances in Geographic Information Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

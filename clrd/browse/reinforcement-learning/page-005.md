@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Aletheia: What Makes RLVR For Code Verifiers Tick?](https://arxiv.org/abs/2601.12186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Algorithm Distillation for Safe In-Context Reinforcement Learning](https://arxiv.org/abs/2611.21524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Algorithmic and Psychological Drivers: Echo Chambers, Social Comparison, and FOMO on University Campuses](https://doi.org/10.55041/ijcope.ngtdac.080) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Conflict | metadata_api |
 | [Algorithmic and Psychological Drivers: Echo Chambers, Social Comparison, and FOMO on University Campuses](https://doi.org/10.55041/ijcope.ngtdac.075) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Conflict | metadata_api |
@@ -21,6 +22,7 @@
 | [Alpha-RF: Automated RF-Filter-Circuit Design with Neural Simulator and Reinforcement Learning](https://arxiv.org/abs/2603.00104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Alternating Reinforcement Learning with Contextual Rubric Rewards: Beyond the Scalarization Strategy](https://arxiv.org/abs/2603.15646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Mathematical Theory of Agency and Intelligence](https://arxiv.org/abs/2602.22519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Meta Reinforcement Learning Approach to Goals-Based Wealth Management](https://doi.org/10.1016/j.jfds.2026.100186) | 2026 | The Journal of Finance and Data Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AMIR-GRPO: Inducing Implicit Preference Signals into GRPO](https://arxiv.org/abs/2601.03661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AML-QKD: Adaptive Machine Learning Framework for Real-time Parameter Tuning in QKD](https://arxiv.org/abs/2603.04192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Mobile Magnetic Manipulation Platform for Gastrointestinal Navigation with Deep Reinforcement Learning Control](https://doi.org/10.1109/ismr69606.2026.11536616) | 2026 | International Symposium on Medical Robotics (ISMR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -37,6 +39,7 @@
 | [An end-to-end navigation decision-making method for UAVs based on improved TD3](https://doi.org/10.3389/frobt.2026.1974953) | 2026 | Frontiers in Robotics and AI | — | — | Metadata verified | metadata_api |
 | [An Energy-Based Perspective on Machine Learning](https://arxiv.org/abs/2611.14383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An energy-efficient multi-agent deep reinforcement learning approach for scientific workflow scheduling in edge-cloud environments](https://doi.org/10.1038/s41598-026-75899-x) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
+| [An evaluation of nature-inspired meta-heuristic algorithms for hyperparameter optimization in reinforcement learning](https://doi.org/10.1016/j.icte.2025.11.008) | 2026 | ICT Express | — | — | Metadata verified | metadata_api |
 | [An Evaluation of Tabular Foundation Models as Training-Free World Models](https://arxiv.org/abs/2611.11921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An evidence-guided reinforcement learning method to improve psychiatric reasoning in small language models](https://arxiv.org/abs/2602.06449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A New Framework for Quantum Reinforcement Learning](https://arxiv.org/abs/2611.14731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +201,6 @@
 | [Case-Guided Sequential Assay Planning in Drug Discovery](https://arxiv.org/abs/2601.14710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CausalGDP: Causality-Guided Diffusion Policies for Reinforcement Learning](https://arxiv.org/abs/2602.09207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causality-Guided Interpretable Policy Transfer](https://doi.org/10.17632/xhz4dr2sxw) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
+| [Causal Reinforcement Learning for Generalizable Radio Resource Management in 6G](https://doi.org/10.1109/mcom.001.2500603) | 2026 | IEEE Communications Magazine | — | — | Metadata verified | metadata_api |
 | [CaveAgent: Transforming LLMs into Stateful Runtime Operators](https://arxiv.org/abs/2601.01569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CCCaption: Dual-Reward Reinforcement Learning for Complete and Correct Image Captioning](https://arxiv.org/abs/2602.21655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CDRL: A Reinforcement Learning Framework Inspired by Cerebellar Circuits and Dendritic Computational Strategies](https://arxiv.org/abs/2602.15367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cells on Autopilot: Adaptive Cell (Re)Selection via Reinforcement Learning](https://doi.org/10.23919/wiopt71098.2026.11568224) | 2026 | 24th International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (WiOpt) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Certified Nash Equilibrium Learning for Nonzero-Sum Jump-Diffusion Games: Policy Iteration and Off-Policy Q-Learning](https://arxiv.org/abs/2611.21272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Certified Policy Updates for Evolving Agents: Bounding Behaviour Change Before Training in Continual Learning](https://arxiv.org/abs/2611.11979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Uncertainty-Guided Network for Infrared Small Target Detection](https://doi.org/10.1145/3862739.3863280) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
+| [Uncertainty in a Single Pass: A Closed-Form Identity for One-Step Flow Matching](https://arxiv.org/abs/2605.00941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty Is Not Always the Value of Computation: A Two-Stage Evidence Allocation Benchmark](https://arxiv.org/abs/2612.09562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty of Vision Medical Foundation Models](https://arxiv.org/abs/2608.30390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty or Learned Correlation? Training-Specific Feature Associations Shape Predicted Uncertainty](https://arxiv.org/abs/2612.12111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty Quality of VGGT: An Analysis on the DTU Benchmark Dataset](https://doi.org/10.5194/isprs-annals-xi-2-2026-665-2026) | 2026 | ISPRS Annals of the Photogrammetry, Remote Sensing and Spatial Information Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Uncertainty Quantification and Out-of-Distribution Awareness for LiDAR Point Cloud Semantic Segmentation](https://doi.org/10.21203/rs.3.rs-11866635/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Uncertainty Quantification and Risk Control for Multiple Sound Source Localization](https://doi.org/10.1109/taslpro.2026.3725584) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Uncertainty Quantification for AI-Driven Crash Simulation Surrogates: A Comparative Study of Monte Carlo Dropout and Deep Ensemble on Open-Source Bumper Beam Benchmark](https://arxiv.org/abs/2607.18294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty Quantification for Cardiac Shape Reconstruction with Deep Signed Distance Functions via MCMC methods](https://arxiv.org/abs/2605.07987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Quantification for Computer-Use Agents: A Benchmark across Vision-Language Models and GUI Grounding Datasets](https://arxiv.org/abs/2606.25760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Quantification for EO Regression Tasks: Building Height, Tree Canopy Height and Above-ground Biomass Estimation](https://arxiv.org/abs/2607.11412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty quantification for expectation-calibrated predictions](https://arxiv.org/abs/2608.26703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -104,8 +114,26 @@
 | [The SLAM Confidence Trap](https://doi.org/10.1109/icar65334.2025.11338690) | 2025 | IEEE International Conference on Advanced Robotics (ICAR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TRIDENT: Efficient Triple-Task Learning of Dehazing, Depth, and Uncertainty Estimation for Underwater 3-D Robot Visual Perception](https://doi.org/10.1109/jsen.2024.3488495) | 2025 | IEEE Sensors Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification](https://arxiv.org/abs/2107.07511) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A General Framework for Uncertainty Estimation in Deep Learning](https://doi.org/10.1109/lra.2020.2974682) | 2020 | IEEE Robotics and Automation Letters | — | — | Metadata verified | metadata_api |
+| [Estimating predictive uncertainty for rumour verification models](https://arxiv.org/abs/2005.07174) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Simple and Principled Uncertainty Estimation with Deterministic Deep Learning via Distance Awareness](https://arxiv.org/abs/2006.10108) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Uncertainty Estimation Using a Single Deep Deterministic Neural Network](https://arxiv.org/abs/2003.02037) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [BayesOD: A Bayesian Approach for Uncertainty Estimation in Deep Object Detectors](https://arxiv.org/abs/1903.03838) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can You Trust Your Model&#x27;s Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift](https://arxiv.org/abs/1906.02530) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Exploring Uncertainty Measures for Image-Caption Embedding-and-Retrieval Task](https://arxiv.org/abs/1904.08504) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Learning an Uncertainty-Aware Object Detector for Autonomous Driving](https://arxiv.org/abs/1910.11375) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty Estimation in One-Stage Object Detection](https://doi.org/10.1109/itsc.2019.8917494) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Direct Uncertainty Prediction for Medical Second Opinions](https://arxiv.org/abs/1807.01771) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Uncertainty Estimation for Semantic Segmentation in Videos](https://arxiv.org/abs/1807.11037) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Merging Strategies for Sampling-based Uncertainty Techniques in Object Detection](https://arxiv.org/abs/1809.06006) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantifying Uncertainties in Natural Language Processing Tasks](https://arxiv.org/abs/1811.07253) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Single-Model Uncertainties for Deep Learning](https://arxiv.org/abs/1811.00908) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Towards Safe Autonomous Driving: Capture Uncertainty in the Deep Neural Network For Lidar 3D Vehicle Detection](https://arxiv.org/abs/1804.05132) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty Estimations by Softplus normalization in Bayesian Convolutional Neural Networks with Variational Inference](https://arxiv.org/abs/1806.05978) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Uncertainties Do We Need in Bayesian Deep Learning for Computer Vision?](https://arxiv.org/abs/1703.04977) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles](https://arxiv.org/abs/1612.01474) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Bayesian Convolutional Neural Networks with Bernoulli Approximate Variational Inference](https://arxiv.org/abs/1506.02158) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian SegNet: Model Uncertainty in Deep Convolutional Encoder-Decoder Architectures for Scene Understanding](https://arxiv.org/abs/1511.02680) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning](https://arxiv.org/abs/1506.02142) | 2015 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [(2019) Exploring Uncertainty Measures for Image-Caption Embedding-and-Retrieval Task](https://arxiv.org/abs/1904.08504) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [(2020) Simple and Principled Uncertainty Estimation with Deterministic Deep Learning via Distance Awareness](https://arxiv.org/abs/2006.10108) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

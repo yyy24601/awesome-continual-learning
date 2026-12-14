@@ -4,10 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [COOLer: Class-Incremental Learning for Appearance-Based Multiple Object Tracking](https://arxiv.org/abs/2310.03006) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [COPR: Continual Learning Human Preference through Optimal Policy Regularization](https://arxiv.org/abs/2310.15694) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [CoRe Optimizer: An All-in-One Solution for Machine Learning](https://arxiv.org/abs/2307.15663) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CoSDA: Continual Source-Free Domain Adaptation](https://arxiv.org/abs/2304.06627) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Cost-effective On-device Continual Learning over Memory Hierarchy with Miro](https://arxiv.org/abs/2308.06053) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CovarNav: Machine Unlearning via Model Inversion and Covariance Navigation](https://arxiv.org/abs/2311.12999) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CoVIO: Online Continual Learning for Visual-Inertial Odometry](https://arxiv.org/abs/2303.10149) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -54,6 +50,7 @@
 | [DoubleAdapt: A Meta-learning Approach to Incremental Learning for Stock Trend Forecasting](https://arxiv.org/abs/2306.09862) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Drive as You Speak: Enabling Human-Like Interaction with Large Language Models in Autonomous Vehicles](https://arxiv.org/abs/2309.10228) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dual Cognitive Architecture: Incorporating Biases and Multi-Memory Systems for Lifelong Learning](https://arxiv.org/abs/2310.11341) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [DualHSIC: HSIC-Bottleneck and Alignment for Continual Learning](https://arxiv.org/abs/2305.00380) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DualMix: Unleashing the Potential of Data Augmentation for Online Class-Incremental Learning](https://arxiv.org/abs/2303.07864) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dynamically Masked Discriminator for Generative Adversarial Networks](https://arxiv.org/abs/2306.07716) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dynamically Modular and Sparse General Continual Learning](https://arxiv.org/abs/2301.00620) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -119,6 +116,7 @@
 | [$FastDoc$: Domain-Specific Fast Continual Pre-training Technique using Document-Level Metadata and Taxonomy](https://arxiv.org/abs/2306.06190) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Fast Traversability Estimation for Wild Visual Navigation](https://arxiv.org/abs/2305.08510) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FDCNet: Feature Drift Compensation Network for Class-Incremental Weakly Supervised Object Localization](https://arxiv.org/abs/2309.09122) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [FeCAM: Exploiting the Heterogeneity of Class Distributions in Exemplar-Free Continual Learning](https://arxiv.org/abs/2309.14062) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedAL: Black-Box Federated Knowledge Distillation Enabled by Adversarial Learning](https://arxiv.org/abs/2311.16584) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Fed-CPrompt: Contrastive Prompt for Rehearsal-Free Federated Continual Learning](https://arxiv.org/abs/2307.04869) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Federated Foundation Models: Privacy-Preserving and Collaborative Learning for Large Models](https://arxiv.org/abs/2305.11414) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -138,6 +136,7 @@
 | [Fixed Design Analysis of Regularization-Based Continual Learning](https://arxiv.org/abs/2303.10263) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Flexibility and Privacy: A Multi-Head Federated Continual Learning Framework for Dynamic Edge Environments](https://doi.org/10.1109/candar60563.2023.00009) | 2023 | Eleventh International Symposium on Computing and Networking (CANDAR) | — | — | Metadata verified | metadata_api |
 | [Forget-free Continual Learning with Soft-Winning SubNetworks](https://arxiv.org/abs/2303.14962) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Foundation Model Drives Weakly Incremental Learning for Semantic Segmentation](https://arxiv.org/abs/2302.14250) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency effects in Linear Discriminative Learning](https://arxiv.org/abs/2306.11044) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [From Categories to Classifiers: Name-Only Continual Learning by Exploring the Web](https://arxiv.org/abs/2311.11293) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [From Continual Learning to Causal Discovery in Robotics](https://arxiv.org/abs/2301.03886) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -173,6 +172,7 @@
 | [Hessian Aware Low-Rank Perturbation for Order-Robust Continual Learning](https://arxiv.org/abs/2311.15161) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Hessian Eigenvectors and Principal Component Analysis of Neural Network Weight Matrices](https://arxiv.org/abs/2311.00452) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Heterogeneous Forgetting Compensation for Class-Incremental Learning](https://arxiv.org/abs/2308.03374) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Decomposition of Prompt-Based Continual Learning: Rethinking Obscured Sub-optimality](https://arxiv.org/abs/2310.07234) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Memory Pool Based Edge Semi-Supervised Continual Learning Method](https://arxiv.org/abs/2303.11952) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [History Repeats: Overcoming Catastrophic Forgetting For Event-Centric Temporal Knowledge Graph Completion](https://arxiv.org/abs/2305.18675) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Holistic Deep-Reinforcement-Learning-based Training of Autonomous Navigation Systems](https://arxiv.org/abs/2302.02921) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

@@ -99,6 +99,7 @@
 | [A Controlled Synthetic Benchmark for Educational Aspect-Based Sentiment Analysis](https://arxiv.org/abs/2605.25502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active Generative Simulation: Meta-Learning What to Simulate for Sim-and-Real Policy Co-Training](https://arxiv.org/abs/2610.19479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active Learning For Repairable Hardware Systems With Partial Coverage](https://doi.org/10.1109/access.2026.3699504) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Cycle-Consistent Generative Meta Learning Model Using Limited Data for Intelligent Fault Diagnosis](https://arxiv.org/abs/2612.18241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AdaGamma: State-Dependent Discounting for Temporal Adaptation in Reinforcement Learning](https://arxiv.org/abs/2605.06149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapting Actively on the Fly: Relevance-Guided Online Meta-Learning with Latent Concepts for Geospatial Discovery](https://arxiv.org/abs/2602.17605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Data Harvesting for Efficient Neural Network Learning with Universal Constraints](https://arxiv.org/abs/2605.09707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [ClustRecNet: A Novel End-to-End Deep Learning Framework for Clustering Algorithm Recommendation](https://doi.org/10.1109/access.2026.3697689) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Co-Evolving Acting and Forecasting for Language Agents](https://arxiv.org/abs/2610.20597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoINA: Bridging Privacy and Performance in Multi-Domain Service Function Chain Partitioning with Communication-Native Attention](https://arxiv.org/abs/2612.14070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoMetaPNS: Continually Meta-learning Personalized Neural Surrogates for Cardiac Electrophysiology Simulations](https://arxiv.org/abs/2606.07488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PointTPA: Dynamic Network Parameter Adaptation for 3D Scene Understanding](https://arxiv.org/abs/2604.04933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Polarization Detection: A Hybrid Approach with AfroXLMR-Social and DeBERTa for Low- and High-Resource Settings](https://arxiv.org/abs/2607.10312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Policy Gradient with Adaptive Entropy Annealing for Continual Fine-Tuning](https://arxiv.org/abs/2602.14078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Polite on the Surface, Broken in Practice: A Curated Dataset for Fixing Generation and Register Failures in Low-Resource Bangla Text Generation](https://doi.org/10.18653/2026.groundlm-1.56) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PoLoRA: A Preconditioned Orthogonalized LoRA Optimizer](https://arxiv.org/abs/2607.17620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Position Anchor Tuning: Towards Efficient Adaptation of Pre-Trained Point Cloud Transformers](https://arxiv.org/abs/2609.18056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Post-Optimization Adaptive Rank Allocation for LoRA](https://arxiv.org/abs/2604.27796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Sophon: A Procedural Diagnostic for Spatial Reasoning in Vision-Language Models](https://arxiv.org/abs/2611.14838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Source-Prior-Driven Selective Adaptation for Efficient Diffusion Model Finetuning](https://arxiv.org/abs/2607.20913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPACE-LoRA: Allocating Activation-Subspace Protection for Continual Learning](https://arxiv.org/abs/2609.34453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Spanning the Visual Analogy Space with a Weight Basis of LoRAs](https://arxiv.org/abs/2602.15727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SPARE: Self-distillation for PARameter-Efficient Removal](https://arxiv.org/abs/2602.07058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparse-Dense Mixture of Experts Adapter for Multi-Modal Tracking](https://arxiv.org/abs/2603.13719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparse Fine-Tuning for Parameter-Efficient Adversarial Training](https://arxiv.org/abs/2610.39455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

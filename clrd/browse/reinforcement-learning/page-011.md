@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PaperCritic: Training AI Reviewers to Assess the Soundness of Papers](https://arxiv.org/abs/2611.17834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PaperGuide: Making Small Language-Model Paper-Reading Agents More Efficient](https://arxiv.org/abs/2601.12988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parallel Training in Spiking Neural Networks](https://arxiv.org/abs/2602.01133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models](https://arxiv.org/abs/2611.39685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Parametrized Sharing for Multi-Agent Hybrid DRL for Multiple Multi-Functional RISs-Aided Downlink NOMA Networks](https://doi.org/10.1109/lwc.2026.3699782) | 2026 | IEEE Wireless Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Partial Policy Gradients for RL in LLMs](https://arxiv.org/abs/2603.06138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Particle Swarm Optimisation for Sequential Motion Control of a Mobile Robot](https://doi.org/10.3390/app162412298) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
+| [PARWiS: Winner determination under shoestring budgets using active pairwise comparisons](https://arxiv.org/abs/2603.01171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Password Strength Auditing and Credential Stuffing Risk Analysis Using Machine Learning Models](https://doi.org/10.55041/ijcope.ngtdac.072) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Metadata verified | metadata_api |
+| [PatchCue: Enhancing Vision-Language Model Reasoning with Patch-Based Visual Cues](https://arxiv.org/abs/2603.05869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Patch the Distribution Mismatch: RL Rewriting Agent for Stable Off-Policy SFT](https://arxiv.org/abs/2602.11220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PathReasoner-R1: Instilling Structured Reasoning into Pathology Vision-Language Model via Knowledge-Guided Policy Optimization](https://arxiv.org/abs/2601.21617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Paying Less Generalization Tax: A Cross-Domain Generalization Study of RL Training for LLM Agents](https://arxiv.org/abs/2601.18217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PC2P: Multi-Agent Path Finding via Personalized-Enhanced Communication and Crowd Perception](https://doi.org/10.1109/iros60139.2025.11247630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PCGRL for Complex Platformers: Synthesizing Playable and Diverse Levels via Inflated Envelopes and Forward Curricula](https://arxiv.org/abs/2611.22250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PCL-Reasoner-V1.5: Advancing Math Reasoning with Offline Reinforcement Learning](https://arxiv.org/abs/2601.14716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching](https://arxiv.org/abs/2611.37622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -103,6 +117,7 @@
 | [QuRL: Efficient Reinforcement Learning with Quantized Rollout](https://arxiv.org/abs/2602.13953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Qwen3-Coder-Next Technical Report](https://arxiv.org/abs/2603.00729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [R$^2$PO: Decoupling Rollout and Inference Policies for LLM Reasoning](https://arxiv.org/abs/2601.11960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [R$^{3}$: A Hybrid Policy Framework for Reinforcement Learning-Based Multi-Agent Path Finding](https://doi.org/10.1109/tetci.2025.3603096) | 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | metadata_api |
 | [R^3: Replay, Reflection, and Ranking Rewards for LLM Reinforcement Learning](https://arxiv.org/abs/2601.19620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [R3S: Refining and Recovering Reinforcement Signals for Multilingual Understanding and Reasoning](https://arxiv.org/abs/2602.05940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAAR: Retrieval Augmented Agentic Reasoning for Cross-Domain Misinformation Detection](https://arxiv.org/abs/2601.04853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -149,6 +164,7 @@
 | [Reinforcement learning-based control of a PV-integrated welding power supply](https://doi.org/10.1007/s00170-026-19705-y) | 2026 | The International Journal of Advanced Manufacturing Technology | — | — | Metadata verified | metadata_api |
 | [Reinforcement Learning-Based Dynamic Management of Structured Parallel Farm Skeletons on Serverless Platforms](https://doi.org/10.23919/pdpcps00030.2026.00061) | 2026 | 34th Euromicro International Conference on Parallel, Distributed, and Network-Based Processing (PDP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reinforcement Learning-based Home Energy Management with Heterogeneous Batteries and Stochastic EV Behaviour](https://doi.org/10.1109/tste.2026.3719940) | 2026 | IEEE Transactions on Sustainable Energy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Reinforcement learning based on-ramp merging decision-making and control strategy for connected and automated vehicles in mixed traffic](https://doi.org/10.1016/j.cjme.2025.100208) | 2026 | Chinese Journal of Mechanical Engineering | — | — | Metadata verified | metadata_api |
 | [Reinforcement Learning designs Quantum Repeater Protocols on Networks beyond the Chain Scenario](https://arxiv.org/abs/2611.21414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning-Enabled Dynamic Code Assignment for Ultra-Dense IoT Networks: A NOMA-Based Approach to Massive Device Connectivity](https://arxiv.org/abs/2602.13205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning Enhanced Multi-hop Reasoning for Temporal Knowledge Question Answering](https://arxiv.org/abs/2601.01195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -168,6 +184,7 @@
 | [Reinforcement Learning for Parameterized Quantum State Preparation: A Comparative Study](https://doi.org/10.5220/0014395600004052) | 2026 | Proceedings of the 18th International Conference on Agents and Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reinforcement Learning for Power-Flow Network Analysis](https://arxiv.org/abs/2603.05673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning for Quantum Technology](https://arxiv.org/abs/2601.18953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reinforcement Learning for Robust Athletic Intelligence: Lessons Learned From the Second AI Olympics With RealAIGym Competition](https://doi.org/10.1109/mra.2025.3631571) | 2026 | IEEE Robotics &amp;amp; Automation Magazine | — | — | Metadata verified | metadata_api |
 | [Reinforcement Learning for Secrecy Optimization in Underwater Energy Harvesting Relay Network](https://doi.org/10.1109/ncc68160.2026.11479002) | 2026 | National Conference on Communications (NCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reinforcement Learning for Target Jerk Estimation in Interceptor Homing Phase](https://arxiv.org/abs/2611.15923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning from Meta-Evaluation: Aligning Language Models Without Ground-Truth Labels](https://arxiv.org/abs/2601.21268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,20 +204,3 @@
 | [Reinforcement Learning with Multi-Step Lookahead Information Via Adaptive Batching](https://arxiv.org/abs/2601.10418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning with Promising Tokens for Large Language Models](https://arxiv.org/abs/2602.03195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning with Symbolic Reward Machines](https://arxiv.org/abs/2603.03068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reinforcing the World&#x27;s Edge: A Continual Learning Problem in the Multi-Agent-World Boundary](https://arxiv.org/abs/2603.06813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReinPool: Reinforcement Learning Pooling Multi-Vector Embeddings for Retrieval System](https://arxiv.org/abs/2601.07125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReLAPSe: Reinforcement-Learning-trained Adversarial Prompt Search for Erased concepts in unlearned diffusion models](https://arxiv.org/abs/2602.00350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReLA: Representation Learning and Aggregation for Job Scheduling with Reinforcement Learning](https://arxiv.org/abs/2601.03646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Relaxed Triangle Inequality for Kullback-Leibler Divergence Between Multivariate Gaussian Distributions](https://arxiv.org/abs/2602.02577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReMaRL: Learning to Unmask and Remask in Frozen Diffusion Language Models](https://arxiv.org/abs/2611.22576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReMiT: RL-Guided Mid-Training for Iterative LLM Evolution](https://arxiv.org/abs/2602.03075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReMoT: Reinforcement Learning with Motion Contrast Triplets](https://arxiv.org/abs/2603.00461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Replacing Multi-Step Assembly of Data Preparation Pipelines with One-Step LLM Pipeline Generation for Table QA](https://doi.org/10.14778/3819518.3819557) | 2026 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Replacing Tunable Parameters in Weather and Climate Models with State-Dependent Functions using Reinforcement Learning](https://doi.org/10.1029/2026ms005745) | 2026 | Journal of Advances in Modeling Earth Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Replay, Don&#x27;t Resample: Off-Policy Consolidation of Long-Horizon RL Experts](https://arxiv.org/abs/2611.24059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RePO: Bridging On-Policy Learning and Off-Policy Knowledge through Rephrasing Policy Optimization](https://arxiv.org/abs/2602.10819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Report for NSF Workshop on AI for Electronic Design Automation](https://doi.org/10.1109/mcas.2026.3662307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representation Learning Enhanced Deep Reinforcement Learning for Optimal Operation of Hydrogen-based Multi-Energy Systems](https://arxiv.org/abs/2602.00027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Research on Improvement of Intelligent Traffic Path Planning Algorithm Based on Deep Reinforcement Learning](https://doi.org/10.4271/2026-99-3120) | 2026 | SAE technical papers on CD-ROM/SAE technical paper series | — | — | Metadata verified | metadata_api |
-| [Research on Optimal Power Grid Scheduling Based on Transfer Reinforcement Learning](https://doi.org/10.7716/aem.v15i3.3220) | 2026 | Advanced Electromagnetics | — | — | Metadata verified | metadata_api |
-| [ReShap: Interpretable Reinforcement Learning for High-Dimensional Multi-Action Settings](https://arxiv.org/abs/2611.15507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

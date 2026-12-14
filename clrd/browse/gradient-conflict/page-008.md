@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VORTEX: Aligning Task Utility and Human Preferences through LLM-Guided Reward Shaping](https://arxiv.org/abs/2509.16399) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Warm-starting Strategies in Scalarization Methods for Multi-Objective Optimization](https://arxiv.org/abs/2507.21933) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wav2Arrest 2.0: Long-Horizon Cardiac Arrest Prediction with Time-to-Event Modeling, Identity-Invariance, and Pseudo-Lab Alignment](https://arxiv.org/abs/2509.21695) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weak Pareto Boundary: The Achilles&#x27; Heel of Evolutionary Multi-Objective Optimization](https://doi.org/10.1109/tevc.2025.3646963) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -22,14 +23,13 @@
 | [A First Running Time Analysis of the Strength Pareto Evolutionary Algorithm 2 (SPEA2)](https://arxiv.org/abs/2406.16116) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Hyper-Transformer model for Controllable Pareto Front Learning with Split Feasibility Constraints](https://arxiv.org/abs/2402.05955) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-assisted inverse design of sequence-ordered high intrinsic thermal conductivity polymers](https://doi.org/10.1016/j.mtphys.2024.101438) | 2024 | Materials Today Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Modifiable Architectural Design for Commercial Greenhouses Energy Economic Dispatch Testbed](https://doi.org/10.1007/978-3-031-48649-4_14) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Multi-objective Optimization Benchmark Test Suite for Real-time Semantic Segmentation](https://doi.org/10.1145/3638530.3654389) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Multi-objective Optimization Benchmark Test Suite for Real-time Semantic Segmentation](https://doi.org/10.1145/3638530.3654389) | 2024 | Proceedings of the Genetic and Evolutionary Computation Conference Companion | — | — | Metadata verified | metadata_api |
 | [A multi-objective optimization framework for reducing the impact of ship noise on marine mammals](https://arxiv.org/abs/2402.02647) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A multi-objective optimization framework for terrain modification based on a combined hydrological and earthwork cost-benefit](https://arxiv.org/abs/2401.02698) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analyzing and Overcoming Local Optima in Complex Multi-Objective Optimization by Decomposition-Based Evolutionary Algorithms](https://arxiv.org/abs/2404.08501) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Analysis of the Preferences of Distribution Indicators in Evolutionary Multi-Objective Optimization](https://arxiv.org/abs/2403.14838) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Efficient Approach for Solving Expensive Constrained Multiobjective Optimization Problems](https://arxiv.org/abs/2405.13298) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A New Linear Programming Approach and a New Backtracking Strategy for Multiple-Gradient Descent in Multi-Objective Optimization](https://doi.org/10.1016/j.cam.2025.117324) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A New Linear Programming Approach and a New Backtracking Strategy for Multiple-Gradient Descent in Multi-Objective Optimization](https://doi.org/10.1016/j.cam.2025.117324) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [A new simplified MOPSO based on Swarm Elitism and Swarm Memory: MO-ETPSO](https://arxiv.org/abs/2402.12856) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Newton Method for Hausdorff Approximations of the Pareto Front within Multi-objective Evolutionary Algorithms](https://arxiv.org/abs/2405.05721) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A review of feature selection strategies utilizing graph data structures and knowledge graphs](https://arxiv.org/abs/2406.14864) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -173,6 +173,7 @@
 | [Using 3-Objective Evolutionary Algorithms for the Dynamic Chance Constrained Knapsack Problem](https://arxiv.org/abs/2404.06014) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variable-Rate Learned Image Compression with Multi-Objective Optimization and Quantization-Reconstruction Offsets](https://arxiv.org/abs/2402.18930) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Alleviating Overfitting in Transformation-Interaction-Rational Symbolic Regression with Multi-Objective Optimization](https://doi.org/10.1007/s10710-023-09461-3) | 2023 | Genetic Programming and Evolvable Machines | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Modifiable Architectural Design for Commercial Greenhouses Energy Economic Dispatch Testbed](https://doi.org/10.1007/978-3-031-48649-4_14) | 2023 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
 | [CASPER: Carbon-Aware Scheduling and Provisioning for Distributed Web Services](https://doi.org/10.1145/3634769.3634812) | 2023 | Proceedings of the 14th International Green and Sustainable Computing Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Anchor Point Deployment for Low Latency Connectivity in MEC-Assisted C-V2X Scenarios](https://doi.org/10.1109/tvt.2023.3297017) | 2023 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MobFuzz: Adaptive Multi-objective Optimization in Gray-box Fuzzing](https://doi.org/10.14722/ndss.2022.24314) | 2022 | Proceedings  Network and Distributed System Security Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

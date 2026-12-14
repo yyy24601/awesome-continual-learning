@@ -4,6 +4,38 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Relaxed N-Pairs Loss for Context-Aware Recommendations of Television Content](https://arxiv.org/abs/2002.01554) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [S2SD: Simultaneous Similarity-based Self-Distillation for Deep Metric Learning](https://arxiv.org/abs/2009.08348) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semi-Discriminative Representation Loss for Online Continual Learning](https://arxiv.org/abs/2006.11234) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SOLAR: Second-Order Loss and Attention for Image Retrieval](https://arxiv.org/abs/2001.08972) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Spatial Semantic Embedding Network: Fast 3D Instance Segmentation with Deep Metric Learning](https://arxiv.org/abs/2007.03169) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Certified Robustness of Distance Metric Learning](https://arxiv.org/abs/2006.05945) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Improved and Interpretable Deep Metric Learning via Attentive Grouping](https://arxiv.org/abs/2011.08877) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding and Exploiting Dependent Variables with Deep Metric Learning](https://doi.org/10.1007/978-3-030-55180-3_8) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uniform Priors for Data-Efficient Transfer](https://arxiv.org/abs/2006.16524) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unifying Deep Local and Global Features for Image Search](https://arxiv.org/abs/2001.05027) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Unsupervised Anomaly Detection via Deep Metric Learning with End-to-End Optimization](https://arxiv.org/abs/2005.05865) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Deep Metric Learning via Orthogonality based Probabilistic Loss](https://doi.org/10.1109/tai.2020.3026982) | 2020 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Accelerating Large-Scale Inference with Anisotropic Vector Quantization](https://arxiv.org/abs/1908.10396) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Batch Memory for Embedding Learning](https://arxiv.org/abs/1912.06798) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Interpretable Distance Metric Learning for Handwritten Chinese Character Recognition](https://doi.org/10.1109/datacom.2019.00025) | 2019 | IEEE 5th International Conference on Big Data Intelligence and Computing (DATACOM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Parallax: Visualizing and Understanding the Semantics of Embedding Spaces via Algebraic Formulae](https://arxiv.org/abs/1905.12099) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Applying Deep Learning To Airbnb Search](https://doi.org/10.1145/3292500.3330658) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ArcFace: Additive Angular Margin Loss for Deep Face Recognition](https://doi.org/10.1109/tpami.2021.3087709) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [A Tutorial on Distance Metric Learning: Mathematical Foundations, Algorithms, Experimental Analysis, Prospects and Challenges (with Appendices on Mathematical Background and Detailed Algorithms Explanation)](https://arxiv.org/abs/1812.05944) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VGGFace2: A dataset for recognising faces across pose and age](https://doi.org/10.1109/fg.2018.00020) | 2018 | 13th IEEE International Conference on Automatic Face &amp;amp; Gesture Recognition (FG ) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Deep Metric Learning with Angular Loss](https://arxiv.org/abs/1708.01682) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [In Defense of the Triplet Loss for Person Re-Identification](https://arxiv.org/abs/1703.07737) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs](https://arxiv.org/abs/1603.09320) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Item2Vec: Neural Item Embedding for Collaborative Filtering](https://arxiv.org/abs/1603.04259) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Selective Convolutional Descriptor Aggregation for Fine-Grained Image Retrieval](https://arxiv.org/abs/1604.04994) | 2016 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [FaceNet: A Unified Embedding for Face Recognition and Clustering](https://doi.org/10.1109/cvpr.2015.7298682) | 2015 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Datasets: CUB-200-2011, Cars196](https://openaccess.thecvf.com/content_CVPR_2019/papers/Do_A_Theoretically_Sound_Upper_Bound_on_the_Triplet_Loss_for_CVPR_2019_paper.pdf) | 2019 (hint) | Unknown | — | — | Candidate | — |
+| [Datasets: CUB-200-2011, Cars196, Holidays, Oxford buildings](https://arxiv.org/abs/1604.04994) | 2017 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Datasets: CUB-200-2011, Cars196, In-Shop Clothes](https://link.springer.com/content/pdf/10.1007%2F978-3-030-58583-9_23.pdf) | 2020 (hint) | Unknown | — | — | Candidate | — |
+| [Datasets: CUB-200-2011, Cars196, In-Shop Clothes, VehicleID](https://link.springer.com/chapter/10.1007%2F978-3-030-01270-0_44) | 2018 (hint) | Unknown | — | — | Candidate | — |
+| [Datasets: CUB-200-2011, Cars196, Stanford Online Products](https://arxiv.org/abs/2108.10026) | 2021 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Datasets: CUB-200-2011, Cars196, Stanford Online Products](https://arxiv.org/abs/2108.09335) | 2021 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Datasets: CUB-200-2011, Cars196, Stanford Online Products](https://arxiv.org/abs/2108.05889) | 2021 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Datasets: CUB-200-2011, Cars196, Stanford Online Products](https://arxiv.org/abs/2103.16940) | 2021 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Datasets: CUB-200-2011, Cars196, Stanford Online Products](https://arxiv.org/abs/2103.14908) | 2021 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

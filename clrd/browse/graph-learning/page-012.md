@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction](https://arxiv.org/abs/2612.11173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semi-supervised Instruction Tuning for Large Language Models on Text-Attributed Graphs](https://arxiv.org/abs/2601.12807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Semi-Supervised Learning on Graphs using Graph Neural Networks](https://arxiv.org/abs/2602.17115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Separating charm and bottom decay electrons with point-cloud deep learning on the charged-hadron environment](https://arxiv.org/abs/2607.02225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sequence Diffusion Model for Temporal Link Prediction in Continuous-Time Dynamic Graph](https://arxiv.org/abs/2601.23233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sequence-Structured Decision Learning for Branch-and-Bound in Mixed-Integer Linear Programming](https://arxiv.org/abs/2610.14835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sequential Learner Modeling Using Multi-Relational Graph Convolutional Networks](https://arxiv.org/abs/2607.19253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SevenNet-Polar for MultiTask Prediction of Energy, Forces, Stress, and Born Effective Charges: Development and Application to ZrO$_2$, Li$_3$PO$_4$, and Perovskites](https://arxiv.org/abs/2607.14827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SGR3 Model: Scene Graph Retrieval-Reasoning Model in 3D](https://arxiv.org/abs/2603.04614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shallow- and Deep-fake Image Manipulation Localization Using Vision Mamba and Guided Graph Neural Network](https://arxiv.org/abs/2601.02566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [TopGAE: A topology-informed regulatory influence-weighted graph autoencoder for gene regulatory network reconstruction from single-cell transcriptomics](https://doi.org/10.64898/2026.12.07.771964) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
 | [TopKGAT: A Top-K Objective-Driven Architecture for Recommendation](https://doi.org/10.1145/3774904.3792717) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TopoEdge: Topology-Grounded Agentic Framework for Edge Networking Code Generation and Repair](https://arxiv.org/abs/2603.00569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TopoEvo: A Topology-Aware Self-Evolving Multi-Agent Framework for Root Cause Analysis in Microservices](https://doi.org/10.1109/icws72778.2026.00056) | 2026 | IEEE International Conference on Web Services (ICWS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [TopoHyperClinicalGraph: A Geometry and Topology-Aware Multimodal Framework for Cancer Survival Prediction](https://arxiv.org/abs/2610.41556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topological Neural Tangent Kernel](https://arxiv.org/abs/2605.01110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-Adaptive Hyperbolic Graph Attention Networks Guided by the Hyperbolic Sombor Index](https://arxiv.org/abs/2609.32275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-Adaptive Seismic Response Prediction of Interconnected Structural Systems Using Reduced Order Model Embedded Graph Neural Network](https://arxiv.org/abs/2610.28378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-Aware Cooperative Beam-Hopping Scheduling for Efficient Resource Allocation in LEO Satellite Systems](https://doi.org/10.1109/lwc.2026.3742358) | 2026 | IEEE Wireless Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Topology-Aware Gaussian Graph Repair for Robust Graph Neural Networks](https://arxiv.org/abs/2606.03462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

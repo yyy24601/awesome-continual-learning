@@ -48,6 +48,7 @@
 | [A Graph-Based Control Interface for Traffic Signals on Heterogeneous Road Networks](https://arxiv.org/abs/2607.21831) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A graph-based Neural Network surrogate model for accelerating semi-analytical model of galaxy formation and evolution](https://arxiv.org/abs/2604.23147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Graph Learning Approach for Network-Wide Real-Time Traffic Flow Prediction During Wildfire Evacuations](https://arxiv.org/abs/2611.35566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Graph Neural Network Approach to Safety-Aware Pedestrian Routing Using OSRM](https://doi.org/10.2991/978-94-6239-891-7_7) | 2026 | Atlantis Highlights in Computer Sciences | — | — | Metadata verified | metadata_api |
 | [A Graph Neural Network approach to zero-shot Digital Twins](https://arxiv.org/abs/2607.20535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A graph neural network based chemical mechanism reduction method for combustion applications](https://arxiv.org/abs/2603.22318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A graph neural network for deep learning-based full event interpretation at FCC-ee](https://arxiv.org/abs/2610.06054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -166,6 +167,7 @@
 | [A Systematic Analysis of Automatic Differentiation versus Discretization-based Constraints for Physics-Informed PDE Solvers](https://arxiv.org/abs/2609.07437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Temporal Multiplex Graph Neural Network for Systemic Risk Transmission in Global Banking](https://arxiv.org/abs/2608.27295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ATGBuilder: Feature-Assisted Graph Learning for Activity Transition Graph Construction with Seed Supervision](https://arxiv.org/abs/2606.27080) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A thematic classification of network-oriented approaches in manufacturing systems: A bibliometric analysis](https://doi.org/10.5281/zenodo.25118244) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [A Theory of Random Graph Shift in Truncated-Spectrum vRKHS](https://arxiv.org/abs/2602.23880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ATLAS: A Foundation Neural Sampler for Amorphous Materials](https://arxiv.org/abs/2607.19198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ATLAS: Efficient Out-of-Core Inference for Billion-Scale Graph Neural Networks](https://doi.org/10.1145/3806645.3807597) | 2026 | Proceedings of the 35th International Symposium on High-Performance Parallel and Distributed Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Automorphism-Induced Non-Canonicity in Top-k Explanations of Graph Neural Networks](https://arxiv.org/abs/2607.26344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoPDR: Circuit-Aware Solver Configuration Prediction for Hardware Model Checking](https://doi.org/10.1109/iseda70083.2026.11751498) | 2026 | International Symposium of Electronics Design Automation (ISEDA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Autotuning T-PaiNN: Enabling Data-Efficient GNN Interatomic Potential Development via Classical-to-Quantum Transfer Learning](https://arxiv.org/abs/2603.24752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A variational physics-informed graph neural network for heterogeneous solid mechanics](https://arxiv.org/abs/2609.10983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Avoiding Over-smoothing in Social Media Rumor Detection with Pre-trained Propagation Tree Transformer](https://arxiv.org/abs/2603.22854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

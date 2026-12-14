@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Secure Federated Learning Framework for 5G Networks](https://doi.org/10.1109/mwc.01.1900525) | 2020 | IEEE Wireless Communications | — | — | Metadata verified | metadata_api |
+| [ASFGNN: Automated Separated-Federated Graph Neural Network](https://arxiv.org/abs/2011.03248) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Asymmetrical Vertical Federated Learning](https://arxiv.org/abs/2004.07427) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A VCG-based Fair Incentive Mechanism for Federated Learning](https://arxiv.org/abs/2008.06680) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Backdoor Attacks on Federated Meta-Learning](https://arxiv.org/abs/2006.07026) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Beyond privacy regulations: an ethical approach to data usage in transportation](https://arxiv.org/abs/2004.00491) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Bidirectional compression in heterogeneous settings for distributed or federated learning with partial participation: tight convergence guarantees](https://arxiv.org/abs/2006.14591) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Buffered Asynchronous SGD for Byzantine Learning](https://arxiv.org/abs/2003.00937) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Byzantine-Resilient High-Dimensional Federated Learning](https://arxiv.org/abs/2006.13041) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Byzantine-Robust Learning on Heterogeneous Datasets via Bucketing](https://arxiv.org/abs/2006.09365) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Characterizing Impacts of Heterogeneity in Federated Learning upon Large-Scale Smartphone Data](https://arxiv.org/abs/2006.06983) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Client Adaptation improves Federated Learning with Simulated Non-IID Clients](https://arxiv.org/abs/2007.04806) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [SplitFed: When Federated Learning Meets Split Learning](https://arxiv.org/abs/2004.12088) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [STL-SGD: Speeding Up Local SGD with Stagewise Communication Period](https://arxiv.org/abs/2006.06377) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic Client Selection for Federated Learning with Volatile Clients](https://arxiv.org/abs/2011.08756) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stochastic-Sign SGD for Federated Learning with Theoretical Guarantees](https://doi.org/10.1109/tnnls.2023.3345367) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Stratified cross-validation for unbiased and privacy-preserving federated learning](https://doi.org/10.1093/jamia/ocaa096) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Survey of Personalization Techniques for Federated Learning](https://arxiv.org/abs/2003.08673) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Tackling the Objective Inconsistency Problem in Heterogeneous Federated Optimization](https://arxiv.org/abs/2007.07481) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Ternary Compression for Communication-Efficient Federated Learning](https://doi.org/10.1109/tnnls.2020.3041185) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [The Future of Digital Health with Federated Learning](https://doi.org/10.1038/s41746-020-00323-1) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The OARF Benchmark Suite: Characterization and Implications for Federated Learning Systems](https://doi.org/10.1145/3510540) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Think Locally, Act Globally: Federated Learning with Local and Global Representations](https://arxiv.org/abs/2001.01523) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Threats to Federated Learning: A Survey](https://arxiv.org/abs/2003.02133) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AC-Norm: Effective Tuning for Medical Image Analysis via Affine Collaborative Normalization](https://arxiv.org/abs/2307.15282) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Cross-institutional Evaluation on Breast Cancer Phenotyping NLP Algorithms on Electronic Health Records](https://doi.org/10.1016/j.csbj.2023.08.018) | 2023 | Computational and Structural Biotechnology Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An advantage based policy transfer algorithm for reinforcement learning with measures of transferability](https://arxiv.org/abs/2311.06731) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Peer-to-peer Federated Continual Learning Network for Improving CT Imaging from Multiple Institutions](https://arxiv.org/abs/2306.02037) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Rosenbrock framework for tangential interpolation of port-Hamiltonian descriptor systems](https://doi.org/10.1080/13873954.2023.2209798) | 2023 | Mathematical and Computer Modelling of Dynamical Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -57,6 +59,8 @@
 | [Statistical learning on randomized data to verify quantum state approximate k-designs](https://arxiv.org/abs/2305.01465) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Specific Skill Localization in Fine-tuned Language Models](https://arxiv.org/abs/2302.06600) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [To transfer or not transfer: Unified transferability metric and analysis](https://doi.org/10.1109/tcyb.2026.3656684) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Estimating Transferability using Hard Subsets](https://arxiv.org/abs/2301.06928) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Robust Multi-Modal Reasoning via Model Selection](https://arxiv.org/abs/2310.08446) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ToxBuster: In-game Chat Toxicity Buster with BERT](https://arxiv.org/abs/2305.12542) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training 3D ResNets to Extract BSM Physics Parameters from Simulated Data](https://arxiv.org/abs/2311.13060) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferability Metrics for Object Detection](https://arxiv.org/abs/2306.15306) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -119,6 +123,7 @@
 | [Toward Sustainable Continual Learning: Detection and Knowledge Repurposing of Similar Tasks](https://arxiv.org/abs/2210.05751) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training Deep Architectures Without End-to-End Backpropagation: A Survey on the Provably Optimal Methods](https://doi.org/10.1109/mci.2022.3199624) | 2022 | IEEE Computational Intelligence Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transferability Estimation Based On Principal Gradient Expectation](https://arxiv.org/abs/2211.16299) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transferability-Guided Cross-Domain Cross-Task Transfer Learning](https://arxiv.org/abs/2207.05510) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferable Adversarial Examples with Bayes Approach](https://arxiv.org/abs/2208.06538) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning for Scene Text Recognition in Indian Languages](https://doi.org/10.1007/978-3-030-86198-8_14) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TransMUSE: Transferable Traffic Prediction in MUlti-Service EdgeNetworks](https://arxiv.org/abs/2203.02083) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Improving cross-lingual model transfer by chunking](https://arxiv.org/abs/2002.12097) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Increasing Trustworthiness of Deep Neural Networks via Accuracy Monitoring](https://arxiv.org/abs/2007.01472) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interactive Human-Machine Learning Framework for Modelling of Ferroelectric-Dielectric Composites](https://doi.org/10.1039/c9tc06073a) | 2020 | Journal of Materials Chemistry C | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Is This the Right Time to Post My Task? An Empirical Analysis on a Task Similarity Arrival in TopCoder](https://doi.org/10.1007/978-3-030-50017-7) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine Learning Approaches For Motor Learning: A Short Review](https://doi.org/10.3389/fcomp.2020.00016) | 2020 | Frontiers in Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Model reuse with reduced kernel mean embedding specification](https://arxiv.org/abs/2001.07135) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural coincidence detection strategies during perception of multi-pitch musical tones](https://arxiv.org/abs/2001.06212) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Unsupervised Domain Adaptation in NLP---A Survey](https://doi.org/10.18653/v1/2020.coling-main.603) | 2020 | Proceedings of the 28th International Conference on Computational Linguistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

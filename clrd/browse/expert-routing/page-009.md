@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ReLibra: Routing-Replay-Guided Load Balancing for MoE Training in Reinforcement Learning](https://arxiv.org/abs/2605.08639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REMIND: Rethinking Medical High-Modality Learning under Missingness--A Long-Tailed Distribution Perspective](https://arxiv.org/abs/2603.00046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReMoE: An Interpretable Mixture-of-Experts Framework for Human Mobility Recovery Forecasting Across Disasters](https://arxiv.org/abs/2611.22133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReMoE: Report-Guided Mixture-of-Experts for Multimodal OCT/OCTA Anomaly Detection](https://arxiv.org/abs/2607.29039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Stabilizing Zeroth-Order Fine-Tuning of Mixture-of-Experts via One-Sided Estimation and Expert Replay](https://arxiv.org/abs/2612.03361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stable FP4 Training via Transposition-Invariant Block Quantization](https://arxiv.org/abs/2607.24953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stable Routing for Mixture-of-Experts in Class-Incremental Learning](https://arxiv.org/abs/2605.17571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StableVG: Maintaining Language-Target Correspondence for Robust Remote Sensing Visual Grounding](https://arxiv.org/abs/2612.05066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

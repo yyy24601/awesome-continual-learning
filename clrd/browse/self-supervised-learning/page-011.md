@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [StarCLR: Contrastive Learning Representation for Astronomical Light Curves](https://doi.org/10.3847/1538-4357/ae64ef) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [STAR: Semantic-Tuned and Tail-Adaptive Retriever for Graph-Augmented Generation](https://arxiv.org/abs/2605.18765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [State-Assisted Guidance for Efficient Visual Reinforcement Learning](https://arxiv.org/abs/2612.11022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Static and Dynamic Graph Alignment Network for Temporal Video Grounding](https://arxiv.org/abs/2605.00684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -25,6 +26,7 @@
 | [Subspace Clustering on Incomplete Data with Self-Supervised Contrastive Learning](https://arxiv.org/abs/2602.00262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SUGFW+: An Uncertainty-guided Feature Weighting Framework for Cold Start Active Adaptation of SAM in Medical Image Segmentation](https://arxiv.org/abs/2608.16110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Supervised Contrastive Learning Framework for Electroencephalography-based Air-writing Recognition](https://arxiv.org/abs/2603.19846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Supplementary material for: Self-Supervised Learning for Skin Lesion Classification: A Critical Review of Methods, Label Efficiency and Evaluation Practices](https://doi.org/10.5281/zenodo.25138182) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Surface-volume self-supervised representation learning of brain MRI for genetic discovery](https://arxiv.org/abs/2610.02114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SurgVista: Long-Horizon Surgical World Modeling with Plausible Instrument-Tissue Dynamics](https://arxiv.org/abs/2606.19889) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SurgWorld: Learning Surgical Representations Beyond Observation via Latent Prediction](https://arxiv.org/abs/2611.11140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [VINO: Revisiting 3D Representation Learning with Volume Transformers](https://arxiv.org/abs/2611.07176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VINO: Video-driven Invariance for Non-contextual Objects via Structural Prior Guided De-contextualization](https://arxiv.org/abs/2603.07222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Virtual Category-Guided Continual Generalized Category Discovery](https://arxiv.org/abs/2607.04984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Vis2Reg: Visibility-Aware Landmark-Free Geometric 3D--2D Registration for Liver Laparoscopy](https://arxiv.org/abs/2607.17810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ViSA: Visited-State Augmentation for Goal-Space Generalization in Contrastive Reinforcement Learning](https://doi.org/10.1109/lra.2026.3761578) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

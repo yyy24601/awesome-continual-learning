@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Domain-Aware Pruning: Sparsity and Domain Generalization via Regularized Probabilistic Masking](https://arxiv.org/abs/2608.08624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Incremental Remote Sensing Change Detection via Difference-Guided Adaptation and Frequency-Decoupled Distillation](https://arxiv.org/abs/2607.12934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Specific Specialization in Low-Resource Settings: The Efficacy of Offline Response-Based Knowledge Distillation in Large Language Models](https://arxiv.org/abs/2601.16219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Student LLMs Inherit OOD Robustness? Invariance-Weighted Distillation for Reliable Knowledge Transfer](https://arxiv.org/abs/2609.22566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -96,7 +97,7 @@
 | [Exploring the Trade-Off Between Structured Pruning and Fault Tolerance in Deep Neural Networks for Space Applications](https://arxiv.org/abs/2610.03117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Extraction of linearized models from pre-trained networks via knowledge distillation](https://doi.org/10.1587/nolta.2026ncp0002) | 2026 | Nonlinear Theory and Its Applications, IEICE | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [F2LLM-v2: Inclusive, Performant, and Efficient Embeddings for a Multilingual World](https://arxiv.org/abs/2603.19223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Failure Channel Exclusion is All Network Pruning Methods Need](https://arxiv.org/abs/2612.16624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Failure Channel Exclusion is All Network Pruning Methods Need](https://arxiv.org/abs/2612.16624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FairCompressAgent: An Agentic Framework for Fairness-Aware Model Compression for FPGA Deployment](https://arxiv.org/abs/2609.17786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fair Image Classifiers Under Unknown Distribution Shifts](https://arxiv.org/abs/2612.09088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Faithfulness Is Not Actionability: Extrinsic Validation of Circuit Selectors Under Structured Pruning](https://doi.org/10.83249/n7c3-ss16) | 2026 | alphaXiv | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Hierarchical Spatio-Channel Clustering for Efficient Model Compression in Medical Image Analysis](https://arxiv.org/abs/2604.23375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hilbert Operator for Progressive Encoding (HOPE): A Mathematical Framework for Deconstructing Learned Representations in Deep Networks](https://arxiv.org/abs/2607.21366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HilDA: Hierarchical Distillation with Diffusion for Advancing Self-Supervised LiDAR Pre-training](https://arxiv.org/abs/2606.20189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HintKD: Hint Knowledge Distillation for Bandwidth-Constrained Cloud-Edge Inference](https://arxiv.org/abs/2610.08412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

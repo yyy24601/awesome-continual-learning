@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MedCore: Boundary-Preserving Medical Core Pruning for MedSAM](https://arxiv.org/abs/2605.13688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MedThink: Enhancing Diagnostic Accuracy in Small Models via Teacher-Guided Reasoning Correction](https://arxiv.org/abs/2605.08094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MedTimeQ: Query-guided fusion of time-series foundation models and LLMs for multi-lead ECG classification](https://arxiv.org/abs/2611.29690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meeting SLOs, Slashing Hours: Automated Enterprise LLM Optimization with OptiKIT](https://arxiv.org/abs/2601.20408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Memorization Dynamics in Knowledge Distillation for Language Models](https://arxiv.org/abs/2601.15394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Memory-Efficient EDA Denoising via Knowledge Distillation for Wearable IoT Under Severe Motion Artifacts and Underwater Conditions](https://arxiv.org/abs/2605.05246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -67,6 +70,7 @@
 | [Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval](https://arxiv.org/abs/2612.02850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nemotron-Labs-3-Puzzle-75B-A9B: Compressing Hybrid MoE LLMs](https://arxiv.org/abs/2607.04371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NEO: NeRF It Once, Edit It Many Times for Continuous Object Manipulation](https://doi.org/10.1109/lra.2026.3717189) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Network Pruning of a 12-Component Oral Glutamatergic Regimen: Leave-One-Out Ablation, Pharmacokinetic Sensitivity, and a ChEMBL Replacement Screen](https://doi.org/10.6084/m9.figshare.35118961) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
 | [Neural Feature Governance: Extending Atom Prevalence](https://arxiv.org/abs/2607.21671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Fields as World Models](https://arxiv.org/abs/2602.18690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeuralLVC: Neural Lossless Video Compression via Masked Diffusion with Temporal Conditioning](https://doi.org/10.1145/3767308.3835727) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -80,7 +84,7 @@
 | [NeuroRule: Making Black-Box Neural Networks Explainable through Rule-set Evolution](https://arxiv.org/abs/2609.26841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeuroSynth: A Biologically Inspired Continual Reinforcement Learning Architecture for Mitigating Catastrophic Forgetting](https://arxiv.org/abs/2607.28663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Next-generation cyberattack detection with large language models: anomaly analysis across heterogeneous logs](https://arxiv.org/abs/2602.06777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Noise as Pruning: Quadratic-Form Minimization for Neural Networks on Noisy Hardware](https://arxiv.org/abs/2611.40982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Noise as Pruning: Quadratic-Form Minimization for Neural Networks on Noisy Hardware](https://arxiv.org/abs/2611.40982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Noise Is Cheap, Truncation Is Not: Retraining-Free Compression and Edge Deployment of a Transformer-to-Gradient-Boosting Emergency Triage Model under a Non-Inferiority Rule](https://arxiv.org/abs/2612.04455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Non-covalent Interactions at cm$^{-1}$ Accuracy: Data Efficient Physics-Informed Distillation for Machine Learning Interatomic Potentials](https://arxiv.org/abs/2606.05127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nonlinear Bipolar Compensation: Handling Outliers in Post-Training Quantization](https://arxiv.org/abs/2605.16423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [RapidMitDet: Boosting Computational Efficiency for Mitosis Detection via Magnification Alignment](https://arxiv.org/abs/2611.08542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAP: KV-Cache Compression via RoPE-Aligned Pruning](https://arxiv.org/abs/2602.02599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rationale-Guided Knowledge Distillation for Cross-Lingual Stance Detection](https://arxiv.org/abs/2607.18693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReAD: Reinforcement-Guided Capability Distillation for Large Language Models](https://arxiv.org/abs/2605.11290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Real Image Denoising with Knowledge Distillation for High-Performance Mobile NPUs](https://arxiv.org/abs/2605.03680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [REALM: Retrospective Encoder Alignment for LFP Modeling](https://arxiv.org/abs/2605.14867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Real-Time Hybrid Performance-MIDI-to-Score Transcription with Offline-to-Online Knowledge Distillation](https://arxiv.org/abs/2611.38049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

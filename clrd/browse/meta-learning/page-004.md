@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CoMetaPNS: Continually Meta-learning Personalized Neural Surrogates for Cardiac Electrophysiology Simulations](https://arxiv.org/abs/2606.07488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comment on &quot;Modeling rapid language learning by distilling Bayesian priors into artificial neural networks&quot;](https://arxiv.org/abs/2608.12974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparative evaluation of advanced machine learning tools for thermodynamic optimization and electromagnetic performance of nanocrystalline soft magnetic alloys](https://doi.org/10.1038/s41598-026-77390-z) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Comparing Corrupted Constrained Learning Problems](https://arxiv.org/abs/2608.25745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Learning Cardiac Motion Priors for Implicit Neural Representations](https://arxiv.org/abs/2607.00955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning, Compression, and Meta-Complexity](https://arxiv.org/abs/2610.16535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Contextually-Adaptive Rewards via Calibrated Features](https://doi.org/10.1145/3757279.3788669) | 2026 | Proceedings of the 21st ACM/IEEE International Conference on Human-Robot Interaction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning Dense Head-Object Contact Estimation with Synthetic Data](https://arxiv.org/abs/2611.30751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

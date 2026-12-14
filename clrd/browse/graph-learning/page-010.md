@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [New Adaptive Mechanism for Large Neighborhood Search using Dual Actor-Critic](https://arxiv.org/abs/2601.11414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NGM-RAG: Neural Graph Matching based Retrieval-Augmented Generation](https://arxiv.org/abs/2607.11159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NICE: Scale-Stable Perturbations for Graph Neural Network Explanations via Noise Corruption](https://arxiv.org/abs/2608.16038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Njord: A Probabilistic Graph Neural Network for Ensemble Ocean Forecasting](https://arxiv.org/abs/2605.15470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NNNN: Neural Networks for Newtonian Noise Mitigation at the Einstein Telescope](https://arxiv.org/abs/2606.19907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NNV3: Expanding Neural Network Verification to New Architectures and Domains](https://arxiv.org/abs/2609.30050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NodeGround: A Node Classification Benchmark in the Graph Foundation Model Era](https://arxiv.org/abs/2609.39673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Node-level Graph Neural Architecture Search Framework](https://arxiv.org/abs/2610.09297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No-Free-Graph: Learning When Multimodal Data Should Be Graphified](https://arxiv.org/abs/2610.02768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [ProtoGuide: Prototype-Driven Guidance for Class-Conditional Graph Generation](https://arxiv.org/abs/2609.15239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoPathway: Biologically Structured Prototype-Pathway Fusion for Multimodal Cancer Survival Prediction](https://arxiv.org/abs/2605.21454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototype-Guided Latent Alignment for Data-Efficient Fine-Tuning of Molecular Foundation Models](https://arxiv.org/abs/2605.29969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Provably Communication-Efficient and Privacy-Preserving Federated Graph Neural Networks](https://arxiv.org/abs/2605.26243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pro-ZD: A Transferable Graph Neural Network Approach for Proactive Zero-Day Threats Mitigation](https://arxiv.org/abs/2602.07073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PSD-GRN: Pseudotime-Enhanced Signed Directed Graph Learning for Gene Regulatory Network](https://arxiv.org/abs/2611.40324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pulmonary Embolism Risk Stratification from CTPA and Medical Records: Vascular Graphs Are Not All You Need](https://doi.org/10.1007/978-3-032-38172-9_47) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PULSE: Socially-Aware User Representation Modeling Toward Parameter-Efficient Graph Collaborative Filtering](https://doi.org/10.1145/3774904.3792228) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Q-AGNN: Quantum-Enhanced Attentive Graph Neural Network for Intrusion Detection](https://arxiv.org/abs/2603.22365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

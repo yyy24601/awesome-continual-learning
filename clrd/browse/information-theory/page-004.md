@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Cross-Modal Rumor Detection Scheme via Contrastive Learning by Exploring Text and Image internal Correlations](https://arxiv.org/abs/2508.11141) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Ensemble Aggregation for Actor-Critics](https://arxiv.org/abs/2507.23501) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Redundancy Regulation for Balanced Multimodal Information Refinement](https://arxiv.org/abs/2511.13755) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Data-driven Approach to Industrial Process Analysis and Quality Assurance in Steel Manufacturing Company Using Machine Learning Techniques](https://doi.org/10.1109/icspis68676.2025.11551711) | 2025 | 11th International Conference on Signal Processing and Intelligent Systems (ICSPIS) | — | — | Metadata verified | metadata_api |
 | [Addressing Noise and Stochasticity in Fraud Detection for Service Networks](https://arxiv.org/abs/2505.00946) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Tuning without Peeking: Provable Generalization Bounds and Robust LLM Post-Training](https://arxiv.org/abs/2507.01752) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Turbulence as Record Overflow The Structural Origin of Chaos and Pattern Formation](https://doi.org/10.5281/zenodo.18084457) | 2025 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Two Facets of the Same Optimization Coin: Model Degradation and Representation Collapse in Graph Foundation Models](https://arxiv.org/abs/2509.08401) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unbiased Visual Reasoning with Controlled Visual Inputs](https://arxiv.org/abs/2512.22183) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Unleashing the Power of Large Language Model for Denoising Recommendation](https://doi.org/10.1145/3696410.3714758) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

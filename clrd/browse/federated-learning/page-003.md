@@ -91,6 +91,7 @@
 | [A Differentially Private Federated Proximal Optimization Framework for Customer Churn Prediction in Heterogeneous Federated Telecom Networks](https://arxiv.org/abs/2609.12470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ADP-FL-MedSeg: Adaptive Differential Privacy for Federated Medical Segmentation Across Diverse Modalities](https://doi.org/10.1117/12.3075111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Drift Stable Quantum Federated Learning for Intelligent Services](https://arxiv.org/abs/2607.21647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Advanced Edge-AI and Offline Retrieval-Augmented Generation (RAG) for Next-Generation AgriVision-IoT Systems](https://doi.org/10.62762/ngcst.2026.856284) | 2026 | Next-Generation Computing Systems and Technologies | — | — | Metadata verified | metadata_api |
 | [Advancing MRI Reconstruction: A Systematic Review of Deep Learning and Compressed Sensing Integration](https://doi.org/10.1016/j.bspc.2025.108291) | 2026 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AEGIS: Attention-Embedding Gradient Isolation Shield - Triple-Channel Gradient Masking for Privacy-Preserving Federated LLM Fine-Tuning](https://arxiv.org/abs/2608.19534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aegis: Generative Gradient Masking for Privacy-Preserving Medical Federated Learning](https://arxiv.org/abs/2609.38339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Backdoor Attacks on Decentralised Post-Training](https://arxiv.org/abs/2604.02372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backdoor Attacks on Multi-modal Contrastive Learning](https://arxiv.org/abs/2601.11006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backdoors Leave Structural Traces: FedMAST for Backdoor Detection and Containment in Federated Learning](https://arxiv.org/abs/2609.27760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Balancing Privacy-Quality-Efficiency in Federated Learning through Round-Based Interleaving of Protection Techniques](https://arxiv.org/abs/2603.05158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PSL-RGHA: Parallel Split Learning with Reference Gradient Half-Space Alignment for Mitigating Gradient Divergence](https://doi.org/10.1145/3767308.3835121) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [PTOPOFL: Topology-Guided Personalised Federated Learning with Persistent-Homology Client Descriptors](https://arxiv.org/abs/2603.04323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pub2FedIE: Public biomedical adapter preparation for efficient federated clinical information extraction with large language models](https://arxiv.org/abs/2611.37057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pushing Forward Multi-Secret-Key Homomorphic Encryption for Private Average Aggregation](https://arxiv.org/abs/2609.01945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pushing the (Decision) Boundaries: Dynamically Calibrating Differentially Private Noise to Explainability in Federated Learning](https://arxiv.org/abs/2609.03851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PVBRF-ID: Private, Verifiable and Byzantine-Robust Federated Intrusion Detection for Oilfield Enterprise Networks](https://arxiv.org/abs/2610.12704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PVTree-Net: binary portal vein segmentation with intraluminal thrombus inclusion on 3D CT using multi-scale attention and federated learning](https://doi.org/10.1016/j.bspc.2026.112051) | 2026 | Biomedical Signal Processing and Control | — | — | Metadata verified | metadata_api |
+| [Q-ANCHOR: Federated Quantum Learning with ZNE-guided Correction](https://arxiv.org/abs/2605.30075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Q-FE: A Quantum-Native 6G Far-Edge Architecture Securing Industrial IoT Digital Twins via CSIDH-PQC and Asynchronous Federated Learning](https://arxiv.org/abs/2606.03611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QFedAgent: Quantum-Enhanced Personalized Federated Learning for Multi-Agent Activity Recognition](https://doi.org/10.1109/mwscas67364.2026.11680945) | 2026 | IEEE 69th International Midwest Symposium on Circuits and Systems (MWSCAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [QFedPolyp: A Communication- and Inference-Efficient Federated Learning Framework for Polyp Segmentation](https://arxiv.org/abs/2607.22743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Q-LocalAdam: Memory-Efficient Client-Side Adaptive Optimization for Edge Federated Learning](https://arxiv.org/abs/2605.17552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Taming Noise-Induced Prototype Degradation for Privacy-Preserving Personalized Federated Fine-Tuning](https://arxiv.org/abs/2604.27833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Taming Preconditioner Drift: Unlocking the Potential of Second-Order Optimizers for Federated Learning on Non-IID Data](https://arxiv.org/abs/2602.19271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Taming the Instability: A Robust Second-Order Optimizer for Federated Learning over Non-IID Data](https://arxiv.org/abs/2603.28316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Taming the Long Tail in Federated Crop Disease Diagnosis: Adaptive-Threshold Semi-Supervised Learning Under Extreme Non-IID Heterogeneity](https://arxiv.org/abs/2612.07996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TAPAS: Efficient Two-Server Asymmetric Private Aggregation Beyond Prio(+)](https://arxiv.org/abs/2603.19949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Targeted Label-Flipping and Oversampling Attacks on Federated Conditional GANs](https://arxiv.org/abs/2608.09314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TASER: Task-Aware Spectral Energy Refine for Backdoor Suppression in UAV Swarms Decentralized Federated Learning](https://arxiv.org/abs/2603.10075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task2vec Readiness: Diagnostics for Federated Learning from Pre-Training Embeddings](https://doi.org/10.5753/eniac.2026.31005) | 2026 | Anais do XXIII Encontro Nacional de Inteligência Artificial e Computacional (ENIAC ) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Task-Centric Personalized Federated Fine-Tuning of Language Models](https://arxiv.org/abs/2604.00050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-oriented Framework for Communication-Efficient Federated Learning: From Isolated Optimization to Holistic Synergy](https://doi.org/10.1109/miot.2026.3707892) | 2026 | IEEE Internet of Things Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Temperature Scaling Attack Disrupting Model Confidence in Federated Learning](https://arxiv.org/abs/2602.06638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Temporal Exposure to Byzantine Vulnerability Under Intermittent Participation in Federated Learning](https://arxiv.org/abs/2611.33168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

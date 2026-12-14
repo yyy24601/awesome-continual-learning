@@ -65,6 +65,7 @@
 | [ACE-Brain-0: Spatial Intelligence as a Shared Scaffold for Universal Embodiments](https://arxiv.org/abs/2603.03198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ACE-Merging: Data-Free Model Merging with Adaptive Covariance Estimation](https://arxiv.org/abs/2603.02945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ACLArena: Agent Continue Learning in Multi-stage Post-training](https://arxiv.org/abs/2609.23989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adapter Merging Reactivates Latent Reasoning Traces: A Mechanism Analysis](https://arxiv.org/abs/2601.18350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [A Fisher-Geometric View of Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2610.26525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AgentPatch: Coarse-to-Fine Weak-Task Repair for Merging Agentic Multimodal Large Language Models](https://arxiv.org/abs/2608.06699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [All-in-One: A Composable Attack on LLM Transformations](https://arxiv.org/abs/2610.33298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -130,6 +131,7 @@
 | [Cross-device Collaborative Test-time Adaptation with Zeroth-order Optimization and Model Merging](https://arxiv.org/abs/2607.02988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossMean: Model Merging by Pairing Merged and Expert Activations](https://arxiv.org/abs/2610.14762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Crowded in B-Space: Calibrating Shared Directions for LoRA Merging](https://arxiv.org/abs/2604.16826) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CT-Merging: Consensus Directions and Task-Specific Scaling for LoRA Adapter Merging](https://arxiv.org/abs/2607.20561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Curvature Graph Mergeability: Predicting Model Compatibility from Per-Layer Hessian Geometry](https://doi.org/10.1145/3799682.3840619) | 2026 | ACM International Conference on Information and Knowledge Management (CIKM) | — | — | Metadata verified | metadata_api |
 | [Curvature-Guided Mixing for MLLM Adaptation](https://arxiv.org/abs/2606.24963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DA-MergeLoRA: Hypernetwork-Based LoRA Merging for Few-Shot Test-Time Domain Adaptation](https://arxiv.org/abs/2607.17467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Leveraging Instruction Tuning and Merging for Reasoning Model Adaptation](https://arxiv.org/abs/2607.14895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LibraGen: Playing a Balance Game in Subject-Driven Video Generation](https://arxiv.org/abs/2603.13506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lie-Algebraic Subspace Quantization for Zero-Shot Quantum Learning and Barren-Plateau Mitigation](https://arxiv.org/abs/2607.11174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lifelong Representations: A Survey on Continual Self-Supervised Learning for Vision Models](https://doi.org/10.1109/eais69050.2026.11759761) | 2026 | IEEE International Conference on Evolving and Adaptive Intelligent Systems (EAIS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [LightOnOCR: A 1B End-to-End Multilingual Vision-Language Model for State-of-the-Art OCR](https://arxiv.org/abs/2601.14251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Semi-Supervised Multi-Task Learning for Interpretable Quality As- sessment of Fundus Images](https://doi.org/10.1016/j.bspc.2025.109167) | 2026 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SFT Conflicts, RL Coexists: A Theoretical and Empirical Analysis of Multi-Task Learning for LLMs](https://arxiv.org/abs/2608.03573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shared Representation for 3D Pose Estimation, Action Classification, and Progress Prediction from Tactile Signals](https://arxiv.org/abs/2603.25906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SharedXNet integrates cross-task attention for simultaneous disease classification and lesion detection in chest X-rays](https://doi.org/10.1038/s41598-026-82487-6) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Sharpness-Aware Minimization for Generalized Embedding Learning in Federated Recommendation](https://doi.org/10.1145/3774904.3792579) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -64,6 +66,7 @@
 | [VisNet: Efficient Person Re-Identification via Alpha-Divergence Loss, Feature Fusion and Dynamic Multi-Task Learning](https://arxiv.org/abs/2601.00307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Voxel Deformation-Aware Neural Intersection Function](https://arxiv.org/abs/2604.24666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VQActFlow: Vector-Quantized Action Mode Steering for Multi-Task Robot Manipulation](https://doi.org/10.1109/lra.2026.3748668) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Wearable IoT sensing and multitask learning for clothing comfort monitoring and prediction](https://doi.org/10.1108/ijcst-02-2026-0039) | 2026 | International Journal of Clothing Science and Technology | — | — | Metadata verified | metadata_api |
 | [Weight and Height Estimation from a Single Human Image Captured in the Wild](https://arxiv.org/abs/2607.26104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Gradients Collide: Failure Modes of Multi-Objective Prompt Optimization for LLM Judges](https://arxiv.org/abs/2605.26046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WILLIE: A Unified Framework and Benchmark for Wound Classification, Segmentation, and Localization](https://arxiv.org/abs/2610.05341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Each Rank Could be an Expert: Single-Ranked Mixture of Experts LoRA for Multi-Task Learning](https://arxiv.org/abs/2501.15103) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effective Multi-Task Learning for Biomedical Named Entity Recognition](https://arxiv.org/abs/2507.18542) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient and Scalable Estimation of Distributional Treatment Effects with Multi-Task Neural Networks](https://arxiv.org/abs/2507.07738) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Inter-Task Attention for Multitask Transformer Models](https://arxiv.org/abs/2508.04422) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Knowledge Transfer in Multi-Task Learning through Task-Adaptive Low-Rank Representation](https://arxiv.org/abs/2505.00009) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Multi-Task Modeling through Automated Fusion of Trained Models](https://arxiv.org/abs/2504.09812) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

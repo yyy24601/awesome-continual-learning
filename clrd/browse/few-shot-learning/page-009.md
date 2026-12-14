@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Reasoning Graph Enhanced Exemplars Retrieval for In-Context Learning](https://arxiv.org/abs/2409.11147) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReAugment: Model Zoo-Guided RL for Few-Shot Time Series Augmentation and Forecasting](https://arxiv.org/abs/2409.06282) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Recent Advances in Multi-Choice Machine Reading Comprehension: A Survey on Methods and Datasets](https://arxiv.org/abs/2408.02114) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reddit-Impacts: A Named Entity Recognition Dataset for Analyzing Clinical and Social Effects of Substance Use Derived from Social Media](https://arxiv.org/abs/2405.06145) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Relation-aware based Siamese Denoising Autoencoder for Malware Few-shot Classification](https://arxiv.org/abs/2411.14029) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Response Matching for generating materials and molecules](https://doi.org/10.1021/acs.jctc.4c00998) | 2024 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rethinking ASTE: A Minimalist Tagging Scheme Alongside Contrastive Learning](https://arxiv.org/abs/2403.07342) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Skill Extraction in the Job Market Domain using Large Language Models](https://arxiv.org/abs/2402.03832) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Fine-grained Few-shot Recognition by Deep Object Parsing](https://arxiv.org/abs/2207.07110) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction](https://doi.org/10.1145/3485447.3511998) | 2022 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Cross-Image Object Semantic Relation in Transformer for Few-Shot Fine-Grained Image Classification](https://doi.org/10.1145/3503161.3547961) | 2022 | Proceedings of the 30th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [PTR: Prompt Tuning with Rules for Text Classification](https://doi.org/10.1016/j.aiopen.2022.11.003) | 2022 | AI Open | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Tab2KG: Semantic Table Interpretation with Lightweight Semantic Profiles](https://doi.org/10.3233/sw-222993) | 2022 | Semantic Web | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Compositional Fine-Grained Low-Shot Learning](https://arxiv.org/abs/2105.10438) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Entailment as Few-Shot Learner](https://arxiv.org/abs/2104.14690) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Free Lunch for Few-shot Learning: Distribution Calibration](https://arxiv.org/abs/2101.06395) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

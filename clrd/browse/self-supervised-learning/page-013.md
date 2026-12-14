@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [NanoHTNet: Nano Human Topology Network for Efficient 3D Human Pose Estimation](https://doi.org/10.1109/tip.2025.3608662.) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [neuro2voc: Decoding Vocalizations from Neural Activity](https://arxiv.org/abs/2502.07800) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Noise-Robust Target-Speaker Voice Activity Detection Through Self-Supervised Pretraining](https://arxiv.org/abs/2501.03184) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NVS-SQA: Exploring Self-Supervised Quality Representation Learning for Neurally Synthesized Scenes without References](https://arxiv.org/abs/2501.06488) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Continual Learning: A Systematic Literature Review of Approaches, Challenges, and Benchmarks](https://arxiv.org/abs/2501.04897) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenGLT: A Comprehensive Benchmark of Graph Neural Networks for Graph-Level Tasks](https://arxiv.org/abs/2501.00773) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [DynamoNet: Dynamic Action and Motion Network](https://arxiv.org/abs/1904.11407) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effectiveness of self-supervised pre-training for speech recognition](https://arxiv.org/abs/1911.03912) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-End Learning of Visual Representations from Uncurated Instructional Videos](https://arxiv.org/abs/1912.06430) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ERNIE: Enhanced Language Representation with Informative Entities](https://arxiv.org/abs/1905.07129) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Grained Action Retrieval Through Multiple Parts-of-Speech Embeddings](https://arxiv.org/abs/1908.03477) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative Pre-Training for Speech with Autoregressive Predictive Coding](https://arxiv.org/abs/1910.12607) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RAG-Driven Data Quality Governance for Enterprise ERP Systems](https://arxiv.org/abs/2511.16700) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAGs to Riches: RAG-like Few-shot Learning for Large Language Model Role-playing](https://arxiv.org/abs/2509.12168) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rapidly Adapting to New Voice Spoofing: Few-Shot Detection of Synthesized Speech Under Distribution Shifts](https://arxiv.org/abs/2508.13320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Real-Time Forecasting of Pathological Gait via IMU Navigation: A Few-Shot and Generative Learning Framework for Wearable Devices](https://doi.org/10.1007/s44291-025-00093-8) | 2025 | Discover Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Reasoning-Guided Claim Normalization for Noisy Multilingual Social Media Posts](https://arxiv.org/abs/2511.05078) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recent Advances in Medical Imaging Segmentation: A Survey](https://arxiv.org/abs/2505.09274) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representing Signs as Signs: One-Shot ISLR to Facilitate Functional Sign Language Technologies](https://arxiv.org/abs/2502.20171) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Few-Shot Medical Image Segmentation by SAM2: A Training-Free Framework with Augmentative Prompting and Dynamic Matching](https://arxiv.org/abs/2503.04826) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Dynamic Few-Shot Learning for Knowledge Graph Question Answering](https://arxiv.org/abs/2407.01409) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EEG-Reptile: An Automatized Reptile-Based Meta-Learning Library for BCIs](https://arxiv.org/abs/2412.19725) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficacy of Synthetic Data as a Benchmark](https://arxiv.org/abs/2409.11968) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Few-shot Learning for Multi-label Classification of Scientific Documents with Many Classes](https://arxiv.org/abs/2410.05770) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Elephants Never Forget: Memorization and Learning of Tabular Data in Large Language Models](https://arxiv.org/abs/2404.06209) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Empowering Time Series Analysis with Foundation Models: A Comprehensive Survey](https://arxiv.org/abs/2405.02358) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Emulating Brain-like Rapid Learning in Neuromorphic Edge Computing](https://arxiv.org/abs/2408.15800) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enabling Cost-Effective UI Automation Testing with Retrieval-Based LLMs: A Case Study in WeChat](https://doi.org/10.1145/3691620.3695260) | 2024 | Proceedings of the 39th IEEE/ACM International Conference on Automated Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

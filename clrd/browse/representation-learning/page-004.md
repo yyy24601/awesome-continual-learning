@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CARE-ECG: Causal Agent-based Reasoning for Explainable and Counterfactual ECG Interpretation](https://doi.org/10.1109/chase69719.2026.00043) | 2026 | IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CascadeJEPA: Enhancing 3D Geometric Representations via Spatially Coupled Cascaded Prediction](https://arxiv.org/abs/2611.22686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cauchy-Riemann Regularization for Extrapolation and Structured Representations](https://arxiv.org/abs/2612.17177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causal and Federated Multimodal Learning for Cardiovascular Risk Prediction under Heterogeneous Populations](https://arxiv.org/abs/2601.06140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Disentanglement-Inspired Degradation Representation Learning for Full-Reference Image Quality Assessment](https://arxiv.org/abs/2604.21654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causality-Driven Disentangled Representation Learning in Multiplex Graphs](https://arxiv.org/abs/2603.24105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causality is Key for Interpretability Claims to Generalise](https://arxiv.org/abs/2602.16698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Disentangled Representation Learning via Flow Matching](https://arxiv.org/abs/2602.05214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentanglement Beyond Generative Models with Riemannian ICA](https://arxiv.org/abs/2605.22531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentanglement by means of action-induced representations](https://arxiv.org/abs/2602.06741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentangle Object and Non-object Infrared Features via Language Guidance](https://arxiv.org/abs/2601.09228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentangling Damage from Operational Variability: A Label-Free Self-Supervised Representation Learning Framework for Output-Only Structural Damage Identification](https://doi.org/10.1177/13694332261477775) | 2026 | Advances in Structural Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Disentangling Dynamical Systems: Causal Representation Learning Meets Local Sparse Attention](https://arxiv.org/abs/2603.14483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentangling regional impacts of joint teleconnections using causal representation learning](https://doi.org/10.1175/jcli-d-25-0700.1) | 2026 | Journal of Climate | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

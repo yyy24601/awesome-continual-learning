@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SEvenLLM: Benchmarking, Eliciting, and Enhancing Abilities of Large Language Models in Cyber Threat Intelligence](https://arxiv.org/abs/2405.03446) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SGW-based Multi-Task Learning in Vision Tasks](https://arxiv.org/abs/2410.03778) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sifting through the Chaff: On Utilizing Execution Feedback for Ranking the Generated Code Candidates](https://arxiv.org/abs/2408.13976) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SLiCK: Exploiting Subsequences for Length-Constrained Keyword Spotting](https://arxiv.org/abs/2409.09067) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SLM as Guardian: Pioneering AI Safety with Small Language Models](https://doi.org/10.18653/v1/2024.emnlp-industry.99) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPACE-IDEAS: A Dataset for Salient Information Detection in Space Innovation](https://arxiv.org/abs/2403.16941) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -160,6 +163,7 @@
 | [Understanding and Improving Information Transfer in Multi-Task Learning](https://arxiv.org/abs/2005.00944) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding and mitigating gradient pathologies in physics-informed neural networks](https://arxiv.org/abs/2001.04536) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [When and why PINNs fail to train: A neural tangent kernel perspective](https://arxiv.org/abs/2007.14527) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [12-in-1: Multi-Task Vision and Language Representation Learning](https://arxiv.org/abs/1912.02315) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attentive Single-Tasking of Multiple Tasks](https://arxiv.org/abs/1904.08918) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoSeM: Automatic Task Selection and Mixing in Multi-Task Learning](https://arxiv.org/abs/1904.04153) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Branched Multi-Task Networks: Deciding What Layers To Share](https://arxiv.org/abs/1904.02920) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Multi-task Self-Supervised Visual Learning](https://arxiv.org/abs/1708.07860) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Model To Learn Them All](https://arxiv.org/abs/1706.05137) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PackNet: Adding Multiple Tasks to a Single Network by Iterative Pruning](https://arxiv.org/abs/1711.05769) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PathNet: Evolution Channels Gradient Descent in Super Neural Networks](https://arxiv.org/abs/1701.08734) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Routing Networks: Adaptive Selection of Non-linear Functions for Multi-Task Learning](https://arxiv.org/abs/1711.01239) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Joint Many-Task Model: Growing a Neural Network for Multiple NLP Tasks](https://arxiv.org/abs/1611.01587) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Stitch Networks for Multi-task Learning](https://arxiv.org/abs/1604.03539) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

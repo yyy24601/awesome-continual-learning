@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring](https://arxiv.org/abs/2605.30834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Contrastive Learning for Multi-Domain Protein-Ligand Binding](https://arxiv.org/abs/2605.19902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HierarchicalDAEW: Domain-Aware Edge-Weighted Graph Convolution with Evidential Uncertainty for Multi-Section Spatial Gene Expression Prediction from H&amp;E Histology](https://arxiv.org/abs/2607.20896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Rank Aggregation: A Unified Framework for Conformal Prediction](https://arxiv.org/abs/2612.14238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchy-Aware Supervised Uncertainty Estimation for Black-box LLM Taxonomic Reasoning](https://arxiv.org/abs/2608.22839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -21,6 +23,8 @@
 | [How Uncertainty Estimation Scales with Sampling in Reasoning Models](https://arxiv.org/abs/2603.19118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Wrong Can Your Counterfactual Be? Quantifying Confounding Bias for Continuous Treatments without a Control Group](https://arxiv.org/abs/2603.07438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HSEmotion Team at the 11th ABAW Challenge: Multi-Task Learning and Ambivalence/Hesitancy Video Recognition](https://arxiv.org/abs/2607.12774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HUMAN–AI SCHOLARLY RELIABILITY AND INTERPRETIVE DISTORTION: CONTROLLED EXPERIMENTAL INVESTIGATION PROTOCOL AND STATISTICAL ANALYSIS FRAMEWORK](https://doi.org/10.5281/zenodo.25164689) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [HUMAN–AI SCHOLARLY RELIABILITY AND INTERPRETIVE DISTORTION: EMPIRICAL INVESTIGATION ACROSS NATURALISTIC HUMAN–AI INTERACTIONS](https://doi.org/10.5281/zenodo.25163366) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Human-Centred Risk Mitigation for AI-Mediated Information Manipulation: A SOCMINT Framework Based on Information Manipulation Sets](https://arxiv.org/abs/2606.09754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyan: State-Adaptive Hidden Perturbations for Efficient Ensemble Weather Forecasting](https://arxiv.org/abs/2612.05152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HybPriCare-QJM v1.0: An Integrated Geospatial Dataset for Hybrid Primary-Care Network Design and Digital Vulnerability Analysis](https://doi.org/10.5281/zenodo.22232372) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -98,6 +102,7 @@
 | [Kriging via variably scaled kernels](https://doi.org/10.1016/j.enganabound.2026.106890) | 2026 | Engineering Analysis with Boundary Elements | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Laplace Approximation for Bayesian Tensor Network Kernel Machines](https://arxiv.org/abs/2604.26673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large-Scale Continuous Occupancy Mapping via Variance-Weighted Submap Joining](https://arxiv.org/abs/2606.10442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Laser-Induced Breakdown Spectroscopy for Quantitative Analysis of Complex Geochemical Solid Matrices with Emphasis on Soils and Ores](https://doi.org/10.1080/10408347.2026.2759154) | 2026 | Critical Reviews in Analytical Chemistry | — | — | Metadata verified | metadata_api |
 | [LATA: Laplacian-Assisted Transductive Adaptation for Conformal Uncertainty in Medical VLMs](https://arxiv.org/abs/2602.17535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Latent Confidence Alignment for LLM Self-Assessment](https://doi.org/10.1109/iri69576.2026.00024) | 2026 | IEEE International Conference on Information Reuse and Integration for Data Science (IRI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LatentCP-DPO: Conformal Pessimism for DPO with Finite-Sample Guarantees](https://arxiv.org/abs/2611.34275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -153,6 +158,7 @@
 | [Lost in the Folds: When Cross-Validation Is Not a Deep Ensemble for Uncertainty Estimation](https://arxiv.org/abs/2605.18329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Cost Labels, Reliable Choices: Rollout-Calibrated Hyper-Heuristics for Job Shop Scheduling](https://arxiv.org/abs/2605.23957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lévy Attention: Single-Pass Predictive Uncertainty for Continuous-Time Attention](https://arxiv.org/abs/2608.19171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine learning-based assessment of droplet generation frequency suppression in flow-focusing microfluidics: A pairwise and transition-conditioned approach](https://doi.org/10.5281/zenodo.25155469) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Machine learning enhanced data assimilation framework for multiscale carbonate rock characterization](https://doi.org/10.1016/j.advwatres.2026.105396) | 2026 | Advances in Water Resources | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Machine-learning surrogate models for nonlinear energetic-particle transport predictions in ITER](https://doi.org/10.1088/1741-4326/aec848) | 2026 | Nuclear Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Machine Learning Surrogate Models in Automotive Thermal Management: A Review](https://doi.org/10.30939/ijastech..2035584) | 2026 | International Journal of Automotive Science And Technology | — | — | Metadata verified | metadata_api |
@@ -186,6 +192,7 @@
 | [MoCCA: A Movable Circle Probability of Collision Approximation](https://arxiv.org/abs/2605.13125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model-independent constraints on generalized FLRW consistency relations with bootstrap-based symbolic regression](https://doi.org/10.1103/jy1h-5zt1) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Modeling Doppler Shifts in Radial-Velocity Data with Deep Learning toward Earth-mass Exoplanet Detection](https://doi.org/10.1051/0004-6361/202659375) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Modeling Local Ambiguity and Global Structure for Robust Vertebral Landmark Localization](https://doi.org/10.1145/3862739.3863210) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [Modelling scintillation in Fast Radio Bursts](https://arxiv.org/abs/2611.27527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modular Diffusion Models for Structured Visual Recognition](https://arxiv.org/abs/2606.22702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Molecular Uncertainty Gradients: Exact Decomposition of Predictive Variance Onto Molecular Substructures](https://arxiv.org/abs/2612.01905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Monthly Climatology of Soil Temperature (0.2 m) across Eurasia with Quantified Predictive Uncertainty](https://doi.org/10.6084/m9.figshare.35251555.v1) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
 | [More with LESS -- Local Scene Representations for Tactile Imaging](https://doi.org/10.15607/rss.2026.xxii.167) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Morphology-Guided Conditional Autoregressive Negative Binomial Models for Predicting Spatial Gene Expression from Histology](https://arxiv.org/abs/2612.16184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Motion Planning in Dynamic Environments: A Survey from Classical to Modern Methods](https://arxiv.org/abs/2606.02677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MOUSSE: Multilingual Overlapped Speech Separation with Predictive Uncertainty Estimation](https://arxiv.org/abs/2611.19706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MRUF: Multi-granularity Routing with Uncertainty-Aware Fusion for Robust Multimodal Sentiment Analysis](https://doi.org/10.1109/smc63593.2026.11788108) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-Agent Conformal Prediction with Personalized Statistical Validity](https://arxiv.org/abs/2606.00717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Agent Framework for Audit Risk Assessment with Explicit Uncertainty and Evidence Conflict Modeling](https://doi.org/10.1145/3844275.3844321) | 2026 | Proceedings of the  2nd International Conference on Artificial Intelligence and Digital Finance | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-Channel Feature Fusion and Monte Carlo Dropout for Uncertainty-Aware Diabetic Retinopathy Grading](https://arxiv.org/abs/2608.15234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi‐Criteria Dynamic Weighting for Batch Mode Active Learning in Aero‐Engine Remaining Useful Life Prediction](https://doi.org/10.1002/qre.70549) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |

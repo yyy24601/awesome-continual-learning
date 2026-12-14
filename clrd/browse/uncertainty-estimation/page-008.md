@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [R2VC: Modular Fact-Checking with Retrieval, Verification, and Confidence Calibration](https://arxiv.org/abs/2609.11955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Radio-Interferometric Image Reconstruction with Denoising Diffusion Restoration Models](https://doi.org/10.46620/ursigass26/gdoc6995) | 2026 | Proceedings of the XXXVIth URSI General Assembly and Scientific Symposium – GASS | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [RadiomicNet: A Hybrid Radiomics-Guided Lightweight Architecture for Interpretable Medical Image Segmentation](https://arxiv.org/abs/2607.02185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RADMI: Latent Information Aggregation as a Proxy for Model Uncertainty](https://doi.org/10.1109/icip61757.2026.11630195) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [RAG-3DSG: Enhancing 3D Scene Graphs with Re-Shot Guided Retrieval-Augmented Generation](https://arxiv.org/abs/2601.10168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAMA: A Representation-Aware Modulation Architecture for Multimodal Sentiment Analysis](https://doi.org/10.1007/s12559-026-10670-y) | 2026 | Cognitive Computation | — | — | Metadata verified | metadata_api |
+| [Random forest-guided trust-region Bayesian optimisation for constrained structural design in mixed-variable, conditional design spaces](https://arxiv.org/abs/2612.00459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Random Forests as Statistical Procedures: Design, Variance, and Dependence](https://arxiv.org/abs/2602.13104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Randomized neural operator for parametric PDEs with fast training and conformal uncertainty quantification](https://arxiv.org/abs/2606.29440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RareCP: Regime-Aware Retrieval for Efficient Conformal Prediction](https://arxiv.org/abs/2605.08857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RCPT: Towards Reliable Confidence Post-Training in Object Detection](https://arxiv.org/abs/2612.05020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -111,6 +119,7 @@
 | [Scene-Level Conformal Guarantees for Bird&#x27;s-Eye-View Object Detection with Per-Axis Uncertainty Scales](https://arxiv.org/abs/2612.12332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCORE: Shape-Conforming Regions for Flight in Enclosed, Degraded Environments](https://arxiv.org/abs/2608.15289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCP-NL2TL: Selective Conformal Prediction with Semantic Verification for Natural Language to Temporal Logic Specifications](https://arxiv.org/abs/2608.05439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [scprism](https://doi.org/10.5281/zenodo.25036162) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction](https://arxiv.org/abs/2612.06780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Seasonal day–night surface urban heat island indices, built-environment drivers, and GeoAI attribution uncertainty for Ahvaz, Iran (2024)](https://doi.org/10.5281/zenodo.25094429) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [SEER: State-Estimated Event-Triggered Replanning for Frozen Robot Foundation Models](https://arxiv.org/abs/2612.09158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Streaming Structured Inference with Flash-SemiCRF](https://arxiv.org/abs/2604.18780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structural Agreement Indicates Prediction Accuracy For Protein-Ligand Co-Folding](https://arxiv.org/abs/2611.27058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structurally Separated Uncertainty in Supervised Latent Variable Models](https://arxiv.org/abs/2602.11219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structured dispersion modelling for mortality data using a Conway--Maxwell--Poisson specification](https://arxiv.org/abs/2608.10261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structured Gaussian Processes for Uncertainty-Aware Classification of High-Dimensional, Small-Sampled Omics Data](https://doi.org/10.1145/3807503.3819471) | 2026 | Proceedings of the 17th ACM International Conference on Bioinformatics, Computational Biology and Health Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Structured SIR: Efficient and Expressive Importance-Weighted Inference for High-Dimensional Image Registration](https://arxiv.org/abs/2603.17415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structured Spectral Step-Sizes and Rebound-Aware Ordering for Gradient Methods](https://arxiv.org/abs/2606.25311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structure-preserving variational neural fields: Uncertainty-quantified reduced-order modeling of nonlinear conservation laws](https://arxiv.org/abs/2607.10965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Subjective Risk Decomposition: A New View for Uncertainty Quantification](https://arxiv.org/abs/2607.15196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SuperExtract: Native-PDF Scientific Table Extraction with Measurement Auditing and Explicit Abstention](https://doi.org/10.5281/zenodo.24974136) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Supervised Learning of Functional Outcomes with Predictors at Different Scales: A Functional Gaussian Process Approach](https://arxiv.org/abs/2602.09351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SURE-CP: Support-Driven Calibration Sharing for Grouped Conformal Prediction with Extremely Data-Scarce Classes](https://arxiv.org/abs/2612.12149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

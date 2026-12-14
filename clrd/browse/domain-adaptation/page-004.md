@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Closing the Confusion Loop: CLIP-Guided Alignment for Source-Free Domain Adaptation](https://arxiv.org/abs/2602.08730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLSP-REQA: A Real-Time Quality-Aware Closed-Loop Seizure Prediction Framework with Mamba-BiLSTM and Confidence-Gated Intervention](https://doi.org/10.3389/fninf.2026.1888743) | 2026 | Frontiers in Neuroinformatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Clustering-Enhanced Domain Adaptation for Cross-Domain Intrusion Detection in Industrial Control Systems](https://arxiv.org/abs/2604.12183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clustering Guided Domain-Specific Pretrained Foundation Model for Very High-Resolution Arctic Remote Sensing](https://arxiv.org/abs/2605.30467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -127,6 +128,7 @@
 | [Domain-Adaptable Reinforcement Learning for Code Generation with Dense Rewards](https://arxiv.org/abs/2605.21180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation against Background Sculpting in Anomaly Detection at the LHC](https://arxiv.org/abs/2609.17659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation and Reasoning Frameworks in Language Models: A Controlled Experiment with Historical Cosmology](https://arxiv.org/abs/2605.30415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Adaptation and Uncertainty-Aware Damage Localization and Severity Estimation of Structures](https://arxiv.org/abs/2612.18381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Domain Adaptation Based Pipeline for Character Classification and Handwritten Text Recognition](https://doi.org/10.1007/s10032-026-00575-9) | 2026 | International Journal on Document Analysis and Recognition (IJDAR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Domain adaptation for handwriting trajectory reconstruction from IMU sensors](https://doi.org/10.1007/978-3-031-70645-5_1) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain adaptation for learned image compression via efficient spatial-channel aware finetuning](https://doi.org/10.1016/j.displa.2026.103635) | 2026 | Displays | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Encoder Awakening via Adapters: Effective Domain-Adaptive Fine-tuning of Speech-LLMs](https://arxiv.org/abs/2609.17981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Engineering Regression Without Real-Data Training: Domain Adaptation for Tabular Foundation Models Using Multi-Dataset Embeddings](https://arxiv.org/abs/2603.04692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing domain adaptation of LLM via model composition in solving medical exam questions](https://doi.org/10.1016/j.caeai.2026.100638) | 2026 | Computers and Education: Artificial Intelligence | — | — | Metadata verified | metadata_api |
-| [Enhancing Mental Health Classification with Layer-Attentive Residuals and Contrastive Feature Learning](https://arxiv.org/abs/2603.14075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Retrieval-Augmented Generation with Entity Linking for Educational Platforms](https://doi.org/10.3390/bdcc10040120) | 2026 | Big Data and Cognitive Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

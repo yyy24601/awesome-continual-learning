@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generalist++: A Meta-learning Framework for Mitigating Trade-off in Adversarial Training](https://arxiv.org/abs/2510.13361) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generating Auxiliary Tasks with Reinforcement Learning](https://arxiv.org/abs/2510.22940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative Modeling and Decision Fusion for Unknown Event Detection and Classification Using Synchrophasor Data](https://doi.org/10.1109/tii.2026.3690931) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GenMetaLoc: Learning to Learn Environment-Aware Fingerprint Generation for Sample Efficient Wireless Localization](https://arxiv.org/abs/2503.18078) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Genomic Next-Token Predictors are In-Context Learners](https://arxiv.org/abs/2511.12797) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Meta-Learning via Coupled Ricci Flow: Unifying Knowledge Representation and Quantum Entanglement](https://arxiv.org/abs/2503.19867) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Overlap-aware meta-learning attention to enhance hypergraph neural networks for node classification](https://arxiv.org/abs/2503.07961) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parallel Momentum Methods Under Biased Gradient Estimations](https://doi.org/10.1109/tcns.2025.3527255) | 2025 | IEEE Transactions on Control of Network Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Pedestrian crossing decisions can be explained by bounded optimal decision-making under noisy visual perception](https://doi.org/10.1016/j.trc.2024.104963) | 2025 | Transportation Research Part C: Emerging Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Pediatric Pneumonia Detection from Chest X-Rays:A Comparative Study of Transfer Learning and Custom CNNs](https://arxiv.org/abs/2601.00837) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Federated Learning via Learning Dynamic Graphs](https://arxiv.org/abs/2503.05474) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Multi-Interest Modeling for Cross-Domain Recommendation to Cold-Start Users](https://doi.org/10.1109/icde65448.2025.00305) | 2025 | IEEE 41st International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

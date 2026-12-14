@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [IM-Chat: A Multi-agent LLM Framework Integrating Tool-Calling and Diffusion Modeling for Knowledge Transfer in Injection Molding Industry](https://arxiv.org/abs/2507.15268) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ImMimic: Cross-Domain Imitation from Human Videos via Mapping and Interpolation](https://arxiv.org/abs/2509.10952) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Impact of domain adaptation in deep learning for medical image classifications](https://doi.org/10.1109/smc58881.2025.11342637) | 2025 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Importance-Weighted Domain Adaptation for Sound Source Tracking](https://arxiv.org/abs/2509.13215) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Active Learning for Melody Estimation by Disentangling Uncertainties](https://arxiv.org/abs/2509.17375) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Anomalous Sound Detection with Attribute-aware Representation from Domain-adaptive Pre-training](https://arxiv.org/abs/2509.12845) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [OpenMed NER: Open-Source, Domain-Adapted State-of-the-Art Transformers for Biomedical NER Across 12 Public Datasets](https://arxiv.org/abs/2508.01630) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open-Set Cross-Network Node Classification via Unknown-Excluded Adversarial Graph Domain Alignment](https://arxiv.org/abs/2502.10967) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open-Set Domain Adaptation Under Background Distribution Shift: Challenges and A Provably Efficient Solution](https://arxiv.org/abs/2512.01152) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Open Set Domain Adaptation with Vision-language models via Gradient-aware Separation](https://arxiv.org/abs/2505.13507) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Open-Set Domain Generalization through Spectral-Spatial Uncertainty Disentanglement for Hyperspectral Image Classification](https://doi.org/10.1109/jstars.2026.3746569) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Transport-Based Domain Adaptation for Rotated Linear Regression](https://arxiv.org/abs/2505.09229) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,8 +4,24 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Deep Learning Approaches to Quantum Error Mitigation](https://arxiv.org/abs/2601.14226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning-Assisted Multicast Subgrouping in Massive MIMO](https://doi.org/10.1109/ojcoms.2026.3716137) | 2026 | IEEE Open Journal of the Communications Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Deep Learning Based CNN Model for Automated Detection of Pneumonia from Chest XRay Images](https://arxiv.org/abs/2602.00212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning-Based Detection of AI-Generated Text in the Financial Domain](https://doi.org/10.54254/2755-2721/2026.ld39948) | 2026 | Applied and Computational Engineering | — | — | Metadata verified | metadata_api |
+| [Deep-learning based framework for automated measurements of experimental and numerical soot foils](https://arxiv.org/abs/2607.03764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep-learning-based interference suppression method for surface-wave detection using tunnel boring machine drilling noise](https://doi.org/10.1190/geo-2025-0495) | 2026 | Geophysics | — | — | Metadata verified | metadata_api |
+| [Deep-Learning based surrogate models for plasma exhaust simulations -- SOLPS-NN](https://doi.org/10.1088/1741-4326/aec614) | 2026 | Nuclear Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Deep Learning for Brain MRI Classification](https://doi.org/10.5281/zenodo.25164751) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Deep Learning for Deepfake Image Detection: Comparative Model Evaluation and Gradient-Based Visual Attribution](https://arxiv.org/abs/2610.22676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep learning from the crowd Fundamentals of morphological galaxy classification](https://doi.org/10.1051/0004-6361/202660502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning Imputation of Missing Radius of Maximum Winds (Rmax) Values in Tropical Cyclone Best-Track Data](https://arxiv.org/abs/2608.09683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning Paradigms of Land Use and Land Cover Classification: A Comprehensive Review of Architectural Development, Transfer Learning, and Future Prespectivies](https://doi.org/10.4018/979-8-3373-9828-0.ch002) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
+| [Deep Regression for Repeated Measurements under Covariate Shift](https://arxiv.org/abs/2605.24854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Reinforcement Learning for 6G AI-RAN: A Comprehensive Survey](https://arxiv.org/abs/2608.14877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Vision in Smart Manufacturing: MODERN Framework for Intelligent Quality Monitoring and Diagnosis](https://arxiv.org/abs/2608.13937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Demographic-Aware Transfer Learning for Sleep Stage Classification in Clinical Polysomnography](https://doi.org/10.1109/smc63593.2026.11789056) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dental Panoramic Radiograph Analysis Using YOLO26 From Tooth Detection to Disease Diagnosis](https://arxiv.org/abs/2604.16231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Design and Optimization of Memristive Synapses for Scalable Neuromorphic Systems](https://doi.org/10.25781/kaust-13jw9) | 2026 | King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology) | — | — | Metadata verified | metadata_api |
 | [Designing Adaptive Digital Nudging Systems with LLM-Driven Reasoning](https://arxiv.org/abs/2604.11206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detecting the Machine: A Comprehensive Benchmark of AI-Generated Text Detectors Across Architectures, Domains, and Adversarial Conditions](https://arxiv.org/abs/2603.17522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detection and Classification of (Pre)Cancerous Cells in Pap Smears: An Ensemble Strategy for the RIVA Cervical Cytology Challenge](https://arxiv.org/abs/2603.23742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [Harnessing Source Heterogeneity for Cluster-Structured Transfer Learning](https://arxiv.org/abs/2606.05258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HATL: Hierarchical Adaptive-Transfer Learning Framework for Sign Language Machine Translation](https://arxiv.org/abs/2603.19260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Have I Solved This Before? Retrieving Similar Segmentation Problems for Evolutionary Learning](https://arxiv.org/abs/2606.08155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HD-TTA: Hypothesis-Driven Test-Time Adaptation for Safer Brain Tumor Segmentation](https://arxiv.org/abs/2602.19454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HEM-Med: A Hierarchical Agentic Memory Framework for Safe Multi-Center Medication Recommendation](https://arxiv.org/abs/2610.20191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Heterogeneity and Subgrouping in Modern Statistics and AI](https://arxiv.org/abs/2610.34660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Heterogeneous Ranking in Industrial-Scale Recommender Systems: A Case Study](https://doi.org/10.1145/3773078.3831848) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [HGPTrans: Hierarchical Graph-Pooling Transolver for Automotive Aerodynamic Drag Coefficient Prediction](https://arxiv.org/abs/2609.31765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Curriculum Learning for Surgical Video Generation: Focusing on Bilateral Axillo-Breast Approach Robotic Thyroidectomy Datasets](https://arxiv.org/abs/2610.17684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Molecular Representation Learning via Fragment-Based Self-Supervised Embedding Prediction](https://arxiv.org/abs/2602.20344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Projection for Adaptive Knowledge Transfer](https://arxiv.org/abs/2606.08691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High-Accuracy Molecular Simulations with Machine-Learning Potentials and Semiclassical Approximations to Quantum Dynamics](https://doi.org/10.2533/chimia.2026.292) | 2026 | CHIMIA | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [High-Dimensional Asymptotics and Dataset Selection for Private Transfer Learning](https://arxiv.org/abs/2610.02578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High-dimensional transfer learning with unaligned ordinal responses](https://arxiv.org/abs/2611.20411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High-Fidelity Synthetic Transmission Electron Microscopy Image Generation Using Diffusion Probabilistic Models for Data-Limited Semiconductor Metrology](https://doi.org/10.1109/elmar71231.2026.11712233) | 2026 | International Symposium ELMAR | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Hints, Critics, and Teachers: Prior Injection for Sparse-Reward RL in Vision-Language Math Reasoning](https://arxiv.org/abs/2608.21811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Holomorphic Neural ODEs with Kolmogorov-Arnold Networks for Interpretable Discovery of Complex Dynamics](https://arxiv.org/abs/2605.22235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Class Ontology and Data Scale Affect Audio Transfer Learning](https://arxiv.org/abs/2603.25476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Does SAM-3 Adapt? Capacity, Update Geometry, and Domain Transfer](https://arxiv.org/abs/2611.27142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

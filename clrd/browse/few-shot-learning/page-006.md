@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing Few-Shot Classification of Benchmark and Disaster Imagery with ABHFA-Net](https://arxiv.org/abs/2510.18326) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing LLM Planning Capabilities through Intrinsic Self-Critique](https://arxiv.org/abs/2512.24103) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing NER Performance in Low-Resource Pakistani Languages using Cross-Lingual Data Augmentation](https://arxiv.org/abs/2504.08792) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing TCR-Peptide Interaction Prediction with Pretrained Language Models and Molecular Representations](https://arxiv.org/abs/2505.01433) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Traffic Accident Classifications: Application of NLP Methods for City Safety](https://arxiv.org/abs/2506.12092) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Episode-specific Fine-tuning for Metric-based Few-shot Learners with Optimization-based Training](https://arxiv.org/abs/2506.17499) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ESDiff: Encoding Strategy-inspired Diffusion Model with Few-shot Learning for Color Image Inpainting](https://arxiv.org/abs/2504.17524) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Large Language Models for Time Series Anomaly Detection in Aerospace Software](https://doi.org/10.1109/ase63991.2025.00291) | 2025 | 40th IEEE/ACM International Conference on Automated Software Engineering (ASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [QFFN-BERT: An Empirical Study of Depth, Performance, and Data Efficiency in Hybrid Quantum-Classical Transformers](https://doi.org/10.1109/access.2026.3709398) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quadrant Segmentation VLM with Few-Shot Adaptation and OCT Learning-based Explainability Methods for Diabetic Retinopathy](https://arxiv.org/abs/2512.22197) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Diffusion Models for Few-Shot Learning](https://doi.org/10.1109/icad65464.2025.11114033) | 2025 | IEEE International Conference on AI and Data Analytics (ICAD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [RAG-Driven Data Quality Governance for Enterprise ERP Systems](https://arxiv.org/abs/2511.16700) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RAGs to Riches: RAG-like Few-shot Learning for Large Language Model Role-playing](https://arxiv.org/abs/2509.12168) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rapidly Adapting to New Voice Spoofing: Few-Shot Detection of Synthesized Speech Under Distribution Shifts](https://arxiv.org/abs/2508.13320) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Real-Time Forecasting of Pathological Gait via IMU Navigation: A Few-Shot and Generative Learning Framework for Wearable Devices](https://doi.org/10.1007/s44291-025-00093-8) | 2025 | Discover Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Reasoning-Guided Claim Normalization for Noisy Multilingual Social Media Posts](https://arxiv.org/abs/2511.05078) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

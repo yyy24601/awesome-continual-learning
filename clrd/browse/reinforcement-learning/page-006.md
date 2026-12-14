@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CDRL: A Reinforcement Learning Framework Inspired by Cerebellar Circuits and Dendritic Computational Strategies](https://arxiv.org/abs/2602.15367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cells on Autopilot: Adaptive Cell (Re)Selection via Reinforcement Learning](https://doi.org/10.23919/wiopt71098.2026.11568224) | 2026 | 24th International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (WiOpt) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Certified Nash Equilibrium Learning for Nonzero-Sum Jump-Diffusion Games: Policy Iteration and Off-Policy Q-Learning](https://arxiv.org/abs/2611.21272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Certified Policy Updates for Evolving Agents: Bounding Behaviour Change Before Training in Continual Learning](https://arxiv.org/abs/2611.11979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Certifying Hamilton-Jacobi Reachability Learned via Reinforcement Learning](https://arxiv.org/abs/2602.16475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CGL: Advancing Continual GUI Learning via Reinforcement Fine-Tuning](https://arxiv.org/abs/2603.02951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Challenge-Response Quantum Reinforcement Learning with Application to Quantum-Assisted Authentication](https://doi.org/10.1007/s42484-026-00424-2) | 2026 | Quantum Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -151,9 +155,11 @@
 | [Deep Learning for Physicists: From Linear Regression to Reasoning Models](https://arxiv.org/abs/2611.21295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Q-Learning-Based Gain Scheduling for Nonlinear Quadcopter Dynamics](https://doi.org/10.1109/icuas69441.2026.11598571) | 2026 | International Conference on Unmanned Aircraft Systems (ICUAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Q-Network Based Resilient Drone Communication:Neutralizing First-Order Markov Jammers](https://arxiv.org/abs/2601.06095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep reinforcement learning-based active airfoil flow control via dual small-scale jets](https://doi.org/10.1016/j.cja.2026.104215) | 2026 | Chinese Journal of Aeronautics | — | — | Metadata verified | metadata_api |
 | [Deep reinforcement learning-based cooperative encirclement strategy for multiple unmanned surface vehicles in bounded obstacle-rich environments](https://doi.org/10.5281/zenodo.25100791) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Deep Reinforcement Learning-Based Dynamic Resource Allocation in Cell-Free Massive MIMO](https://doi.org/10.1109/icc59461.2026.11586919) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep reinforcement learning-based hull cleaning planning with multiple cleaning modes in container shipping](https://doi.org/10.1016/j.tre.2026.105433) | 2026 | Transportation Research Part E Logistics and Transportation Review | — | — | Metadata verified | metadata_api |
+| [Deep reinforcement learning-based navigation of unmanned surface vessels in unknown environments](https://doi.org/10.1016/j.cjme.2025.100168) | 2026 | Chinese Journal of Mechanical Engineering | — | — | Metadata verified | metadata_api |
 | [Deep Reinforcement Learning-Based Optimization Methods for Industrial Process Control](https://doi.org/10.1142/s2424862226500211) | 2026 | Journal of Industrial Integration and Management | — | — | Metadata verified | metadata_api |
 | [Deep reinforcement learning for active simultaneous localization and mapping: a systematic review](https://doi.org/10.3389/frobt.2026.2017674) | 2026 | Frontiers in Robotics and AI | — | — | Metadata verified | metadata_api |
 | [Deep Reinforcement Learning for Control of Microgrids: A Review](https://doi.org/10.54692/lgurjcsit.2022.0604359) | 2026 | Lahore Garrison University Research Journal of Computer Science and Information Technology | — | — | Metadata verified | metadata_api |
@@ -198,9 +204,3 @@
 | [DiffuReason: Bridging Latent Reasoning and Generative Refinement for Sequential Recommendation](https://arxiv.org/abs/2602.09744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion Model-based Reinforcement Learning for Version Age of Information Scheduling: Average and Tail-Risk-Sensitive Control](https://arxiv.org/abs/2601.18069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffusion Modulation via Environment Mechanism Modeling for Planning](https://arxiv.org/abs/2602.20422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diffusion Policy through Conditional Proximal Policy Optimization](https://arxiv.org/abs/2603.04790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Digital-twin-based reinforcement learning for adaptive TEAS scheduling in perioperative sleep disturbance: a simulation study](https://doi.org/10.3389/fmed.2026.2025223) | 2026 | Frontiers in Medicine | — | — | Metadata verified | metadata_api |
-| [Digital-Twin Empowered Deep Reinforcement Learning For Site-Specific Radio Resource Management in NextG Wireless Aerial Corridor](https://arxiv.org/abs/2602.03801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Digital twins for safe and practical reinforcement learning in industrial decision-making](https://doi.org/10.1016/b978-0-443-44498-2.00008-x) | 2026 | Elsevier eBooks | — | — | Metadata verified | metadata_api |
-| [DIML: Differentiable Inverse Mechanism Learning from Behaviors of Multi-Agent Learning Trajectories](https://arxiv.org/abs/2601.17678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Directed Information: Estimation, Optimization and Applications in Communications and Causality](https://arxiv.org/abs/2602.09711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

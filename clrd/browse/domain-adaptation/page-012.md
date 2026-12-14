@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Open Set Domain Adaptation with Vision-language models via Gradient-aware Separation](https://arxiv.org/abs/2505.13507) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Open-Set Domain Generalization through Spectral-Spatial Uncertainty Disentanglement for Hyperspectral Image Classification](https://doi.org/10.1109/jstars.2026.3746569) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal Transport-Based Domain Adaptation for Rotated Linear Regression](https://arxiv.org/abs/2505.09229) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Transport for Machine Learners](https://arxiv.org/abs/2505.06589) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Retrieval-Augmented Generation (RAG) for Colloquial Cantonese: A LoRA-Based Systematic Review](https://arxiv.org/abs/2508.08610) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Orthogonal Projection Subspace to Aggregate Online Prior-knowledge for Continual Test-time Adaptation](https://arxiv.org/abs/2506.19022) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Stylized Meta-Album: Group-bias injection with style transfer to study robustness against distribution shifts](https://arxiv.org/abs/2512.09773) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Subset Selection for Fine-Tuning: A Utility-Diversity Balanced Approach for Mathematical Domain Adaptation](https://arxiv.org/abs/2505.01523) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Survey of Specialized Large Language Model](https://arxiv.org/abs/2508.19667) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SWAT: Sliding Window Adversarial Training for Gradual Domain Adaptation](https://arxiv.org/abs/2501.19155) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SynDoc: A Hybrid Discriminative-Generative Framework for Enhancing Synthetic Domain-Adaptive Document Key Information Extraction](https://arxiv.org/abs/2509.23273) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Synthetic Data for Robust Runway Detection](https://doi.org/10.1007/978-3-032-04968-1_25) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

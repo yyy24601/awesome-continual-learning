@@ -68,7 +68,7 @@
 | [An Efficient Difference-of-Convex Solver for Privacy Funnel](https://arxiv.org/abs/2403.04778) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Investigation on Machine Learning Predictive Accuracy Improvement and Uncertainty Reduction using VAE-based Data Augmentation](https://doi.org/10.1016/j.nucengdes.2025.114433) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Annealed Stein Variational Gradient Descent for Improved Uncertainty Estimation in Full-Waveform Inversion](https://doi.org/10.1093/gji/ggaf096) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Non-negative VAE:the Generalized Gamma Belief Network](https://doi.org/10.1109/tpami.2026.3680869) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Non-negative VAE:the Generalized Gamma Belief Network](https://doi.org/10.1109/tpami.2026.3680869) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [A Particle Algorithm for Mean-Field Variational Inference](https://arxiv.org/abs/2412.20385) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Preference-oriented Diversity Model Based on Mutual-information in Re-ranking for E-commerce Search](https://arxiv.org/abs/2405.15521) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Primer on Variational Inference for Physics-Informed Deep Generative Modelling](https://arxiv.org/abs/2409.06560) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

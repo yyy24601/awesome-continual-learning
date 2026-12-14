@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Distributed Edge Learning under Imperfect Data Sensing](https://arxiv.org/abs/2607.18649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DNN-Enabled Multi-User Beamforming for Throughput Maximization under Adjustable Fairness](https://arxiv.org/abs/2602.15617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does Gradient Conflict Predict the Understanding--Generation Trade-off? A Controlled Audit of Conflict-Metric Validity in Unified Multimodal Models](https://arxiv.org/abs/2609.38465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Don&#x27;t Forget! Decomposing the Training Dynamics of Memorization in Language Models](https://arxiv.org/abs/2609.34933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [MCPDisCo: Seesaw-Mitigated Tuning for MCP-Native Agents](https://arxiv.org/abs/2610.14956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring and Improving Transfer of Neural Surrogates for Vehicle Aerodynamics](https://arxiv.org/abs/2611.24843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MERCI Cards: An LLM Evaluation and Deployment Framework for High-Stakes Domains](https://arxiv.org/abs/2610.04430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MESD: A Risk-Sensitive Metric for Explanation Fairness Across Intersectional Subgroups](https://arxiv.org/abs/2603.13452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

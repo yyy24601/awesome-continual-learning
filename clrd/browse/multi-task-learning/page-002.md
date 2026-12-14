@@ -122,7 +122,7 @@
 | [A multi-modal EfficientNet-graph Attention Network framework for explainable plant disease detection using patch-based graph reasoning](https://doi.org/10.1177/18758967261511993) | 2026 | Journal of Intelligent &amp; Fuzzy Systems | — | — | Metadata verified | metadata_api |
 | [A Multi-Task Deep Learning Framework for Pose-Invariant Face Recognition and Facial Landmark Localization](https://arxiv.org/abs/2610.16849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A multi-task learning framework for continuous seizure detection and type classification from multi-center EEG data](https://doi.org/10.1038/s41746-026-03515-3) | 2026 | npj Digital Medicine | — | — | Metadata verified | metadata_api |
-| [A Multi-Task Learning Framework for Long-Horizon Trajectory Prediction with Intent Fusion and Guidance](https://doi.org/10.4271/2026-99-3111) | 2026 | SAE technical papers on CD-ROM/SAE technical paper series | — | — | Metadata verified | metadata_api |
+| [A Multi-Task Learning Framework for Long-Horizon Trajectory Prediction with Intent Fusion and Guidance](https://doi.org/10.4271/2026-99-3111) | 2026 | SAE Technical Paper Series | — | — | Metadata verified | metadata_api |
 | [An Adaptive Projected-Gradient Algorithm for Sample-Average Approximations of Stochastic Multi-Objective Optimization](https://arxiv.org/abs/2609.02722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Analysis of Multi-Task Architectures for the Hierarchic Multi-Label Problem of Vehicle Model and Make Classification](https://arxiv.org/abs/2603.01746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A non-smooth regularization framework for learning over multitask graphs](https://doi.org/10.1109/tsp.2026.3758427) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -178,6 +178,7 @@
 | [Contrastive and Multi-Task Learning on Noisy Brain Signals with Nonlinear Dynamical Signatures](https://arxiv.org/abs/2601.08549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-talk based multi-task learning for fault classification of machine system influenced by multiple variables](https://arxiv.org/abs/2602.05146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CycloneMAE: A Scalable Multi-Task Learning Model for Global Tropical Cyclone Probabilistic Forecasting](https://arxiv.org/abs/2604.12180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data splits, predictions, and evaluation results for MSF-Net on QM9S](https://doi.org/10.5281/zenodo.25155112) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Data Synthesis and Parameter-Efficient Fine-Tuning for Low-Resource NMT: A Case Study on Q&#x27;eqchi&#x27; Mayan](https://doi.org/10.1007/978-3-032-37249-9_16) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DDCCNet: Physics-enhanced Multitask Neural Networks for Data-driven Coupled-cluster](https://doi.org/10.1021/acs.jctc.6c00906) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Decentralized Multitask Learning over Learned Task Graphs](https://arxiv.org/abs/2608.26989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Dynamic Loss Balancing for Joint SOH and RUL Prediction of Lithium-Ion Batteries via a Rotary SOH-Injected Prior Battery Transformer](https://arxiv.org/abs/2607.18329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EgoNeMo: Transferable Map of Pedestrian Dynamics via Egocentric LiDAR Scan](https://arxiv.org/abs/2609.06195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EigeNet: Geometry-Informed Multi-Modal Learning for Few-shot Novel View RIR Prediction](https://arxiv.org/abs/2605.28101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EMAN: Optimization-Driven Capacity Growth through Path Emergence in Multi-Task Learning](https://arxiv.org/abs/2608.16930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

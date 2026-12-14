@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EMAN: Optimization-Driven Capacity Growth through Path Emergence in Multi-Task Learning](https://arxiv.org/abs/2608.16930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Encoder-Sharing Hierarchical Federated Multi-Task Learning for VANETs](https://arxiv.org/abs/2609.36157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-End Fairness Optimization with Fair Decision-Focused Learning](https://arxiv.org/abs/2607.29441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enerzyme: A Framework for Efficient Training of Reactive Neural Network Potentials for Enzyme Catalysis with Application to Methyltransferases](https://arxiv.org/abs/2607.01362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -173,6 +174,7 @@
 | [PMF-CL: Pareto-Minimal-Forgetting Continual Learner for Conflicting Tasks](https://arxiv.org/abs/2605.19145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Polarity Classification with Multitask Learning Syntax Augmentation](https://arxiv.org/abs/2611.08323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PoseDriver: A Unified Approach to Multi-Category Skeleton Detection for Autonomous Driving](https://arxiv.org/abs/2603.23215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PRISM2: Patient-centric relational integration for structured multimodal multitask learning](https://doi.org/10.1016/j.bspc.2026.112050) | 2026 | Biomedical Signal Processing and Control | — | — | Metadata verified | metadata_api |
 | [Privacy-Preserving Industrial Ergonomics: mmWave-Based Automated REBA Scoring and Pose Estimation](https://doi.org/10.1109/icac70325.2026.11712521) | 2026 | 31st International Conference on Automation and Computing (ICAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quality-Controlled Active Learning via Gaussian Processes for Robust Structure-Property Learning in Autonomous Microscopy](https://doi.org/10.1038/s41524-026-02248-x) | 2026 | npj Computational Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Radar-Camera BEV Multi-Task Learning with Cross-Task Attention Bridge for Joint 3D Detection and Segmentation](https://arxiv.org/abs/2604.12918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Semantic Aware Feature Extraction for Enhanced 3D Reconstruction](https://arxiv.org/abs/2603.13556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic representation and cross modal deep learning for building energy prediction and design optimization](https://doi.org/10.1007/s44163-026-02929-y) | 2026 | Discover Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [Semimage: HSV-Based Semantic Image Encoding for Disentangled Text Representation](https://doi.org/10.1109/icwr69602.2026.11513363) | 2026 | 12th International Conference on Web Research (ICWR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Semi-Supervised Multi-Task Learning for Interpretable Quality As- sessment of Fundus Images](https://doi.org/10.1016/j.bspc.2025.109167) | 2026 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SFT Conflicts, RL Coexists: A Theoretical and Empirical Analysis of Multi-Task Learning for LLMs](https://arxiv.org/abs/2608.03573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

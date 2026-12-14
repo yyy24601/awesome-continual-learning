@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Is This the Right Time to Post My Task? An Empirical Analysis on a Task Similarity Arrival in TopCoder](https://doi.org/10.1007/978-3-030-50017-7) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine Learning Approaches For Motor Learning: A Short Review](https://doi.org/10.3389/fcomp.2020.00016) | 2020 | Frontiers in Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Model reuse with reduced kernel mean embedding specification](https://arxiv.org/abs/2001.07135) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural coincidence detection strategies during perception of multi-pitch musical tones](https://arxiv.org/abs/2001.06212) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Unsupervised Domain Adaptation in NLP---A Survey](https://doi.org/10.18653/v1/2020.coling-main.603) | 2020 | Proceedings of the 28th International Conference on Computational Linguistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neuromodulated Neural Architectures with Local Error Signals for Memory-Constrained Online Continual Learning](https://arxiv.org/abs/2007.08159) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenGAN: Open Set Generative Adversarial Networks](https://arxiv.org/abs/2003.08074) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Random pattern and frequency generation using a photonic reservoir computer with output feedback](https://doi.org/10.1007/s11063-017-9628-0) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -31,8 +36,5 @@
 | [Identifying Useful Learnwares for Heterogeneous Label Spaces](https://proceedings.mlr.press/v202/guo23l/guo23l.pdf) | 2023 (hint) | Unknown | — | — | Candidate | — |
 | [Learning to Select Pre-trained Deep Representations with Bayesian Evidence Framework](https://openaccess.thecvf.com/content_cvpr_2016/papers/Kim_Learning_to_Select_CVPR_2016_paper.pdf) | 2016 (hint) | Unknown | — | — | Candidate | — |
 | [Ranking and Tuning Pre-trained Models: A New Paradigm for Exploiting Model Hubs](https://www.jmlr.org/papers/volume23/21-1251/21-1251.pdf) | 2022 (hint) | Unknown | — | — | Candidate | — |
-| [Towards Estimating Transferability using Hard Subsets](https://arxiv.org/abs/2301.06928) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
-| [Towards Robust Multi-Modal Reasoning via Model Selection](https://arxiv.org/abs/2310.08446) | 2023 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
 | [Transferability and Hardness of Supervised Classification Tasks](https://openaccess.thecvf.com/content_ICCV_2019/papers/Tran_Transferability_and_Hardness_of_Supervised_Classification_Tasks_ICCV_2019_paper.pdf) | 2019 (hint) | Unknown | — | — | Candidate | — |
-| [Transferability-Guided Cross-Domain Cross-Task Transfer Learning](https://arxiv.org/abs/2207.05510) | 2022 (hint) | arXiv (formal venue unconfirmed) | — | — | Candidate | — |
 | [Zero-Shot Embeddings Inform Learning and Forgetting with Vision-Language Encoders](https://arxiv.org/abs/2407.15731) | 2024 (hint) | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

@@ -69,6 +69,7 @@
 | [Learning the Value Systems of Agents with Preference-based and Inverse Reinforcement Learning](https://doi.org/10.1007/s10458-026-09732-0) | 2026 | Autonomous Agents and Multi-Agent Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Long Chain-of-Thought Compression via Fine-Grained Group Policy Optimization](https://doi.org/10.1109/icassp55912.2026.11464077) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mitigating Hallucination in Financial Retrieval-Augmented Generation via Fine-Grained Knowledge Verification](https://doi.org/10.1109/icassp55912.2026.11464516) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multitask Semantic Genetic Programming With Reinforcement Learning for Multioutput Symbolic Regression](https://doi.org/10.1109/tevc.2025.3594677) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
 | [Niching Genetic Programming to Learn Actions for Deep Reinforcement Learning in Dynamic Flexible Scheduling](https://doi.org/10.1109/tevc.2024.3395699) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
 | [Online Adaptive Reinforcement Learning with Echo State Networks for Non-Stationary Dynamics](https://doi.org/10.1109/ijcnn69854.2026.11728944) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Performance-guided Reinforced Active Learning for Object Detection](https://doi.org/10.1109/icassp55912.2026.11464661) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [AI-Driven Multi-Objective Optimization of Biomass Supply Chains](https://doi.org/10.4018/979-8-2600-1167-6.ch002) | 2026 | Advances in computational intelligence and robotics book series | — | — | Metadata verified | metadata_api |
 | [AI-Driven Robotic Prosthetics](https://doi.org/10.25394/pgs.35258098) | 2026 | Purdue | — | — | Metadata verified | metadata_api |
 | [A Latent Space Framework for Modeling Transient Engine Emissions Using Joint Embedding Predictive Architectures](https://doi.org/10.4271/2026-01-0423) | 2026 | SAE Technical Paper Series | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Aletheia: What Makes RLVR For Code Verifiers Tick?](https://arxiv.org/abs/2601.12186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

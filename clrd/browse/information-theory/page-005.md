@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unbiased Visual Reasoning with Controlled Visual Inputs](https://arxiv.org/abs/2512.22183) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Unleashing the Power of Large Language Model for Denoising Recommendation](https://doi.org/10.1145/3696410.3714758) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VARAN: Variational Inference for Self-Supervised Speech Models Fine-Tuning on Downstream Tasks](https://arxiv.org/abs/2508.12061) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variable-Length Joint Source-Channel Coding for Semantic Communication](https://arxiv.org/abs/2511.07826) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Video and Language Alignment in 2D Systems for 3D Multi-object Scenes with Multi-Information Derivative-Free Control](https://arxiv.org/abs/2512.24826) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Enhancing Phrase Representation by Information Bottleneck Guided Text Diffusion Process for Keyphrase Extraction](https://arxiv.org/abs/2308.08739) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimating the Density Ratio between Distributions with High Discrepancy using Multinomial Logistic Regression](https://arxiv.org/abs/2305.00869) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [eVAE: Evolutionary Variational Autoencoder](https://doi.org/10.1109/tnnls.2024.3359275) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainable Recommender with Geometric Information Bottleneck](https://arxiv.org/abs/2305.05331) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainable Spatio-Temporal Graph Neural Networks](https://arxiv.org/abs/2310.17149) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

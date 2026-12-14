@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SceneAdapt: Scene-based domain adaptation for semantic segmentation using adversarial learning](https://doi.org/10.1016/j.patrec.2020.06.002) | 2020 | Pattern Recognition Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Visual Domain Adaptation: A Survey](https://doi.org/10.1016/j.neucom.2018.05.083) | 2018 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CEM-TUDASR: Computationally efficient multi-modality transformer based unsupervised domain adaptive super-resolution approach](https://doi.org/10.1016/j.bspc.2026.111315) | 2027 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Domain-Adapted Power Curve for Cross-Farm Applications](https://doi.org/10.1016/j.renene.2026.126796) | 2027 | Renewable Energy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [CLIPoint3D: Language-Grounded Few-Shot Unsupervised 3D Point Cloud Domain Adaptation](https://arxiv.org/abs/2602.20409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closed-Loop Sim-to-Real Reinforcement Learning for Deformable Microfiber Shape Control](https://arxiv.org/abs/2605.21688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CloSeR: Unified Relational Distillation from Closed-Set Teachers for Category Discovery](https://arxiv.org/abs/2608.25692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Closing the Confusion Loop: CLIP-Guided Alignment for Source-Free Domain Adaptation](https://arxiv.org/abs/2602.08730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Few-shot Learning for Multi-label Classification of Scientific Documents with Many Classes](https://arxiv.org/abs/2410.05770) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Elephants Never Forget: Memorization and Learning of Tabular Data in Large Language Models](https://arxiv.org/abs/2404.06209) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Empowering Time Series Analysis with Foundation Models: A Comprehensive Survey](https://arxiv.org/abs/2405.02358) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Emulating Brain-like Rapid Learning in Neuromorphic Edge Computing](https://arxiv.org/abs/2408.15800) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enabling Cost-Effective UI Automation Testing with Retrieval-Based LLMs: A Case Study in WeChat](https://doi.org/10.1145/3691620.3695260) | 2024 | Proceedings of the 39th IEEE/ACM International Conference on Automated Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Encoding Matching Criteria for Cross-domain Deformable Image Registration](https://doi.org/10.1002/mp.17565) | 2024 | Medical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing AI microscopy for foodborne bacterial classification via adversarial domain adaptation across optical and biological variability](https://arxiv.org/abs/2411.19514) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Code Translation in Language Models with Few-Shot Learning via Retrieval-Augmented Generation](https://arxiv.org/abs/2407.19619) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Quantum Latent Diffusion Models](https://doi.org/10.1007/s42484-024-00224-6) | 2024 | Quantum Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RAGSys: Item-Cold-Start Recommender as RAG System](https://arxiv.org/abs/2405.17587) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reading ability detection using eye-tracking data with LSTM-based few-shot learning](https://arxiv.org/abs/2409.08798) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reasoning Graph Enhanced Exemplars Retrieval for In-Context Learning](https://arxiv.org/abs/2409.11147) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReAugment: Model Zoo-Guided RL for Few-Shot Time Series Augmentation and Forecasting](https://arxiv.org/abs/2409.06282) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recent Advances in Multi-Choice Machine Reading Comprehension: A Survey on Methods and Datasets](https://arxiv.org/abs/2408.02114) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reddit-Impacts: A Named Entity Recognition Dataset for Analyzing Clinical and Social Effects of Substance Use Derived from Social Media](https://arxiv.org/abs/2405.06145) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Relation-aware based Siamese Denoising Autoencoder for Malware Few-shot Classification](https://arxiv.org/abs/2411.14029) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

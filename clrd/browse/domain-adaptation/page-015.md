@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [arXiv 10 Oct 2018](https://arxiv.org/abs/1810.04472) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [arXiv 10 Sep 2018](https://arxiv.org/abs/1809.03625) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Arxiv 11 Aug 2023](https://arxiv.org/abs/2308.05988) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv 11 Jun 2019](https://arxiv.org/abs/1906.04338) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv 12 Jun 2019](https://arxiv.org/abs/1906.05199) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [arXiv 13 Apr 2019](https://arxiv.org/abs/1904.06490) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

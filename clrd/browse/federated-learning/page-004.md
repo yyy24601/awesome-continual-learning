@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Balancing Privacy-Quality-Efficiency in Federated Learning through Round-Based Interleaving of Protection Techniques](https://arxiv.org/abs/2603.05158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bandwidth Allocation with Device Partitioning for Federated Learning over Industrial IoT networks](https://arxiv.org/abs/2605.30892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Battery-Aware Client Participation and Update Reuse for Federated Human Activity Recognition on a Raspberry Pi Testbed](https://doi.org/10.25394/pgs.35246170) | 2026 | Purdue | — | — | Metadata verified | metadata_api |
 | [Benchmark Evaluation of Federated Learning on Multi-organ Images](https://arxiv.org/abs/2607.08219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -45,6 +46,7 @@
 | [BVFLMSP : Bayesian Vertical Federated Learning for Multimodal Survival with Privacy](https://arxiv.org/abs/2604.02248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bypassing Krum: Selection-Aware Backdoor Attacks in Federated Learning](https://doi.org/10.1109/imns67862.2026.11655255) | 2026 | International Conference on Intelligent Multimedia, Networking, and Security (IMNS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Byzantine Machine Learning: MultiKrum and an optimal notion of robustness](https://arxiv.org/abs/2602.03899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Byzantine-Resilient Federated Averaging via Geometric Median](https://doi.org/10.5281/zenodo.25156714) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Byzantine-Resilient Federated Learning via QUBO-Based Client Selection on Quantum Annealers](https://arxiv.org/abs/2605.16438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Byzantine-Robust and Differentially Private Federated Optimization under Weaker Assumptions](https://arxiv.org/abs/2603.23472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Byzantine-Robust Federated Fire Detection with a Rotating Coordinator](https://arxiv.org/abs/2609.10647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -170,6 +172,7 @@
 | [DataGuard: Guaranteeing Private Training in Systolic-array Based Accelerators](https://arxiv.org/abs/2606.16809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data Heterogeneity Aware Pinching-Antenna Placement and Resource Allocation for Federated Learning](https://arxiv.org/abs/2612.03396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [dataRLsec: Safety, Security, and Reliability With Robust Offline Reinforcement Learning for DPAs](https://doi.org/10.1109/icaic67076.2026.11395867) | 2026 | IEEE 5th International Conference on AI in Cybersecurity (ICAIC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Dataset Poisoning Threats and the Adequacy of AI Bill of Materials and Provenance Frameworks as a Countermeasure](https://doi.org/10.5281/zenodo.25141223) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [DCKD-PFL: Dynamic Clustering and Knowledge Distillation for Personalized Federated Learning on Non-IID Data](https://doi.org/10.21203/rs.3.rs-11786771/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Decentralised Federated Learning over Temporal Networks: The Role of Heterogeneities](https://arxiv.org/abs/2607.03171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralised Trust and Security Mechanisms for IoT Networks at the Edge: A Comprehensive Review](https://doi.org/10.4108/eetiot.10996) | 2026 | EAI Endorsed Transactions on Internet of Things | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Detecting Atypical Clients in Federated Learning via Representation-Level Divergence](https://doi.org/10.1109/flics70075.2026.11621891) | 2026 | 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DeTox-Fed: Detecting Toxic Conversations in the Fediverse with Federated Graph Neural Networks](https://arxiv.org/abs/2605.21054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Development and Design of FLKit: A Structured Onboarding Toolkit for Federated Learning in Health and Life Sciences](https://arxiv.org/abs/2606.23500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Development of an Effective Federated Learning-Based Defense System Against Phishing Attacks on Mobile Platforms](https://arxiv.org/abs/2611.28245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Device Association and Resource Allocation for Hierarchical Split Federated Learning in Space-Air-Ground Integrated Network](https://arxiv.org/abs/2601.13817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Device-Induced Mobility Heterogeneity and Its Impact on Federated Next-Location Prediction](https://arxiv.org/abs/2610.39791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

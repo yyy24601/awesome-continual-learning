@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unsupervised Domain Adaptation for Cardiac Segmentation: Towards Structure Mutual Information Maximization](https://arxiv.org/abs/2204.09334) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised Domain Adaptation for Video Transformers in Action Recognition](https://arxiv.org/abs/2207.12842) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Distillation for Multi-View Learning](https://arxiv.org/abs/2206.09548) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Graph Generator for Multi-View Graph Clustering](https://arxiv.org/abs/2210.07011) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VIBUS: Data-efficient 3D Scene Parsing with VIewpoint Bottleneck and Uncertainty-Spectrum Modeling](https://arxiv.org/abs/2210.11472) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

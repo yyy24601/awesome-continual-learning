@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PCLR: Progressively Compressed LoRA for Multimodal Continual Instruction Tuning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5a5acfd0876c940d81619c1dc60e7748-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [phi-DPO: Fairness Direct Preference Optimization Approach to Continual Learning in Large Multimodal Models](https://arxiv.org/abs/2602.22601) | 2026 | CVPR | A | A&#42; | Conflict | curated_label |
 | [Pi-CCA: Prompt-Invariant CCA Certificates for Replay-Free Continual Multimodal Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/e4165c96702bac5f4962b70f3cf2f136-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Plasticity Activation via Polar Operator: A Plug-in Method for Balancing Stability and Plasticity](https://proceedings.mlr.press/v306/zheng26ac.html) | 2026 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Plug-and-Play Compositionality for Boosting Continual Learning with Foundation Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/8587069d00a69d0ea498d547fffad6dd-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Monitoring Risks in Test-Time Adaptation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/746960ad49ddb47248970a0e1404230c-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [MOS: Model Synergy for Test-Time Adaptation on LiDAR-Based 3D Object Detection](https://proceedings.iclr.cc/paper_files/paper/2025/hash/e7c3ac813288e4aff606c24e59a8410a-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Multi-Modality Expansion and Retention for LLMs through Parameter Merging and Decoupling](https://arxiv.org/abs/2505.17110) | 2025 | ACL | A | A&#42; | Metadata verified | curated_label |
-| [Navigating Semantic Drift in Task-Agnostic Class-Incremental Learning](https://proceedings.mlr.press/v267/wu25f.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [NavMorph: A Self-Evolving World Model for Vision-and-Language Navigation in Continuous Environments](https://openaccess.thecvf.com/content/ICCV2025/html/Yao_NavMorph_A_Self-Evolving_World_Model_for_Vision-and-Language_Navigation_in_Continuous_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

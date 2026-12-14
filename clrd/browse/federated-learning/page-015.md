@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Low-Parameter Federated Learning with Large Language Models](https://arxiv.org/abs/2307.13896) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Marathon: A Race Through the Realm of Long Context with Large Language Models](https://arxiv.org/abs/2312.09542) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Measuring Massive Multitask Chinese Understanding](https://arxiv.org/abs/2304.12986) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MedAlpaca -- An Open-Source Collection of Medical Conversational AI Models and Training Data](https://arxiv.org/abs/2304.08247) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One Law, Many Languages: Benchmarking Multilingual Legal Reasoning for Judicial Support](https://arxiv.org/abs/2306.09237) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On p-divisibility of Fourier coefficients of Hermitian modular forms](https://arxiv.org/abs/2312.06318) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Vulnerability of Backdoor Defenses for Federated Learning](https://arxiv.org/abs/2301.08170) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimizing Privacy, Utility and Efficiency in Constrained Multi-Objective Federated Learning](https://arxiv.org/abs/2305.00312) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parallel local time stepping for rigid bodies represented by triangulated meshes](https://arxiv.org/abs/2309.15417) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [pFedLoRA: Model-Heterogeneous Personalized Federated Learning with LoRA Tuning](https://arxiv.org/abs/2310.13283) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PIXIU: A Large Language Model, Instruction Data and Evaluation Benchmark for Finance](https://arxiv.org/abs/2306.05443) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Privacy Computing Meets Metaverse: Necessity, Taxonomy and Challenges](https://arxiv.org/abs/2304.11643) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [A Principled Approach to Data Valuation for Federated Learning](https://arxiv.org/abs/2009.06192) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Review of Privacy-preserving Federated Learning for the Internet-of-Things](https://arxiv.org/abs/2004.11794) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [ARIANN: Low-Interaction Privacy-Preserving Deep Learning via Function Secret Sharing](https://arxiv.org/abs/2006.04593) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [A Secure Federated Learning Framework for 5G Networks](https://doi.org/10.1109/mwc.01.1900525) | 2020 | IEEE Wireless Communications | — | — | Metadata verified | metadata_api |
-| [ASFGNN: Automated Separated-Federated Graph Neural Network](https://arxiv.org/abs/2011.03248) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Asymmetrical Vertical Federated Learning](https://arxiv.org/abs/2004.07427) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A VCG-based Fair Incentive Mechanism for Federated Learning](https://arxiv.org/abs/2008.06680) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Backdoor Attacks on Federated Meta-Learning](https://arxiv.org/abs/2006.07026) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Beyond privacy regulations: an ethical approach to data usage in transportation](https://arxiv.org/abs/2004.00491) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Bidirectional compression in heterogeneous settings for distributed or federated learning with partial participation: tight convergence guarantees](https://arxiv.org/abs/2006.14591) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Buffered Asynchronous SGD for Byzantine Learning](https://arxiv.org/abs/2003.00937) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Byzantine-Resilient High-Dimensional Federated Learning](https://arxiv.org/abs/2006.13041) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
