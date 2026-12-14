@@ -1,0 +1,42 @@
+name: RKD initial index and abstract availability pilot
+on:
+  push:
+    branches: [rkd-development]
+    paths: ['rkd/pilot_request.json']
+permissions:
+  contents: read
+concurrency:
+  group: rkd-pilot
+  cancel-in-progress: false
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate and import the three bibliographic libraries
+        run: |
+          python -m py_compile rkd/rkd.py
+          python rkd/rkd.py --db "$RUNNER_TEMP/rkd.sqlite" build
+      - name: Test search and structured evidence storage
+        run: |
+          python - <<'PY'
+          import os, sqlite3, json, sys
+          from pathlib import Path
+          sys.path.insert(0,"rkd")
+          import rkd
+          db=rkd.connect(Path(os.environ["RUNNER_TEMP"])/"test.sqlite")
+          db.execute("INSERT INTO papers VALUES(?,?,?,1)",("synthetic","Synthetic test only","{}"))
+          db.commit()
+          path=Path(os.environ["RUNNER_TEMP"])/"synthetic.jsonl"
+          record={"paper_id":"synthetic","field":"research_gap","value":"synthetic test mechanism","source_url":"https://example.org/test","locator":"Introduction","scope":"full_text","status":"candidate","claim_type":"author_reported","extractor":"test","source_version":"test"}
+          path.write_text(json.dumps(record)+"\n")
+          rkd.ingest(db,path)
+          assert db.execute("SELECT count(*) FROM search_index WHERE search_index MATCH ?",("mechanism",)).fetchone()[0]==1
+          print("Synthetic provenance and FTS smoke test passed")
+          PY
+      - name: Probe 40 real arXiv papers without retaining text
+        run: python rkd/rkd.py --db "$RUNNER_TEMP/rkd.sqlite" probe --limit 40
+      - name: Delete temporary databases
+        if: always()
+        run: rm -f "$RUNNER_TEMP/rkd.sqlite" "$RUNNER_TEMP/test.sqlite" "$RUNNER_TEMP/synthetic.jsonl"
