@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bridging Theory and Algorithm for Domain Adaptation](https://proceedings.mlr.press/v97/zhang19i.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Category Anchor-Guided Unsupervised Domain Adaptation for Semantic Segmentation](https://proceedings.neurips.cc/paper_files/paper/2019/hash/6da9003b743b65f4c0ccd295cc484e57-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Domain Agnostic Learning with Disentangled Representations](https://proceedings.mlr.press/v97/peng19b.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Multi-source Domain Adaptation for Semantic Segmentation](https://proceedings.neurips.cc/paper_files/paper/2019/hash/db9ad56c71619aeed9723314d1456037-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -94,6 +95,7 @@
 | [Sim-to-Real Transfer via a Style-Identified Cycle Consistent Generative Adversarial Network: Zero-Shot Deployment on Robotic Manipulators through Visual Domain Adaptation](https://doi.org/10.1016/j.engappai.2025.111510) | 2025 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Variance Extrapolated Class-Imbalance-Aware Domain Adaptive Myocardial Segmentation in Multi-Sequence Cardiac MRI](https://doi.org/10.1109/jbhi.2025.3649765) | 2025 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [When evidence modeling meets knowledge distillation: Towards reliable contrast-enhanced knowledge distillation for non-contrast medical image segmentation](https://doi.org/10.1016/j.media.2025.103677) | 2025 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Multi-View Consistency Framework with Semi-Supervised Domain Adaptation](https://doi.org/10.1016/j.engappai.2024.108886) | 2024 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SceneAdapt: Scene-based domain adaptation for semantic segmentation using adversarial learning](https://doi.org/10.1016/j.patrec.2020.06.002) | 2020 | Pattern Recognition Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Visual Domain Adaptation: A Survey](https://doi.org/10.1016/j.neucom.2018.05.083) | 2018 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CEM-TUDASR: Computationally efficient multi-modality transformer based unsupervised domain adaptive super-resolution approach](https://doi.org/10.1016/j.bspc.2026.111315) | 2027 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -143,7 +145,6 @@
 | [Agents Should Replace Narrow Predictive AI as the Orchestrator in 6G AI-RAN](https://arxiv.org/abs/2605.11516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AgriGov: A Structured Multilingual Dataset Curation for Indian Government Schemes for Farmers](https://arxiv.org/abs/2606.08272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A High-Resolution UAV Benchmark Dataset and Baseline Evaluation for Teak Crown Segmentation in Western Ghats Tropical Forests](https://arxiv.org/abs/2611.30888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Hybrid Supervised-LLM Pipeline for Actionable Suggestion Mining in Unstructured Customer Reviews](https://arxiv.org/abs/2601.19214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AIDA-ReID: Adaptive Intermediate Domain Adaptation for Generalizable and Source-Free Person Re-Identification](https://arxiv.org/abs/2605.00111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Language-Agnostic Hierarchical LoRA-MoE Architecture for CTC-based Multilingual ASR](https://arxiv.org/abs/2601.00557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A large-scale climate-aware satellite image dataset for domain adaptive land-cover semantic segmentation](https://doi.org/10.1016/j.isprsjprs.2023.09.007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -154,7 +155,6 @@
 | [A Multi-Modal Framework with Cross-Subject Pseudo-Labeling and Semantic Alignment for Micro-Gesture Recognition](https://arxiv.org/abs/2606.13030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multi-Resolution Multi-Domain Pre-Training Framework for Universal Traffic Forecasting](https://arxiv.org/abs/2609.13878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multisite Super Learner for Survival Prediction with Limited Target-Site Data](https://arxiv.org/abs/2611.23675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Multi-View Consistency Framework with Semi-Supervised Domain Adaptation](https://arxiv.org/abs/2601.19266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Adversarial Zero-Shot Learning Approach for Anomaly Detection in Multivariate IoT Traffic Data](https://arxiv.org/abs/2609.03505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Agentic Generative Large Language Model for Treatment Planning of Colorectal Cancer](https://arxiv.org/abs/2608.09142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Agentic Workflow for Detecting Personally Identifiable Information in Crash Narratives](https://arxiv.org/abs/2604.15369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

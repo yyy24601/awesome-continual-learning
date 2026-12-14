@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Sim2Real Deep Transfer for Per-Device CFO Calibration](https://arxiv.org/abs/2601.10264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SimCast-S2S: A Computationally Efficient Diffusion Model for Subseasonal Precipitation Forecasting](https://arxiv.org/abs/2608.26594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Similarity-Aware Personalized Federated Learning in Heterogeneous Environments](https://arxiv.org/abs/2609.02241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sim-MSTNet: sim2real based Multi-task SpatioTemporal Network Traffic Forecasting](https://arxiv.org/abs/2601.21384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Transfert learning and adaptive LASSO quantile](https://arxiv.org/abs/2607.00847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer to Sky: Unveil Low-Altitude Route-Level Radio Maps via Ground Crowdsourced Data](https://arxiv.org/abs/2602.10736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TransFIRA+: Transfer Learning for Biometric Recognizability Assessment](https://arxiv.org/abs/2611.23442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TransHands: Repurposing Human Pose Encoders as Hand Pose Encoders](https://arxiv.org/abs/2608.22341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Biased Nonnegative Block Term Tensor Decomposition Model for Dynamic QoS Prediction](https://doi.org/10.1109/iccea69962.2026.11743575) | 2026 | 7th International Conference on Computer Engineering and Application (ICCEA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Accelerated Full Waveform Inversion by Deep Compressed Learning](https://doi.org/10.3390/s26061832) | 2026 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accelerating New Product Introduction for Visual Quality Inspection via Few-Shot Diffusion-Based Defect Synthesis](https://arxiv.org/abs/2604.22850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating Structure-Property Relationship Discovery with Multimodal Machine Learning and Self-Driving Microscopy](https://doi.org/10.1021/acsnano.6c04715) | 2026 | ACS Nano | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Acep$K_{\rm a}$: Thermodynamics-Informed p$K_{\rm a}$ Prediction and Protonation-State Generation in PlayMolecule AI](https://arxiv.org/abs/2604.00841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -45,7 +47,6 @@
 | [Agentic AI for Remote Sensing: Technical Challenges and Research Directions](https://arxiv.org/abs/2604.24919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic AI in Remote Sensing: Foundations, Taxonomy, and Emerging Systems](https://arxiv.org/abs/2601.01891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Age Predictors Through the Lens of Generalization, Bias Mitigation, and Interpretability: Reflections on Causal Implications](https://arxiv.org/abs/2603.16377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Aggregating Diverse Cue Experts for AI-Generated Image Detection](https://arxiv.org/abs/2601.08790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AG-JEPA: Anatomically Guided Joint Embedding Predictive Architecture for Neurodegenerative Representation Learning](https://arxiv.org/abs/2611.18097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AGOP as Explanation: From Feature Learning to Per-Sample Attribution in Image Classifiers](https://arxiv.org/abs/2605.12816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A graphformer fusion network with ocotillo optimization detects facial paralysis using landmark graphs and transformer features](https://doi.org/10.1038/s41598-026-79608-6) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
@@ -62,8 +63,7 @@
 | [Align and Adapt: Multimodal Multiview Human Activity Recognition under Arbitrary View Combinations](https://doi.org/10.1109/jsen.2026.3718255) | 2026 | IEEE Sensors Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Aligning Implied Statements for Implicit Hate Speech Generalizability with Context-Bounded Semi-hard Negative Mining](https://arxiv.org/abs/2606.18852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning the Unseen in Attributed Graphs: Interplay between Graph Geometry and Node Attributes Manifold](https://arxiv.org/abs/2601.22806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Machine Learning-Based Framework for Discovering Huntington&#x27;s Disease Stages: Integrating Graph Representation Learning and clustering to Uncover Progression Dynamics in Longitudinal Enroll-HD Dataset](https://arxiv.org/abs/2606.06196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AMB-DSGDN: Adaptive Modality-Balanced Dynamic Semantic Graph Differential Network for Multimodal Emotion Recognition](https://arxiv.org/abs/2603.10043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Machine Learning-Based Framework for Discovering Huntington&#x27;s Disease Stages: Integrating Graph Representation Learning and clustering to Uncover Progression Dynamics in Longitudinal Enroll-HD Dataset](https://doi.org/10.1145/3829376.3829377) | 2026 | Proceedings of the  10th International Conference on Medical and Health Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Mechanistic Analysis of Adversarial Fine-tuning of Vision Transformers](https://arxiv.org/abs/2606.07593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Minimal Model of Representation Collapse: Frustration, Stop-Gradient, and Dynamics](https://arxiv.org/abs/2604.09979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Mixture of Experts Foundation Model for Scanning Electron Microscopy Image Analysis](https://arxiv.org/abs/2604.05960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

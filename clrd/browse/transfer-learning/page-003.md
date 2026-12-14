@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Building2Building: A Large Scale Benchmark for Generalizable Real-World Reinforcement Learning](https://arxiv.org/abs/2607.16534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BuilDyn: Excitation-Driven Data Generation for Building Thermal Dynamics Modeling and Control](https://arxiv.org/abs/2605.29849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [C2W-Tune: Cavity-to -Wall Transfer Learning for Thin Atrial Wall Segmentation in 3D LGE-MRI](https://arxiv.org/abs/2603.24992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CADENT: Gated Hybrid Distillation for Sample-Efficient Transfer in Reinforcement Learning](https://arxiv.org/abs/2602.02532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [EGiME: Entropy-Guided Model Evaluation in Few-Shot Learning](https://arxiv.org/abs/2610.27029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Electrodermal Activity (EDA) for Stress Detection: A Comprehensive Survey and Benchmark](https://arxiv.org/abs/2609.22622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emergence and Generalization of Neural Representations: From Learning to Unlearning](https://arxiv.org/abs/2612.08638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enabling Rapid Calibration of BCI Systems that Detect Movement-Related Cortical Potentials in Children with Cerebral Palsy](https://arxiv.org/abs/2607.19417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

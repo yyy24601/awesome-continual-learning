@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Detecting Transportation Mode Using Dense Smartphone GPS Trajectories and Transformer Models](https://doi.org/10.1080/13658816.2026.2640213) | 2026 | International Journal of Geographical Information Science | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dual Variational Autoencoders for Efficient Sim-to-Real Transfer in Low-Cost Robotic Navigation](https://doi.org/10.1016/j.imavis.2026.106121) | 2026 | Image and Vision Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HEEDFUL: Leveraging Sequential Transfer Learning for Robust WiFi Device Fingerprinting Amid Hardware Warm-Up Effects](https://doi.org/10.1109/tnsm.2025.3624126) | 2026 | IEEE Transactions on Network and Service Management | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust COVID-19 Detection from Cough Sounds using Deep Neural Decision Tree and Forest: A Comprehensive Cross-Datasets Evaluation](https://doi.org/10.1016/j.eswa.2026.131235) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -60,7 +61,7 @@
 | [Agentic DTAR: Decoupled Transfer and Adaptive Retrieval for Zero-Shot Cross-Domain NER](https://doi.org/10.5281/zenodo.25008154) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Agentic Education: Using Claude Code to Teach Claude Code](https://arxiv.org/abs/2604.17460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic On-Policy Distillation Implicitly Reshapes LLMs&#x27; ReAct Patterns](https://arxiv.org/abs/2611.19244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A green solvent screening tool for emerging materials via uncertainty aware, transformer enhanced transfer learning](https://arxiv.org/abs/2606.13060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A green solvent screening tool for emerging materials via uncertainty aware, transformer enhanced transfer learning](https://doi.org/10.1038/s41598-026-72415-z) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AgriMind: An Ensemble Deep Learning Framework for Multi-Class Plant Disease Classification](https://arxiv.org/abs/2605.16076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AgroFlux: A Spatial-Temporal Benchmark for Carbon and Nitrogen Flux Prediction in Agricultural Ecosystems](https://arxiv.org/abs/2602.01614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Hierarchical Error-Corrective Graph Framework for Autonomous Agents with LLM-Based Action Generation](https://arxiv.org/abs/2603.08388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -73,15 +74,13 @@
 | [AIFL: A Global Daily Streamflow Forecasting Model Using a Deterministic LSTM Pre-trained on ERA5-Land and Fine-tuned on IFS](https://doi.org/10.1016/j.jhydrol.2026.136064) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI for Maritime Security: Comparative Evaluation of CNN and Vision Transformer Architectures for Maritime Object Detection](https://arxiv.org/abs/2606.14720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI Learning and Conceptual Transfer in the Game of Hidden Rules](https://arxiv.org/abs/2608.21372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AI Powered Image Analysis for Phishing Detection](https://arxiv.org/abs/2604.13555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AI Powered Image Analysis for Phishing Detection](https://doi.org/10.1109/icict68280.2026.11510838) | 2026 | 9th International Conference on Inventive Computation Technologies (ICICT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Large Language Model LLM Approach to COVID-19 Fake News Detection](https://arxiv.org/abs/2610.23800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ALAS: Adaptive Long-Horizon Action Synthesis via Async-pathway Stream Disentanglement](https://arxiv.org/abs/2604.20721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Learnable Multigrid Framework via Graph Convolutions](https://arxiv.org/abs/2608.29082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Lightweight and Explainable DenseNet-121 Framework for Grape Leaf Disease Classification](https://arxiv.org/abs/2602.12484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Lightweight Multi-Cancer Tumor Localization Framework for Deployable Digital Pathology](https://arxiv.org/abs/2603.08844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Aligning Heterogeneous DFT Datasets: A Graph Neural Network Approach to Cross-Functional Formation Energies](https://arxiv.org/abs/2607.24327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aligning Heterogeneous DFT Datasets: A Graph Neural Network Approach to Cross-Functional Formation Energies](https://doi.org/10.1038/s41524-026-02366-6) | 2026 | npj Computational Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Alignment among Language, Vision and Action Representations](https://arxiv.org/abs/2601.22948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Align then Adapt: Rethinking Parameter-Efficient Transfer Learning in 4D Perception](https://arxiv.org/abs/2602.23069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Machine Vision Approach to Preliminary Skin Lesion Assessments](https://arxiv.org/abs/2601.15539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Amortized Bayesian inference for actigraph time sheet data from mobile devices](https://arxiv.org/abs/2602.20611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multi-Fidelity Convolutional Autoencoder-Transfer Learning Framework for Guided-Wave-Based Damage Diagnosis Using Large Simulated and Limited Experimental Datasets](https://arxiv.org/abs/2606.27304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [BruNet: A Cross-Domain Transfer Framework for Bruise Segmentation](https://arxiv.org/abs/2609.11463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Budgeted Subset Selection with a Transferable Learned Value Model](https://arxiv.org/abs/2611.27751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Budget-Xfer: Budget-Constrained Source Language Selection for Cross-Lingual Transfer to African Languages](https://arxiv.org/abs/2603.27651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Building2Building: A Large Scale Benchmark for Generalizable Real-World Reinforcement Learning](https://arxiv.org/abs/2607.16534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

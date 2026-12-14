@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Coreset Selection via Reducible Loss in Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2025/hash/24a8d40f6656e542f3fd43bac678e71b-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [CoSMIC: Continual Self-supervised Learning for Multi-Domain Medical Imaging via Conditional Mutual Information Maximization](https://openaccess.thecvf.com/content/ICCV2025/html/Liu_CoSMIC_Continual_Self-supervised_Learning_for_Multi-Domain_Medical_Imaging_via_Conditional_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Data-Efficient Selection via Grammatical Complexity in Continual Pre-training of Domain-Specific LLMs](https://aclanthology.org/2025.emnlp-main.1121.pdf) | 2025 | EMNLP | B | A&#42; | Candidate | curated_label |
 | [Demystifying Language Model Forgetting with Low-rank Example Associations](https://proceedings.neurips.cc/paper_files/paper/2025/hash/06872e1e6d11baf2ae27285c50132f4f-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [DMNSP: Dynamic Multi-Layer Null Space Projection for Vision-Language Continual Learning](https://openaccess.thecvf.com/content/ICCV2025/papers/Kang_Dynamic_Multi-Layer_Null_Space_Projection_for_Vision-Language_Continual_Learning_ICCV_2025_paper.pdf) | 2025 | ICCV | A | A&#42; | Candidate | curated_label |
 | [Dual Consolidation for Pre-Trained Model-Based Domain-Incremental Learning](https://openaccess.thecvf.com/content/CVPR2025/html/Zhou_Dual_Consolidation_for_Pre-Trained_Model-Based_Domain-Incremental_Learning_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [Lookbehind-SAM: k steps back, 1 step forward](https://proceedings.mlr.press/v235/mordido24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [LOTUS: Continual Imitation Learning for Robot Manipulation Through Unsupervised Skill Discovery](https://arxiv.org/abs/2311.02058) | 2024 | ICRA | B | A&#42; | Metadata verified | curated_label |
 | [Low-rank Prompt Interaction for Continual Vision-language Retrieval](https://arxiv.org/abs/2501.14369) | 2024 | ACM MM | A | A&#42; | Metadata verified | curated_label |
-| [M2Distill: Multi-Modal Distillation for Lifelong Imitation Learning](https://arxiv.org/abs/2410.00064) | 2024 | ICRA | B | A&#42; | Metadata verified | curated_label |
-| [MagMax: Leveraging Model Merging for Seamless Continual Learning](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/11489_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [MAGR: Manifold-Aligned Graph Regularization for Continual Action Quality Assessment](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1775_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [M2Distill: Multi-Modal Distillation for Lifelong Imitation Learning](https://arxiv.org/abs/2410.00064) | 2024 | ICRA | B | A&#42; | Metadata verified | curated_label |
+| [MagMax: Leveraging Model Merging for Seamless Continual Learning](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/11489_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [MAGR: Manifold-Aligned Graph Regularization for Continual Action Quality Assessment](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1775_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Make Continual Learning Stronger via C-Flat](https://proceedings.neurips.cc/paper_files/paper/2024/hash/0e705ac30e573d1526f81a0fd071a151-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [MATES: Model-Aware Data Selection for Efficient Pretraining with Data Influence Models](https://proceedings.neurips.cc/paper_files/paper/2024/hash/c4bec0d2fd217e6c2c3eafeced432582-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [MIND: Multi-Task Incremental Network Distillation](https://arxiv.org/abs/2312.02916) | 2024 | AAAI | A | A&#42; | Metadata verified | curated_label |
@@ -201,6 +204,3 @@
 | [Continual Semantic Segmentation with Automatic Memory Sample Selection](https://openaccess.thecvf.com/content/CVPR2023/html/Zhu_Continual_Semantic_Segmentation_With_Automatic_Memory_Sample_Selection_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Task Allocation in Meta-Policy Network via Sparse Prompting](https://proceedings.mlr.press/v202/yang23t.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Vision-Language Representation Learning with Off-Diagonal Information](https://proceedings.mlr.press/v202/ni23c.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Coordinated Replay Sample Selection for Continual Federated Learning](https://doi.org/10.18653/v1/2023.emnlp-industry.32) | 2023 | EMNLP | B | A&#42; | Metadata verified | metadata_api |
-| [CUCL: Codebook for Unsupervised Continual Learning](https://doi.org/10.1145/3581783.3611713) | 2023 | ACM MM | A | A&#42; | Metadata verified | curated_label |
-| [DataDAM: Efficient Dataset Distillation with Attention Matching](https://openaccess.thecvf.com/content/ICCV2023/html/Sajedi_DataDAM_Efficient_Dataset_Distillation_with_Attention_Matching_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

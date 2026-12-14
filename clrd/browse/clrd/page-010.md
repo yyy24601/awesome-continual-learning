@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Q-Tuning: Queue-based Prompt Tuning for Lifelong Few-shot Language Learning](https://arxiv.org/abs/2404.14607) | 2024 | NAACL | B | A | Metadata verified | curated_label |
+| [Robust Feature Learning and Global Variance-Driven Classifier Alignment for Long-Tail Class Incremental Learning](https://doi.org/10.1109/wacv57701.2024.00011) | 2024 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Sequential Editing for Lifelong Training of Speech Recognition Models](https://doi.org/10.21437/interspeech.2024-2027) | 2024 | INTERSPEECH | B | A | Metadata verified | curated_label |
+| [Source-Guided Similarity Preservation for Online Person Re-Identification](https://doi.org/10.1109/wacv57701.2024.00173) | 2024 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TeFF: Tracking-enhanced Forgetting-free Few-shot 3D LiDAR Semantic Segmentation](https://doi.org/10.1109/iros58592.2024.10801543) | 2024 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Rehearsal-Free Multilingual ASR: A LoRA-based Case Study on Whisper](https://doi.org/10.21437/interspeech.2024-1953) | 2024 | INTERSPEECH | B | A | Metadata verified | curated_label |
 | [Unsupervised Online Continual Learning for Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2024-136) | 2024 | INTERSPEECH | B | A | Metadata verified | curated_label |
 | [What Happens in Continued Pre-Training? Analysis of Self-Supervised Speech Models with Continued Pre-Training for Colloquial Finnish ASR](https://doi.org/10.21437/interspeech.2024-476) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [Towards continual reinforcement learning: A review and perspectives](https://arxiv.org/abs/2012.13490) | 2022 | Journal of Artificial Intelligence Research | B | — | Conflict | curated_label |
 | [Continual Few-shot Intent Detection](https://aclanthology.org/2022.coling-1.26/) | 2022 | COLING | B | B | Candidate | curated_label |
 | [Continual Learning in Robotics: Definition, Framework, Learning Strategies, Opportunities and Challenges](https://doi.org/10.1016/j.neunet.2022.02.016) | 2022 | Neural Networks | B | — | Conflict | curated_label |
-| [Efficient Perturbation Inference and Expandable Network for Continual Learning](https://www.sciencedirect.com/science/article/abs/pii/S0893608022004269) | 2022 | Neural Networks | B | — | Candidate | curated_label |
-| [Towards Continual Reinforcement Learning](https://arxiv.org/abs/2012.13490) | 2022 | JAIR | B | — | Conflict | curated_label |
-| [A Biologically Plausible Audio-Visual Integration Model for Continual Learning](https://arxiv.org/abs/2007.08855) | 2021 | IJCNN | C | B | Metadata verified | curated_label |
-| [A Comprehensive Study of Class Incremental Learning Algorithms for Visual Tasks](https://doi.org/10.1016/j.neunet.2020.12.003) | 2021 | Neural Networks | B | — | Metadata verified | metadata_api |
-| [Class-incremental Learning with Pre-allocated Fixed Classifiers](https://doi.org/10.1109/icpr48806.2021.9413299) | 2021 | ICPR | C | B | Metadata verified | curated_label |

@@ -4,9 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [SuperGlance: Driving at a Glance with a Vision-Language Model](https://arxiv.org/abs/2611.19138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Supplemental Materials for: Multi-agent reinforcement learning in a quantum evolutionary game for low-carbon building decisions](https://doi.org/10.5281/zenodo.25080612) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Support-Constrained Offline Policy Improvement for Pediatric ECMO from Limited Clinical Data](https://arxiv.org/abs/2611.17134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Surgical Post-Training: Proximal On-Policy Distillation for Reasoning with Knowledge Retention](https://arxiv.org/abs/2603.01683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Surrogate Ensemble in Expensive Multi-Objective Optimization via Deep Q-Learning](https://arxiv.org/abs/2602.00540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Survival Dynamics of Neural and Programmatic Policies in Evolutionary Reinforcement Learning](https://arxiv.org/abs/2601.04365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +201,6 @@
 | [UltraLogic: Enhancing LLM Reasoning through Large-Scale Data Synthesis and Bipolar Float Reward](https://arxiv.org/abs/2601.03205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ULTRA: Unified Multimodal Control for Autonomous Humanoid Whole-Body Loco-Manipulation](https://arxiv.org/abs/2603.03279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Hybrid Offline Reinforcement Learning with Online Action Selection Enabled by Sparse Gaussian-Process Critics](https://arxiv.org/abs/2611.14374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-Aware Non-Prehensile Manipulation with Mobile Manipulators under Object-Induced Occlusion](https://arxiv.org/abs/2602.01731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding and Exploiting Weight Update Sparsity for Communication-Efficient Distributed RL](https://arxiv.org/abs/2602.03839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Understanding Degradation with Vision Language Model](https://arxiv.org/abs/2602.04565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

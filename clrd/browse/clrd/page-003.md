@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dynamic Mixture of Curriculum LoRA Experts for Continual Multimodal Instruction Tuning](https://proceedings.mlr.press/v267/ge25d.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Dynamic Multimodal Prototype Learning in Vision-Language Models](https://openaccess.thecvf.com/content/ICCV2025/html/Zhu_Dynamic_Multimodal_Prototype_Learning_in_Vision-Language_Models_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Efficient Test-time Adaptive Object Detection via Sensitivity-Guided Pruning](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Efficient_Test-time_Adaptive_Object_Detection_via_Sensitivity-Guided_Pruning_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [EMoTive: Event-guided Trajectory Modeling for 3D Motion Estimation](https://openaccess.thecvf.com/content/ICCV2025/html/Wan_EMoTive_Event-guided_Trajectory_Modeling_for_3D_Motion_Estimation_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Enhancing Federated Class-Incremental Learning via Spatial-Temporal Statistics Aggregation](https://arxiv.org/abs/2506.01327) | 2025 | WWW | — | A&#42; | Metadata verified | curated_label |
 | [Enhancing Multimodal Continual Instruction Tuning with BranchLoRA](https://arxiv.org/abs/2506.02041) | 2025 | ACL | A | A&#42; | Metadata verified | curated_label |
@@ -201,6 +204,3 @@
 | [Continual Reinforcement Learning by Planning with Online World Models](https://arxiv.org/abs/2402.12908) | 2025 | ICML | A | A&#42; | Conflict | curated_label |
 | [Continual Unsupervised Generative Modelling via Online Optimal Transport](https://ojs.aaai.org/index.php/AAAI/article/view/34362) | 2025 | AAAI | A | A&#42; | Candidate | curated_label |
 | [Controlled Low-Rank Adaptation with Subspace Regularization for Continued Training on Large Language Models](https://aclanthology.org/2025.acl-long.940.pdf) | 2025 | ACL | A | A&#42; | Candidate | curated_label |
-| [Coreset Selection via Reducible Loss in Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2025/hash/24a8d40f6656e542f3fd43bac678e71b-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [CoSMIC: Continual Self-supervised Learning for Multi-Domain Medical Imaging via Conditional Mutual Information Maximization](https://openaccess.thecvf.com/content/ICCV2025/html/Liu_CoSMIC_Continual_Self-supervised_Learning_for_Multi-Domain_Medical_Imaging_via_Conditional_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Data-Efficient Selection via Grammatical Complexity in Continual Pre-training of Domain-Specific LLMs](https://aclanthology.org/2025.emnlp-main.1121.pdf) | 2025 | EMNLP | B | A&#42; | Candidate | curated_label |

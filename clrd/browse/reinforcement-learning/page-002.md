@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Pragma-VL: Towards a Pragmatic Arbitration of Safety and Helpfulness in MLLMs](https://proceedings.iclr.cc/paper_files/paper/2026/hash/4054556fcaa934b0bf76da52cf4f92cb-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Predicting LLM Output Length via Entropy-Guided Representations](https://proceedings.iclr.cc/paper_files/paper/2026/hash/6eee1da520ac78c56f3a3e0353a5da34-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Principled Fast and Meta Knowledge Learners for Continual Reinforcement Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/2230ffcd5da10015ce0c6ce588fc2936-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Prioritize the Process, Not Just the Outcome: Rewarding Latent Thought Trajectories Improves Reasoning in Looped Language Models](https://proceedings.mlr.press/v306/williams26b.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Privileged Information Distillation for Language Models](https://proceedings.mlr.press/v306/penaloza26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Probabilistic Performance Guarantees for Multi-Task Reinforcement Learning](https://proceedings.mlr.press/v306/schnitzer26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Probing RLVR training instability through the lens of objective-level hacking](https://proceedings.mlr.press/v306/dong26b.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [PromptRL: Prompt Matters in RL for Flow-Based Image Generation](https://proceedings.mlr.press/v306/wang26kl.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Provably Convergent Actor-Critic for MARL through Risk-aversion](https://proceedings.mlr.press/v306/zhang26ei.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Pushing Forward Pareto Frontiers of Proactive Agents with Behavioral Agentic Optimization](https://proceedings.mlr.press/v306/yao26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -160,6 +167,7 @@
 | [AION: Aerial Indoor Object-Goal Navigation Using Dual-Policy Reinforcement Learning](https://doi.org/10.1109/iros61738.2026.11776698) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Equilibrium between Feasible Zone and Uncertain Model in Safe Exploration](https://doi.org/10.1109/tpami.2026.3669907) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Advanced Scheduling Strategies for Distributed Quantum Computing Jobs](https://doi.org/10.1016/j.comnet.2026.112622) | 2026 | Computer Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Agile and Generalized Legged Locomotion via Attention-Based Neural Map Encoding](https://doi.org/10.1109/tro.2026.3742243) | 2026 | IEEE Transactions on Robotics | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DexRepNet++: Learning Dexterous Robotic Manipulation with Geometric and Spatial Hand-Object Representations](https://doi.org/10.1109/tro.2026.3651669) | 2026 | IEEE Transactions on Robotics | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving Policy Exploitation in Online Reinforcement Learning with Instant Retrospect Action](https://doi.org/10.1016/j.neunet.2026.108667) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning the Value Systems of Agents with Preference-based and Inverse Reinforcement Learning](https://doi.org/10.1007/s10458-026-09732-0) | 2026 | Autonomous Agents and Multi-Agent Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [A Controlled Study of Double DQN and Dueling DQN Under Cross-Environment Transfer](https://arxiv.org/abs/2602.09810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Acquiring Human-Like Data-Efficient Mechanics Prediction from Deep Reinforcement Learning](https://doi.org/10.1016/j.jmps.2026.106897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Action-Graph Policies: Learning Action Co-dependencies in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2602.17009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Action-outcome coupling: a pre-investment feasibility audit for offline reinforcement learning in supply chain operations](https://arxiv.org/abs/2611.22921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Action Shapley: A Training Data Selection Metric for World Model in Reinforcement Learning](https://arxiv.org/abs/2601.10905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Actor-Critic Pretraining for Proximal Policy Optimization](https://arxiv.org/abs/2602.23804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Actor-Curator: Co-adaptive Curriculum Learning via Policy-Improvement Bandits for RL Post-Training](https://arxiv.org/abs/2602.20532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Actor, Judge, or Teacher? Understanding Decision Models in Long-Horizon Agents](https://arxiv.org/abs/2611.17167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Actor-Predictor Architecture for Reinforcement Learning with Formal Specification Objectives](https://arxiv.org/abs/2611.26313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Curriculum-Based Deep Reinforcement Learning Framework for the Electric Vehicle Routing Problem](https://arxiv.org/abs/2601.15038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AdaFuse: Adaptive Multimodal Fusion for Lung Cancer Risk Prediction via Reinforcement Learning](https://arxiv.org/abs/2602.00347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

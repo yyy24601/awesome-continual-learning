@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [TransHands: Repurposing Human Pose Encoders as Hand Pose Encoders](https://arxiv.org/abs/2608.22341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Triangular Consistency as a Universal Constraint for Learning Optical Flow](https://arxiv.org/abs/2606.19938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TriDeliver: Cooperative Air-Ground Instant Delivery with UAVs, Couriers, and Crowdsourced Ground Vehicles](https://arxiv.org/abs/2604.09049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tri-Efficient Transfer Learning for Point Cloud Videos](https://arxiv.org/abs/2606.24175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -134,6 +133,7 @@
 | [AI-Generated Lecture Slides for Improving Slide Element Detection and Retrieval](https://arxiv.org/abs/2506.23605) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Joint Reconstruction-Triplet Loss Autoencoder Approach Towards Unseen Attack Detection in IoV Networks](https://arxiv.org/abs/2505.21703) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AlgoRxplorers &#124; Precision in Mutation: Enhancing Drug Design with Advanced Protein Stability Prediction Tools](https://arxiv.org/abs/2501.07014) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Lightweight and Explainable DenseNet-121 Framework for Grape Leaf Disease Classification](https://doi.org/10.1109/iccit68739.2025.11490211) | 2025 | 28th International Conference on Computer and Information Technology (ICCIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [All-in-One Transferring Image Compression from Human Perception to Multi-Machine Perception](https://arxiv.org/abs/2504.12997) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Macro- and Micro-Hierarchical Transfer Learning Framework for Cross-Domain Fake News Detection](https://doi.org/10.1145/3696410.3714517) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A model-free feature extraction procedure for interval-valued time series prediction](https://arxiv.org/abs/2504.03310) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

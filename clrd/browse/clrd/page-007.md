@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Gcr: Gradient coreset based replay buffer selection for continual learning](https://openaccess.thecvf.com/content/CVPR2022/html/Tiwari_GCR_Gradient_Coreset_Based_Replay_Buffer_Selection_for_Continual_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [General Incremental Learning with Domain-aware Categorical Representations](https://openaccess.thecvf.com/content/CVPR2022/html/Xie_General_Incremental_Learning_With_Domain-Aware_Categorical_Representations_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Generative negative text replay for continual vision-language pretraining](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1693_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Grow and Merge: A Unified Framework for Continuous Categories Discovery](https://proceedings.neurips.cc/paper_files/paper/2022/hash/afe37ac3ce109cd33a23a6b3ed0cfc21-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Improving Task-free Continual Learning by Distributionally Robust Memory Evolution](https://proceedings.mlr.press/v162/wang22v.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Incremental Few-Shot Semantic Segmentation via Embedding Adaptive-Update and Hyper-class Representation](https://doi.org/10.1145/3503161.3548218) | 2022 | ACM MM | A | A&#42; | Metadata verified | curated_label |
@@ -201,6 +204,3 @@
 | [SSUL: Semantic Segmentation with Unknown Label for Exemplar-based Class-Incremental Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/5a9542c773018268fc6271f7afeea969-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Temporal Knowledge Consistency for Unsupervised Visual Representation Learning](https://openaccess.thecvf.com/content/ICCV2021/html/Feng_Temporal_Knowledge_Consistency_for_Unsupervised_Visual_Representation_Learning_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Total Recall: a Customized Continual Learning Method for Neural Semantic Parsers](https://arxiv.org/abs/2109.05186) | 2021 | EMNLP | B | A&#42; | Metadata verified | curated_label |
-| [Towards Open World Object Detection](https://openaccess.thecvf.com/content/CVPR2021/html/Joseph_Towards_Open_World_Object_Detection_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [TrafficStream: A Streaming Traffic Flow Forecasting Framework Based on Graph Neural Networks and Continual Learning](https://arxiv.org/abs/2106.06273) | 2021 | IJCAI | B | A&#42; | Metadata verified | curated_label |
-| [Training networks in null space of feature covariance for continual learning](https://openaccess.thecvf.com/content/CVPR2021/html/Wang_Training_Networks_in_Null_Space_of_Feature_Covariance_for_Continual_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

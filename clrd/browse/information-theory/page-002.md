@@ -20,7 +20,7 @@
 | [A Cognitively Grounded Bayesian Framework for Misinformation Susceptibility](https://arxiv.org/abs/2605.09483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active Sensing for RIS-Aided Tracking and Power Control: A Hybrid Neuroevolution and Supervised Learning Approach](https://arxiv.org/abs/2607.00056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Vulnerability Transcends Computational Paradigms: Feature Engineering Provides No Defense Against Neural Adversarial Transfer](https://arxiv.org/abs/2601.21323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Generalized Information Bottleneck Method: A Decision-Theoretic Perspective](https://arxiv.org/abs/2602.18405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Generalized Information Bottleneck Method: A Decision-Theoretic Perspective](https://doi.org/10.1587/transfun.2026tap0011) | 2026 | IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Agent-based imitation dynamics can yield efficiently compressed population-level vocabularies](https://arxiv.org/abs/2603.15903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-Generated Image Detectors Exploit Global Artifacts: Evidence from Inpainting Exchange](https://arxiv.org/abs/2602.00192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ALICE: In-context, Zero-shot, Mutual Information Estimation](https://arxiv.org/abs/2609.34962) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

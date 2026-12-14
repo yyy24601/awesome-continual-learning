@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Temporal Imbalance of Positive and Negative Supervision in Class-Incremental Learning](https://arxiv.org/abs/2603.02280) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
+| [TerraBind: Fast and Accurate Binding Affinity Prediction through Coarse Structural Representations](https://proceedings.mlr.press/v306/rossi26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Test-Time Mixture of World Models for Embodied Agents in Dynamic Environments](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5c6bcabf220f35df0b90f3d1d0ac1ad0-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [The Blind Spot of Adaptation: Quantifying and Mitigating Forgetting in Fine-tuned Driving Models](https://arxiv.org/abs/2604.04857) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [The Choice of Divergence: A Neglected Key to Mitigating Diversity Collapse in Reinforcement Learning with Verifiable Reward](https://proceedings.iclr.cc/paper_files/paper/2026/hash/6a1b224b153e55c40a6359f9c9fb9d8c-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [The Forgetting-Retention Dilemma: Certified Unlearning Theory in Continual Learning](https://proceedings.mlr.press/v306/hu26o.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [DPC: Dual-Prompt Collaboration for Tuning Vision-Language Models](https://openaccess.thecvf.com/content/CVPR2025/html/Li_DPC_Dual-Prompt_Collaboration_for_Tuning_Vision-Language_Models_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [DPCore: Dynamic Prompt Coreset for Continual Test-Time Adaptation](https://proceedings.mlr.press/v267/zhang25bf.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [DuET: Dual Incremental Object Detection via Exemplar-Free Task Arithmetic](https://openaccess.thecvf.com/content/ICCV2025/html/Monga_DuET_Dual_Incremental_Object_Detection_via_Exemplar-Free_Task_Arithmetic_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Dynamic Mixture of Curriculum LoRA Experts for Continual Multimodal Instruction Tuning](https://proceedings.mlr.press/v267/ge25d.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Dynamic Multimodal Prototype Learning in Vision-Language Models](https://openaccess.thecvf.com/content/ICCV2025/html/Zhu_Dynamic_Multimodal_Prototype_Learning_in_Vision-Language_Models_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Efficient Test-time Adaptive Object Detection via Sensitivity-Guided Pruning](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Efficient_Test-time_Adaptive_Object_Detection_via_Sensitivity-Guided_Pruning_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

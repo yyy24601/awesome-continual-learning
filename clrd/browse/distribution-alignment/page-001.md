@@ -167,6 +167,7 @@
 | [NIPS 2020&#93; Unsupervised Learning of Visual Features by Contrasting Cluster Assignments&#91;&#91;pdf](https://proceedings.neurips.cc/paper_files/paper/2020/file/70feb62b69f16e0238f741fab228fec2-Paper.pdf) | Unknown | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [ABRR: Transforming Temporal Sentence Grounding with Wasserstein-Adaptive Refinement and Precision Ranking](https://doi.org/10.1109/tmm.2026.3753167) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ALARM: Audio-Language Alignment for Reasoning Models](https://doi.org/10.21437/interspeech.2026-759) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Align then Adapt: Rethinking Parameter-Efficient Transfer Learning in 4D Perception](https://doi.org/10.1109/tmm.2026.3705202) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Decoupled Hierarchical Distillation for Multimodal Emotion Recognition](https://doi.org/10.1109/tpami.2026.3660754) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Prompt Learning for Traffic Forecasting](https://doi.org/10.1007/s00778-026-00983-7) | 2026 | The VLDB Journal | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-Supervised Trusted Dual Information Bottleneck for Multi-Modal Clustering](https://doi.org/10.1109/tip.2026.3757242) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Accelerated Algorithm for Sparse Regularized Partial Optimal Transport](https://arxiv.org/abs/2609.40075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating Sinkhorn for Entropy-Regularized Optimal Transport](https://arxiv.org/abs/2605.30267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Certified Lazy Dynamic Programming Method for Discrete Adapted Optimal Transport and Barycenters on Scenario Trees](https://arxiv.org/abs/2612.07654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A characteristic mapping method for dissipative evolution equations](https://arxiv.org/abs/2611.08261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

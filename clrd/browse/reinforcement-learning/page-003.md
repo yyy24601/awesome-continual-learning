@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Action-outcome coupling: a pre-investment feasibility audit for offline reinforcement learning in supply chain operations](https://arxiv.org/abs/2611.22921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Action Shapley: A Training Data Selection Metric for World Model in Reinforcement Learning](https://arxiv.org/abs/2601.10905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Actor-Critic Pretraining for Proximal Policy Optimization](https://arxiv.org/abs/2602.23804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Actor-Curator: Co-adaptive Curriculum Learning via Policy-Improvement Bandits for RL Post-Training](https://arxiv.org/abs/2602.20532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Actor, Judge, or Teacher? Understanding Decision Models in Long-Horizon Agents](https://arxiv.org/abs/2611.17167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Actor-Predictor Architecture for Reinforcement Learning with Formal Specification Objectives](https://arxiv.org/abs/2611.26313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Curriculum-Based Deep Reinforcement Learning Framework for the Electric Vehicle Routing Problem](https://arxiv.org/abs/2601.15038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AdaFuse: Adaptive Multimodal Fusion for Lung Cancer Risk Prediction via Reinforcement Learning](https://arxiv.org/abs/2602.00347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapting Actively on the Fly: Relevance-Guided Online Meta-Learning with Latent Concepts for Geospatial Discovery](https://arxiv.org/abs/2602.17605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapting Reinforcement Learning for Path Planning in Constrained Parking Scenarios](https://arxiv.org/abs/2601.22545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapting the Behavior of Reinforcement Learning Agents to Changing Action Spaces and Reward Functions](https://doi.org/10.1109/acsos-c66519.2025.00045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -54,22 +62,16 @@
 | [Agentic AI for Intent-driven Optimization in Cell-free O-RAN](https://doi.org/10.1109/icc59461.2026.11586920) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Agentic AI for Self-Driving Laboratories in Soft Matter: Taxonomy, Benchmarks,and Open Challenges](https://arxiv.org/abs/2601.17920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic AI, Retrieval-Augmented Generation, and the Institutional Turn: Legal Architectures and Financial Governance in the Age of Distributional AGI](https://doi.org/10.5281/zenodo.18711509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Agentic Conversational Search with Contextualized Reasoning via Reinforcement Learning](https://arxiv.org/abs/2601.13115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents](https://arxiv.org/abs/2601.01885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic-OPD: Recovering Forgotten Agent Capabilities via On-Policy Distillation for Agentic Tasks](https://arxiv.org/abs/2611.12799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic reinforcement learning empowers next-generation chemical language models for molecular design and synthesis](https://arxiv.org/abs/2601.17687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic Reward Modeling: Verifying GUI Agent via Progressive Trajectory-Grounded Interaction](https://arxiv.org/abs/2602.00575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Agentic Rubrics as Contextual Verifiers for SWE Agents](https://arxiv.org/abs/2601.04171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AgentOCR: Reimagining Agent History via Optical Self-Compression](https://arxiv.org/abs/2601.04786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AgentOPSD: Turn-Level Credit Assignment via Recursive Belief Revision](https://arxiv.org/abs/2611.12587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agent Skills for Large Language Models: Architecture, Acquisition, Security, and the Path Forward](https://arxiv.org/abs/2602.12430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agents of Diffusion: Enhancing Diffusion Language Models with Multi-Agent Reinforcement Learning for Structured Data Generation (Extended Version)](https://doi.org/10.65109/ggjl7344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AgentVNE: LLM-Augmented Graph Reinforcement Learning for Affinity-Aware Multi-Agent Placement in Edge Agentic AI](https://arxiv.org/abs/2601.02021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AGGC: Adaptive Group Gradient Clipping for Stabilizing Large Language Model Training](https://arxiv.org/abs/2601.11864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Agile and Generalized Legged Locomotion via Attention-Based Neural Map Encoding](https://arxiv.org/abs/2601.08485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agile Reinforcement Learning through Separable Neural Architecture and Applications](https://arxiv.org/abs/2601.23225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agri-R1: Agricultural Reasoning for Disease Diagnosis via Automated-Synthesis and Reinforcement Learning](https://arxiv.org/abs/2601.04672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AHBid: An Adaptable Hierarchical Bidding Framework for Cross-Channel Advertising](https://doi.org/10.1145/3774904.3792322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AHBid: An Adaptable Hierarchical Bidding Framework for Cross-Channel Advertising](https://doi.org/10.1145/3774904.3792322) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Hessian-Free Actor-Critic Algorithm for Bi-Level Reinforcement Learning with Applications to LLM Fine-Tuning](https://arxiv.org/abs/2601.16399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI Agent for Reverse-Engineering Legacy Finite-Difference Code and Translating to Devito](https://arxiv.org/abs/2601.18381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-Assisted Decision Support for Formula 1 Pit-Stop Strategy: Deep Reinforcement Learning and Mathematical Programming](https://arxiv.org/abs/2611.26909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -78,18 +80,14 @@
 | [AI-Driven Energy Optimization in Cloud Data Centers: A Systematic Review](https://doi.org/10.37815/rte.v38n2.1479) | 2026 | Revista Tecnológica - ESPOL | — | — | Metadata verified | metadata_api |
 | [AI-Driven Multi-Objective Optimization of Biomass Supply Chains](https://doi.org/10.4018/979-8-2600-1167-6.ch002) | 2026 | Advances in computational intelligence and robotics book series | — | — | Metadata verified | metadata_api |
 | [AI-Driven Robotic Prosthetics](https://doi.org/10.25394/pgs.35258098) | 2026 | Purdue | — | — | Metadata verified | metadata_api |
-| [A Kubernetes custom scheduler based on reinforcement learning for compute-intensive pods](https://arxiv.org/abs/2601.13579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Latent Space Framework for Modeling Transient Engine Emissions Using Joint Embedding Predictive Architectures](https://arxiv.org/abs/2601.19822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Latent Space Framework for Modeling Transient Engine Emissions Using Joint Embedding Predictive Architectures](https://doi.org/10.4271/2026-01-0423) | 2026 | SAE Technical Paper Series | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Aletheia: What Makes RLVR For Code Verifiers Tick?](https://arxiv.org/abs/2601.12186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AlgBench: To What Extent Do Large Reasoning Models Understand Algorithms?](https://arxiv.org/abs/2601.04996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Algorithm Distillation for Safe In-Context Reinforcement Learning](https://arxiv.org/abs/2611.21524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Algorithmic and Psychological Drivers: Echo Chambers, Social Comparison, and FOMO on University Campuses](https://doi.org/10.55041/ijcope.ngtdac.080) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Conflict | metadata_api |
 | [Algorithmic and Psychological Drivers: Echo Chambers, Social Comparison, and FOMO on University Campuses](https://doi.org/10.55041/ijcope.ngtdac.075) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Conflict | metadata_api |
 | [Algorithmic Collusion at Test Time: A Meta-game Design and Evaluation](https://arxiv.org/abs/2602.17203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AlignCoder: Aligning Retrieval with Target Intent for Repository-Level Code Completion](https://arxiv.org/abs/2601.19697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning Medical Conversational AI through Online Reinforcement Learning with Information-Theoretic Rewards](https://arxiv.org/abs/2601.17828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning Microscopic Vehicle and Macroscopic Traffic Statistics: Reconstructing Driving Behavior from Partial Data](https://arxiv.org/abs/2601.22242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Aligning Text, Code, and Vision: A Multi-Objective Reinforcement Learning Framework for Text-to-Visualization](https://arxiv.org/abs/2601.04582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ALIVE: Awakening LLM Reasoning via Adversarial Learning and Instructive Verbal Evaluation](https://arxiv.org/abs/2602.05472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ALIVE: Making Streaming Video Models Interactive](https://arxiv.org/abs/2611.21366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AllocFlow: End-to-End Portfolio Trading Action Generation from Raw Market Data](https://arxiv.org/abs/2611.19937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -101,10 +99,9 @@
 | [Alpha-RF: Automated RF-Filter-Circuit Design with Neural Simulator and Reinforcement Learning](https://arxiv.org/abs/2603.00104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Alternating Reinforcement Learning with Contextual Rubric Rewards: Beyond the Scalarization Strategy](https://arxiv.org/abs/2603.15646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Mathematical Theory of Agency and Intelligence](https://arxiv.org/abs/2602.22519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Method for Constructing a Digital Transformation Driving Mechanism Based on Semantic Understanding of Large Models](https://arxiv.org/abs/2601.04696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AMIR-GRPO: Inducing Implicit Preference Signals into GRPO](https://arxiv.org/abs/2601.03661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AML-QKD: Adaptive Machine Learning Framework for Real-time Parameter Tuning in QKD](https://arxiv.org/abs/2603.04192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Mobile Magnetic Manipulation Platform for Gastrointestinal Navigation with Deep Reinforcement Learning Control](https://arxiv.org/abs/2601.15545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Mobile Magnetic Manipulation Platform for Gastrointestinal Navigation with Deep Reinforcement Learning Control](https://doi.org/10.1109/ismr69606.2026.11536616) | 2026 | International Symposium on Medical Robotics (ISMR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Model-Free Universal AI](https://arxiv.org/abs/2602.23242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Modular Perspective for Modeling MARL Systems](https://arxiv.org/abs/2611.12314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Amortized Reasoning Tree Search: Decoupling Proposal and Decision in Large Language Models](https://arxiv.org/abs/2602.12846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +201,6 @@
 | [Balancing Classification and Calibration Performance in Decision-Making LLMs via Calibration Aware Reinforcement Learning](https://arxiv.org/abs/2601.13284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Faithfulness and Performance in Reasoning via Multi-Listener Soft Execution](https://arxiv.org/abs/2602.16154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Multiple Objectives in Urban Traffic Control with Reinforcement Learning from AI Feedback](https://arxiv.org/abs/2602.20728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bandit Algorithms for Deep Brain Stimulation](https://arxiv.org/abs/2601.12699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bandwidth-Efficient Multi-Agent Communication through Information Bottleneck and Vector Quantization](https://arxiv.org/abs/2602.02035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BAPO: Boundary-Aware Policy Optimization for Reliable Agentic Search](https://arxiv.org/abs/2601.11037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

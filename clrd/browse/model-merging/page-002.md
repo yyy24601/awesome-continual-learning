@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Going beyond linear mode connectivity: The layerwise linear feature connectivity](https://papers.nips.cc/paper_files/paper/2023/file/bf3ee5a5422b0e2a88b0c9c6ed3b6144-Paper-Conference.pdf) | 2023 (hint) | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [Loss Surfaces, Mode Connectivity, and Fast Ensembling of DNNs](https://papers.nips.cc/paper_files/paper/2018/file/be3087e74e9100d4bc4c6268cdbe8456-Paper.pdf) | 2018 (hint) | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [Mean teachers are better role models: Weight-averaged consistency targets improve semi-supervised deep learning results](https://proceedings.neurips.cc/paper_files/paper/2017/file/68053af2923e00204c3ca7c6a3150cf7-Paper.pdf) | 2017 (hint) | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [Mix-of-Show: Decentralized Low-Rank Adaptation for Multi-Concept Customization of Diffusion Models](https://proceedings.neurips.cc/paper_files/paper/2023/file/3340ee1e4a8bad8d32c35721712b4d0a-Paper-Conference.pdf) | 2023 (hint) | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
@@ -29,7 +30,6 @@
 | [Altair-Nidhogg: Which Model-Merging Theories Hold for a One-Pass Decision Encoder? Soups, Task Arithmetic, TIES and DARE Against Joint Training and Prediction Ensembling](https://arxiv.org/abs/2611.27550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AMARIS: Merging Generalist and Specialist LLMs via Adaptive Subspace Inheritance](https://arxiv.org/abs/2611.27369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Model Merging Approach for Continual MLLM Unlearning](https://arxiv.org/abs/2608.04548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Among Us: Measuring and Mitigating Malicious Contributions in Model Collaboration Systems](https://arxiv.org/abs/2602.05176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Additive MLP-GNN Framework for Characterizing Chemical and Structural Contributions to Aqueous Solubility](https://arxiv.org/abs/2607.02212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Agentic Generative Large Language Model for Treatment Planning of Colorectal Cancer](https://arxiv.org/abs/2608.09142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Empirical Study and Theoretical Explanation on Task-Level Model-Merging Collapse](https://arxiv.org/abs/2603.09463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A characteristic mapping method for dissipative evolution equations](https://arxiv.org/abs/2611.08261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cognitive Distribution and Behavior-Consistent Framework for Black-Box Attacks on Recommender Systems](https://arxiv.org/abs/2602.10633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Collaborative Multi-Modality Interaction for VLA-based End-to-End Autonomous Driving](https://arxiv.org/abs/2608.20890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A combinatorial Approach to $α$-Ricci and Lin-Lu-Yau Ricci curvatures on Graphs](https://arxiv.org/abs/2606.24261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -51,7 +52,6 @@
 | [Alignment Matters Inside and Out in Equivariant Graph Flow Matching](https://arxiv.org/abs/2608.26961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AlignMorph: Tuning-Free Diffusion Image Morphing via Explicit Semantic Transport](https://arxiv.org/abs/2609.24330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Align Once to Explain: Feature Alignment for Scalable B-cosification of Foundational Vision Transformers](https://arxiv.org/abs/2611.03438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Align then Adapt: Rethinking Parameter-Efficient Transfer Learning in 4D Perception](https://arxiv.org/abs/2602.23069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Align the Pair, Not the Sample: Representation Alignment for Faster and Better One-Step Generators](https://arxiv.org/abs/2611.29547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AlignVTOFF: Texture-Spatial Feature Alignment for High-Fidelity Virtual Try-Off](https://arxiv.org/abs/2601.02038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Alleviating Limited Effectiveness and Multi-Class Collapse in Deep Graph-level Clustering](https://arxiv.org/abs/2611.06052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Open World Object Detection](https://openaccess.thecvf.com/content/CVPR2021/html/Joseph_Towards_Open_World_Object_Detection_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [TrafficStream: A Streaming Traffic Flow Forecasting Framework Based on Graph Neural Networks and Continual Learning](https://arxiv.org/abs/2106.06273) | 2021 | IJCAI | B | A&#42; | Metadata verified | curated_label |
+| [Training networks in null space of feature covariance for continual learning](https://openaccess.thecvf.com/content/CVPR2021/html/Wang_Training_Networks_in_Null_Space_of_Feature_Covariance_for_Continual_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Trgp: Trust region gradient projection for continual learning](https://arxiv.org/abs/2202.02931) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Unsupervised Model Adaptation for Continual Semantic Segmentation](https://arxiv.org/abs/2009.12518) | 2021 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [Using hindsight to anchor past knowledge in continual learning](https://arxiv.org/abs/2002.08165) | 2021 | AAAI | A | A&#42; | Metadata verified | curated_label |
@@ -201,6 +204,3 @@
 | [Progressive Memory Banks for Incremental Domain Adaptation](https://openreview.net/forum?id=BkepbpNFwr) | 2019 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Random Path Selection for Incremental Learning](https://arxiv.org/abs/1906.01120) | 2019 | NeurIPS | A | A&#42; | Conflict | curated_label |
 | [RPSNet: Random Path Selection for Incremental Learning](https://arxiv.org/abs/1906.01120) | 2019 | NeurIPS | A | A&#42; | Conflict | curated_label |
-| [A Simple Unified Framework for Detecting Out-of-Distribution Samples and Adversarial Attacks](https://proceedings.neurips.cc/paper_files/paper/2018/hash/abdeb6f575ac5c6676b747bca8d09cc2-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual Reinforcement Learning with Complex Synapses](https://proceedings.mlr.press/v80/kaplanis18a.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Differentiable Plasticity: Training Plastic Neural Networks with Backpropagation](https://proceedings.mlr.press/v80/miconi18a.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

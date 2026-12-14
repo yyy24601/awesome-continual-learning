@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Symbiotic-MoE: Unlocking the Synergy between Generation and Understanding](https://arxiv.org/abs/2604.07753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synthesizing Best Abstract Transformers via Parallel Bit-Vector Optimization](https://arxiv.org/abs/2606.16229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synthetic Network Packet Generation through Statistical Learning and Genetic Algorithms](https://arxiv.org/abs/2606.20864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [System-Level Design of Scalable Fluxonium Quantum Processors with Double-Transmon Couplers](https://arxiv.org/abs/2604.26373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -134,6 +133,7 @@
 | [A multi parallel mixed-model disassembly line and its balancing optimization for fuel vehicles and pure electric vehicles](https://arxiv.org/abs/2511.05559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multi-Worker Assembly Line Rebalancing with Spatial and Ergonomic Considerations](https://arxiv.org/abs/2512.13331) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Adaptive Order Caputo Fractional Gradient Descent Method for Multi-objective Optimization Problems](https://arxiv.org/abs/2507.07674) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Analysis of Various Manipulator Configurations Based on Multi-Objective Black-Box Optimization](https://doi.org/10.1080/01691864.2025.2607670) | 2025 | Advanced Robotics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Analyzing the Landscape of the Indicator-based Subset Selection Problem](https://doi.org/10.1145/3712256.3726381) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Analytical Overview Of Virtual Machine Load Balancing Scheduling Algorithms with their Comparative Case Study](https://arxiv.org/abs/2502.16507) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An End-to-End Framework for Optimizing Foot Trajectory and Force in Dry Adhesion Legged Wall-Climbing Robots](https://arxiv.org/abs/2504.19448) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

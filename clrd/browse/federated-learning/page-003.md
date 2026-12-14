@@ -4,7 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [AI-driven Intrusion Detection for UAV in Smart Urban Ecosystems: A Comprehensive Survey](https://arxiv.org/abs/2601.19345) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AIDAS: Toward an Adaptive, Privacy-Preserving and Explainable Network Intrusion Detection System - Architecture and Preliminary Baseline Study](https://doi.org/10.5281/zenodo.25100470) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [AI-Driven Multi-Objective Optimization of Biomass Supply Chains](https://doi.org/10.4018/979-8-2600-1167-6.ch002) | 2026 | Advances in computational intelligence and robotics book series | — | — | Metadata verified | metadata_api |
 | [AI-Driven Network Management: A Systematic Review of Architectures, Applications, Challenges, and Future Research Directions](https://doi.org/10.3390/network6040114) | 2026 | Network | — | — | Metadata verified | metadata_api |
 | [AI, IoT, Digital Twins, and Edge Computing in Transportation: A Comparative Bibliometric and Science-Mapping Analysis](https://doi.org/10.3390/info17121278) | 2026 | Information | — | — | Metadata verified | metadata_api |
@@ -22,7 +22,7 @@
 | [A Multi-Prototype-Guided Federated Knowledge Distillation Approach in AI-RAN Enabled Multi-Access Edge Computing System](https://arxiv.org/abs/2603.09727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multi-Step Inertial ADMM Algorithm for Federated Learning](https://arxiv.org/abs/2610.24536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Accurate and Single-Communication Federated Inference Algorithm](https://arxiv.org/abs/2608.27063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Adaptive Differentially Private Federated Learning Framework](https://arxiv.org/abs/2602.06838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Adaptive Differentially Private Federated Learning Framework](https://doi.org/10.1109/smc63593.2026.11788346) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Adaptive Gradient Clipping and Noise Injection Mechanism for Differentially Private Federated Learning](https://arxiv.org/abs/2608.15153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Adaptive Proximal Federated LSTM Framework for Intrusion Detection in IoT Wireless Sensor Networks](https://arxiv.org/abs/2612.03245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An AI-Based Solution for Secure Service Provisioning in IoT](https://arxiv.org/abs/2606.30701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
