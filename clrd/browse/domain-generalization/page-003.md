@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CamAct: Learning Robotic Manipulation from In-the-Wild Videos via Camera Motion](https://arxiv.org/abs/2611.34257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Coding Agents Build Robust Baselines? A Skill-Based Approach for Automating the Medical Imaging Model-Development Pipeline](https://arxiv.org/abs/2608.23336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Domain Generalization be Guaranteed in Small-Sample Learning?](https://arxiv.org/abs/2609.39512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can LLMs Time Travel? Enhancing Temporal Consistency in Legal Agentic Search through Reinforcement Learning](https://arxiv.org/abs/2605.25920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Retrievers Find the Same Paper from Different Aspects? A Multi-Aspect Full-Paper Scientific Retrieval Benchmark](https://arxiv.org/abs/2608.15624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Capacity-Aware Deep Learning for Generalizable Traffic Volume Estimation Across Links and Cities](https://arxiv.org/abs/2607.24056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAPS: Clinically-Verifiable Anatomy-Prioritized Synthesis for Missing MRI Imputation in Brain Tumor Segmentation](https://arxiv.org/abs/2610.28179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CarbonBench: A Global Benchmark for Upscaling of Carbon Fluxes Using Zero-Shot Learning](https://doi.org/10.1145/3770855.3817566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [From Forgeries to Foundation Models: A Systematic Survey of Identity Document Attack and Detection](https://arxiv.org/abs/2607.01442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From General Vision to Reliable Traversability Estimation: Adapting Vision Foundation Models for Unstructured Outdoor Environments](https://arxiv.org/abs/2605.29565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Intuition to Investigation: A Tool-Augmented Reasoning MLLM Framework for Generalizable Face Anti-Spoofing](https://arxiv.org/abs/2603.01038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Rebound to Remedy: Understanding and Mitigating Reward Hacking via Representation Engineering](https://arxiv.org/abs/2604.01476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Stochastic to Stable: Rank Stability and Structural Sufficiency in AI Visibility Measurement](https://arxiv.org/abs/2607.10341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Subspaces to Manifolds: Local Range-Null Decompositions for Domain Generalization](https://arxiv.org/abs/2612.01445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Surface to Depth: Towards Cognitive Appraisal Reasoning in Multimodal Emotion Understanding](https://arxiv.org/abs/2610.11918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FunduSegmenter: Leveraging the RETFound Foundation Model for Joint Optic Disc and Optic Cup Segmentation in Retinal Fundus Images](https://doi.org/10.1167/tvst.15.5.14) | 2026 | Translational Vision Science &amp;amp; Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

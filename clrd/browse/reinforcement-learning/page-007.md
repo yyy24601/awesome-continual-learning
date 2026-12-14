@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Exact Minimum-Volume Confidence Set Intersection for Multinomial Outcomes](https://arxiv.org/abs/2601.18145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ExO-PPO: an Extended Off-policy Proximal Policy Optimization Algorithm](https://arxiv.org/abs/2602.09726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Expanding LLM Agent Boundaries with Strategy-Guided Exploration](https://arxiv.org/abs/2603.02045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Experience-Handoff Reinforcement Learning for Recursive Self-Improvement](https://arxiv.org/abs/2611.16409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Experiential Reinforcement Learning](https://arxiv.org/abs/2602.13949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Expert Knowledge-driven Reinforcement Learning for Autonomous Racing via Trajectory Guidance and Dynamics Constraints](https://doi.org/10.1016/j.geits.2026.100452) | 2026 | Green Energy and Intelligent Transportation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explainable Reinforcement Learning for Autonomous Cyber Defense in Industrial IOT](https://doi.org/10.5281/zenodo.25089642) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [ExpLang: Improved Exploration and Exploitation in LLM Reasoning with On-Policy Thinking Language Selection](https://arxiv.org/abs/2602.21887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explicit Credit Assignment through Local Rewards and Dependence Graphs in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2601.21523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [How Exploration Breaks Cooperation in Shared-Policy Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2601.05509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Far Does Lossless Re-tokenization Move an RLVR Update?](https://arxiv.org/abs/2611.27083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Reward Gain Imbalance Shapes Ranking: Rethinking Rubric-Based Reward Aggregation](https://arxiv.org/abs/2611.24005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How to Effectively Manage the Energy in Residential Systems: Development and Comparison of Methods](https://doi.org/10.13140/rg.2.2.13155.41763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How to Train Your Deep Research Agent? Prompt, Reward, and Policy Optimization in Search-R1](https://arxiv.org/abs/2602.19526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How well can off-the-shelf LLMs elucidate molecular structures from mass spectra using chain-of-thought reasoning?](https://doi.org/10.1186/s13321-026-01234-1) | 2026 | Journal of Cheminformatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Human Supervision as an Information Bottleneck: A Unified Theory of Error Floors in Human-Guided Learning](https://doi.org/10.1109/cai68641.2026.11536549) | 2026 | IEEE Conference on Artificial Intelligence (CAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Human-to-Robot Interaction: Learning from Video Demonstration for Robot Imitation](https://arxiv.org/abs/2602.19184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HuMI: Humanoid Whole-Body Manipulation from Humanoid-Free Demonstrations](https://arxiv.org/abs/2602.06643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

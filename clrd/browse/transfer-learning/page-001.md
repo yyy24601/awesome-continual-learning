@@ -46,6 +46,7 @@
 | [Memory Transfer Learning: How Memories are Transferred Across Domains in Coding Agents](https://doi.org/10.18653/2026.emnlp-main.2666) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MP-ISMoE: Mixed-Precision Interactive Side Mixture-of-Experts for Efficient Transfer Learning](https://doi.org/10.1609/aaai.v40i34.40084) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multifidelity Simulation-based Inference for Computationally Expensive Simulators](https://proceedings.iclr.cc/paper_files/paper/2026/hash/0b46b8811ee5ef0c609e571cec9bc132-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Multimodal In-context Learning for ASR of Low-resource Languages](https://doi.org/10.18653/v1/2026.findings-acl.1239) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multiview Self-Representation Learning across Heterogeneous Views](https://proceedings.mlr.press/v306/chen26ek.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Neural Collapse by Design: Learning Class Prototypes on the Hypersphere](https://proceedings.mlr.press/v306/koromilas26b.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Neutral-Reference Prompting for Vision-Language Models](https://proceedings.mlr.press/v306/tian26j.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Toward Zero-Shot Point Cloud Registration Across Diverse Scales, Scenes, and Sensor Setups](https://doi.org/10.1109/tpami.2026.3722524) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VISTA: Visually Guided Acoustic Transfer Filtering for 360-Degree Video-to-Spatial-Audio Generation](https://doi.org/10.1109/tpami.2026.3761821) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Dimensional Balance Improves Large Scale Spatiotemporal Prediction Performance](https://doi.org/10.1016/j.neunet.2026.109434) | 2027 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Generalized Context in Cross Attention for Transfer Learning of Disjoint Tabular Data](https://doi.org/10.1016/j.neunet.2026.109568) | 2027 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

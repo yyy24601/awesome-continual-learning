@@ -4,8 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Morephy-Net: An Evolutionary Multi-objective Optimization for Replica-Exchange-based Physics-informed Neural Operator Learning Networks](https://arxiv.org/abs/2509.00663) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MORSE: Multi-Objective Reinforcement Learning via Strategy Evolution for Supply Chain Optimization](https://arxiv.org/abs/2509.06490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MO-SAE:Multi-Objective Stacked Autoencoders Optimization for Edge Anomaly Detection](https://doi.org/10.1109/smc58881.2025.11343286) | 2025 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MOSS: Multi-Objective Optimization for Stable Rule Sets](https://arxiv.org/abs/2506.08030) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MPFormer: Adaptive Framework for Industrial Multi-Task Personalized Sequential Retriever](https://doi.org/10.1145/3746252.3761124) | 2025 | Proceedings of the 34th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MSMO-ABSA: Multi-Scale and Multi-Objective Optimization for Cross-Lingual Aspect-Based Sentiment Analysis](https://arxiv.org/abs/2502.13718) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Learning Meets Random Access: Energy-Efficient Uplink Resource Allocation](https://doi.org/10.1109/iccworkshops63917.2026.11586396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning of AnDE Classifiers](https://doi.org/10.1007/978-3-032-19102-1_28) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning of Binary Neural Networks: Enabling Low-Cost Inference](https://arxiv.org/abs/2603.15507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning of Car Aerodynamics Surrogates with Spectral Optimizers](https://arxiv.org/abs/2611.25300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning of Nonlinear Temporal Dynamics with Graph Attention-based Cross-Client Interpretability](https://arxiv.org/abs/2602.13485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [From Euclidean to Graph-Structured Data: A Survey of Collaborative Learning](https://arxiv.org/abs/2609.02984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Last-Layer to Cross-Layer: One-Shot Joint Classifier Reconstruction for Federated Learning](https://arxiv.org/abs/2610.26953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Patterns to Policy: A Scoping Review Based on Bibliometric Analysis (ScoRBA) of Intelligent and Secure Smart Hospital Ecosystems](https://arxiv.org/abs/2603.30004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Siloed Algorithms to Compliance-First Agentic Platforms: A Multi-Layered Architecture for Hospital AI Systems](https://doi.org/10.38124/ijisrt/26may1651) | 2026 | International Journal of Innovative Science and Research Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [From Task Mixtures to Specialized Experts](https://arxiv.org/abs/2610.00580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

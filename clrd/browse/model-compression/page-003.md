@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CompressionBench: How can your coding agents compress LLMs?](https://arxiv.org/abs/2611.06858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compression Forcing: Hierarchical History Tokenization Enables Flexible World Models](https://arxiv.org/abs/2611.04028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compression Formula for Nonattacking Fillings of Non-symmetric Macdonald Polynomials](https://arxiv.org/abs/2610.29950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compression of Polyconvex Envelopes of Isotropic Functions via Monotonic Input Convex Neural Networks](https://doi.org/10.1002/pamm.70184) | 2026 | Proceedings in Applied Mathematics and Mechanics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Compression Technique Interactions in Small Language Models: A Factorial Ablation Study](https://arxiv.org/abs/2611.00464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compression Through a Context Lens: Evaluating Adaptation, Quantization, and Distillation in Arabic Legal LLMs](https://arxiv.org/abs/2611.07988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Concatenated Matrix SVD: Compression Bounds, Incremental Approximation, and Error-Constrained Clustering](https://arxiv.org/abs/2601.11626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Embodied Foundation Models at the Edge: A Survey of Deployment Constraints and Mitigation Strategies](https://arxiv.org/abs/2603.16952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emergence of Fibrations, Compression, and Symmetry Breaking in Artificial Neural Networks](https://arxiv.org/abs/2609.01768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emotion Recognition Technology in Human-Computer Interaction Based on Convolutional Neural Networks](https://doi.org/10.70267/cai.v3n9.0106) | 2026 | Computers and Artificial Intelligence | — | — | Metadata verified | metadata_api |
-| [Empirical Minimal-Realisation Compression of Deep Neural Networks via Controllability-Observability Tests](https://arxiv.org/abs/2607.05457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Empirical Validation of the Golden Topological Optimizer (GTO): Reproducible Benchmarks in Computer Vision and Autoregressive Language Modeling Across Multi-Scale Architectures](https://doi.org/10.5281/zenodo.24431675) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Empowering Compact LLMs with Fusion of Layer-wise Exits for Recommendation](https://arxiv.org/abs/2608.17316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [End-to-End Voice Intent Recognition for Spontaneous Human-Drone Interaction with Naive Users](https://doi.org/10.1109/ro-man72286.2026.11714651) | 2026 | IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

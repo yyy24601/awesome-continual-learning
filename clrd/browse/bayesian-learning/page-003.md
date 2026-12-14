@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Instance-Adaptive Parametrization for Amortized Variational Inference](https://arxiv.org/abs/2604.06796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrating Latent Block Models into Variational Autoencoders for Disentangled Representation Learning](https://arxiv.org/abs/2611.20253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Iterative HOMER with uncertainties](https://doi.org/10.21468/scipostphys.20.2.042) | 2026 | SciPost Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IV-ICL: Bounding Causal Effects with Instrumental Variables via In-Context Learning](https://arxiv.org/abs/2605.12924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Causal Structure and Cluster Discovery Using Variational Inference](https://arxiv.org/abs/2608.22212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -39,9 +41,7 @@
 | [Model-independent calibration of gamma-ray bursts with Bayesian neural networks](https://arxiv.org/abs/2610.35503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modeling Document and Section Hierarchies in Embedding Space](https://arxiv.org/abs/2611.21980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modeling Fat-shift for Improved Head Segmentation from MRI Scans using a Probabilistic Model](https://arxiv.org/abs/2611.01222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modelling magnetic material properties with uncertainty-aware neural networks](https://doi.org/10.1016/j.commatsci.2026.115073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modular Bayesian Foundation Models: Bayesian time series encoders for OOD detection, routing and forecasting](https://arxiv.org/abs/2610.39043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Moment Matters: Mean and Variance Causal Graph Discovery from Heteroscedastic Observational Data](https://arxiv.org/abs/2602.23602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Monte Carlo Stochastic Depth for Uncertainty Estimation in Deep Learning](https://arxiv.org/abs/2604.12719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Morpho-VITS: Variational Inference with Morphological Modeling for End-to-End Speech Synthesis of a Tonal Bantu Language](https://arxiv.org/abs/2609.24310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MPL-HMC: A Tunable Parameterized Leapfrog Framework for Robust Hamiltonian Monte Carlo](https://arxiv.org/abs/2602.14061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

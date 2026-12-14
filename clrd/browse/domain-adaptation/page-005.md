@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GAIN: Multiplicative Modulation for Domain Adaptation](https://arxiv.org/abs/2604.04516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generating Data-Driven Reasoning Rubrics for Domain-Adaptive Reward Modeling](https://arxiv.org/abs/2602.06795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generation of Heterogeneous PET Images from Uniform Organ Activity Maps Using a Pretrained Domain-Adapted Diffusion Model](https://arxiv.org/abs/2605.20267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative artificial intelligence for reliable mechanistic reasoning for corrosion](https://arxiv.org/abs/2609.00099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Augmentation of Imbalanced Flight Records for Flight Diversion Prediction: A Multi-objective Optimisation Framework](https://doi.org/10.1016/j.ast.2026.113224) | 2026 | Aerospace Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +198,9 @@
 | [MoEGen: Mixture-of-Experts for Instance-Adaptive LoRA Generation](https://arxiv.org/abs/2608.03275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [More Than Efficiency: Embedding Compression Improves Domain Adaptation in Dense Retrieval](https://arxiv.org/abs/2601.13525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MosaicIMU: Composing Carrier Experts for Generalizable Neural Inertial Odometry](https://arxiv.org/abs/2606.09355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Motion Artifact-Aware Self-Supervised Representation Learning for 3D Brain MRI Motion Artifact Reduction](https://doi.org/10.1109/tmi.2026.3724112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Motus2: A Self-Evolving General World Model for Dexterous Manipulation](https://arxiv.org/abs/2608.30237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Move What Matters: Parameter-Efficient Domain Adaptation via Optimal Transport Flow for Collaborative Perception](https://arxiv.org/abs/2602.11565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Moving beyond spatial and random cross-validation in environmental modelling: a call for prediction-domain adaptive evaluation](https://arxiv.org/abs/2605.13689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Moving beyond spatial and random cross-validation in environmental modelling: a call for prediction-domain adaptive evaluation](https://doi.org/10.1002/ecog.08938) | 2026 | Ecography | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multiaccuracy as an Error Benchmark for Learning with Distribution Shift](https://arxiv.org/abs/2611.19701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MultiCover: Cross-Cultural and Cross-Instrumental Music Cover Generation](https://arxiv.org/abs/2612.13366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-level latent-diffusion adaptation for cross-region point cloud segmentation of ancient terraces](https://arxiv.org/abs/2611.18033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Ambivalence/Hesitancy Recognition in Videos for Personalized Digital Health Interventions](https://arxiv.org/abs/2604.11730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

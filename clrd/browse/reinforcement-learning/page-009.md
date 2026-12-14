@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Let the Fixer Decide: Training a Code Localizer from the Fixer&#x27;s Likelihood](https://arxiv.org/abs/2611.12164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Psychophysical Attentional Distribution for Gaze-Augmented Reward Modeling](https://arxiv.org/abs/2611.13477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LexiSafe: Offline Safe Reinforcement Learning with Lexicographic Safety-Reward Hierarchy](https://doi.org/10.1109/iccps68698.2026.00018) | 2026 | ACM/IEEE 17th International Conference on Cyber-Physical Systems (ICCPS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [LightSim: A Lightweight Cell Transmission Model Simulator for Traffic Signal Control Research](https://arxiv.org/abs/2602.21852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lightweight Anomaly Detection for Smart Home IOT Traffic Using Decision Trees and Random Forests](https://doi.org/10.55041/ijcope.ngtdac.070) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Metadata verified | metadata_api |
+| [Lightweight Yet Secure: Secure Scripting Language Generation via Lightweight LLMs](https://arxiv.org/abs/2601.06419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Likelihood-Based Reward Designs for General LLM Reasoning](https://arxiv.org/abs/2602.03979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linear Dynamics in the RLVR Training of Large Language Models](https://arxiv.org/abs/2601.04537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLaDA2.1: Speeding Up Text Diffusion via Token Editing](https://arxiv.org/abs/2602.08676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -98,22 +104,20 @@
 | [Mimic Human Cognition, Master Multi-Image Reasoning: A Meta-Action Framework for Enhanced Visual Understanding](https://arxiv.org/abs/2601.07298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MiMo-V2-Flash Technical Report](https://arxiv.org/abs/2601.02780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minerva: Reinforcement Learning with Verifiable Rewards for Cyber Threat Intelligence LLMs](https://arxiv.org/abs/2602.00513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Minimalist Compliance Control](https://arxiv.org/abs/2603.00913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Minimalist Compliance Control](https://doi.org/10.15607/rss.2026.xxii.123) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MiniRec: Data-Efficient Reinforcement Learning for LLM-based Recommendation](https://arxiv.org/abs/2602.04278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MIRACL: A Diverse Meta-Reinforcement Learning for Multi-Objective Multi-Echelon Combinatorial Supply Chain Optimisation](https://arxiv.org/abs/2603.05760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mirror Descent-Type Algorithms for the Variational Inequality Problem with Functional Constraints](https://arxiv.org/abs/2605.16262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MIST-RL: Mutation-based Incremental Suite Testing via Reinforcement Learning](https://arxiv.org/abs/2603.01409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Catastrophic Forgetting with Physics-Indexed Specialist Memory: the Evolutionary Neuroplastic Agent](https://arxiv.org/abs/2611.21598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating EDoS with Transfer Reinforcement Learning](https://doi.org/10.23919/softcom70073.2026.11762261) | 2026 | International Conference on Software, Telecommunications and Computer Networks (SoftCOM) | — | — | Metadata verified | metadata_api |
-| [Mitigating Hallucination in Financial Retrieval-Augmented Generation via Fine-Grained Knowledge Verification](https://arxiv.org/abs/2602.05723) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mitigating loss of control in advanced AI systems through instrumental goal trajectories](https://doi.org/10.1007/s44163-026-01856-2) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mitigating loss of control in advanced AI systems through instrumental goal trajectories](https://doi.org/10.1007/s44163-026-01856-2) | 2026 | Discover Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mitigating Overthinking in Large Reasoning Models via Difficulty-aware Reinforcement Learning](https://arxiv.org/abs/2601.21418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mixed-Precision Training and Compilation for RRAM-based Computing-in-Memory Accelerators](https://doi.org/10.23919/date69613.2026.11539262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mixed-Precision Training and Compilation for RRAM-based Computing-in-Memory Accelerators](https://doi.org/10.23919/date69613.2026.11539262) | 2026 | Design, Automation &amp;amp;amp; Test in Europe Conference (DATE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MMedExpert-R1: Strengthening Multimodal Medical Reasoning via Domain-Specific Adaptation and Clinical Guideline Reinforcement](https://arxiv.org/abs/2601.10949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MobileManiBench: Simplifying Model Verification for Mobile Manipulation](https://arxiv.org/abs/2602.05233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mock Worlds, Real Skills: Building Small Agentic Language Models with Synthetic Tasks, Simulated Environments, and Rubric-Based Rewards](https://arxiv.org/abs/2601.22511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mode-Dependent Rectification for Stable PPO Training](https://arxiv.org/abs/2602.05619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model-Agnostic Solutions for Deep Reinforcement Learning in Non-Ergodic Contexts](https://arxiv.org/abs/2601.08726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model-Agnostic Solutions for Deep Reinforcement Learning in Non-Ergodic Contexts](https://doi.org/10.1098/rsta.2025.0154) | 2026 | Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Model-Based Data-Efficient and Robust Reinforcement Learning](https://arxiv.org/abs/2602.00630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model-Free Output Feedback Stabilization via Policy Gradient Methods](https://arxiv.org/abs/2601.19284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model-free policy gradient for discrete-time mean-field control](https://arxiv.org/abs/2601.11217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -133,13 +137,11 @@
 | [MOSAIC: A Universal Agent-Level Interface for Cross-Paradigm Agent Mixing and Human-AI Collaboration](https://arxiv.org/abs/2603.01260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MSJoE: Jointly Evolving MLLM and Sampler for Efficient Long-Form Video Understanding](https://arxiv.org/abs/2602.22932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MTDrive: Multi-turn Interactive Reinforcement Learning for Autonomous Driving](https://arxiv.org/abs/2601.22930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MulFeRL: Enhancing Reinforcement Learning with Verbal Feedback in a Multi-turn Loop](https://arxiv.org/abs/2601.22900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Agent-Based Simulation of Archaeological Mobility in Uneven Landscapes](https://arxiv.org/abs/2603.03390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Agent-Based Simulation of Archaeological Mobility in Uneven Landscapes](https://doi.org/10.1109/ieee-ch69852.2026.11780218) | 2026 | IEEE International Conference on Cyber Humanities (IEEE-CH) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-agent cooperation through in-context co-player inference](https://arxiv.org/abs/2602.16301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Agent Deep Reinforcement Learning Under Constrained Communications](https://arxiv.org/abs/2601.17069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Agent Model-Based Reinforcement Learning with Joint State-Action Learned Embeddings](https://arxiv.org/abs/2602.12520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multiagent Reinforcement Learning for Liquidity Games](https://arxiv.org/abs/2601.00324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Agent Reinforcement Learning for V2X Resource Allocation: Disentangling MARL Challenges Through Benchmarking](https://arxiv.org/abs/2603.06607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multiagent Reinforcement Learning with Neighbor Action Estimation](https://arxiv.org/abs/2601.04511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Modal Multi-Agent Reinforcement Learning for Radiology Report Generation](https://arxiv.org/abs/2603.16876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Spatiotemporal Deep Fusion Model for Condition Risk Assessment of Distribution Equipment](https://doi.org/10.1109/acfpe71811.2026.11810287) | 2026 | Asian Conference on Frontiers of Power and Energy (ACFPE) | — | — | Metadata verified | metadata_api |
@@ -148,9 +150,7 @@
 | [Multi-Objective Reinforcement Learning for Large-Scale Tote Allocation in Human-Robot Collaborative Fulfillment Centers](https://arxiv.org/abs/2602.24182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multiplex Thinking: Reasoning via Token-wise Branch-and-Merge](https://arxiv.org/abs/2601.08808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-segments underwater robot real-time locomotion control based on PPO reinforcement learning](https://doi.org/10.5281/zenodo.25090717) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Multi-Source Retrieval and Reasoning for Legal Sentencing Prediction](https://arxiv.org/abs/2602.04690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-time-scale lightweight compensation method for three-phase unbalance in distribution networks considering high-frequency fluctuations of single-phase photovoltaics](https://doi.org/10.3389/fenrg.2026.2022478) | 2026 | Frontiers in Energy Research | — | — | Metadata verified | metadata_api |
-| [MVP: Enhancing Video Large Language Models via Self-supervised Masked Video Prediction](https://arxiv.org/abs/2601.03781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MyoInteract: A Framework for Fast Prototyping of Biomechanical HCI Tasks using Reinforcement Learning](https://doi.org/10.1145/3800645.3812899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nanbeige4.1-3B: A Small General Model that Reasons, Aligns, and Acts](https://arxiv.org/abs/2602.13367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Near-Constant Strong Violation and Last-Iterate Convergence for Online CMDPs via Decaying Safety Margins](https://arxiv.org/abs/2602.10917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

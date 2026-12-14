@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [KDCM: Reducing Hallucination in LLMs through Explicit Reasoning Structures](https://arxiv.org/abs/2601.04086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KD-EKF: Knowledge-Distilled Adaptive Covariance EKF for Robust UWB/PDR Indoor Localization](https://doi.org/10.1016/j.iot.2026.102187) | 2026 | Internet of Things | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [KDFlow: A User-Friendly and Efficient Knowledge Distillation Framework for Large Language Models](https://arxiv.org/abs/2603.01875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KDFP: A first-principles approach to knowledge distillation in large language models](https://arxiv.org/abs/2610.10854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KDGen-BF: A Generative Site-Specific Multi-User Beamforming Approach](https://arxiv.org/abs/2608.29838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KD-NVC: A Search-and-Distill Framework to Accelerate Neural Video Coding](https://arxiv.org/abs/2606.04595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KDTwin: Task-Aware Knowledge Distillation for Lightweight Multi-Task Driving Scene Segmentation](https://doi.org/10.1109/mapr72750.2026.11685736) | 2026 | International Conference on Multimedia Analysis and Pattern Recognition (MAPR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -152,24 +156,21 @@
 | [Meta-Learning Guided Pruning for Few-Shot Plant Pathology on Edge Devices](https://arxiv.org/abs/2601.02353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MGVQ: Synergizing Multi-dimensional Sensitivity-Aware and Gradient-Hessian Fusion for Vector Quantization](https://arxiv.org/abs/2605.24019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mic-drop: Bridging device gaps in acoustic scene classification via unsupervised domain adaptation](https://arxiv.org/abs/2611.39158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MIMO: Multilingual Information Retrieval via Monolingual Objectives](https://arxiv.org/abs/2605.31171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MINDI: The Missing Instance Dimension in Visual Foundation Models](https://arxiv.org/abs/2612.06304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mind the Approximation: Fisher-Weighted SVD Compression for ViTs](https://arxiv.org/abs/2609.07155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mini-JEPA Foundation Model Fleet Enables Agentic Hydrologic Intelligence](https://arxiv.org/abs/2605.14120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mining the Shadows: Distilling Dark Ranking Knowledge for OOD Detection](https://arxiv.org/abs/2611.40337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MIS-HCC: Hierarchical Channel Clustering for Efficient Medical Image Segmentation](https://arxiv.org/abs/2607.17329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Missing-Token Prompted Reliability-Aware Fusion for Robust Polyglot Speaker Identification](https://arxiv.org/abs/2606.12495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MIS-HCC: Hierarchical Channel Clustering for Efficient Medical Image Segmentation](https://doi.org/10.1109/smc63593.2026.11788780) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Missing-Token Prompted Reliability-Aware Fusion for Robust Polyglot Speaker Identification](https://doi.org/10.1145/3767308.3836614) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mitigating Prompt-Induced Hallucinations in Large Language Models via Structured Reasoning](https://arxiv.org/abs/2601.02739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Strong-Modality Collapse in Multimodal Learning via Inverted Asymmetric Fusion](https://arxiv.org/abs/2608.26879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MixMoMo: Accelerating Extra--Large MoE Inference with Mixed--Precision GPU--NPU Execution on Mobile Devices](https://arxiv.org/abs/2611.33981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MLFCIL: A Multi-Level Forgetting Mitigation Framework for Federated Class-Incremental Learning in LEO Satellites](https://arxiv.org/abs/2604.02356) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MobileSAM2: Lightweight Segment Anything for Spatial Intelligence](https://arxiv.org/abs/2607.12297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mobile-VTON: High-Fidelity On-Device Virtual Try-On](https://arxiv.org/abs/2603.00947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Compression and Hardware-Aware Acceleration for Deep Learning on FPGAs: A Co-Design Taxonomy and Comparative Analysis](https://arxiv.org/abs/2608.21657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Compression with Exact Budget Constraints via Riemannian Manifolds](https://arxiv.org/abs/2605.00649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model-Free DRL Control for Power Inverters: From Policy Learning to Real-Time Implementation via Knowledge Distillation](https://arxiv.org/abs/2603.07964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modeling Cross-vision Synergy for Unified Large Vision Model](https://arxiv.org/abs/2603.03564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modeling Trend Dynamics with Variational Neural ODEs for Information Popularity Prediction](https://arxiv.org/abs/2603.09148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modeling with Categorical Features via Exact Fusion and Sparsity Regularisation](https://arxiv.org/abs/2603.25854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MODF-SIR: A Multi-agent Omni-modal Distilled Framework for Social Intelligence Reasoning](https://arxiv.org/abs/2606.12018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoEKD: Mixture-of-Experts Knowledge Distillation for Robust and High-Performing Compressed Code Models](https://arxiv.org/abs/2603.13213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -179,16 +180,15 @@
 | [MouseSeg: Open Source 3D Mouse Organ and Tumor CT Segmentation in Under 10 Seconds Without GPUs](https://arxiv.org/abs/2611.35548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MPCS: Neuroplastic Continual Learning via Multi-Component Plasticity and Topology-Aware EWC](https://arxiv.org/abs/2605.02509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MSRL: Scaling Generative Multimodal Reward Modeling via Multi-Stage Reinforcement Learning](https://arxiv.org/abs/2603.25108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MTA: Multi-Granular Trajectory Alignment for Large Language Model Distillation](https://arxiv.org/abs/2605.01374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MTL-FNO: A Lightweight Multi-Task Fourier Neural Operator for Sparse Field Reconstruction](https://arxiv.org/abs/2605.26718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MuCRASP: Multimodal Chain-of-thought Reasoning aware Structured Pruning](https://arxiv.org/abs/2605.25842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MuDD: A Multimodal Deception Detection Dataset and GSR-Guided Progressive Distillation for Non-Contact Deception Detection](https://arxiv.org/abs/2603.26064) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Aspect Knowledge Distillation for Language Model with Low-rank Factorization](https://arxiv.org/abs/2604.03110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Dataset Cross-Domain Knowledge Distillation for Unified Medical Image Segmentation, Classification, and Detection](https://arxiv.org/abs/2605.01563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Dataset Cross-Domain Knowledge Distillation for Unified Medical Image Segmentation, Classification, and Detection](https://doi.org/10.1016/j.mlwa.2026.101052) | 2026 | Machine Learning with Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Head ProbeRM: Rubric-Guided Reward Modeling from Frozen Model Representations](https://arxiv.org/abs/2611.38668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Emergency Vehicle Classification via Audio-Visual Transformers and Knowledge Distillation](https://arxiv.org/abs/2609.16535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Knowledge Distillation for Gastric Adenocarcinoma Classification from Whole-Slide Images](https://arxiv.org/abs/2610.07913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Semantic Communication using Shared and Unique Representation Decomposition](https://arxiv.org/abs/2611.15357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Semantic Communication using Shared and Unique Representation Decomposition](https://doi.org/10.1109/tvt.2026.3761974) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multimodal Training to Unimodal Deployment: Leveraging Unstructured Data During Training to Optimize Structured Data Only Deployment](https://arxiv.org/abs/2603.22530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Aligned Small Language Model Framework for SUD Patient Dialogue Generation](https://arxiv.org/abs/2610.09209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Structured Pruning of LLMs for Latency and Model Size Optimization](https://arxiv.org/abs/2607.22583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

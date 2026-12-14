@@ -91,6 +91,7 @@
 | [Learning Uncertainty from Sequential Internal Dispersion in Large Language Models](https://doi.org/10.18653/v1/2026.acl-long.1862) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Localize-Then-Decide Guarantees for LLM Judgments](https://doi.org/10.18653/2026.findings-emnlp.47) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MIRA: A Score for Conditional Distribution Accuracy and Model Comparison](https://proceedings.mlr.press/v306/sharief26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [MortarBench: Evaluating Mortgage Loan Origination Agents](https://doi.org/10.18653/2026.emnlp-industry.72) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Distribution Robust Conformal Prediction](https://proceedings.mlr.press/v306/yang26ad.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Nonparametric Distribution Regression Re-calibration](https://proceedings.mlr.press/v306/jung26d.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Online Conformal Prediction via Universal Portfolio Algorithms](https://proceedings.mlr.press/v306/liu26y.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -170,6 +171,8 @@
 | [Bayesian Variational System Identification with Weak-Form Residual Likelihoods](https://doi.org/10.1016/j.cma.2026.119612) | 2027 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Calibrated uncertainty quantification for prosumer flexibility aggregation in ancillary service markets](https://doi.org/10.1016/j.apenergy.2026.129059) | 2027 | Applied Energy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Galaxy Morphology Classification: Uncertainty Modeling and Out of Distribution Detection](https://doi.org/10.1016/j.ascom.2026.101180) | 2027 | Astronomy and Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Modelling magnetic material properties with uncertainty-aware neural networks](https://doi.org/10.1016/j.commatsci.2026.115073) | 2027 | Computational Materials Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Step Forecasting of Grape Berry Temperature based on LSTM Model with Feed-Forward Attention](https://doi.org/10.1016/j.compag.2026.112603) | 2027 | Computers and Electronics in Agriculture | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [$2B$ or Not $2B$: A Tale of Three Algorithms for Streaming: Covariance Estimation after Welford and Chan-Golub-LeVeque](https://arxiv.org/abs/2605.00247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Bayesian framework for the uncanny valley in humanoid robot design](https://arxiv.org/abs/2607.13060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Bayesian Information-Theoretic Approach to Data Attribution](https://arxiv.org/abs/2604.03858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Act, Think or Abstain: Complexity-Aware Adaptive Inference for Vision-Language-Action Models](https://arxiv.org/abs/2603.05147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ACT, WAIT, or EXPERIMENT: A Causal Governance Framework for Retail Price Optimization Under Abstentions](https://arxiv.org/abs/2609.10615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cubing Strategy for Identifying Stable Hyperparameter Regions for Uncertainty Quantification in Spatial Deep Learning](https://arxiv.org/abs/2605.16570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Action Horizon Selection via Flow-Field Uncertainty](https://arxiv.org/abs/2611.24178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Artificial Time-Delay Control with Barrier Lyapunov Constraints for Euler-Lagrange Robots](https://arxiv.org/abs/2605.31405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Confidence-weighted Expansion for Trustworthy Multi-Omics Multimodal Fusion](https://arxiv.org/abs/2607.20742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

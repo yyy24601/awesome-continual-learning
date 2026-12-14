@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DyTransRM: A Unified Simulation-to-Real Framework for Dynamic Radio Map Prediction](https://arxiv.org/abs/2611.19430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [E2E-Fly: An Integrated Training-to-Deployment System for End-to-End Quadrotor Autonomy](https://arxiv.org/abs/2604.12916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EBL: Efficient Broad Learning for Distributed Adaptive Harmonic Analysis](https://arxiv.org/abs/2609.16358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EDM-ARS: A Domain-Specific Multi-Agent System for Automated Educational Data Mining Research](https://arxiv.org/abs/2603.18273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EduPluginBench: Executable Assurance for AI-Generated Educational Plugins](https://arxiv.org/abs/2608.00739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Inferential Evaluation of Surrogate-Derived Models under Covariate Shift](https://arxiv.org/abs/2608.15783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Preserving Domain Transfer with Unlabeled Data in Misspecified Simulation-Based Inference](https://arxiv.org/abs/2605.05652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [INGLIZ-O‘ZBEK TILI KONTAKTLARIDA INTERFERENSIYA VA NATIVIZATSIYA: KORPUS-LINGVISTIK TAHLIL MEZONLARI VA FARQLASH PARAMETRLARI](https://doi.org/10.67227/817tf092) | 2026 | Ijtimoiy-gumanitar sohada ilmiy-innovatsion tadqiqotlar | — | — | Metadata verified | metadata_api |
-| [Inheritance Between Feedforward and Convolutional Networks via Model Projection](https://arxiv.org/abs/2602.06245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Initialization matters in few-shot adaptation of vision-language models for histopathological image classification](https://arxiv.org/abs/2602.18766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

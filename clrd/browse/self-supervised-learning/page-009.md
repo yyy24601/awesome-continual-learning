@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [PPG-LM: A Photoplethysmography-Language Model with Multi-Level Clinical Alignment](https://arxiv.org/abs/2609.33516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting Cognitive Tasks from Single-Channel EEG through Task-Semantic Alignment](https://arxiv.org/abs/2610.15104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prediction-Layer Branch Calibration for Multimodal Sentiment Analysis](https://arxiv.org/abs/2609.37100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predictive Reasoning with Augmented Anomaly Contrastive Learning for Compositional Visual Relations](https://arxiv.org/abs/2603.01125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [SCENT: Aligning Mass Spectra with Molecular Structure for Olfactory Perception](https://arxiv.org/abs/2605.27009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCHK-HTC: Sibling Contrastive Learning with Hierarchical Knowledge-Aware Prompt Tuning for Hierarchical Text Classification](https://arxiv.org/abs/2604.15998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SciFlow: Semantic Cross Interference for Self-Supervised Optical Flow Domain Generalization](https://arxiv.org/abs/2606.29004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [scKDGM: KAN-guided Dynamic Graph Masked Learning for Single-Cell RNA-seq Clustering](https://arxiv.org/abs/2606.28459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

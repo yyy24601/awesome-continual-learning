@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generalized Context in Cross Attention for Transfer Learning of Disjoint Tabular Data](https://doi.org/10.1016/j.neunet.2026.109568) | 2027 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-source Transfer Learning of Time Series with a Shapelet-based Distance Measure](https://doi.org/10.1016/j.patcog.2026.114898) | 2027 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Clustering Individual Changes-Driven Transfer Learning and Interpolation Strategy for Dynamic Multiobjective Optimization](https://doi.org/10.1109/tevc.2025.3640711) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
 | [Adaptive Model-Based Transfer Learning for Dynamic HVAC Control](https://doi.org/10.1109/tase.2026.3679728) | 2026 | IEEE Transactions on Automation Science and Engineering | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -48,6 +49,7 @@
 | [A Survey on Fake Review Detection: From Pre-trained Language Models to Large Language Models](https://doi.org/10.1016/j.inffus.2026.104715) | 2027 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Domain-Adapted Power Curve for Cross-Farm Applications](https://doi.org/10.1016/j.renene.2026.126796) | 2027 | Renewable Energy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GeoPhysAdapter: Scale-Matched Geophysical Adaptation for Cross-Domain Landslide Mapping with Vision Foundation Models](https://doi.org/10.1016/j.isprsjprs.2026.09.035) | 2027 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multicentre Bi-atrial Segmentation from LGE-MRI for Atrial Fibrillation with a 2D and 3D Framework](https://doi.org/10.1016/j.bspc.2026.111521) | 2027 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Portable Medical Imaging in Modern Healthcare: Fundamentals, AI-Based Taxonomy, Image Quality, and Open Challenges](https://doi.org/10.1016/j.bspc.2026.111876) | 2027 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SegRAG: Retrieval Augmented Spatial Prompting for Open Vocabulary Semantic Segmentation](https://doi.org/10.1016/j.ipm.2026.105190) | 2027 | Information Processing &amp;amp; Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [3D Diffusion Models for Medical Imaging](https://doi.org/10.1016/j.imu.2026.101832) | 2026 | Informatics in Medicine Unlocked | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Beyond average warming: Two-sample inference for dense-sparse functional data reveals changes in intraday temperature patterns](https://arxiv.org/abs/2605.27335) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Backbone Backpropagation: A Decoupled Strategy for Efficient Transfer Learning](https://arxiv.org/abs/2607.13043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Data-Driven: How Physics-Informed Neural Networks are Reshaping Multi-Physics Design and Discovery](https://arxiv.org/abs/2606.21945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Feature and Structure Alignment: Learning Transferable Propagation Knowledge for Graph Foundation Models](https://arxiv.org/abs/2607.28980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Hate: Differentiating Uncivil and Intolerant Speech in Multimodal Content Moderation](https://arxiv.org/abs/2603.22985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

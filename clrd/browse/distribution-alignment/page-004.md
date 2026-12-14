@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Curvature-Guided Sparsification for Graphs with Community Structure](https://arxiv.org/abs/2610.38708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CyclOT: Learning Quadratic Optimal Transport Maps via Synchronized Forward-Backward Interpolants](https://arxiv.org/abs/2609.13892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CyFM: Cylindrical Optimal Transport for Few-Step Complex-Valued Flow Matching](https://arxiv.org/abs/2609.14171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DA-Mamba: Learning Domain-Aware State Space Model for Global-Local Alignment in Domain Adaptive Object Detection](https://arxiv.org/abs/2603.18757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data and code for: Cross-Machine Transfer Learning for a Compact Spherical-Tokamak Breeder: A Disruption Model Pre-Trained on TCV, DIII-D, and NSTX with Honest Transfer Uncertainty](https://doi.org/10.17632/r5pjsycczh) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
+| [Data Curation and Model Souping: Unlocking Qwen3-0.6B for MS MARCO Passage Ranking](https://arxiv.org/abs/2610.14816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Driven, Geometry-Aware Optimal-Transport Calibration of Flavor Tagger](https://arxiv.org/abs/2605.01363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven transport modelling without overfit](https://arxiv.org/abs/2605.08801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DATAFARM: Distribution-Aligned Task and Motion Planning for Fine-Tuning Vision-Language-Action Models](https://arxiv.org/abs/2609.12316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Financial Tail Risk Beyond Lipschitz Continuity via Semi-Discrete Optimal Transport](https://arxiv.org/abs/2609.27785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FineMoLA: Towards Fine-Grained Motion-Language Alignment from Clip-Level Supervision](https://arxiv.org/abs/2608.01392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fingertip Micro-Motion as a Source of Respiratory Information During Sleep Using Triaxial Accelerometers](https://arxiv.org/abs/2604.22907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finite-energy weak solutions and relaxation for a compressible kinetic--fluid system with locally averaged Brinkman force](https://arxiv.org/abs/2608.13777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Finite-sample bounds for regularized optimal transport](https://arxiv.org/abs/2606.25947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [First-order $Γ$-expansion for entropic optimal transport with non-degenerate costs](https://arxiv.org/abs/2610.10257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FIS-OT: Feature-Induced Optimal Transport for Unsupervised Action Segmentation](https://doi.org/10.1109/icme66108.2026.11791691) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FlashSinkhorn 2: Block-Sparse Entropic Optimal Transport](https://arxiv.org/abs/2610.02395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flexible and Interpretable Accent Distance Measurements](https://arxiv.org/abs/2609.11458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

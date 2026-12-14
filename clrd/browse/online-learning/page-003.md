@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Context Channel Capacity: An Information-Theoretic Framework for Understanding Catastrophic Forgetting](https://arxiv.org/abs/2603.07415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Context-dependent Runtime Construction of Safe Regions of Attraction from Design-Time Identification for Multi-Candidate Simplex Architectures](https://arxiv.org/abs/2610.35040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contextual Factors Underlying the Growth of Online Learning](https://doi.org/10.4324/9781003623601-13) | 2026 | Routledge eBooks | — | — | Metadata verified | metadata_api |
+| [Continual Learning Bench: Evaluating Frontier AI Systems in Real-World Stateful Environments](https://arxiv.org/abs/2606.05661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continuous Latent Contexts Enable Efficient Online Learning in Transformers](https://arxiv.org/abs/2605.09867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continuous-time Online Learning via Mean-Field Neural Networks: Regret Analysis in Diffusion Environments](https://arxiv.org/abs/2604.10958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Control of Linear Dynamical Systems with Operational Constraints](https://arxiv.org/abs/2611.10214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Learning a Speed-adaptive Hip Exoskeleton Control Policy Via Sim-to-real Reinforcement Learning](https://arxiv.org/abs/2609.28027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning-Augmented Algorithms: Guarantees, Construction Mechanisms, and System-Level Implications](https://arxiv.org/abs/2609.04787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Depth-3 Circuits with Polynomial Savings](https://arxiv.org/abs/2609.18166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Engagement in Online Continuing Education Among Clinical Nurses: A Network Analysis of Associated Factors](https://doi.org/10.21203/rs.3.rs-11760592/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Learning From Limited Data and Feedback for Cell Culture Process Monitoring: A Comparative Study](https://doi.org/10.1016/j.cej.2026.175264) | 2026 | Chemical Engineering Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning from Yesterday&#x27;s Error: An Efficient Online Learning Method for Traffic Demand Prediction](https://arxiv.org/abs/2602.21757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning inadequacy of Bayesian neural operators for PDE-constrained inference and design](https://arxiv.org/abs/2611.19115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

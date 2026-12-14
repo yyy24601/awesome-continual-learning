@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Exploration of Pareto-preserving Search Space Transformations in Multi-objective Test Functions](https://doi.org/10.1145/3795095.3805129) | 2026 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring new directions in enhancing the ACTS parameter optimization suite](https://arxiv.org/abs/2608.14714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the Potential of Multi-objective Optimization for Single-task Model Learning](https://arxiv.org/abs/2611.37884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong](https://arxiv.org/abs/2612.17272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -164,24 +165,22 @@
 | [Mitigating Shortcut Reasoning in Language Models: A Gradient-Aware Training Approach](https://arxiv.org/abs/2603.20899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Stethoscope-Induced Shortcuts in Respiratory Sound Classification under Federated Domain Generalization with Causality-Inspired Interventions](https://arxiv.org/abs/2605.29862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MixCompress: Mixture of Experts for Variable Rate Learned Image Compression](https://doi.org/10.1007/978-3-032-37261-1_17) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ML for the hKLM at the 2nd Detector](https://arxiv.org/abs/2604.08447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [mlr3mbo: Bayesian Optimization in R](https://arxiv.org/abs/2603.29730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modeling LLM Unlearning as an Asymmetric Two-Task Learning Problem](https://arxiv.org/abs/2604.14808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ML for the hKLM at the 2nd Detector](https://doi.org/10.1088/1748-0221/21/07/c07016) | 2026 | Journal of Instrumentation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [mlr3mbo: Bayesian Optimization in R](https://doi.org/10.1016/j.patter.2026.101614) | 2026 | Patterns | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MODULE: A Mutual-Promoting Deep Unfolding Framework Towards Degradation-Robust Multi-modal Image Fusion](https://arxiv.org/abs/2611.27269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MO-ELA: Rigorously Expanding Exploratory Landscape Features for Automated Algorithm Selection in Continuous Multi-Objective Optimisation](https://arxiv.org/abs/2602.00098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOELIGA: a multi-objective evolutionary approach for feature selection with local improvement](https://arxiv.org/abs/2603.20934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MolRGen: A Training and Evaluation Setting for De Novo Molecular Generation with Reasonning Models](https://arxiv.org/abs/2603.18256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOMENTA: Mixture-of-Experts Over Multimodal Embeddings with Neural Temporal Aggregation for Misinformation Detection](https://arxiv.org/abs/2604.16172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Momentum-constrained Hybrid Heuristic Trajectory Optimization Framework with Residual-enhanced DRL for Visually Impaired Scenarios](https://arxiv.org/abs/2604.14986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Momentum-constrained Hybrid Heuristic Trajectory Optimization Framework with Residual-enhanced DRL for Visually Impaired Scenarios](https://doi.org/10.1016/j.asoc.2026.115568) | 2026 | Applied Soft Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MoMHa: Multi-Objective Optimization of LLM Harnesses over Accuracy, Safety, and Tokens](https://arxiv.org/abs/2609.30967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOON: Multi-Objective OrthoNormalized Updates for Multitask Learning](https://arxiv.org/abs/2608.11749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOON-RL: Multi-Objective Optimization via Objective Space Navigation with Reinforcement Learning](https://arxiv.org/abs/2611.15227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MoPET: Parameter-Efficient Mixture-of-Experts for Unified Medical Image Classification](https://arxiv.org/abs/2607.29462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [More Than Memory: Task-Conditioned Signed FFN Writes in Long-Context Retrieval](https://arxiv.org/abs/2607.16254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MO-SAE:Multi-Objective Stacked Autoencoders Optimization for Edge Anomaly Detection](https://doi.org/10.1109/smc58881.2025.11343286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Movable Antenna for Integrated Sensing and Communication in Air Sea Ground Networks](https://arxiv.org/abs/2607.17041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MPCS: Neuroplastic Continual Learning via Multi-Component Plasticity and Topology-Aware EWC](https://arxiv.org/abs/2605.02509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MPM-LLM4DSE: Reaching the Pareto Frontier in HLS with Multimodal Learning and LLM-Driven Exploration](https://arxiv.org/abs/2601.04801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MPM-LLM4DSE: Reaching the Pareto Frontier in HLS with Multimodal Learning and LLM-Driven Exploration](https://doi.org/10.23919/date69613.2026.11539388) | 2026 | Design, Automation &amp;amp;amp; Test in Europe Conference (DATE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multiclass Semantic Segmentation of Wildland Fire Images Using Context-Aware Centralized Copy-Paste Data Augmentation](https://arxiv.org/abs/2609.21241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multilingual Fine-Tuning via Localized Gradient Conflict Resolution](https://arxiv.org/abs/2606.05613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Emotion Regression with Multi-Objective Optimization and VAD-Aware Audio Modeling for the 10th ABAW EMI Track](https://arxiv.org/abs/2603.13760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Multi-objective optimization of a sustainable closed-loop supply chain network integrating time-varying life-cycle emission factors and carbon pricing policies](https://doi.org/10.1016/j.envc.2026.101740) | 2026 | Environmental Challenges | — | — | Metadata verified | metadata_api |
 | [Multi objective optimization of EDM process parameters for HCHCr steel](https://doi.org/10.1016/j.matpr.2023.12.028) | 2026 | Materials Today: Proceedings | — | — | Metadata verified | metadata_api |
 | [Multi-Objective Optimization of Electric Vehicle Charging: A Computational Framework for Balancing Electricity Cost and Battery Degradation under Grid Constraints](https://doi.org/10.5281/zenodo.25124436) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Multi-objective optimization of friction stir spot welded Al 6061-T6 incorporated with silicon carbide using hybrid Grey Rational Analysis-Taguchi technique](https://doi.org/10.1016/j.matpr.2022.12.086) | 2026 | Materials Today: Proceedings | — | — | Metadata verified | metadata_api |

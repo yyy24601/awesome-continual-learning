@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| State Abstractions for Lifelong Reinforcement Learning | Unknown | ICML | A | A&#42; | Candidate | curated_label |
+| Towards Realistic Evaluation of Industrial Continual Learning Scenarios with an Emphasis on Energy Consumption and Computational Footprint | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
+| Towards Safe Policy Improvement for Non-Stationary MDPs | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |
+| Two-stage LLM Fine-tuning with Less Specialization and More Generalization | Unknown | ICLR | A | A&#42; | Candidate | curated_label |
 | UC-OWOD: Unknown-Classified Open World Object Detection | Unknown | ECCV | B | A&#42; | Candidate | curated_label |
 | [&#96;WA&#96;: Maintaining Discrimination and Fairness in Class Incremental Learning. CVPR2020](https://arxiv.org/abs/1911.07053) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
 | [Adapting Text LLMs to Speech via Multimodal Depth Up-Scaling](https://doi.org/10.21437/interspeech.2026-2099) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -28,6 +32,8 @@
 | [Incremental Learning of Vision-Language Models via Task Subspace Projection and Dynamic LoRA](https://doi.org/10.1007/s11263-026-03079-5) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Locally Linear Continual Learning for Time Series based on VC-Theoretical Generalization Bounds](https://doi.org/10.1109/tpami.2026.3672726) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Memory-Bounded Continuation of Greedy Sampling for Continual Anomaly Detection](https://doi.org/10.5244/c.40.29) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Miles: Metric Learning with Expandable Subspace for Pre-Trained Model-Based Class-Incremental Learning](https://doi.org/10.1109/tip.2026.3716388) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Mind the Context: Continual Learning of Socially Appropriate Robot Actions via Environmental-Social Disentanglement](https://doi.org/10.1109/iros61738.2026.11777409) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Reasoning Segmentation for Open-World MLLMs without Catastrophic Forgetting](https://doi.org/10.1007/s11263-026-03118-1) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | metadata_api |
 | [TempRetriever: Fusion-based Temporal Dense Passage Retrieval for Time-Sensitive Questions](https://dl.acm.org/doi/10.1145/3773966.3777938) | 2026 | WSDM | B | A | Candidate | curated_label |
 | [Unsupervised Continual Clustering via Forward-Backward Knowledge Distillation](https://link.springer.com/chapter/10.1007/978-3-032-37657-2_4) | 2026 | ECML PKDD | B | A | Candidate | curated_label |
@@ -198,9 +204,3 @@
 | [CRoSS: A Continual Robotic Simulation Suite for Scalable Reinforcement Learning with High Task Diversity and Realistic Physics Simulation](https://doi.org/10.1109/ijcnn69854.2026.11729562) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Modal Knowledge Distillation for Speech Large Language Models](https://doi.org/10.1109/icassp55912.2026.11464272) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
 | [DELNet: Continuous All-in-One Weather Removal via Dynamic Expert Library](https://doi.org/10.1109/icassp55912.2026.11463538) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DistilMOS: Layer-Wise Self-Distillation For Self-Supervised Learning Model-Based MOS Prediction](https://doi.org/10.1109/icassp55912.2026.11464858) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FadeMem: Biologically-Inspired Forgetting for Efficient Agent Memory](https://doi.org/10.1109/icassp55912.2026.11462095) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FGGM: Fisher-Guided Gradient Masking for Continual Learning](https://doi.org/10.1109/icassp55912.2026.11462111) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Geodesic-SVDD Latent Mixup for One-Shot Distributed Tabular Learning](https://doi.org/10.1109/ijcnn69854.2026.11728825) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Hybrid-Field Sparse Channel Representation and Recovery for XL-RIS-Assisted mmWave MIMO Systems](https://doi.org/10.1109/twc.2026.3746249) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Incremental Learning for Audio Classification with Hebbian Deep Neural Networks](https://doi.org/10.1109/icassp55912.2026.11463166) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

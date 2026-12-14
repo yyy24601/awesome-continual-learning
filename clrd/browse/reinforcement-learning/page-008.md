@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [How to Effectively Manage the Energy in Residential Systems: Development and Comparison of Methods](https://doi.org/10.13140/rg.2.2.13155.41763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How to Train Your Deep Research Agent? Prompt, Reward, and Policy Optimization in Search-R1](https://arxiv.org/abs/2602.19526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How well can off-the-shelf LLMs elucidate molecular structures from mass spectra using chain-of-thought reasoning?](https://doi.org/10.1186/s13321-026-01234-1) | 2026 | Journal of Cheminformatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Human Supervision as an Information Bottleneck: A Unified Theory of Error Floors in Human-Guided Learning](https://doi.org/10.1109/cai68641.2026.11536549) | 2026 | IEEE Conference on Artificial Intelligence (CAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Human-to-Robot Interaction: Learning from Video Demonstration for Robot Imitation](https://arxiv.org/abs/2602.19184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HuMI: Humanoid Whole-Body Manipulation from Humanoid-Free Demonstrations](https://arxiv.org/abs/2602.06643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid Belief Reinforcement Learning for Efficient Coordinated Spatial Exploration](https://arxiv.org/abs/2603.03595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid Offline-Online Reinforcement Learning for Sensorless, High-Precision Force Regulation in Surgical Robotic Grasping](https://arxiv.org/abs/2602.23870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid Orchestration of Edge AI and Microservices via Graph-based Self-Imitation Learning](https://arxiv.org/abs/2603.06669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Length-Unbiased Sequence Policy Optimization: Revealing and Controlling Response Length Variation in RLVR](https://arxiv.org/abs/2602.05261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training](https://arxiv.org/abs/2612.05807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Let Execution Do the Teaching](https://arxiv.org/abs/2611.19875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Let the Fixer Decide: Training a Code Localizer from the Fixer&#x27;s Likelihood](https://arxiv.org/abs/2611.12164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging Psychophysical Attentional Distribution for Gaze-Augmented Reward Modeling](https://arxiv.org/abs/2611.13477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LexiSafe: Offline Safe Reinforcement Learning with Lexicographic Safety-Reward Hierarchy](https://doi.org/10.1109/iccps68698.2026.00018) | 2026 | ACM/IEEE 17th International Conference on Cyber-Physical Systems (ICCPS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [LightSim: A Lightweight Cell Transmission Model Simulator for Traffic Signal Control Research](https://arxiv.org/abs/2602.21852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lightweight Anomaly Detection for Smart Home IOT Traffic Using Decision Trees and Random Forests](https://doi.org/10.55041/ijcope.ngtdac.070) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Metadata verified | metadata_api |
-| [Lightweight Yet Secure: Secure Scripting Language Generation via Lightweight LLMs](https://arxiv.org/abs/2601.06419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

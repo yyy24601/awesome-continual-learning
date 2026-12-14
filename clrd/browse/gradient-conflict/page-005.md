@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Synthesizing Best Abstract Transformers via Parallel Bit-Vector Optimization](https://arxiv.org/abs/2606.16229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synthetic Network Packet Generation through Statistical Learning and Genetic Algorithms](https://arxiv.org/abs/2606.20864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [System-Level Design of Scalable Fluxonium Quantum Processors with Double-Transmon Couplers](https://arxiv.org/abs/2604.26373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tackling Failure Modes of PINNs and PIKANs Using Conflict-Free Gradients](https://arxiv.org/abs/2609.14841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Comparative Explanations: Explanation Guided Decision Making for Human-in-the-Loop Preference Selection](https://arxiv.org/abs/2504.03744) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Composite Indicator-Guided Infilling Sampling for Expensive Multi-Objective Optimization](https://arxiv.org/abs/2503.22224) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compressing Multi-Task Model for Autonomous Driving via Pruning and Knowledge Distillation](https://arxiv.org/abs/2511.05557) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Computational Intelligence based Land-use Allocation Approaches for Mixed Use Areas](https://arxiv.org/abs/2508.15240) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

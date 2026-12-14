@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Empirical Minimal-Realisation Compression of Deep Neural Networks via Controllability-Observability Tests](https://arxiv.org/abs/2607.05457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Empirical Validation of the Golden Topological Optimizer (GTO): Reproducible Benchmarks in Computer Vision and Autoregressive Language Modeling Across Multi-Scale Architectures](https://doi.org/10.5281/zenodo.24431675) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Empowering Compact LLMs with Fusion of Layer-wise Exits for Recommendation](https://arxiv.org/abs/2608.17316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [End-to-End Voice Intent Recognition for Spontaneous Human-Drone Interaction with Naive Users](https://doi.org/10.1109/ro-man72286.2026.11714651) | 2026 | IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ENEC: A Lossless AI Model Compression Method Enabling Fast Inference on Ascend NPUs](https://doi.org/10.1109/isca66397.2026.00100) | 2026 | ACM/IEEE 53rd Annual International Symposium on Computer Architecture (ISCA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Energy-Aware Ensemble Learning for Coffee Leaf Disease Classification](https://doi.org/10.1109/ccnc65079.2026.11366365) | 2026 | IEEE 23rd Consumer Communications &amp;amp;amp; Networking Conference (CCNC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Energy-Efficient Plant Monitoring via Knowledge Distillation](https://arxiv.org/abs/2604.27178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [JW-VL: A Vision-Language Model for Solar Physics](https://doi.org/10.1088/1674-4527/ae5a5d) | 2026 | Research in Astronomy and Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [K2P: Label-Free Knowledge to Prompt Distillation](https://arxiv.org/abs/2609.38898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KBSpec: LLM-driven Formal Specification Generation with Evolving Domain Knowledge Base](https://arxiv.org/abs/2606.21339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KDCM: Reducing Hallucination in LLMs through Explicit Reasoning Structures](https://arxiv.org/abs/2601.04086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KD-EKF: Knowledge-Distilled Adaptive Covariance EKF for Robust UWB/PDR Indoor Localization](https://doi.org/10.1016/j.iot.2026.102187) | 2026 | Internet of Things | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [KDFlow: A User-Friendly and Efficient Knowledge Distillation Framework for Large Language Models](https://arxiv.org/abs/2603.01875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KDFP: A first-principles approach to knowledge distillation in large language models](https://arxiv.org/abs/2610.10854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

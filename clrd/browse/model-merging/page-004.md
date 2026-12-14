@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Aya Vision: Advancing the Frontier of Multilingual Multimodality](https://arxiv.org/abs/2505.08751) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backdoor Vectors: a Task Arithmetic View on Backdoor Attacks and Defenses](https://arxiv.org/abs/2510.08016) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BADTV: Unveiling Backdoor Threats in Third-Party Task Vectors](https://doi.org/10.1145/3830454.3832640) | 2025 | ACM SIGSAC Conference on Computer and Communications Security (CCS) | — | — | Metadata verified | metadata_api |
 | [Balanced Actor Initialization: Stable RLHF Training of Distillation-Based Reasoning Models](https://arxiv.org/abs/2509.00309) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [SeWA: Selective Weight Average via Probabilistic Masking](https://arxiv.org/abs/2502.10119) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single-Input Multi-Output Model Merging: Leveraging Foundation Models for Dense Multi-Task Learning](https://arxiv.org/abs/2504.11268) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Skill Expansion and Composition in Parameter Space](https://arxiv.org/abs/2502.05932) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Souper-Model: How Simple Arithmetic Unlocks State-of-the-Art LLM Performance](https://arxiv.org/abs/2511.13254) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

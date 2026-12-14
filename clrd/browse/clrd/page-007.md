@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Loss Decoupling for Task-Agnostic Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/249f73e01f0a2bb6c8d971b565f159a7-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [&#96;MEMO&#96;: A Model or 603 Exemplars: Towards Memory-Efficient Class-Incremental Learning. ICLR 2023](https://arxiv.org/abs/2205.13218) | 2023 | ICLR | A | A&#42; | Conflict | curated_label |
+| [Multi-Domain Lifelong Visual Question Answering via Self-Critical Distillation](https://dl.acm.org/doi/pdf/10.1145/3581783.3612121) | 2023 | ACM MM | A | A&#42; | Candidate | curated_label |
+| Online Bias Correction for Task-Free Continual Learning | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | Online Boundary-Free Continual Learning by Scheduled Data Prior | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | On the Soft-Subnetwork for Few-Shot Class Incremental Learning | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | [On the Stability-Plasticity Dilemma in Continual Meta-Learning: Theory and Algorithm](https://proceedings.neurips.cc/paper_files/paper/2023/hash/57587d8d6a7ede0e5302fc22d0878c53-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | [Dataset Condensation with Differentiable Siamese Augmentation](https://proceedings.mlr.press/v139/zhao21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Deep Metric Learning for Open World Semantic Segmentation](https://openaccess.thecvf.com/content/ICCV2021/html/Cen_Deep_Metric_Learning_for_Open_World_Semantic_Segmentation_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [DER: Dynamically Expandable Representation for Class Incremental Learning](https://arxiv.org/abs/2103.16788) | 2021 | CVPR | A | A&#42; | Conflict | curated_label |
-| [Detection and Continual Learning of Novel Face Presentation Attacks](https://openaccess.thecvf.com/content/ICCV2021/html/Rostami_Detection_and_Continual_Learning_of_Novel_Face_Presentation_Attacks_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Distilling causal effect of data in class-incremental learning](https://openaccess.thecvf.com/content/CVPR2021/html/Hu_Distilling_Causal_Effect_of_Data_in_Class-Incremental_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Dualnet: Continual learning, fast and slow](https://proceedings.neurips.cc/paper_files/paper/2021/hash/86a1fa88adb5c33bd7a68ac2f9f3f96b-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Dynamic Language Models for Continuously Evolving Content](https://doi.org/10.1145/3447548.3467162) | 2021 | KDD | — | A&#42; | Metadata verified | curated_label |

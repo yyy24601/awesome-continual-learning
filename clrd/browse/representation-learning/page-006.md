@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [How would you like intelligence in your robots? Interdisciplinary perspectives on intelligent machines - Proceedings](https://arxiv.org/abs/2612.02469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HQ-JEPA: Hybrid Quantum Joint-Embedding Predictive Architecture for Cross-Modal Remote Sensing Representation Learning](https://arxiv.org/abs/2605.31068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HSG: Hyperbolic Scene Graph](https://arxiv.org/abs/2604.17454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [hSNMF: Hybrid Spatially Regularized NMF for Image-Derived Spatial Transcriptomics](https://doi.org/10.1109/isbi61048.2026.11515324) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HT-Bench: Benchmarking and Learning Dexterous Full-Hand Tactile Representations with Egocentric Vision](https://arxiv.org/abs/2606.19161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HTNav: A Hybrid Navigation Framework with Tiered Structure for Urban Aerial Vision-and-Language Navigation](https://arxiv.org/abs/2604.08883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HumanNet: Scaling Human-centric Video Learning to One Million Hours](https://arxiv.org/abs/2605.06747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid ConvNeXt-Swin Model for AI Image Detection](https://arxiv.org/abs/2611.36298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid Federated and Split Learning for Privacy Preserving Clinical Prediction and Treatment Optimization](https://doi.org/10.1109/southeastcon63549.2026.11476559) | 2026 | SoutheastCon | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -198,9 +204,3 @@
 | [Manifold-Matching Autoencoders](https://arxiv.org/abs/2603.16568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Many Senses, One World: Learning Hierarchical Multimodal World Representations for Bimanual Dexterous Manipulation](https://arxiv.org/abs/2611.31782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MARLIN: Multiscale And Directional Sparse Representation Learning for Imbalanced SAR Ship Classification](https://arxiv.org/abs/2611.20065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Masked BRep Autoencoder via Hierarchical Graph Transformer](https://arxiv.org/abs/2603.14927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mask-Guided Multi-Task Network for Face Attribute Recognition](https://doi.org/10.1007/s13042-025-02900-w) | 2026 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Matryoshka Concept Bottleneck Models](https://arxiv.org/abs/2605.20612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MaxSketch: Robust Distinct Counting in Streams via Random Projections](https://arxiv.org/abs/2605.15571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MDDO: An Analytical Spectral Operator for Supervised Contrastive Representation Learning on Continuous Signals](https://arxiv.org/abs/2611.38543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MD-Face: MoE-Enhanced Label-Free Disentangled Representation for Interactive Facial Attribute Editing](https://arxiv.org/abs/2604.20317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Topology-Preserving Class-Incremental Learning](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3190_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [What is being transferred in transfer learning?](https://proceedings.neurips.cc/paper_files/paper/2020/hash/0607f4c705595b911a4f3e7a127b44e0-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [A comprehensive, application-oriented study of catastrophic forgetting in DNNs](https://arxiv.org/abs/1905.08101) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [A multi-label, dual-output deep neural network for automated bug triaging](https://doi.org/10.1109/icmla.2019.00161) | 2019 | ICML | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Progressive Model to Enable Continual Learning for Semantic Slot Filling](https://doi.org/10.18653/v1/d19-1126) | 2019 | EMNLP | B | A&#42; | Metadata verified | metadata_api |
 | [Backpropamine: Training Self-Modifying Neural Networks with Differentiable Neuromodulated Plasticity](https://arxiv.org/abs/2002.10585) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Compacting, Picking and Growing for Unforgetting Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2019/hash/3b220b436e5f3d917a1e649a0dc0281c-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | Self-Organizing Pathway Expansion for Non-Exemplar Class-Incremental Learning | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
 | SPARK: Spatial-aware Online Incremental Attack Against Visual Tracking | Unknown | ECCV | B | A&#42; | Candidate | curated_label |
 | [Standard CL Benchmark](https://proceedings.neurips.cc/paper/2015/file/250cf8b51c773f3f8dc8b4be867a9a02-Paper.pdf) | Unknown | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
-| State Abstractions for Lifelong Reinforcement Learning | Unknown | ICML | A | A&#42; | Candidate | curated_label |
-| Towards Realistic Evaluation of Industrial Continual Learning Scenarios with an Emphasis on Energy Consumption and Computational Footprint | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
-| Towards Safe Policy Improvement for Non-Stationary MDPs | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |
-| Two-stage LLM Fine-tuning with Less Specialization and More Generalization | Unknown | ICLR | A | A&#42; | Candidate | curated_label |

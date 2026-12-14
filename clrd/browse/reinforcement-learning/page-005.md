@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BinaryPPO: Efficient Policy Optimization for Binary Classification](https://arxiv.org/abs/2602.02708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Binding Mode Matters: Hotspot-Aware Drug Discovery via Explorative Preferences](https://arxiv.org/abs/2611.14956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boltzmann Reinforcement Learning for Noise resilience in Analog Ising Machines](https://arxiv.org/abs/2602.09162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bookkeeping Is Not Judgement: EJBench, an Engineering Judgement Benchmark Built from a Conjugate Heat Transfer Design Campaign](https://arxiv.org/abs/2611.21707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boosting deep Reinforcement Learning using pretraining with Logical Options](https://arxiv.org/abs/2603.06565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boosting LLM Reasoning via Human-Inspired Reward Shaping](https://arxiv.org/abs/2602.04265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Maximum Entropy Reinforcement Learning via One-Step Flow Matching](https://arxiv.org/abs/2602.01606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bootstrapping Exploration with Group-Level Natural Language Feedback in Reinforcement Learning](https://arxiv.org/abs/2603.04597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boundary-Aware NL2SQL: Integrating Reliability through Hybrid Reward and Data Synthesis](https://arxiv.org/abs/2601.10318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Deep Q-Network Based Resilient Drone Communication:Neutralizing First-Order Markov Jammers](https://arxiv.org/abs/2601.06095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep reinforcement learning-based cooperative encirclement strategy for multiple unmanned surface vehicles in bounded obstacle-rich environments](https://doi.org/10.5281/zenodo.25100791) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Deep Reinforcement Learning-Based Dynamic Resource Allocation in Cell-Free Massive MIMO](https://doi.org/10.1109/icc59461.2026.11586919) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Deep reinforcement learning-based hull cleaning planning with multiple cleaning modes in container shipping](https://doi.org/10.1016/j.tre.2026.105433) | 2026 | Transportation Research Part E Logistics and Transportation Review | — | — | Metadata verified | metadata_api |
-| [Deep Reinforcement Learning-Based Optimization Methods for Industrial Process Control](https://doi.org/10.1142/s2424862226500211) | 2026 | Journal of Industrial Integration and Management | — | — | Metadata verified | metadata_api |
-| [Deep reinforcement learning for active simultaneous localization and mapping: a systematic review](https://doi.org/10.3389/frobt.2026.2017674) | 2026 | Frontiers in Robotics and AI | — | — | Metadata verified | metadata_api |
-| [Deep Reinforcement Learning for Control of Microgrids: A Review](https://doi.org/10.54692/lgurjcsit.2022.0604359) | 2026 | Lahore Garrison University Research Journal of Computer Science and Information Technology | — | — | Metadata verified | metadata_api |
-| [Deep Reinforcement Learning for Fault-Adaptive Routing in Eisenstein-Jacobi Interconnection Topologies](https://doi.org/10.1109/access.2026.3733611) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Deep Reinforcement Learning for Heat Pump and Underfloor Heating Control: An End-to-End Case Study](https://arxiv.org/abs/2611.23063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

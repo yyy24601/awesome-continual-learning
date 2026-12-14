@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [VLM2Rec: Resolving Modality Collapse in Vision-Language Models for Sequential Recommendation](https://arxiv.org/abs/2603.17450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms](https://arxiv.org/abs/2612.15175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VMF-GOS: Geometry-guided virtual Outlier Synthesis for Long-Tailed OOD Detection](https://arxiv.org/abs/2602.05415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VOICE: A Vision-Omics Foundation Model Integrating Direct and Retrieval-Based Prediction of In-situ Single-Cell Gene Expression](https://arxiv.org/abs/2608.08366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,6 +197,7 @@
 | [Memorize and Rank: Elevating Large Language Models for Clinical Diagnosis Prediction](https://arxiv.org/abs/2501.17326) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Memory Storyboard: Leveraging Temporal Segmentation for Streaming Self-Supervised Learning from Egocentric Videos](https://arxiv.org/abs/2501.12254) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MixRec: Individual and Collective Mixing Empowers Data Augmentation for Recommender Systems](https://doi.org/10.1145/3696410.3714565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MMLGNet: Cross-Modal Alignment of Remote Sensing Data using CLIP](https://doi.org/10.1109/ingarss67683.2025.11583831) | 2025 | IEEE India Geoscience and Remote Sensing Symposium (InGARSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MM-Retinal V2: Transfer an Elite Knowledge Spark into Fundus Vision-Language Pretraining](https://arxiv.org/abs/2501.15798) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Molecular Graph Contrastive Learning with Line Graph](https://arxiv.org/abs/2501.08589) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Momentum Contrastive Learning with Enhanced Negative Sampling and Hard Negative Filtering](https://arxiv.org/abs/2501.16360) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

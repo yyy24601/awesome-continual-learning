@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Deciding two-variable logic with global and local Presburger quantification](https://arxiv.org/abs/2610.39108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Declarative Explanations for Graph Neural Networks: A Demonstration](https://arxiv.org/abs/2610.26104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Declining Modularity of Intellectual Bases During the Emergence of Research Areas](https://arxiv.org/abs/2608.16602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoding Functional Networks for Visual Categories via GNNs](https://doi.org/10.1109/isbi61048.2026.11515478) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Decoding Molecular Structure–Kinetics Relationships in Gas-Phase Oxidation of Organic Compounds via Interpretable Graph Neural Networks](https://doi.org/10.1021/prechem.6c00117) | 2026 | Precision Chemistry | — | — | Metadata verified | metadata_api |
+| [Decomposition-Adaptive 2-FWL: Efficient Graph Representation Learning via Cut Vertices and Separation Pairs](https://arxiv.org/abs/2612.15180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Decoupled Prune-and-Reconstruct: Training on a Compact Core with Double-Layer Sparsification](https://arxiv.org/abs/2610.34140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoupled Structure-Feature Alignment via Alternating Optimization for Graph Learning](https://arxiv.org/abs/2607.11577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Bundle Adjustment](https://arxiv.org/abs/2611.18256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Graph-Language Fusion for Structure-Aware Code Generation](https://doi.org/10.1145/3793655.3793724) | 2026 | Proceedings of the  IEEE/ACM Third International Conference on AI Foundation Models and Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Deep-Learning-Accelerated Dopant Selection for High-k HfO2 Dielectrics: A Disorder-Resolved Study of Y, Si and Al](https://arxiv.org/abs/2608.11725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepNC: A Fast GNN-based Pre-Verification Surrogate for TSN Configuration](https://arxiv.org/abs/2607.24398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Neural Sheaf Diffusion](https://arxiv.org/abs/2605.19021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Reinforcement Learning on Item-Compatibility Graphs for One-Dimensional Bin Packing](https://arxiv.org/abs/2609.25397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Explicit Electric Potential-Embedded Machine Learning Framework: A Unified Description from Atomic to Electronic Scales](https://arxiv.org/abs/2604.07322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explicit Frictional Contact Modeling in Neural Garment Simulation](https://arxiv.org/abs/2610.33492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Concept Subspace for Self-explainable Text-Attributed Graph Learning](https://arxiv.org/abs/2604.11986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring ESS$ν$SB Near Water Cherenkov Detector Designs Through Graph Neural Network Flavour Identification](https://arxiv.org/abs/2608.23773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Oversmoothing with Householder Matrices](https://arxiv.org/abs/2608.12514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Sparse Matrix Multiplication Kernels on the Cerebras CS-3](https://arxiv.org/abs/2604.27985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Subnetwork Interactions in Heterogeneous Brain Network via Prior-Informed Graph Learning](https://arxiv.org/abs/2603.19307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring the impact of adaptive rewiring in Graph Neural Networks](https://arxiv.org/abs/2602.10754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring the World of Lipids with Machine-Learned Coarse-Grained Models](https://arxiv.org/abs/2611.05100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Expressive Power of Deep Homomorphism Networks over Relational Databases](https://arxiv.org/abs/2605.22852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ExPrIS: Knowledge-Level Expectations as Priors for Object Interpretation from Sensor Data](https://doi.org/10.1007/s13218-026-00901-7) | 2026 | KI - Künstliche Intelligenz | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Extracting roof geometrical components from bimodal datasets using deformable convolutions and graph neural networks](https://doi.org/10.1080/17538947.2026.2776725) | 2026 | International Journal of Digital Earth | — | — | Metadata verified | metadata_api |
-| [Extremely Fast and Compact Binary Graph Representations via Randomized Operator Sketching](https://arxiv.org/abs/2609.32641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Factored Sparse Approximate Inverse Preconditioning via Spectral Optimization](https://arxiv.org/abs/2606.22742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

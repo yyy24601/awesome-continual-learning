@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Systematic Evaluation of Co-folding Model Representations for Small-Molecule Learning](https://arxiv.org/abs/2602.13249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A systematic literature Review for Transformer-based Software Vulnerability detection](https://arxiv.org/abs/2604.24822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Theory of Generalization in Deep Learning](https://arxiv.org/abs/2605.01172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Theory on Flow Matching with Neural Networks](https://arxiv.org/abs/2606.10089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A thorough review on Deep Learning approaches to 2D-to-3D Registration in Medical Imaging](https://arxiv.org/abs/2611.17468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Atom-level Protein Representation Learning Improves Protein Structure Prediction](https://arxiv.org/abs/2605.22133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Atoms of Thought: Universal EEG Representation Learning with Microstates](https://doi.org/10.1145/3746270.3760230) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Transport Geometry of Benign Overfitting](https://arxiv.org/abs/2604.08625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attention-based PCA](https://arxiv.org/abs/2605.18315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios](https://arxiv.org/abs/2612.07894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Context-aware tokenization for Cross-subject Emotion Decoding from EEG](https://arxiv.org/abs/2606.00884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Context Patch Fusion With Class Token Enhancement for Weakly Supervised Semantic Segmentation](https://doi.org/10.32604/cmes.2025.074467) | 2026 | Computer Modeling in Engineering &amp;amp; Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Contextual stochastic optimization using learned feature representations](https://arxiv.org/abs/2611.36592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ContiGuard: A Framework for Continual Toxicity Detection Against Evolving Evasive Perturbations](https://doi.org/10.1145/3774904.3792545) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Continual Visual and Verbal Learning Through a Child&#x27;s Egocentric Input](https://arxiv.org/abs/2606.05115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Continuous Latent Diffusion Language Model](https://arxiv.org/abs/2605.06548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Continuous Limits of Coupled Flows in Representation Learning](https://arxiv.org/abs/2604.16801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrast encodes inductive bias: separating slow noise from dynamics in predictive representation learning](https://arxiv.org/abs/2606.07770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

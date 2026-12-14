@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Efficient Inter-Task Attention for Multitask Transformer Models](https://arxiv.org/abs/2508.04422) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Knowledge Transfer in Multi-Task Learning through Task-Adaptive Low-Rank Representation](https://arxiv.org/abs/2505.00009) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Multi-Task Modeling through Automated Fusion of Trained Models](https://arxiv.org/abs/2504.09812) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EFIT-mini: An Embedded, Multi-task Neural Network-driven Equilibrium Inversion Algorithm](https://arxiv.org/abs/2503.19467) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,6 +195,7 @@
 | [Multi-Task Equation Discovery](https://arxiv.org/abs/2509.25400) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multitask finetuning and acceleration of chemical pretrained models for small molecule drug property prediction](https://arxiv.org/abs/2510.12719) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning Based on Support Vector Machines and Twin Support Vector Machines: A Comprehensive Survey](https://arxiv.org/abs/2510.26392) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Learning by using Contextualized Word Representations for Syntactic Parsing of a Morphologically Rich Language](https://doi.org/10.1371/journal.pone.0332580) | 2025 | PLOS One | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Task Learning for Extracting Menstrual Characteristics from Clinical Notes](https://arxiv.org/abs/2503.24116) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Learning for Heterogeneous Multi-source Block-Wise Missing Data](https://arxiv.org/abs/2505.24413) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning for High-Dimensional Regression with Many Weak Instruments](https://arxiv.org/abs/2504.18107) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

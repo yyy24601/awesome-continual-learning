@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Merge++: Universal Merge Refinement Through Data-Free Checkpoint Inversion](https://arxiv.org/abs/2609.22886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging Beyond: Streaming LLM Updates via Activation-Guided Rotations](https://arxiv.org/abs/2602.03237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging Large Language Models and Battery Physics for User-Aware Electric Vehicle Driving Management](https://arxiv.org/abs/2609.27050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging Methods for Multilingual Knowledge Editing for Large Language Models: An Empirical Odyssey](https://doi.org/10.3390/electronics15122747) | 2026 | Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -13,7 +14,6 @@
 | [Mi:dm K 2.5 Pro](https://arxiv.org/abs/2603.18788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mint-Agent: Introducing Finance-Native Agentic Foundation Models](https://arxiv.org/abs/2608.16386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture-Trained Merging for Unified Multi-Objective Models](https://arxiv.org/abs/2610.01238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [M-Loss: Quantifying Model Merging Compatibility with Limited Unlabeled Data](https://arxiv.org/abs/2602.08564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MMGRid: Navigating Temporal-aware and Cross-domain Generative Recommendation via Model Merging](https://arxiv.org/abs/2601.15930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Merging as Probabilistic Inference in Fine-Tuning Parameter Space](https://arxiv.org/abs/2607.01689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Merging Brings Back Knowledge Removed by Large Language Model Unlearning](https://doi.org/10.5281/zenodo.24694680) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -33,7 +33,6 @@
 | [MOST: Model Merging via Orthogonal Space Transformation](https://arxiv.org/abs/2612.07596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Multi-Objective Bayesian Optimization for Model Merging](https://arxiv.org/abs/2608.14264) | 2026 | TMLR | — | — | Metadata verified | metadata_api |
 | [Multi-objective Evolutionary Merging Enables Efficient Reasoning Models](https://arxiv.org/abs/2604.06465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Stage Evolutionary Model Merging with Meta Data Driven Curriculum Learning for Sentiment-Specialized Large Language Modeling](https://arxiv.org/abs/2601.06780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Code LLMs: Data Mix or Model Merge?](https://arxiv.org/abs/2601.21115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nemotron ColEmbed V2: Top-Performing Late Interaction Embedding Models for Visual Document Retrieval](https://arxiv.org/abs/2602.03992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NestedVLA: Learning to Consolidate and Generate Skills for Vision-Language-Action Models](https://arxiv.org/abs/2610.23271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Asymmetric Conflict and Synergy in Post-training for LLM-based Multilingual Machine Translation](https://arxiv.org/abs/2502.11223) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Systematic Study of In-the-Wild Model Merging for Large Language Models](https://arxiv.org/abs/2511.21437) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [AutoMixAlign: Adaptive Data Mixing for Multi-Task Preference Optimization in LLMs](https://arxiv.org/abs/2506.00569) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aya Vision: Advancing the Frontier of Multilingual Multimodality](https://arxiv.org/abs/2505.08751) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

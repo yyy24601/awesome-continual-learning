@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Graph-augmented Segmentation for Enhanced In-Situ Geometry Reconstruction of Complex Shapes in Laser Powder Bed Fusion](https://arxiv.org/abs/2604.24234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Aware Stealthy Poison-Text Backdoors for Text-Attributed Graphs](https://arxiv.org/abs/2603.20339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Based Aggregation for Writer Identification and Retrieval](https://doi.org/10.1007/978-3-032-36207-0_8) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Based Deep Learning for Compressive Behavior of 3D-Printed Concrete Columns across Layers](https://doi.org/10.1177/13694332261491070) | 2026 | Advances in Structural Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Graph-Based Dynamic Expert Selection for Personalized Federated Learning](https://arxiv.org/abs/2603.28006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Based Financial Fraud Detection with Calibrated Risk Scoring and Structural Regularization](https://doi.org/10.1145/3811839.3811865) | 2026 | Proceedings of the  International Conference on AI Decision-Making and Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Graph-Based Inference and Topology-Aware Multi-Agent Reinforcement Learning for Large-Scale Railway Network Management](https://arxiv.org/abs/2609.30150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GRAPH-BASED LEARNING FOR UNDERSTANDING HUMAN BEHAVIOR IN INDUSTRIAL APPLICATIONS](https://doi.org/10.31891/2219-9365-2026-88-50) | 2026 | Measuring and computing devices in technological processes | — | — | Metadata verified | metadata_api |
+| [Graph-based learning of nanopore translocation event signals](https://doi.org/10.1039/d6nr01686c) | 2026 | Nanoscale | — | — | Metadata verified | metadata_api |
+| [Graph-Based Meshfree Multi-scale Coarse Space Approximation for Two-Level Schwarz Methods](https://arxiv.org/abs/2603.26149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Based Recognition of Simulated Train-Driver States From Facial and Upper-Body Keypoints](https://arxiv.org/abs/2610.07083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Based RL for Sequential Rendezvous Planning with Multiple Patrolling USVs](https://arxiv.org/abs/2611.12205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphBEAT: Graph-based Bucketized Event Aggregation Over Time for Early Risk Stratification of Gastrointestinal Cancers](https://arxiv.org/abs/2610.22014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Cascades: Contagion-Based Mesoscopic Rewiring for Structure-Aware Graph Machine Learning](https://arxiv.org/abs/2606.05046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Identifying Good Rules for Efficient SAT Encodings of Single-Constant Multiplication Using Machine Learning](https://doi.org/10.4204/eptcs.450.6) | 2026 | Electronic Proceedings in Theoretical Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Identifying the Group to Intervene on to Maximize Effect Under Cross-Group Interference](https://arxiv.org/abs/2603.11059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [If It Walks Like an Arbitrage: Protocol-Agnostic Detection with Decidable Structural Equivalence](https://arxiv.org/abs/2608.20377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Imitation Learning for Connection-Tableau Construction](https://arxiv.org/abs/2608.26009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Imitation Learning of Avoidance Modes for Efficient Multimodal Model Predictive Control](https://arxiv.org/abs/2610.16326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Impact of Graph Structure on Membership-Inference Risk for Graph Neural Networks](https://doi.org/10.56553/popets-2026-0138) | 2026 | Proceedings on Privacy Enhancing Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Impact of Local Descriptors Derived from Machine Learning Potentials in Graph Neural Networks for Molecular Property Prediction](https://arxiv.org/abs/2602.03046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Impact of Training Dataset Size for ML Load Flow Surrogates](https://arxiv.org/abs/2602.19667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IMPLEMENTATION OF GRAPH SIGNAL PROCESSING AND GRAPH LEARNING TECHNIQUES FOR MONITORING IN SMART GRIDS](https://doi.org/10.13023/etd.2026.495) | 2026 | UKnowledge (University of Kentucky) | — | — | Metadata verified | metadata_api |
-| [Implicit Feature Reweighting for Label-Free Graph Generalization](https://arxiv.org/abs/2610.29571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Implicit Machine Learning Force Fields Accelerate Molecular Dynamics Simulations](https://arxiv.org/abs/2607.29158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Implicit Neural Representation for Multiuser Continuous Aperture Array Beamforming](https://arxiv.org/abs/2603.16053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Implicit Regularization of Mini-Batch Training in Graph Neural Networks](https://arxiv.org/abs/2605.22480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Implicit Virtual Leader: Decentralized Vision-Only Relative Pose Estimation for Multi-Robot Formations](https://arxiv.org/abs/2607.15708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

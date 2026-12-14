@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Scaffolding for Cognitive Engagement in an Intelligent Tutoring System](https://arxiv.org/abs/2602.07308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Scheduling: A Reinforcement Learning Whittle Index Approach for Wireless Sensor Networks](https://doi.org/10.1109/access.2026.3673220) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Uncertainty-Aware Tree Search for Robust Reasoning](https://arxiv.org/abs/2602.06493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Value Decomposition: Coordinating a Varying Number of Agents in Urban Systems](https://arxiv.org/abs/2602.13309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AdaptManip: Learning Adaptive Whole-Body Object Lifting and Delivery with Online Recurrent State Estimation](https://arxiv.org/abs/2602.14363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Addressing Exogenous Variability in Cooperative Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2611.22067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdNanny: One Reasoning LLM for All Offline Ads Recommendation Tasks](https://arxiv.org/abs/2602.01563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A DQN-based model for intelligent network selection in heterogeneous wireless systems](https://arxiv.org/abs/2601.04978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advanced Manufacturing with Renewable and Bio-based Materials: AI/ML workflows and Process Optimization](https://arxiv.org/abs/2601.10382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Beyond Variance: Prompt-Efficient RLVR via Rare-Event Amplification and Bidirectional Pairing](https://arxiv.org/abs/2602.03452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BFS-PO: Best-First Search for Large Reasoning Models](https://arxiv.org/abs/2602.14917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bi-level RL-Heuristic Optimization for Real-world Winter Road Maintenance](https://arxiv.org/abs/2602.24097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BinaryPPO: Efficient Policy Optimization for Binary Classification](https://arxiv.org/abs/2602.02708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Binding Mode Matters: Hotspot-Aware Drug Discovery via Explorative Preferences](https://arxiv.org/abs/2611.14956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boltzmann Reinforcement Learning for Noise resilience in Analog Ising Machines](https://arxiv.org/abs/2602.09162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bookkeeping Is Not Judgement: EJBench, an Engineering Judgement Benchmark Built from a Conjugate Heat Transfer Design Campaign](https://arxiv.org/abs/2611.21707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boosting deep Reinforcement Learning using pretraining with Logical Options](https://arxiv.org/abs/2603.06565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boosting LLM Reasoning via Human-Inspired Reward Shaping](https://arxiv.org/abs/2602.04265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

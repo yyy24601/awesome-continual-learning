@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Benchmark Study of Neural Network Compression Methods for Hyperspectral Image Classification](https://arxiv.org/abs/2603.04720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Brief Overview: On-Policy Self-Distillation In Large Language Models](https://arxiv.org/abs/2605.18141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Case Study on Energy-Efficient Edge AI Crack Segmentation](https://doi.org/10.23919/splitech70133.2026.11685503) | 2026 | 11th International Conference on Smart and Sustainable Technologies (SpliTech) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Accelerating Compound LLM Training Workloads with Maestro](https://arxiv.org/abs/2605.10501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating Inference in Diffusion and Flow-Matching Models: A Cross-Task Survey from Sampling to System Execution](https://arxiv.org/abs/2611.40667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AC/DC on a Budget - Alternating Sparse Phases](https://arxiv.org/abs/2610.27758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ACE-Compression: An Ability-Centric Evaluation of Compressed Large Language Models](https://arxiv.org/abs/2610.27913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Compressing LLMs with MoP: Mixture of Pruners](https://arxiv.org/abs/2602.06127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compressing What Matters: Neuron Importance Meets Data-Aware Low Rank Approximation for Language Model Compression](https://doi.org/10.1109/access.2026.3653132) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Compression-Aware Fog–Cloud Inference for Smart-City Sensors](https://doi.org/10.65204/djes.v3i4.1000) | 2026 | Dijlah Journal of Engineering Sciences | — | — | Metadata verified | metadata_api |
-| [CompressionBench: How can your coding agents compress LLMs?](https://arxiv.org/abs/2611.06858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compression Forcing: Hierarchical History Tokenization Enables Flexible World Models](https://arxiv.org/abs/2611.04028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compression Formula for Nonattacking Fillings of Non-symmetric Macdonald Polynomials](https://arxiv.org/abs/2610.29950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compression of Polyconvex Envelopes of Isotropic Functions via Monotonic Input Convex Neural Networks](https://doi.org/10.1002/pamm.70184) | 2026 | Proceedings in Applied Mathematics and Mechanics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

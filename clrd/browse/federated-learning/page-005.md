@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dynamic Entanglement-Weighted Pruning for Quantum Federated Unlearning in Supply-Chain Risk Prediction](https://arxiv.org/abs/2608.17069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Feature-Embedding Communication via Codebook Distillation for Federated Recommendation](https://doi.org/10.1145/3799682.3841023) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dynamic Free-Rider Detection in Cross-Silo Federated Learning via Simulated Attack Patterns](https://arxiv.org/abs/2604.04611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Meta-Layer Aggregation for Byzantine-Robust Federated Learning](https://arxiv.org/abs/2603.16846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dysco: Dynamic Subspace Boosting to Mitigate LoRA Interference in Federated Learning](https://arxiv.org/abs/2607.14367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Federated learning for unpaired multimodal data](https://arxiv.org/abs/2601.17986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning Framework for Privacy-Preserving Kidney Stone Detection](https://arxiv.org/abs/2609.19740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning Meets Non-Terrestrial Networks: A Comprehensive Survey](https://arxiv.org/abs/2612.02161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning Meets Random Access: Energy-Efficient Uplink Resource Allocation](https://doi.org/10.1109/iccworkshops63917.2026.11586396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning of AnDE Classifiers](https://doi.org/10.1007/978-3-032-19102-1_28) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

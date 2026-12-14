@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Engagement in Online Continuing Education Among Clinical Nurses: A Network Analysis of Associated Factors](https://doi.org/10.21203/rs.3.rs-11760592/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Learning From Limited Data and Feedback for Cell Culture Process Monitoring: A Comparative Study](https://doi.org/10.1016/j.cej.2026.175264) | 2026 | Chemical Engineering Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Learning from Yesterday&#x27;s Error: An Efficient Online Learning Method for Traffic Demand Prediction](https://arxiv.org/abs/2602.21757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning inadequacy of Bayesian neural operators for PDE-constrained inference and design](https://arxiv.org/abs/2611.19115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Programming in Informal Spaces: Using Emotion as a Lens to Understand Novice Struggles on r/learnprogramming](https://doi.org/10.1145/3786580.3786946) | 2026 | Proceedings of the IEEE/ACM 48th International Conference on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Safely Without Knowing the World:COMPASS-Hedge](https://arxiv.org/abs/2603.22348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning the NMPC with Stability Guarantees](https://arxiv.org/abs/2611.11163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -44,11 +48,10 @@
 | [Mental health and well-being experiences of international university students living and studying in North East England, UK during the COVID-19 restrictions: a qualitative study](https://doi.org/10.4081/mw.2026.85) | 2026 | Mental Wellness | — | — | Metadata verified | metadata_api |
 | [Meta-Frieren: Beyond Single Level Online Learning](https://arxiv.org/abs/2611.07169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-LinEXP3: Online-within-Online Learning for Adversarial Linear Contextual Bandits](https://arxiv.org/abs/2609.09907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mind the Student: Behavioral and Contextual Cues for Automated Engagement Prediction in Online Learning](https://doi.org/10.1145/3776574.3832485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mind the Student: Behavioral and Contextual Cues for Automated Engagement Prediction in Online Learning](https://doi.org/10.1145/3776574.3832485) | 2026 | Proceedings of the 28th International Conference On Multimodal Interaction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Minimax Optimal Regret Bound for Adversarial MDPs with Unknown Transitions](https://arxiv.org/abs/2611.36511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mistake gating leads to energy and memory efficient continual learning](https://arxiv.org/abs/2604.14336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Modality Quantity and Quality Imbalance in Multimodal Online Federated Learning](https://doi.org/10.1109/tsp.2026.3712709) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Mixed-signal implementation of feedback-control optimizer for single-layer Spiking Neural Networks](https://arxiv.org/abs/2603.24113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mixed-signal implementation of feedback-control optimizer for single-layer Spiking Neural Networks](https://doi.org/10.1109/iscas66217.2026.11561994) | 2026 | IEEE International Symposium on Circuits and Systems (ISCAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Model-free online optimization of power de-rating for two-turbine wake mitigation](https://doi.org/10.1016/j.renene.2026.126791) | 2026 | Renewable Energy | — | — | Metadata verified | metadata_api |
 | [Modeling Learner-Technology Interaction Through Multilevel Gaze Transition Dynamics to Inform Usability in Online Learning](https://arxiv.org/abs/2611.25294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modeling Nonlinear Ability Trajectories and Learner Heterogeneity in Online Learning: A Bayesian Nonparametric Dynamic IRT Framework](https://arxiv.org/abs/2606.15525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -57,12 +60,9 @@
 | [Momentum LMS Theory beyond Stationarity: Stability, Tracking, and Regret](https://arxiv.org/abs/2602.11995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Monitoring for Shifts at Unknown Times: Parameter-Free Conditional Conformal Martingales](https://arxiv.org/abs/2610.17343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MTL-MHOL: Predicting Online Conversions under Delayed Feedback and Data Sparsity](https://arxiv.org/abs/2611.30648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Agentic AI for Fairness-Aware and Accelerated Multi-modal Large Model Inference in Real-world Mobile Edge Networks](https://doi.org/10.1109/tmc.2026.3747853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Depth Temporal Fusion for Feedforward, Locally Trained Spiking Neural Networks](https://arxiv.org/abs/2609.37047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Model Over-the-Air Federated Learning via Transceiver Beamforming and Device Grouping](https://arxiv.org/abs/2611.08783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Causal Bandits: Minimal Intervention Space and Policy-Level Learning](https://arxiv.org/abs/2611.19634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multiparametric continuous-time optimal control via Pontryagin&#x27;s Maximum Principle: explicit solutions and comparisons with discrete-time formulations](https://arxiv.org/abs/2603.16887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Robot Trajectory Planning via Constrained Bayesian Optimization and Local Cost Map Learning with STL-Based Conflict Resolution](https://arxiv.org/abs/2603.05767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-User Dueling Bandits: A Fair Approach using Nash Social Welfare](https://arxiv.org/abs/2605.01961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Week, In-Class Deployments of Telepresence Robots With Four Homebound K-12 Students: Benefits, Challenges, and Recommendations](https://doi.org/10.1007/s10639-025-13855-4) | 2026 | Education and Information Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Nearly Linear-Time Follow-the-Perturbed-Leader for Weakly Observable Graph Bandits](https://arxiv.org/abs/2611.04307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

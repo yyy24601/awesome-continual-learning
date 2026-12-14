@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Target-Aware Data Augmentation (TADA) for Cross-Project Defect Prediction](https://doi.org/10.1145/3872431) | 2026 | ACM Transactions on Software Engineering and Methodology | A | — | Metadata verified | metadata_api |
+| [WACV 2021&#93; Zero-Shot Recognition via Optimal Transport&#91;&#91;pdf](https://openaccess.thecvf.com/content/WACV2021/papers/Wang_Zero-Shot_Recognition_via_Optimal_Transport_WACV_2021_paper.pdf) | Unknown | WACV | — | A | Candidate | publisher_url_hint |
+| [Addressing Spatial Indistinguishability in Spatiotemporal Prediction via Optimal Transport-Guided Masking](https://doi.org/10.1016/j.patcog.2026.115059) | 2027 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accelerated Sinkhorn Algorithms for Partial Optimal Transport](https://doi.org/10.1109/icassp55912.2026.11463886) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Distribution Matching Approach to Neural Piano Transcription with Optimal Transport](https://doi.org/10.1109/icassp55912.2026.11461003) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AlignMamba-2: Enhancing Multimodal Fusion and Sentiment Analysis with Modality-Aware Mamba](https://doi.org/10.1016/j.patcog.2026.113517) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -19,6 +22,9 @@
 | [HA2F: Dual-module Collaboration-Guided Hierarchical Adaptive Aggregation Framework for Remote Sensing Change Detection](https://doi.org/10.1109/tgrs.2025.3650706) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Identifying common backbones of interactions underlying food webs via non-deterministic alignments](https://doi.org/10.1109/icassp55912.2026.11462837) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [InstanceRSR: Real-World Super-Resolution via Instance-Aware Representation Alignment](https://doi.org/10.1109/icassp55912.2026.11462690) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MIDI-LLaMA: An Instruction-Following Multimodal LLM for Symbolic Music Understanding](https://doi.org/10.1109/icassp55912.2026.11464141) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Modal Object Re-Identification with Dual Semantic Guidance and Global-Local Mutual Modulation](https://doi.org/10.1109/tcsvt.2026.3718646) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Scale Convolution with Optimal Transport Attention Effect on Multivariate Time Series](https://doi.org/10.1109/ijcnn69854.2026.11729911) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimal Transport-Based Distributional Pairing in Transfer Multiobjective Optimization](https://doi.org/10.1109/tevc.2025.3624132) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
 | [Sensor array and camera fusion via unbalanced optimal transport for 3D source localization](https://doi.org/10.1109/icassp55912.2026.11461674) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sinkhorn-CPD: Robust point cloud registration via unbalanced entropic optimal transport](https://doi.org/10.1016/j.cad.2026.104104) | 2026 | Computer-Aided Design | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -198,9 +204,3 @@
 | [A vision foundation model for single-cell biology via spatial gene cartography](https://arxiv.org/abs/2607.14163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Visual Dependence-Aware Framework for Multimodal Unsupervised Continual Post-Training](https://arxiv.org/abs/2608.26095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Avoiding Premature Collapse: Adaptive Annealing for Entropy-Regularized Structural Inference](https://arxiv.org/abs/2601.23039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Wasserstein Geometric Framework for Hebbian Plasticity](https://arxiv.org/abs/2604.16052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A weak transport approach to the Schrödinger-Bass bridge](https://arxiv.org/abs/2604.02312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BackPlay: Head-Only Look-Back Self-Correction for Diffusion Language Models](https://arxiv.org/abs/2601.06428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bag of Bags: Adaptive Visual Vocabularies for Genizah Join Image Retrieval](https://arxiv.org/abs/2604.08138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Balanced metric potentials at the large complex structure limit](https://arxiv.org/abs/2612.10751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ballistic](https://doi.org/10.5281/zenodo.25019447) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

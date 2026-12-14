@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multimodal Policy Internalization for Conversational Agents](https://proceedings.iclr.cc/paper_files/paper/2026/hash/97c46af86f14729d3c0d5d9770e5cdf6-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Null-Space Filtering for Data-Free Continual Model Merging: Preserving Stability, Promoting Plasticity](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d0da30e312b75a3fffd9e9191f8bc1b0-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Octopus: History-Free Gradient Orthogonalization for Continual Learning in Multimodal Large Language Models](https://arxiv.org/abs/2605.14938) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [One-Prompt Strikes Back: Sparse Mixture of Experts for Prompt-based Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/099ba28b20462dac7bf057d21c27a011-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Online Continual Learning with Dynamic Label Hierarchies](https://proceedings.mlr.press/v306/wang26hm.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [On the Shelf Life of Fine-Tuned LLM-Judges: Future-Proofing, Backward-Compatibility, and Question Generalization](https://proceedings.iclr.cc/paper_files/paper/2026/hash/61b3a82a6a37574b64c6485e6a7e0535-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [Advancing Prompt-based Methods for Replay-Independent General Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2025/hash/7edc4f114647cea088db4e27ff330d03-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Adversarial Robust Memory-Based Continual Learner](https://openaccess.thecvf.com/content/ICCV2025/html/Mi_Adversarial_Robust_Memory-Based_Continual_Learner_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A Generative Adaptive Replay Continual Learning Model for Temporal Knowledge Graph Reasoning](https://arxiv.org/abs/2506.04083) | 2025 | ACL | A | A&#42; | Metadata verified | curated_label |
-| [ALLaM: Large Language Models for Arabic and English](https://proceedings.iclr.cc/paper_files/paper/2025/hash/54c15a3033686e7999aecd2740c5a7c4-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [AnaCP: Toward Upper-Bound Continual Learning via Analytic Contrastive Projection](https://proceedings.neurips.cc/paper_files/paper/2025/hash/699b19e638a086ed3a6d1710c5aea504-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [AnalyticKWS: Towards Exemplar-Free Analytic Class Incremental Learning for Small-footprint Keyword Spotting](https://doi.org/10.18653/v1/2025.findings-acl.728) | 2025 | ACL | A | A&#42; | Metadata verified | metadata_api |

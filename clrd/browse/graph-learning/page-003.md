@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A graph neural network based chemical mechanism reduction method for combustion applications](https://arxiv.org/abs/2603.22318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A graph neural network for deep learning-based full event interpretation at FCC-ee](https://arxiv.org/abs/2610.06054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Graph Neural Network for Global Daily Fire Radiative Power Prediction at Medium-Range Lead Times](https://arxiv.org/abs/2610.11022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Graph Neural Network Framework for Characterizing Rainfall Variability Regimes across India](https://arxiv.org/abs/2608.20947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Graph Neural Network--Guided Genetic Algorithm for Physical Internet Supply Chain Optimization under Cost Uncertainty](https://doi.org/10.1109/sscet69323.2026.11735531) | 2026 | Southeast Symposium on Contemporary Engineering Topics (SSCET) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Graph Neural Network Surrogate Model for Incident-Based Travel Time Prediction Under Limited Sensor Data](https://arxiv.org/abs/2609.14678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Graph Prompt Fine-Tuning Method for WSN Spatio-Temporal Correlation Anomaly Detection](https://arxiv.org/abs/2601.12745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AHEAD: Advancing Multi-Class Label Aggregation with Interpretable Cross-Annotator Modeling](https://arxiv.org/abs/2607.18465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A hierarchical graph neural network for efficient particle-resolved prediction of granular flow dynamics](https://arxiv.org/abs/2611.17156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Hybrid Deep Learning Framework for Real-Time Intrusion Detection Using Graph Neural Networks and Transformer-Based Feature Fusion](https://doi.org/10.5281/zenodo.25046100) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [A Hybrid Equivariant-Scalar Message Passing Framework for Geometric Molecular Graphs](https://arxiv.org/abs/2612.01844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Hybrid GNN-FEM Framework for Phase-Field Fracture Simulation. Physics-Preserving Hybridization for Generalizable Surrogate Modeling](https://arxiv.org/abs/2606.19378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Hybrid TGN-SEAL Model for Dynamic Graph Link Prediction](https://doi.org/10.1140/epjds/s13688-026-00670-1) | 2026 | EPJ Data Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AICON: An operational global machine learning weather forecasting model](https://arxiv.org/abs/2608.24651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Beyond Parameter Finetuning: Test-Time Representation Refinement for Node Classification](https://arxiv.org/abs/2601.21615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Phenotypic Similarity: Relation Refinement and Selective Population Graph Learning for Multimodal Brain Disorder Diagnosis](https://arxiv.org/abs/2610.30902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond SBDD: Geometric Deep Learning in Polypharmacology and Multi-target Drug Design](https://doi.org/10.1016/j.jpha.2026.101845) | 2026 | Journal of Pharmaceutical Analysis | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Beyond Similarity: Heterogeneous Graph Learning for Multi-Objective Food Substitution in Charitable Food Agencies](https://arxiv.org/abs/2608.21979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Soft Masks: Hard-Perturbation Mixup Explainer for Robust GNN Explainability](https://arxiv.org/abs/2606.05756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond the Academic Monoculture: A Unified Framework and Industrial Perspective for Attributed Graph Clustering](https://arxiv.org/abs/2603.20829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond the Aggregation Dilemma: Prior-Retaining Decoupled Learning for Multimodal Graphs](https://arxiv.org/abs/2605.24684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond the Graph: An Adaptive Meta-Learner Fuses Explainability, Weather, and Dynamics for Robust Bus ETA Prediction](https://arxiv.org/abs/2609.31667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond the Laplacian: Doubly Stochastic Matrices for Graph Neural Networks](https://arxiv.org/abs/2604.15069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Trained Models: Compiling GNNs for a Sound Explainer Benchmark](https://arxiv.org/abs/2610.03526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Vision-Language Models: Visual-Semantic Affect Graphs for Emotion Recognition in Artworks](https://arxiv.org/abs/2610.35244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bilevel Graph Structure Learning, Revisited: Inner-Channel Origins of the Reported Gain](https://arxiv.org/abs/2605.07577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Billion-Scale Graph Foundation Models](https://arxiv.org/abs/2602.04768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bipartite Cholesky Graph Networks for Many-Body Quantum Chemistry](https://arxiv.org/abs/2605.25268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

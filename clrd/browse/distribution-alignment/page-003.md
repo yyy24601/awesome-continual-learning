@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Wasserstein Geometric Framework for Hebbian Plasticity](https://arxiv.org/abs/2604.16052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A weak transport approach to the Schrödinger-Bass bridge](https://arxiv.org/abs/2604.02312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BackPlay: Head-Only Look-Back Self-Correction for Diffusion Language Models](https://arxiv.org/abs/2601.06428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bag of Bags: Adaptive Visual Vocabularies for Genizah Join Image Retrieval](https://arxiv.org/abs/2604.08138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Balanced metric potentials at the large complex structure limit](https://arxiv.org/abs/2612.10751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ballistic](https://doi.org/10.5281/zenodo.25019447) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Ballistic : Recovering spatial domain trajectories with Optimal Transport](https://doi.org/10.64898/2026.12.10.772842) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
 | [Banach Control Barrier Functions for Large-Scale Swarm Control](https://arxiv.org/abs/2602.05011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BARQ: Balanced Codebook Refinement for Low-Bit LLM Quantization](https://arxiv.org/abs/2610.04490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Curvature bounds for the cost of coherence in conditional optimal transport](https://arxiv.org/abs/2610.09738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curvature-Conditioned Measures for Cosmological Peak Statistics: A Transport-Geometric Framework](https://doi.org/10.1088/1475-7516/2026/09/059) | 2026 | Journal of Cosmology and Astroparticle Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Curvature-Guided Geometric Representation for Protein-Ligand Binding Affinity Prediction](https://arxiv.org/abs/2606.14159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Curvature-Guided Sparsification for Graphs with Community Structure](https://arxiv.org/abs/2610.38708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CyclOT: Learning Quadratic Optimal Transport Maps via Synchronized Forward-Backward Interpolants](https://arxiv.org/abs/2609.13892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CyFM: Cylindrical Optimal Transport for Few-Step Complex-Valued Flow Matching](https://arxiv.org/abs/2609.14171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DA-Mamba: Learning Domain-Aware State Space Model for Global-Local Alignment in Domain Adaptive Object Detection](https://arxiv.org/abs/2603.18757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data and code for: Cross-Machine Transfer Learning for a Compact Spherical-Tokamak Breeder: A Disruption Model Pre-Trained on TCV, DIII-D, and NSTX with Honest Transfer Uncertainty](https://doi.org/10.17632/r5pjsycczh) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
-| [Data Curation and Model Souping: Unlocking Qwen3-0.6B for MS MARCO Passage Ranking](https://arxiv.org/abs/2610.14816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Similarity: Heterogeneous Graph Learning for Multi-Objective Food Substitution in Charitable Food Agencies](https://arxiv.org/abs/2608.21979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Soft Masks: Hard-Perturbation Mixup Explainer for Robust GNN Explainability](https://arxiv.org/abs/2606.05756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the Academic Monoculture: A Unified Framework and Industrial Perspective for Attributed Graph Clustering](https://arxiv.org/abs/2603.20829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the Aggregation Dilemma: Prior-Retaining Decoupled Learning for Multimodal Graphs](https://arxiv.org/abs/2605.24684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the Graph: An Adaptive Meta-Learner Fuses Explainability, Weather, and Dynamics for Robust Bus ETA Prediction](https://arxiv.org/abs/2609.31667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the Laplacian: Doubly Stochastic Matrices for Graph Neural Networks](https://arxiv.org/abs/2604.15069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Trained Models: Compiling GNNs for a Sound Explainer Benchmark](https://arxiv.org/abs/2610.03526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Vision-Language Models: Visual-Semantic Affect Graphs for Emotion Recognition in Artworks](https://arxiv.org/abs/2610.35244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bilevel Graph Structure Learning, Revisited: Inner-Channel Origins of the Reported Gain](https://arxiv.org/abs/2605.07577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Billion-Scale Graph Foundation Models](https://arxiv.org/abs/2602.04768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bipartite Cholesky Graph Networks for Many-Body Quantum Chemistry](https://arxiv.org/abs/2605.25268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiTA: Bidirectional Gated Recurrent Unit-Transformer Aggregator in a Temporal Graph Network Framework for Alert Prediction in Computer Networks](https://arxiv.org/abs/2604.22781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Blackknife: Query-Free Black-Box Rewiring Attacks on Heterogeneous Graph Neural Networks](https://arxiv.org/abs/2606.29240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Blocked Gibbs meets Diffusion Transformers: Unsupervised Learning for Constraint Optimization](https://arxiv.org/abs/2605.25129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Debiasing Message Passing to Mitigate Popularity Bias in GNN-based Collaborative Filtering](https://arxiv.org/abs/2605.11145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decadal wave reconstruction in the Mediterranean Sea with graph neural networks](https://arxiv.org/abs/2608.16449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralized Multi-Channel MANET Power Optimization Using Graph Neural Networks](https://doi.org/10.1109/icc59461.2026.11587961) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Deciding two-variable logic with global and local Presburger quantification](https://arxiv.org/abs/2610.39108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Declarative Explanations for Graph Neural Networks: A Demonstration](https://arxiv.org/abs/2610.26104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Declining Modularity of Intellectual Bases During the Emergence of Research Areas](https://arxiv.org/abs/2608.16602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decoding Functional Networks for Visual Categories via GNNs](https://doi.org/10.1109/isbi61048.2026.11515478) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Decoding Molecular Structure–Kinetics Relationships in Gas-Phase Oxidation of Organic Compounds via Interpretable Graph Neural Networks](https://doi.org/10.1021/prechem.6c00117) | 2026 | Precision Chemistry | — | — | Metadata verified | metadata_api |
-| [Decomposition-Adaptive 2-FWL: Efficient Graph Representation Learning via Cut Vertices and Separation Pairs](https://arxiv.org/abs/2612.15180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Decoupled Prune-and-Reconstruct: Training on a Compact Core with Double-Layer Sparsification](https://arxiv.org/abs/2610.34140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decoupled Structure-Feature Alignment via Alternating Optimization for Graph Learning](https://arxiv.org/abs/2607.11577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Bundle Adjustment](https://arxiv.org/abs/2611.18256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Graph-Language Fusion for Structure-Aware Code Generation](https://doi.org/10.1145/3793655.3793724) | 2026 | Proceedings of the  IEEE/ACM Third International Conference on AI Foundation Models and Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Deep-Learning-Accelerated Dopant Selection for High-k HfO2 Dielectrics: A Disorder-Resolved Study of Y, Si and Al](https://arxiv.org/abs/2608.11725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

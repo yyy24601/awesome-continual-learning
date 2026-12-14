@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Computational Intelligence based Land-use Allocation Approaches for Mixed Use Areas](https://arxiv.org/abs/2508.15240) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CONGRAD:Conflicting Gradient Filtering for Multilingual Preference Alignment](https://arxiv.org/abs/2503.23777) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constraining Nuclear Mass Models Using r-process Observables with Multi-objective Optimization](https://arxiv.org/abs/2506.06464) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Controllable Machine Unlearning via Gradient Pivoting](https://arxiv.org/abs/2510.19226) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [MoKD: Multi-Task Optimization for Knowledge Distillation](https://arxiv.org/abs/2505.08170) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOON: Multi-Objective Optimization-Driven Object-Goal Navigation Using a Variable-Horizon Set-Orienteering Planner](https://arxiv.org/abs/2505.12752) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MOOT: a Repository of Many Multi-Objective Optimization Tasks](https://arxiv.org/abs/2511.16882) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Morephy-Net: An Evolutionary Multi-objective Optimization for Replica-Exchange-based Physics-informed Neural Operator Learning Networks](https://arxiv.org/abs/2509.00663) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

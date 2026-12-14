@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [TopoVST: Toward Topology-fidelitous Vessel Skeleton Tracking](https://arxiv.org/abs/2603.14909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward a Unified Statistical Theory of Multi-View Pretraining for Neural Knowledge Graph Learning](https://arxiv.org/abs/2607.26346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward a universal foundation model for graph-structured data](https://arxiv.org/abs/2604.06391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Enhanced Water Detection in SWOT Pixel Clouds using Dynamic Graph Neural Networks](https://arxiv.org/abs/2609.34954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +200,7 @@
 | [Investigating the Effect of k-NN Preprocessing on Developing Graph Neural Networks: A Fairness-Based Perspective](https://doi.org/10.1109/iisa66859.2025.11771048) | 2025 | 16th International Conference on Information, Intelligence, Systems &amp;amp; Applications (IISA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Machine-Learned Hamiltonians for Quantum Transport Simulation of Valence Change Memories](https://doi.org/10.1109/sispad66650.2025.11186322) | 2025 | International Conference on Simulation of Semiconductor Processes and Devices (SISPAD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Machine learning pipeline for identifying tracks of muons and hadrons at GRAPES-3 muon telescope](https://doi.org/10.22323/1.501.0410) | 2025 | Proceedings of 39th International Cosmic Ray Conference — PoS(ICRC2025) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MQ-GNN: A Multi-Queue Pipelined Architecture for Scalable and Efficient GNN Training](https://doi.org/10.1109/access.2025.3539976) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The Deep Learning Cosmic Ray Energy Reconstruction Pipeline for the GRAPES-3 Experiment](https://doi.org/10.22323/1.501.0383) | 2025 | Proceedings of 39th International Cosmic Ray Conference — PoS(ICRC2025) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Graph Neural Network Approach for Solving the Ranked Assignment Problem in Multi-Object Tracking](https://doi.org/10.1109/iv55156.2024.10588674) | 2024 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Graph Neural Network Model for Real-Time Gesture Recognition Based on sEMG Signals](https://doi.org/10.1109/embc53108.2024.10781990) | 2024 | 46th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC) | — | — | Metadata verified | metadata_api |
