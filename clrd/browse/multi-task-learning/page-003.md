@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Foundation Model Challenge for Ultrasound Image Analysis](https://arxiv.org/abs/2612.08724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FrameONE: Hierarchical Motion Modeling for Universal Multi-View Echocardiographic Keyframe Detection](https://arxiv.org/abs/2607.00748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency Switching Mechanism for Parameter-E!cient Multi-Task Learning](https://arxiv.org/abs/2603.21111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Boundaries to Semantics: Prompt-Guided Multi-Task Learning for Petrographic Thin-section Segmentation](https://arxiv.org/abs/2604.14805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -163,7 +164,6 @@
 | [Reproducibility Outputs for a Preliminary Multi-Task Learning Study of Nanoparticle Migration and Toxicity in Food-Contact Packaging](https://doi.org/10.5281/zenodo.24931715) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Response-free item difficulty modelling for multiple-choice items with fine-tuned transformers: Component-wise representation and multi-task learning](https://arxiv.org/abs/2605.16991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RF-Based Macronutrient Estimation in Liquid Foods via Composition-Aware Multi-Task Learning](https://arxiv.org/abs/2611.19052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Multimodal Sentiment Analysis with Incomplete Modalities via Semantic-aware Completeness based Reconstruction](https://arxiv.org/abs/2609.10950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Multi-Source Covid-19 Detection in CT Images](https://arxiv.org/abs/2604.03320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Multi-Task Learning for Principal Component Analysis](https://arxiv.org/abs/2609.20733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RoCo Challenge at AAAI 2026: Benchmarking Robotic Collaborative Manipulation for Assembly Towards Industrial Automation](https://arxiv.org/abs/2603.15469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

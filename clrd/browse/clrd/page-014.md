@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continue, Adapt, or Yield: In-Turn Adaptation to Overlapping Speech in Full-Duplex Agents](https://arxiv.org/abs/2609.13117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continued Pretraining for Low-Resource Swahili ASR: Achieving State-of-the-Art Performance with Minimal Labeled Data](https://arxiv.org/abs/2603.11378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continued Pretraining of FinBERT on Finnish Histopathological Reports: Train-Time Signals and Proxy Downstream Correlations](https://doi.org/10.3934/aci.2026014) | 2026 | Applied Computing and Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Continuous Cognitive Coverage for Autonomous Robots via Event-Dependent Cognitive Treatment and Learning](https://arxiv.org/abs/2609.04770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models](https://arxiv.org/abs/2611.40354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continuous Learning of Gravity Field Irregularities Around Small Bodies via Neural Hamiltonian ODEs](https://doi.org/10.5270/esa-gnc-icatt-2026-267) | 2026 | Papers of ESA GNC-ICATT | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Continuous Online Fault Detection for Mobile Robots via Adaptive Edge Models](https://arxiv.org/abs/2609.29194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continuous Process-Level Evaluation for Evolving Enterprise AI Agent Skills](https://arxiv.org/abs/2610.01833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ContiStain: Cross-Domain Relation-Preserving Distillation for Continual Multi-Domain Virtual IHC Staining](https://arxiv.org/abs/2607.03851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -198,9 +204,3 @@
 | [Enhanced Continual Learning of Vision-Language Models with Model Fusion](https://arxiv.org/abs/2503.10705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Automatic Chord Recognition via Pseudo-Labeling and Knowledge Distillation](https://arxiv.org/abs/2602.19778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Enhancing Continual Learning for Software Vulnerability Prediction: Addressing Catastrophic Forgetting via Hybrid-Confidence-Aware Selective Replay for Temporal LLM Fine-Tuning](https://doi.org/10.5220/0014640400004061) | 2026 | Proceedings of the 12th International Conference on Information Systems Security and Privacy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Enhancing Medical Lesion Segmentation via Several Simple Modules](https://arxiv.org/abs/2610.41652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Enhancing Personalized Bladder Cancer Treatment Through Reinforcement Learning: A Recurrent Patient State Transition Decision Support Framework](https://arxiv.org/abs/2607.16916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Enhancing Pretrained Model-based Continual Representation Learning via Guided Random Projection](https://arxiv.org/abs/2603.19145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Entropic Control for Homeostatic Optimization: Pre-empting Catastrophic Forgetting via Dynamic Feedback](https://arxiv.org/abs/2610.34182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Environment Evolution for Terminal Agents](https://arxiv.org/abs/2609.04128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [EPAS: Efficient Training with Progressive Activation Sharing](https://arxiv.org/abs/2601.19089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

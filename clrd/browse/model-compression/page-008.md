@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Temporal Cross-Modal Knowledge-Distillation-Based Transfer-Learning for Gas Turbine Vibration Fault Detection](https://arxiv.org/abs/2604.14766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TempoVLA: Learning Speed-Controllable Vision-Language-Action Policies](https://arxiv.org/abs/2606.06491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tensor-based Multi-layer Decoupling](https://arxiv.org/abs/2604.10858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ternary Mamba: Grouped Quantization-Aware Training of W1.58A16 State Space Models](https://arxiv.org/abs/2606.18114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -166,6 +165,7 @@
 | [ICARE: cross-domain text classification with incremental class-aware representation and distillation learning](https://doi.org/10.1007/s13042-025-02572-6) | 2025 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [KDPhys: An Attention Guided 3D to 2D Knowledge Distillation for Real-time Video-Based Physiological Measurement](https://doi.org/10.1016/j.bspc.2025.107797) | 2025 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimizing LSTM Neural Networks for Resource-Constrained Retail Sales Forecasting: A Model Compression Study](https://doi.org/10.1109/icuis67429.2025.11380599) | 2025 | 5th International Conference on Ubiquitous Computing and Intelligent Information Systems (ICUIS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SDHSI-Net: Learning Better Representations for Hyperspectral Images via Self-Distillation](https://doi.org/10.1109/ingarss67683.2025.11583963) | 2025 | IEEE India Geoscience and Remote Sensing Symposium (InGARSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Zero-shot Cross-domain Knowledge Distillation: A Case study on YouTube Music](https://doi.org/10.1145/3705328.3748138) | 2025 | Proceedings of the Nineteenth ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EvoLP: Self-Evolving Latency Predictor for Model Compression in Real-Time Edge Systems](https://doi.org/10.1109/les.2023.3321599) | 2024 | IEEE Embedded Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Deep Learning: A Survey on Making Deep Learning Models Smaller, Faster, and Better](https://doi.org/10.1145/3578938) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

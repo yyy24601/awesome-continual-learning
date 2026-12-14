@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Compute-Aware Submodular Online Learning in Open Multi-Agent Systems](https://arxiv.org/abs/2611.34211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Confidence-driven lightweight adaptive online deep learning for IoT intrusion detection](https://doi.org/10.1007/s44595-026-00001-9) | 2026 | Discover Telecommunications | — | — | Metadata verified | metadata_api |
 | [Conformal Prediction Algorithms for Time Series Forecasting: Methods and Benchmarking](https://arxiv.org/abs/2601.18509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conic-Lifting for Learning-rate-free Convex Optimization](https://arxiv.org/abs/2610.39531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constrained Gradient Equilibrium: Approachability under Locally Constrained Adversaries](https://arxiv.org/abs/2610.33985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Latent Geometry Beyond Search: Amortizing Planning in World Models](https://arxiv.org/abs/2605.08732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LayerCanvas: Infographic Generation in AI Learning Assistants via Hybrid Layer-Set Diffusion](https://arxiv.org/abs/2610.18763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lean 4 formalization of &quot;Curvature-Independent Regret Bounds for Distributed Online Optimization on Hadamard Manifolds&quot; (arxiv:2609.13646)](https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2609.13646) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
-| [Lean 4 formalization of &quot;Online Optimization on Hadamard Manifolds: Curvature Independent Regret Bounds on Horospherically Convex Objectives&quot; (arXiv:2509.11236)](https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2509.11236) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
-| [Lean 4 formalization of &quot;Structure-Aware Online Optimization of the Age of Information with Unknown System Statistics&quot; (arXiv:2610.13142)](https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2610.13142) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |

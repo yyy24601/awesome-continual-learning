@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Task2Vec: Task Embedding for Meta-Learning](https://doi.org/10.1109/iccv.2019.00653) | 2019 | ICCV | A | A&#42; | Metadata verified | metadata_api |
 | [A Modulation Module for Multi-task Learning with Applications in Image Retrieval](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Xiangyun_Zhao_A_Modulation_Module_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Multi-task learning as multi-objective optimization](https://arxiv.org/abs/1810.04650) | 2018 | NeurIPS | A | A&#42; | Conflict | publisher_url_hint |
 | [Piggyback: Adapting a Single Network to Multiple Tasks by Learning to Mask Weights](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Arun_Mallya_Piggyback_Adapting_a_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [FLAME: Adaptive Mixture-of-Experts for Continual Multimodal Multi-Task Learning](https://arxiv.org/abs/2605.09355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flatness and Gradient Alignment Are Both Necessary: Spectral-Aware Gradient-Aligned Exploration for Multi-Distribution Learning](https://arxiv.org/abs/2605.07914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Food-R1: A Unified Multi-Task Food Vision-Language Model with Reinforcement Learning](https://arxiv.org/abs/2606.04986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Foundation Model Challenge for Ultrasound Image Analysis](https://arxiv.org/abs/2612.08724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

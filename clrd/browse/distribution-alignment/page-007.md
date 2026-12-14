@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ODE-free Neural Flow Matching for One-Step Generative Modeling](https://arxiv.org/abs/2604.06413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ODSS-Net: Orthogonally Decoupled Shared-Specific Representations for Multi-Modal Object Re-Identification](https://arxiv.org/abs/2610.22922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ollivier-Ricci curvature for causal sets](https://arxiv.org/abs/2606.04910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ollivier-Ricci curvature in cycle overlap mode](https://arxiv.org/abs/2606.03317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ollivier-Ricci Curvature of Riemannian Manifolds and Directed Graphs with Applications to Graph Neural Networks](https://arxiv.org/abs/2604.14211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OLMo-Detect: A Multi-Stage, Confounder-Controlled Benchmark for Membership Inference on Large Language Models](https://arxiv.org/abs/2610.02986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniColor: A Unified Framework for Multi-modal Lineart Colorization](https://arxiv.org/abs/2603.27531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniMeld: Enhancing Audio-Visual Understanding via Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.33861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [p-Wasserstein distances on networks and 3D to 1D convergence](https://arxiv.org/abs/2601.14457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PXtal: Learning to Align Powder X-Ray Diffraction and Crystal Structures under Information Asymmetry across Modalities](https://arxiv.org/abs/2610.10653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pyramids and Extended Metric Measure Spaces](https://arxiv.org/abs/2607.26626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QA-Merging: Query-Adaptive Reasoning via Layer Selective Model Merging](https://arxiv.org/abs/2601.03506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [QD-PCQA: Quality-Aware Domain Adaptation for Point Cloud Quality Assessment](https://arxiv.org/abs/2603.03726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QDSB: Quantized Diffusion Schrödinger Bridges](https://arxiv.org/abs/2605.11983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QuacamFM: Quaternion-Constrained Flow Matching for Camera Pose Estimation](https://arxiv.org/abs/2609.32455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QuAD: Quantitative Assessment via Distribution-Alignment for Qualitative Data Quality Enabled by a Content-Aware Multi-Agent System](https://arxiv.org/abs/2610.23153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

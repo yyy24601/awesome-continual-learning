@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Unified Variational Framework for Optimal Transport with Lagrangian Costs](https://arxiv.org/abs/2607.15471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Unifying View of Distributionally Robust Optimization for Probability Smoothing via Maximum Entropy](https://arxiv.org/abs/2610.25684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A universal support theorem for 1-Wasserstein optimal transport](https://arxiv.org/abs/2606.15249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AutoFFS: Adversarial Deformations for Facial Feminization Surgery Planning](https://arxiv.org/abs/2603.02288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AutoLumNet: Monotone Optimal Transport for Single-Shot Exposure Correction](https://arxiv.org/abs/2608.19860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated BPMN Model Generation from Textual Process Descriptions: A Multi-Stage LLM-Driven Approach](https://doi.org/10.1109/syscon66367.2026.11503535) | 2026 | IEEE International Systems Conference (SysCon) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Auto-WHATMD : Automated Wasserstein-based High-dimensional feature extraction Analysis of Trajectories from Molecular Dynamics](https://arxiv.org/abs/2603.14414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A variational framework for variance reduction in lattice field theory](https://arxiv.org/abs/2609.28142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [CRIP: Channel Level Representation Injection for Personalized One-Shot Federated Learning](https://arxiv.org/abs/2608.02222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CROMPT: Adapting CLIP via Cross-Modal Prompting for Robust Zero-Shot Generalization under Adverse Weather](https://arxiv.org/abs/2611.24284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Architecture Knowledge Distillation from a Vision Foundation Model to a Lightweight Visual State Space Model for Tea Leaf Disease Classification](https://arxiv.org/abs/2608.26771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Domain Dead Tree Detection via Knowledge Distillation in Aerial Imagery](https://arxiv.org/abs/2606.02303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Material Magnetic Core Loss Prediction via Operating-Condition Matching and Partial Optimal Transport](https://arxiv.org/abs/2610.14964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-modal learning for SAR target recognition using optical vision foundation models](https://doi.org/10.1117/12.3118995) | 2026 | Artificial Intelligence for Security and Defence Applications IV | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CrossScale-GLIO: Topology-Preserving Vision-Language Alignment of MRI and Whole-Slide Histopathology for Diffuse Glioma](https://arxiv.org/abs/2609.28524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Subject Generalization for EEG Decoding: A Survey of Deep Learning Methods](https://doi.org/10.1088/2516-1091/ae65f0) | 2026 | Progress in Biomedical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adversarial Graph Neural Network Benchmarks: Towards Practical and Fair Evaluation](https://arxiv.org/abs/2605.05534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Water-Filling: Theory, Algorithms, and a Domain-Specific Wireless Foundation Model](https://doi.org/10.1109/jstsp.2026.3753083) | 2026 | IEEE Journal of Selected Topics in Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [AdvSynGNN: Structure-Adaptive Graph Neural Nets via Adversarial Synthesis and Self-Corrective Propagation](https://arxiv.org/abs/2602.17071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Fair Evaluation of Graph Foundation Models for Node Property Prediction](https://arxiv.org/abs/2606.24509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AFGNN: API Misuse Detection using Graph Neural Networks and Clustering](https://doi.org/10.1145/3793302.3793372) | 2026 | Proceedings of the 23rd International Conference on Mining Software Repositories | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A finite-element-inspired bipartite graph learned simulator for manufacturability assessment in large-deformation sheet forming](https://arxiv.org/abs/2605.22845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A General Framework for Learning Algebraic Properties from Cayley Graphs using Graph Neural Networks](https://arxiv.org/abs/2606.26212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Benchmarking machine-learning interatomic potentials using classical force fields](https://arxiv.org/abs/2610.14239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Sheaf Neural Networks for Inductive Tasks](https://arxiv.org/abs/2608.02558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BengaliMCQ: Automatic Generation and Answer Prediction of Academic Multiple-Choice Questions in a Low-Resource Language](https://arxiv.org/abs/2608.15547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Anatomy: Interpreting Graph-Based ASD Classification Across ABIDE Settings](https://arxiv.org/abs/2603.02518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Beryllium: AI-Accelerated Materials Discovery for Interstellar Spacecraft Shielding](https://arxiv.org/abs/2604.00571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Code Contributions: How Network Position, Temporal Bursts, and Code Review Activities Shape Contributor Influence in Large-Scale Open Source Ecosystems](https://arxiv.org/abs/2602.06426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Easy-to-Hard: Investigating Tag-Entropy-Based Training Order in Graph Neural Networks](https://arxiv.org/abs/2612.09803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

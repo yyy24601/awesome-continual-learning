@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FlowIt: Global Matching via Hierarchical Transformers and Optimal Transport for Optical Flow](https://doi.org/10.5244/c.40.68) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [From Few-Shot to Zero-Shot: Towards Generalist Graph Anomaly Detection](https://doi.org/10.1109/tkde.2026.3691902) | 2026 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GeoMAD: Geometry-Aware Multi-View Anomaly Detection via Deformable Fusion and Distributional Alignment](https://doi.org/10.5244/c.40.26) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GPUSimBench: Towards Scalable and Reliable GPU-Accelerated Simulators in Embodied AI](https://doi.org/10.1109/iros61738.2026.11777149) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GraphBEV++: Multi-Modal Feature Alignment for Autonomous Driving](https://doi.org/10.1007/s11263-026-03065-x) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HumAIN: Human-Aware Implicit Social Robot Navigation](https://doi.org/10.1109/iros61738.2026.11776430) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -11,6 +14,7 @@
 | [OFERA: Blendshape-driven 3D Gaussian Control for Occluded Facial Expression to Realistic Avatars in VR](https://doi.org/10.1109/tvcg.2026.3680590) | 2026 | IEEE Transactions on Visualization and Computer Graphics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Preserving Geometric Integrity in Graph Prompting via Measure-Constrained Optimal Transport](https://doi.org/10.1109/tpami.2026.3757009) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [QuantSR+: Pushing the Limit of Quantized Image Super-Resolution Networks](https://doi.org/10.1109/tpami.2026.3697683) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Scalpel: Fine-Grained Alignment of Attention Activation Manifolds via Mixture Gaussian Bridges to Mitigate Multimodal Hallucination](https://doi.org/10.1109/wacv61042.2026.00290) | 2026 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-Supervised Trusted Dual Information Bottleneck for Multi-Modal Clustering](https://doi.org/10.1109/tip.2026.3757242) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | metadata_api |
 | [Target-Aware Data Augmentation (TADA) for Cross-Project Defect Prediction](https://doi.org/10.1145/3872431) | 2026 | ACM Transactions on Software Engineering and Methodology | A | — | Metadata verified | metadata_api |
 | [WACV 2021&#93; Zero-Shot Recognition via Optimal Transport&#91;&#91;pdf](https://openaccess.thecvf.com/content/WACV2021/papers/Wang_Zero-Shot_Recognition_via_Optimal_Transport_WACV_2021_paper.pdf) | Unknown | WACV | — | A | Candidate | publisher_url_hint |
@@ -45,6 +49,7 @@
 | [DDS-UDA: Dual-Domain Synergy for Unsupervised Domain Adaptation in Joint Segmentation of Optic Disc and Optic Cup](https://doi.org/10.1016/j.media.2026.104056) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [KG-CMI: Knowledge graph enhanced cross-Mamba interaction for medical visual question answering](https://doi.org/10.1109/tii.2026.3676874) | 2026 | IEEE Transactions on Industrial Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimal transport-guided multivariable model for point set matching problems](https://doi.org/10.1016/j.sigpro.2025.110090) | 2026 | Signal Processing | C | — | Metadata verified | metadata_api |
+| [RIHA: Report-Image Hierarchical Alignment for Radiology Report Generation](https://doi.org/10.1109/jbhi.2026.3670023) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bridging the climate to energy data gap: simulated annealing for representative climate year selection](https://doi.org/10.1016/j.apenergy.2026.129090) | 2027 | Applied Energy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Inverse Stochastic Control via Generalized Schrödinger Problems](https://doi.org/10.1016/j.sysconle.2026.106614) | 2027 | Systems &amp;amp; Control Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Pairwise comparisons meet optimal transport theory](https://doi.org/10.1016/j.ejor.2026.10.026) | 2027 | European Journal of Operational Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [A Unified Foundation Model for All-in-One Multi-Modal Remote Sensing Image Restoration and Fusion with Language Prompting](https://arxiv.org/abs/2604.05629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Geometric Framework for Developmental Analysis of Spatial Transcriptomic Data](https://arxiv.org/abs/2608.15306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Measure-Theoretic View of Diffusion, Score-Based, and Flow Matching Generative Models](https://arxiv.org/abs/2605.06829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Unified Variational Framework for Optimal Transport with Lagrangian Costs](https://arxiv.org/abs/2607.15471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Unifying View of Distributionally Robust Optimization for Probability Smoothing via Maximum Entropy](https://arxiv.org/abs/2610.25684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A universal support theorem for 1-Wasserstein optimal transport](https://arxiv.org/abs/2606.15249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AutoFFS: Adversarial Deformations for Facial Feminization Surgery Planning](https://arxiv.org/abs/2603.02288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AutoLumNet: Monotone Optimal Transport for Single-Shot Exposure Correction](https://arxiv.org/abs/2608.19860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

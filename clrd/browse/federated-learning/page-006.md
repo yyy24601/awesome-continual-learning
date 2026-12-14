@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Learning for Multivariate Time Series Anomaly Detection in Industrial Automation](https://arxiv.org/abs/2605.27486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning for Object Detection: Enabling Collaborative Drone Learning Without Centralizing Data](https://arxiv.org/abs/2607.02636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning for Personalized Micro Large Language Models](https://doi.org/10.4018/979-8-3373-8047-6.ch008) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
+| [Federated Learning for Privacy-Preserving Machine Learning](https://doi.org/10.5281/zenodo.25117329) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Federated Learning for Privacy-Preserving Medical AI](https://arxiv.org/abs/2603.15901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated learning for remote IoT over LPWAN: Preliminary insights from structural health monitoring](https://arxiv.org/abs/2611.11156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning for Semantic Communications over Multiple Access Channels](https://doi.org/10.1109/vtc2026-fall68024.2026.11758264) | 2026 | IEEE 104th Vehicular Technology Conference (VTC2026-Fall) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Learning for the Design of Parametric Insurance Indices under Heterogeneous Renewable Production Losses](https://arxiv.org/abs/2601.12178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Forensic Readiness for the Internet of Vehicles: A Review of Evidence Sources, Detection Signals, and Investigation Workflows](https://doi.org/10.5281/zenodo.25055957) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Forgetting to Witness: Efficient Federated Unlearning and Its Visible Evaluation](https://arxiv.org/abs/2604.04800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Forget to Generalize: Iterative Adaptation for Generalization in Federated Learning](https://arxiv.org/abs/2602.04536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FORLER: Federated Offline Reinforcement Learning with Q-Ensemble and Actor Rectification](https://doi.org/10.1109/icc59461.2026.11586784) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FoundDSR: A Generalizable Foundation Model with Guided 2D Gaussian Splatting for Depth Super-Resolution](https://arxiv.org/abs/2609.32323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FPKIQA: Federated Prompt Learning with KAN-based Regression for Image Quality Assessment](https://doi.org/10.1145/3862739.3863358) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
-| [FractalNet-Based Heterogeneous Federated Learning for Orbital Edge Intelligence in Satellite Mega-Constellations: A Wildfire Case Study](https://arxiv.org/abs/2609.00875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fractional-Order Federated Learning](https://doi.org/10.1109/tai.2026.3666843) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

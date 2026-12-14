@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bridging Design and Execution: A Visual Graph Editor for Edge and Cloud Workflows](https://arxiv.org/abs/2606.21416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Update Coordination and Flatness in Federated Learning](https://arxiv.org/abs/2611.15165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Budget-Aware Federated Dual-Side Channel Estimation for Hybrid mmWave Massive MIMO](https://arxiv.org/abs/2608.14182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Building Privacy-and-Security-Focused Federated Learning Infrastructure for Global Multi-Centre Healthcare Research](https://arxiv.org/abs/2603.10063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BVFLMSP : Bayesian Vertical Federated Learning for Multimodal Survival with Privacy](https://arxiv.org/abs/2604.02248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bypassing Krum: Selection-Aware Backdoor Attacks in Federated Learning](https://doi.org/10.1109/imns67862.2026.11655255) | 2026 | International Conference on Intelligent Multimedia, Networking, and Security (IMNS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Byzantine Machine Learning: MultiKrum and an optimal notion of robustness](https://arxiv.org/abs/2602.03899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Byzantine-Resilient Federated Learning via QUBO-Based Client Selection on Quantum Annealers](https://arxiv.org/abs/2605.16438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Domain-Aware Hierarchical Federated Learning for UAV Swarms Across Heterogeneous Environments](https://arxiv.org/abs/2611.01812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Skewed Federated Learning with Feature Decoupling and Calibration](https://arxiv.org/abs/2603.14238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Don&#x27;t Send What You Don&#x27;t Need: Question-Guided Token Pruning as a Privacy Defense for Vision-Language Models](https://arxiv.org/abs/2609.15671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Don&#x27;t Trust Us: A privacy-by-design android malware detection pipeline](https://arxiv.org/abs/2606.03714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do Vision Models Truly Forget? New Findings from Representation-Level Certification of Visual Unlearning in Vertical Federated Learning](https://arxiv.org/abs/2605.20282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DP-CondFL: Differentially Private Client-Conditional Federated Learning for Heterogeneous Data](https://arxiv.org/abs/2612.03728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DP-FedAdamW: An Efficient Optimizer for Differentially Private Federated Large Models](https://arxiv.org/abs/2602.19945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DP-FedSOFIM: Differentially Private Federated Stochastic Optimization using Regularized Fisher Information Matrix](https://arxiv.org/abs/2601.09166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

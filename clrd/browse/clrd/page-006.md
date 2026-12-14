@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing Contrastive Learning with Noise-Guided Attack: Towards Continual Relation Extraction in the Wild](https://aclanthology.org/2024.acl-long.121.pdf) | 2024 | ACL | A | A&#42; | Candidate | curated_label |
+| [eTag: Class-Incremental Learning via Embedding Distillation and Task-Oriented Generation](https://ojs.aaai.org/index.php/AAAI/article/view/29153) | 2024 | AAAI | A | A&#42; | Candidate | curated_label |
+| [Evolving Parameterized Prompt Memory for Continual Learning](https://ojs.aaai.org/index.php/AAAI/article/view/29231) | 2024 | AAAI | A | A&#42; | Candidate | curated_label |
 | [Exploring the Practicality of Generative Retrieval on Dynamic Corpora](https://aclanthology.org/2024.emnlp-main.755) | 2024 | EMNLP | B | A&#42; | Candidate | curated_label |
 | [Fast trac: A parameter-free optimizer for lifelong reinforcement learning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/5b76d77e7095c6480ed827b85f0c2878-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [FCS: Feature Calibration and Separation for Non-Exemplar Class Incremental Learning](https://openaccess.thecvf.com/content/CVPR2024/html/Li_FCS_Feature_Calibration_and_Separation_for_Non-Exemplar_Class_Incremental_Learning_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [DDGR: Continual Learning with Deep Diffusion-based Generative Replay](https://proceedings.mlr.press/v202/gao23e.html) | 2023 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | Decorate the Newcomers: Visual Domain Prompt for Continual Test Time Adaptation | 2023 | AAAI | A | A&#42; | Candidate | curated_label |
 | [Decoupling Learning and Remembering: A Bilevel Memory Framework With Knowledge Projection for Task-Incremental Learning](https://openaccess.thecvf.com/content/CVPR2023/html/Sun_Decoupling_Learning_and_Remembering_A_Bilevel_Memory_Framework_With_Knowledge_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Direct preference optimization: Your language model is secretly a reward model](https://proceedings.neurips.cc/paper_files/paper/2023/hash/a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Does Continual Learning Meet Compositionality? New Benchmarks and An Evaluation Framework](https://proceedings.neurips.cc/paper_files/paper/2023/hash/6a42b45af2b72e6e5b5e3a6fe695809f-Abstract-Datasets_and_Benchmarks.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [DSI++: Updating Transformer Memory with New Documents](https://aclanthology.org/2023.emnlp-main.510) | 2023 | EMNLP | B | A&#42; | Candidate | curated_label |

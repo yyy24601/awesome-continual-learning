@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Direct preference optimization: Your language model is secretly a reward model](https://proceedings.neurips.cc/paper_files/paper/2023/hash/a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Does Continual Learning Meet Compositionality? New Benchmarks and An Evaluation Framework](https://proceedings.neurips.cc/paper_files/paper/2023/hash/6a42b45af2b72e6e5b5e3a6fe695809f-Abstract-Datasets_and_Benchmarks.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [DSI++: Updating Transformer Memory with New Documents](https://aclanthology.org/2023.emnlp-main.510) | 2023 | EMNLP | B | A&#42; | Candidate | curated_label |
 | [Endpoints Weight Fusion for Class Incremental Semantic Segmentation](https://openaccess.thecvf.com/content/CVPR2023/html/Xiao_Endpoints_Weight_Fusion_for_Class_Incremental_Semantic_Segmentation_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Enhancing Knowledge Transfer for Task Incremental Learning with Data-free Subnetwork](https://proceedings.neurips.cc/paper_files/paper/2023/hash/d7b3cef7c31b94a4a533db83d01a8882-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | Forgetting to remember: A scalable incremental learning framework for cross-task blind image quality assessment | 2023 | ACM MM | A | A&#42; | Candidate | curated_label |
@@ -201,6 +204,3 @@
 | [Continual Learning in the Teacher-Student Setup: Impact of Task Similarity](https://proceedings.mlr.press/v139/lee21e.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Learning on Noisy Data Streams via Self-Purified Replay](https://openaccess.thecvf.com/content/ICCV2021/html/Kim_Continual_Learning_on_Noisy_Data_Streams_via_Self-Purified_Replay_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Learning via Bit-Level Information Preserving](https://openaccess.thecvf.com/content/CVPR2021/html/Shi_Continual_Learning_via_Bit-Level_Information_Preserving_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual learning via local module composition](https://proceedings.neurips.cc/paper_files/paper/2021/hash/fe5e7cb609bdbe6d62449d61849c38b0-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual learning with recursive gradient optimization](https://arxiv.org/abs/2201.12522) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Continual Neural Mapping: Learning An Implicit Scene Representation from Sequential Observations](https://openaccess.thecvf.com/content/ICCV2021/html/Yan_Continual_Neural_Mapping_Learning_an_Implicit_Scene_Representation_From_Sequential_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

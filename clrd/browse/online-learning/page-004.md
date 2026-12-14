@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Lean 4 formalization of &quot;Online Optimization on Hadamard Manifolds: Curvature Independent Regret Bounds on Horospherically Convex Objectives&quot; (arXiv:2509.11236)](https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2509.11236) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
+| [Lean 4 formalization of &quot;Structure-Aware Online Optimization of the Age of Information with Unknown System Statistics&quot; (arXiv:2610.13142)](https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2610.13142) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Learning Adaptive SED for heterogeneous load balancing](https://arxiv.org/abs/2609.06881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning and Steering in Incomplete-Information Games](https://arxiv.org/abs/2611.07589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning a Speed-adaptive Hip Exoskeleton Control Policy Via Sim-to-real Reinforcement Learning](https://arxiv.org/abs/2609.28027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [PCap: Personalized Retrieval-Stage Diversity Capping in Facebook Marketplace](https://arxiv.org/abs/2609.16452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PDE-constrained optimization for virtual sensing in structural dynamics: Full-field displacement and force recovery from sparse sensors](https://arxiv.org/abs/2606.29349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Peng&#x27;s Q($λ$) for Conservative Value Estimation in Offline Reinforcement Learning](https://arxiv.org/abs/2605.14779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Peran Guru PAK dalam Penggunaan Media Google Meet pada Pembelajaran Online di SD Negeri Osiloa Tarus Kabupaten Kupang](https://doi.org/10.55967/manthano.v1i2.16) | 2026 | Manthano: Jurnal Pendidikan Kristen | — | — | Metadata verified | metadata_api |
-| [Periodic Event-Triggered Explicit Reference Governor for Constrained Attitude Control on SO(3)](https://arxiv.org/abs/2604.04041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

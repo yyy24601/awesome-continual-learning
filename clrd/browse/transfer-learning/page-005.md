@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Improving the Dependency on Fine-Tuning Data in Transfer Learning for Speech Emotion Recognition](https://arxiv.org/abs/2610.38050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inclusive electron-nucleus cross section models from domain adaptation](https://arxiv.org/abs/2609.08463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Context Guidance: Learning Inter-Task Synergies via Numerical Foundational Models for Few-Shot Multitask Optimization](https://arxiv.org/abs/2609.25836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incorporating the Knowledge Distillation to Improve the EfficientNet Transfer Learning Capability](https://doi.org/10.1109/icodsa50139.2020.9212994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incremental Evaluation and Training in Relational Deep Learning](https://arxiv.org/abs/2608.13023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Object Detection Using Quantum Transfer Learning](https://arxiv.org/abs/2609.15394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ODELoRA: Training Low-Rank Adaptation by Solving Ordinary Differential Equations](https://arxiv.org/abs/2602.07479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OkanNet: A Lightweight Deep Learning Architecture for Classification of Brain Tumor from MRI Images](https://arxiv.org/abs/2604.01264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmniCyRisk: Reliability-oriented Multi-Consequence Forecasting of Tropical Cyclone Impacts from Limited and Partially Observed Evidence](https://doi.org/10.1016/j.ress.2026.113935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One-Step Generative Modeling via Wasserstein Gradient Flows](https://arxiv.org/abs/2605.11755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hyper-V2X: Hypernetworks for Estimating Epistemic and Aleatoric Uncertainty in Cooperative Bird&#x27;s-Eye-View Semantic Segmentation](https://doi.org/10.1109/iv66570.2026.11624043) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [IADD-TR: Intervention-Aware Dynamics Decoupling with Targeted Regularization for Model-Based Reinforcement Learning](https://arxiv.org/abs/2608.10634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IDDMBSE: Integrating Data-Driven and Model-Based Systems Engineering for Trusted Autonomous Cyber-Physical Systems](https://doi.org/10.1109/isse70179.2026.11762992) | 2026 | IEEE International Symposium on Systems Engineering (ISSE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Identifiability and likelihood estimation for homogeneous angular regression with random coefficients](https://arxiv.org/abs/2607.06790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Identifying Informative Configurations for Training Machine Learning Potentials](https://arxiv.org/abs/2612.10220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying parameter couplings and uncertainties of mixed-noise stochastic systems via full-covariance Gaussian mixture network](https://arxiv.org/abs/2608.15198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IDRAAK: From Multi-Agent NLP to Few-Shot Prompting for Semantic Drift Detection in Technical Requirements](https://arxiv.org/abs/2608.08801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [I Know What I Don&#x27;t Know: Latent Posterior Factor Models for Multi-Evidence Probabilistic Reasoning](https://arxiv.org/abs/2603.15670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Normalizing Flow-Based Bayesian Parameter Estimation for Noisy Quantum States](https://arxiv.org/abs/2609.19534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No Single Metric Tells the Whole Story: A Multi-Dimensional Evaluation Framework for Uncertainty Attributions](https://arxiv.org/abs/2603.24524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not All Claims Are Equally Risky: FACTOR for Adaptive Verification in Factual Long-Form Generation](https://arxiv.org/abs/2606.22474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Not Every Input Needs Everything: Unifying Expert Gating, Model Cascades, and Agent Orchestration](https://arxiv.org/abs/2611.34112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nothing to Disagree About: Ensemble Disagreement as an Uncertainty Estimate in Frozen-Feature World Models](https://arxiv.org/abs/2611.38748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NRHJSur3dq8: a spectral numerical-relativity surrogate family for non-eccentric aligned-spin binary-black-hole waveforms](https://arxiv.org/abs/2609.09088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nuclear-physics-guided Gaussian Processes](https://arxiv.org/abs/2609.11714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Null-Corrected Conditional Coverage in Materials Property Prediction: A Five-Dataset Replication](https://arxiv.org/abs/2611.14521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

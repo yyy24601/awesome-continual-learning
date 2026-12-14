@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Twin-Merging: Dynamic Integration of Modular Expertise in Model Merging](https://proceedings.neurips.cc/paper_files/paper/2024/hash/8fcd17eb91bae20d9826786d7d6be799-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Variational Learning is Effective for Large Deep Networks](https://proceedings.mlr.press/v235/shen24b.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [ZipIt! Merging Models from Different Tasks without Training](https://proceedings.iclr.cc/paper_files/paper/2024/hash/7dbb5bfab324e3b86af9bd0df15498dd-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Git-Theta: A Git Extension for Collaborative Development of Machine Learning Models](https://proceedings.mlr.press/v202/kandpal23b.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Marked straight pieces in no-orphan lattice drawings](https://doi.org/10.5281/zenodo.25125458) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Mashup Learning: Faster Finetuning by Remixing Past Checkpoints](https://arxiv.org/abs/2603.10156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Memory Merge DQN: Sensitivity Weighted Target Updates for Stable Value Learning](https://arxiv.org/abs/2607.19397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MemSifter: Offloading LLM Memory Retrieval via Outcome-Driven Proxy Reasoning](https://arxiv.org/abs/2603.03379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

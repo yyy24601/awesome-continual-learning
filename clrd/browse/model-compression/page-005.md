@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Integrating Knowledge Distillation Methods: A Sequential Multi-Stage Framework](https://arxiv.org/abs/2601.15657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrative neurocybernetic modeling in the era of large-scale neuroscience](https://arxiv.org/abs/2604.23903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Intelligent construction and demolition waste detection in complex environments using an improved CLRD-YOLO model with knowledge distillation](https://doi.org/10.1016/j.cscm.2026.e06230) | 2026 | Case Studies in Construction Materials | — | — | Metadata verified | metadata_api |
+| [IntelliSA: An Intelligent Static Analyzer for IaC Security Smell Detection Using Symbolic Rules and Neural Inference](https://doi.org/10.1145/3793302.3793340) | 2026 | Proceedings of the 23rd International Conference on Mining Software Repositories | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Interactive Distillation for Cooperative Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2601.05407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interpretable Vision Transformers in Image Classification via SVDA](https://doi.org/10.1109/access.2026.3692081) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [InterPruner: Interactive Structured Pruning via Taylor-Implicit Criterion and Language-Prior Modulator for Multimodal Object Detection](https://arxiv.org/abs/2608.10724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IntraSlice: Towards High-Performance Structural Pruning with Block-Intra PCA for LLMs](https://arxiv.org/abs/2602.01975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Invariant Gradient Alignment for Robust Reasoning Distillation](https://arxiv.org/abs/2606.05025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [MouseSeg: Open Source 3D Mouse Organ and Tumor CT Segmentation in Under 10 Seconds Without GPUs](https://arxiv.org/abs/2611.35548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MPCS: Neuroplastic Continual Learning via Multi-Component Plasticity and Topology-Aware EWC](https://arxiv.org/abs/2605.02509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MSRL: Scaling Generative Multimodal Reward Modeling via Multi-Stage Reinforcement Learning](https://arxiv.org/abs/2603.25108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MTL-FNO: A Lightweight Multi-Task Fourier Neural Operator for Sparse Field Reconstruction](https://arxiv.org/abs/2605.26718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MuCRASP: Multimodal Chain-of-thought Reasoning aware Structured Pruning](https://arxiv.org/abs/2605.25842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MuDD: A Multimodal Deception Detection Dataset and GSR-Guided Progressive Distillation for Non-Contact Deception Detection](https://arxiv.org/abs/2603.26064) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Aspect Knowledge Distillation for Language Model with Low-rank Factorization](https://arxiv.org/abs/2604.03110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Dataset Cross-Domain Knowledge Distillation for Unified Medical Image Segmentation, Classification, and Detection](https://doi.org/10.1016/j.mlwa.2026.101052) | 2026 | Machine Learning with Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-Head ProbeRM: Rubric-Guided Reward Modeling from Frozen Model Representations](https://arxiv.org/abs/2611.38668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

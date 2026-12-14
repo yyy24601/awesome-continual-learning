@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Advancing Spatial Intelligence in Large Language Models Through Trainable GIS Tool Integration and Agentic Geospatial Reasoning](https://doi.org/10.5281/zenodo.25096353) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Adversarial Discriminative Domain Adaptation Transfer Learning for Bridge Damage Detection](https://doi.org/10.1142/s0219455426503335) | 2026 | International Journal of Structural Stability and Dynamics | — | — | Metadata verified | metadata_api |
+| [Adversarial Domain Adaptation Enables Knowledge Transfer Across Heterogeneous RNA-Seq Datasets](https://arxiv.org/abs/2603.08062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AEON: Unifying Video and 3D World Models](https://arxiv.org/abs/2610.28631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AeroGround: A Comprehensive Benchmark for Aerial-Ground Collaborative Reasoning](https://arxiv.org/abs/2608.14721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Fast and Scalable Transformer Pipeline for Binary Black Hole Detection](https://arxiv.org/abs/2609.00339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [CPDA: Class-Conditional Path Distribution Alignment for Unsupervised Time-Series Domain Adaptation](https://arxiv.org/abs/2608.09193) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CP-JDOT: Conformal Risk Minimization for Semi-Supervised Domain Adaptation via Optimal Transport](https://arxiv.org/abs/2608.23153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRaFT-XDet: Causal and Robust Fusion Transformer for Dual-Energy X-ray Prohibited Item Detection](https://arxiv.org/abs/2611.00072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CRISP: Constrained Refinement via Iterative Squeezing Process for Robust Medical Image Segmentation under Domain Shift](https://arxiv.org/abs/2607.15231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CRISP: Rank-Guided Iterative Squeezing for Robust Medical Image Segmentation under Domain Shift](https://arxiv.org/abs/2604.05409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CROMPT: Adapting CLIP via Cross-Modal Prompting for Robust Zero-Shot Generalization under Adverse Weather](https://arxiv.org/abs/2611.24284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

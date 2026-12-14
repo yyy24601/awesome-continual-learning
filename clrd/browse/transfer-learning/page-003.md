@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bee Detection and Tracking at Hive Entrance using YOLO11 and ByteTrack](https://arxiv.org/abs/2608.23213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Deep Learning and Vision Foundation Models for Atypical vs. Normal Mitosis Classification with Cross-Dataset Evaluation](https://doi.org/10.59275/j.melba.2026-6c1g) | 2026 | Machine Learning for Biomedical Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmarking for Practice: Few-Shot Time-Series Crop-Type Classification on the EuroCropsML Dataset](https://doi.org/10.1016/j.ophoto.2026.100117) | 2026 | ISPRS Open Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmarking Foundation Models and Parameter-Efficient Fine-Tuning for Prognosis Prediction in Medical Imaging](https://doi.org/10.1016/j.cmpb.2025.109196) | 2026 | Computer Methods and Programs in Biomedicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmarking Multi-fidelity Neural Operators on Complex PDE Problems with Non-trivial Fidelity Differences](https://arxiv.org/abs/2608.04708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Do Hallucination Neurons Generalize? Evidence from Cross-Domain Transfer in LLMs](https://arxiv.org/abs/2604.19765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Adapted Diffusion Models for Conditional Independence Testing](https://arxiv.org/abs/2609.33490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Dependence of Semantic, Evaluative, and Perceptual Readouts from Frozen Visual Representations](https://doi.org/10.21203/rs.3.rs-12016636/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Domain Generalization for Time Series: Enhancing Drilling Regression Models for Stick-Slip Index Prediction](https://arxiv.org/abs/2601.02884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Don&#x27;t Retrain, Remix: Adaptation of Web Agents using Mixture Hypernetworks](https://arxiv.org/abs/2610.22539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

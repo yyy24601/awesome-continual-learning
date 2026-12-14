@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Test-Time Scaling in Reasoning LLMs: Inference Regimes, Evaluation, and Reproducibility](https://arxiv.org/abs/2608.04001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Text Corpora as Concept Fields: Providing Explainable Groundedness](https://arxiv.org/abs/2605.05103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The 2025 Evaluation of Experimental Thermonuclear Reaction Rates (ETR25)](https://doi.org/10.3847/1538-4365/ae2bdc) | 2026 | The Astrophysical Journal Supplement Series | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The Age Machine: A tool for estimating asteroseismically calibrated stellar ages for Gaia DR3 main-sequence stars. A data-driven machine learning approach](https://doi.org/10.1051/0004-6361/202661650) | 2026 | Astronomy and Astrophysics | — | — | Metadata verified | metadata_api |
 | [The Alignment Flywheel: A Governance-Centric Hybrid MAS for Architecture-Agnostic Safety](https://arxiv.org/abs/2603.02259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [Uncertainty quantification for expectation-calibrated predictions](https://arxiv.org/abs/2608.26703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Quantification for Flow-Based Generalist Robot Policies](https://arxiv.org/abs/2606.18043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Quantification for Free Energy Calculations by Generalized Hierarchical Bayesian Inference](https://arxiv.org/abs/2607.22338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty Quantification for Named Entity Recognition via Full-Sequence and Subsequence Conformal Prediction](https://arxiv.org/abs/2601.16999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty quantification for trustworthy deep learning: Methods and measures](https://arxiv.org/abs/2607.28248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

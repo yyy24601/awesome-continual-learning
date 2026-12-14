@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Novel Methods for Catheter and Guidewire Segmentation in X-ray Fluoroscopy under a Federated Learning Setting](https://arxiv.org/abs/2609.06876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OCT-FedSIR: Toward Trustworthy Federated Ophthalmic Learning under Annotation Noise](https://arxiv.org/abs/2609.14734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OmniFM: Toward Modality-Robust and Task-Agnostic Federated Learning for Heterogeneous Medical Imaging](https://arxiv.org/abs/2603.21660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OmniISR: A Unified Framework for Centralized and Federated Learning via Intermediate Supervision and Regularization](https://arxiv.org/abs/2605.20276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OmniMed-FL: A Robust Multimodal Federated Learning Framework for Clinical Diagnosis](https://arxiv.org/abs/2609.10364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Convergence Analysis of Network-GIANT: An approximate Hessian-based fully distributed optimization algorithm](https://doi.org/10.1109/tcns.2026.3724306) | 2026 | IEEE Transactions on Control of Network Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On Electric Vehicle Energy Demand Forecasting and the Effect of Federated Learning](https://arxiv.org/abs/2602.20782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Round Is All You Need: Analytic Federated Learning for Task-Heterogeneous Multi-Label Medical Image Classification](https://doi.org/10.1109/ichi69079.2026.00250) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [Representation-Aligned Multi-Scale Personalization for Federated Learning](https://arxiv.org/abs/2604.11278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reproducibility Package: Stability of Coverage Claims Across Starting Annotators in Federated Learning Benchmarks with Fixed Label Budgets](https://doi.org/10.5281/zenodo.25111094) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Reproduction Materials for Stage-Committed Recovery Obligations in Flower: Repairing a Secure Aggregation Dropout-Accounting Defect](https://doi.org/10.5281/zenodo.25096926) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Repurposing Backdoors for Good: Ephemeral Intrinsic Proofs for Verifiable Aggregation in Cross-silo Federated Learning](https://arxiv.org/abs/2603.10692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reputation-driven Cooperation in Lattice-based Decentralized Federated Learning through Evolutionary Game Theory](https://arxiv.org/abs/2608.01197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Resilience Beyond Stationary Client Unavailability: Unlocking Efficient and Unbiased Federated Learning](https://arxiv.org/abs/2609.04763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Resilient cellular networks: a comprehensive review of security, privacy, and DDoS mitigation across 4G, 5G, and emerging 6G networks](https://doi.org/10.1186/s13638-026-02711-9) | 2026 | Journal on Wireless Communications and Networking | — | — | Metadata verified | metadata_api |
-| [Resilient Decentralized Wireless Federated Learning via Gradient Tracking with AdamW](https://arxiv.org/abs/2608.25535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

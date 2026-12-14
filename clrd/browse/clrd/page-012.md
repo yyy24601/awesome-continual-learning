@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Noise Adapters for Incremental Speech Enhancement](https://doi.org/10.1109/lsp.2024.3482171) | 2024 | IEEE Signal Processing Letters | C | — | Metadata verified | metadata_api |
+| [PI-Fed: Continual Federated Learning With Parameter-Level Importance Aggregation](https://doi.org/10.1109/jiot.2024.3440029) | 2024 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
+| [Toward Ever-Evolution Network Threats: A Hierarchical Federated Class-Incremental Learning Approach for Network Intrusion Detection in IIoT](https://doi.org/10.1109/jiot.2024.3408634) | 2024 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
+| [New Continual Federated Learning System for Intrusion Detection in SDNâ€Based Edge Computing](https://doi.org/10.1002/cpe.8332) | 2024 | Concurrency and Computation Practice and Experience | C | — | Conflict | curated_label |
+| [Few-Shot Class-Incremental Audio Classification via Discriminative Prototype Learning](https://doi.org/10.1016/j.eswa.2023.120044) | 2023 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
+| [Personalized Federated Continual Learning for Task-Incremental Biometrics](https://doi.org/10.1109/jiot.2023.3284843) | 2023 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
 | [Continual Self-Supervised Learning in Earth Observation with Embedding Regularization](https://ieeexplore.ieee.org/document/10283121) | 2023 | IGARSS | — | C | Candidate | curated_label |
 | [Online Continual Learning in Image Classification: An Empirical Survey](https://arxiv.org/abs/2101.10423) | 2022 | Neurocomputing | C | — | Conflict | curated_label |
 | [ACAE-REMIND for Online Continual Learning with Compressed Feature Replay](https://arxiv.org/abs/2105.08595) | 2021 | PRL | C | — | Metadata verified | curated_label |
@@ -198,9 +204,3 @@
 | [Before We Adapt: The Zero-Shot Generalization Bottleneck in Continual World Models](https://arxiv.org/abs/2610.41041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Belief-Aware Influence and Trust (BAIT): Shaping Human Belief During Repeated Human-Robot Interaction](https://arxiv.org/abs/2607.25327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Benchmarking Continual Learning in Orchestration Agents](https://arxiv.org/abs/2612.00604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Benchmarking Parameter-Efficient Fine-Tuning of Large Language Models for Low-Resource Tajik Text Generation with the Tajik Web Corpus](https://arxiv.org/abs/2605.03742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Benchmarking World Models for Continual Learning on Compositional Tasks](https://arxiv.org/abs/2609.22055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond Dimensionality: Domain Shift and Catastrophic Forgetting in Single- vs. Multi-Vector Retrieval](https://arxiv.org/abs/2603.29519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond Domain Alignment: Restoring Class Discrimination in Open-Set Test-Time Adaptation](https://arxiv.org/abs/2611.38440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond Expert Replay: Cross-Instruction Anchoring for Continual Vision-Language-Action Learning](https://arxiv.org/abs/2611.31903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond Forgetting in Continual Medical Image Segmentation: A Comprehensive Benchmark Study](https://arxiv.org/abs/2605.06160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

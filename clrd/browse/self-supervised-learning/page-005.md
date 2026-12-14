@@ -4,6 +4,21 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Contrastive Conformal Sets](https://arxiv.org/abs/2603.26261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Continual Learning for Model Adaptability in Internet of Things](https://arxiv.org/abs/2602.04881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive fine-tuning against stain and scanner bias improves robustness and downstream performance across pathology foundation models](https://arxiv.org/abs/2611.10093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Hypergraph Source-free Domain Adaptive Object Detection in Adverse Weather Conditions--Extended Version](https://arxiv.org/abs/2610.24532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Joint-Embedding Prediction for Representation Learning in Structural MRI](https://arxiv.org/abs/2607.11962) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Knowledge Distillation for Anomaly Detection in Multi-Illumination/Focus Display Images](https://doi.org/10.23919/mva57639.2023.10215808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Learning and Correlation Clustering for Sequences of Network Telescope Data](https://arxiv.org/abs/2606.04733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Learning Boosts Deterministic and Generative Models for Weather Data](https://arxiv.org/abs/2603.24744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Learning for Authorship Verification](https://doi.org/10.1007/978-3-032-39150-6_7) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Learning for Diversity-Aware Product Recommendations in Retail](https://arxiv.org/abs/2602.08886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Learning for Interpretable Anomaly Detection at Collider Experiments](https://arxiv.org/abs/2608.13652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Learning for Multi Label ECG Classification with Jaccard Score Based Sigmoid Loss](https://arxiv.org/abs/2602.10553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Learning for Multimodal Human Activity Recognition with Limited Labeled Data](https://doi.org/10.1109/smc63593.2026.11789140) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Contrastive Learning for Privacy Enhancements in Industrial Internet of Things](https://arxiv.org/abs/2602.00515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive learning for video reuse detection](https://arxiv.org/abs/2610.17098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive learning in tunable dynamical systems](https://arxiv.org/abs/2603.26969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive learning of extragalactic stellar streams. Sculpting a latent space of representations with DES DR2 photometry](https://arxiv.org/abs/2601.23013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Learning under Noisy Temporal Self-Supervision for Colonoscopy Videos](https://arxiv.org/abs/2605.12320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,18 +204,3 @@
 | [Emotion Collider: Dual Hyperbolic Mirror Manifolds for Sentiment Recovery via Anti Emotion Reflection](https://arxiv.org/abs/2602.16161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empowering Power Outage Prediction with Spatially Aware Hybrid Graph Neural Networks and Contrastive Learning](https://arxiv.org/abs/2604.04916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enabling self-supervised learned primal dual with Noise2Inverse](https://doi.org/10.3934/ammc.2026009) | 2026 | Applied Mathematics for Modern Challenges | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Enabling Versatile Human Sensing through Wi-Fi Beamforming Feedback](https://arxiv.org/abs/2611.16185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EndoVLM: An Endoscopy Vision-Language Pre-training Model via Anatomy-Guided Sparsity and Progressive Alignment](https://arxiv.org/abs/2608.04472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [End-to-end Jordanian dialect speech-to-text self-supervised learning framework](https://doi.org/10.3389/frobt.2022.1090012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [End-to-End Self-Supervised RGB-T Tracking without Modality Misleading](https://arxiv.org/abs/2609.37162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [End-to-End Semantic ID Generation for Generative Advertisement Recommendation](https://arxiv.org/abs/2602.10445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [End-to-End Voice Intent Recognition for Spontaneous Human-Drone Interaction with Naive Users](https://doi.org/10.1109/ro-man72286.2026.11714651) | 2026 | IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Enhanced community detection in multiplex networks using contrastive learning and Cuckoo search algorithm with a novel assembly technique](https://doi.org/10.1007/s12530-026-09897-9) | 2026 | Evolving Systems | — | — | Metadata verified | metadata_api |
-| [Enhanced Self-Supervised Multi-Image Super-Resolution for Camera Array Images](https://arxiv.org/abs/2604.06816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Deep Neural Network Reliability with Refinement and Calibration](https://arxiv.org/abs/2605.23249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing IMU-Based Online Handwriting Recognition via Contrastive Learning with Zero Inference Overhead](https://arxiv.org/abs/2602.07049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Language Models for Robust Greenwashing Detection](https://arxiv.org/abs/2601.21722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Long-Video VLM Embeddings with Query-Aware Streaming Latent Reasoning](https://arxiv.org/abs/2610.04864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Mental Health Classification with Layer-Attentive Residuals and Contrastive Feature Learning](https://arxiv.org/abs/2603.14075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Multilingual Embeddings via Multi-Way Parallel Text Alignment](https://arxiv.org/abs/2602.21543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Shrimp Disease Detection via Deep Learning and Data Refinement for Resilient Aquaculture](https://arxiv.org/abs/2609.23397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

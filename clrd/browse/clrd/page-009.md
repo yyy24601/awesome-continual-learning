@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| Compositional Continual Language Learning | 2020 | ICLR | A | A&#42; | Candidate | curated_label |
+| [Compositional Language Continual Learning](https://openreview.net/pdf?id=rklnDgHtDS) | 2020 | ICLR | A | A&#42; | Candidate | curated_label |
+| [Continual Relation Learning via Episodic Memory Activation and Reconsolidation](https://aclanthology.org/2020.acl-main.573/) | 2020 | ACL | A | A&#42; | Candidate | curated_label |
 | [GDumb: A Simple Approach that Questions Our Progress in Continual Learning](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3587_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Learning latent representions across multiple data domains using Lifelong VAEGAN](https://arxiv.org/abs/2007.10221) | 2020 | ECCV | B | A&#42; | Conflict | curated_label |
 | [Long Live the Lottery: The Existence of Winning Tickets in Lifelong Learning](https://openreview.net/forum?id=LXMSvPmsm0g) | 2020 | ICLR | A | A&#42; | Candidate | curated_label |
@@ -201,6 +204,3 @@
 | Online Depth Learning against Forgetting in Monocular Videos | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | Optimizing for the Future in Non-Stationary MDPs | Unknown | ICML | A | A&#42; | Candidate | curated_label |
 | Optimizing Mode Connectivity for Class Incremental Learning | Unknown | ICML | A | A&#42; | Candidate | curated_label |
-| [&#96;PODNet&#96;: PODNet: Pooled Outputs Distillation for Small-Tasks Incremental Learning. ECCV2020](https://arxiv.org/abs/2004.13513) | Unknown | ECCV | B | A&#42; | Conflict | curated_label |
-| Policy and Value Transfer in Lifelong Reinforcement Learning | Unknown | ICML | A | A&#42; | Candidate | curated_label |
-| Preparing the Future for Continual Semantic Segmentation | Unknown | ICCV | A | A&#42; | Candidate | curated_label |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Domain Generalization for Time Series: Enhancing Drilling Regression Models for Stick-Slip Index Prediction](https://arxiv.org/abs/2601.02884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Don&#x27;t Retrain, Remix: Adaptation of Web Agents using Mixture Hypernetworks](https://arxiv.org/abs/2610.22539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Open-Vocabulary Detectors Transfer to Aerial Imagery? A Comparative Evaluation](https://arxiv.org/abs/2601.22164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Pretrained Backbones Transfer to Physical Sensors? A Systematic Study of Multimodal Initialization Across the Sensor Stack](https://arxiv.org/abs/2611.04034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Doubly robust target inference for generalized linear regression with completely missing covariates](https://arxiv.org/abs/2609.24086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Improving Minimax Estimation Rates for Contaminated Mixture of Multinomial Logistic Experts via Expert Heterogeneity](https://arxiv.org/abs/2602.00939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Survival Prediction with Heterogeneous Auxiliary Information: A Concordance-Based Transfer Approach](https://arxiv.org/abs/2612.09510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving the accuracy of physics-informed neural networks via last-layer retraining](https://arxiv.org/abs/2603.04672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving the Dependency on Fine-Tuning Data in Transfer Learning for Speech Emotion Recognition](https://arxiv.org/abs/2610.38050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inclusive electron-nucleus cross section models from domain adaptation](https://arxiv.org/abs/2609.08463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

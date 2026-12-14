@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CRISP: Constrained Refinement via Iterative Squeezing Process for Robust Medical Image Segmentation under Domain Shift](https://arxiv.org/abs/2607.15231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CRISP: Rank-Guided Iterative Squeezing for Robust Medical Image Segmentation under Domain Shift](https://arxiv.org/abs/2604.05409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CROMPT: Adapting CLIP via Cross-Modal Prompting for Robust Zero-Shot Generalization under Adverse Weather](https://arxiv.org/abs/2611.24284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CropVLM: A Domain-Adapted Vision-Language Model for Open-Set Crop Analysis](https://arxiv.org/abs/2605.03259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Activity Transfer Learning for Wearable Heart Rate Forecasting During Loaded Marching](https://arxiv.org/abs/2612.02827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Anesthetic ECoG State Decoding Fails at the Decision Threshold, Not the Representation](https://arxiv.org/abs/2608.02646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [From Atoms to Chains: Divergence-Guided Reasoning Curriculum for Unlabeled LLM Domain Adaptation](https://arxiv.org/abs/2601.19588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Attribution to Abstention: Training-Free Attention-Based Auditing for Clinical Summarization](https://arxiv.org/abs/2601.16397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From DES to KiDS: Domain adaptation for cross-survey detection of low-surface-brightness galaxies](https://doi.org/10.1051/0004-6361/202659547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Language Priors to Field Adaptation: Preference Learning for Traversability Estimation](https://arxiv.org/abs/2610.02974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From matrix inversion to constraints: provably tighter confidence regions for importance weights in label shift](https://arxiv.org/abs/2609.14802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Physician Expertise to Clinical Agents: Preserving, Standardizing, and Scaling Physicians&#x27; Medical Expertise with Lightweight LLM](https://arxiv.org/abs/2603.23520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

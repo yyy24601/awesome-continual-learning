@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-objective Optimization for Over-the-Air Federated Edge Learning-enabled Collaborative Integrated Sensing and Communications](https://arxiv.org/abs/2603.15783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Optimization for Synthetic-to-Real Style Transfer](https://arxiv.org/abs/2602.03625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Optimization of 6-Inch GaAs Diamond Wire Sawing Process Parameters Based on Orthogonal Experiments](https://doi.org/10.3390/cryst16120787) | 2026 | Crystals | — | — | Metadata verified | metadata_api |
 | [Multi-objective optimization of a sustainable closed-loop supply chain network integrating time-varying life-cycle emission factors and carbon pricing policies](https://doi.org/10.1016/j.envc.2026.101740) | 2026 | Environmental Challenges | — | — | Metadata verified | metadata_api |
@@ -133,14 +134,14 @@
 | [Research on Production Scheduling Optimization of Bulk Grain Terminal Based on Pareto Particle Swarm Optimization](https://doi.org/10.4271/2026-99-3006) | 2026 | SAE technical papers on CD-ROM/SAE technical paper series | — | — | Metadata verified | metadata_api |
 | [Resolving gradient pathology in physics-informed epidemiological models](https://arxiv.org/abs/2603.23799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resolving Variational Antiparallel Equilibrium and Curvature Bottlenecks in Deep Biharmonic PDEs](https://arxiv.org/abs/2612.16006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Multi-View Fusion for Urban Representation Learning](https://arxiv.org/abs/2610.31850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Multi-View Fusion for Urban Representation Learning](https://doi.org/10.14778/3860016.3860047) | 2026 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Retraction Notice: Multi-Objective Optimization of Hobbing Process Parameters Using the Response Surface Method](https://doi.org/10.24423/engtrans.2026.3453.retracted) | 2026 | Engineering Transactions | — | — | Metadata verified | metadata_api |
 | [Retrieve, Schedule, Reflect: LLM Agents for Chip QoR Optimization](https://arxiv.org/abs/2603.13767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reward-Estimated Hypergradient for Bilevel Reinforcement Learning with Black-Box Follower](https://arxiv.org/abs/2611.11998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reward Lightning: Fast Video Generation via Homologous Preference Distillation](https://arxiv.org/abs/2607.03960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rigorous modelling and multi-objective optimization for hybrid absorption-adsorption separation process of CH4/C2H6 using ZIF-8/iso-hexadecane slurry](https://doi.org/10.1016/j.gce.2025.07.002) | 2026 | Green Chemical Engineering | — | — | Metadata verified | metadata_api |
 | [RIMS: Preference Optimization via Smoothed Multi-pair Aggregation for Small-Scale LLM Retrieval-Augmented Generation](https://arxiv.org/abs/2607.16431) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Multi-Objective Optimization for Bicycle Rebalancing in Shared Mobility Systems](https://doi.org/10.1145/3795095.3805158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Multi-Objective Optimization for Bicycle Rebalancing in Shared Mobility Systems](https://doi.org/10.1145/3795095.3805158) | 2026 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust optimal design of shell and tube heat exchangers against fouling: multi objective optimization of a cooling process for hot styrene streams](https://doi.org/10.1515/cppm-2026-0111) | 2026 | Chemical Product and Process Modeling | — | — | Metadata verified | metadata_api |
 | [Robust Property Design Under Composition Uncertainty](https://arxiv.org/abs/2611.38177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ROCKET: Residual-Oriented Multi-Layer Alignment for Spatially-Aware Vision-Language-Action Models](https://arxiv.org/abs/2602.17951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -150,11 +151,10 @@
 | [RT-DocLayout: Real-Time End-to-End Document Layout Analysis with Reading Order in the Wild](https://arxiv.org/abs/2606.23344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RunSoC 2.0: Scheduling and Allocating Automotive Software Tasks to Hardware Partitions in Heterogeneous MPSoCs](https://doi.org/10.1007/978-3-032-39143-8_13) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safe Recovery from Uncertainty for Learned Robot Policies using Jacobian Descent](https://arxiv.org/abs/2612.03427) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safety-Utility Conflicts Are Not Global: Surgical Alignment via Head-Level Diagnosis](https://arxiv.org/abs/2601.04262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sample-wise Targeted Adversarial Attacks on Test-time Adaptation](https://arxiv.org/abs/2605.23411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SCAFFOLD-CEGIS: Preventing Latent Security Degradation in LLM-Driven Iterative Code Refinement](https://arxiv.org/abs/2603.08520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SCAFFOLD-CEGIS: Preventing Latent Security Degradation in LLM-Driven Iterative Code Refinement](https://doi.org/10.1109/icaibd69640.2026.11637170) | 2026 | 9th International Conference on Artificial Intelligence and Big Data (ICAIBD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Scaffold-Conditioned Preference Triplets for Controllable Molecular Optimization with Large Language Models](https://arxiv.org/abs/2604.12350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scalable AI-assisted Workflow Management for Detector Design Optimization Using Distributed Computing](https://arxiv.org/abs/2603.30014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scalable AI-assisted Workflow Management for Detector Design Optimization Using Distributed Computing](https://doi.org/10.1088/1748-0221/21/07/c07033) | 2026 | Journal of Instrumentation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Scheduling in Cloud,Fog, and Edge Computing: A Comparative Analysis and Decision Framework for Technique Selection](https://arxiv.org/abs/2610.13830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SDDMO-Bench: A Benchmark Suite for Streaming Data-Driven Dynamic Multi-Objective Optimization](https://arxiv.org/abs/2608.00474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Search-based Robustness Testing of Laptop Refurbishing Robotic Software](https://arxiv.org/abs/2605.07530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

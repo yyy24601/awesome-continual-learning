@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Joint Learning of Factual and Counterfactual Worlds for Causal Prior-data Fitted Networks](https://arxiv.org/abs/2611.19710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Segmentation and Grading with Iterative Optimization for Multimodal Glaucoma Diagnosis](https://doi.org/10.1109/isbi61048.2026.11515543) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [JudgeMix: Judge-Guided Mixed-Rollout Data Synthesis for LLM Agents](https://arxiv.org/abs/2611.16174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Just Add Noise: Renoise-Denoise is a Universal Primitive for Generative Control](https://arxiv.org/abs/2612.11776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Just Align $\bm{x}$: Aligning Predictions, Not Representations](https://arxiv.org/abs/2610.00600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kantorovich Distance via Spanning Trees: Properties and Algorithms](https://arxiv.org/abs/2601.08396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kantorovich Regression Analysis of Random Distributions with Mixed Predictors](https://arxiv.org/abs/2603.08511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kd-tree Based Wasserstein Distance Approximation for High-Dimensional Data](https://arxiv.org/abs/2601.12975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Null-Calibrated Cycle Consistency of Cross-Human and Brain–AI Representation Alignment and Few-Shot Inductive Calibration](https://doi.org/10.5281/zenodo.24972211) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Oblique boundary value problems for n-1type augmented Hessian equations](https://arxiv.org/abs/2610.11400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Observable-Augmented Martingale Optimal Transport for Robust Pricing and Hedging of Multi-Asset Exotics](https://arxiv.org/abs/2612.02887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ODE-free Neural Flow Matching for One-Step Generative Modeling](https://arxiv.org/abs/2604.06413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ODSS-Net: Orthogonally Decoupled Shared-Specific Representations for Multi-Modal Object Re-Identification](https://arxiv.org/abs/2610.22922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ollivier-Ricci curvature for causal sets](https://arxiv.org/abs/2606.04910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ollivier-Ricci curvature in cycle overlap mode](https://arxiv.org/abs/2606.03317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ollivier-Ricci Curvature of Riemannian Manifolds and Directed Graphs with Applications to Graph Neural Networks](https://arxiv.org/abs/2604.14211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

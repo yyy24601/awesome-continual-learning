@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Don&#x27;t Trust Us: A privacy-by-design android malware detection pipeline](https://arxiv.org/abs/2606.03714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Do Vision Models Truly Forget? New Findings from Representation-Level Certification of Visual Unlearning in Vertical Federated Learning](https://arxiv.org/abs/2605.20282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DP-CondFL: Differentially Private Client-Conditional Federated Learning for Heterogeneous Data](https://arxiv.org/abs/2612.03728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DP-FedAdamW: An Efficient Optimizer for Differentially Private Federated Large Models](https://arxiv.org/abs/2602.19945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DP-FedSOFIM: Differentially Private Federated Stochastic Optimization using Regularized Fisher Information Matrix](https://arxiv.org/abs/2601.09166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DP-FlogTinyLLM: Differentially private federated log anomaly detection using Tiny LLMs](https://arxiv.org/abs/2604.19118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DPxFin: Adaptive Differential Privacy for Anti-Money Laundering Detection via Reputation-Weighted Federated Learning](https://arxiv.org/abs/2603.19314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DROD: Dual-Ratio Ordered Dropout for Federated Continual Learning on Heterogeneous Devices](https://arxiv.org/abs/2610.25220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Federated Learning for LLMs over Mobile Networks: Issues and Solutions in the RAN Transport](https://arxiv.org/abs/2610.01304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning for Malware Image Classification under Data Heterogeneity](https://doi.org/10.5220/0015078800004103) | 2026 | Proceedings of the 23rd International Conference on Security and Cryptography | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Learning for Multi-Center Sepsis Early Prediction with Privacy-Preserving](https://doi.org/10.1109/icaisisas68969.2026.11567674) | 2026 | Joint International Conference on Automation-Intelligence-Safety (ICAIS) &amp;amp;amp; International Symposium on Autonomous Systems (ISAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Federated Learning for Multivariate Time Series Anomaly Detection in Industrial Automation](https://arxiv.org/abs/2605.27486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning for Object Detection: Enabling Collaborative Drone Learning Without Centralizing Data](https://arxiv.org/abs/2607.02636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning for Personalized Micro Large Language Models](https://doi.org/10.4018/979-8-3373-8047-6.ch008) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
-| [Federated Learning for Privacy-Preserving Machine Learning](https://doi.org/10.5281/zenodo.25117329) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Federated Learning for Privacy-Preserving Medical AI](https://arxiv.org/abs/2603.15901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

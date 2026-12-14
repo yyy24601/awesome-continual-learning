@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Inference for High-Dimensional Sparse Spectral Precision Matrices](https://arxiv.org/abs/2606.07986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference for Newton Methods with Accelerated Sketch-and-Project via Random Scaling](https://arxiv.org/abs/2609.12421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference Theory for Functional Covariance Structure Across Sampling Regimes](https://arxiv.org/abs/2611.41049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Geometric First-Passage Monitoring of Distributional Stability in Stochastic Systems](https://arxiv.org/abs/2604.24083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -96,7 +97,6 @@
 | [Riemannian Simultaneous Inference for Tangent Vector Field Regression](https://arxiv.org/abs/2609.21910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Covariance Estimation for Entry-wise Contaminated and Partially Observed Data via Expectation Maximization Algorithm](https://arxiv.org/abs/2610.21709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Robust dimension-free estimation of simple random tensors: optimal guarantees under heavy tails and adversarial contamination](https://arxiv.org/abs/2609.00675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Expectation-Maximization for Covariance Estimation in SIRV Models with Missing Data: Application to InSAR Time Series](https://arxiv.org/abs/2606.22628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust mean estimation and model selection between Weibull and Inverse Weibull distributions under misspecification](https://doi.org/10.1080/03610918.2026.2713763) | 2026 | Communications in Statistics - Simulation and Computation | — | — | Metadata verified | metadata_api |
 | [Robust mean estimation in stratified sampling: A quantile regression approach](https://doi.org/10.2478/jamsi-2026-0003) | 2026 | Journal of Applied Mathematics Statistics and Informatics | — | — | Metadata verified | metadata_api |
 | [Robust Mean Estimation under Quantization](https://arxiv.org/abs/2601.07074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

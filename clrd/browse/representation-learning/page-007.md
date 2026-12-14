@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LMK &gt; CLS: Landmark Pooling for Dense Embeddings](https://arxiv.org/abs/2601.21525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Local EGOP for Continuous Index Learning](https://arxiv.org/abs/2601.07061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Local-Global Multimodal Contrastive Learning for Molecular Property Prediction](https://arxiv.org/abs/2601.22610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LoFi: Location-Aware Fine-Grained Representation Learning for Chest X-ray](https://arxiv.org/abs/2603.19451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Logarithmic Interventions Suffice for Nonlinear Causal Representation Learning](https://arxiv.org/abs/2612.07642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LoHGNet: Infrared Small Target Detection through Lorentz Geometric Encoding with High-Order Relation Learning](https://arxiv.org/abs/2605.07213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LookAnything: A Foundation Model for Holistic Gaze Following](https://arxiv.org/abs/2611.32351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lorentz symmetry in self-supervised representation learning](https://arxiv.org/abs/2611.31011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Loss-Guided Adaptive Scale Refinement for Molecular Force Prediction](https://arxiv.org/abs/2606.09480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lost in the Slots: Revisiting Object-Centric Representations in the era of Foundation Models](https://arxiv.org/abs/2611.38775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low Cost, High Efficiency: LiDAR Place Recognition in Vineyards with Matryoshka Representation Learning](https://doi.org/10.1016/j.ecoinf.2026.103780) | 2026 | Ecological Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [PAIR: Proprioception-Aligned Image-Ray Representations for Viewpoint-Robust Manipulation](https://arxiv.org/abs/2611.11798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PAMod: Modeling Cyclical Shifts via Phase-Amplitude Modulation for Non-stationary Time Series Forecasting](https://arxiv.org/abs/2605.00466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PanDA: Unsupervised Domain Adaptation for Multimodal 3D Panoptic Segmentation in Autonomous Driving](https://arxiv.org/abs/2604.19379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pan-FM: A Pan-Organ Foundation Model with Saliency-Guided Masking for Missing Robustness](https://arxiv.org/abs/2605.07055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PanLUNA: An Efficient and Robust Query-Unified Multimodal Model for Edge Biosignal Intelligence](https://doi.org/10.1109/aicas69579.2026.11761660) | 2026 | IEEE 8th International Conference on Artificial Intelligence Circuits and Systems (AICAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Pantagruel: Unified Self-Supervised Encoders for French Text and Speech](https://doi.org/10.63317/573q4exhmpgd) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [PAR3D: A Unified 3D-MLLM with Part-Aware Representation for Scene Understanding](https://arxiv.org/abs/2606.06485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter conditioned interpretable U-Net surrogate model for data-driven predictions of convection-diffusion-reaction processes](https://arxiv.org/abs/2601.22654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter-efficient Prompt Tuning and Hierarchical Textual Guidance for Few-shot Whole Slide Image Classification](https://arxiv.org/abs/2603.21504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Patch-Level Tokenization with CNN Encoders and Attention for Improved Transformer Time-Series Forecasting](https://arxiv.org/abs/2601.12467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PEARL: Prototype-Enhanced Alignment for Label-Efficient Representation Learning with Deployment-Driven Insights from Digital Governance Communication Systems](https://arxiv.org/abs/2601.17495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

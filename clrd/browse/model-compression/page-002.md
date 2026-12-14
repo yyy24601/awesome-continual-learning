@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dual-mechanism knowledge distillation for imbalanced class-incremental industrial fault diagnosis](https://doi.org/10.1016/j.eswa.2026.133436) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
+| [Entropy-driven adaptive dual-level contrastive knowledge distillation for semi-supervised medical image segmentation](https://doi.org/10.1016/j.eswa.2026.133343) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
+| [FedRASP: Federated resource-aware structured pruning via adaptive channel selection](https://doi.org/10.1016/j.neucom.2026.135790) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
+| [Feedback improves student: Feedback-Driven Knowledge Distillation with Structured Channel Pruning](https://doi.org/10.1016/j.knosys.2026.117441) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
+| [Fourier-Taylor progressive knowledge distillation for RGB+IR object detection in complex environments](https://doi.org/10.1016/j.eswa.2026.133451) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
+| [Function-Space ADMM for Decentralized Federated Learning: A Control Theoretic Perspective](https://doi.org/10.1109/jiot.2026.3690200) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fundamental Limits of Neural Network Sparsification: Evidence from Catastrophic Interpretability Collapse](https://doi.org/10.1016/j.neucom.2026.133498) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [Improving post-training structured pruning via two-stage reconstruction](https://doi.org/10.1016/j.eswa.2025.128930) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [MLFCIL: A Multi-Level Forgetting Mitigation Framework for Federated Class-Incremental Learning in LEO Satellites](https://doi.org/10.1109/jiot.2026.3738829) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -198,9 +204,3 @@
 | [Closing the Semantic-Edge Gap: Tiny Language Models for 6G Wireless Intelligence](https://arxiv.org/abs/2609.03747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoCaRS: Correlation Calibration-Based Redundancy Suppression for Heterogeneous Knowledge Distillation](https://arxiv.org/abs/2607.27054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoCurve: Cross-Module Co-Pruning Curvature for Structured LLM Pruning](https://arxiv.org/abs/2607.17568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Codebook-Guided Cross-Modal Knowledge Distillation for Structurally Heterogeneous Features](https://arxiv.org/abs/2609.37243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CodePercept: Code-Grounded Visual STEM Perception for MLLMs](https://arxiv.org/abs/2603.10757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoDistill-GRPO: A Co-Distillation Recipe for Efficient Group Relative Policy Optimization](https://arxiv.org/abs/2605.08873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [COEC: Calibrated Orthogonal-Equivalence Compensation for Structured Pruning of Large Language Models](https://arxiv.org/abs/2608.21142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoEvolve: Construct-to-Edit Visual Grounding with Bidirectional State Refinement](https://arxiv.org/abs/2610.01710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [COFFEQA: Counterfactual-Guided Few-Shot Distillation for LLM Question Answering](https://arxiv.org/abs/2610.12837) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

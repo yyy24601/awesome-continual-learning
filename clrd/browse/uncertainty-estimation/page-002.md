@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Accurate Battery Health Estimation with Uncertainty Awareness](https://arxiv.org/abs/2612.17076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ACE: Adaptive Calibration-Free Expert Skipping for MoE-based LLMs](https://arxiv.org/abs/2609.05228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comparison of Uncertainty in AI and Dynamical Climate Ensembles](https://arxiv.org/abs/2611.31064) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Continual Validation, Updating, and Decision-Making Framework for Self-Adaptive Digital Twins: A Case Study in Additive Manufacturing](https://arxiv.org/abs/2607.18164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Cost-Neutral Bias--Variance Score for Certified Video Restoration](https://arxiv.org/abs/2612.08891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A critical review of neural network methods for aero-engine performance prediction](https://doi.org/10.1017/aer.2026.10289) | 2026 | The Aeronautical Journal | — | — | Metadata verified | metadata_api |
 | [Activation-Space Uncertainty Quantification for Pretrained Networks](https://arxiv.org/abs/2602.14934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active Calibration of Reachable Sets Using Approximate Pick-to-Learn](https://doi.org/10.1109/lcsys.2026.3710205) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [Bayesian uncertainty estimation improves clinical decision making in medical AI agents](https://arxiv.org/abs/2607.20582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Believe Your Model: Distribution-Guided Confidence Calibration](https://arxiv.org/abs/2603.03872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Large Language Models for Linguistic Annotation](https://arxiv.org/abs/2611.21291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking LLM abilities on postdoc-level natural science problems](https://arxiv.org/abs/2611.24321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Machine Learning Emulators of Stellar Evolution for Precision Asteroseismology](https://doi.org/10.3847/1538-4357/aea14e) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Benchmarking non-conformity score functions in conformal prediction](https://arxiv.org/abs/2605.24983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Between the Layers Lies the Truth: Uncertainty Estimation in LLMs Using Intra-Layer Local Information Scores](https://arxiv.org/abs/2603.22299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Accuracy: Benchmarking Uncertainty Quantification in Retinal Disease Screening](https://arxiv.org/abs/2611.23344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

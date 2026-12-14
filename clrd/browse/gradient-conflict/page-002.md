@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Advanced Quantum Annealing for the Bi-Objective Traveling Thief Problem: An $\varepsilon$-Constraint-based Approach](https://doi.org/10.1109/tqe.2026.3674551) | 2026 | IEEE Transactions on Quantum Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Advancing General-Purpose Reasoning Models with Modular Gradient Surgery](https://arxiv.org/abs/2602.02301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AE-LLM: Adaptive Efficiency Optimization for Large Language Models](https://arxiv.org/abs/2603.20492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AERIAL: Adversarial Evaluation of Robustness in Accuracy-Preserving Low-Precision EEG Decoders](https://arxiv.org/abs/2609.30037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Evolutionary Data Theory: On the Similarities between Data Problems and Evolutionary Games](https://arxiv.org/abs/2605.26685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolutionary Multi-Task Optimization for LLM-Guided Program Discovery](https://arxiv.org/abs/2605.22613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolutionary Rule Extraction from Corporate Default Prediction Models](https://arxiv.org/abs/2605.29478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolve to Learn: Gradient-aligned experience evolution for model self-improvement](https://arxiv.org/abs/2611.32390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

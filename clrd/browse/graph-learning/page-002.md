@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Subgraph Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/5bca8566db79f3788be9efd96c9ed70d-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [When Does Self-Supervision Help Graph Convolutional Networks?](https://proceedings.mlr.press/v119/you20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Approximation Ratios of Graph Neural Networks for Combinatorial Problems](https://proceedings.neurips.cc/paper_files/paper/2019/hash/635440afdfc39fe37995fed127d7df4f-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [D-VAE: A Variational Autoencoder for Directed Acyclic Graphs](https://proceedings.neurips.cc/paper_files/paper/2019/hash/e205ee2a5de471a70c1fd1b46033a75f-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -133,6 +134,8 @@
 | [Multi-Modal Graph Neural Network-Inspired Vessel Identification and Tracking for UAV-Based Maritime Surveillance](https://doi.org/10.1109/jiot.2026.3741844) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PCFEx: Point Cloud Feature Extraction for Graph Neural Networks](https://doi.org/10.1109/jiot.2025.3636395) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [polyDAG: Polynomial Acyclicity Constraints for Efficient Continuous Causal Discovery in Visual Semantic Graphs](https://doi.org/10.1007/s00371-026-04584-x) | 2026 | The Visual Computer | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Resilient Integrated Access and Backhaul Network Planning via Graph Neural Network Curriculum Learning](https://doi.org/10.1109/jiot.2026.3754237) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Robustness of Graph Self-Supervised Learning to Real-World Noise: A Case Study on Text-Driven Biomedical Graphs](https://doi.org/10.1007/s10489-026-07583-6) | 2026 | Applied Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Scalable end-to-end multi-view clustering via adaptive bipartite graph learning](https://doi.org/10.1016/j.eswa.2026.135449) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [What Artificial Intelligence can do for High-Performance Computing systems?](https://doi.org/10.1016/j.engappai.2025.113248) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [When sources disagree: Source-independent domain adaptation for multi-source graph transfer learning](https://doi.org/10.1016/j.eswa.2026.131584) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
@@ -149,6 +152,7 @@
 | [Modelling magnetic material properties with uncertainty-aware neural networks](https://doi.org/10.1016/j.commatsci.2026.115073) | 2027 | Computational Materials Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Non-linear mechanical field reconstruction coupling recurrent neural networks with physics-informed graph neural networks](https://doi.org/10.1016/j.cma.2026.119466) | 2027 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On Surrogate Modeling of Static Response of AM Short-Fiber Thermoplastics Using Graph Neural Networks](https://doi.org/10.1016/j.compositesb.2026.114144) | 2027 | Composites Part B: Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Robust and Interpretable Graph Neural Networks for Power Systems State Estimation](https://doi.org/10.1016/j.epsr.2026.113595) | 2027 | Electric Power Systems Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [1GC-7RC: One Graphic Card -- Seven Research Challenges! How Good Are AI Agents at Doing Your Job?](https://arxiv.org/abs/2605.17046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D software compensation of hadronic showers in the CRILIN crystal calorimeter](https://doi.org/10.1088/1748-0221/21/11/p11018) | 2026 | Journal of Instrumentation | — | — | Metadata verified | metadata_api |
 | [3D Weighted Geometric Graph Neural Networks for Sheep Facial Pain Assessment](https://arxiv.org/abs/2608.11050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Advances in Low-Energy Particle Track Reconstruction with Interaction Graph Neural Networks at the PANDA Experiment](https://doi.org/10.5281/zenodo.20695130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advancing Edge Classification through High-Dimensional Causal Modeling of Node-Edge Interplay](https://doi.org/10.1145/3799682.3840593) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adversarial Attacks on Locally Private Graph Neural Networks](https://arxiv.org/abs/2603.20746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adversarial Graph Neural Network Benchmarks: Towards Practical and Fair Evaluation](https://arxiv.org/abs/2605.05534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adversarial Water-Filling: Theory, Algorithms, and a Domain-Specific Wireless Foundation Model](https://doi.org/10.1109/jstsp.2026.3753083) | 2026 | IEEE Journal of Selected Topics in Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [AdvSynGNN: Structure-Adaptive Graph Neural Nets via Adversarial Synthesis and Self-Corrective Propagation](https://arxiv.org/abs/2602.17071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Fair Evaluation of Graph Foundation Models for Node Property Prediction](https://arxiv.org/abs/2606.24509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

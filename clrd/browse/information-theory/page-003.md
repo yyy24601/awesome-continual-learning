@@ -80,7 +80,7 @@
 | [Replication code for: Congestion-Deconfounded Spatiotemporal Graph Transformer and Pareto-Safe Control for Interactive Parametric Public Art in Simulated Urban Plazas](https://doi.org/10.5281/zenodo.25059910) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Representation Before Weighting: Semantic Retention in Frozen 3D Foundation-Model Fusion](https://arxiv.org/abs/2609.12099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resource-matched acquisition of functional assessment data for dementia progression forecasting](https://doi.org/10.1016/j.array.2026.101519) | 2026 | Array | — | — | Metadata verified | metadata_api |
-| [Rethinking Layer-Wise Information Allocation for Vision Foundation Model Adaptation](https://arxiv.org/abs/2607.21973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Layer-Wise Information Allocation for Vision Foundation Model Adaptation](https://doi.org/10.1145/3767308.3835185) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rethinking Sequence Compression with Test-time Regression](https://arxiv.org/abs/2610.31574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking the Information Bottleneck: Structured Decomposition under Label-Induced Partitions](https://arxiv.org/abs/2610.01175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Retrieve, Integrate, and Synthesize: Spatial-Semantic Grounded Latent Visual Reasoning](https://arxiv.org/abs/2605.07106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -94,7 +94,7 @@
 | [Salient Knowledge Pathways: Sparse Cross-Modal Routing for Efficient Knowledge-Intensive Multimodal Question Answering](https://arxiv.org/abs/2607.25422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sample Complexity of Peer Prediction](https://arxiv.org/abs/2608.16838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable partial information decomposition for symptom networks via supervised embeddings](https://arxiv.org/abs/2609.13203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SCAN: Visual Explanations with Self-Confidence and Analysis Networks](https://doi.org/10.1109/tai.2026.3665492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SCAN: Visual Explanations with Self-Confidence and Analysis Networks](https://doi.org/10.1109/tai.2026.3665492) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Selective Attention-Based Network for Robust Infrared Small Target Detection](https://arxiv.org/abs/2605.00886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantic Belief-State World Model for 3D Human Motion Prediction](https://arxiv.org/abs/2601.03517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sensoformer: Robust Sim-to-Real Inference on Variable-Geometry Sensor Sets via Physics-Structured Randomization](https://arxiv.org/abs/2601.06320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

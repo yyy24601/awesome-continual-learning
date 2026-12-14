@@ -49,6 +49,7 @@
 | [EqDeepRx: Learning a Scalable and Interference Mitigating MIMO Receiver](https://doi.org/10.1109/twc.2026.3747193) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Median-of-Means as an Extremal Convex Estimator and a Nonconvex Route to the Trimmed Oracle](https://doi.org/10.1007/s10994-026-07101-2) | 2026 | Machine Learning | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neural Network-Based Time-Frequency-Bin-Wise Linear Combination of Beamformers for Underdetermined Target Source Extraction](https://doi.org/10.1109/icassp55912.2026.11464475) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Robust Expectation-Maximization for Covariance Estimation in SIRV Models with Missing Data: Application to InSAR Time Series](https://doi.org/10.1109/tgrs.2026.3744827) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Effective Data-aware Covariance Estimator from Compressed Data](https://doi.org/10.1109/tnnls.2019.2929106) | 2020 | TNNLS | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [$2B$ or Not $2B$: A Tale of Three Algorithms for Streaming: Covariance Estimation after Welford and Chan-Golub-LeVeque](https://arxiv.org/abs/2605.00247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Bayesian Generalized Bridge Regression Approach to Covariance Estimation in the Presence of Covariates](https://doi.org/10.1214/25-ba1534) | 2026 | Bayesian Analysis | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Impulse Response Inference for Matrix Autoregressions](https://arxiv.org/abs/2610.05405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference for conditional Fréchet means via Riemannian Robust Bias Correction](https://arxiv.org/abs/2611.01857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference for High-Dimensional Network Data](https://arxiv.org/abs/2608.26522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inference for High-Dimensional Sparse Spectral Precision Matrices](https://arxiv.org/abs/2606.07986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

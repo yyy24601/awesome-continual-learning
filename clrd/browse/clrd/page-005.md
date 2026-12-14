@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Contrastive Spoken Language Understanding](https://doi.org/10.18653/v1/2024.findings-acl.223) | 2024 | ACL | A | A&#42; | Metadata verified | metadata_api |
+| [Continual Learning for Remote Physiological Measurement: Minimize Forgetting and Simplify Inference](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/5279_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual Learning on a Diet: Learning from Sparsely Labeled Streams Under Constrained Computation](https://proceedings.iclr.cc/paper_files/paper/2024/hash/859358cace308ff7bae91ed477e9ed35-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual learning with the neural tangent ensemble](https://proceedings.neurips.cc/paper_files/paper/2024/hash/6bf333d4ca7c7f6fe6e301b2a3160163-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Multimodal Knowledge Graph Construction](https://arxiv.org/abs/2305.08698) | 2024 | IJCAI | B | A&#42; | Metadata verified | curated_label |
 | [Continual Segmentation with Disentangled Objectness Learning and Class Recognition](https://openaccess.thecvf.com/content/CVPR2024/html/Gong_Continual_Segmentation_with_Disentangled_Objectness_Learning_and_Class_Recognition_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [DYSON: Dynamic Feature Space Self-Organization for Online Task-Free Class Incremental Learning](https://openaccess.thecvf.com/content/CVPR2024/html/He_DYSON_Dynamic_Feature_Space_Self-Organization_for_Online_Task-Free_Class_Incremental_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Effective Data Selection and Replay for Unsupervised Continual Learning](https://ieeexplore.ieee.org/document/10598102) | 2024 | ICDE | A | A&#42; | Candidate | curated_label |
 | [Empowering Large Language Model for Continual Video Question Answering with Collaborative Prompting](https://aclanthology.org/2024.emnlp-main.227.pdf) | 2024 | EMNLP | B | A&#42; | Candidate | curated_label |
-| [Enhancing Contrastive Learning with Noise-Guided Attack: Towards Continual Relation Extraction in the Wild](https://aclanthology.org/2024.acl-long.121.pdf) | 2024 | ACL | A | A&#42; | Candidate | curated_label |
-| [eTag: Class-Incremental Learning via Embedding Distillation and Task-Oriented Generation](https://ojs.aaai.org/index.php/AAAI/article/view/29153) | 2024 | AAAI | A | A&#42; | Candidate | curated_label |
-| [Evolving Parameterized Prompt Memory for Continual Learning](https://ojs.aaai.org/index.php/AAAI/article/view/29231) | 2024 | AAAI | A | A&#42; | Candidate | curated_label |

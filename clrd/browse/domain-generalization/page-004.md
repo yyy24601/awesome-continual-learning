@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Focus on Background: Exploring SAM&#x27;s Potential in Few-shot Medical Image Segmentation with Background-centric Prompting](https://arxiv.org/abs/2603.21287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions](https://arxiv.org/abs/2612.15683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [FOTBCD: A Large-Scale Building Change Detection Benchmark from French Orthophotos and Topographic Data](https://arxiv.org/abs/2601.22596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FoundationGeo: Learning Spatial Pixel-Wise Fields for Monocular Metric Geometry](https://arxiv.org/abs/2607.11588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Foundation Model Guided Dual-Branch Co-Adaptation for Source-Free EEG Decoding](https://doi.org/10.1145/3767308.3835689) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FreKoo++: Learning Continuous Spectral Dynamics for Temporal Domain Generalization](https://arxiv.org/abs/2608.22224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency Adapter with SAM for Generalized Medical Image Segmentation](https://arxiv.org/abs/2605.09925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency-domain general synthetic iterative scheme for efficient simulation of oscillatory rarefied gas flows](https://doi.org/10.1016/j.apm.2026.116900) | 2026 | Applied Mathematical Modelling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [NeuroCodec: EEG-Guided Latent-Domain Generative Model for High-Fidelity Target Speaker Extraction](https://arxiv.org/abs/2610.29815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neuron-Aware Data Selection for Annotation-Free LLM Self-Distillation](https://arxiv.org/abs/2607.02460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neuro-symbolic AI for Predictive Maintenance (PdM) -- review and recommendations](https://arxiv.org/abs/2602.00731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nonlinear Representation Learning in Deep Generative Models for Out-of-distribution Generation](https://arxiv.org/abs/2611.41411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nothing from Something: Can a Language Model Discover 0?](https://doi.org/10.32470/vp0ddtg) | 2026 | Proceedings of Cognitive Computational Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [NVAITC AI Scientist: A Governed End-to-End Research System -- A Hypertension GWAS Case Study](https://arxiv.org/abs/2607.11084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OASIS: Observation-Action Space Alignment via SE(3) Trajectory Prediction for Robotic Manipulation](https://arxiv.org/abs/2605.25829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OccAny: Generalized Unconstrained Urban 3D Occupancy](https://arxiv.org/abs/2603.23502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Benchmarking LLM abilities on postdoc-level natural science problems](https://arxiv.org/abs/2611.24321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Machine Learning Emulators of Stellar Evolution for Precision Asteroseismology](https://doi.org/10.3847/1538-4357/aea14e) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Benchmarking non-conformity score functions in conformal prediction](https://arxiv.org/abs/2605.24983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Between the Layers Lies the Truth: Uncertainty Estimation in LLMs Using Intra-Layer Local Information Scores](https://arxiv.org/abs/2603.22299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Accuracy: Benchmarking Uncertainty Quantification in Retinal Disease Screening](https://arxiv.org/abs/2611.23344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Binary Correctness: A Surrogate for Confidence Learning in Large Language and Vision-Language Models](https://arxiv.org/abs/2611.30059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Boundary Noise: Aggregated Aleatoric Uncertainty Fails to Capture Presence Ambiguity in 3D Lung Nodule Segmentation](https://arxiv.org/abs/2608.14766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Car Sharing: Uncertainty-Aware Pooling of Vehicular Compute at the Network Edge](https://arxiv.org/abs/2607.17893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Conformal Prediction for Generative Models via Adaptive Cluster-Based Density Estimation](https://arxiv.org/abs/2601.22298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction for Generative Surrogates of Particle Accelerator Beams at FACET-II](https://arxiv.org/abs/2612.08395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal prediction for high-dimensional functional time series: Applications to subnational mortality](https://arxiv.org/abs/2603.10674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Prediction for Molecular Properties under Label Shift](https://arxiv.org/abs/2608.17678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Prediction for Multi-Step Forecasting: Conditional Coverage and Sharp Score Calibration Rates](https://arxiv.org/abs/2611.12004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Prediction for Neural Operators: Distribution-Free Uncertainty Quantification in Physics Simulation](https://arxiv.org/abs/2606.09923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Prediction for Nonparametric Instrumental Regression](https://arxiv.org/abs/2603.25509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Prediction for Offensive Security](https://doi.org/10.1007/978-3-032-15120-9_14) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

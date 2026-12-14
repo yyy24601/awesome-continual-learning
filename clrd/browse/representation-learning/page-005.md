@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EASTAR: Event-Anchored Semantic and Task-Adaptive Region Representation Learning](https://arxiv.org/abs/2611.14990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ECG-biometrics-bench: A Unified Framework for Reproducible Benchmarking of ECG Biometrics](https://doi.org/10.5281/zenodo.19451890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ECG-NAT: A Self-supervised Neighborhood Attention Transformer for Multi-lead Electrocardiogram Classification](https://arxiv.org/abs/2605.13194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EchoACE: Action-Centric Embodied Echocardiography Foundation Model](https://arxiv.org/abs/2611.38584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EchoSR: Efficient Context Harnessing for Lightweight Image Super-Resolution](https://doi.org/10.1016/j.inffus.2026.104471) | 2026 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Edge AI for Real-Time Industrial Defect Detection](https://doi.org/10.48175/ijarsct-41636) | 2026 | International Journal of Advanced Research in Science Communication and Technology | — | — | Metadata verified | metadata_api |
+| [Edge-Aware Curvature Modeling for Graph Understanding in Large Language Models](https://arxiv.org/abs/2606.06073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EdgeCrafter: Compact ViTs for Edge Dense Prediction via Task-Specialized Distillation](https://arxiv.org/abs/2603.18739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Edge-Local and Qubit-Efficient Quantum Graph Learning for the NISQ Era](https://arxiv.org/abs/2602.16018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EEGDancer: Dynamic Emotion Latent Space Masked Modeling with Reinforcement Learning for EEG Continuous Emotion Prediction](https://arxiv.org/abs/2606.05855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effective Biological Representation Learning by Masking Gene Expression](https://arxiv.org/abs/2605.31562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [HARP-VLA: Human-Robot Aligned Representation Learning for Vision-Language-Action Model](https://arxiv.org/abs/2605.31234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HAViT: Historical Attention Vision Transformer](https://doi.org/10.1109/cai68641.2026.11536489) | 2026 | IEEE Conference on Artificial Intelligence (CAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HBA-Net: Frequent-Pattern Weighted Hypergraph with Bidirectional Attention for Set-to-Set Recommendation](https://doi.org/10.3390/sym18122081) | 2026 | Symmetry | — | — | Metadata verified | metadata_api |
-| [HCFT: Hierarchical Convolutional Fusion Transformer for EEG Decoding](https://arxiv.org/abs/2601.12279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HEART: Hierarchical Expert Adaptive Refinement Transformer for ECG Representation Learning](https://arxiv.org/abs/2611.30298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HELIX: Scaling Raw Audio Understanding with Hybrid Mamba-Attention Beyond the Quadratic Limit](https://arxiv.org/abs/2603.21316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Heterogeneous Dependency Graph-Guided Attentionfor Patent Representation Learning](https://arxiv.org/abs/2605.10073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HeterSEED: Semantics-Structure Decoupling for Heterogeneous Graph Learning under Heterophily](https://arxiv.org/abs/2605.04594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HFS-TriNet: A Three-Branch Collaborative Feature Learning Network for Prostate Cancer Classification from TRUS Videos](https://arxiv.org/abs/2604.22388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Contrastive Learning for Multi-Domain Protein-Ligand Binding](https://arxiv.org/abs/2605.19902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Contrastive Learning for Multimodal Data](https://arxiv.org/abs/2604.05462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

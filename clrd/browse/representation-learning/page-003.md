@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An Illusion of Unlearning? Assessing Machine Unlearning Through Internal Representations](https://arxiv.org/abs/2604.08271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Improved CNN-LSTM Based Intrusion Detection System for IoT Networks](https://arxiv.org/abs/2606.05776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An inception-residual Sentinel-2 single-image super-resolution model for enhancing ecological analysis in Taiwan](https://doi.org/10.1080/10106049.2026.2765067) | 2026 | Geocarto International | — | — | Metadata verified | metadata_api |
+| [Anomalous Sound Detection Using Separation Features and Paired-Mixture Representation Learning](https://arxiv.org/abs/2611.17895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Anomaly-Distilled Lightweight Transformers for Visual Anomaly Detection](https://arxiv.org/abs/2612.12232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Open Multi-Center Whole-Body FDG PET/CT Foundation Model for Tumor Segmentation](https://arxiv.org/abs/2605.21835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Optimization Framework for Certain Separable Problems using Neural Networks](https://arxiv.org/abs/2606.19720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AnyContrast: Representing Anything with General-Purpose Contrastive Supervision](https://arxiv.org/abs/2612.11604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Any-to-All MRI Synthesis: A Unified Foundation Model for Nasopharyngeal Carcinoma and Its Downstream Applications](https://arxiv.org/abs/2602.08822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Partially Supervised Latent-Space Variational Autoencoder for Generating Neutron Star Equations of State](https://doi.org/10.1088/2632-2153/aea51c) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Physically-Grounded Attack and Adaptive Defense Framework for Real-World Low-Light Image Enhancement](https://arxiv.org/abs/2603.14304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [CMR: Contractive Mapping Embeddings for Robust Humanoid Locomotion on Unstructured Terrains](https://arxiv.org/abs/2602.03511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CNNMIEMP: Convolutional Neural Network Medical Image Edge-Map Predictor](https://doi.org/10.70382/ajsede.v14i5.053) | 2026 | Journal of Systematic Evaluation and Diversity Engineering | — | — | Metadata verified | metadata_api |
 | [CoDCL: Counterfactual-Inspired Augmentation Contrastive Learning for Temporal Link Prediction in Social Networks](https://arxiv.org/abs/2601.22427) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Co-Design of Memory-Storage Systems for Workload Awareness with Interpretable Models](https://arxiv.org/abs/2603.15571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoHiD: Confidence-Aware Hyperbolic Image-to-LiDAR Distillation for LiDAR Representation Learning](https://arxiv.org/abs/2611.38061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cohort-Anchored Foundation Models for Electronic Health Records: From Risk Scores to Auditable Peer Cohorts](https://arxiv.org/abs/2606.21885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoLC: Communication-Efficient Collaborative Perception with LiDAR Completion](https://arxiv.org/abs/2603.00682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CollideNet: Hierarchical Multi-scale Video Representation Learning with Disentanglement for Time-To-Collision Forecasting](https://arxiv.org/abs/2604.16240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Collision-Aware Vision-Language Learning for End-to-End Driving with Multimodal Infraction Datasets](https://arxiv.org/abs/2603.25946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Combating Spurious Correlations in Graph Interpretability via Self-Reflection](https://arxiv.org/abs/2601.11021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Combating Visual Neglect and Semantic Drift in Large Multimodal Models for Enhanced Cross-Modal Retrieval](https://arxiv.org/abs/2604.25273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

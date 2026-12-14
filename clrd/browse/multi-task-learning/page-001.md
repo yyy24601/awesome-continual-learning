@@ -38,6 +38,7 @@
 | [OneRank: Unified Transformer-Native Ranking Architecture for Multi-Task Recommendation](https://doi.org/10.1145/3770855.3818457) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Riemannian MeanFlow for One-Step Generation on Manifolds](https://proceedings.mlr.press/v306/zhong26p.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a05003fdb1e9562ab0c0a9719ea4de10-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Robust Multimodal Sentiment Analysis with Incomplete Modalities via Semantic-aware Completeness based Reconstruction](https://doi.org/10.18653/2026.findings-emnlp.17) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SAMoRA: Semantic-Aware Mixture of LoRA Experts for Task-Adaptive Learning](https://doi.org/10.18653/v1/2026.findings-acl.1404) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SIMS: Scale-Invariant Merit-Function-Based Scalarization for Multi-Task Learning](https://doi.org/10.1145/3770855.3818042) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SMES: Towards Scalable Multi-Task Recommendation via Expert Sparsity](https://doi.org/10.1145/3770855.3818483) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Modular Universal Reparameterization: Deep Multi-task Learning Across Diverse Domains](https://proceedings.neurips.cc/paper_files/paper/2019/hash/8526e0962a844e4a2f158d831d5fddf7-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [NDDR-CNN: Layerwise Feature Fusing in Multi-Task CNNs by Neural Discriminative Dimensionality Reduction](https://doi.org/10.1109/cvpr.2019.00332) | 2019 | CVPR | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Parameter-Efficient Transfer Learning for NLP](https://proceedings.mlr.press/v97/houlsby19a.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Task2Vec: Task Embedding for Meta-Learning](https://doi.org/10.1109/iccv.2019.00653) | 2019 | ICCV | A | A&#42; | Metadata verified | metadata_api |

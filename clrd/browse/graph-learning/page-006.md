@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evidence of a Cognitive Shift in AI Education: How Students Are Rethinking Human Intelligence?](https://arxiv.org/abs/2605.16292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evi-VN: Hard Region Guided Virtual Node Evidence Injection for GNN-Based Fraud Detection](https://arxiv.org/abs/2610.11665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evolving Embodied Intelligence: Graph Neural Network--Driven Co-Design of Morphology and Control in Soft Robotics](https://arxiv.org/abs/2603.19582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EvoStruct: Bridging Evolutionary and Structural Priors for Antibody CDR Design via Protein Language Model Adaptation](https://arxiv.org/abs/2605.21485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EvtGraph: Event-Adaptive Compression for Sparse Temporal Graph Learning in Multimodal Time Series](https://arxiv.org/abs/2608.04368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact Graph Learning via Integer Programming](https://arxiv.org/abs/2601.20589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact Rank-Space KL Projection for Shared-Marginal Low-Rank Factors: Application to Doubly Stochastic Clustering](https://arxiv.org/abs/2608.08642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [GORDON: Graph-based Object-centric Rewards for Decomposition of Long-Horizon Manipulation](https://arxiv.org/abs/2608.03753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [G-PARC: Graph-Physics Aware Recurrent Convolutional Neural Networks for Spatiotemporal Dynamics on Unstructured Meshes](https://doi.org/10.1038/s41598-026-59318-9) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GPAT: Graph Prompt and Adapter Tuning for Graph Transfer Learning](https://doi.org/10.1007/978-981-92-1926-1_3) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
-| [GPCR-Filter: a deep learning framework for efficient and precise GPCR modulator discovery](https://arxiv.org/abs/2601.19149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GPlaceRL: An Open-Source Graph Reinforcement Learning Framework for Detailed Placement](https://arxiv.org/abs/2610.06489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GQD-AdsNet: Graph Neural Networks Unlock Rapid Exploration of Transition Metal Adsorption on Graphene Quantum Dots](https://arxiv.org/abs/2607.18591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraCo: A Unified Toolkit of Graph Coarsening Algorithms and Metrics](https://arxiv.org/abs/2611.01200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

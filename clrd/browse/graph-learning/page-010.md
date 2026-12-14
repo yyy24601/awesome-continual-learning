@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On Counting Graphs for Modal Logic with Counting](https://arxiv.org/abs/2610.26187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One Rule to Bring Them All: Investigating Transport Connectivity in Public Transport Route Generation for Equitable Access](https://arxiv.org/abs/2602.15053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One-Shot Federated Graph Learning via High-Fidelity Proxies and Transferability-Guided Collaboration](https://arxiv.org/abs/2611.12131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Halting vs Converging in Recurrent Graph Neural Networks](https://arxiv.org/abs/2604.25551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Improving Graph Neural Networks for QSAR by Pre-training on Extended-Connectivity Fingerprints](https://arxiv.org/abs/2605.10722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Bayesian Node Classification on Inductive Graphs under Distribution Shift](https://arxiv.org/abs/2609.13655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On-Meter Graph Machine Learning: A Case Study of PV Power Forecasting for Grid Edge Intelligence](https://doi.org/10.1109/ceepe69795.2026.11552114) | 2026 | 9th International Conference on Energy, Electrical and Power Engineering (CEEPE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [RAG-GFM: Overcoming In-Memory Bottlenecks in Graph Foundation Models via Retrieval-Augmented Generation](https://doi.org/10.1145/3774904.3792139) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RAG-GNN: Integrating Retrieved Knowledge with Graph Neural Networks for Precision Medicine](https://doi.org/10.3389/frai.2026.1851917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RamanGPT: Bidirectional Mapping Between Crystal Structures and Raman Spectra with Graph Neural Networks and Generative Transformers](https://arxiv.org/abs/2606.03764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ramanujan Graph Rewiring with Non Negative Resistance Curvature](https://arxiv.org/abs/2606.21333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Random-Forest-Induced Graph Neural Networks for Tabular Learning](https://arxiv.org/abs/2602.24224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Random Probing for Structural Self-Interactions in Graph Neural Networks](https://arxiv.org/abs/2610.18164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Random-Set Graph Neural Networks](https://arxiv.org/abs/2605.11987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

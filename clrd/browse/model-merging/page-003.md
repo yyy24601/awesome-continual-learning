@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MemSifter: Offloading LLM Memory Retrieval via Outcome-Driven Proxy Reasoning](https://arxiv.org/abs/2603.03379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merge and Conquer: Instructing Multilingual Models by Adding Target Language Weights](https://doi.org/10.63317/4k6cgmb8djof) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MergeHEIR: Mitigating Multimodal Hallucinations as the Tax of Model Merging](https://arxiv.org/abs/2609.32422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MergePipe: A Budget-Aware Parameter Management System for Scalable LLM Merging](https://arxiv.org/abs/2602.13273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -78,14 +79,13 @@
 | [RecSoup: Efficient Model Merging Approach for Controllable Multi-Objective Recommendation](https://doi.org/10.1145/3799682.3840938) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ReForge: Refining Merged Models with Anchor-Regularized Regression](https://arxiv.org/abs/2605.12843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Replay on Demand: An Emergent Curriculum for Balancing Adaptation and Forgetting in Continued Pretraining](https://arxiv.org/abs/2609.40089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ResMerge: Residual-based Spectral Merging of Large Language Models](https://arxiv.org/abs/2606.02252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Heterogeneous LLM Merging: A Weighted Model Averaging Perspective](https://arxiv.org/abs/2607.18026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Self-Distillation for Multi-Teacher Capability Merging](https://arxiv.org/abs/2610.04272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revitalizing the Beginning: Avoiding Storage Dependency for Model Merging in Continual Learning](https://arxiv.org/abs/2605.08311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revocable Learned State via Process Sidecars](https://arxiv.org/abs/2606.30788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Riemannian--Lorentz Fusion of Vision Transformers and State-Space Models](https://arxiv.org/abs/2609.19384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust and Efficient Continual Model Merging via Global Singular Subspace Separation and Restoration](https://arxiv.org/abs/2611.10881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Zero-Shot Generalization for Open-Vocabulary Action Recognition via Task Arithmetic](https://arxiv.org/abs/2606.20734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Zero-Shot Generalization for Open-Vocabulary Action Recognition via Task Arithmetic](https://doi.org/10.1109/avss69871.2026.11814854) | 2026 | International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RogueMerge: Robust and Unified Attacks against LLM Model Merging](https://arxiv.org/abs/2606.03344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rotate to Merge: Uncovering and Resolving Subspace Conflicts in Model Merging](https://arxiv.org/abs/2612.13282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Routing Drift Alone Does Not Diagnose Failure in Merged MoE LLMs](https://arxiv.org/abs/2609.32821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

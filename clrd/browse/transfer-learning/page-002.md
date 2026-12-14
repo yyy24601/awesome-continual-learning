@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Parameter-Efficient Multi-Task Fine-Tuning in Code-Related Tasks](https://doi.org/10.1145/3860535) | 2026 | ACM Transactions on Software Engineering and Methodology | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Phonetic Error Analysis of Raw Waveform Acoustic Models](https://doi.org/10.21437/interspeech.2026-798) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Prior-Guided Implicit Neural Representations for Single-Subject Diffusion MRI Super-Resolution](https://doi.org/10.5244/c.40.161) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [QINA: Quantum-Inspired Nonlinear Adapters for Pretrained Vision Models](https://doi.org/10.5244/c.40.311) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RAFL: Generalizable Sim-to-Real of Soft Robots with Residual Acceleration Field Learning](https://doi.org/10.1109/iros61738.2026.11777071) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [BBOmix: A Tabular Benchmark for Hyperparameter Optimization of Unsupervised Biological Representation Learning](https://arxiv.org/abs/2606.05139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [B-CALM: Bias-Limited Bayesian Borrowing for RCT-Anchored Treatment Effects under Covariate Mismatch](https://arxiv.org/abs/2607.04036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beat-ssl: Capturing Local ECG Morphology through Heartbeat-level Contrastive Learning with Soft Targets](https://doi.org/10.1109/isbi61048.2026.11515777) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Bee Detection and Tracking at Hive Entrance using YOLO11 and ByteTrack](https://arxiv.org/abs/2608.23213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Deep Learning and Vision Foundation Models for Atypical vs. Normal Mitosis Classification with Cross-Dataset Evaluation](https://doi.org/10.59275/j.melba.2026-6c1g) | 2026 | Machine Learning for Biomedical Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Positional Encoding meets Persistent Homology on Graphs](https://proceedings.mlr.press/v267/verma25b.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Pruning Spurious Subgraphs for Graph Out-of-Distribution Generalization](https://proceedings.neurips.cc/paper_files/paper/2025/hash/336825d7395fd78f081c124be6ace2e0-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Quantifying Distributional Invariance in Causal Subgraph for IRM-Free Graph Generalization](https://proceedings.neurips.cc/paper_files/paper/2025/hash/69e9bb0cb58d65f26d58c4c620ba22a1-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [RCCDA: Adaptive Model Updates in the Presence of Concept Drift under a Constrained Resource Budget](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e3d1b6d954a204267fd334cbaf9cd4af-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [RecBase: Generative Foundation Model Pretraining for Zero-Shot Recommendation](https://doi.org/10.18653/v1/2025.emnlp-main.786) | 2025 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ReinboT: Amplifying Robot Visual-Language Manipulation with Reinforcement Learning](https://proceedings.mlr.press/v267/zhang25dr.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Reinforce LLM Reasoning through Multi-Agent Reflection](https://proceedings.mlr.press/v267/yuan25l.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -60,6 +64,7 @@
 | [PhasorNet: Learning Structure from Frequency for Real-Time Stereo Matching](https://doi.org/10.5244/c.40.214) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Prompt Disentanglement via Language Guidance and Representation Alignment for Domain Generalization](https://doi.org/10.1109/tpami.2026.3661049) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Prototype-Anchored Generalized Manifold Regression for Unknown-Domain Object Detection](https://doi.org/10.1109/tpami.2026.3714053) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Scalable Open-Source Visuotactile Sensor for 6-Axis Contact Wrench Estimation in Tensegrity Robots](https://doi.org/10.1109/iros61738.2026.11777361) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VISTA: Visually Guided Acoustic Transfer Filtering for 360-Degree Video-to-Spatial-Audio Generation](https://doi.org/10.1109/tpami.2026.3761821) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Diff9D: Diffusion-Based Domain-Generalized Category-Level 9-DoF Object Pose Estimation](https://doi.org/10.1109/tpami.2025.3552132) | 2025 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GeneralizeFormer: Layer-Adaptive Model Generation across Test-Time Distribution Shifts](https://doi.org/10.1109/wacv61041.2025.00638) | 2025 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [Beyond Post-Hoc Temperature Scaling: Bilevel Optimization for LLM Calibration](https://arxiv.org/abs/2608.07419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Shortcut Learning: Hierarchical Spatial Prototype Regularization for Face Forgery Detection](https://arxiv.org/abs/2610.29442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Solution-Centric Search: Adaptive Inquiry and Knowledge Revision for Autonomous ML Engineering](https://arxiv.org/abs/2608.02143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Text Anchors: Learning Discriminative Visual Details for Domain-Generalized Class-Incremental Learning](https://arxiv.org/abs/2612.06778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond the Training Distribution: Mapping Generalization Boundaries in Neural Program Synthesis](https://doi.org/10.1145/3795101.3814681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Uniform Local Isometry and Topology: FactoMap for Disentangled Representations](https://arxiv.org/abs/2608.24762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BioDCASE 2026 Challenge Baseline for Cross-Domain Mosquito Species Classification](https://arxiv.org/abs/2603.20118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BiWA: Bi-Level Weight Adaptation for Federated Domain Generalization under Partial Class Coverage](https://arxiv.org/abs/2612.10753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

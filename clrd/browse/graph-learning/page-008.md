@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [How Much Graph Is Too Much? Graph Construction and Exposure in Spatio-Temporal Forecasting](https://arxiv.org/abs/2610.34611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How the Graph Construction Technique Shapes Performance in IoT Botnet Detection](https://arxiv.org/abs/2603.06654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How unconstrained machine-learning models learn physical symmetries](https://doi.org/10.1103/cnsd-p8nc) | 2026 | PRX Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HP-JEPA: Hierarchical Partitioning for Multi-Resolution Graph Joint-Embedding Predictive Learning](https://arxiv.org/abs/2608.00491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HT-GNN: Hyper-Temporal Graph Neural Network for Customer Lifetime Value Prediction in Baidu Ads](https://arxiv.org/abs/2601.13013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human-Centered AI for Safe Shuttle Car Routing in Underground Room-and-Pillar Coal Mines Using Graph Neural Networks](https://arxiv.org/abs/2606.09841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid DeepXAI Fusion Network for Interpretable Big Data Analytics and Secure Cloud Decision-Making Systems](https://doi.org/10.1142/s0218213026400154) | 2026 | International Journal on Artificial Intelligence Tools | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Local and Global Spectral Bounds for Hermitian $A_α$-Matrices](https://arxiv.org/abs/2610.02923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local B-site chemistry controls oxygen-vacancy energetics in Ca-Ce-Ti-Mn perovskites for thermochemical hydrogen production](https://doi.org/10.1039/d6ta06895b) | 2026 | Journal of Materials Chemistry A | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Local-Global Geometric Insights for Graph Neural Networks via Entropic Curvature](https://arxiv.org/abs/2607.22381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Local learnable coarsening of unstructured grids](https://arxiv.org/abs/2611.41646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Locating and Editing Factual Associations in Graph Transformers](https://arxiv.org/abs/2612.14774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Log-based vs Graph-based Approaches to Fault Diagnosis](https://arxiv.org/abs/2604.14019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Logical Grammar Induction via Graph Kolmogorov Complexity: A Neuro-Symbolic Framework for Self-Healing Clinical Data Integrity](https://arxiv.org/abs/2605.15242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

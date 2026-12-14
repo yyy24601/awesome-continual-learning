@@ -4,6 +4,30 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Latent Perspective-Taking via a Schrödinger Bridge in Influence-Augmented Local Models](https://arxiv.org/abs/2602.02857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Latent Poincaré Shaping for Agentic Reinforcement Learning](https://arxiv.org/abs/2602.09375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Latent Policy Steering through One-Step Flow Policies](https://doi.org/10.15607/rss.2026.xxii.152) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Latent-Space Contrastive Reinforcement Learning for Stable and Efficient LLM Reasoning](https://arxiv.org/abs/2601.17275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Latent Space Reinforcement Learning for Multi-Robot Exploration](https://arxiv.org/abs/2601.01139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LBM: Hierarchical Large Auto-Bidding Model via Reasoning and Acting](https://doi.org/10.1145/3774904.3792202) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [LEAPS: An LLM-Empowered Adaptive Plugin in Taobao AI Search](https://doi.org/10.1145/3799682.3840100) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Learn Hard Problems During RL with Reference Guided Fine-tuning](https://arxiv.org/abs/2603.01223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Abstractions for Hierarchical Planning in Program-Synthesis Agents](https://arxiv.org/abs/2602.00929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Accurate End-Effector Trajectory Tracking with Inertial Feedback for a Quadruped Manipulator](https://arxiv.org/abs/2611.22695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Agent-Centric Vision-Language-Action World Models for Autonomous Driving](https://arxiv.org/abs/2611.22880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Agentic Time Series Forecasting via Trajectory Distillation and Memory-Based Reinforcement Learning](https://arxiv.org/abs/2602.13802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning and Control in Physically Coupled Dynamical Systems](https://arxiv.org/abs/2611.23502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Ankle Exoskeleton Control for Reactive Standing Balance Through Neuromusculoskeletal Simulation](https://arxiv.org/abs/2611.25480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Approximate Nash Equilibria in Cooperative Multi-Agent Reinforcement Learning via Mean-Field Subsampling](https://arxiv.org/abs/2603.03759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning-based Initialization of Trajectory Optimization for Path-following Problems of Redundant Manipulators](https://doi.org/10.1109/icra48891.2023.10161426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning-based Multi-agent Race Strategies in Formula 1](https://arxiv.org/abs/2602.23056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Better Error Correction Codes with Hybrid Quantum-Assisted Machine Learning](https://arxiv.org/abs/2601.08014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning beyond Teacher: Generalized On-Policy Distillation with Reward Extrapolation](https://arxiv.org/abs/2602.12125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Climate Adaptation Pathways for Flood-Resilient Transport Networks with Reinforcement Learning](https://arxiv.org/abs/2603.06278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Consistent Taxonomic Classification through Hierarchical Reasoning](https://arxiv.org/abs/2601.14610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Design Taste through Verifiable Synthetic Environments and Agentic Reinforcement Learning](https://arxiv.org/abs/2611.20612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Dynamics in RL Post-Training for Language Models](https://arxiv.org/abs/2601.04670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Dynamics of the Influencer&#x27;s Game in Resource Landscapes](https://arxiv.org/abs/2611.17148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning End-to-End Control for Omnidirectional Aerial Motion on Overactuated Tilt-rotor Quadrotors](https://doi.org/10.1109/lra.2026.3746068) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Evidence-Grounded Reasoning for Context-Aware Time Series Forecasting](https://arxiv.org/abs/2611.12285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Fast Monomial Orders for Gröbner Basis Computations](https://arxiv.org/abs/2602.02972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -180,27 +204,3 @@
 | [MolLangData: A Large-Scale Dataset for Molecular Structure-Language Description via a Rule-Regularized Method](https://arxiv.org/abs/2602.02320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mollified Value Learning](https://arxiv.org/abs/2602.23280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Moments Matter:Stabilizing Policy Optimization using Return Distributions](https://arxiv.org/abs/2601.01803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MO-MIX: Multi-Objective Multi-Agent Cooperative Decision-Making With Deep Reinforcement Learning](https://doi.org/10.1109/tpami.2023.3283537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Monte-Carlo Tree Search with Neural Network Guidance for Lane-Free Autonomous Driving](https://arxiv.org/abs/2601.09353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MOON-RL: Multi-Objective Optimization via Objective Space Navigation with Reinforcement Learning](https://arxiv.org/abs/2611.15227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [More Than a Score: Reinforcement Learning with Verbalized Feedback for Generative Recommendation](https://arxiv.org/abs/2611.22410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoRL: Reinforced Reasoning for Unified Motion Understanding and Generation](https://arxiv.org/abs/2602.14534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Morphology Agnostic Multi-Agent Physical Character Control](https://doi.org/10.1145/3828647.3857291) | 2026 | ACM SIGGRAPH Conference on Motion, Interaction and Games (MIG) | — | — | Metadata verified | metadata_api |
-| [MOSAIC: A Universal Agent-Level Interface for Cross-Paradigm Agent Mixing and Human-AI Collaboration](https://arxiv.org/abs/2603.01260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MSJoE: Jointly Evolving MLLM and Sampler for Efficient Long-Form Video Understanding](https://arxiv.org/abs/2602.22932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MTDrive: Multi-turn Interactive Reinforcement Learning for Autonomous Driving](https://arxiv.org/abs/2601.22930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Agent-Based Simulation of Archaeological Mobility in Uneven Landscapes](https://doi.org/10.1109/ieee-ch69852.2026.11780218) | 2026 | IEEE International Conference on Cyber Humanities (IEEE-CH) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-agent cooperation through in-context co-player inference](https://arxiv.org/abs/2602.16301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Agent Deep Reinforcement Learning Under Constrained Communications](https://arxiv.org/abs/2601.17069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Agent Model-Based Reinforcement Learning with Joint State-Action Learned Embeddings](https://arxiv.org/abs/2602.12520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multiagent Reinforcement Learning for Liquidity Games](https://arxiv.org/abs/2601.00324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multiagent Reinforcement Learning with Neighbor Action Estimation](https://arxiv.org/abs/2601.04511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Modal Multi-Agent Reinforcement Learning for Radiology Report Generation](https://arxiv.org/abs/2603.16876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Spatiotemporal Deep Fusion Model for Condition Risk Assessment of Distribution Equipment](https://doi.org/10.1109/acfpe71811.2026.11810287) | 2026 | Asian Conference on Frontiers of Power and Energy (ACFPE) | — | — | Metadata verified | metadata_api |
-| [MULTI-OBJECTIVE DEEP REINFORCEMENT LEARNING WITH NSGA-II FOR EDGE-CLOUD TASK OFFLOADING](https://doi.org/10.5281/zenodo.25048338) | 2026 | IJSIT | — | — | Metadata verified | metadata_api |
-| [Multi-objective design of impinging-jet double-layer microchannel heat sinks using knowledge-transfer reinforcement learning](https://doi.org/10.1016/j.applthermaleng.2026.134020) | 2026 | Applied Thermal Engineering | — | — | Metadata verified | metadata_api |
-| [Multi-Objective Reinforcement Learning for Large-Scale Tote Allocation in Human-Robot Collaborative Fulfillment Centers](https://arxiv.org/abs/2602.24182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multiplex Thinking: Reasoning via Token-wise Branch-and-Merge](https://arxiv.org/abs/2601.08808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-segments underwater robot real-time locomotion control based on PPO reinforcement learning](https://doi.org/10.5281/zenodo.25090717) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Multi-time-scale lightweight compensation method for three-phase unbalance in distribution networks considering high-frequency fluctuations of single-phase photovoltaics](https://doi.org/10.3389/fenrg.2026.2022478) | 2026 | Frontiers in Energy Research | — | — | Metadata verified | metadata_api |
-| [MyoInteract: A Framework for Fast Prototyping of Biomechanical HCI Tasks using Reinforcement Learning](https://doi.org/10.1145/3800645.3812899) | 2026 | Proceedings of the  Designing Interactive Systems Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

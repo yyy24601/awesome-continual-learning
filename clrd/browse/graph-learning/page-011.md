@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Ramanujan Graph Rewiring with Non Negative Resistance Curvature](https://arxiv.org/abs/2606.21333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Random-Forest-Induced Graph Neural Networks for Tabular Learning](https://arxiv.org/abs/2602.24224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Random Probing for Structural Self-Interactions in Graph Neural Networks](https://arxiv.org/abs/2610.18164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Random-Set Graph Neural Networks](https://arxiv.org/abs/2605.11987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Random Wavelet Features for Graph Kernel Machines](https://arxiv.org/abs/2602.15711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RankFormer: A Propose-then-Select Transformer for Multi-Agent Multimodal Trajectory Prediction](https://arxiv.org/abs/2604.07126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RankGraph-2: Lifecycle Co-Design for Billion-Node Graph Learning in Recommendation](https://doi.org/10.1145/3773078.3831843) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -53,16 +57,15 @@
 | [Residual Community Prototypes Under-Reject Held-Out Malware Families in FCG-MFD](https://arxiv.org/abs/2609.24980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resilience Enhancement of Distribution Grids Through a Three-Stage Framework for Scheduling Mobile Energy Storage Systems](https://arxiv.org/abs/2609.30606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resilient Cell-Free MIMO ISAC Under Uncertainties: An Impairment-Aware Graph Neural Network Framework](https://arxiv.org/abs/2611.03054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Resilient Integrated Access and Backhaul Network Planning via Graph Neural Network Curriculum Learning](https://arxiv.org/abs/2611.14042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resilient Routing: Risk-Aware Dynamic Routing in Smart Logistics via Spatiotemporal Graph Learning](https://doi.org/10.1109/isccn69074.2026.11564154) | 2026 | International Conference on Intelligent Systems, Communications and Computer Networks (ISCCN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ResiPhy-MDNF: A Residual-Based Physics-Aware Multilevel Discrete Neural Field Framework for PDE-Constrained Inverse Problems](https://arxiv.org/abs/2607.06237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ResNode-GCN: Target-Centric Residual Graph Neural Networks for Multi-Step Commodity Price Forecasting](https://doi.org/10.5281/zenodo.25100927) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Rethinking Channel Charting: A Graph Perspective](https://arxiv.org/abs/2609.06204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Channel Charting: A Graph Perspective](https://doi.org/10.1109/cscn71666.2026.11771789) | 2026 | IEEE Conference on Standards for Communications and Networking (CSCN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rethinking Evidence Modeling: Context-Coupled Graph Learning for Multimodal Recommendation](https://arxiv.org/abs/2610.15523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Federated Graph Foundation Models: A Graph-Language Alignment-based Approach](https://arxiv.org/abs/2601.21369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Generalization in Graph Neural Networks: A Structural Complexity Perspective](https://arxiv.org/abs/2605.13597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Generative Reconstruction Attacks against Graph Neural Network Models](https://arxiv.org/abs/2606.29748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Graph Generalization through the Lens of Sharpness-Aware Minimization](https://arxiv.org/abs/2602.08855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Graph Generalization through the Lens of Sharpness-Aware Minimization](https://doi.org/10.1145/3774904.3792707) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rethinking Learning-Based Influence Maximization: Simple Neural Surrogates and Native Discrete Search](https://arxiv.org/abs/2608.08406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Message Passing as Retrieval for Text-Attributed Graph Learning](https://arxiv.org/abs/2608.26732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Molecular Graph Backdoors under Chemistry-aware Admission](https://arxiv.org/abs/2606.23361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -70,9 +73,9 @@
 | [Rethinking Noise in Quantum Machine Learning: When Noise Improves Learning](https://doi.org/10.1063/5.0331090) | 2026 | APL Computational Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rethinking One-Shot Federated Graph Learning: Training-Free Statistical Estimation](https://arxiv.org/abs/2609.06154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Retrieve to Act: Motion Primitive Graph Retrieval for Robust VLA Execution](https://arxiv.org/abs/2610.37215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Re-understanding Graph Unlearning through Memorization](https://arxiv.org/abs/2601.14694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Re-understanding Graph Unlearning through Memorization](https://doi.org/10.1145/3774904.3792383) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Revealing the growth of structural length in glass-forming liquids without using dynamical information](https://arxiv.org/abs/2611.27231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Revealing the long-range coupling for multi-dimensional metasurface multiplexer](https://arxiv.org/abs/2601.11875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revealing the long-range coupling for multi-dimensional metasurface multiplexer](https://doi.org/10.1002/adfm.75288) | 2026 | Advanced Functional Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reversible Residual Normalization Alleviates Spatio-Temporal Distribution Shift](https://arxiv.org/abs/2604.15838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Degree-Corrected Spectral Clustering: a Condition-Free Spectral Analysis and Extension](https://arxiv.org/abs/2607.21435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Simple Baselines for Relational Deep Learning](https://arxiv.org/abs/2610.20534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -81,35 +84,32 @@
 | [RIDE: An Open Dataset and Benchmark for Train Delay Prediction](https://arxiv.org/abs/2606.05070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RiemannGL: Riemannian Geometry Changes Graph Deep Learning](https://arxiv.org/abs/2602.10982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Riemannian Deep Learning: Modules, Networks, and Geometries](https://arxiv.org/abs/2607.19305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Riemannian Geometry Speaks Louder Than Words: From Graph Foundation Model to Next-Generation Graph Intelligence](https://arxiv.org/abs/2603.21601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Riemannian Liquid Spatio-Temporal Graph Network](https://arxiv.org/abs/2601.14115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Riemannian Liquid Spatio-Temporal Graph Network](https://doi.org/10.1145/3774904.3792090) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RIGEL: Real-time Optical Anomaly Diagnosis with Stateful In-Network Inference based on Distributed On-switch GNNs](https://arxiv.org/abs/2607.29306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RIPPLE++: An Incremental Framework for Efficient GNN Inference on Evolving Graphs](https://arxiv.org/abs/2601.12347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RISC-V Functional Safety for Autonomous Automotive Systems: An Analytical Framework and Research Roadmap for ML-Assisted Certification](https://arxiv.org/abs/2604.17391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Risk propagation modelling and early identification in complex systems via causality-enhanced graph neural networks](https://doi.org/10.1080/23335777.2026.2772111) | 2026 | Cyber-Physical Systems | — | — | Metadata verified | metadata_api |
-| [RL based Beamforming Optimization for 3D Pinching Antenna assisted ISAC Systems](https://arxiv.org/abs/2601.20654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RL based Beamforming Optimization for 3D Pinching Antenna assisted ISAC Systems](https://doi.org/10.1109/tvt.2026.3675352) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RLMiner: Finding the Most Frequent k-sized Subgraph via Reinforcement Learning](https://arxiv.org/abs/2601.12416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust and Efficient AI Frameworks for Scalable Material Design and Property Prediction](https://arxiv.org/abs/2609.17646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust and Explainable 3D Mode Shape Recognition Using Region-Aware Graph Neural Networks](https://arxiv.org/abs/2607.01522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust and Interpretable Graph Neural Networks for Power Systems State Estimation](https://arxiv.org/abs/2603.23357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust EEG Functional Connectivity Metrics for Decoding Action Observation Conditions and Observed Actions](https://doi.org/10.1161/circ.152.suppl_3.4373687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Learning on Heterogeneous Graphs with Heterophily: A Graph Structure Learning Approach](https://arxiv.org/abs/2604.27387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Multi-Target Bioactivity Prediction for Bone Disease Therapeutics Through Scaffold-Constrained Machine Learning](https://doi.org/10.21203/rs.3.rs-11353018/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Robustness of Graph Self-Supervised Learning to Real-World Noise: A Case Study on Text-Driven Biomedical Graphs](https://arxiv.org/abs/2605.05463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robustness of Spatio-temporal Graph Neural Networks for Fault Location in Partially Observable Distribution Grids](https://arxiv.org/abs/2604.20403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robustness of the Sinkhorn-Knopp Algorithm to Information Degradation in Visual Localization Tasks](https://doi.org/10.31861/bmj2026.02.10) | 2026 | Bukovinian Mathematical Journal | — | — | Metadata verified | metadata_api |
 | [Role-Aware Morgan Fingerprints for Reaction Yield Prediction](https://arxiv.org/abs/2609.22167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RopeDreamer: A Kinematic Recurrent State Space Model for Dynamics of Flexible Deformable Linear Objects](https://arxiv.org/abs/2604.28161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rotation-invariant graph message passing enables acquisition protocol generalisation in learning-based brain microstructure estimation](https://arxiv.org/abs/2603.06496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RQ-SAFE: Coupled Request-Resource Scheduling for Online Edge SFC-DAGs](https://arxiv.org/abs/2606.25467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RTL Fault Injection of a Deployed Graph Neural Network Trigger for Belle II](https://arxiv.org/abs/2607.03153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rudder: Steering Prefetching in Distributed GNN Training using LLM Agents](https://arxiv.org/abs/2602.23556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SafeTune: Mitigating Data Poisoning in LLM Fine-Tuning for RTL Code Generation](https://arxiv.org/abs/2604.27238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RTL Fault Injection of a Deployed Graph Neural Network Trigger for Belle II](https://doi.org/10.1109/socc71045.2026.11773926) | 2026 | IEEE 39th International System-on-Chip Conference (SOCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Rudder: Steering Prefetching in Distributed GNN Training using LLM Agents](https://doi.org/10.1145/3797905.3800542) | 2026 | Proceedings of the 40th ACM International Conference on Supercomputing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SafeTune: Mitigating Data Poisoning in LLM Fine-Tuning for RTL Code Generation](https://doi.org/10.1109/vts69484.2026.11563378) | 2026 | IEEE 44th VLSI Test Symposium (VTS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SAGA: Synthetic Agentic Graph Architecture for Temporal Benchmark Generation](https://doi.org/10.14778/3827998.3828134) | 2026 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SAGE: An LLM-driven Self Reflective Agentic Framework for Fraud Detection](https://arxiv.org/abs/2606.08146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAGE-Net: Semantics-Augmented Geometric Encoder for Material Property Prediction](https://arxiv.org/abs/2607.22271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAGE: Signal-Amplified Guided Embeddings for LLM-based Vulnerability Detection](https://arxiv.org/abs/2604.19031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SA-HGNN: Sample-Adaptive Hyperbolic Graph Neural Network for EEG-Based Depression Recognition](https://arxiv.org/abs/2607.02063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SA-HGNN: Sample-Adaptive Hyperbolic Graph Neural Network for EEG-Based Depression Recognition](https://doi.org/10.1109/smc63593.2026.11788742) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SALT-GNN: Handling Dense Neighborhoods in Anti-Money Laundering Graphs via Statistics-Aware Attention](https://arxiv.org/abs/2607.10131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SatQNet: Satellite-assisted Quantum Network Entanglement Routing Using Directed Line Graph Neural Networks](https://arxiv.org/abs/2604.09306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SBM With Multiple Samples: Improved Spectral Recovery](https://arxiv.org/abs/2606.24141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -126,8 +126,8 @@
 | [Scalable joint learning of shared and state-specific directed networks from multi-state count data](https://arxiv.org/abs/2612.10244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Message-Passing Quantum Graph Neural Networks in the Weisfeiler-Leman Hierarchy](https://arxiv.org/abs/2606.26873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Multimodal Beam Alignment in V2X: An Anti-Imbalance Graph Learning Approach](https://arxiv.org/abs/2604.21585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scalable Quantum Error Mitigation with Physically Informed Graph Neural Networks](https://arxiv.org/abs/2604.16815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scalable Quantum Message Passing Graph Neural Networks for Next-Generation Wireless Communications: Architectures, Use Cases, and Future Directions](https://arxiv.org/abs/2601.18198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scalable Quantum Error Mitigation with Physically Informed Graph Neural Networks](https://doi.org/10.1007/s42484-026-00462-w) | 2026 | Quantum Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Scalable Quantum Message Passing Graph Neural Networks for Next-Generation Wireless Communications: Architectures, Use Cases, and Future Directions](https://doi.org/10.1109/mnet.2026.3696432) | 2026 | IEEE Network | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Scalable Rate-Splitting Precoding via Recurrent Structure-Preserving Graph Neural Networks](https://arxiv.org/abs/2607.11740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Subgraph Sampling via Resistance Curvature](https://arxiv.org/abs/2609.27209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scale-Adaptive Power Flow Analysis with Local Topology Slicing and Multi-Task Graph Learning](https://arxiv.org/abs/2601.01387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -135,7 +135,7 @@
 | [Scaling and Cross-Simulation Generalization of Graph Neural Networks for Cosmic-Web Classification in CAMELS](https://arxiv.org/abs/2611.34332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling a Universal Graph Neural Network Force Field to Billions of Atoms on Desk-Side GPUs](https://arxiv.org/abs/2611.20585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Fourier-Based Sparse Matrix Analysis on GPUs](https://arxiv.org/abs/2609.20483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling Graph Neural Networks for Friend Recommendation: Multi-Hash User Embeddings and Temporal Neighbor Sampling](https://arxiv.org/abs/2608.27413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scaling Graph Neural Networks for Friend Recommendation: Multi-Hash User Embeddings and Temporal Neighbor Sampling](https://doi.org/10.1145/3799682.3840149) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Scaling Higher-Order Graph Learning with Maximal Clique Complexes](https://arxiv.org/abs/2605.31373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Weisfeiler-Leman Expressiveness Analysis to Massive Graphs with GPUs](https://arxiv.org/abs/2607.02603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scene-Conditioned PINN-GNN for Multipath RF Maps: Cross-Scene Generation and In-Scene Completion](https://arxiv.org/abs/2607.01777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -149,7 +149,7 @@
 | [SCORE: Replacing Layer Stacking with Contractive Recurrent Depth](https://arxiv.org/abs/2603.10544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scout-Assisted Planning for Heterogeneous Robot Teams under Partially Known Environments](https://arxiv.org/abs/2605.22693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SEAGAN: domain-Specific and Edge-Aware Graph Attention Network for Dynamic Plant Processes](https://arxiv.org/abs/2606.19623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Seamlessly joining length scales: From atomistic thermal graphs to anisotropic continuum conductivity](https://arxiv.org/abs/2602.22256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Seamlessly joining length scales: From atomistic thermal graphs to anisotropic continuum conductivity](https://doi.org/10.1103/pfdp-s7ql) | 2026 | Physical Review Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Seam-to-Graph Reconstruction for Garment Configuration Alignment](https://arxiv.org/abs/2606.15171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Search for dark matter in a signature with a four-prong large-radius jet in proton-proton collisions at $\sqrt{s}$ = 13 TeV](https://doi.org/10.1007/jhep11%282026%29147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Search for low-mass resonances decaying into a quark-antiquark pair produced with an initial-state radiation photon in proton-proton collisions at $\sqrt{s}$ = 13 TeV](https://arxiv.org/abs/2612.13898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

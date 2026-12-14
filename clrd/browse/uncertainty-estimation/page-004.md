@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Conformal Prediction for Molecular Properties under Label Shift](https://arxiv.org/abs/2608.17678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Prediction for Multi-Step Forecasting: Conditional Coverage and Sharp Score Calibration Rates](https://arxiv.org/abs/2611.12004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Prediction for Neural Operators: Distribution-Free Uncertainty Quantification in Physics Simulation](https://arxiv.org/abs/2606.09923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Prediction for Nonparametric Instrumental Regression](https://arxiv.org/abs/2603.25509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Prediction for Offensive Security](https://doi.org/10.1007/978-3-032-15120-9_14) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction for Regression with Clipped Outcomes](https://arxiv.org/abs/2607.20736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction for Risk-Controlled Medical Entity Extraction Across Clinical Domains](https://arxiv.org/abs/2603.00924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal prediction for uncertainties in the neutron star equation of state](https://doi.org/10.1103/15zm-3bll) | 2026 | Physical Review C | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [EmoRouter: Adaptive Modality Cascading for Multimodal Emotion Recognition](https://arxiv.org/abs/2611.28960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empirical Bayes 1-bit matrix completion](https://arxiv.org/abs/2605.09509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empirical Bayes Conformal Prediction for Vision and Language Models](https://arxiv.org/abs/2605.23189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ENCP: Episode-Normalized Conformal Prediction for Vision-and-Language Navigation](https://arxiv.org/abs/2609.17499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [End-to-End Differentiable Predictive Control with Probabilistic Constraint-Satisfaction Guarantees for Building Demand Response](https://arxiv.org/abs/2603.22104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy-Aware NECO for Single-Pass Pixel-wise Out-of-Distribution Detection in Semantic Segmentation](https://arxiv.org/abs/2605.29773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy Score-Guided Neural Gaussian Mixture Model for Predictive Uncertainty Quantification](https://arxiv.org/abs/2603.27672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EngressionTS: Turning Deep Time Series Models into Probabilistic Forecasters](https://arxiv.org/abs/2611.35695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

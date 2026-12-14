@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OmniCyRisk: Reliability-oriented Multi-Consequence Forecasting of Tropical Cyclone Impacts from Limited and Partially Observed Evidence](https://doi.org/10.1016/j.ress.2026.113935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One-Step Generative Modeling via Wasserstein Gradient Flows](https://arxiv.org/abs/2605.11755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Evaluating Quantum Kernel Robustness for Low-Resource Cross-Corpus Audio Deepfake Detection](https://arxiv.org/abs/2610.00649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Sleep-Wake Disorder Identification from Polysomnographic Representations](https://arxiv.org/abs/2610.17451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data](https://arxiv.org/abs/2612.10226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -147,13 +149,13 @@
 | [Revisiting Chain-of-Thought Reasoning under Limited Supervision: Semi-supervised Chain-of-Thought Learning](https://arxiv.org/abs/2607.01511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting data-driven dynamic security assessment with a tabular foundation model](https://arxiv.org/abs/2607.16031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Diffusion Fine-Tuning for Unsupervised Domain Adaptation](https://arxiv.org/abs/2609.33716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Revisiting the LiRA Membership Inference Attack Under Realistic Assumptions](https://arxiv.org/abs/2603.07567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revisiting the LiRA Membership Inference Attack Under Realistic Assumptions](https://doi.org/10.56553/popets-2026-0105) | 2026 | Proceedings on Privacy Enhancing Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Risk-Aware Gating of CNN-Selected Control-Filter Initialization for Multichannel Active Noise Control Under Joint Noise and Secondary-Path Mismatch](https://doi.org/10.3390/app162412168) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [RobustDefect-LLM: Explainable and Robustness-Aware Industrial Surface Defect Classification with Decision Support and AI-Assisted Reporting](https://arxiv.org/abs/2608.08589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robustness of transferability estimation metrics for medical imaging](https://arxiv.org/abs/2608.09999) | 2026 | IT University Of Copenhagen (IT University of Copenhagen) | — | — | Metadata verified | metadata_api |
 | [Robust Transfer Learning for Paper ECG Recognition](https://arxiv.org/abs/2609.39581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Transfer Learning with Side Information](https://arxiv.org/abs/2603.07921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rosetta at AlexandriaX-2026: LoRA-Adapted NileChat for Context-Aware Dialectal Arabic Dialogue Translation](https://arxiv.org/abs/2609.10395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rosetta at AlexandriaX-2026: LoRA-Adapted NileChat for Context-Aware Dialectal Arabic Dialogue Translation](https://doi.org/10.18653/2026.arabicnlp-sharedtasks.99) | 2026 | Proceedings of The Fourth Arabic Natural Language Processing Conference: Shared Tasks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RPM-Distill: Physiology-guided Adaptive Cross-modal Distillation for Robust Remote Physiological Measurement](https://arxiv.org/abs/2606.28089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RRM-GPT: A Framework and Vision for Radio Resource Management Foundation Models](https://arxiv.org/abs/2610.04296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Runtime Verification of Multiple Natural Language Criteria for Agent Governance](https://arxiv.org/abs/2611.23074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -162,14 +164,12 @@
 | [S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?](https://arxiv.org/abs/2608.31100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Saccade Attention Networks: Using Transfer Learning of Attention to Reduce Network Sizes](https://arxiv.org/abs/2604.16485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAGE: A Self-Evolving Agentic Graph-Memory Engine for Structure-Aware Associative Memory](https://arxiv.org/abs/2605.12061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAM-Enhanced Segmentation on Road Datasets: Balancing Critical Classes in Autonomous Driving](https://doi.org/10.1109/aim65483.2026.11658218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAM-NER: Semantic Archetype Mediation for Zero-Shot Named Entity Recognition](https://arxiv.org/abs/2605.03706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAM-Enhanced Segmentation on Road Datasets: Balancing Critical Classes in Autonomous Driving](https://doi.org/10.1109/aim65483.2026.11658218) | 2026 | IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sample Complexity of Transfer Learning: An Optimal Transport Approach](https://arxiv.org/abs/2605.20545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sample-Efficient Adaptation of Drug-Response Models to Patient Tumors under Strong Biological Domain Shift](https://arxiv.org/abs/2603.16185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sample-efficient Low-level Motion Planning for Robotic Manipulation Tasks via Zero-shot Transfer Learning](https://arxiv.org/abs/2606.06041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Reasoning Efficiently via Relaxed On-Policy Distillation](https://arxiv.org/abs/2603.11137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scattering-state theory of open Floquet lattices: transfer matrices, branch openness, and robust asymmetry](https://arxiv.org/abs/2601.19991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scripts Through Time: A Survey of the Evolving Role of Transliteration in NLP](https://arxiv.org/abs/2604.18722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SegMoTE: Token-Level Mixture of Experts for Medical Image Segmentation](https://arxiv.org/abs/2602.19213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SEGPrompt: Structural Entropy Guided Graph Prompt Learning for Multi-Domain Pre-Training](https://arxiv.org/abs/2612.16182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Selective Hypergraph Refinement for Frozen Graph Clustering](https://arxiv.org/abs/2609.03265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

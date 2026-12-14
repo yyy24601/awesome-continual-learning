@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sequential Probability Assignment with Contexts: Minimax Regret, Contextual Shtarkov Sums, and Contextual Normalized Maximum Likelihood](https://proceedings.neurips.cc/paper_files/paper/2024/hash/19a94fdf9e1c5b387830e4c4fef6972a-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Smoothed Online Classification can be Harder than Batch Classification](https://proceedings.neurips.cc/paper_files/paper/2024/hash/7ddf0b49a46f57b8d7835e942c45f7fe-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Stabilizing Linear Passive-Aggressive Online Learning with Weighted Reservoir Sampling](https://proceedings.neurips.cc/paper_files/paper/2024/hash/38d88c3296eafb09d3971d091a19cf6b-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Stochastic Zeroth-Order Optimization under Strongly Convexity and Lipschitz Hessian: Minimax Sample Complexity](https://proceedings.neurips.cc/paper_files/paper/2024/hash/b444ad72520a5f5c467343be88e352ed-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -70,6 +71,7 @@
 | [An Online Machine Learning Multi-resolution Optimization Framework for Energy System Design Limit of Performance Analysis](https://doi.org/10.1016/j.engappai.2026.116080) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | metadata_api |
 | [Change-Aware Self-Adaptive AI-Aided Kalman Filters With Neural Change Point Detection](https://doi.org/10.1016/j.sigpro.2026.111067) | 2026 | Signal Processing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online Learning Extreme Learning Machine with Low-Complexity Predictive Plasticity Rule and FPGA Implementation](https://doi.org/10.1016/j.neucom.2026.135019) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Same Rules, Mixed Messages: Exploring Community Perceptions of Academic Dishonesty in Computing Education](https://doi.org/10.3389/feduc.2026.1979398) | 2026 | Frontiers in Education | — | C | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Automatic Mind Wandering Detection in Educational Settings: A Systematic Review and Multimodal Benchmarking](https://doi.org/10.1016/j.compedu.2026.105781) | 2027 | Computers &amp;amp; Education | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Policy Adaptation for Voltage Control Under Unknown Topology Changes](https://doi.org/10.1016/j.epsr.2026.113622) | 2027 | Electric Power Systems Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Numerical Approach for On-the-Fly Active Flow Control via Flow Map Learning Method](https://doi.org/10.1016/j.jcp.2026.115567) | 2027 | Journal of Computational Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Compositional Online Learning for Semantic Data Processing Systems](https://arxiv.org/abs/2608.27244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Computationally Efficient Reinforcement Learning under Linear Bellman Completeness](https://arxiv.org/abs/2612.08768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Computationally Tractable Robust Nonlinear Model Predictive Control using DC Programming](https://arxiv.org/abs/2602.01164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compute-Aware Submodular Online Learning in Open Multi-Agent Systems](https://arxiv.org/abs/2611.34211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Confidence-driven lightweight adaptive online deep learning for IoT intrusion detection](https://doi.org/10.1007/s44595-026-00001-9) | 2026 | Discover Telecommunications | — | — | Metadata verified | metadata_api |

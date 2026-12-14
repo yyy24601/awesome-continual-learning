@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Co-Design of Memory-Storage Systems for Workload Awareness with Interpretable Models](https://arxiv.org/abs/2603.15571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoHiD: Confidence-Aware Hyperbolic Image-to-LiDAR Distillation for LiDAR Representation Learning](https://arxiv.org/abs/2611.38061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cohort-Anchored Foundation Models for Electronic Health Records: From Risk Scores to Auditable Peer Cohorts](https://arxiv.org/abs/2606.21885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoLC: Communication-Efficient Collaborative Perception with LiDAR Completion](https://arxiv.org/abs/2603.00682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CollideNet: Hierarchical Multi-scale Video Representation Learning with Disentanglement for Time-To-Collision Forecasting](https://arxiv.org/abs/2604.16240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collision-Aware Vision-Language Learning for End-to-End Driving with Multimodal Infraction Datasets](https://arxiv.org/abs/2603.25946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Combating Spurious Correlations in Graph Interpretability via Self-Reflection](https://arxiv.org/abs/2601.11021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Combating Visual Neglect and Semantic Drift in Large Multimodal Models for Enhanced Cross-Modal Retrieval](https://arxiv.org/abs/2604.25273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Combined Dictionary Unfolding Network with Gradient-Adaptive Fidelity for Transferable Multi-Source Fusion](https://arxiv.org/abs/2605.00461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoMeT-Net: Consensus Memory Template Network for Real-time Traffic Anomaly Detection](https://doi.org/10.1109/secon68281.2026.11579101) | 2026 | 22nd Annual IEEE International Conference on Sensing, Communication, and Networking (SECON) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CommJEPA: When Predictive Representation Learning Meets Wireless Intelligence](https://arxiv.org/abs/2611.14961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Dynamic Graph Structure Learning via Resistance Curvature Flow](https://arxiv.org/abs/2601.08149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Hypergraph Representation Learning for Multivariate Time Series without Prior Knowledge](https://arxiv.org/abs/2605.22540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Pondering Sparsity-aware Mixture-of-Experts Transformer for Event Stream based Visual Object Tracking](https://arxiv.org/abs/2605.06112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EASTAR: Event-Anchored Semantic and Task-Adaptive Region Representation Learning](https://arxiv.org/abs/2611.14990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ECG-biometrics-bench: A Unified Framework for Reproducible Benchmarking of ECG Biometrics](https://doi.org/10.5281/zenodo.19451890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ECG-NAT: A Self-supervised Neighborhood Attention Transformer for Multi-lead Electrocardiogram Classification](https://arxiv.org/abs/2605.13194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EchoACE: Action-Centric Embodied Echocardiography Foundation Model](https://arxiv.org/abs/2611.38584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EchoSR: Efficient Context Harnessing for Lightweight Image Super-Resolution](https://doi.org/10.1016/j.inffus.2026.104471) | 2026 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Edge AI for Real-Time Industrial Defect Detection](https://doi.org/10.48175/ijarsct-41636) | 2026 | International Journal of Advanced Research in Science Communication and Technology | — | — | Metadata verified | metadata_api |
-| [Edge-Aware Curvature Modeling for Graph Understanding in Large Language Models](https://arxiv.org/abs/2606.06073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EdgeCrafter: Compact ViTs for Edge Dense Prediction via Task-Specialized Distillation](https://arxiv.org/abs/2603.18739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

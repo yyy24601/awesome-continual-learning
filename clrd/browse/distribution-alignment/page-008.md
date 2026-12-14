@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [QA-Merging: Query-Adaptive Reasoning via Layer Selective Model Merging](https://arxiv.org/abs/2601.03506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [QD-PCQA: Quality-Aware Domain Adaptation for Point Cloud Quality Assessment](https://arxiv.org/abs/2603.03726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QDSB: Quantized Diffusion Schrödinger Bridges](https://arxiv.org/abs/2605.11983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QuacamFM: Quaternion-Constrained Flow Matching for Camera Pose Estimation](https://arxiv.org/abs/2609.32455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QuAD: Quantitative Assessment via Distribution-Alignment for Qualitative Data Quality Enabled by a Content-Aware Multi-Agent System](https://arxiv.org/abs/2610.23153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quadratic Optimization over Probability Measures with Coupling Constraints](https://arxiv.org/abs/2608.24184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying and Auditing LLM Evaluation via Positive--Unlabeled Learning](https://arxiv.org/abs/2606.19057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying Annotation Agreement in Object Detection with Optimal Transport](https://arxiv.org/abs/2610.19912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -99,7 +104,6 @@
 | [RIFT: Reward Improvement Field Transfer for Cross-Domain Offline RL](https://arxiv.org/abs/2611.19681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Right Answer, Wrong Mechanism: Detecting Pernicious Divergence in Causal Interventions](https://arxiv.org/abs/2609.39243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rigidity and Quantitative Stability of the Sliced Wasserstein Deficit](https://arxiv.org/abs/2605.25453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RIHA: Report-Image Hierarchical Alignment for Radiology Report Generation](https://doi.org/10.1109/jbhi.2026.3670023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RISE: Reasoning with Implicit State Embeddings for GUI Agents](https://arxiv.org/abs/2611.32102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust blind unmixing: A geometric approach to overcoming basis variation](https://arxiv.org/abs/2610.04091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust bounds for American fixed-strike lookback puts](https://arxiv.org/abs/2611.30980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -108,7 +112,7 @@
 | [Robust Learning Meets Quasar-Convex Optimization: Inexact High-Order Proximal-Point Methods](https://arxiv.org/abs/2605.08474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Motor Decoding Using Distribution Alignment Without Recalibrating Intracortical Brain–Computer Interfaces](https://doi.org/10.1109/tcds.2026.3697804) | 2026 | IEEE Transactions on Cognitive and Developmental Systems | — | — | Metadata verified | metadata_api |
 | [Robustness of the Sinkhorn-Knopp Algorithm to Information Degradation in Visual Localization Tasks](https://doi.org/10.31861/bmj2026.02.10) | 2026 | Bukovinian Mathematical Journal | — | — | Metadata verified | metadata_api |
-| [Robust OT-Guided Generative Residual Domain Adaptation for Bike-Sharing Demand Prediction under Temporal Domain Shift](https://arxiv.org/abs/2605.23115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust OT-Guided Generative Residual Domain Adaptation for Bike-Sharing Demand Prediction under Temporal Domain Shift](https://doi.org/10.1109/bdai70753.2026.11655133) | 2026 | IEEE 9th International Conference on Big Data and Artificial Intelligence (BDAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Reasoning via Dynamic Token Selection for Distribution-Aligned Self-Distillation](https://arxiv.org/abs/2606.00628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Risk Under Evolving Uncertainty: A Wasserstein Counterpart of the Entropic Value-at-Risk](https://arxiv.org/abs/2608.19073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Simulation Based Inference Through Robust Optimal Transport](https://arxiv.org/abs/2605.18741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -123,17 +127,15 @@
 | [Rubric-Conditioned Hyper-LoRA with Optimal Transport and Conformal Calibration for Scalable University Formative Feedback](https://doi.org/10.5281/zenodo.25031263) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Rényi Pufferfish Privacy with Gaussian-based Priors: From Single Gaussian to Mixture Model](https://arxiv.org/abs/2604.23649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [S$^3$Geo: Structure-Semantic Synergistic Learning for Cross-View Geo-Localization](https://arxiv.org/abs/2610.11608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SA4Depth: Consistent Pose-Depth Scale Alignment for Self-Supervised Monocular Depth Estimation](https://arxiv.org/abs/2605.28477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SA4Depth: Consistent Pose-Depth Scale Alignment for Self-Supervised Monocular Depth Estimation](https://doi.org/10.1109/lra.2026.3699248) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Saddle Networks: Structure-Preserving Architectures for Convex-Concave Functions](https://arxiv.org/abs/2605.28894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safeguarding LLM Fine-tuning via Push-Pull Distributional Alignment](https://arxiv.org/abs/2601.07200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safe RLHF Beyond Expectation: Stochastic Dominance for Universal Spectral Risk Control](https://arxiv.org/abs/2603.10938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SafeSteer: Localized On-Policy Distillation for Efficient Safety Alignment](https://arxiv.org/abs/2606.02530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SALI: Shot-Aware Late Interaction for Cross-Shot Relation Matching in Text-to-Video Retrieval using Film-Grammar Knowledge](https://arxiv.org/abs/2609.29721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Salt: Self-Consistent Distribution Matching with Cache-Aware Training for Fast Video Generation](https://arxiv.org/abs/2604.03118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Samba+: General and Accurate Salient Object Detection via A More Unified Mamba-based Framework](https://arxiv.org/abs/2602.01593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAMCAD: Text-guided understanding of CAD Drawings across raster and vector modalities](https://arxiv.org/abs/2612.09474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Same Spectrum, Different Estimates: A Computational Study of Batch Effects in Olive-Oil Adulteration Assessment](https://doi.org/10.3390/foods15244454) | 2026 | Foods | — | — | Metadata verified | metadata_api |
-| [SAMOT: State-Aware Step Modulation and Optimal Transport Matching for Audio-Visual Instance Segmentation](https://arxiv.org/abs/2608.08147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SAMOT: State-Aware Step Modulation and Optimal Transport Matching for Audio-Visual Instance Segmentation](https://doi.org/10.1145/3767308.3834906) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sampleability transport, nonlinear regularization, and the porous medium flow](https://arxiv.org/abs/2604.08911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sample-Aligned Decoders for Latent Generative Models](https://arxiv.org/abs/2611.22458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sample Complexity for the 2-Gromov-Wasserstein Distance](https://arxiv.org/abs/2607.27514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -149,18 +151,16 @@
 | [Scalable Optimal Transport Algorithm for Network Alignment](https://arxiv.org/abs/2607.11952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scale-Aware UAV-to-Satellite Cross-View Geo-Localization: A Semantic Geometric Approach](https://arxiv.org/abs/2603.07535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Online Optimal Transport Minibatches for Flow Matching](https://arxiv.org/abs/2610.18838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scalpel: Fine-Grained Alignment of Attention Activation Manifolds via Mixture Gaussian Bridges to Mitigate Multimodal Hallucination](https://arxiv.org/abs/2602.09541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCA: Segment-Wise CoT Compression with Answer Alignment](https://arxiv.org/abs/2603.07598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCCV-6D: Sparse Canonical Coordinate Voting for Holistic Multi-View RGB-D 6D Pose Estimation in Robotic Bin Picking](https://arxiv.org/abs/2611.25819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCDP: Learning Humanoid Locomotion from Partial Observations via Mixed-Observation Distillation](https://arxiv.org/abs/2603.09574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [scGTN: Deep Siamese Graph Transformer Network for Single-cell RNA Sequencing Clustering](https://arxiv.org/abs/2606.18672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Schrödinger-Bass Bridge Barycenter Models for Measure-Valued Data](https://arxiv.org/abs/2610.29227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Schrödinger bridges with jumps for time series generation](https://arxiv.org/abs/2602.20011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Schrödinger bridges with jumps for time series generation](https://doi.org/10.3934/fmf.2026.100090) | 2026 | Frontiers of Mathematical Finance | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Schrödingerization based quantum algorithms for regularized Wasserstein proximal operators](https://arxiv.org/abs/2606.28752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCLAP: Temporal structural alignment improves localization in long-form audio](https://arxiv.org/abs/2611.12124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scores Know Bobs Voice: Speaker Impersonation Attack](https://arxiv.org/abs/2603.02781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCOT: Soft Correspondence via Optimal Transport for Multi-Source Cross-City Transfer](https://arxiv.org/abs/2604.07383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scribble-Supervised Medical Image Segmentation with Dynamic Teacher Switching and Hierarchical Consistency](https://arxiv.org/abs/2601.14563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scribble-Supervised Medical Image Segmentation with Dynamic Teacher Switching and Hierarchical Consistency](https://doi.org/10.1109/isbi61048.2026.11515470) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SDF-Net: Structure-Aware Disentangled Feature Learning for Opticall-SAR Ship Re-identification](https://arxiv.org/abs/2603.12588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [sDMD: Sinkhorn Distribution Matching Distillation](https://arxiv.org/abs/2610.39889) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SEAT: Sign-Type Evidence-Audited Transport for Multi-Label Tongue Diagnosis](https://arxiv.org/abs/2611.19748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Reducing Class-wise Confusion for Incremental Learning with Disentangled Manifolds](https://openaccess.thecvf.com/content/CVPR2025/html/Chen_Reducing_Class-wise_Confusion_for_Incremental_Learning_with_Disentangled_Manifolds_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Region-Based Optimization in Continual Learning for Audio Deepfake Detection](https://doi.org/10.1609/aaai.v39i22.34535) | 2025 | AAAI | A | A&#42; | Metadata verified | metadata_api |
+| [Reinforced Lifelong Editing for Language Models](https://proceedings.mlr.press/v267/li25an.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [REP: Resource-Efficient Prompting for Rehearsal-Free Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2025/hash/59ea33ae3d096f3bcd5026b479710cf8-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [ReservoirTTA: Prolonged Test-time Adaptation for Evolving and Recurring Domains](https://proceedings.neurips.cc/paper_files/paper/2025/hash/5bbad04316ed2f2be0f1304d50fe8283-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Resource-Constrained Federated Continual Learning: What Does Matter?](https://proceedings.neurips.cc/paper_files/paper/2025/hash/721dbcfed36ef373f19a03e3e3130729-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [Confidence Self-Calibration for Multi-Label Class-Incremental Learning](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4537_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Consistent Prompting for Rehearsal-Free Continual Learning](https://openaccess.thecvf.com/content/CVPR2024/html/Gao_Consistent_Prompting_for_Rehearsal-Free_Continual_Learning_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Audio-Visual Sound Separation](https://proceedings.neurips.cc/paper_files/paper/2024/hash/8af52d7acc4f0013661d4223d7e12b4c-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual Contrastive Spoken Language Understanding](https://doi.org/10.18653/v1/2024.findings-acl.223) | 2024 | ACL | A | A&#42; | Metadata verified | metadata_api |
-| [Continual Learning for Remote Physiological Measurement: Minimize Forgetting and Simplify Inference](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/5279_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual Learning on a Diet: Learning from Sparsely Labeled Streams Under Constrained Computation](https://proceedings.iclr.cc/paper_files/paper/2024/hash/859358cace308ff7bae91ed477e9ed35-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

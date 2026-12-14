@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MoEGen: Mixture-of-Experts for Instance-Adaptive LoRA Generation](https://arxiv.org/abs/2608.03275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [More Than Efficiency: Embedding Compression Improves Domain Adaptation in Dense Retrieval](https://arxiv.org/abs/2601.13525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MosaicIMU: Composing Carrier Experts for Generalizable Neural Inertial Odometry](https://arxiv.org/abs/2606.09355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Motus2: A Self-Evolving General World Model for Dexterous Manipulation](https://arxiv.org/abs/2608.30237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Move What Matters: Parameter-Efficient Domain Adaptation via Optimal Transport Flow for Collaborative Perception](https://arxiv.org/abs/2602.11565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Moving beyond spatial and random cross-validation in environmental modelling: a call for prediction-domain adaptive evaluation](https://doi.org/10.1002/ecog.08938) | 2026 | Ecography | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -157,10 +160,9 @@
 | [Residual SODAP: Residual Self-Organizing Domain-Adaptive Prompting with Structural Knowledge Preservation for Continual Learning](https://arxiv.org/abs/2603.12816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Responsible AI in Business](https://arxiv.org/abs/2602.13244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking AI-Generated Text Detection: A Strong Baseline and the Distribution-Shift Problem That Remains](https://arxiv.org/abs/2607.03680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Cross-Sensor Domain Adaptation for Bridge Point Cloud Semantic Segmentation](https://arxiv.org/abs/2611.27060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Cross-Sensor Domain Adaptation for Bridge Point Cloud Semantic Segmentation](https://doi.org/10.1109/access.2026.3757326) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rethinking Full-Weight LoRA with Domain and Task Adapter Scaling for Question Answering over Portuguese Well Drilling Reports](https://arxiv.org/abs/2611.26833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Pre-Training and Augmentation for Zero-Shot Cross-City Object Detection](https://arxiv.org/abs/2608.24154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Self-Training Based Cross-Subject Domain Adaptation for SSVEP Classification](https://arxiv.org/abs/2601.21203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Slice Context and Frequency Adaptation in I-MedSAM for Sparse Coronary Artery Calcium Segmentation](https://doi.org/10.1145/3862739.3863327) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [Rethinking Speech-LLM Integration for ASR: Effective Joint Speech-Text Training by Interleaving](https://arxiv.org/abs/2607.01733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Retrieval-Based In-Context Learning: A Domain Adaptation Framework](https://arxiv.org/abs/2610.05717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -169,19 +171,18 @@
 | [Revisiting Cross-Attention Mechanisms: Leveraging Beneficial Noise for Domain-Adaptive Learning](https://arxiv.org/abs/2603.17474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Diffusion Fine-Tuning for Unsupervised Domain Adaptation](https://arxiv.org/abs/2609.33716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RexBERT: Domain Adapted Encoders for Product Understanding and Relevance Ranking in E-commerce](https://arxiv.org/abs/2602.04605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [REZE: Representation Regularization for Domain-adaptive Text Embedding Pre-finetuning](https://arxiv.org/abs/2604.17257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RFBench: A Simulator-Grounded Multimodal Benchmark for Passive RF Layout Design and Understanding](https://arxiv.org/abs/2611.23410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RiLM: Parameter-Efficient Language Modeling via Geodesic Decoding](https://arxiv.org/abs/2609.10305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RISE: Roadside Infrastructure Sequence Understanding across 3D Tracking and Structured Vision-Language Reasoning](https://arxiv.org/abs/2608.16480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robotic Policy Adaptation via Weight-Space Meta-Learning](https://arxiv.org/abs/2606.07217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Building Damage Detection in Cross-Disaster Settings Using Domain Adaptation](https://arxiv.org/abs/2603.14694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Building Damage Detection in Cross-Disaster Settings Using Domain Adaptation](https://doi.org/10.1109/ichms69701.2026.11602370) | 2026 | IEEE International Conference on Human-Machine Systems (ICHMS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Cross-Domain Speech-Based Alzheimer&#x27;s Disease Detection via Iterative Adversarial Self-Training](https://arxiv.org/abs/2609.14139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust LIDAR Sensor-to-Sensor Domain Generalization via Accumulated-Point Scene Completion](https://doi.org/10.1109/iv66570.2026.11623951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust LIDAR Sensor-to-Sensor Domain Generalization via Accumulated-Point Scene Completion](https://doi.org/10.1109/iv66570.2026.11623951) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Marathi Sentiment Analysis using Domain-Adaptive Pre-training and Data Augmentation Approaches](https://arxiv.org/abs/2610.15761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RobustMedSAM: Degradation-Resilient Medical Image Segmentation via Robust Foundation Model Adaptation](https://arxiv.org/abs/2604.09814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robustness Evaluation of Whisper-Based Automotive Speech Recognition Under Controlled Degradation: Hallucination Analysis, Failure Atlas, and Matched-Budget Repair](https://doi.org/10.3390/asi9120263) | 2026 | Applied System Innovation | — | — | Metadata verified | metadata_api |
 | [Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts](https://arxiv.org/abs/2612.15289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Robust OT-Guided Generative Residual Domain Adaptation for Bike-Sharing Demand Prediction under Temporal Domain Shift](https://arxiv.org/abs/2605.23115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust OT-Guided Generative Residual Domain Adaptation for Bike-Sharing Demand Prediction under Temporal Domain Shift](https://doi.org/10.1109/bdai70753.2026.11655133) | 2026 | IEEE 9th International Conference on Big Data and Artificial Intelligence (BDAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ROBUST-WT: Robust Uncertainty-aware Segmentation Transform via Whitening and Training Enhancements](https://arxiv.org/abs/2606.03069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Role-Guided MOE for Encoder-Level Pathology Representation Learning in WSI Classification](https://arxiv.org/abs/2609.34897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RO-N3WS: Enhancing Generalization in Low-Resource ASR with Diverse Romanian Speech Benchmarks](https://arxiv.org/abs/2603.02368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,9 +198,8 @@
 | [SCALE: Self-Supervised Constraint-Aware Layout GEneration for Local P&amp;R DRV Fixing at Advanced Nodes](https://arxiv.org/abs/2607.21850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SciDraw-6K: A Multilingual Scientific Illustration Dataset Generated by Google Gemini](https://arxiv.org/abs/2604.17206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SciQNet: Two-Stage Multimodal Adaptation for Scientific Image Quality Assessment](https://arxiv.org/abs/2608.05691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SEATauBench: Progressively Adapting Tool-Agent-User Evaluation Into Low-Resource Southeast Asian Languages](https://doi.org/10.18653/2026.findings-emnlp.502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SEATrack: Simple, Efficient, and Adaptive Multimodal Tracker](https://arxiv.org/abs/2604.12502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [sebis at CRF Filling 2026: A Two-Stage Local LLM Pipeline for Medical CRF Filling](https://arxiv.org/abs/2606.13082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [sebis at CRF Filling 2026: A Two-Stage Local LLM Pipeline for Medical CRF Filling](https://doi.org/10.63317/2prmobstjfcg) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Securing the Dark Matter: A Semantic-Enhanced Neuro-Symbolic Framework for Supply Chain Analysis of Opaque Industrial Software](https://arxiv.org/abs/2605.07737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SED-FOD: Scattering-Aware Expert Decomposition for Few-Shot Cross-Sensor SAR Object Detection](https://arxiv.org/abs/2608.18755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Seeing Beyond: Extrapolative Domain Adaptive Panoramic Segmentation](https://arxiv.org/abs/2603.15475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

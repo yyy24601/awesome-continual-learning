@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Which Concepts to Forget and How to Refuse? Decomposing Concepts for Continual Unlearning in Large Vision-Language Models](https://openaccess.thecvf.com//content/CVPR2026/papers/Jin_Which_Concepts_to_Forget_and_How_to_Refuse_Decomposing_Concepts_CVPR_2026_paper.pdf) | 2026 | CVPR | A | A&#42; | Candidate | curated_label |
+| [XIL: Cross-Expanding Incremental Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/1feb87871436031bdc0f2beaa62a049b-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Achieving More with Less: Additive Prompt Tuning for Rehearsal-Free Class-Incremental Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Chen_Achieving_More_with_Less_Additive_Prompt_Tuning_for_Rehearsal-Free_Class-Incremental_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Activation by Interval-wise Dropout: A Simple Way to Prevent Neural Networks from Plasticity Loss](https://proceedings.mlr.press/v267/park25b.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Activation-Informed Merging of Large Language Models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/69b576be5219a18195f2dba1ae1ffceb-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Active Learning for Continual Learning: Keeping the Past Alive in the Present](https://proceedings.iclr.cc/paper_files/paper/2025/hash/e45a448dfa778f6d62729a7bc8633c06-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [Real-World Adverse Weather Image Restoration via Dual-Level Reinforcement Learning with High-Quality Cold Start](https://proceedings.neurips.cc/paper_files/paper/2025/hash/a3a7387e49f4de290c23beea2dfcdc75-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Recurrent Knowledge Identification and Fusion for Language Model Continual Learning](https://arxiv.org/abs/2502.17510) | 2025 | ACL | A | A&#42; | Conflict | curated_label |
 | [Recurrent Memory for Online Interdomain Gaussian Processes](https://proceedings.neurips.cc/paper_files/paper/2025/hash/c402501846f9fe03e2cac015b3f0e6b1-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Reducing Class-wise Confusion for Incremental Learning with Disentangled Manifolds](https://openaccess.thecvf.com/content/CVPR2025/html/Chen_Reducing_Class-wise_Confusion_for_Incremental_Learning_with_Disentangled_Manifolds_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Region-Based Optimization in Continual Learning for Audio Deepfake Detection](https://doi.org/10.1609/aaai.v39i22.34535) | 2025 | AAAI | A | A&#42; | Metadata verified | metadata_api |
-| [Reinforced Lifelong Editing for Language Models](https://proceedings.mlr.press/v267/li25an.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
