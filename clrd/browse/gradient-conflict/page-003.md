@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FAQNAS: FLOPs-aware Hybrid Quantum Neural Architecture Search using Genetic Algorithm](https://doi.org/10.23919/date69613.2026.11539209) | 2026 | Design, Automation &amp;amp;amp; Test in Europe Conference (DATE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fast optics-based modeling enabling large-scale optimization of the H4 and M2 beamlines in the CERN SPS North Area](https://arxiv.org/abs/2607.28370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feasibility Restoration under Conflicting STL Specifications with Pareto-Optimal Refinement](https://arxiv.org/abs/2603.06947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FederatedFactory: Generative One-Shot Learning for Extremely Non-IID Distributed Scenarios](https://arxiv.org/abs/2603.16370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -94,7 +95,6 @@
 | [Impact of diversity on bounded archives for multi-objective local search](https://arxiv.org/abs/2602.04745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Impacts of Single-objective Landscapes on Multi-objective Optimization](https://doi.org/10.1109/cec55065.2022.9870226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Convergence Rates for Stochastic Multi-Gradient Descent which Close the Gap: A Proof by AI](https://arxiv.org/abs/2607.18174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Code Translation with Syntax-Guided and Semantic-aware Preference Optimization](https://arxiv.org/abs/2605.13229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Quantum Multi-Objective Optimization with Archiving and Substitution](https://arxiv.org/abs/2602.10952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IMRouter: Imbalance-aware Temporal Pattern Routing for LLM-based Time Series Forecasting](https://arxiv.org/abs/2610.39246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Context Guidance: Learning Inter-Task Synergies via Numerical Foundational Models for Few-Shot Multitask Optimization](https://arxiv.org/abs/2609.25836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

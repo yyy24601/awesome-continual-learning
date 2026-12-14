@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Factorizable Net: An Efficient Subgraph-based Framework for Scene Graph Generation](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Yikang_LI_Factorizable_Net_An_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Graph Convolutional Policy Network for Goal-Directed Molecular Graph Generation](https://proceedings.neurips.cc/paper_files/paper/2018/hash/d60678e8f2ba9c540798ebbde31177e8-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Graph R-CNN for Scene Graph Generation](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Jianwei_Yang_Graph_R-CNN_for_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [GraphRNN: Generating Realistic Graphs with Deep Auto-regressive Models](https://proceedings.mlr.press/v80/you18a.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -106,6 +107,7 @@
 | [DiFVM: A Vectorized Graph-Based Finite Volume Solver for Differentiable CFD on Unstructured Meshes](https://doi.org/10.1016/j.jcp.2026.115429) | 2027 | Journal of Computational Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Discovery of novel magnetic Y-Mn-B compounds via advanced machine learning guided framework](https://doi.org/10.1039/d6dd00654j) | 2027 | Digital Discovery | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring cooperation mechanisms via deep reinforcement learning in network common-pool resource games](https://doi.org/10.1016/j.ipm.2026.105333) | 2027 | Information Processing &amp;amp; Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Improving Spatial Allocation for Energy System Coupling with Graph Neural Networks](https://doi.org/10.1016/j.epsr.2026.113519) | 2027 | Electric Power Systems Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [1GC-7RC: One Graphic Card -- Seven Research Challenges! How Good Are AI Agents at Doing Your Job?](https://arxiv.org/abs/2605.17046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D software compensation of hadronic showers in the CRILIN crystal calorimeter](https://doi.org/10.1088/1748-0221/21/11/p11018) | 2026 | Journal of Instrumentation | — | — | Metadata verified | metadata_api |
 | [3D Weighted Geometric Graph Neural Networks for Sheep Facial Pain Assessment](https://arxiv.org/abs/2608.11050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [AIMing for Standardised Explainability Evaluation in GNNs: A Framework and Case Study on Graph Kernel Networks](https://arxiv.org/abs/2605.14884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AISC deployment in dynamic UAV-assisted MEC network: a reinforcement learning method based on heterogeneous graph attention neural network](https://arxiv.org/abs/2606.05722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Joint Information-Theoretic and Graph Learning Framework for Sensor Placement and Macroscopic Traffic State Reconstruction](https://arxiv.org/abs/2609.13212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Algorithms and Applications of Quota-Benefit $f$-Edge Cover Problem](https://arxiv.org/abs/2612.14137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Lightweight Universal Machine-Learning Interatomic Potential via Knowledge Distillation for Scalable Atomistic Simulations](https://doi.org/10.1021/acs.jcim.6c01103) | 2026 | Journal of Chemical Information and Modeling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

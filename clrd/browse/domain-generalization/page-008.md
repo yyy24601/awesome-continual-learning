@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Fully Automated SAM for Single-source Domain Generalization in Medical Image Segmentation](https://arxiv.org/abs/2507.17281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fusion of Modulation Spectrogram and SSL with Multi-head Attention for Fake Speech Detection](https://arxiv.org/abs/2508.01034) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GaussVideoDreamer: 3D Scene Generation with Video Diffusion and Inconsistency-Aware Gaussian Splatting](https://arxiv.org/abs/2504.10001) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GDO:Gradual Domain Osmosis](https://arxiv.org/abs/2501.19159) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -53,6 +52,7 @@
 | [How (Mis)calibrated is your Federated CLIP and what to do about it?](https://arxiv.org/abs/2512.04305) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Noise Benefits AI-generated Image Detection](https://arxiv.org/abs/2511.16136) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human Heterogeneity Invariant Stress Sensing](https://arxiv.org/abs/2506.02256) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Human Identification at a Distance: Challenges, Methods and Results on the Competition HID 2025](https://doi.org/10.1109/ijcb65343.2025.11411399) | 2025 | IEEE International Joint Conference on Biometrics (IJCB) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Humanoid-inspired Causal Representation Learning for Domain Generalization](https://arxiv.org/abs/2510.16382) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HydroDCM: Hydrological Domain-Conditioned Modulation for Cross-Reservoir Inflow Prediction](https://arxiv.org/abs/2512.03300) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hypergraph Contrastive Sensor Fusion for Multimodal Fault Diagnosis in Induction Motors](https://arxiv.org/abs/2510.15547) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

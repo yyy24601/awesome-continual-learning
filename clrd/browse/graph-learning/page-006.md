@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Feature-Aware Edge Sampling for Approximate One-Step Laplacian Propagation](https://arxiv.org/abs/2611.16169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Graph AGI for Cross-Border Insider Threat Intelligence in Government Financial Schemes](https://arxiv.org/abs/2602.16109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Layer-Wise Exchange for Cross-Client Money Laundering Pattern Detection](https://arxiv.org/abs/2605.06433) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning-driven Beam Management in LEO 6G Non-Terrestrial Networks](https://arxiv.org/abs/2603.10983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Semi-Supervised Graph Neural Networks with Prototype-Guided Pseudo-Labeling for Privacy-Preserving Gestational Diabetes Mellitus Prediction](https://arxiv.org/abs/2605.01810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [GraphFAS: A Distributed System for Automated Graph Feature Generation and Selection in Industrial Transaction Networks](https://doi.org/10.1145/3799682.3840143) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Graph Hierarchical Recurrence for Long-Range Generalization](https://arxiv.org/abs/2605.18387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphIP-Bench: How Hard Is It to Steal a Graph Neural Network, and Can We Stop It?](https://arxiv.org/abs/2605.12827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GRAPHLCP: Structure-Aware Localized Conformal Prediction on Graphs](https://arxiv.org/abs/2605.08074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraphLeap: Decoupling Graph Construction and Convolution for Vision GNN Acceleration on FPGA](https://doi.org/10.1109/fccm68464.2026.00019) | 2026 | IEEE 34th Annual International Symposium on Field-Programmable Custom Computing Machines (FCCM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

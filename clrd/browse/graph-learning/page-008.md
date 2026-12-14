@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Inductive Correlation Clustering with Graph Neural Networks](https://arxiv.org/abs/2608.27153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inferring Inventory Dynamics from Supply Chain Networks: A Graph Learning Approach with Autonomous Validation](https://arxiv.org/abs/2607.10642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inferring the dynamics of glass-forming liquids from static structure across thermal states](https://arxiv.org/abs/2603.13820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inferring the Turbulent Breakup of Colloidal Aggregates Using Graph Neural Networks](https://doi.org/10.1016/j.ijmultiphaseflow.2026.105906) | 2026 | International Journal of Multiphase Flow | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [InfGraND: An Influence-Guided GNN-to-MLP Knowledge Distillation](https://arxiv.org/abs/2601.08033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [Machine Learning in Fish Farming](https://doi.org/10.1007/978-3-032-10362-8_3) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning the Strong Disorder Renormalization Group Method for Disordered Quantum Spin Chains](https://doi.org/10.1088/2632-2153/ae88b7) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Machine Learning with Applications in Power Systems (ECE 6378): Course Materials](https://doi.org/10.6084/m9.figshare.35302207) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
+| [Machine-State Embeddings as an Operational Coordinate System for Accelerator Operation](https://doi.org/10.1103/d1b7-qdcm) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MacroNet minimal source release](https://doi.org/10.5281/zenodo.24965024) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

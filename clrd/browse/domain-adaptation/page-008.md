@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Upcycling Language Models for Multiple Specialized Domains](https://arxiv.org/abs/2610.40091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UPDA: Unsupervised Progressive Domain Adaptation for No-Reference Point Cloud Quality Assessment](https://arxiv.org/abs/2602.11969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [USBD: Universal Structural Basis Distillation for Source-Free Graph Domain Adaptation](https://arxiv.org/abs/2602.08431) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Using Legacy Polysomnography Data to Train a Radar System to Quantify Sleep in Older Adults and People living with Dementia](https://arxiv.org/abs/2601.04057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [BioClinical ModernBERT: A State-of-the-Art Long-Context Encoder for Biomedical and Clinical NLP](https://arxiv.org/abs/2506.10896) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Biomed-DPT: Dual Modality Prompt Tuning for Biomedical Vision-Language Models](https://arxiv.org/abs/2505.05189) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Black-Box Time-Series Domain Adaptation via Cross-Prompt Foundation Models](https://arxiv.org/abs/2510.00487) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BlendCLIP: Bridging Synthetic and Real Domains for Zero-Shot 3D Object Classification with Multimodal Pretraining](https://arxiv.org/abs/2510.18244) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

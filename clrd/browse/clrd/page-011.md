@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Class Incremental Learning with Self-Supervised Pre-Training and Prototype Learning](https://doi.org/10.1016/j.patcog.2024.110943) | 2025 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Continual Gesture Learning without Data via Synthetic Feature Sampling](https://doi.org/10.1109/ijcnn64981.2025.11229215) | 2025 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Continual learning of conjugated visual representations through higher-order motion flows](https://arxiv.org/abs/2409.11441) | 2025 | Neural Networks | B | — | Metadata verified | curated_label |
+| [Continual Self-supervised Learning Considering Medical Domain Knowledge in Chest CT Images](https://arxiv.org/abs/2501.04217) | 2025 | ICASSP | B | — | Metadata verified | curated_label |
+| [Continual Unsupervised Domain Adaptation for Audio Deepfake Detection](https://doi.org/10.1109/icassp49660.2025.10890538) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
+| [Continuously Learning New Words in Automatic Speech Recognition](https://doi.org/10.1109/icassp49660.2025.10889216) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
+| [Contrastive Augmented Graph2Graph Memory Interaction for Few Shot Continual Learning](https://doi.org/10.1109/tcsvt.2025.3529423) | 2025 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Dark Experience for Incremental Keyword Spotting](https://doi.org/10.1109/icassp49660.2025.10890228) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
+| [Domain-Incremental Learning for Audio Classification](https://doi.org/10.1109/icassp49660.2025.10890481) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
+| [Explainable federated class incremental learning for Encrypted Network Traffic classification](https://doi.org/10.1016/j.comnet.2025.111448) | 2025 | Computer Networks | B | — | Metadata verified | metadata_api |
 | [FedCTTA: A Collaborative Approach to Continual Test-Time Adaptation in Federated Learning](https://doi.org/10.1109/ijcnn64981.2025.11228519) | 2025 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Few-Shot Keyword-incremental Learning Using Compositional Information](https://doi.org/10.1109/icassp49660.2025.10889790) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
 | [Freeze and Learn: Continual Learning with Selective Freezing for Speech Deepfake Detection](https://doi.org/10.1109/icassp49660.2025.10889357) | 2025 | ICASSP | B | — | Metadata verified | metadata_api |
@@ -194,13 +204,3 @@
 | [ActiveMem: Dynamic Latent Memory Trees for Long-Horizon Agents](https://arxiv.org/abs/2609.33244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Active perception and disentangled representations allow continual, episodic zero and few-shot learning](https://arxiv.org/abs/2602.19355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AdaFlash: Adaptive Speculative Decoding via On-Policy Distilled Diffusion Drafters](https://arxiv.org/abs/2607.19223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AdaHAT: Adaptive Hard Attention to the Task in Task-Incremental Learning](https://doi.org/10.1007/978-3-031-70352-2_9) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AdaHVLA: Adaptive Harnesses for Long-Horizon Vision-Language-Action Execution](https://arxiv.org/abs/2609.29204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AdaPonderLM: Gated Pondering Language Models with Token-Wise Adaptive Depth](https://arxiv.org/abs/2603.01914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adapter-Based Few-Shot Continual Learning for Malicious Packet Recognition](https://doi.org/10.1109/milcom67113.2026.11820272) | 2026 | MILCOM  -  IEEE Military Communications Conference (MILCOM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [AdapterMoE: A Two-Stage Hard-Routing Mixture-of-Experts Architecture for Multi-Crop Disease Recognition with Calibrated Rejection and Incremental Learning](https://arxiv.org/abs/2608.08808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ADAPT for Science: A Multi-Agent System for Self-Evolving Scientific Optimization](https://arxiv.org/abs/2610.30851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adapting AI Weather Foundation Models to a Changing Climate](https://arxiv.org/abs/2611.27605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adapting Qwen3 to Tajik from 0.6B to 8B: Lower Text Loss Did Not Mean Better Understanding](https://arxiv.org/abs/2611.06062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adapting the Behavior of Reinforcement Learning Agents to Changing Action Spaces and Reward Functions](https://doi.org/10.1109/acsos-c66519.2025.00045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adaptive few-shot learning for robust part quality classification in two-photon lithography](https://arxiv.org/abs/2601.08885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

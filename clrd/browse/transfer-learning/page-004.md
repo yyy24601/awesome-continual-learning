@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient, Equivariant Predictions of Distributed Charge Models](https://arxiv.org/abs/2602.07234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Hybrid CNN-GNN Architecture for Monocular Depth Estimation](https://arxiv.org/abs/2605.10251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Perception in Automotive Detection and Tracking Using Neuromorphic Computing](https://arxiv.org/abs/2607.04921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Transfer Learning of Robot Dynamic Models Using Morphological Similarity](https://doi.org/10.1109/codit70676.2026.11631228) | 2026 | 12th International Conference on Control, Decision and Information Technologies (CoDIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -157,10 +158,9 @@
 | [How RL Reshapes LLM Reasoning: Transferability, Coverage, and Scaling Laws](https://arxiv.org/abs/2610.04158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Transformers Reject Wrong Answers: Rotational Dynamics of Factual Constraint Processing](https://arxiv.org/abs/2603.13259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Useful is Causal Invariance for Domain Adaptation in Finite-Sample Settings?](https://arxiv.org/abs/2606.12680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Human-Aligned Evaluation of a Pixel-wise DNN Color Constancy Model](https://arxiv.org/abs/2602.13887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Classical-Quantum Transfer Learning with Noisy Quantum Circuits](https://doi.org/10.32604/cmes.2026.082712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Continual Learning for Low-Resource Australian Aboriginal Language Identification](https://arxiv.org/abs/2607.11946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid physics-data-driven modeling for sea ice thermodynamics and transfer learning](https://arxiv.org/abs/2601.23190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Human-Aligned Evaluation of a Pixel-wise DNN Color Constancy Model](https://doi.org/10.3389/fnhum.2026.1809976) | 2026 | Frontiers in Human Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hybrid Classical-Quantum Transfer Learning with Noisy Quantum Circuits](https://doi.org/10.32604/cmes.2026.082712) | 2026 | Computer Modeling in Engineering &amp;amp; Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hybrid physics-data-driven modeling for sea ice thermodynamics and transfer learning](https://doi.org/10.1002/qj.70200) | 2026 | Quarterly Journal of the Royal Meteorological Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hybrid quantum-classical neural network for sentiment analysis](https://arxiv.org/abs/2607.01943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid Topological and Deep Feature Fusion for Accurate MRI-Based Alzheimer&#x27;s Disease Severity Classification](https://arxiv.org/abs/2602.00956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hydra: Towards Transferable Multi-Task Learning on Temporal Graphs](https://arxiv.org/abs/2611.11520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -168,7 +168,7 @@
 | [Hán Dān Xué Bù (Mimicry) or Qīng Chū Yú Lán (Mastery)? A Cognitive Perspective on Reasoning Distillation in Large Language Models](https://arxiv.org/abs/2601.05019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IAT: Instance-As-Token Compression for Historical User Sequence Modeling in Industrial Recommender Systems](https://arxiv.org/abs/2604.08933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying lopsidedness in spiral galaxies using a Deep Convolutional Neural Network](https://doi.org/10.1051/0004-6361/202555659) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [IDs That Mean Something: A Hands-On Tutorial on Semantic IDs for Recommender Systems](https://doi.org/10.1145/3799682.3839274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IDs That Mean Something: A Hands-On Tutorial on Semantic IDs for Recommender Systems](https://doi.org/10.1145/3799682.3839274) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IFCMemoryBench: Evaluating Long-Term Memory of LLM-Based Agents in BIM Information Retrieval](https://arxiv.org/abs/2607.26072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IGAA: Intent-Driven General Agentic AI for Edge Services Scheduling using Generative Meta Learning](https://arxiv.org/abs/2601.13702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [iGSP:Implicit Gradient Subspace Projection for Efficient Continual Learning of Vision-Language Models](https://arxiv.org/abs/2605.19301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -178,12 +178,11 @@
 | [Image-Based Classification of Olive Species Specific to Turkiye with Deep Neural Networks](https://arxiv.org/abs/2603.00168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Image-Based Classification of Olive Varieties Native to Turkiye Using Multiple Deep Learning Architectures: Analysis of Performance, Complexity, and Generalization](https://arxiv.org/abs/2602.18530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Image-Based Malware Type Classification on MalNet-Image Tiny: Effects of Multi-Scale Fusion, Transfer Learning, Data Augmentation, and Schedule-Free Optimization](https://arxiv.org/abs/2604.21153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Image resolution enhancement for advanced semiconductor nodes](https://doi.org/10.1117/12.3011239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Image Rotation Angle Estimation: Five Circular-Aware Methods Across Sixteen Architectures](https://arxiv.org/abs/2603.25351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Impact of Age Specialized Models for Hypoglycemia Classification](https://doi.org/10.1109/cai68641.2026.11536643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Importance inversion transfer identifies shared principles for cross-domain learning](https://arxiv.org/abs/2602.09116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Collaboration among Heterogeneous Models through Knowledge Transfer and Multi-Model Inference](https://doi.org/10.25781/kaust-ig2d8) | 2026 | King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology) | — | — | Metadata verified | metadata_api |
-| [Improving Generalization and Uncertainty Quantification of Photometric Redshift Models](https://doi.org/10.3847/1538-3881/ae2ffe) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Generalization and Uncertainty Quantification of Photometric Redshift Models](https://doi.org/10.3847/1538-3881/ae2ffe) | 2026 | The Astronomical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving Minimax Estimation Rates for Contaminated Mixture of Multinomial Logistic Experts via Expert Heterogeneity](https://arxiv.org/abs/2602.00939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Survival Prediction with Heterogeneous Auxiliary Information: A Concordance-Based Transfer Approach](https://arxiv.org/abs/2612.09510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving the accuracy of physics-informed neural networks via last-layer retraining](https://arxiv.org/abs/2603.04672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Instrumental Transfer Learning for Solution Operators](https://arxiv.org/abs/2610.41262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instrumental Variable Analysis in Underrepresented Subpopulations Powered by Knowledge Transfer](https://arxiv.org/abs/2610.05680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intelligent Domain Adaptation for Power System Transient Stability Assessment Under Varying Operating Scenarios](https://arxiv.org/abs/2606.14291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Intelligent Waste Detection Using Illumination-Enhanced Deep Learning From Trashnet Master Images](https://doi.org/10.4018/979-8-3373-9828-0.ch007) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |

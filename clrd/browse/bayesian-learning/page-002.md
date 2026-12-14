@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Exponential Integration for Stable Gaussian Mixture Black-Box Variational Inference](https://arxiv.org/abs/2601.14855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Functional Clustering with Structured Dependence via Variational Inference](https://arxiv.org/abs/2608.29619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive mixture variational inference for spike-and-slab regression](https://arxiv.org/abs/2609.38656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Multi-kernel Correntropy Kalman Filter: A Variational Bayesian Approach](https://arxiv.org/abs/2611.32679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive regularization parameter selection for high-dimensional inverse problems: A Bayesian approach with Tucker low-rank constraints](https://arxiv.org/abs/2603.16066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -184,16 +186,14 @@
 | [Hierarchical Sparse Bayesian Multitask Learning for Disease Prediction in Pooled Microbiome Studies](https://doi.org/10.1186/s13040-026-00600-x) | 2026 | BioData Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hierarchical Variational Kalman Filtering](https://arxiv.org/abs/2607.00877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How to Approximate Inference with Subtractive Mixture Models](https://arxiv.org/abs/2604.16714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Human population dynamics as a Bayesian inverse transport problem](https://arxiv.org/abs/2607.13171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Human population dynamics as a Bayesian inverse transport problem](https://doi.org/10.1103/nrg2-2xj9) | 2026 | Physical Review E | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HyperMC: Multi-Fidelity Hyperparameter Tuning for Stochastic Gradient MCMC](https://arxiv.org/abs/2609.02138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying cross-species communication with XenoComm](https://doi.org/10.1186/s13059-026-04381-8) | 2026 | Genome biology | — | — | Metadata verified | metadata_api |
 | [Impact of Gaia-Sausage-Enceladus merger revealed by a single cosmic clock: thick-to-thin disc transition, gas disc shrinking and bar formation](https://arxiv.org/abs/2610.30237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Implicit and explicit reparameterizations of the Folded Normal and Rice distributions](https://arxiv.org/abs/2610.17151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Implicit Variational Rejection Sampling](https://arxiv.org/abs/2606.14235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ImprovedVBGS: Real-time Continual Variational Bayes Gaussian Splatting](https://arxiv.org/abs/2607.15542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Audio Question Answering with Variational Inference](https://arxiv.org/abs/2601.12700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Generalization and Uncertainty Quantification of Photometric Redshift Models](https://doi.org/10.3847/1538-3881/ae2ffe) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Infinitely Deep Bayesian Neural Networks with Nesterov&#x27;s Accelerated Gradient Method](https://arxiv.org/abs/2603.25024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Generalization and Uncertainty Quantification of Photometric Redshift Models](https://doi.org/10.3847/1538-3881/ae2ffe) | 2026 | The Astronomical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Indirect Variational Inference: Applications to Earnings Dynamics](https://arxiv.org/abs/2607.15168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inductive Inference of Cellular Automata](https://doi.org/10.4204/eptcs.451.16) | 2026 | Electronic Proceedings in Theoretical Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Inferring Neural Activity Changes under Recording Uncertainty with Transformers and Variational Inference](https://arxiv.org/abs/2611.24767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

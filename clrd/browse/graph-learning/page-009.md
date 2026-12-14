@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Machine-State Embeddings as an Operational Coordinate System for Accelerator Operation](https://doi.org/10.1103/d1b7-qdcm) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MacroNet minimal source release](https://doi.org/10.5281/zenodo.24965024) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [MAEM: Mitigating Recency Bias via a Replay-Free, Capacity-Controlled Dynamic Mixture of Experts for Class-Incremental Graph Learning](https://arxiv.org/abs/2610.20238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAGE: Meta-path Adaptive Graph Evidence for Transferable Multimodal Graph Learning](https://arxiv.org/abs/2611.20449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Magic-Informed Quantum Architecture Search](https://arxiv.org/abs/2605.03932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [On Preserving Geometrical Invariance for Superpixel Image Classification using Graph Transformer](https://arxiv.org/abs/2607.04262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Sparse Graph Limits for Neural Combinatorial Optimization](https://arxiv.org/abs/2611.01069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Surrogate Modeling of Static Response of AM Short-Fiber Thermoplastics Using Graph Neural Networks](https://arxiv.org/abs/2606.28996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Complexity of Optimal Graph Rewiring for Oversmoothing and Oversquashing in Graph Neural Networks](https://arxiv.org/abs/2603.26140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Effectiveness of Resampling for Supervised Graph Anomaly Detection](https://arxiv.org/abs/2611.32598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

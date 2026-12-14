@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Model Compression (AMC): Saliency-Driven Resource Allocation for Ultra-Low-Power Transformer Inference](https://arxiv.org/abs/2607.10109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Structured Pruning of Convolutional Neural Networks for Time Series Classification](https://doi.org/10.5220/0014407800004052) | 2026 | Proceedings of the 18th International Conference on Agents and Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Weighting in Knowledge Distillation: An Axiomatic Framework for Multi-Scale Teacher Ensemble Optimization](https://arxiv.org/abs/2601.17910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ADC-RANet: Improving Resolution Adaptive Neural Networks with Attention, Distillation and Calibration](https://arxiv.org/abs/2611.11076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Dependency-Aware Structured Pruning Pipeline for SwinIR-Lightweight: Efficiency Performance Trade-offs and Reproducibility Analysis](https://doi.org/10.5815/ijigsp.2026.06.09) | 2026 | International Journal of Image, Graphics and Signal Processing | — | — | Metadata verified | metadata_api |
 | [A Distribution-Matching Perspective on LLM Training Algorithms](https://arxiv.org/abs/2610.33740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AD-Mamba: Architecture-Complementary Knowledge Distillation for Efficient and Robust Audio Classification](https://arxiv.org/abs/2610.27713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Contrastive Knowledge Distillation for Anomaly Detection in Multi-Illumination/Focus Display Images](https://doi.org/10.23919/mva57639.2023.10215808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convergence Theory of Knowledge Distillation in Asynchronous P2P Gossip Learning Network](https://arxiv.org/abs/2609.01952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoptV2X: Coupling-Aware Bilevel Optimization for V2X Perception Model Compression and Backend Scheduling](https://arxiv.org/abs/2611.37501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CORP: Closed-Form One-shot Representation-Preserving Structured Pruning](https://arxiv.org/abs/2602.05243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Correlation-Aware Reconstruction for Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2610.15250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Correlation-Aware Structured Pruning for Large Language Models](https://arxiv.org/abs/2609.22131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [COSMOS: Model-Agnostic Personalized Federated Learning with Clustered Server Models and Pseudo-Label-Only Communication](https://arxiv.org/abs/2605.11165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

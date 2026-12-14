@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning](https://arxiv.org/abs/2603.14482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VLM2Rec: Resolving Modality Collapse in Vision-Language Models for Sequential Recommendation](https://arxiv.org/abs/2603.17450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms](https://arxiv.org/abs/2612.15175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VMF-GOS: Geometry-guided virtual Outlier Synthesis for Long-Tailed OOD Detection](https://arxiv.org/abs/2602.05415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Momentum Contrastive Learning with Enhanced Negative Sampling and Hard Negative Filtering](https://arxiv.org/abs/2501.16360) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Level Attention and Contrastive Learning for Enhanced Text Classification with an Optimized Transformer](https://arxiv.org/abs/2501.13467) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Contrastive Representation Learning in Augmented Biomedical Knowledge Graphs](https://arxiv.org/abs/2501.01644) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MuQ: Self-Supervised Music Representation Learning with Mel Residual Vector Quantization](https://arxiv.org/abs/2501.01108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

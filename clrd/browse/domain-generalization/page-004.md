@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [General learned delegation by clones](https://arxiv.org/abs/2602.13262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GeneralThinker: Domain-General Reasoning through Likelihood-Guided Answer-Conditioned Optimization](https://arxiv.org/abs/2605.27934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative Inverse Estimation of 3D Atomic Coordination from Near-Edge Spectra via Equivariant Diffusion Models](https://doi.org/10.1038/s41524-026-02384-4) | 2026 | npj Computational Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Generative modeling for fusion: a large-scale benchmark of stellarator fast-ion simulations](https://arxiv.org/abs/2610.37910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Molecular Morphing for Flexible-Size Design via Unbalanced Optimal Transport](https://arxiv.org/abs/2606.07239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative multi-domain transfer learning for fault detection in data-scarce wind turbines](https://arxiv.org/abs/2608.30323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geographic Diversity Beats Data Volume for Cross-Domain Generalization in Zero-Label JEPA Driving World Models](https://arxiv.org/abs/2607.04500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -31,26 +35,21 @@
 | [Higher-Order Domain Generalization in Magnetic Resonance-Based Assessment of Alzheimer&#x27;s Disease](https://arxiv.org/abs/2601.01485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HoliAntiSpoof: Audio LLM for Holistic Speech Anti-Spoofing](https://arxiv.org/abs/2602.04535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HORIZON: Recoverability-Governed Curriculum for Physical-Domain Scaling](https://arxiv.org/abs/2606.05143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How and What to Imagine? Visual Thinking in Unified Multimodal Models for Cross-View Spatial Reasoning](https://arxiv.org/abs/2605.27310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Far Can INRs Go? Cross-Domain Parameter-efficient INR-Based Semantic Segmentation for Brain MRI](https://arxiv.org/abs/2609.31573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How LLMs Cite and Why It Matters: A Cross-Model Audit of Reference Fabrication in AI-Assisted Academic Writing and Methods to Detect Phantom Citations](https://arxiv.org/abs/2603.03299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How LLMs Follow Instructions: Skillful Coordination, Not a Universal Mechanism](https://arxiv.org/abs/2604.06015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Many Samples Are Enough for Learning Across Domains?](https://arxiv.org/abs/2609.39336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Meta-Learning Shapes LoRA Adapter Geometry in Speech Deepfake Detection](https://arxiv.org/abs/2607.22010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Much Can Tool Calls Reveal About You? Privacy Leakage from Tool-Call Traces](https://arxiv.org/abs/2610.41885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Useful is Causal Invariance for Domain Adaptation in Finite-Sample Settings?](https://arxiv.org/abs/2606.12680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Useful Is Cross-Domain Generalization for Training LLM Monitors?](https://arxiv.org/abs/2605.12265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Human Identification at a Distance: Challenges, Methods and Results on the Competition HID 2025](https://arxiv.org/abs/2602.07565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HypCBC: Domain-Invariant Hyperbolic Cross-Branch Consistency for Generalizable Medical Image Analysis](https://arxiv.org/abs/2602.03264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyTBE: Hyperbolic Target-Background Expert Model for Cross-Domain Infrared Small Target Detection](https://arxiv.org/abs/2608.05771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IACM-RL: Intent-Aware Context Management and Reinforcement Learning for Complex Tool Invocation under Dynamic Intent Fluctuations](https://arxiv.org/abs/2608.02110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IA física y modelos fundacionales para robótica: la brecha de generalización, los pilotos de humanoides y el vacío normativo de la estabilidad dinámica (2024–2026) / Physical AI and foundation models for robotics: the generalization gap, humanoid pilots and the regulatory gap of dynamic stability (2024–2026)](https://doi.org/10.5281/zenodo.24787799) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Implicit Non-Causal Factors are Out via Dataset Splitting for Domain Generalization Object Detection](https://arxiv.org/abs/2601.19127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Domain Generalization in Contrastive Learning using Adaptive Temperature Control](https://arxiv.org/abs/2601.07748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Interactive In-Context Learning from Natural Language Feedback](https://arxiv.org/abs/2602.16066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving the Clinical Generalizability of Machine Learning-Based Alzheimer&#x27;s Disease Detection Across Domains and Modalities: A Comprehensive Review](https://arxiv.org/abs/2611.08188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In- and Out-of-Distribution Generalization of Reasoning in Multimodal LLMs for Simple Visual Planning Tasks](https://arxiv.org/abs/2602.15460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incentivizing Parametric Knowledge via Reinforcement Learning with Verifiable Rewards for Cross-Cultural Entity Translation](https://arxiv.org/abs/2604.16881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Context Learning for Multi-Fidelity Multiscale Model Closure and Cross-Operator Out-Of-Distribution Generalization](https://arxiv.org/abs/2610.38179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inductance Meets Memory in the Quantum Magnet Mn3Si2Te6](https://doi.org/10.1038/s42005-026-02622-7) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference-Time Steering for Cross-Lingual Factual Consistency in LLMs](https://arxiv.org/abs/2607.19243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live IOS Apps](https://arxiv.org/abs/2610.39264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Effectiveness of Adaptation Strategies for VLM-Based Federated Learning in Remote Sensing](https://doi.org/10.1117/12.3116724) | 2026 | Artificial Intelligence and Image and Signal Processing for Remote Sensing XXXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Generalization Gap in LLM Planning: Tests and Verifier-Reward RL](https://arxiv.org/abs/2601.14456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the post-hoc Evaluation of PDE Discovery: A Multifaceted Challenge of Scientific Advancement](https://arxiv.org/abs/2607.23753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

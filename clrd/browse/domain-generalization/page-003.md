@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CellPath-Bench: A Multidimensional Benchmark for Whole-Slide Cellular Representations in Pathology Foundation Models](https://arxiv.org/abs/2608.21060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [C-GenReg: Training-Free 3D Point Cloud Registration by Multi-View-Consistent Geometry-to-Image Generation with Probabilistic Modalities Fusion](https://arxiv.org/abs/2604.16680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CGPT: Cluster-Guided Partial Tables with LLM-Generated Supervision for Table Retrieval](https://doi.org/10.1145/3774904.3792916) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CGRL: Causal-Guided Representation Learning for Node-Level Out-of-Distribution Generalization](https://arxiv.org/abs/2603.24304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chaos Is a LADDER: Domain Generalization Beyond Invariance via Reweighting](https://arxiv.org/abs/2607.26458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Characterizing the Edge of Stability in Variational Training Without Priors](https://arxiv.org/abs/2611.15990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chart-RL: Generalized Chart Comprehension via Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2603.06958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Generalizable Knowledge Distillation from Vision Foundation Models for Semantic Segmentation](https://arxiv.org/abs/2603.02554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalization Analysis and Method for Domain Generalization for a Family of Recurrent Neural Networks](https://arxiv.org/abs/2601.08122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalization Theory for Through-the-Wall Radar Human Activity Recognition](https://arxiv.org/abs/2607.08144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [General learned delegation by clones](https://arxiv.org/abs/2602.13262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GeneralThinker: Domain-General Reasoning through Likelihood-Guided Answer-Conditioned Optimization](https://arxiv.org/abs/2605.27934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative Inverse Estimation of 3D Atomic Coordination from Near-Edge Spectra via Equivariant Diffusion Models](https://doi.org/10.1038/s41524-026-02384-4) | 2026 | npj Computational Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Generative modeling for fusion: a large-scale benchmark of stellarator fast-ion simulations](https://arxiv.org/abs/2610.37910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

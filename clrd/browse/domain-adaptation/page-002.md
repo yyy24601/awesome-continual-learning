@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bi-Directional Generation for Unsupervised Domain Adaptation](https://doi.org/10.1609/aaai.v34i04.6137) | 2020 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Classes Matter: A Fine-grained Adversarial Approach to Cross-domain Semantic Segmentation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2246_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [ContraGAN: Contrastive Learning for Conditional Image Generation](https://proceedings.neurips.cc/paper_files/paper/2020/hash/f490c742cd8318b8ee6dca10af2a163f-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Contrastive learning of global and local features for medical image segmentation with limited annotations](https://proceedings.neurips.cc/paper_files/paper/2020/hash/949686ecef4ee20a62d16b4a2d7ccca3-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Curriculum Manager for Source Selection in Multi-Source Domain Adaptation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2238_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [An Adversarial Zero-Shot Learning Approach for Anomaly Detection in Multivariate IoT Traffic Data](https://arxiv.org/abs/2609.03505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Agentic Generative Large Language Model for Treatment Planning of Colorectal Cancer](https://arxiv.org/abs/2608.09142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Agentic Workflow for Detecting Personally Identifiable Information in Crash Narratives](https://arxiv.org/abs/2604.15369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Analyzing and Clarifying Software Change Intentions via Project Asset Dependency Mining](https://arxiv.org/abs/2612.02053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Analyzing and predicting multidirectional cyclist-pedestrian interactive behaviors in different road environments](https://doi.org/10.1016/j.tra.2026.105408) | 2026 | Transportation Research Part A Policy and Practice | — | — | Metadata verified | metadata_api |

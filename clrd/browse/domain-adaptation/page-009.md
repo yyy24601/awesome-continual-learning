@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [BlendCLIP: Bridging Synthetic and Real Domains for Zero-Shot 3D Object Classification with Multimodal Pretraining](https://arxiv.org/abs/2510.18244) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bluetooth Fingerprint Identification Under Domain Shift Through Transient Phase Derivative](https://arxiv.org/abs/2510.09940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boomda: Balanced Multi-objective Optimization for Multimodal Domain Adaptation](https://arxiv.org/abs/2511.08152) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Cross-spectral Unsupervised Domain Adaptation for Thermal Semantic Segmentation](https://arxiv.org/abs/2505.06951) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Domain Gating Ensemble Networks for AI-Generated Text Detection](https://arxiv.org/abs/2505.13855) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization and Adaptation in Intensive Care with Anchor Regression](https://arxiv.org/abs/2507.21783) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization for Improved Human Activity Recognition in Office Space Videos Using Adaptive Pre-processing](https://arxiv.org/abs/2503.12678) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Generalization for Person Re-identification: A Survey Towards Domain-Agnostic Person Matching](https://arxiv.org/abs/2506.12413) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,10 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [A Graph Neural Network Model for Real-Time Gesture Recognition Based on sEMG Signals](https://doi.org/10.1109/embc53108.2024.10781990) | 2024 | 46th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC) | — | — | Metadata verified | metadata_api |
 | [Dynamic Graph Information Bottleneck](https://arxiv.org/abs/2402.06716) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Graph Transformer with Correlated Spatial-Temporal Positional Encoding](https://arxiv.org/abs/2407.16959) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphPI: Efficient Protein Inference with Graph Neural Networks](https://doi.org/10.1021/acs.jproteome.3c00845) | 2024 | Journal of Proteome Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ID and Graph View Contrastive Learning with Multi-View Attention Fusion for Sequential Recommendation](https://doi.org/10.1109/bigdata62323.2024.10825602) | 2024 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Latent Conditional Diffusion-based Data Augmentation for Continuous-Time Dynamic Graph Model](https://arxiv.org/abs/2407.08500) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [mmGAT: Pose Estimation by Graph Attention with Mutual Features from mmWave Radar Point Cloud](https://doi.org/10.1109/icc51166.2024.10622791) | 2024 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Feasibility of Simple Transformer for Dynamic Graph Modeling](https://arxiv.org/abs/2401.14009) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

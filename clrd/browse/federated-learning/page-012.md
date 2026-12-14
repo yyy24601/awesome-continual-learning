@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [FedEMA: Federated Exponential Moving Averaging with Negative Entropy Regularizer in Autonomous Driving](https://arxiv.org/abs/2505.00318) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedEM: A Privacy-Preserving Framework for Concurrent Utility Preservation in Federated Learning](https://arxiv.org/abs/2503.06021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedEPA: Enhancing Personalization and Modality Alignment in Multimodal Federated Learning](https://arxiv.org/abs/2504.12025) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Adapter on Foundation Models: An Out-Of-Distribution Approach](https://arxiv.org/abs/2505.01075) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Attention Autoencoders with a Stochastic Aggregation Scheme for Anomaly Detection](https://doi.org/10.1109/flta67013.2025.11336743) | 2025 | 3rd International Conference on Federated Learning Technologies and Applications (FLTA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -176,6 +174,8 @@
 | [HSplitLoRA: A Heterogeneous Split Parameter-Efficient Fine-Tuning Framework for Large Language Models](https://arxiv.org/abs/2505.02795) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hubs and Spokes Learning: Efficient and Scalable Collaborative Machine Learning](https://arxiv.org/abs/2504.20988) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ICAFS: Inter-Client-Aware Feature Selection for Vertical Federated Learning](https://arxiv.org/abs/2504.10851) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Impact of domain adaptation in deep learning for medical image classifications](https://doi.org/10.1109/smc58881.2025.11342637) | 2025 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Improved FedProx-TinyViT Model for Low-Voltage Distribution Area Topology Identification Under Smart Meter Voltage-Related Data](https://doi.org/10.64972/dea.2025.v4i4.3942d:17-29) | 2025 | Data Engineering and Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving Efficiency in Federated Learning with Optimized Homomorphic Encryption](https://arxiv.org/abs/2504.03002) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Wireless Federated Learning via Joint Downlink-Uplink Beamforming over Analog Transmission](https://arxiv.org/abs/2502.02034) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving $(α, f)$-Byzantine Resilience in Federated Learning via layerwise aggregation and cosine distance](https://arxiv.org/abs/2503.21244) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

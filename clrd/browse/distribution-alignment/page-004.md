@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [D-CLOT: Double Closed Loop Optimal Transport for Unsupervised Action Segmentation](https://arxiv.org/abs/2608.05877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Debiasing optimal transport: classical and entropic](https://arxiv.org/abs/2604.19981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [deblais: A Network Simplex for Exact Optimal Transport in Linear Memory](https://arxiv.org/abs/2612.10976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decision-Focused Optimal Transport](https://arxiv.org/abs/2602.02800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoding cell signaling via optimal transport and information theory](https://arxiv.org/abs/2602.18028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decomposing Earth Embeddings with Sparse Autoencoders](https://arxiv.org/abs/2611.11398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [FLOW: Feature-Level Optimal Warping for Generalized Remote Physiological Measurement](https://arxiv.org/abs/2609.38913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlowLOT: Linearized Optimal Transport for Flow Cytometry Analysis](https://arxiv.org/abs/2609.17906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow-Matched Motion Priors: Online Optimal-Transport Rewards for Imitation Learning](https://arxiv.org/abs/2609.15631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flow Matching for Probabilistic Monocular 3D Human Pose Estimation](https://arxiv.org/abs/2601.16763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flow Matching from Viewpoint of Proximal Operators](https://arxiv.org/abs/2602.12683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fluctuations of the quadratic matching cost on the flat torus: dimensions two, three and four](https://arxiv.org/abs/2609.26597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

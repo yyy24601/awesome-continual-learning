@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [On the post-hoc Evaluation of PDE Discovery: A Multifaceted Challenge of Scientific Advancement](https://arxiv.org/abs/2607.23753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OOD-GraphLLM: Graph Large Language Model for Out-of-Distribution Generalized Drug Synergy Prediction](https://arxiv.org/abs/2605.30247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenHEART: Opening Heterogeneous Articulated Objects with a Legged Manipulator](https://arxiv.org/abs/2603.05830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open-Vocabulary Domain Generalization in Urban-Scene Segmentation](https://arxiv.org/abs/2602.18853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Stylizing ViT: Anatomy-Preserving Instance Style Transfer for Domain Generalization](https://arxiv.org/abs/2601.17586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Survey on Remote Sensing Scene Classification: From Traditional Methods to Large Generative AI Models](https://doi.org/10.1007/s44443-026-00694-7) | 2026 | Journal of King Saud University Computer and Information Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SVC 2026: the Second Multimodal Deception Detection Challenge and the First Domain Generalized Remote Physiological Measurement Challenge](https://arxiv.org/abs/2604.05748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synthetic Cardiac MRI Image Generation using Deep Generative Models](https://arxiv.org/abs/2603.24764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

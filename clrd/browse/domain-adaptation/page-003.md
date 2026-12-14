@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Analyzing and Clarifying Software Change Intentions via Project Asset Dependency Mining](https://arxiv.org/abs/2612.02053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Analyzing and predicting multidirectional cyclist-pedestrian interactive behaviors in different road environments](https://doi.org/10.1016/j.tra.2026.105408) | 2026 | Transportation Research Part A Policy and Practice | — | — | Metadata verified | metadata_api |
 | [Anatomy-Anchored Self-Supervision: Distilling Vision Foundation Models for Invariant Ultrasound Representation](https://arxiv.org/abs/2605.25402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anatomy-Aware Unsupervised Detection and Localization of Retinal Abnormalities in Optical Coherence Tomography](https://arxiv.org/abs/2604.22139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Efficient Heterogeneous Co-Design for Fine-Tuning on a Single GPU](https://doi.org/10.1145/3770743.3804125) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [CruiseBench: A Real-Flight-Aligned N-CMAPSS Benchmark for Engine RUL Prediction](https://arxiv.org/abs/2607.19380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CSPF: A Constrained Shared-Private Fusion Method for Non-Verifiable Preference Evaluation](https://arxiv.org/abs/2607.20862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DA-Cal: Towards Cross-Domain Calibration in Semantic Segmentation](https://doi.org/10.1109/tip.2026.3705209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DA-Mamba: Learning Domain-Aware State Space Model for Global-Local Alignment in Domain Adaptive Object Detection](https://arxiv.org/abs/2603.18757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DA-MergeLoRA: Hypernetwork-Based LoRA Merging for Few-Shot Test-Time Domain Adaptation](https://arxiv.org/abs/2607.17467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

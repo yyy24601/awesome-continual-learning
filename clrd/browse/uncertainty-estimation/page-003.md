@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Surface Statistics: Robust Conformal Prediction for LLMs via Internal Representations](https://arxiv.org/abs/2604.16217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond the Current Prediction: Tracking Decoding Trajectories for Object Hallucination Detection in LVLMs](https://arxiv.org/abs/2612.04714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Mean: Distribution-Aware Loss Functions for Bimodal Regression](https://arxiv.org/abs/2603.22328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Performance Illusion: Structure-Aware Stratified Partitioning and Curriculum Distributionally Robust Optimization for Spatially Correlated Domains](https://arxiv.org/abs/2607.02055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Uncertainty: Generalizable Failure Monitoring for Surgical Segmentation under Acquisition Degradation](https://arxiv.org/abs/2608.16748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Conformal risk control for model-form uncertainty in parametric non-intrusive reduced-order models](https://arxiv.org/abs/2608.03360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Risk Control for Non-Monotonic Losses](https://doi.org/10.1098/rsta.2025.0068) | 2026 | Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Conformal Risk Prediction for Non-Alcoholic Fatty Liver Disease Using Gradient Boosting with Distribution-Free Coverages](https://arxiv.org/abs/2606.09860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Robust Set Estimation](https://arxiv.org/abs/2604.18441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ConformalShift: Targeted Event Reordering Against Adaptive ECG Monitoring](https://arxiv.org/abs/2608.03628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

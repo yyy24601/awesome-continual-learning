@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Barycenters in Disintegrated optimal transport](https://arxiv.org/abs/2601.14928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Barycentric Projections of Optimal Transport Plans on Riemannian Manifolds](https://arxiv.org/abs/2606.07926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Barycentric Weak Inner-Product Gromov-Wasserstein](https://arxiv.org/abs/2608.25145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bass martingales need not stretch](https://arxiv.org/abs/2611.06758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Additive Regression Tree Copula Processes for Scalable Distributional Prediction](https://arxiv.org/abs/2601.04913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BEACON: Cross-Domain Co-Training of Generative Robot Policies via Best-Effort Adaptation](https://arxiv.org/abs/2605.08571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Data-driven transport modelling without overfit](https://arxiv.org/abs/2605.08801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DATAFARM: Distribution-Aligned Task and Motion Planning for Fine-Tuning Vision-Language-Action Models](https://arxiv.org/abs/2609.12316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DataPrep-Bench: Benchmarking LLMs as Training Data Preparators](https://arxiv.org/abs/2607.20465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [D-CLOT: Double Closed Loop Optimal Transport for Unsupervised Action Segmentation](https://arxiv.org/abs/2608.05877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Debiasing optimal transport: classical and entropic](https://arxiv.org/abs/2604.19981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [deblais: A Network Simplex for Exact Optimal Transport in Linear Memory](https://arxiv.org/abs/2612.10976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

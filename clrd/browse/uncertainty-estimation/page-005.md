@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Error Aware Distribution Prediction for Lightweight Implicit Neural Representations](https://arxiv.org/abs/2607.10068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Estimating Semantic Ambiguity via Gaussian Context Distributions for VLM-Driven Traversability Analysis](https://arxiv.org/abs/2609.08583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimating Uncertainty in Galaxy Morphology Classification](https://arxiv.org/abs/2608.08398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EU-Fusion: Conflict-Aware Evidential Fusion with Pixel-Wise Uncertainty for Clinical-Prompt-Guided Fundus Image Enhancement](https://arxiv.org/abs/2612.16763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [EulerLoRA: Rank-Driven Jump Dynamics for Calibrated Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2608.01142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -176,24 +178,22 @@
 | [Hybrid Belief Reinforcement Learning for Efficient Coordinated Spatial Exploration](https://arxiv.org/abs/2603.03595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid epistemic uncertainty modeling for open-world gas turbine fault diagnosis based on sine-focal evidential deep learning and scalable prototype learning](https://doi.org/10.1088/1361-6501/aecd11) | 2026 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
 | [Hybrid Neural World Models](https://arxiv.org/abs/2605.28317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Probabilistic Forecasting of Under-Five Malaria Admissions in Ghana: A Gaussian Process Regression with Holt-Winters Smoothing](https://arxiv.org/abs/2606.00834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid Probabilistic Zonotopes for Identifiable and Refinable Predictive Uncertainty](https://arxiv.org/abs/2608.05454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hypergraph Neural Stochastic Diffusion: An SDE Framework for Uncertainty Estimation](https://arxiv.org/abs/2607.07330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperMC: Multi-Fidelity Hyperparameter Tuning for Stochastic Gradient MCMC](https://arxiv.org/abs/2609.02138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hyper-V2X: Hypernetworks for Estimating Epistemic and Aleatoric Uncertainty in Cooperative Bird&#x27;s-Eye-View Semantic Segmentation](https://arxiv.org/abs/2605.21309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hyper-V2X: Hypernetworks for Estimating Epistemic and Aleatoric Uncertainty in Cooperative Bird&#x27;s-Eye-View Semantic Segmentation](https://doi.org/10.1109/iv66570.2026.11624043) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IADD-TR: Intervention-Aware Dynamics Decoupling with Targeted Regularization for Model-Based Reinforcement Learning](https://arxiv.org/abs/2608.10634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IDDMBSE: Integrating Data-Driven and Model-Based Systems Engineering for Trusted Autonomous Cyber-Physical Systems](https://arxiv.org/abs/2606.06727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IDDMBSE: Integrating Data-Driven and Model-Based Systems Engineering for Trusted Autonomous Cyber-Physical Systems](https://doi.org/10.1109/isse70179.2026.11762992) | 2026 | IEEE International Symposium on Systems Engineering (ISSE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Identifiability and likelihood estimation for homogeneous angular regression with random coefficients](https://arxiv.org/abs/2607.06790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying Informative Configurations for Training Machine Learning Potentials](https://arxiv.org/abs/2612.10220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying parameter couplings and uncertainties of mixed-noise stochastic systems via full-covariance Gaussian mixture network](https://arxiv.org/abs/2608.15198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IDRAAK: From Multi-Agent NLP to Few-Shot Prompting for Semantic Drift Detection in Technical Requirements](https://arxiv.org/abs/2608.08801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [I Know What I Don&#x27;t Know: Latent Posterior Factor Models for Multi-Evidence Probabilistic Reasoning](https://arxiv.org/abs/2603.15670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Implicit Multi-Camera System Calibration Using Gaussian Processes](https://arxiv.org/abs/2605.07491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Importance-Sampling Estimation of Gaussian Molecular Shape Overlap: Exact Union Volumes and Confidence-Bounded Virtual Screening](https://arxiv.org/abs/2607.20766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Impossibility of Distribution-Free Predictive Inference for Individual Treatment Effects](https://arxiv.org/abs/2605.05051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Generalization and Uncertainty Quantification of Photometric Redshift Models](https://doi.org/10.3847/1538-3881/ae2ffe) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Generalization and Uncertainty Quantification of Photometric Redshift Models](https://doi.org/10.3847/1538-3881/ae2ffe) | 2026 | The Astronomical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving PET/CT-Based Whole-Body Lesion Segmentation Using Prediction Uncertainty-Augmented Models](https://arxiv.org/abs/2606.10115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving the Linearized Laplace Approximation via Quadratic Approximations](https://arxiv.org/abs/2602.03394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving the Linearized Laplace Approximation via Quadratic Approximations](https://doi.org/10.14428/esann/2026.es2026-154) | 2026 | ESANN  proceesdings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving the Sensitivity of Gravitational Wave Detection with Weighted Conformal Prediction](https://arxiv.org/abs/2609.11401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Imputation-free transformer learning enables robust Alzheimer&#x27;s disease prediction and calibrated uncertainty quantification across heterogeneous clinical cohorts](https://arxiv.org/abs/2607.11656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Context Graphical Inference](https://arxiv.org/abs/2606.05042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +203,4 @@
 | [Inference-Time Temporal Probability Smoothing for Stable Video Segmentation with SAM2 under Weak Prompts](https://arxiv.org/abs/2604.17115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference-time Unlearning Using Conformal Prediction](https://arxiv.org/abs/2602.03787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inferring and Predicting Clade-Level Relative Transmission Fitness in Seasonal Influenza A Using Differential Population Growth Rate and Deep Learning](https://arxiv.org/abs/2606.22279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inferring Clinically Relevant Molecular Subtypes of Pancreatic Cancer from Routine Histopathology Using Deep Learning](https://arxiv.org/abs/2601.03410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inferring Clinically Relevant Molecular Subtypes of Pancreatic Cancer from Routine Histopathology Using Deep Learning](https://doi.org/10.1038/s43856-026-01952-5) | 2026 | Communications Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

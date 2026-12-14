@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [A Survey on Federated Learning in Human Sensing](https://arxiv.org/abs/2501.04000) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Survey on Parameter-Efficient Fine-Tuning for Foundation Models in Federated Learning](https://arxiv.org/abs/2504.21099) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey on Privacy Risks and Protection in Large Language Models](https://arxiv.org/abs/2505.01976) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey On Secure Machine Learning](https://arxiv.org/abs/2505.15124) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asynchronous Federated Continual Segmentation with Evolving Clients and Label Spaces](https://arxiv.org/abs/2503.15414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -204,3 +202,5 @@
 | [FedDyMem: Efficient Federated Learning with Dynamic Memory and Memory-Reduce for Unsupervised Image Anomaly Detection](https://arxiv.org/abs/2502.21012) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedEAT: A Robustness Optimization Framework for Federated LLMs](https://arxiv.org/abs/2502.11863) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedEFM: Federated Endovascular Foundation Model with Unseen Data](https://arxiv.org/abs/2501.16992) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedEMA: Federated Exponential Moving Averaging with Negative Entropy Regularizer in Autonomous Driving](https://arxiv.org/abs/2505.00318) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedEM: A Privacy-Preserving Framework for Concurrent Utility Preservation in Federated Learning](https://arxiv.org/abs/2503.06021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

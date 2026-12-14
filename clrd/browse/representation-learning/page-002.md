@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An Enhanced Geometric-Spectral Feature Learning Framework for Airborne Multispectral Point Cloud Classification](https://doi.org/10.1109/tgrs.2026.3739775) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [An event-based sequence modeling approach to recognizing non-triad chords with oversegmentation minimization](https://doi.org/10.1109/icassp55912.2026.11464925) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Audio Deepfake Detection at the First Greeting: &quot;Hi!&quot;](https://doi.org/10.1109/icassp55912.2026.11463587) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BAED: a New Paradigm for Few-shot Graph Learning with Explanation in the Loop](https://doi.org/10.1016/j.neunet.2026.108673) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BHyGNN+: Unsupervised Representation Learning for Heterophilic Hypergraphs](https://doi.org/10.1007/s10115-026-02834-x) | 2026 | Knowledge and Information Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -23,8 +25,10 @@
 | [HFMCA: Orthonormal Feature Learning for EEG-based Brain Decoding](https://doi.org/10.1109/icassp55912.2026.11464747) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hierarchical Vision-Language Interaction for Facial Action Unit Detection](https://doi.org/10.1109/taffc.2026.3665903) | 2026 | IEEE Transactions on Affective Computing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Human-in-the-loop Adaptation in Group Activity Feature Learning for Team Sports Video Retrieval](https://doi.org/10.1016/j.cviu.2025.104577) | 2026 | Computer Vision and Image Understanding | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HVD: Human Vision-Driven Video Representation Learning for Text-Video Retrieval](https://doi.org/10.1109/icassp55912.2026.11464612) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hypergraph Reasoning and Clustering-based Aspect Enhancement for Explainable Recommendation](https://doi.org/10.1007/s10618-026-01289-6) | 2026 | Data Mining and Knowledge Discovery | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving Policy Exploitation in Online Reinforcement Learning with Instant Retrospect Action](https://doi.org/10.1016/j.neunet.2026.108667) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [InstanceRSR: Real-World Super-Resolution via Instance-Aware Representation Alignment](https://doi.org/10.1109/icassp55912.2026.11462690) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Key-Value Pair-Free Continual Learner via Task-Specific Prompt-Prototype](https://doi.org/10.1016/j.neunet.2026.108576) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MiLorE-SSL: Scaling Multilingual Capabilities in Self-Supervised Models without Forgetting](https://doi.org/10.1109/icassp55912.2026.11461310) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RieSeg: Riemannian Representation Learning for Boosting Medical Image Segmentation](https://doi.org/10.1109/tmi.2026.3762360) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [A World Model of Radiologist Reading for Medical Image Representation Learning](https://arxiv.org/abs/2605.23992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backdoor Attacks on Contrastive Continual Learning for IoT Systems](https://arxiv.org/abs/2602.13062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backdoor Attacks on Multi-modal Contrastive Learning](https://arxiv.org/abs/2601.11006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Backdoor Learning in Language Models and Vision-Language Models](https://arxiv.org/abs/2608.18095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Back to Point: Exploring Point-Language Models for Zero-Shot 3D Anomaly Detection](https://arxiv.org/abs/2603.21511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Balancing Image Compression and Generation with Bootstrapped Tokenization](https://arxiv.org/abs/2606.05552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BALM: A Model-Agnostic Framework for Balanced Multimodal Learning under Imbalanced Missing Rates](https://arxiv.org/abs/2603.19718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

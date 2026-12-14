@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Simulation-Supervised Foundation Models for Retention Time Prediction in High-Performance Liquid Chromatography beyond Experimental Data Coverage](https://arxiv.org/abs/2609.07531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simulation-to-real transfer learning for infrared spectroscopic chemical sensing and analysis from molecules to complex samples](https://arxiv.org/abs/2608.13341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SinAE: A Single-Architecture Flow-Matching Autoencoder for Cross-Domain Atomic Systems](https://arxiv.org/abs/2607.12380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single-cell and spatial transcriptomic atlas of skin pathological niches](https://doi.org/10.1038/s41591-026-04738-3) | 2026 | Nature Medicine | — | — | Metadata verified | metadata_api |
@@ -204,3 +203,4 @@
 | [Triangular Consistency as a Universal Constraint for Learning Optical Flow](https://arxiv.org/abs/2606.19938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TriDeliver: Cooperative Air-Ground Instant Delivery with UAVs, Couriers, and Crowdsourced Ground Vehicles](https://arxiv.org/abs/2604.09049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tri-Efficient Transfer Learning for Point Cloud Videos](https://arxiv.org/abs/2606.24175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TRN-R1-Zero: Text-rich Network Reasoning via LLMs with Reinforcement Learning Only](https://arxiv.org/abs/2604.19070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

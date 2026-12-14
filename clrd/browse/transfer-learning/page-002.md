@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Decoupled Basis-Vector-Driven Generative Framework for Dynamic Multi-Objective Optimization](https://doi.org/10.1109/tevc.2026.3727397) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Compositional Meta-Learning for Mitigating Task Heterogeneity in Physics-Informed Neural Networks](https://doi.org/10.1016/j.patcog.2026.113797) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Constraint-Driven Warm-Freeze for Efficient Transfer Learning in Photovoltaic Systems](https://doi.org/10.1109/ijcnn69854.2026.11729378) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Decentralized Federated Learning for Heterogeneous Multi-Task Semantic Communication](https://doi.org/10.1109/tcomm.2026.3725325) | 2026 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Beyond Pseudo-Labeling: Retrieval-Augmented Visual Tuning for Semi-Supervised Learning in the Wild](https://arxiv.org/abs/2612.03958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond Representation Transfer: An Empirical Study of Strict Zero-Shot Intrusion Detection Across Heterogeneous Operating-System Logs](https://doi.org/10.3390/electronics15245762) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [Beyond Retention: Orchestrating Structural Safety and Plasticity in Continual Learning for LLMs](https://arxiv.org/abs/2601.18255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Self-Reflection: An Execute-Distill-Verify Framework for Agentic Experience Learning](https://arxiv.org/abs/2606.24428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

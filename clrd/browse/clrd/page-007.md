@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VQACL: A Novel Visual Question Answering Continual Learning Setting](https://openaccess.thecvf.com/content/CVPR2023/html/Zhang_VQACL_A_Novel_Visual_Question_Answering_Continual_Learning_Setting_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| Warping the Space: Weight Space Rotation for Class-Incremental Few-Shot Learning | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
+| [Adaptive orthogonal projection for batch and online continual learning](https://doi.org/10.1609/aaai.v36i6.20634) | 2022 | AAAI | A | A&#42; | Metadata verified | metadata_api |
+| [AirLoop: Lifelong Loop Closure Detection](https://doi.org/10.1109/icra46639.2022.9811658) | 2022 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ALIFE: Adaptive Logit Regularizer and Feature Replay for Incremental Semantic Segmentation](https://proceedings.neurips.cc/paper_files/paper/2022/hash/5d516fc09b53e9a7fade4fbad703e686-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Anti-retroactive interference for lifelong learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1179_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A simple but strong baseline for online continual learning: Repeated Augmented Rehearsal](https://arxiv.org/abs/2209.13917) | 2022 | NeurIPS | A | A&#42; | Conflict | curated_label |
 | [Balancing stability and plasticity through advanced null space in continual learning](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/2753_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -199,8 +204,3 @@
 | [Flattening sharpness for dynamic gradient projection memory benefits continual learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/9b16759a62899465ab21e2e79d2ef75c-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Formalizing the Generalization-Forgetting Trade-off in Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/901797aebf0b23ecbab534d61ad33bb1-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Generalized and Incremental Few-Shot Learning by Explicit Learning and Calibration without Forgetting](https://openaccess.thecvf.com/content/ICCV2021/html/Kukleva_Generalized_and_Incremental_Few-Shot_Learning_by_Explicit_Learning_and_Calibration_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [GP-Tree: A Gaussian Process Classifier for Few-Shot Incremental Learning](https://proceedings.mlr.press/v139/achituve21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Gradient-based editing of memory examples for online task-free continual learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/f45a1078feb35de77d26b3f7a52ef502-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Gradient Regularized Contrastive Learning for Continual Domain Adaptation](https://arxiv.org/abs/2007.12942) | 2021 | AAAI | A | A&#42; | Conflict | curated_label |
-| [Gradient Regularized Contrastive Learning for Continual Domain Adaptation](https://arxiv.org/abs/2103.12294) | 2021 | AAAI | A | A&#42; | Conflict | curated_label |
-| [How well does self-supervised pre-training perform with streaming data?](https://arxiv.org/abs/2104.12081) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |

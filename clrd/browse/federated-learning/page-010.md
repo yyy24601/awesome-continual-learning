@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [TIP: Resisting Gradient Inversion via Targeted Interpretable Perturbation in Federated Learning](https://arxiv.org/abs/2602.11633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TITAN-FedAnil+: Trust-Based Adaptive Blockchain Federated Learning for Resource-Constrained Intelligent Enterprises](https://arxiv.org/abs/2606.04388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TL++: Accuracy and Privacy Preserving Traversal Learning for Distributed Intelligent Systems](https://arxiv.org/abs/2606.25627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TOFD: Target-Oriented Feature Decoupling against Poisoning Attacks in Split Federated Learning](https://arxiv.org/abs/2608.07274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tokenized Reward Systems for Federated Learning: The Privacy vs. Fairness Tradeoff](https://arxiv.org/abs/2611.16065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [A Survey of Model Extraction Attacks and Defenses in Distributed Computing Environments](https://arxiv.org/abs/2502.16065) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A survey on Clustered Federated Learning: Taxonomy, Analysis and Applications](https://arxiv.org/abs/2501.17512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey on Federated Fine-tuning of Large Language Models](https://arxiv.org/abs/2503.12016) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey on Federated Learning in Human Sensing](https://arxiv.org/abs/2501.04000) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Survey on Parameter-Efficient Fine-Tuning for Foundation Models in Federated Learning](https://arxiv.org/abs/2504.21099) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

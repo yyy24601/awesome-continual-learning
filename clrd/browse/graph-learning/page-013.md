@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Topology-Aware PAC-Bayesian Generalization Analysis for Graph Neural Networks](https://arxiv.org/abs/2604.10553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topology-Aware Query Selection for Surgical Instrument Instance Segmentation](https://arxiv.org/abs/2608.11607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Aware Reasoning over Incomplete Knowledge Graph with Graph-Based Soft Prompting](https://arxiv.org/abs/2604.12503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-induced Operators Reveal Complementary Graph Representations without Training](https://arxiv.org/abs/2609.08152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TopoVST: Toward Topology-fidelitous Vessel Skeleton Tracking](https://arxiv.org/abs/2603.14909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +199,8 @@
 | [Graph Integrated Transformers for Community Detection in Social Networks](https://doi.org/10.1109/globecom59602.2025.11432441) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GraphNNK -- Graph Classification and Interpretability](https://doi.org/10.1109/telfor67910.2025.11314225) | 2025 | 33rd Telecommunications Forum (TELFOR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hardware-aware Graph Neural Networks prunning for embedded event-based vision](https://doi.org/10.23919/spa65537.2025.11215154) | 2025 | Signal Processing: Algorithms, Architectures, Arrangements, and Applications (SPA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Improved FedProx-TinyViT Model for Low-Voltage Distribution Area Topology Identification Under Smart Meter Voltage-Related Data](https://doi.org/10.64972/dea.2025.v4i4.3942d:17-29) | 2025 | Data Engineering and Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Machine learning pipeline for identifying tracks of muons and hadrons at GRAPES-3 muon telescope](https://doi.org/10.22323/1.501.0410) | 2025 | Proceedings of 39th International Cosmic Ray Conference — PoS(ICRC2025) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The Deep Learning Cosmic Ray Energy Reconstruction Pipeline for the GRAPES-3 Experiment](https://doi.org/10.22323/1.501.0383) | 2025 | Proceedings of 39th International Cosmic Ray Conference — PoS(ICRC2025) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Graph Neural Network Approach for Solving the Ranked Assignment Problem in Multi-Object Tracking](https://doi.org/10.1109/iv55156.2024.10588674) | 2024 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Graph Neural Network Model for Real-Time Gesture Recognition Based on sEMG Signals](https://doi.org/10.1109/embc53108.2024.10781990) | 2024 | 46th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC) | — | — | Metadata verified | metadata_api |

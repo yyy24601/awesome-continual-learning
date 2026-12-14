@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Synthetic Cardiac MRI Image Generation using Deep Generative Models](https://arxiv.org/abs/2603.24764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SynthHair: Leveraging MetaHumans for a High-Quality 4K Hair Matting Dataset](https://arxiv.org/abs/2611.35303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SynWeaver: Website-Prior Task and Trajectory Co-Synthesis for Web Agents](https://arxiv.org/abs/2608.12429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Systematic Morphometric Brain Autoencoding for Representation Learning in Neurodegenerative Diseases](https://arxiv.org/abs/2610.37074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [AutoForge: Automated Environment Synthesis for Agentic Reinforcement Learning](https://arxiv.org/abs/2512.22857) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Autonomous Structural Memory Manipulation for Large Language Models Using Hierarchical Embedding Augmentation](https://arxiv.org/abs/2501.14119) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balanced Hyperbolic Embeddings Are Natural Out-of-Distribution Detectors](https://arxiv.org/abs/2506.10146) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BatStyler: Advancing Multi-category Style Generation for Source-free Domain Generalization](https://arxiv.org/abs/2501.01109) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

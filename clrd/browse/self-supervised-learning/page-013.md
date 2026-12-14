@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [MuQ: Self-Supervised Music Representation Learning with Mel Residual Vector Quantization](https://arxiv.org/abs/2501.01108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NanoHTNet: Nano Human Topology Network for Efficient 3D Human Pose Estimation](https://doi.org/10.1109/tip.2025.3608662.) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [neuro2voc: Decoding Vocalizations from Neural Activity](https://arxiv.org/abs/2502.07800) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Noise-Robust Target-Speaker Voice Activity Detection Through Self-Supervised Pretraining](https://arxiv.org/abs/2501.03184) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -63,6 +62,7 @@
 | [A Comprehensive Analysis of Tokenization and Self-Supervised Learning in End-to-End Automatic Speech Recognition applied on French Language](https://doi.org/10.23919/eusipco63174.2024.10715397) | 2024 | 32nd European Signal Processing Conference (EUSIPCO) | — | — | Metadata verified | metadata_api |
 | [A General Framework for Generative Self-supervised Learning in Non-invasive Estimation of Physiological Parameters Using Photoplethysmography](https://doi.org/10.1016/j.bspc.2024.106788) | 2024 | Biomedical Signal Processing and Control | — | — | Metadata verified | metadata_api |
 | [Demonstrating and Reducing Shortcuts in Vision-Language Representation Learning](https://arxiv.org/abs/2402.17510) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ID and Graph View Contrastive Learning with Multi-View Attention Fusion for Sequential Recommendation](https://doi.org/10.1109/bigdata62323.2024.10825602) | 2024 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [KDMCSE: Knowledge Distillation Multimodal Sentence Embeddings with Adaptive Angular margin Contrastive Learning](https://arxiv.org/abs/2403.17486) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Grained Contrast for Data-Efficient Unsupervised Representation Learning](https://arxiv.org/abs/2407.02014) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Point Cloud Matters: Rethinking the Impact of Different Observation Spaces on Robot Learning](https://arxiv.org/abs/2402.02500) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

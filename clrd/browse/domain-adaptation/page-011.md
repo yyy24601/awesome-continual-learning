@@ -4,7 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [ImMimic: Cross-Domain Imitation from Human Videos via Mapping and Interpolation](https://arxiv.org/abs/2509.10952) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Impact of domain adaptation in deep learning for medical image classifications](https://doi.org/10.1109/smc58881.2025.11342637) | 2025 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Importance-Weighted Domain Adaptation for Sound Source Tracking](https://arxiv.org/abs/2509.13215) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Active Learning for Melody Estimation by Disentangling Uncertainties](https://arxiv.org/abs/2509.17375) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Anomalous Sound Detection with Attribute-aware Representation from Domain-adaptive Pre-training](https://arxiv.org/abs/2509.12845) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

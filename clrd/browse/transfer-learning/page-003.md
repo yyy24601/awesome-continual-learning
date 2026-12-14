@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Self-Reflection: An Execute-Distill-Verify Framework for Agentic Experience Learning](https://arxiv.org/abs/2606.24428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Single-Source Cognitive Taskonomy:Multi-Source Task Relations through fMRI Transfer Learning](https://arxiv.org/abs/2606.26279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Source-Level Transfer: Sample-Level Learning for High-Dimensional Quantile Regression](https://arxiv.org/abs/2610.09722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Log-Linear Frontier: Pre-Asymptotic Analysis of Finite-Budget Neural Scaling Laws](https://arxiv.org/abs/2611.13534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [EduPluginBench: Executable Assurance for AI-Generated Educational Plugins](https://arxiv.org/abs/2608.00739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effective-dimension estimation of a minimal turbulent channel flow via IRMAE-WD](https://arxiv.org/abs/2611.25631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Data Selection for Multimodal Models via Incremental Optimization Utility](https://doi.org/10.1145/3767308.3836581) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient, Equivariant Predictions of Distributed Charge Models](https://arxiv.org/abs/2602.07234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

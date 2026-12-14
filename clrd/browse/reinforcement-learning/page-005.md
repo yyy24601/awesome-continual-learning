@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CANDOR: Contrastive Self-Denoising Rewards for Label-Free Text-to-Image Post-Training](https://arxiv.org/abs/2611.25457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Hindsight Critics Guide Delayed Actors?](https://arxiv.org/abs/2611.11863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Optimal Transport Improve Federated Inverse Reinforcement Learning?](https://arxiv.org/abs/2601.00309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cantelli Constrained Policy Optimization](https://arxiv.org/abs/2601.22993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Thinking Models Think to Detect Hateful Memes?](https://doi.org/10.1145/3774905.3795465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can We Really Learn One Representation to Optimize All Rewards?](https://arxiv.org/abs/2602.11399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Capacity-constrained demand response in smart grids using deep reinforcement learning](https://arxiv.org/abs/2602.16525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAPER: Constrained and Procedural Reasoning for Robotic Scientific Experiments](https://arxiv.org/abs/2602.09367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Capturing Inter-Task Reinforcement Learning Dynamics for Adaptive Task-Sampling](https://arxiv.org/abs/2612.12802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Carbon-aware decentralized dynamic task offloading in MIMO-MEC networks via multi-agent reinforcement learning](https://arxiv.org/abs/2602.18797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Case-Guided Sequential Assay Planning in Drug Discovery](https://arxiv.org/abs/2601.14710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CausalGDP: Causality-Guided Diffusion Policies for Reinforcement Learning](https://arxiv.org/abs/2602.09207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causality-Guided Interpretable Policy Transfer](https://doi.org/10.17632/xhz4dr2sxw) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [CaveAgent: Transforming LLMs into Stateful Runtime Operators](https://arxiv.org/abs/2601.01569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CCCaption: Dual-Reward Reinforcement Learning for Complete and Correct Image Captioning](https://arxiv.org/abs/2602.21655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CDRL: A Reinforcement Learning Framework Inspired by Cerebellar Circuits and Dendritic Computational Strategies](https://arxiv.org/abs/2602.15367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [Detecting RLVR Training Data via Structural Convergence of Reasoning](https://arxiv.org/abs/2602.11792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Development and external validation of a reinforcement learning model for intraoperative mechanical ventilation: a retrospective multicohort study](https://doi.org/10.21203/rs.3.rs-11701099/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Development of a Collective Intelligence Framework for Optimising Demand and Supply-Side Smart Energy Management to Support Net-Zero Energy Outcomes in the Built Environment](https://doi.org/10.26190/unsworks/32653) | 2026 | UNSWorks (University of New South Wales, Sydney, Australia) | — | — | Metadata verified | metadata_api |
-| [DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping](https://arxiv.org/abs/2611.20273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DexOPD: Dual-Extrapolation On-Policy Distillation for Diffusion Models](https://arxiv.org/abs/2611.31969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [DFPO: Scaling Value Modeling via Distributional Flow towards Robust and Generalizable LLM Post-Training](https://arxiv.org/abs/2602.05890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DHEA-MECD: An Embodied Intelligence-Powered DRL Algorithm for AUV Tracking in Underwater Environments with High-Dimensional Features](https://arxiv.org/abs/2602.07947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dialogue Model Optimization via Agent Game and Adaptive Tree-based GRPO](https://arxiv.org/abs/2602.08533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dialogue Telemetry: Turn-Level Instrumentation for Autonomous Information Gathering](https://arxiv.org/abs/2601.09570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DICE: Diffusion Large Language Models Excel at Generating CUDA Kernels](https://arxiv.org/abs/2602.11715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Differentiable Maximum Likelihood Noise Estimation for Quantum Error Correction](https://arxiv.org/abs/2602.19722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Differential Voting: Loss Functions For Axiomatically Diverse Aggregation of Heterogeneous Preferences](https://arxiv.org/abs/2601.18824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Differentiated Pickup Point Offering for Emission Reduction in Last-Mile Delivery](https://arxiv.org/abs/2601.14196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DiffuReason: Bridging Latent Reasoning and Generative Refinement for Sequential Recommendation](https://arxiv.org/abs/2602.09744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diffusion Model-based Reinforcement Learning for Version Age of Information Scheduling: Average and Tail-Risk-Sensitive Control](https://arxiv.org/abs/2601.18069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diffusion Modulation via Environment Mechanism Modeling for Planning](https://arxiv.org/abs/2602.20422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

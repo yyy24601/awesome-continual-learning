@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Realized Volatility Forecasting for New Issues and Spin-Offs using Multi-Source Transfer Learning](https://arxiv.org/abs/2503.12648) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReasonBridge: Efficient Reasoning Transfer from Closed to Open-Source Language Models](https://arxiv.org/abs/2506.22865) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Twinning for Hybrid Control of Flapping-Wing Drones](https://arxiv.org/abs/2505.18201) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relation-Aware Graph Foundation Model](https://arxiv.org/abs/2505.12027) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,6 +190,7 @@
 | [Graph Attention Convolutional U-NET: A Semantic Segmentation Model for Identifying Flooded Areas](https://doi.org/10.1109/iecon55916.2024.10905482) | 2024 | IECON  - 50th Annual Conference of the IEEE Industrial Electronics Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GraphControl: Adding Conditional Control to Universal Graph Pre-trained Models for Graph Domain Transfer Learning](https://doi.org/10.1145/3589334.3645439) | 2024 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [How and why does deep ensemble coupled with transfer learning increase performance in bipolar disorder and schizophrenia classification?](https://doi.org/10.1109/isbi56570.2024.10635777) | 2024 | IEEE International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Image resolution enhancement for advanced semiconductor nodes](https://doi.org/10.1117/12.3011239) | 2024 | Metrology, Inspection, and Process Control XXXVIII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving Pretrained YAMNet for Enhanced Speech Command Detection via Transfer Learning](https://doi.org/10.1109/ictis62692.2024.10894266) | 2024 | International Conference on Telecommunications and Intelligent Systems (ICTIS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Leveraging systems&#x27; non-linearity to tackle the scarcity of data in the design of Intelligent Fault Diagnosis Systems](https://doi.org/10.1007/s11071-024-09864-6) | 2024 | Nonlinear Dynamics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Parameter-Efficient Fine-Tuning of Large Pretrained Models for Instance Segmentation Tasks](https://doi.org/10.3390/make6040133) | 2024 | Machine Learning and Knowledge Extraction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

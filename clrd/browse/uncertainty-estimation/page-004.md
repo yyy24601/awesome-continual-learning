@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Conformal Robust Set Estimation](https://arxiv.org/abs/2604.18441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ConformalShift: Targeted Event Reordering Against Adaptive ECG Monitoring](https://arxiv.org/abs/2608.03628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Structure Optimisation under a Matched Guarantee](https://arxiv.org/abs/2612.00622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Tradeoffs: Operational Profiles Beyond Coverage](https://arxiv.org/abs/2602.18045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Uncertainty Calibration for 3D Gaussian Splatting](https://arxiv.org/abs/2612.15426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Epistemic Filtering and Collective Hallucination: A Jury Theorem for Confidence-Calibrated Agents](https://arxiv.org/abs/2602.22413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Epistemic Uncertainty Is Not the Reducible Kind](https://arxiv.org/abs/2606.12646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E-QRGMM: Efficient Generative Metamodeling for Covariate-Dependent Uncertainty Quantification](https://arxiv.org/abs/2601.19256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Error Aware Distribution Prediction for Lightweight Implicit Neural Representations](https://arxiv.org/abs/2607.10068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimating Semantic Ambiguity via Gaussian Context Distributions for VLM-Driven Traversability Analysis](https://arxiv.org/abs/2609.08583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

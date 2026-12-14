@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AC2L-GAD: Active Counterfactual Contrastive Learning for Graph Anomaly Detection](https://arxiv.org/abs/2601.21171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Cautionary Tale of Self-Supervised Learning for Imaging Biomarkers: Alzheimer&#x27;s Disease Case Study](https://arxiv.org/abs/2601.16467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accurate Interpolation of Ambient Noise Empirical Green&#x27;s Functions by Denoising Diffusion Probabilistic Model and Implicit Neural Representation](https://doi.org/10.1093/gji/ggag489) | 2026 | Geophysical Journal International | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ACDC: Adaptive Curriculum Planning with Dynamic Contrastive Control for Goal-Conditioned Reinforcement Learning in Robotic Manipulation](https://arxiv.org/abs/2603.02104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Achieving Fine-grained Cross-modal Understanding through Brain-inspired Hierarchical Representation Learning](https://arxiv.org/abs/2601.01339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ACL: Aligned Contrastive Learning Improves BERT and Multi-exit BERT Fine-tuning](https://arxiv.org/abs/2602.03563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Comparative Study of Pretrained Transformer Models for Quranic ASR: Speech Representations, Label Formats, and Dataset Composition](https://arxiv.org/abs/2606.19747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Comparison of SSL-Based Feature Extractors and Back-End Classifiers for Spoofing Detection: A Multi-Corpus Training and Cross-Linguistic Analysis](https://doi.org/10.21437/odyssey.2026-39) | 2026 | Odyssey | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [BioME: A Resource-Efficient Bioacoustic Foundational Model for IoT Applications](https://arxiv.org/abs/2602.09970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology](https://doi.org/10.5445/ir/1000198476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BIPCL: Bilateral Intent-Enhanced Sequential Recommendation via Embedding Perturbation Contrastive Learning](https://arxiv.org/abs/2604.02833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bi-semantic Chemical Embedder for Joint Representation Learning of SMILES and Natural Language](https://arxiv.org/abs/2608.03855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BiTimeCrossNet: Time-Aware Self-Supervised Learning for Pediatric Sleep](https://arxiv.org/abs/2602.02769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BLARM: Animating 3D Objects from Video via Blending Latent Rigid Motion Primitives](https://arxiv.org/abs/2608.31113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bootstrap Your Own AV-Proxies: Adaptive Contrastive and Prototype Learning for Audio-Visual Segmentation](https://arxiv.org/abs/2611.09191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bottleneck Transformer-Based Approach for Improved Automatic STOI Score Prediction](https://arxiv.org/abs/2602.15484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

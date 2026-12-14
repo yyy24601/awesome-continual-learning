@@ -4,11 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Implicit Q-Learning and SARSA: Liberating Policy Control from Step-Size Calibration](https://arxiv.org/abs/2601.18907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Data and Reward Design for Scientific Reasoning in Large Language Models](https://arxiv.org/abs/2602.08321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving HPC Code Generation Capability of LLMs via Online Reinforcement Learning with Real-Machine Benchmark Rewards](https://arxiv.org/abs/2602.12049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Imitation Policies for Multi-Phase Tasks through Residual Learning Allocation](https://arxiv.org/abs/2611.25320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Low-Resource Machine Translation via Round-Trip Reinforcement Learning](https://arxiv.org/abs/2601.12535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Parametric Knowledge Access in Reasoning Language Models](https://arxiv.org/abs/2602.22193) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Text-to-Image Generation with Intrinsic Self-Confidence Rewards](https://arxiv.org/abs/2603.00918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incentivizing Cardiologist-Like Reasoning in MLLMs for Interpretable Echocardiographic Diagnosis](https://arxiv.org/abs/2601.08440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incentivizing In-depth Reasoning over Long Contexts with Process Advantage Shaping](https://arxiv.org/abs/2601.12465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In-Context Autonomous Network Incident Response: An End-to-End Large Language Model Agent Approach](https://arxiv.org/abs/2602.13156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Context Function Learning in Large Language Models](https://arxiv.org/abs/2602.11863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Context Planning with Latent Temporal Abstractions](https://arxiv.org/abs/2602.18694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Context Reinforcement Learning through Bayesian Fusion of Context and Value Prior](https://arxiv.org/abs/2601.03015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -17,13 +20,10 @@
 | [Indic-Task Gains and Regressions after Reinforcement Learning](https://arxiv.org/abs/2611.16228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inequality in Congestion Games with Learning Agents](https://arxiv.org/abs/2601.20578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inferring Causal Graph Temporal Logic Formulas to Expedite Reinforcement Learning in Temporally Extended Tasks](https://arxiv.org/abs/2601.02666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InfiniteWeb: Scalable Web Environment Synthesis for GUI Agent Training](https://arxiv.org/abs/2601.04126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Influence Guided Sampling for Domain Adaptation of Text Retrievers](https://arxiv.org/abs/2601.21759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Infrastructure-Based Multi-Agent Reinforcement Learning with Attention for Highway Ramp Merging](https://arxiv.org/abs/2611.20078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Innovator-VL: A Multimodal Large Language Model for Scientific Discovery](https://arxiv.org/abs/2601.19325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inside Out: Evolving User-Centric Core Memory Trees for Long-Term Personalized Dialogue Systems](https://arxiv.org/abs/2601.05171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Institutional AI: A Governance Framework for Distributional AGI Safety](https://arxiv.org/abs/2601.10599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrated Sensing and Communication for Segmented Waveguide-Enabled Pinching Antenna Systems](https://arxiv.org/abs/2601.20658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrated Sensing and Communication for Segmented Waveguide-Enabled Pinching Antenna Systems](https://doi.org/10.1109/tvt.2026.3742761) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Integrating Action Prefix Prediction and Alignment Across Modalities for Multimodal Reinforcement Learning](https://arxiv.org/abs/2611.13782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating LTL Constraints into PPO for Safe Reinforcement Learning](https://arxiv.org/abs/2603.01292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Multi-Armed Bandit, Active Learning, and Distributed Computing for Scalable Optimization](https://arxiv.org/abs/2601.00615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

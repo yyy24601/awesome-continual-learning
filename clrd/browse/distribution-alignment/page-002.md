@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AlignMamba-2: Enhancing Multimodal Fusion and Sentiment Analysis with Modality-Aware Mamba](https://doi.org/10.1016/j.patcog.2026.113517) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BCMDA: Bidirectional Correlation Maps Domain Adaptation for Mixed Domain Semi-Supervised Medical Image Segmentation](https://doi.org/10.1016/j.neunet.2026.108877) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Mapping : Domain-Invariant Representations via Spectral Embedding of Optimal Transport Plans](https://doi.org/10.1109/icassp55912.2026.11462413) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Characterizing the Feature Space Transformations Produced by Genetic Programming Using the Optimal Transport Dataset Distance](https://doi.org/10.1109/tevc.2025.3568748) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
@@ -14,6 +15,8 @@
 | [FAFN: Feature alignment and filtering network for fine-grained few-shot image classification](https://doi.org/10.1016/j.patcog.2026.114386) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Graph-Loc: Robust Graph-Based LiDAR Pose Tracking with Compact Structural Map Priors under Low Observability and Occlusion](https://doi.org/10.1109/tase.2026.3736380) | 2026 | IEEE Transactions on Automation Science and Engineering | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HA2F: Dual-module Collaboration-Guided Hierarchical Adaptive Aggregation Framework for Remote Sensing Change Detection](https://doi.org/10.1109/tgrs.2025.3650706) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Identifying common backbones of interactions underlying food webs via non-deterministic alignments](https://doi.org/10.1109/icassp55912.2026.11462837) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [InstanceRSR: Real-World Super-Resolution via Instance-Aware Representation Alignment](https://doi.org/10.1109/icassp55912.2026.11462690) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimal Transport-Based Distributional Pairing in Transfer Multiobjective Optimization](https://doi.org/10.1109/tevc.2025.3624132) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
 | [Sensor array and camera fusion via unbalanced optimal transport for 3D source localization](https://doi.org/10.1109/icassp55912.2026.11461674) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sinkhorn-CPD: Robust point cloud registration via unbalanced entropic optimal transport](https://doi.org/10.1016/j.cad.2026.104104) | 2026 | Computer-Aided Design | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Banach Control Barrier Functions for Large-Scale Swarm Control](https://arxiv.org/abs/2602.05011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BARQ: Balanced Codebook Refinement for Low-Bit LLM Quantization](https://arxiv.org/abs/2610.04490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Barron Optimal Transport I: Generative Modeling](https://arxiv.org/abs/2610.10875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Barycenters in Disintegrated optimal transport](https://arxiv.org/abs/2601.14928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Barycentric Projections of Optimal Transport Plans on Riemannian Manifolds](https://arxiv.org/abs/2606.07926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Barycentric Weak Inner-Product Gromov-Wasserstein](https://arxiv.org/abs/2608.25145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CORP: Closed-Form One-shot Representation-Preserving Structured Pruning](https://arxiv.org/abs/2602.05243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Correlation-Aware Reconstruction for Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2610.15250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Correlation-Aware Structured Pruning for Large Language Models](https://arxiv.org/abs/2609.22131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [COSMOS: Model-Agnostic Personalized Federated Learning with Clustered Server Models and Pseudo-Label-Only Communication](https://arxiv.org/abs/2605.11165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [C-PTQ: Fisher-weighted Channel-wise Sensitivity for Post-training Quantization of MLLMs](https://arxiv.org/abs/2607.21076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRAD: Class-wise Reliability-Aware Distillation for Decentralized Heterogeneous Federated Learning](https://arxiv.org/abs/2609.00446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRIP: Channel Level Representation Injection for Personalized One-Shot Federated Learning](https://arxiv.org/abs/2608.02222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Escaping the Procrustean Bed: Groupwise Orthogonal Connectors for Audio-Language Models](https://arxiv.org/abs/2607.06014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E-SMAD: A Simple yet Effective Ensemble of Student Models for Adversarial Defense](https://arxiv.org/abs/2611.41272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ESTS at WMT26: Routing-Informed Expert Pruning for Model Compression](https://arxiv.org/abs/2609.12310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Explainable AI Attribution Methods in Neural Machine Translation via Attention-Guided Knowledge Distillation](https://doi.org/10.1017/nlp.2026.10028) | 2026 | Natural Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Evaluation of Model Compression Techniques for Deploying Machine Learning in Resource-Constrained Environments](https://doi.org/10.61453/jods.v20260409) | 2026 | Journal of Data Sciences | — | — | Metadata verified | metadata_api |
-| [EVA-Net: Subject-Independent EEG Motor Decoding with Video-Derived Motor Priors](https://arxiv.org/abs/2606.01884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EviSlide-MIL: Multi-Query Pooling and Shared Prediction for Class-Incremental Whole-Slide Image Classification](https://arxiv.org/abs/2611.23212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

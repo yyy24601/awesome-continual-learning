@@ -82,6 +82,7 @@
 | [Hierarchical Reinforcement Learning for Sparse-Reward Search in Commutative Algebra](https://proceedings.mlr.press/v306/butbaia26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Hybrid Graph Learning Reconstructs Global Ocean Oxygen Spatiotemporal Changes](https://doi.org/10.1145/3770855.3818938) | 2026 | KDD | — | A&#42; | Metadata verified | metadata_api |
 | [Identifying and Correcting Label Noise for Robust GNNs via Influence Contradiction](https://proceedings.mlr.press/v306/ju26c.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Incident-Guided Spatiotemporal Traffic Forecasting](https://doi.org/10.1145/3770854.3780215) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Inductive Subgraphs as Shortcuts: Causal Disentanglement for Heterophilic Graph Learning](https://doi.org/10.1145/3805712.3809673) | 2026 | SIGIR | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Invariant-Stratified Propagation for Expressive Graph Neural Networks](https://doi.org/10.1145/3770855.3818116) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Is Fixing Schema Graphs Necessary? Full-Resolution Graph Structure Learning for Relational Deep Learning](https://proceedings.mlr.press/v306/huang26ax.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Adaptive Sampling Towards Fast Graph Representation Learning](https://proceedings.neurips.cc/paper_files/paper/2018/hash/01eee509ee2f68dc6014898c309e86bf-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Contextual Graph Markov Model: A Deep and Generative Approach to Graph Processing](https://proceedings.mlr.press/v80/bacciu18a.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Diffusion Maps for Textual Network Embedding](https://proceedings.neurips.cc/paper_files/paper/2018/hash/211a7a84d3d5ce4d80347da11e0c85ed-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Factorizable Net: An Efficient Subgraph-based Framework for Scene Graph Generation](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Yikang_LI_Factorizable_Net_An_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |

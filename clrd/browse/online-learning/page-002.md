@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Limits of Differential Privacy in Online Learning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/77fa8253adfc8b33209639f3e9985741-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Tilting the Odds at the Lottery: the Interplay of Overparameterisation and Curricula in Neural Networks](https://proceedings.mlr.press/v235/mannelli24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Truly No-Regret Learning in Constrained MDPs](https://proceedings.mlr.press/v235/muller24b.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Understanding Adam Optimizer via Online Learning of Updates: Adam is FTRL in Disguise](https://proceedings.mlr.press/v235/ahn24b.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Continuous Latent Contexts Enable Efficient Online Learning in Transformers](https://arxiv.org/abs/2605.09867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continuous-time Online Learning via Mean-Field Neural Networks: Regret Analysis in Diffusion Environments](https://arxiv.org/abs/2604.10958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Control of Linear Dynamical Systems with Operational Constraints](https://arxiv.org/abs/2611.10214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cooperative Learning of Shared Latent Dynamics for Distributed Online Optimization](https://arxiv.org/abs/2611.15953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

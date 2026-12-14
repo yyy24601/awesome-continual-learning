@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bridging Cognitive Neuroscience and Graph Intelligence: Hippocampus-Inspired Multi-View Hypergraph Learning for Web Finance Fraud](https://doi.org/10.1145/3774904.3792979) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Bridging Local and Global Knowledge Gap: An LLM Augmented Dual-Scale Graph Learning Framework for Joint Information Extraction](https://arxiv.org/abs/2612.13115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Bridging Semantics and Structure: A Theoretically Grounded Framework for Link Prediction on TAGs](https://arxiv.org/abs/2610.40192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Sequence and Graph Structure for Epigenetic Age Prediction](https://arxiv.org/abs/2605.10541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Broken neural scaling laws in materials science](https://doi.org/10.1103/wv8r-7zr1) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [DeNA-SGN: Deterministic Neighborhood Aggregation for Verified Spiking Graph Inference](https://arxiv.org/abs/2611.14775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DepTGL: A Parallel Framework for Memory-based TGNN Training with Adaptive Temporal Data Dependency Management](https://arxiv.org/abs/2608.16305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DermKG: A Concept-Centric Knowledge Graph for Interpretable Skin Disease Diagnosis from Dermatological Morphology](https://arxiv.org/abs/2611.27283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Design and Over-the-Air Evaluation of a Digital Twin-Driven Site-Specific Neural Receiver for 5G NR on NVIDIA DGX Spark](https://arxiv.org/abs/2611.13490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Designing Active Tether-Net Systems for Space Debris Capture with Graph-Learning-Aided Mixed-Combinatorial Optimization](https://doi.org/10.2514/6.2026-4804) | 2026 | AIAA AVIATION  Forum | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
