@@ -63,7 +63,7 @@
 | [Orthogonal inference for machine learning forecasts](https://arxiv.org/abs/2611.33187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Outlier-robust Autocovariance Least Square Estimation via Iteratively Reweighted Least Square](https://arxiv.org/abs/2603.08158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Outlier-robust nonsmooth stochastic optimization](https://doi.org/10.23952/jnva.10.2026.2.02) | 2026 | Journal of Nonlinear and Variational Analysis | — | — | Metadata verified | metadata_api |
-| [Out-of-Distribution Radar Detection with Complex VAEs: Theory, Whitening, and ANMF Fusion](https://arxiv.org/abs/2601.18677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Out-of-Distribution Radar Detection with Complex VAEs: Theory, Whitening, and ANMF Fusion](https://doi.org/10.1109/tsp.2026.3735439) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Panel Flow Matching: A Generative Approach to Learning Distributions of Longitudinal Data](https://arxiv.org/abs/2606.29105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Panel Quantile Regression with Common Shocks](https://arxiv.org/abs/2602.19201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter Estimation for Diffusive Stochastic Master Equations in Continuously Observed Quantum Systems](https://arxiv.org/abs/2609.10291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

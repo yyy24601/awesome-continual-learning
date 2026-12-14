@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Kinetic Mean-Field Planning via Schrödinger Bridges: Existence, Penalization, and Consistency Bounds](https://arxiv.org/abs/2610.28924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [K-MaT: Knowledge-Anchored Manifold Transport for Cross-Modal Prompt Learning in Medical Imaging](https://arxiv.org/abs/2603.06340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [$L^1$ stability of the entropy power inequality in $\mathbb{R}^d$ without moment assumptions](https://arxiv.org/abs/2611.27790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Label-Free Performance Estimation of Deep Learning Based Radar Detectors in Time-Varying Environments](https://arxiv.org/abs/2611.01407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LAB-Tab: LLM-Augmented Bayesian Network Adaptation for Few-Shot Tabular Generation](https://arxiv.org/abs/2608.01879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lagrangian Flow Matching: A Least-Action Framework for Principled Path Design](https://arxiv.org/abs/2605.15419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [OmniColor: A Unified Framework for Multi-modal Lineart Colorization](https://arxiv.org/abs/2603.27531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniMeld: Enhancing Audio-Visual Understanding via Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.33861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OMRF-Rehab: Ordinal Minimal Repair Fields for Multimodal Rehabilitation Assessment](https://doi.org/10.1145/3862739.3863279) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
-| [On a discrete max-plus transportation problem](https://arxiv.org/abs/2602.20136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On a family of one-dimensional oscillation inequalities](https://arxiv.org/abs/2608.04639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On cost-induced Santaló-type inequalities in Polish measure spaces](https://arxiv.org/abs/2609.01460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

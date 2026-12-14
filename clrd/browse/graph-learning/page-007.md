@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GRAFT: Graphlet-Triggered Backdoor Attack on GNN-Based Hardware Security Systems](https://arxiv.org/abs/2606.10163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraIP: A Benchmarking Framework For Neural Graph Inverse Problems](https://arxiv.org/abs/2601.18917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraLagGS: Physics-Aware Graph Lagrangian Dynamics for Predictive 3D Gaussian Splatting](https://arxiv.org/abs/2612.06543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph4BiLO: Graph Neural Network Approximation for Bilevel Mixed-Integer Linear Optimization](https://arxiv.org/abs/2608.30103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Adaptive Horseshoe for Compositional Regression](https://arxiv.org/abs/2608.17858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Additive Models disentangling feature, topology, and interactions](https://arxiv.org/abs/2610.20662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Alignment Topology as an Inductive Bias for Grounding Detection](https://arxiv.org/abs/2605.22963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphAllocBench: A Flexible Benchmark for Preference-Conditioned Multi-Objective Policy Learning](https://arxiv.org/abs/2601.20753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Hybrid DeepXAI Fusion Network for Interpretable Big Data Analytics and Secure Cloud Decision-Making Systems](https://doi.org/10.1142/s0218213026400154) | 2026 | International Journal on Artificial Intelligence Tools | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hybrid spatial-temporal graph neural network Powered NDTs:Towards Next-Gen Smart Infrastructure Twins](https://arxiv.org/abs/2608.08306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyGRAIL: Cost-Aware and Evidence-Grounded Scientific Hypothesis Discovery over Knowledge Graphs](https://arxiv.org/abs/2609.02056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hyperbolic Graph Neural Networks Under the Microscope: The Role of Geometry-Task Alignment](https://arxiv.org/abs/2602.01828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hyperbolic Graph Representation Learning: Embed in One Metric, Optimize with Another](https://arxiv.org/abs/2610.06745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hyperbolic Graph Representation Learning for Differential Diagnosis on Biomedical Knowledge Graphs](https://arxiv.org/abs/2609.18481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hyper-Dimensional Fingerprints as Molecular Representations](https://arxiv.org/abs/2604.27810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hyperparameter Transfer in Graph Neural Networks](https://arxiv.org/abs/2607.05017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Lessons from Skill Development Programs -- Livelihood College of Dhamtari](https://doi.org/10.1007/978-3-031-80829-6_13) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LightSplit: Practical Privacy-Preserving Split Learning via Orthogonal Projections (Full Version)](https://arxiv.org/abs/2605.13265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM as Graph Kernel: Rethinking Message Passing on Text-Rich Graphs](https://arxiv.org/abs/2603.14937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Global Games and Network Common Learning](https://arxiv.org/abs/2607.28821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -39,11 +40,10 @@
 | [On the Information Bottleneck for Ergodic Finite-State Markov Chains: Stationary Approximation and Asymptotic Optimality](https://arxiv.org/abs/2610.25952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Information Bottleneck for Stable Variables](https://arxiv.org/abs/2610.08007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Opening the Black Box of Classifier-Free Guidance via Information Bottleneck](https://arxiv.org/abs/2610.13369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OPE: Overcoming Information Saturation in Parallel Thinking via Outline-Guided Path Exploration](https://arxiv.org/abs/2602.08344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Operational Indirect Rate-Distortion Functions for Classification Tasks](https://arxiv.org/abs/2611.07946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OPRD: On-Policy Representation Distillation](https://arxiv.org/abs/2606.06021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Multitask Representations Under a Rate Constraint: An Information Bottleneck Analysis](https://arxiv.org/abs/2610.30493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing EEG Graph Structure for Seizure Detection: An Information Bottleneck and Self-Supervised Learning Approach](https://arxiv.org/abs/2604.01595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimizing EEG Graph Structure for Seizure Detection: An Information Bottleneck and Self-Supervised Learning Approach](https://doi.org/10.1109/ichi69079.2026.00035) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [OVA-IB: One vs All Information Bottleneck for Multi-Modal Alignment](https://arxiv.org/abs/2605.29900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Persistent Information Surviving Reinitialization in an Untrained Neural Network](https://doi.org/10.5281/zenodo.23748959) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Physics-Guided Policy Optimization with Self-Distillation](https://arxiv.org/abs/2606.03620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -57,6 +57,7 @@
 | [MambAdapter: Lightweight Mamba-Based Adapters for Parameter-Efficient Transfer Learning in Speech and Audio](https://doi.org/10.21437/interspeech.2026-1522) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MC-PanDA++: Simpler, Stronger, and More Robust Domain-Adaptive Panoptic Segmentation](https://doi.org/10.1007/s11263-026-03046-0) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Merging the Knowledge of LLMs for Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2026-2561) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Physics-Informed WiFi Sensing for Robust 3D Human Pose Estimation in Mobile and Cross-Environment Settings](https://doi.org/10.1109/tmc.2026.3759463) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Source-Free Domain Adaptation with Vision-Language Prior](https://doi.org/10.1007/s11263-026-03023-7) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unknown-aware Dual-temperature Open-set Contrastive Graph Domain Adaptation](https://doi.org/10.1109/tpami.2026.3759479) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Batch Learning: Global Awareness Enhanced Domain Adaptation](https://doi.org/10.1109/tpami.2025.3541207) | 2025 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -105,6 +106,8 @@
 | [Motion Artifact-Aware Self-Supervised Representation Learning for 3D Brain MRI Motion Artifact Reduction](https://doi.org/10.1109/tmi.2026.3724112) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Open-Set Domain Adaptation via Free Boundary Optimal Transport With Support Control](https://doi.org/10.1109/tnnls.2026.3710193) | 2026 | TNNLS | B | — | Metadata verified | metadata_api |
 | [Open-set domain adaptation via unknown sample exploration for hyperspectral image classification](https://doi.org/10.1016/j.patcog.2026.114435) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [Optimizing Domain-Adaptive Self-Supervised Learning for Clinical Voice-Based Disease Classification](https://doi.org/10.1109/icassp55912.2026.11464028) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [PocketDVDNet: Realtime Video Denoising for Real Camera Noise](https://doi.org/10.1109/icassp55912.2026.11464998) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Prototypical multi-source graph contrastive domain adaptation](https://doi.org/10.1016/j.patcog.2026.114312) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [PSC-UDA: Point-cloud Structure Constrained Unsupervised Domain Adaptation for contour-based kidney segmentation](https://doi.org/10.1016/j.patcog.2026.114070) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Relaxed domain adaptation broad learning system for cross-domain classification](https://doi.org/10.1016/j.patcog.2026.114418) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [Adversarial Discriminative Domain Adaptation Transfer Learning for Bridge Damage Detection](https://doi.org/10.1142/s0219455426503335) | 2026 | International Journal of Structural Stability and Dynamics | — | — | Metadata verified | metadata_api |
 | [Adversarial Domain Adaptation Enables Knowledge Transfer Across Heterogeneous RNA-Seq Datasets](https://arxiv.org/abs/2603.08062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AEON: Unifying Video and 3D World Models](https://arxiv.org/abs/2610.28631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AeroGround: A Comprehensive Benchmark for Aerial-Ground Collaborative Reasoning](https://arxiv.org/abs/2608.14721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Fast and Scalable Transformer Pipeline for Binary Black Hole Detection](https://arxiv.org/abs/2609.00339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Formative Study of Brief Affective Text as a Complement to Wearable Sensing for Longitudinal Student Health Monitoring](https://doi.org/10.1145/3857988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Revisiting Pool-based Prompt Learning for Few-shot Class-incremental Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_Revisiting_Pool-based_Prompt_Learning_for_Few-shot_Class-incremental_Learning_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [RobIA: Robust Instance-aware Continual Test-time Adaptation for Deep Stereo](https://proceedings.neurips.cc/paper_files/paper/2025/hash/4241fec6e94221526b0a9b24828bb774-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Robot-R1: Reinforcement Learning for Enhanced Embodied Reasoning in Robotics](https://proceedings.neurips.cc/paper_files/paper/2025/hash/ec46d737282bb408e642ed883a145c40-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [SciLitLLM: How to Adapt LLMs for Scientific Literature Understanding](https://proceedings.iclr.cc/paper_files/paper/2025/hash/8cb240de90aa20207db944c6c88a7cc0-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [SD-LoRA: Scalable Decoupled Low-Rank Adaptation for Class Incremental Learning](https://proceedings.iclr.cc/paper_files/paper/2025/hash/92f43b1d33fae4aa1958f75317f0cec1-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Continual Test-time Adaptation for End-to-end Speech Recognition on Noisy Speech](https://arxiv.org/abs/2406.11064) | 2024 | EMNLP | B | A&#42; | Metadata verified | curated_label |
 | [Continuously Learning, Adapting, and Improving: A Dual-Process Approach to Autonomous Driving](https://proceedings.neurips.cc/paper_files/paper/2024/hash/df04a35d907e894d59d4eab1f92bc87b-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Convolutional Prompting meets Language Models for Continual Learning](https://openaccess.thecvf.com/content/CVPR2024/html/Roy_Convolutional_Prompting_meets_Language_Models_for_Continual_Learning_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [COPAL: Continual Pruning in Large Language Generative Models](https://proceedings.mlr.press/v235/malla24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [CorDA: Context-Oriented Decomposition Adaptation of Large Language Models for Task-Aware Parameter-Efficient Fine-tuning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/83f95bb0ac5046338ea2afe3390e9f4b-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

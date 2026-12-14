@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Continual Learning in Neural Networks with Embedding Regularization](https://arxiv.org/abs/1909.03742) | 2020 | Neurocomputing | C | — | Metadata verified | curated_label |
+| [Faster ILOD Incremental Learning for Object Detectors based on Faster RCNN](https://arxiv.org/abs/2003.03901) | 2020 | PRL | C | — | Metadata verified | curated_label |
+| [Incremental Learning for End-to-End Automatic Speech Recognition](https://doi.org/10.1109/asru51503.2021.9687910) | 2020 | ASRU | C | C | Metadata verified | curated_label |
+| [A Text Classification Framework for Simple and Effective Early Depression Detection Over Social Media Streams](https://doi.org/10.1016/j.eswa.2019.05.023) | 2019 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Lifelong Learning for Scene Recognition in Remote Sensing Images](https://ieeexplore.ieee.org/document/8662768/) | 2019 | IEEE Geoscience and Remote Sensing Letters | C | — | Candidate | curated_label |
+| [Addressing Expensive Multi-objective Games with Postponed Preference Articulation via Memetic Co-evolution](https://doi.org/10.1016/j.knosys.2018.05.012) | 2018 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Incremental On-Line Learning: A Review and Comparison of State of the Art Algorithms](https://doi.org/10.1016/j.neucom.2017.06.084) | 2018 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [Self-Refreshing Memory in Artificial Neural Networks: Learning Temporal Sequences without Catastrophic Forgetting](https://doi.org/10.1080/09540090412331271199) | 2004 | Connection Science | C | — | Metadata verified | metadata_api |
 | [Pseudo-Recurrent Connectionist Networks: An Approach to the &#x27;Sensitivity-Stability&#x27; Dilemma](http://www.tandfonline.com/doi/abs/10.1080/095400997116595) | 1997 | Connection Science | C | — | Candidate | curated_label |
@@ -198,9 +204,3 @@
 | [Beyond Routing: Calibrated Class Evidence from Frozen Features for Rehearsal-Free Domain-Incremental Learning](https://arxiv.org/abs/2612.00925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond Routing Saturation: A Long-Horizon Class-Incremental Perspective on Expert Routing in Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2608.01437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond Single-Model Optimization: Preserving Plasticity in Continual Reinforcement Learning](https://arxiv.org/abs/2604.15414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond Static Models: An Evolving Framework for Continual Learning in Large Language Models across Training Stages](https://arxiv.org/abs/2603.12658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond Storage: State as a Runtime Control Problem in Parallel and Distributed Systems](https://arxiv.org/abs/2607.16836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond Surface Alignment: Mitigating Catastrophic Forgetting in Graph LLMs with Structured Process Supervision](https://doi.org/10.1007/978-981-92-8140-4_12) | 2026 | Communications in Computer and Information Science | — | — | Metadata verified | metadata_api |
-| [Beyond Tasks: A Vision for Reproducing an Animal-like Behavioral Substrate Using Modern Robot Learning Techniques](https://arxiv.org/abs/2609.33165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond the greenwash: do LLMs&#x27; ecologically sound decisions hold up under pressure?](https://arxiv.org/abs/2610.16043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Bi-CRCL: Bidirectional Conservative-Radical Complementary Learning with Pre-trained Foundation Models for Class-incremental Medical Image Analysis](https://arxiv.org/abs/2603.23729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

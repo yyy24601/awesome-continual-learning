@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [SWE-Lego: Pushing the Limits of Supervised Fine-tuning for Software Issue Resolving](https://arxiv.org/abs/2601.01426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SWE-Manager: Selecting and Synthesizing Golden Proposals Before Coding](https://arxiv.org/abs/2601.22956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SWE-Protégé: Learning to Selectively Collaborate With an Expert Unlocks Small Language Models as Software Engineering Agents](https://arxiv.org/abs/2602.22124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SWE-Universe: Scale Real-World Verifiable Environments to Millions](https://arxiv.org/abs/2602.02361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Unified Personalized Reward Model for Vision Generation](https://arxiv.org/abs/2602.02380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Thinker: A General Reasoning Modular Core for Image Generation](https://arxiv.org/abs/2601.03127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UnifSrv: AP Selection for Achieving Uniformly Good Performance of CF-mMIMO in Realistic Urban Networks](https://arxiv.org/abs/2602.06780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unifying Hamilton-Jacobi Reachability and Reinforcement Learning](https://arxiv.org/abs/2601.08050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

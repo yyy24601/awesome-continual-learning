@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evaluating LLMs in Database Scenarios: A Lifecycle Benchmark for Assessing Their Potential in Core Database Tasks](https://arxiv.org/abs/2608.03794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Evaluating Persistent Calibration under Evolving Model Knowledge](https://arxiv.org/abs/2609.38797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Evaluating Pretrained Language Semantics for Structured EHR Prediction Tasks](https://arxiv.org/abs/2611.17053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Evaluation Framework for Centralized and Decentralized Aggregation Algorithm in Federated Systems](https://doi.org/10.7759/s44389-026-00028-0) | 2026 | Cureus J Comput Sci 3: es44389-026-00028-0 () | — | — | Metadata verified | curated_label |
+| [Evidence of an Emergent &quot;Self&quot; in Continual Robot Learning](https://arxiv.org/abs/2603.24350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Evidence-Traceable Dynamic Interviewer Architecture for Expertise-Adaptive Qualitative Interviews Using Local LLMs](https://arxiv.org/abs/2610.11651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [EviSlide-MIL: Multi-Query Pooling and Shared Prediction for Class-Incremental Whole-Slide Image Classification](https://arxiv.org/abs/2611.23212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [EvObj: Learning Evolving Object-centric Representations for 3D Instance Segmentation without Scene Supervision](https://arxiv.org/abs/2605.13152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [EvoClinician: A Self-Evolving Agent for Multi-Turn Medical Diagnosis via Test-Time Evolutionary Learning](https://arxiv.org/abs/2601.22964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -198,9 +204,3 @@
 | [Hyperbolic Geometry for Open-World Object Detection in Remote Sensing Imagery](https://arxiv.org/abs/2609.09626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Hyperbolic Multimodal Continual Learning: A Closest-Admissible Solution](https://arxiv.org/abs/2609.29329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Hyperbolic Prototype Routing for Rehearsal-Free Class-Incremental Learning](https://doi.org/10.1109/icme66108.2026.11791596) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [HyperFlow: Class-Incremental Semantic Change Detection via Hyperbolic Flow](https://arxiv.org/abs/2611.03245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Hypnos: A Dual-Phase End-to-End Platform for Scalable Continual Learning at the Edge](https://arxiv.org/abs/2611.24637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Hypotheses-Guided Self Distillation for Continual Personalization](https://arxiv.org/abs/2609.00251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [HY-WU (Part I): An Extensible Functional Neural Memory Framework and An Instantiation in Text-Guided Image Editing](https://arxiv.org/abs/2603.07236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [IBISAgent: Reinforcing Pixel-Level Visual Reasoning in MLLMs for Universal Biomedical Object Referring and Segmentation](https://arxiv.org/abs/2601.03054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [I CAN Debias: Uncovering and Enhancing Self-debiasing Mechanisms of Social Bias in LLMs](https://arxiv.org/abs/2605.09647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

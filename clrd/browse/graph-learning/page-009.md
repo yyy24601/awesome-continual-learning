@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Lost in Aggregation: On a Fundamental Expressivity Limit of Message-Passing Graph Neural Networks](https://arxiv.org/abs/2603.14846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lost in Tokenization: Fundamental Trade-offs in Graph Tokenization for Transformers](https://arxiv.org/abs/2605.22471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low-Complexity and Consistent Graphon Estimation from Multiple Networks](https://arxiv.org/abs/2603.15578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low Latency GNN Accelerator for Quantum Error Correction](https://arxiv.org/abs/2603.22149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low resource cross-modal alignment using HGNN to enhance speech representation](https://arxiv.org/abs/2609.23191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LSA: A Long-Short-term Aspect Interest Transformer for Aspect-Based Recommendation](https://arxiv.org/abs/2603.21243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lyapunov Stable Graph Neural Flow](https://arxiv.org/abs/2603.12557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [M2G-LLM: Enhancing Clinical Prediction via Multimodal Graph Reasoning and LLM Context Injection](https://arxiv.org/abs/2609.21164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [On-Meter Graph Machine Learning: A Case Study of PV Power Forecasting for Grid Edge Intelligence](https://doi.org/10.1109/ceepe69795.2026.11552114) | 2026 | 9th International Conference on Energy, Electrical and Power Engineering (CEEPE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On Preserving Geometrical Invariance for Superpixel Image Classification using Graph Transformer](https://arxiv.org/abs/2607.04262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Sparse Graph Limits for Neural Combinatorial Optimization](https://arxiv.org/abs/2611.01069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Complexity of Optimal Graph Rewiring for Oversmoothing and Oversquashing in Graph Neural Networks](https://arxiv.org/abs/2603.26140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Effectiveness of Resampling for Supervised Graph Anomaly Detection](https://arxiv.org/abs/2611.32598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Expressive Power of the Transverse-Field Ising Model for Graph Learning](https://arxiv.org/abs/2608.17750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Geometric Coherence of Global Aggregation in Federated Graph Neural Networks](https://arxiv.org/abs/2602.15510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Informativeness of Structural Stability Bounds for GNNs: GINs versus GATs](https://arxiv.org/abs/2611.25603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

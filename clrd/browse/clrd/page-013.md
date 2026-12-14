@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Static Models: An Evolving Framework for Continual Learning in Large Language Models across Training Stages](https://arxiv.org/abs/2603.12658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Beyond Storage: State as a Runtime Control Problem in Parallel and Distributed Systems](https://arxiv.org/abs/2607.16836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Beyond Surface Alignment: Mitigating Catastrophic Forgetting in Graph LLMs with Structured Process Supervision](https://doi.org/10.1007/978-981-92-8140-4_12) | 2026 | Communications in Computer and Information Science | — | — | Metadata verified | metadata_api |
+| [Beyond Tasks: A Vision for Reproducing an Animal-like Behavioral Substrate Using Modern Robot Learning Techniques](https://arxiv.org/abs/2609.33165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Beyond the greenwash: do LLMs&#x27; ecologically sound decisions hold up under pressure?](https://arxiv.org/abs/2610.16043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Bi-CRCL: Bidirectional Conservative-Radical Complementary Learning with Pre-trained Foundation Models for Class-incremental Medical Image Analysis](https://arxiv.org/abs/2603.23729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Bidirectional Semantic Complementary Tool Retrieval for Remote Sensing Agents](https://doi.org/10.1109/jstars.2026.3742354) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BidirLM: From Text to Omnimodal Bidirectional Encoders by Adapting and Composing Causal LLMs](https://arxiv.org/abs/2604.02045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [BID-LoRA: A Parameter-Efficient Framework for Continual Learning and Unlearning](https://arxiv.org/abs/2604.12686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -198,9 +204,3 @@
 | [Controlled subspace fusion for language model continual learning](https://doi.org/10.1016/j.inffus.2026.104184) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
 | [Controlling Temporal Pseudo-Label Marginals for Stable Online Test-Time Adaptation](https://arxiv.org/abs/2611.12242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Cooperative Multi-UAV Navigation in Complex Environments via Systematic Multi-Agent Deep Reinforcement Learning](https://arxiv.org/abs/2607.25754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [COOPO: Cyclic Offline-Online Policy Optimization Algorithm](https://arxiv.org/abs/2605.18675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Coordinating Perception and Planning for Test-Time Adaptation in End-to-End Driving under Distribution Shifts](https://arxiv.org/abs/2611.30739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [COPA: Continual Preference Optimization for Adaptive Prompt Injection Defense](https://arxiv.org/abs/2608.19982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CoPE-CGL: Community-aware Prototype Extraction for Replay-Free Continual Graph Learning](https://arxiv.org/abs/2610.35313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CoPeP: Benchmarking Continual Pretraining for Protein Language Models](https://arxiv.org/abs/2603.00253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Copies Are Not Confirmations: How News Duplication Fools LLM Judges and Continual Learners](https://arxiv.org/abs/2611.09203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

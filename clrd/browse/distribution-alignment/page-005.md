@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Field Codes for Distributed Coupling Samplers and Certified Empirical Transport](https://arxiv.org/abs/2607.27078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FiLoRA: Focus-and-Ignore LoRA for Controllable Feature Reliance](https://arxiv.org/abs/2602.02060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Financial Tail Risk Beyond Lipschitz Continuity via Semi-Discrete Optimal Transport](https://arxiv.org/abs/2609.27785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FineMoLA: Towards Fine-Grained Motion-Language Alignment from Clip-Level Supervision](https://arxiv.org/abs/2608.01392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fingertip Micro-Motion as a Source of Respiratory Information During Sleep Using Triaxial Accelerometers](https://arxiv.org/abs/2604.22907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finite-energy weak solutions and relaxation for a compressible kinetic--fluid system with locally averaged Brinkman force](https://arxiv.org/abs/2608.13777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Kantorovich Regression Analysis of Random Distributions with Mixed Predictors](https://arxiv.org/abs/2603.08511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kd-tree Based Wasserstein Distance Approximation for High-Dimensional Data](https://arxiv.org/abs/2601.12975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kinematic Interface for the Wild: Modular Bimanual Loco-Manipulation Capture from 360$^{\circ}$ Cameras Alone](https://arxiv.org/abs/2609.22809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Kinetic Mean-Field Planning via Schrödinger Bridges: Existence, Penalization, and Consistency Bounds](https://arxiv.org/abs/2610.28924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [K-MaT: Knowledge-Anchored Manifold Transport for Cross-Modal Prompt Learning in Medical Imaging](https://arxiv.org/abs/2603.06340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [$L^1$ stability of the entropy power inequality in $\mathbb{R}^d$ without moment assumptions](https://arxiv.org/abs/2611.27790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

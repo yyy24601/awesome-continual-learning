@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Objective Structured Pruning of LLMs for Latency and Model Size Optimization](https://arxiv.org/abs/2607.22583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Scale Temporal Domain Alignment for Federated Video Domain Adaptation](https://arxiv.org/abs/2608.29186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Bacterial Colony Detection and Classification Using YOLOv8 with Edge Optimization for Resource-Constrained Deployment](https://arxiv.org/abs/2609.09818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Teacher Distillation for Cross-Domain Streaming Electrolaryngeal Speech Encoding](https://arxiv.org/abs/2609.18686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Teacher Ensemble Distillation: A Mathematical Framework for Probability-Domain Knowledge Aggregation](https://arxiv.org/abs/2601.09165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Teacher Knowledge Distillation via Teacher-Informed Mixture Priors](https://arxiv.org/abs/2605.27967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Teacher Reasoning Distillation for LLM Recommendation with Self-Exploration](https://arxiv.org/abs/2611.02457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-View Relational Distillation for Spatial Reasoning with Vision-Language Models](https://arxiv.org/abs/2608.10864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MUOT_3M: A 3 Million Frame Multimodal Underwater Benchmark and the MUTrack Tracking Method](https://arxiv.org/abs/2602.18006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MuSID-KD: Multigranularity Knowledge Distillation for Generative Recommendation with Semantic IDs](https://arxiv.org/abs/2610.35218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NanoNet: Parameter-Efficient Learning with Label-Scarce Supervision for Lightweight Text Mining Model](https://arxiv.org/abs/2602.06093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NanoNet: Ultra-Lightweight Network for MRI Brain Tumor Classification toward Edge AI](https://arxiv.org/abs/2611.11071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -61,7 +70,6 @@
 | [Optimization with Region-Reduced ReLU Neural Networks](https://arxiv.org/abs/2609.31380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimized Federated Knowledge Distillation with Distributed Neural Architecture Search](https://arxiv.org/abs/2605.21322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Teacher-Student Partitioning for Scalable Knowledge Distillation on HPC Systems](https://arxiv.org/abs/2606.27797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OrthKD: Extracting Generalized Clinical Knowledge from Heterogeneous Teachers for Lightweight Deployment](https://arxiv.org/abs/2607.25545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OTT3R: Multi-View 3D Reconstruction and Fast Dataset Generation at 1% Compute](https://arxiv.org/abs/2609.36374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Out-of-Distribution Federated Distillation with Domain-Aware Proxy](https://arxiv.org/abs/2608.08525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OVD: On-policy Verbal Distillation](https://arxiv.org/abs/2601.21968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -69,21 +77,17 @@
 | [PA1-OPD: One-Step Prefix-Augmented On-Policy Distillation for Language Model Pretraining](https://arxiv.org/abs/2610.19601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PACD-Net: Pseudo-Augmented Contrastive Distillation for Glycemic Control Estimation from SMBG](https://arxiv.org/abs/2605.20751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PAC-KD: Pathology-Aware Compositional Knowledge Distillation for Respiratory Sound Classification](https://arxiv.org/abs/2610.22826) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pairing-free Group-level Knowledge Distillation for Robust Gastrointestinal Lesion Classification in White-Light Endoscopy](https://arxiv.org/abs/2601.09209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pairwise-Independent Dithering for Single-Stage Hadamard Quantization](https://arxiv.org/abs/2608.02564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PanoDent-KD: From Generalist Knowledge Distillation to Cross-Dataset Specialist Detection and Embedded Deployment in Panoramic Radiographs](https://arxiv.org/abs/2610.25256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parallelism-Aligned Pruning and Round-Aware Context Reuse for On-Device Multimodal Agents](https://arxiv.org/abs/2611.02601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Retrievers for Polish and European Languages](https://arxiv.org/abs/2609.12913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ParkDiffusion++: Ego Intention Conditioned Joint Multi-Agent Trajectory Prediction for Automated Parking using Diffusion Models](https://arxiv.org/abs/2602.20923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PatchFormer: A Patch-Based Time Series Foundation Model with Hierarchical Masked Reconstruction and Cross-Domain Transfer Learning for Zero-Shot Multi-Horizon Forecasting](https://arxiv.org/abs/2601.20845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Patch Knowledge Transfer for Efficient AI-Generated Image Quality Assessment](https://arxiv.org/abs/2607.05605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Patch Knowledge Transfer for Efficient AI-Generated Image Quality Assessment](https://doi.org/10.1109/icme66108.2026.11791390) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Pathway-Structured Privileged Distillation for Deployable Computational Pathology](https://arxiv.org/abs/2606.02877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PCC: Pivotal Channel Compensation for Layer Pruning of Large Language Models](https://arxiv.org/abs/2611.30183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PDF: PUF-based DNN Fingerprinting for Knowledge Distillation Traceability](https://arxiv.org/abs/2602.23587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PEEK: Picking Essential frames via Efficient Knowledge distillation](https://arxiv.org/abs/2605.31029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Performance Analysis of Lightweight ViT Models Using Knowledge Distillation From Large ViT-based Deepfake Detectors](https://doi.org/10.5302/j.icros.2026.26.0221) | 2026 | Journal of Institute of Control Robotics and Systems | — | — | Metadata verified | metadata_api |
 | [Persistent Cross Entropy](https://arxiv.org/abs/2608.24549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Persistent Teacher Anchoring for Tool-Using Agents](https://arxiv.org/abs/2609.04773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Federated Learning through Global Knowledge Distillation and Local Head Adaptation](https://arxiv.org/abs/2609.17284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Perturbing Inputs Improves Pretraining Distillation](https://arxiv.org/abs/2611.11598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PG-SELD: Physics-Guided Sound Event Localization and Detection](https://arxiv.org/abs/2609.39216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -91,18 +95,14 @@
 | [Phase Transitions in Neural Networks Pruning](https://arxiv.org/abs/2602.15224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PhenoLIP: Integrating Phenotype Ontology Knowledge into Medical Vision-Language Pretraining](https://arxiv.org/abs/2602.06184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Photonic Quantum-Enhanced Knowledge Distillation](https://arxiv.org/abs/2603.14898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physically Motivated Knowledge Distillation for Blind Geometric Correction of Side-Scan Sonar Imagery](https://arxiv.org/abs/2603.15200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics-Distilled Neural Network enabled by Large Language Models for Manufacturing Process-Property Predictive Modeling](https://arxiv.org/abs/2606.11605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics-Distilled Neural Network enabled by Large Language Models for Manufacturing Process-Property Predictive Modeling](https://doi.org/10.1002/jcis.70007) | 2026 | Journal of Computing and Information Science in Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Physics-Informed Neural Optimal Control for Precision Immobilization Technique in Emergency Scenarios](https://arxiv.org/abs/2604.05758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PicoSAM3: Real-Time In-Sensor Region-of-Interest Segmentation](https://arxiv.org/abs/2603.11917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PicoSAM3: Real-Time In-Sensor Region-of-Interest Segmentation](https://doi.org/10.1109/jsen.2026.3702561) | 2026 | IEEE Sensors Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Platonic Projection Structures: Operator-Induced Observability in Representation Learning](https://doi.org/10.3390/e28070768) | 2026 | Entropy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PMVSplat: Pyramidal Multi-View Stereo-Based Generalizable 3D Gaussian Splatting](https://arxiv.org/abs/2612.10824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PocketDVDNet: Realtime Video Denoising for Real Camera Noise](https://arxiv.org/abs/2601.16780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Poisson Exchange Beyond Submodularity: Effective Approximation Algorithms for Offline and Online Subset Selection over Matroids](https://arxiv.org/abs/2609.24569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [POP: Online Structural Pruning Enables Efficient Inference of Large Foundation Models](https://arxiv.org/abs/2602.06822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [POP: Prefill-Only Pruning for Efficient Large Model Inference](https://arxiv.org/abs/2602.03295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Position Matters: Feature Inversion Attacks in ViT Split Inference with Token Reduction and Shuffling](https://arxiv.org/abs/2609.01232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Position Paper: From Edge AI to Adaptive Edge AI](https://arxiv.org/abs/2604.07360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Post-Hoc Guidance for Consistency Models by Joint Flow Distribution Learning](https://arxiv.org/abs/2604.08828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Post-Training Neural Network Pruning using Graph Curvature](https://arxiv.org/abs/2601.16366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Post-Training Probability Manifold Correction via Structured SVD Pruning and Self-Referential Distillation](https://arxiv.org/abs/2602.00372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

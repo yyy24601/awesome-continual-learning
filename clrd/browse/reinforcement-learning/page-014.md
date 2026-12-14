@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Unifying Hamilton-Jacobi Reachability and Reinforcement Learning](https://arxiv.org/abs/2601.08050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unifying Model-Free Efficiency and Model-Based Representations via Latent Dynamics](https://arxiv.org/abs/2602.12643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniMo: Unified Motion Generation and Understanding with Chain of Thought](https://arxiv.org/abs/2601.12126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniRank: End-to-End Domain-Specific Reranking of Hybrid Text-Image Candidates](https://arxiv.org/abs/2603.29897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -158,6 +157,7 @@
 | [Learning Quadrupedal Locomotion for a Heavy Hydraulic Robot Using an Actuator Model](https://doi.org/10.1109/lra.2025.3623024) | 2025 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mobile Edge Deployment and Resource Management for Maritime Wireless Networks](https://doi.org/10.1109/tvt.2024.3521393) | 2025 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Agent Reinforcement Learning for Dynamic Pricing: Balancing Profitability,Stability and Fairness](https://doi.org/10.21275/sr25927034247) | 2025 | International Journal of Science and Research (IJSR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Optimal Multi-Debris Mission Planning in LEO: A Deep Reinforcement Learning Approach with Co-Elliptic Transfers and Refueling](https://doi.org/10.1016/j.ifacol.2026.01.052) | 2025 | IFAC-PapersOnLine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimal Power Allocation and Sub-Optimal Channel Assignment for Downlink NOMA Systems Using Deep Reinforcement Learning](https://doi.org/10.7840/kics.2025.50.3.406) | 2025 | The Journal of Korean Institute of Communications and Information Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Profit Maximization for Electric Vehicle Charging Stations Using Multiagent Reinforcement Learning](https://doi.org/10.1016/j.segan.2025.102009) | 2025 | Sustainable Energy, Grids and Networks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reinforcement Learning-Based Energy-Aware Coverage Path Planning for Precision Agriculture](https://doi.org/10.1145/3769002.3769971) | 2025 | Proceedings of the International Conference on Research in Adaptive and Convergent Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

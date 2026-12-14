@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Reinforcement Learning for Efficient Mobile Crowdsensing under Incomplete Information](https://doi.org/10.1109/jiot.2026.3703076) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Vision Transformer with Adaptive Focal Loss for Medical Image Classification](https://doi.org/10.1016/j.knosys.2026.115474) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedLBW: A Loss-Based Weighting Strategy for Federated Learning on Non-IID Data in Wireless Networks](https://doi.org/10.1016/j.eswa.2025.130487) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedOptima: Optimizing Resource Utilization in Federated Learning](https://doi.org/10.1016/j.future.2026.108551) | 2026 | Future Generation Computer Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -16,6 +17,7 @@
 | [IoT and AI Architectures for Environmental Monitoring: A Deployment-Aware Systematic Review on Desertification and Illegal Logging](https://doi.org/10.3390/iot7040108) | 2026 | IoT | C | — | Metadata verified | metadata_api |
 | [One-Shot Federated Clustering of Non-Independent Completely Distributed Data](https://doi.org/10.1109/jiot.2026.3650778) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Tradeoffs of On-Device Generative Models in Federated Predictive Maintenance Systems](https://doi.org/10.1109/jiot.2026.3739066) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Performance Analysis of Fluid Antenna-Assisted Over-the-Air Federated Learning Under Spatially Correlated Fading](https://doi.org/10.1109/jiot.2026.3701371) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PQS-BFL: A Post-Quantum Secure Blockchain-based Federated Learning Framework](https://doi.org/10.1016/j.eswa.2026.131449) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RELIEF: Turning Missing Modalities into Training Acceleration for Federated Learning on Heterogeneous IoT Edge](https://doi.org/10.1109/jiot.2026.3725593) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [UFGraphFR: Graph Federation Recommendation System based on User Text description features](https://doi.org/10.1007/s11227-026-08399-4) | 2026 | The Journal of Supercomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Bypassing Krum: Selection-Aware Backdoor Attacks in Federated Learning](https://doi.org/10.1109/imns67862.2026.11655255) | 2026 | International Conference on Intelligent Multimedia, Networking, and Security (IMNS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Byzantine Machine Learning: MultiKrum and an optimal notion of robustness](https://arxiv.org/abs/2602.03899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Byzantine-Resilient Federated Learning via QUBO-Based Client Selection on Quantum Annealers](https://arxiv.org/abs/2605.16438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Byzantine-Robust and Differentially Private Federated Optimization under Weaker Assumptions](https://arxiv.org/abs/2603.23472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Byzantine-Robust Federated Fire Detection with a Rotating Coordinator](https://arxiv.org/abs/2609.10647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

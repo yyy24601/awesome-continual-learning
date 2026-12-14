@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [QINA: Quantum-Inspired Nonlinear Adapters for Pretrained Vision Models](https://doi.org/10.5244/c.40.311) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Subnetwork-Lossless Robust Watermarking for Hostile Theft Attacks in Deep Transfer Learning Models](https://doi.org/10.1109/tdsc.2022.3194704) | 2026 | IEEE Transactions on Dependable and Secure Computing | A | — | Metadata verified | metadata_api |
+| [Toward Zero-Shot Point Cloud Registration Across Diverse Scales, Scenes, and Sensor Setups](https://doi.org/10.1109/tpami.2026.3722524) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VISTA: Visually Guided Acoustic Transfer Filtering for 360-Degree Video-to-Spatial-Audio Generation](https://doi.org/10.1109/tpami.2026.3761821) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Dimensional Balance Improves Large Scale Spatiotemporal Prediction Performance](https://doi.org/10.1016/j.neunet.2026.109434) | 2027 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generalized Context in Cross Attention for Transfer Learning of Disjoint Tabular Data](https://doi.org/10.1016/j.neunet.2026.109568) | 2027 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Benchmarking for Practice: Few-Shot Time-Series Crop-Type Classification on the EuroCropsML Dataset](https://doi.org/10.1016/j.ophoto.2026.100117) | 2026 | ISPRS Open Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmarking Foundation Models and Parameter-Efficient Fine-Tuning for Prognosis Prediction in Medical Imaging](https://doi.org/10.1016/j.cmpb.2025.109196) | 2026 | Computer Methods and Programs in Biomedicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmarking Multi-fidelity Neural Operators on Complex PDE Problems with Non-trivial Fidelity Differences](https://arxiv.org/abs/2608.04708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Pathology Foundation Models for Breast Cancer Survival Prediction](https://arxiv.org/abs/2604.24679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BenchTrace: A Benchmark for Testing Reflection Ability and Controlled Evolution in LLM Agents](https://arxiv.org/abs/2605.29225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Ambiguous Visual Cues: Studying Physiological Disruptions and Cross-Modal Inconsistencies in Deepfake Videos](https://arxiv.org/abs/2609.12668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

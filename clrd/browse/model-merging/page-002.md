@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ZipIt! Merging Models from Different Tasks without Training](https://proceedings.iclr.cc/paper_files/paper/2024/hash/7dbb5bfab324e3b86af9bd0df15498dd-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Git-Theta: A Git Extension for Collaborative Development of Machine Learning Models](https://proceedings.mlr.press/v202/kandpal23b.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Graph Ladling: Shockingly Simple Parallel GNN Training without Intermediate Communication](https://proceedings.mlr.press/v202/jaiswal23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Instant Soup: Cheap Pruning Ensembles in A Single Pass Can Draw Lottery Tickets from Large Models](https://proceedings.mlr.press/v202/jaiswal23b.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Merging Experts into One: Improving Computational Efficiency of Mixture of Experts](https://doi.org/10.18653/v1/2023.emnlp-main.907) | 2023 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -36,6 +38,7 @@
 | [Exploring the potential and limitations of Model Merging for Multi-Domain Adaptation in ASR](https://doi.org/10.21437/interspeech.2026-1969) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GimmBO: Interactive Generative Image Model Merging via Bayesian Optimization](https://doi.org/10.1145/3811293) | 2026 | ACM Transactions on Graphics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Merging the Knowledge of LLMs for Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2026-2561) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [PivotMerge: Bridging Heterogeneous Multimodal Pre-training via Post-Alignment Model Merging](https://doi.org/10.1109/tmm.2026.3756559) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LoRA-Composer: Leveraging Low-Rank Adaptation for Multi-Concept Customization in Training-Free Diffusion Models](https://doi.org/10.1109/tip.2025.3633153) | 2025 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A parameter-efficient three-branch architecture for multimodal misinformation detection with limited annotations](https://doi.org/10.1016/j.cviu.2026.104929) | 2026 | Computer Vision and Image Understanding | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Data-driven Clustering and Merging of Adapters for On-device Large Language Models](https://doi.org/10.1109/icassp55912.2026.11463502) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Memory Merge DQN: Sensitivity Weighted Target Updates for Stable Value Learning](https://arxiv.org/abs/2607.19397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MemSifter: Offloading LLM Memory Retrieval via Outcome-Driven Proxy Reasoning](https://arxiv.org/abs/2603.03379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merge and Conquer: Instructing Multilingual Models by Adding Target Language Weights](https://doi.org/10.63317/4k6cgmb8djof) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MergeHEIR: Mitigating Multimodal Hallucinations as the Tax of Model Merging](https://arxiv.org/abs/2609.32422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MergePipe: A Budget-Aware Parameter Management System for Scalable LLM Merging](https://arxiv.org/abs/2602.13273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MergeSE: Post-Hoc Model Merging for Software Engineering Tasks without Retraining](https://doi.org/10.1145/3832783.3834630) | 2026 | Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

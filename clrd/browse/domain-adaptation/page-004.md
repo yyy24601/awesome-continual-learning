@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cross-Activity Transfer Learning for Wearable Heart Rate Forecasting During Loaded Marching](https://arxiv.org/abs/2612.02827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Anesthetic ECoG State Decoding Fails at the Decision Threshold, Not the Representation](https://arxiv.org/abs/2608.02646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Asset Knowledge Transfer for Early Fault Detection of Data-Scarce Assets Without Target Fault Data](https://arxiv.org/abs/2611.06194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Demo-to-Code via Neurosymbolic Counterfactual Reasoning](https://arxiv.org/abs/2603.18495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-domain object detection using unsupervised image translation](https://doi.org/10.1016/j.eswa.2021.116334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross domain Persistent Monitoring for Hybrid Aerial Underwater Vehicles](https://doi.org/10.1109/cros69211.2026.11565775) | 2026 | Brazilian Conference on Robotics (CROS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [From matrix inversion to constraints: provably tighter confidence regions for importance weights in label shift](https://arxiv.org/abs/2609.14802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Physician Expertise to Clinical Agents: Preserving, Standardizing, and Scaling Physicians&#x27; Medical Expertise with Lightweight LLM](https://arxiv.org/abs/2603.23520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From raw data to neutrino candidates: a neural-network pipeline for Baikal-GVD](https://arxiv.org/abs/2605.11176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Signals to Transfer: A Factorised Study of Probe-Based Uncertainty Estimation in Large Language Models](https://arxiv.org/abs/2606.27679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Understanding to Engagement: Personalized pharmacy Video Clips via Vision Language Models (VLMs)](https://arxiv.org/abs/2601.05059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FrontierMat: Benchmarking Language Models at the Frontier of Materials R&amp;D](https://arxiv.org/abs/2610.41162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

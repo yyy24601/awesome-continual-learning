@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Abusive Language Classification to Sequence Labeling Identification](https://arxiv.org/abs/2610.06287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Adult Renal Masses to Pediatric Wilms Tumors: Evaluating Cross-Domain Generalization of Kidney Lesion Segmentation on MRI](https://arxiv.org/abs/2610.23568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Articulated Kinematics to Routed Visual Control for Action-Conditioned Surgical Video Generation](https://arxiv.org/abs/2605.08712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Entropy to Epiplexity: Rethinking Information for Computationally Bounded Intelligence](https://arxiv.org/abs/2601.03220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Foresight to Insight: Grounding Robotic Manipulation in Physical Dynamics](https://arxiv.org/abs/2612.09072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Forgeries to Foundation Models: A Systematic Survey of Identity Document Attack and Detection](https://arxiv.org/abs/2607.01442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From General Vision to Reliable Traversability Estimation: Adapting Vision Foundation Models for Unstructured Outdoor Environments](https://arxiv.org/abs/2605.29565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [OmniPlanner: Universal Exploration and Inspection Path Planning Across Robot Morphologies](https://arxiv.org/abs/2603.04284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniVaT: Single Domain Generalization for Multimodal Visual-Tactile Learning](https://arxiv.org/abs/2601.00352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OneFocus: Enabling Real-World X-ray Security Screening with a Unified Vision-Language Model](https://arxiv.org/abs/2606.15663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One for All: A Non-Linear Transformer can Enable Cross-Domain Generalization for In-Context Reinforcement Learning](https://arxiv.org/abs/2605.09727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One scale to rule them all: interpretable multi-scale Deep Learning for predicting cell survival after proton and carbon ion irradiation](https://doi.org/10.3389/frai.2026.1807677) | 2026 | Frontiers in Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live IOS Apps](https://arxiv.org/abs/2610.39264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Effectiveness of Adaptation Strategies for VLM-Based Federated Learning in Remote Sensing](https://doi.org/10.1117/12.3116724) | 2026 | Artificial Intelligence and Image and Signal Processing for Remote Sensing XXXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| Self-Evolved Dynamic Expansion Model for Task-Free Continual Learning | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
+| Self-Organizing Pathway Expansion for Non-Exemplar Class-Incremental Learning | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
 | SPARK: Spatial-aware Online Incremental Attack Against Visual Tracking | Unknown | ECCV | B | A&#42; | Candidate | curated_label |
 | [Standard CL Benchmark](https://proceedings.neurips.cc/paper/2015/file/250cf8b51c773f3f8dc8b4be867a9a02-Paper.pdf) | Unknown | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | State Abstractions for Lifelong Reinforcement Learning | Unknown | ICML | A | A&#42; | Candidate | curated_label |
@@ -195,12 +197,10 @@
 | Modeling the Background for Incremental and Weakly-Supervised Semantic Segmentation | Unknown | TPAMI | A | — | Candidate | curated_label |
 | Variational Data-Free Knowledge Distillation for Continual Learning | Unknown | TPAMI | A | — | Candidate | curated_label |
 | [Adaptive Data Compression and Reconstruction for Memory-Bounded EEG Continual Learning](https://doi.org/10.1016/j.ins.2026.123997) | 2027 | Information Sciences | B | — | Metadata verified | metadata_api |
+| [P2L-CA: An Effective Parameter Tuning Framework for Rehearsal-Free Multi-Label Class-Incremental Learning](https://doi.org/10.1016/j.patcog.2026.115121) | 2027 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A federated class-incremental learning framework with dynamic client participation and evolution for machine fault diagnosis](https://doi.org/10.1016/j.aei.2026.104700) | 2026 | Advanced Engineering Informatics | B | — | Metadata verified | metadata_api |
 | [Analytic Incremental Learning for Sound Source Localization with Imbalance Rectification](https://doi.org/10.1109/icassp55912.2026.11461645) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
 | [A Stabilized Hybrid Active Noise Control Algorithm of GFANC and FxNLMS with Online Clustering](https://doi.org/10.1109/icassp55912.2026.11460979) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BBPE16: UTF-16-based byte-level byte-pair encoding for improved multilingual speech recognition](https://doi.org/10.1109/icassp55912.2026.11460641) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CASP: Few-Shot Class-Incremental Learning with CLS Token Attention Steering Prompts](https://doi.org/10.1016/j.patcog.2026.113306) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Combating Knowledge Diversity and Catastrophic Forgetting in UAV-Assisted Collaborative Vehicular Learning: A Game-Theoretic Approach](https://doi.org/10.1145/3820769) | 2026 | ACM Transactions on Autonomous and Adaptive Systems | B | — | Metadata verified | metadata_api |
-| [Complementary Subspace Low-Rank Adaptation of Vision-Language Models for Few-Shot Classification](https://doi.org/10.1109/icassp55912.2026.11461843) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Continual Learning with Vision-Language Models via Semantic-Geometry Preservation](https://doi.org/10.1109/tcsvt.2026.3723096) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CRoSS: A Continual Robotic Simulation Suite for Scalable Reinforcement Learning with High Task Diversity and Realistic Physics Simulation](https://doi.org/10.1109/ijcnn69854.2026.11729562) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |

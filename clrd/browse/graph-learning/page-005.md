@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Data-Driven Spectral Prediction for Accelerating Large-Scale Electronic Structure Calculations](https://doi.org/10.1002/pamm.70204) | 2026 | Proceedings in Applied Mathematics and Mechanics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Data-Efficient AU-Graph Transfer Learning for Consumer-Camera Pain-Aware Sensing](https://doi.org/10.1109/mce.2026.3723599) | 2026 | IEEE Consumer Electronics Magazine | — | — | Metadata verified | metadata_api |
+| [Data-free neural PDE solvers based on Graph Neural Networks and weak forms](https://arxiv.org/abs/2607.27901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-Model Co-Driven Continuous Channel Map Construction: A Perceptive Foundation for Embodied Intelligent Agents in 6G Networks](https://doi.org/10.1109/tccn.2026.3706697) | 2026 | IEEE Transactions on Cognitive Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DBGL: Decay-aware Bipartite Graph Learning for Irregular Medical Time Series Classification](https://arxiv.org/abs/2604.11842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DCTracks: An Open Dataset for Machine Learning-Based Drift Chamber Track Reconstruction](https://arxiv.org/abs/2602.14571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DDNet: A Dual-Stream Graph Learning and Disentanglement Framework for Temporal Forgery Localization](https://arxiv.org/abs/2601.01784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Debiasing Message Passing to Mitigate Popularity Bias in GNN-based Collaborative Filtering](https://arxiv.org/abs/2605.11145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Exact Rank-Space KL Projection for Shared-Marginal Low-Rank Factors: Application to Doubly Stochastic Clustering](https://arxiv.org/abs/2608.08642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exascale Multi-Task Graph Foundation Models for Imbalanced, Multi-Fidelity Atomistic Data](https://arxiv.org/abs/2604.15380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ExCellRep: Explicit Cellular Representations for Biologically Grounded Molecular Prediction from Histology](https://arxiv.org/abs/2612.06177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Experimentally Grounded Machine Learning of PrecursorSurface-Reactant Chemistry in Atomic Layer Deposition](https://arxiv.org/abs/2611.10024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainable AI for Jet Tagging: A Comparative Study of GNNExplainer, GNNShap, and GradCAM for Jet Tagging in the Lund Jet Plane](https://arxiv.org/abs/2604.25885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainable Fuzzy GNNs for Leak Detection in Water Distribution Networks](https://arxiv.org/abs/2601.03062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainable Graph Neural Networks for Interbank Contagion Surveillance: A Regulatory-Aligned Framework for the U.S. Banking Sector](https://arxiv.org/abs/2604.14232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explaining Knowledge Utilization in Heterogeneous GNNs for 3D Semantic Scene Graphs](https://arxiv.org/abs/2612.01472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

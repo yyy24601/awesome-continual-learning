@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LVDrive: Latent Visual Representation Enhanced Vision-Language-Action Autonomous Driving Model](https://arxiv.org/abs/2605.22089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LWM-Temporal: Sparse Spatio-Temporal Attention for Wireless Channel Representation Learning](https://doi.org/10.1109/icc59461.2026.11586824) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [M2IR: Proactive All-in-One Image Restoration via Mamba-style Modulation and Mixture-of-Experts](https://arxiv.org/abs/2603.14816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [M2P: Improving Visual Foundation Models with Mask-to-Point Weakly-Supervised Learning for Dense Point Tracking](https://arxiv.org/abs/2603.17813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [M2S-AVSR: Modality-aware Multi-view Self-supervised Representation for Robust Audio-Visual Speech Recognition](https://arxiv.org/abs/2606.05763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine-learned particle flow as a foundation model for collider physics](https://doi.org/10.1103/v5n3-d3tn) | 2026 | PRX Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MAD: Microenvironment-Aware Distillation -- A Pretraining Strategy for Virtual Spatial Omics from Microscopy](https://arxiv.org/abs/2603.13401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MahaVar: OOD Detection via Class-wise Mahalanobis Distance Variance under Neural Collapse](https://arxiv.org/abs/2605.14413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Making Future-Predictive Representations Actionable](https://arxiv.org/abs/2611.22994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MALNISI-Infused Graph Construction and Weighted Contrastive Loss based GAT for Unsupervised Representation Learning in HSI](https://arxiv.org/abs/2611.17199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mamba Learns in Context: Structure-Aware Domain Generalization for Multi-Task Point Cloud Understanding](https://arxiv.org/abs/2603.20739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -164,7 +172,7 @@
 | [OptiMAG: Structure-Semantic Alignment via Unbalanced Optimal Transport](https://arxiv.org/abs/2601.22856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Representations for Generalized Contrastive Learning with Imbalanced Datasets](https://arxiv.org/abs/2605.11291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimization-Free Topological Sort for Causal Discovery via the Schur Complement of Score Jacobians](https://arxiv.org/abs/2604.25295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing EEG Graph Structure for Seizure Detection: An Information Bottleneck and Self-Supervised Learning Approach](https://arxiv.org/abs/2604.01595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimizing EEG Graph Structure for Seizure Detection: An Information Bottleneck and Self-Supervised Learning Approach](https://doi.org/10.1109/ichi69079.2026.00035) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ordered HMM Pretraining](https://doi.org/10.5281/zenodo.25080170) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [ORGAN: Object-Centric Representation Learning using Cycle Consistent Generative Adversarial Networks](https://doi.org/10.1007/978-3-032-30612-8_7) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ortho2Policy: Two-Step 3D Manipulation through Orthogonal Coarse-to-Fine Generation](https://arxiv.org/abs/2612.10646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -179,16 +187,12 @@
 | [PAMod: Modeling Cyclical Shifts via Phase-Amplitude Modulation for Non-stationary Time Series Forecasting](https://arxiv.org/abs/2605.00466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PanDA: Unsupervised Domain Adaptation for Multimodal 3D Panoptic Segmentation in Autonomous Driving](https://arxiv.org/abs/2604.19379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pan-FM: A Pan-Organ Foundation Model with Saliency-Guided Masking for Missing Robustness](https://arxiv.org/abs/2605.07055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PanLUNA: An Efficient and Robust Query-Unified Multimodal Model for Edge Biosignal Intelligence](https://arxiv.org/abs/2604.04297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pantagruel: Unified Self-Supervised Encoders for French Text and Speech](https://arxiv.org/abs/2601.05911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PanLUNA: An Efficient and Robust Query-Unified Multimodal Model for Edge Biosignal Intelligence](https://doi.org/10.1109/aicas69579.2026.11761660) | 2026 | IEEE 8th International Conference on Artificial Intelligence Circuits and Systems (AICAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Pantagruel: Unified Self-Supervised Encoders for French Text and Speech](https://doi.org/10.63317/573q4exhmpgd) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PAR3D: A Unified 3D-MLLM with Part-Aware Representation for Scene Understanding](https://arxiv.org/abs/2606.06485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter conditioned interpretable U-Net surrogate model for data-driven predictions of convection-diffusion-reaction processes](https://arxiv.org/abs/2601.22654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-efficient Prompt Tuning and Hierarchical Textual Guidance for Few-shot Whole Slide Image Classification](https://arxiv.org/abs/2603.21504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PAS-Mamba: Phase-Amplitude-Spatial State Space Model for MRI Reconstruction](https://arxiv.org/abs/2601.14530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PASTE: Physics-Aware Scattering Topology Embedding Framework for SAR Object Detection](https://arxiv.org/abs/2603.14886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Patch-Level Tokenization with CNN Encoders and Attention for Improved Transformer Time-Series Forecasting](https://arxiv.org/abs/2601.12467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Paving the Way for Point Cloud Video Representation Learning Using A PDE Model](https://arxiv.org/abs/2606.01604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PCEvo: Path-Consistent Molecular Representation via Virtual Evolutionary](https://arxiv.org/abs/2601.19257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PEARL: Prototype-Enhanced Alignment for Label-Efficient Representation Learning with Deployment-Driven Insights from Digital Governance Communication Systems](https://arxiv.org/abs/2601.17495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PEARL: Unbiased Percentile Estimation via Contrastive Learning for Industrial-Scale Livestream Recommendation](https://arxiv.org/abs/2605.21752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PedsFM: Learning Pediatric Trajectories at Native Physiological Resolution with a Hybrid Discrete-Continuous Architecture](https://arxiv.org/abs/2611.40221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +200,7 @@
 | [PersonaFingerprint: Measuring Persona Inference on Modern Websites with LLM-Driven Browsing](https://arxiv.org/abs/2605.15962) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personality-Aware Reinforcement Learning for Persuasive Dialogue with LLM-Driven Simulation](https://arxiv.org/abs/2601.06877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Federated Learning via Gaussian Generative Modeling](https://arxiv.org/abs/2603.11620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Perturbation: A simple and efficient adversarial tracer for representation learning in language models](https://arxiv.org/abs/2603.23821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Perturbation-specific gene prioritization improves effect detection and representation learning for heterogeneous CRISPR screens](https://doi.org/10.64898/2026.12.09.772780) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
-| [PFM-VEPAR: Prompting Foundation Models for RGB-Event Camera based Pedestrian Attribute Recognition](https://arxiv.org/abs/2603.19565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PGR-Net: Prior-Guided ROI Reasoning Network for Brain Tumor MRI Segmentation](https://arxiv.org/abs/2603.21626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phantom of the Masquerade: Graph Neural Network-Based Detection of Masquerade Attacks in Controller Area Networks](https://arxiv.org/abs/2611.26094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phase-Consistent Magnetic Spectral Learning for Multi-View Clustering](https://arxiv.org/abs/2602.18728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Phase Transitions for Feature Learning in Neural Networks](https://arxiv.org/abs/2602.01434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Phase Transitions in Attention: A Bayesian Theory of Copy Head Emergence](https://arxiv.org/abs/2606.12058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

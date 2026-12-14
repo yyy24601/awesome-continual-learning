@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi objective optimization of EDM process parameters for HCHCr steel](https://doi.org/10.1016/j.matpr.2023.12.028) | 2026 | Materials Today: Proceedings | — | — | Metadata verified | metadata_api |
+| [Multi-Objective Optimization of Electric Vehicle Charging: A Computational Framework for Balancing Electricity Cost and Battery Degradation under Grid Constraints](https://doi.org/10.5281/zenodo.25124436) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Multi-objective optimization of friction stir spot welded Al 6061-T6 incorporated with silicon carbide using hybrid Grey Rational Analysis-Taguchi technique](https://doi.org/10.1016/j.matpr.2022.12.086) | 2026 | Materials Today: Proceedings | — | — | Metadata verified | metadata_api |
 | [Multi-objective optimization of gradient obstacle channels for enhanced electrochemical performance of solid oxide fuel cells](https://doi.org/10.1007/s11581-026-07675-w) | 2026 | Ionics | — | — | Metadata verified | metadata_api |
 | [Multi-objective Optimization of Hybrid Photovoltaic-Wind Microgrids under Sahelian Climatic Conditions: Application to the Tafaghatt Mini-Grid, Niger](https://doi.org/10.9734/psij/2026/v30i61013) | 2026 | Physical Science International Journal | — | — | Metadata verified | metadata_api |
@@ -56,28 +58,26 @@
 | [Optimal Design for Generalized Progressive Hybrid Censored Data via Constrained, Unconstrained, Compound, and Minimax Optimization](https://arxiv.org/abs/2607.14926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Production Scheduling for Multi-Product Mineral Manufacturing](https://arxiv.org/abs/2611.23699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Sliding-mode Control of a Biped Robot via Multi-objective Grasshopper and Crow and Firefly Optimization Algorithms](https://doi.org/10.21203/rs.3.rs-11795455/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Optimization Design and Simulation Validation of a Variable Stiffness Actuator Based on a Crossed Four-Bar Mechanism](https://arxiv.org/abs/2609.18456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimization Design and Simulation Validation of a Variable Stiffness Actuator Based on a Crossed Four-Bar Mechanism](https://doi.org/10.1109/acirs71253.2026.11741459) | 2026 | 11th Asia-Pacific Conference on Intelligent Robotic Systems (ACIRS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimization of Daylighting and Energy Performance in Generative Spatial Layout Design of a Residential Apartment in Isfahan](https://doi.org/10.21203/rs.3.rs-12019447/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Optimization of the Number of Batteries and their Arrangement in Electric Vehicles Based on Multi-Objective Optimization](https://doi.org/10.47176/pd.2026.1490) | 2026 | Passive Defense | — | — | Metadata verified | metadata_api |
 | [Optimizing AI Inference Across the Deployment Stack](https://arxiv.org/abs/2609.10550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing Chlorination in Water Distribution Systems via Surrogate-assisted Neuroevolution](https://doi.org/10.1145/3795095.3805109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimizing Chlorination in Water Distribution Systems via Surrogate-assisted Neuroevolution](https://doi.org/10.1145/3795095.3805109) | 2026 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimizing Local Explanations in Private Tree Ensembles](https://arxiv.org/abs/2611.40069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing power by selective IP card shutdown using transport slicing](https://arxiv.org/abs/2604.24181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Tracking Accuracy in Energy-Constrained Multimodal ISAC via Lyapunov-Driven Heterogeneous Mixture-of-Experts](https://arxiv.org/abs/2604.26330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OrthoTryOn: Geometric Orthogonalization for Conflict-Free Unified Fashion Generation](https://arxiv.org/abs/2606.27880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Overcoming &quot;Physics Shock&quot; in Earth Observation A Heteroscedastic Uncertainty Framework for PINN-based Flood Inference](https://arxiv.org/abs/2605.24106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parallel Adaptive Multi-Objective Evolutionary Learning of Discretized Bayesian Network Classifiers for Clinical Data](https://arxiv.org/abs/2605.29058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Parameter-efficient adaptation methods for large-scale pre-trained models](https://doi.org/10.1117/12.3133599) | 2026 | Unknown | — | — | Metadata verified | — |
+| [Parameter-efficient adaptation methods for large-scale pre-trained models](https://doi.org/10.1117/12.3133599) | 2026 | International Conference on Optical Signal Processing and Intelligent Algorithms (OSPIA ) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ParetoChat: An LLM-Based Interface for Interactive Multi-Objective Optimization](https://arxiv.org/abs/2610.23062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pareto Front Tracing in Higher Dimensions Using Numerical Integration](https://arxiv.org/abs/2611.14336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ParetoM$^3$: Learning on the Pareto Set under Preference Guidance via Min-Max-Min Optimization](https://arxiv.org/abs/2611.18252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ParetoPilot: Zero-Surrogate Offline Multi-Objective Optimization via Infer-Perturb-Guide Diffusion](https://arxiv.org/abs/2606.04468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ParetoTransport: Generative Optimization by Mass Transport Toward The Pareto Front](https://arxiv.org/abs/2609.07706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [pCoMole: Pareto-Constrained Molecule Editing with Discrete Flows](https://arxiv.org/abs/2610.01663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Performance and Security Aware Distributed Service Placement in Fog Computing](https://arxiv.org/abs/2601.01125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Per-Loss Adapters for Gradient Conflict in Physics-Informed Neural Networks](https://arxiv.org/abs/2605.10136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Federated Learning for Gradient Alignment](https://arxiv.org/abs/2605.02143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalizing Marketplace Policies with Competing Objectives and Constrained Experiments: Evidence from a Job Marketplace](https://doi.org/10.1145/3770855.3818460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Constrained Adaptive Flow Matching for Climate Downscaling](https://arxiv.org/abs/2604.03459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-guided inverse design of Co-based superalloys using machine learning and multi-objective optimization for enhanced $γ&#x27;$ solvus temperature](https://arxiv.org/abs/2609.27405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-informed neural networks for spacecraft trajectory optimization with exact boundary conditions](https://arxiv.org/abs/2611.21933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -85,7 +85,7 @@
 | [PhysRF-WorldJEPA: Transforming Heterogeneous Large Language Models into Manifold-Decoupled Millimeter-Wave Radar World Models](https://arxiv.org/abs/2611.32113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PhysVideoGenerator: Towards Physically Aware Video Generation via Latent Physics Guidance](https://arxiv.org/abs/2601.03665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PID-Guided Partial Alignment for Multimodal Decentralized Federated Learning](https://arxiv.org/abs/2601.10012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Population-Based Multi-Objective Training of Discriminators for Semi-Supervised GANs](https://arxiv.org/abs/2607.01907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Population-Based Multi-Objective Training of Discriminators for Semi-Supervised GANs](https://doi.org/10.1109/flics70075.2026.11621885) | 2026 | 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Precision Switching Schedule for Efficient Control Implementations](https://arxiv.org/abs/2603.00616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PredErase: Training-Free Object-and-Effect Removal with Predictive Latent Guidance](https://arxiv.org/abs/2609.00956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting Mergeability of Parameter-Efficient Fine-Tuning Updates](https://arxiv.org/abs/2606.19549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

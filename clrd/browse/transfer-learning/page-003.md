@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Benchmarking Pathology Foundation Models for Breast Cancer Survival Prediction](https://arxiv.org/abs/2604.24679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BenchTrace: A Benchmark for Testing Reflection Ability and Controlled Evolution in LLM Agents](https://arxiv.org/abs/2605.29225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Ambiguous Visual Cues: Studying Physiological Disruptions and Cross-Modal Inconsistencies in Deepfake Videos](https://arxiv.org/abs/2609.12668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond average warming: Two-sample inference for dense-sparse functional data reveals changes in intraday temperature patterns](https://arxiv.org/abs/2605.27335) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Backbone Backpropagation: A Decoupled Strategy for Efficient Transfer Learning](https://arxiv.org/abs/2607.13043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Data-Driven: How Physics-Informed Neural Networks are Reshaping Multi-Physics Design and Discovery](https://arxiv.org/abs/2606.21945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Do Open-Vocabulary Detectors Transfer to Aerial Imagery? A Comparative Evaluation](https://arxiv.org/abs/2601.22164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Pretrained Backbones Transfer to Physical Sensors? A Systematic Study of Multimodal Initialization Across the Sensor Stack](https://arxiv.org/abs/2611.04034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Doubly robust target inference for generalized linear regression with completely missing covariates](https://arxiv.org/abs/2609.24086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DREAMS: Diverse Reactions of Engagement and Attention Mind States Dataset](https://doi.org/10.1007/978-3-031-78341-8_11) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DSSCNet: A Transfer Learning Framework for Cross-Corpus Dysarthric Speech Severity Classification](https://arxiv.org/abs/2606.22178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DSVTLA: Deep Swin Vision Transformer-Based Transfer Learning Architecture for Multi-Type Cancer Histopathological Cancer Image Classification](https://arxiv.org/abs/2604.09468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

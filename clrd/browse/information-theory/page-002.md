@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HFedMoE: Resource-aware Heterogeneous Federated Learning with Mixture-of-Experts](https://doi.org/10.1109/tmc.2026.3725213) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Linguistic Bias Mitigation for Spoofing Detection via Gradient Reversal and A Variational Information Bottleneck](https://doi.org/10.21437/interspeech.2026-676) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multimodal Information Interactions Bottleneck for Multimodal Self-Supervised Learning](https://doi.org/10.1109/tpami.2026.3751756) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-Supervised Trusted Dual Information Bottleneck for Multi-Modal Clustering](https://doi.org/10.1109/tip.2026.3757242) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Learning-Driven Channel Representation for Wireless Localization: From Channel Observations to Location Inference](https://arxiv.org/abs/2607.14938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving](https://arxiv.org/abs/2612.02720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Physically Meaningful and Actionable Key Geometries via Multimodal Information Bottlenecks for Molecule--Surface System Discovery](https://arxiv.org/abs/2611.35504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lessons from Skill Development Programs -- Livelihood College of Dhamtari](https://doi.org/10.1007/978-3-031-80829-6_13) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

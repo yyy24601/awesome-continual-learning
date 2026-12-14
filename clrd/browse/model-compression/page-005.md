@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Investigating Model Compression for Neural Machine Translation in the Biomedical Domain](https://doi.org/10.5281/zenodo.19135901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Investigating Target Class Influence on Neural Network Compressibility for Energy-Autonomous Avian Monitoring](https://arxiv.org/abs/2602.17751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IrekoGPT: Turning Structured Pruning into Post-Hoc Slimmable LLMs](https://arxiv.org/abs/2610.00426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Is Retraining-Free Enough? The Necessity of Router Calibration for Efficient MoE Compression](https://arxiv.org/abs/2603.02217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [It Takes a MAESTRO To Prune Bad Experts](https://arxiv.org/abs/2607.08601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [JetCoRD: Reliability-Gated Correction of Jet Taggers over Two Frozen Teachers](https://arxiv.org/abs/2607.15531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [JetFormer: A Scalable and Efficient Transformer for Jet Tagging from Offline Analysis to FPGA Triggers](https://arxiv.org/abs/2601.17215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Interpretability-Guided Pruning and Near-Optimal Weight Quantisation for Deep Vehicular Channel Estimators](https://arxiv.org/abs/2612.10893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Joint Structural Pruning and Mixed-Precision Quantization for LLM Compression](https://arxiv.org/abs/2606.07819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JustQuant: You Don&#x27;t Need Smoothing, SVD, or Rotation for 4-Bit Activation Quantization](https://arxiv.org/abs/2609.33601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JW-VL: A Vision-Language Model for Solar Physics](https://doi.org/10.1088/1674-4527/ae5a5d) | 2026 | Research in Astronomy and Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [K2P: Label-Free Knowledge to Prompt Distillation](https://arxiv.org/abs/2609.38898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Multimodal Semantic Communication using Shared and Unique Representation Decomposition](https://doi.org/10.1109/tvt.2026.3761974) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multimodal Training to Unimodal Deployment: Leveraging Unstructured Data During Training to Optimize Structured Data Only Deployment](https://arxiv.org/abs/2603.22530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Aligned Small Language Model Framework for SUD Patient Dialogue Generation](https://arxiv.org/abs/2610.09209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective Structured Pruning of LLMs for Latency and Model Size Optimization](https://arxiv.org/abs/2607.22583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Scale Temporal Domain Alignment for Federated Video Domain Adaptation](https://arxiv.org/abs/2608.29186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Bacterial Colony Detection and Classification Using YOLOv8 with Edge Optimization for Resource-Constrained Deployment](https://arxiv.org/abs/2609.09818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Teacher Distillation for Cross-Domain Streaming Electrolaryngeal Speech Encoding](https://arxiv.org/abs/2609.18686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Teacher Ensemble Distillation: A Mathematical Framework for Probability-Domain Knowledge Aggregation](https://arxiv.org/abs/2601.09165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Teacher Knowledge Distillation via Teacher-Informed Mixture Priors](https://arxiv.org/abs/2605.27967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Teacher Reasoning Distillation for LLM Recommendation with Self-Exploration](https://arxiv.org/abs/2611.02457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-View Relational Distillation for Spatial Reasoning with Vision-Language Models](https://arxiv.org/abs/2608.10864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MUOT_3M: A 3 Million Frame Multimodal Underwater Benchmark and the MUTrack Tracking Method](https://arxiv.org/abs/2602.18006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

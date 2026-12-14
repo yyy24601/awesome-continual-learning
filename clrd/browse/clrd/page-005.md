@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [COPAL: Continual Pruning in Large Language Generative Models](https://proceedings.mlr.press/v235/malla24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [CorDA: Context-Oriented Decomposition Adaptation of Large Language Models for Task-Aware Parameter-Efficient Fine-tuning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/83f95bb0ac5046338ea2afe3390e9f4b-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Craftax: A Lightning-Fast Benchmark for Open-Ended Reinforcement Learning](https://proceedings.mlr.press/v235/matthews24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [CroMo-Mixup: Augmenting Cross-Model Representations for Continual Self-Supervised Learning](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/10398_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Cs2K: Class-specific and Class-shared Knowledge Guidance for Incremental Semantic Segmentation](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/780_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Fixed Non-negative Orthogonal Classifier: Inducing Zero-mean Neural Collapse with Feature Dimension Separation](https://proceedings.iclr.cc/paper_files/paper/2024/hash/c07d71ff0bc042e4b9acd626a79597fa-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Forgetting, Ignorance or Myopia: Revisiting Key Challenges in Online Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/6b44ee74539ea77d6a0d50d468724371-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [GCD: Advancing Vision-Language Models for Incremental Object Detection via Global Alignment and Correspondence Distillation](https://ojs.aaai.org/index.php/AAAI/article/view/32864) | 2024 | AAAI | A | A&#42; | Candidate | curated_label |
-| [How to Continually Adapt Text-to-Image Diffusion Models for Flexible Customization?](https://proceedings.neurips.cc/paper_files/paper/2024/hash/eadb6e5ed8a02ada4affb07dfd62ab5e-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Human Motion Forecasting in Dynamic Domain Shifts: A Homeostatic Continual Test-time Adaptation Framework](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4599_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |

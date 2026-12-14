@@ -4,22 +4,23 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Phi-Former: A Pairwise Hierarchical Approach for Compound-Protein Interactions Prediction](https://arxiv.org/abs/2602.05479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Phase Transitions for Feature Learning in Neural Networks](https://arxiv.org/abs/2602.01434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Phase Transitions in Attention: A Bayesian Theory of Copy Head Emergence](https://arxiv.org/abs/2606.12058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PhiJEPA: Denoising Latent Predictions for Visual Representation Learning](https://arxiv.org/abs/2611.27516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models](https://arxiv.org/abs/2611.24938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [physfusion: A Transformer-based Dual-Stream Radar and Vision Fusion Framework for Open Water Surface Object Detection](https://arxiv.org/abs/2603.01947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [physfusion: A Transformer-based Dual-Stream Radar and Vision Fusion Framework for Open Water Surface Object Detection](https://doi.org/10.1109/jsen.2026.3697429) | 2026 | IEEE Sensors Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PhysGuard: Fisher-Guided Gradient Projection for Sim-to-Real Neural PDE Surrogates](https://arxiv.org/abs/2606.16602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physical probes expose and alleviate chemical-environment collapse in molecular representations](https://arxiv.org/abs/2605.10429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics Aware Representation Learning on Electronic Charge Density for Materials Property Prediction](https://doi.org/10.1021/acs.jcim.6c00235) | 2026 | Journal of Chemical Information and Modeling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Physics-Constrained Autoencoder for Interpretable Health Representation Learning in Turbofan Engines](https://arxiv.org/abs/2611.14266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Physics-Embedded Feature Learning for AI in Medical Imaging](https://arxiv.org/abs/2603.28057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Physics-Embedded Feature Learning for AI in Medical Imaging](https://doi.org/10.1109/southeastcon63549.2026.11476195) | 2026 | SoutheastCon | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Physics-Guided Attention in a Lightweight TCN for Efficient WiFi CSI-Based Human Activity Recognition](https://arxiv.org/abs/2606.01834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PiCo: Active Manifold Canonicalization for Robust Robotic Visual Anomaly Detection](https://arxiv.org/abs/2603.23122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PIEDet: Prototype-Driven Intrinsically Explainable Object Detection](https://arxiv.org/abs/2604.13981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PilotWiMAE: Pilot-Native Representation Learning for Wireless Channels](https://arxiv.org/abs/2605.22856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PinCLIP: Large-scale Foundational Multimodal Representation at Pinterest](https://arxiv.org/abs/2603.03544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PinMix: Image-Guided Coordinate-based Fusion of Geospatial Foundation Representations](https://arxiv.org/abs/2612.13028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pixel-level Counterfactual Contrastive Learning for Medical Image Segmentation](https://arxiv.org/abs/2603.17110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pixel-level Counterfactual Contrastive Learning for Medical Image Segmentation](https://doi.org/10.1109/isbi61048.2026.11515841) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Pixel-level Scene Understanding in One Token: Visual States Need What-is-Where Composition](https://arxiv.org/abs/2603.13904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Plasma Proteomic Mediators of Epigenetic Age Acceleration in Alzheimer&#x27;s Disease An Explainable Machine Learning and Mediation Framework](https://doi.org/10.5281/zenodo.25088133) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [PlatoLTL: Scaling LTL-Guided Multi-Task RL](https://arxiv.org/abs/2601.22891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -29,8 +30,6 @@
 | [PointWorld: Scaling 3D World Models for In-The-Wild Robotic Manipulation](https://arxiv.org/abs/2601.03782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pointy - A Lightweight Transformer for Point Cloud Foundation Models](https://doi.org/10.1007/978-3-032-07343-3_27) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PolyFusionAgent: A Multimodal Foundation Model and Autonomous AI Assistant for Polymer Property Prediction and Inverse Design](https://arxiv.org/abs/2605.26543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Polynomial Mixing for Efficient Self-supervised Speech Encoders](https://arxiv.org/abs/2603.00683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Position-Aware Self-supervised Representation Learning for Cross-mode Radar Signal Recognition](https://arxiv.org/abs/2602.11196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Post-hoc refinement of multi-task jet flavour tagging with auxiliary readouts](https://arxiv.org/abs/2612.16455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PoultryLeX-Net: Domain-Adaptive Dual-Stream Transformer Architecture for Large-Scale Poultry Stakeholder Modeling](https://arxiv.org/abs/2603.09991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRECTR-V2:Unified Relevance-CTR Framework with Cross-User Preference Mining, Exposure Bias Correction, and LLM-Distilled Encoder Optimization](https://arxiv.org/abs/2602.20676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Scaling Laws from Sequential Feature Recovery: A Solvable Hierarchical Model](https://arxiv.org/abs/2605.14567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Mixture-of-Experts Image Generators with Better Representations](https://arxiv.org/abs/2611.41781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Multilingual Semantic Search in Uber Eats Delivery](https://arxiv.org/abs/2603.06586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scaling of learning time for high dimensional inputs](https://arxiv.org/abs/2603.01184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

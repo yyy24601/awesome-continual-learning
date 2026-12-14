@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SAGI: Semantically Aligned and Uncertainty Guided AI Image Inpainting](https://openaccess.thecvf.com/content/ICCV2025/html/Giakoumoglou_SAGI_Semantically_Aligned_and_Uncertainty_Guided_AI_Image_Inpainting_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Set Valued Predictions For Robust Domain Generalization](https://proceedings.mlr.press/v267/tsibulsky25a.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Single Domain Generalization for Few-Shot Counting via Universal Representation Matching](https://openaccess.thecvf.com/content/CVPR2025/html/Chen_Single_Domain_Generalization_for_Few-Shot_Counting_via_Universal_Representation_Matching_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [SSTAG: Structure-Aware Self-Supervised Learning Method for Text-Attributed Graphs](https://proceedings.neurips.cc/paper_files/paper/2025/hash/14730e0dd6ac1c4a5765310909fd51b1-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [STRAP: Spatio-Temporal Pattern Retrieval for Out-of-Distribution Generalization](https://proceedings.neurips.cc/paper_files/paper/2025/hash/ab062c6281873221743383f9619e07d2-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -52,11 +54,13 @@
 | [LEADER: Lightweight End-to-End Attention-Gated Dual Encoder-Decoder Network for Robust Minutiae Extraction](https://doi.org/10.1109/tifs.2026.3746873) | 2026 | IEEE Transactions on Information Forensics and Security | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LIDEA: Human-to-Robot Imitation Learning via Implicit Feature Distillation and Explicit Geometry Alignment](https://doi.org/10.1109/iros61738.2026.11776435) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [NeuralMUSIC: A Hybrid Neural-Subspace Framework for Robot Sound Source Localization](https://doi.org/10.1109/iros61738.2026.11776257) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [PhasorNet: Learning Structure from Frequency for Real-Time Stereo Matching](https://doi.org/10.5244/c.40.214) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Prompt Disentanglement via Language Guidance and Representation Alignment for Domain Generalization](https://doi.org/10.1109/tpami.2026.3661049) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VISTA: Visually Guided Acoustic Transfer Filtering for 360-Degree Video-to-Spatial-Audio Generation](https://doi.org/10.1109/tpami.2026.3761821) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Diff9D: Diffusion-Based Domain-Generalized Category-Level 9-DoF Object Pose Estimation](https://doi.org/10.1109/tpami.2025.3552132) | 2025 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GeneralizeFormer: Layer-Adaptive Model Generation across Test-Time Distribution Shifts](https://doi.org/10.1109/wacv61041.2025.00638) | 2025 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Seen Bounds: Class-Centric Polarization for Single-Domain Generalized Deep Metric Learning](https://doi.org/10.1016/j.patcog.2026.114746) | 2027 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Passive Reconnaissance of Routing-Layer Defenses in OLSR-Based MANETs using ML](https://doi.org/10.1016/j.comnet.2026.112910) | 2027 | Computer Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Advancing federated domain generalization in ophthalmology: Vision enhancement and consistency assurance for multicenter fundus image segmentation](https://doi.org/10.1016/j.patcog.2025.111993) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [A hybrid dual-augmentation constraint framework for single-source domain generalization in medical image segmentation](https://doi.org/10.1016/j.patcog.2025.112082) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [bi-modal textual prompt learning for vision-language models in remote sensing](https://doi.org/10.1109/icassp55912.2026.11461955) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [BreastMammo and DenseMammo: Benchmarks for Mammography Domain Generalization](https://arxiv.org/abs/2608.10271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BRIDGE and TCH-Net: Heterogeneous Benchmark and Multi-Branch Baseline for Cross-Domain IoT Botnet Detection](https://arxiv.org/abs/2604.11324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridge: Basis-Driven Causal Inference Marries VFMs for Domain Generalization](https://arxiv.org/abs/2604.26820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging Domains through Subspace-Aware Model Merging](https://arxiv.org/abs/2603.05768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bringing Value Models Back: Generative Critics for Value Modeling in LLM Reinforcement Learning](https://arxiv.org/abs/2604.10701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BruNet: A Cross-Domain Transfer Framework for Bruise Segmentation](https://arxiv.org/abs/2609.11463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building Explicit World Model for Zero-Shot Open-World Object Manipulation](https://arxiv.org/abs/2603.13825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

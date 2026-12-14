@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [High-Dimensional Analysis of Gradient Flow for Extensive-Width Quadratic Neural Networks](https://arxiv.org/abs/2601.10483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HiLoRA: Hierarchical Low-Rank Adaptation for Personalized Federated Learning](https://arxiv.org/abs/2603.02785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HiRo: A Compact Four-Directional Hierarchical Reservoir Token-Mixer for Efficient Image Classification](https://doi.org/10.1145/3822454.3822478) | 2026 | Proceedings of the International Conference on Neuromorphic Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HistoFusionNet: Histogram-Guided Fusion and Frequency-Adaptive Refinement for Nighttime Image Dehazing](https://arxiv.org/abs/2604.03800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HistoMet: A Pan-Cancer Deep Learning Framework for Prognostic Prediction of Metastatic Progression and Site Tropism from Primary Tumor Histopathology](https://arxiv.org/abs/2602.07608) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Histo-MExNet: A Unified Framework for Real-World, Cross-Magnification, and Trustworthy Breast Cancer Histopathology](https://arxiv.org/abs/2603.14416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Histopathology Image Normalization via Latent Manifold Compaction](https://arxiv.org/abs/2602.24251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hitting Time Isomorphism for Multi-Stage Planning with Foundation Policies](https://arxiv.org/abs/2605.06470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Homophily-aware Supervised Contrastive Counterfactual Augmented Fair Graph Neural Network](https://doi.org/10.1109/satml68715.2026.00011) | 2026 | IEEE Conference on Secure and Trustworthy Machine Learning (SaTML) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HoT-SSM:Higher-order Temporal Knowledge Graph Reasoning with State Space Models for Health Care](https://arxiv.org/abs/2606.05994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Do Decoder-Only LLMs Perceive Users? Rethinking Attention Masking for User Representation Learning](https://arxiv.org/abs/2602.10622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [LUMIR: Decoupled Multimodal Representation Learning from Heterogeneous Data for Next-POI Recommendation](https://arxiv.org/abs/2611.14004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LungCRCT: Causal Representation based Lung CT Processing for Lung Cancer Treatment](https://arxiv.org/abs/2601.18118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LURIA: Cognition-Aware Anatomy-Guided JEPA for Neurodegenerative Representation Learning](https://arxiv.org/abs/2612.09329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LVDrive: Latent Visual Representation Enhanced Vision-Language-Action Autonomous Driving Model](https://arxiv.org/abs/2605.22089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LWM-Temporal: Sparse Spatio-Temporal Attention for Wireless Channel Representation Learning](https://doi.org/10.1109/icc59461.2026.11586824) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [M2IR: Proactive All-in-One Image Restoration via Mamba-style Modulation and Mixture-of-Experts](https://arxiv.org/abs/2603.14816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [M2P: Improving Visual Foundation Models with Mask-to-Point Weakly-Supervised Learning for Dense Point Tracking](https://arxiv.org/abs/2603.17813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [M2S-AVSR: Modality-aware Multi-view Self-supervised Representation for Robust Audio-Visual Speech Recognition](https://arxiv.org/abs/2606.05763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine-learned particle flow as a foundation model for collider physics](https://doi.org/10.1103/v5n3-d3tn) | 2026 | PRX Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MAD: Microenvironment-Aware Distillation -- A Pretraining Strategy for Virtual Spatial Omics from Microscopy](https://arxiv.org/abs/2603.13401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MahaVar: OOD Detection via Class-wise Mahalanobis Distance Variance under Neural Collapse](https://arxiv.org/abs/2605.14413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

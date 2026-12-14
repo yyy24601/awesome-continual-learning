@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Network Inference via Hardware-Aware Architecture Search, Model Pruning &amp; Quantization](https://doi.org/10.1109/icl-gnss70771.2026.11767872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Personalized Reranking with Semi-Autoregressive Generation and Online Knowledge Distillation](https://arxiv.org/abs/2603.07107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Secure Federated Learning via Information-Theoretically Secure Key Distribution: A Medical Imaging Case Study](https://doi.org/10.1145/3842721.3850112) | 2026 | Proceedings of the Twenty-seventh International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Efficient training for compact compression models via sequential distillation](https://arxiv.org/abs/2601.05639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Video Diffusion Models: Advancements and Challenges](https://arxiv.org/abs/2604.15911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient VQ-QAT and Mixed Vector/Linear quantized Neural Networks](https://arxiv.org/abs/2604.23172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EGAD: Entropy-Guided Adaptive Distillation for Token-Level Knowledge Transfer](https://arxiv.org/abs/2605.01732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum](https://arxiv.org/abs/2612.13901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Elite-Driven Support Vector Machines for Classification](https://arxiv.org/abs/2604.25158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EL -RAKHAWI INFORMATION-THEORETIC DYNAMIC PRUNING FRAMEWORK (EITDP) A MATHEMATICAL APPROACH TO REAL-TIME NEURAL NETWORK SPARSIFICATION](https://doi.org/10.5281/zenodo.21494910) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Embodied Foundation Models at the Edge: A Survey of Deployment Constraints and Mitigation Strategies](https://arxiv.org/abs/2603.16952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emergence of Fibrations, Compression, and Symmetry Breaking in Artificial Neural Networks](https://arxiv.org/abs/2609.01768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Invariant Gradient Alignment for Robust Reasoning Distillation](https://arxiv.org/abs/2606.05025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InvarOrd: Self-Supervised Ordinal Knowledge Distillation with Rank-Invariant Alignment for Label-Efficient Cross-Species Hyperspectral Fish Freshness Assessment](https://arxiv.org/abs/2611.19472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Investigating Knowledge Distillation Through Neural Networks for Protein Binding Affinity Prediction](https://arxiv.org/abs/2601.03704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Investigating Model Compression for Neural Machine Translation in the Biomedical Domain](https://doi.org/10.5281/zenodo.19135901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Investigating Target Class Influence on Neural Network Compressibility for Energy-Autonomous Avian Monitoring](https://arxiv.org/abs/2602.17751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IrekoGPT: Turning Structured Pruning into Post-Hoc Slimmable LLMs](https://arxiv.org/abs/2610.00426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is Retraining-Free Enough? The Necessity of Router Calibration for Efficient MoE Compression](https://arxiv.org/abs/2603.02217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [It Takes a MAESTRO To Prune Bad Experts](https://arxiv.org/abs/2607.08601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JetCoRD: Reliability-Gated Correction of Jet Taggers over Two Frozen Teachers](https://arxiv.org/abs/2607.15531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JetFormer: A Scalable and Efficient Transformer for Jet Tagging from Offline Analysis to FPGA Triggers](https://arxiv.org/abs/2601.17215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Interpretability-Guided Pruning and Near-Optimal Weight Quantisation for Deep Vehicular Channel Estimators](https://arxiv.org/abs/2612.10893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Joint Structural Pruning and Mixed-Precision Quantization for LLM Compression](https://arxiv.org/abs/2606.07819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Experimental Realization of Optimized Ternary Mirror Coatings](https://arxiv.org/abs/2601.17886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ExpertVerse: A General-Purpose Benchmark for Expert-Level Reasoning in Knowledge-Intensive Visual Synthesis](https://arxiv.org/abs/2607.19341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Model Routing for Agentic Workflows](https://arxiv.org/abs/2604.03527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploration of Pareto-preserving Search Space Transformations in Multi-objective Test Functions](https://doi.org/10.1145/3795095.3805129) | 2026 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring new directions in enhancing the ACTS parameter optimization suite](https://arxiv.org/abs/2608.14714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Multi-Objective Optimization for Synthetic-to-Real Style Transfer](https://arxiv.org/abs/2602.03625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Optimization of 6-Inch GaAs Diamond Wire Sawing Process Parameters Based on Orthogonal Experiments](https://doi.org/10.3390/cryst16120787) | 2026 | Crystals | — | — | Metadata verified | metadata_api |
 | [Multi-objective optimization of a sustainable closed-loop supply chain network integrating time-varying life-cycle emission factors and carbon pricing policies](https://doi.org/10.1016/j.envc.2026.101740) | 2026 | Environmental Challenges | — | — | Metadata verified | metadata_api |
-| [Multi objective optimization of EDM process parameters for HCHCr steel](https://doi.org/10.1016/j.matpr.2023.12.028) | 2026 | Materials Today: Proceedings | — | — | Metadata verified | metadata_api |
-| [Multi-Objective Optimization of Electric Vehicle Charging: A Computational Framework for Balancing Electricity Cost and Battery Degradation under Grid Constraints](https://doi.org/10.5281/zenodo.25124436) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

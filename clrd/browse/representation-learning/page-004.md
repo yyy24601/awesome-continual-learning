@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Concept frustration: Aligning human concepts and machine representations](https://arxiv.org/abs/2603.29654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Concept Modulation Models: A Unified Framework for Identifiability and Extrapolation](https://arxiv.org/abs/2606.18509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ConceptTracer: Interactive Analysis of Concept Saliency and Selectivity in Neural Representations](https://arxiv.org/abs/2604.07019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conditional latent factorisation for equation discovery: Discovering interpretable stellar mass equations from representations of galaxy spectra](https://arxiv.org/abs/2612.04541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conditional Polarization Guidance for Camouflaged Object Detection](https://arxiv.org/abs/2603.30008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conferencing Tokens: Learning Compact Human Representations for Video Communication](https://arxiv.org/abs/2612.07389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Confusion-Aware Spectral Regularizer for Long-Tailed Recognition](https://arxiv.org/abs/2603.16732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ConsisFormer: Compute-Efficient Transformer for Wireless Foundation Models Based on Channel Consistency](https://doi.org/10.1109/jstsp.2026.3753091) | 2026 | IEEE Journal of Selected Topics in Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Consistency-Aware Text-Driven Representation Learning for Multimodal Vehicle Re-Identification](https://arxiv.org/abs/2612.08131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constraints Matrix Diffusion based Generative Neural Solver for Vehicle Routing Problems](https://arxiv.org/abs/2603.07568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constructing Generalizable Parallel Algorithm Portfolios for Multi-Objective Binary Optimization via General-Purpose Instance Generation](https://arxiv.org/abs/2605.15729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Efficient Domain-Adaptive Policy Learning via Kernel Representation with Application to Quadrotor Control under Non-Stationary Disturbances](https://arxiv.org/abs/2606.13842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Optimization of Mechanical Metamaterials via Transferable Representation Learning](https://arxiv.org/abs/2611.28362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient RWKV-based Representation Learning for 3D Point Clouds](https://arxiv.org/abs/2606.10395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient single-view 3D Gaussian reconstruction and novel-view synthesis](https://doi.org/10.5281/zenodo.25005583) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Efficient Unsupervised Environment Design through Hierarchical Policy Representation Learning](https://arxiv.org/abs/2602.09813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ego Guidance: Enhancing Robot Policy Learning with Action-Free Human Egocentric Videos](https://arxiv.org/abs/2611.13685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EgoMIP: Learning Multi-Level Interaction Priors for Robot Manipulation](https://arxiv.org/abs/2611.40708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EHR Representation Learning with Multi-Granularity Cauchy-Schwarz Contrastive Learning](https://arxiv.org/abs/2611.41419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Elastic Spiking Transformers for Efficient Gesture Understanding](https://doi.org/10.1109/fg67764.2026.11556944) | 2026 | IEEE 20th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Electrocardiogram Classification with Transformers Using Koopman and Wavelet Features](https://arxiv.org/abs/2603.08339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Electron Density as an Inductive Bias for Molecular Representation Learning](https://arxiv.org/abs/2612.07781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

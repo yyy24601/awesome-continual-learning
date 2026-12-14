@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Generative Adversarial Graph Neural Network for Synthetic Time Series Data](https://arxiv.org/abs/2605.22215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agentic retrieval-augmented multi-graph gated recurrent network for temporal fraud detection in dynamic transaction networks](https://doi.org/10.1016/j.asej.2026.104550) | 2026 | Ain Shams Engineering Journal | — | — | Metadata verified | metadata_api |
+| [AGENTS4GEOS: agentic platform for open-source multi-physics simulation](https://arxiv.org/abs/2607.18557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AgForce Enables Antigen-conditioned Generative Antibody Design](https://arxiv.org/abs/2605.21610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aggregation Dispersion: An Information-Geometric Diagnostic of Oversmoothing in Graph Neural Networks](https://arxiv.org/abs/2611.29600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A GNN-Enhanced Reinforcement Learning Framework for Emergency Communications in ORAN-based Non-Terrestrial Networks](https://arxiv.org/abs/2609.06697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Graph-Based Control Interface for Traffic Signals on Heterogeneous Road Networks](https://arxiv.org/abs/2607.21831) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A graph-based Neural Network surrogate model for accelerating semi-analytical model of galaxy formation and evolution](https://arxiv.org/abs/2604.23147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Beyond Fixed Features: Architecture-Dependent Sensitivity to Node Representations under Heterophily](https://arxiv.org/abs/2609.33764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Fixed Prompt Configuration: Alternating Policy Learning for Adaptive Topology-Based Prompting in Few-Shot Graph Learning](https://arxiv.org/abs/2611.29950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Flat Netlist: Hierarchical Graph Representation Learning for Scalable Analysis of Sequential Circuits](https://doi.org/10.1145/3770743.3803902) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Beyond Foreign-Key Connectivity: Semantic Relationship Representation for Relational Deep Learning](https://arxiv.org/abs/2611.14706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Graph Information Bottleneck: Creating Bimodal Edge Score Distributions for GNN Explanation](https://arxiv.org/abs/2611.36137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Homophily: Towards Generalized Graph Reconstruction Attack and Defense](https://arxiv.org/abs/2606.08067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Individual Mimicry: Constructing Human-Like Social network with Graph-Augmented LLM Agents](https://arxiv.org/abs/2605.12512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Message Passing: A Symbolic Alternative for Expressive and Interpretable Graph Learning](https://arxiv.org/abs/2602.16947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

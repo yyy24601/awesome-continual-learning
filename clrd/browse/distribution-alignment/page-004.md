@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CSO: Refining Robotic Policies via Skill Distribution Alignment and Skill-Grained Optimization](https://arxiv.org/abs/2610.38357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CtrlCoT: Dual-Granularity Chain-of-Thought Compression for Controllable Reasoning](https://arxiv.org/abs/2601.20467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Curvature bounds for the cost of coherence in conditional optimal transport](https://arxiv.org/abs/2610.09738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curvature-Conditioned Measures for Cosmological Peak Statistics: A Transport-Geometric Framework](https://doi.org/10.1088/1475-7516/2026/09/059) | 2026 | Journal of Cosmology and Astroparticle Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Curvature-Guided Geometric Representation for Protein-Ligand Binding Affinity Prediction](https://arxiv.org/abs/2606.14159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curvature-Guided Sparsification for Graphs with Community Structure](https://arxiv.org/abs/2610.38708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Few-Shot Distribution-Aligned Flow Matching for Data Synthesis in Medical Image Segmentation](https://arxiv.org/abs/2604.02868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FGML-DG: Feynman-Inspired Cognitive Science Paradigm for Cross-Domain Medical Image Segmentation](https://doi.org/10.3233/faia251276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fidelity-Diversity Metrics for Text](https://arxiv.org/abs/2607.04563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Field Codes for Distributed Coupling Samplers and Certified Empirical Transport](https://arxiv.org/abs/2607.27078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FiLoRA: Focus-and-Ignore LoRA for Controllable Feature Reliance](https://arxiv.org/abs/2602.02060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Financial Tail Risk Beyond Lipschitz Continuity via Semi-Discrete Optimal Transport](https://arxiv.org/abs/2609.27785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Improving Generalization and Uncertainty Quantification of Photometric Redshift Models](https://doi.org/10.3847/1538-3881/ae2ffe) | 2026 | The Astronomical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving PET/CT-Based Whole-Body Lesion Segmentation Using Prediction Uncertainty-Augmented Models](https://arxiv.org/abs/2606.10115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving the Linearized Laplace Approximation via Quadratic Approximations](https://doi.org/10.14428/esann/2026.es2026-154) | 2026 | ESANN  proceesdings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving the Sensitivity of Gravitational Wave Detection with Weighted Conformal Prediction](https://arxiv.org/abs/2609.11401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [OLU-DRNet: Source Code for Ordinal Learning and Uncertainty-Guided CNN-Transformer with Attention-Pooled Retinal Tokens for Diabetic Retinopathy Severity Grading](https://doi.org/10.5281/zenodo.25076768) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [On a Probability Inequality for Order Statistics with Applications to Bootstrap, Conformal Prediction, and more](https://arxiv.org/abs/2604.15229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One CT Unified Model Training Framework to Rule All Scanning Protocols](https://doi.org/10.1145/3767308.3835190) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [One Probability, Two Roles: The Separation of Coherence and Frequency in Adaptive Regimes](https://arxiv.org/abs/2609.04115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

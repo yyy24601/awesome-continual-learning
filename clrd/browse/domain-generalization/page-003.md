@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bridging Domains through Subspace-Aware Model Merging](https://arxiv.org/abs/2603.05768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bringing Value Models Back: Generative Critics for Value Modeling in LLM Reinforcement Learning](https://arxiv.org/abs/2604.10701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BruNet: A Cross-Domain Transfer Framework for Bruise Segmentation](https://arxiv.org/abs/2609.11463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Building Explicit World Model for Zero-Shot Open-World Object Manipulation](https://arxiv.org/abs/2603.13825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [By-Construction Numerical Grounding, Artifact-Scoped Verification, and Monotonic Coverage in Multi-Agent Long-Form Report Generation](https://doi.org/10.5281/zenodo.24961124) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [C2F-Thinker: Coarse-to-Fine Reasoning with Hint-Guided Reinforcement Learning for Multimodal Sentiment Analysis](https://arxiv.org/abs/2604.00013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAD-Free Learning of Spacecraft Pose Estimators via NeRF-Based Augmentations](https://arxiv.org/abs/2605.19649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Frequency Adapter with SAM for Generalized Medical Image Segmentation](https://arxiv.org/abs/2605.09925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency-domain general synthetic iterative scheme for efficient simulation of oscillatory rarefied gas flows](https://doi.org/10.1016/j.apm.2026.116900) | 2026 | Applied Mathematical Modelling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Frequency-Domain Mixing Data Augmentation for Malicious Traffic Detection](https://doi.org/10.1145/3830454.3846642) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [From Abusive Language Classification to Sequence Labeling Identification](https://arxiv.org/abs/2610.06287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Adult Renal Masses to Pediatric Wilms Tumors: Evaluating Cross-Domain Generalization of Kidney Lesion Segmentation on MRI](https://arxiv.org/abs/2610.23568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Articulated Kinematics to Routed Visual Control for Action-Conditioned Surgical Video Generation](https://arxiv.org/abs/2605.08712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Entropy to Epiplexity: Rethinking Information for Computationally Bounded Intelligence](https://arxiv.org/abs/2601.03220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

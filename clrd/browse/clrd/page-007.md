@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Knowledge Decomposition and Replay: A Novel Cross-modal Image-Text Retrieval Continual Learning Method](https://dl.acm.org/doi/10.1145/3581783.3612207) | 2023 | ACM MM | A | A&#42; | Candidate | curated_label |
+| [Large-scale Lifelong Learning of In-context Instructions and How to Tackle It](https://aclanthology.org/2023.acl-long.703/) | 2023 | ACL | A | A&#42; | Candidate | curated_label |
 | Learning without Prejudices: Continual Unbiased Learning via Benign and Malignant Forgetting | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | Lightweight Prompt Learning with General Representation for Rehearsal-free Continual Learning | 2023 | NeurIPS | A | A&#42; | Candidate | curated_label |
 | [Loss Decoupling for Task-Agnostic Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/249f73e01f0a2bb6c8d971b565f159a7-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Co-Transport for Class-Incremental Learning](https://arxiv.org/abs/2107.12654) | 2021 | ACM MM | A | A&#42; | Conflict | curated_label |
 | [CPR: Classifier-Projection Regularization for Continual Learning](https://arxiv.org/abs/2006.07326) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Cross-Gradient Aggregation for Decentralized Learning from Non-IID data](https://proceedings.mlr.press/v139/esfandiari21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Curriculum-Meta Learning for Order-Robust Continual Relation Extraction](https://arxiv.org/abs/2101.01926) | 2021 | AAAI | A | A&#42; | Metadata verified | curated_label |
-| [Dataset Condensation with Differentiable Siamese Augmentation](https://proceedings.mlr.press/v139/zhao21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

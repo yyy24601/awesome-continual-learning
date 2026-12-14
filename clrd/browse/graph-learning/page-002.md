@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [D-VAE: A Variational Autoencoder for Directed Acyclic Graphs](https://proceedings.neurips.cc/paper_files/paper/2019/hash/e205ee2a5de471a70c1fd1b46033a75f-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [End to end learning and optimization on graphs](https://proceedings.neurips.cc/paper_files/paper/2019/hash/8bd39eae38511daad6152e84545e504d-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [GNNExplainer: Generating Explanations for Graph Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2019/hash/d80b7040b773199015de6d3b4293c8ff-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Graph U-Nets](https://proceedings.mlr.press/v97/gao19a.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -57,6 +58,7 @@
 | [Model Predictive Control of Tensegrity Robots via Contact-Aware Graph Neural Dynamics Model](https://doi.org/10.1109/iros61738.2026.11776235) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Phonation Graph Learning with Self-Supervised Speech Embeddings for ALS Detection and Progression Prediction](https://doi.org/10.21437/interspeech.2026-844) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Octopus-inspired Distributed Control for Soft Robotic Arms: A Graph Neural Network-Based Attention Policy with Environmental Interaction](https://doi.org/10.1109/iros61738.2026.11777598) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Paediatric-HGNN: A Hybrid Heterogeneous Graph Neural Network for Detecting Disfluency in Children&#x27;s Speech via Multiscale Acoustic Fusion](https://doi.org/10.21437/interspeech.2026-1131) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Relation-aware heterogeneous graph learning for robust cell-type annotation transfer with scHetGTL](https://doi.org/10.1093/bioinformatics/btag911) | 2026 | Bioinformatics | A | — | Metadata verified | metadata_api |
 | [GIANT - Global Path Integration and Attentive Graph Networks for Multi-Agent Trajectory Planning](https://doi.org/10.1109/iros60139.2025.11246312) | 2025 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LineMVGNN: Anti-Money Laundering with Line-Graph-Assisted Multi-View Graph Neural Networks](https://doi.org/10.3390/ai6040069) | 2025 | AI | A | Australasian B | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -99,6 +101,8 @@
 | [Multi-Modal Sensing Residual-Corrected GNN for mmWave Path Loss Prediction via Synesthesia of Machines](https://doi.org/10.1109/tcomm.2026.3735719) | 2026 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Scale Adaptive Neighborhood Awareness Transformer For Graph Fraud Detection](https://doi.org/10.1109/icassp55912.2026.11461504) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [NeuroBRIDGE: Behavior-Conditioned Koopman Dynamics with Riemannian Alignment for Early Substance Use Initiation Prediction from Longitudinal Functional Connectome](https://doi.org/10.1109/icassp55912.2026.11460782) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [PIMPC-GNN: Physics-Informed Multi-Phase Consensus Learning for Enhancing Imbalanced Node Classification in Graph Neural Networks](https://doi.org/10.1109/tnnls.2026.3709308) | 2026 | TNNLS | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Position: How can Graphs Help Large Language Models?](https://doi.org/10.1007/s11704-026-51651-6) | 2026 | Frontiers of Computer Science | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Scalable GNN-Based Power Allocation for Rate-Splitting Cell-Free Massive MIMO Systems](https://doi.org/10.1109/tcomm.2026.3714303) | 2026 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Speeding Up Temporal Interaction Graph Representation Learning through Graph Partitioning](https://doi.org/10.1007/s41019-026-00375-5) | 2026 | Data Science and Engineering | B | — | Metadata verified | metadata_api |
 | [TGFormer: Towards Temporal Graph Transformer with Auto-Correlation Mechanism](https://doi.org/10.1016/j.patcog.2025.112053) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -123,6 +127,7 @@
 | [MCPST: A Multiphase Consensus and Spatio–Temporal Learning for Few-Shot Traffic Forecasting via Physical Dynamics](https://doi.org/10.1109/jiot.2026.3700641) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
 | [Multi-Modal Graph Neural Network-Inspired Vessel Identification and Tracking for UAV-Based Maritime Surveillance](https://doi.org/10.1109/jiot.2026.3741844) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PCFEx: Point Cloud Feature Extraction for Graph Neural Networks](https://doi.org/10.1109/jiot.2025.3636395) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [polyDAG: Polynomial Acyclicity Constraints for Efficient Continuous Causal Discovery in Visual Semantic Graphs](https://doi.org/10.1007/s00371-026-04584-x) | 2026 | The Visual Computer | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Scalable end-to-end multi-view clustering via adaptive bipartite graph learning](https://doi.org/10.1016/j.eswa.2026.135449) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [What Artificial Intelligence can do for High-Performance Computing systems?](https://doi.org/10.1016/j.engappai.2025.113248) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [When sources disagree: Source-independent domain adaptation for multi-source graph transfer learning](https://doi.org/10.1016/j.eswa.2026.131584) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [A General Framework for Learning Algebraic Properties from Cayley Graphs using Graph Neural Networks](https://arxiv.org/abs/2606.26212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Generalization Theory for JEPA-Based World Models](https://arxiv.org/abs/2606.27014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Generalized Tikhonov Layer for Interpretable-by-design Graph Neural Networks](https://arxiv.org/abs/2605.28578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Generative Adversarial Graph Neural Network for Synthetic Time Series Data](https://arxiv.org/abs/2605.22215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Agentic retrieval-augmented multi-graph gated recurrent network for temporal fraud detection in dynamic transaction networks](https://doi.org/10.1016/j.asej.2026.104550) | 2026 | Ain Shams Engineering Journal | — | — | Metadata verified | metadata_api |
-| [AGENTS4GEOS: agentic platform for open-source multi-physics simulation](https://arxiv.org/abs/2607.18557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AgForce Enables Antigen-conditioned Generative Antibody Design](https://arxiv.org/abs/2605.21610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Aggregation Dispersion: An Information-Geometric Diagnostic of Oversmoothing in Graph Neural Networks](https://arxiv.org/abs/2611.29600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

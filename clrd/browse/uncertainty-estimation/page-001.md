@@ -177,6 +177,7 @@
 | [Galaxy Morphology Classification: Uncertainty Modeling and Out of Distribution Detection](https://doi.org/10.1016/j.ascom.2026.101180) | 2027 | Astronomy and Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Modelling magnetic material properties with uncertainty-aware neural networks](https://doi.org/10.1016/j.commatsci.2026.115073) | 2027 | Computational Materials Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Step Forecasting of Grape Berry Temperature based on LSTM Model with Feed-Forward Attention](https://doi.org/10.1016/j.compag.2026.112603) | 2027 | Computers and Electronics in Agriculture | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Physics-Informed Symbolic Regression for Predicting the Glass Transition Temperature of Alkali Borate Glasses](https://doi.org/10.1016/j.jnoncrysol.2026.124419) | 2027 | Journal of Non-Crystalline Solids | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [$2B$ or Not $2B$: A Tale of Three Algorithms for Streaming: Covariance Estimation after Welford and Chan-Golub-LeVeque](https://arxiv.org/abs/2605.00247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Bayesian framework for the uncanny valley in humanoid robot design](https://arxiv.org/abs/2607.13060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Bayesian Information-Theoretic Approach to Data Attribution](https://arxiv.org/abs/2604.03858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Active Calibration of Reachable Sets Using Approximate Pick-to-Learn](https://doi.org/10.1109/lcsys.2026.3710205) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Active Inference for Micro-Gesture Recognition: EFE-Guided Temporal Sampling and Adaptive Learning](https://arxiv.org/abs/2603.07559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active Learning for Molecular Discovery: A Retrospective Test toward TMC-1](https://arxiv.org/abs/2611.16741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Active learning for photonic crystals](https://doi.org/10.1364/oe.589388) | 2026 | Optics Express | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

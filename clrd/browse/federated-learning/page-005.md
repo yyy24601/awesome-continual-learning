@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dual Attention Heads for Personalized Federated Learning in ECG Classification](https://doi.org/10.1109/mwscas67364.2026.11680976) | 2026 | IEEE 69th International Midwest Symposium on Circuits and Systems (MWSCAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Dual-Layer Over-the-Air Federated Learning in LEO Satellite Networks: Architecture, Key Technologies and Applications](https://doi.org/10.1109/mcom.001.2600248) | 2026 | IEEE Communications Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dual-Space Discrepancy Sampling for Explainable Federated Active Learning](https://arxiv.org/abs/2612.09536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DuoFuse: Communication-Efficient Graph-Attention Fusion for Federated Cyberbullying Detection in Code-Mixed Memes](https://doi.org/10.3390/math14244574) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |
 | [Dynamic Entanglement-Weighted Pruning for Quantum Federated Unlearning in Supply-Chain Risk Prediction](https://arxiv.org/abs/2608.17069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Federated learning for remote IoT over LPWAN: Preliminary insights from structural health monitoring](https://arxiv.org/abs/2611.11156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning for Semantic Communications over Multiple Access Channels](https://doi.org/10.1109/vtc2026-fall68024.2026.11758264) | 2026 | IEEE 104th Vehicular Technology Conference (VTC2026-Fall) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Learning for the Design of Parametric Insurance Indices under Heterogeneous Renewable Production Losses](https://arxiv.org/abs/2601.12178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning for Unmanned Aerial Systems: A Screened Bibliometric Census of an Emergent Sub-Literature](https://arxiv.org/abs/2611.26227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated learning for unpaired multimodal data](https://arxiv.org/abs/2601.17986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

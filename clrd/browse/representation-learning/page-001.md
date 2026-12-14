@@ -140,6 +140,8 @@
 | [OSF: On Pre-training and Scaling of Sleep Foundation Models](https://proceedings.mlr.press/v306/shuai26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Over-Alignment vs Over-Fitting: The Role of Feature Learning Strength in Generalization](https://proceedings.mlr.press/v306/yeom26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [PaAno: Patch-Based Representation Learning for Time-Series Anomaly Detection](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5991785875cf5eee9c29e2ed7d26d1c0-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [PCEvo: Path-Consistent Molecular Representation via Virtual Evolutionary](https://doi.org/10.24963/ijcai.2026/619) | 2026 | IJCAI | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Perturbation: A simple and efficient adversarial tracer for representation learning in language models](https://doi.org/10.18653/2026.emnlp-main.1677) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Phase-Type Variational Autoencoders for Heavy-Tailed Data](https://proceedings.mlr.press/v306/ziani26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Physiology-Aware Masked Cross-Modal Reconstruction for Biosignal Representation Learning](https://proceedings.mlr.press/v306/zhou26u.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Point-SRA: Self-Representation Alignment for 3D Representation Learning](https://doi.org/10.1609/aaai.v40i13.38026) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Similarity of Neural Network Representations Revisited](https://proceedings.mlr.press/v97/kornblith19a.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_paper_page |
 | [Measuring, Revealing and Mitigating Harmful Content Propagation in Recommender Systems](https://doi.org/10.1109/tpami.2026.3749985) | 2027 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [3D Segment Anything Model with Visual Mamba for Diagnosing Placenta Accreta Spectrum](https://doi.org/10.1109/tip.2026.3694185) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Action Agent: Agentic Video Generation Meets Flow-Constrained Diffusion](https://doi.org/10.1109/iros61738.2026.11775921) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Stationary (and Therefore Compatible) Representation is All You Need](https://doi.org/10.1109/tpami.2026.3692279) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

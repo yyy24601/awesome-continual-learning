@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Compact SO(3) Equivariant Atomistic Foundation Models via Structural Pruning](https://arxiv.org/abs/2605.08885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compatibility-Conditioned Policy Preservation for Continual Vision-Language-Action Learning](https://arxiv.org/abs/2611.38725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compete Then Collaborate: Frontier AI Teachers Build a Verifiable Curriculum to Improve a Coding Student Beyond Imitation](https://arxiv.org/abs/2607.08255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Complexity Horizons of Compressed Models in Analog Circuit Analysis](https://arxiv.org/abs/2605.02285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ComplianceNLP: Knowledge-Graph-Augmented RAG for Multi-Framework Regulatory Gap Detection](https://arxiv.org/abs/2604.23585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Component-Aware Pruning Framework for Neural Network Controllers via Gradient-Based Importance Estimation](https://arxiv.org/abs/2601.19794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compress-Distill: Reasoning Trace Compression for Efficient Knowledge Distillation](https://arxiv.org/abs/2606.05988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compressed LLM Reprogramming for Vision-Aided Beam Prediction in Vehicular Networks](https://arxiv.org/abs/2609.35459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compressed-Sensing-Guided, Inference-Aware Structured Reduction for Large Language Models](https://arxiv.org/abs/2604.14156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compressed Sensing Methods for Memory Reduction in Monte Carlo Simulations](https://doi.org/10.1080/23324309.2026.2628659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compressing LLMs with MoP: Mixture of Pruners](https://arxiv.org/abs/2602.06127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compressing What Matters: Neuron Importance Meets Data-Aware Low Rank Approximation for Language Model Compression](https://doi.org/10.1109/access.2026.3653132) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -195,12 +204,3 @@
 | [Efficient Multilabel Bangla Cyberbullying Detection: A Deployment-Aware Study of Knowledge Distillation and Structured Pruning](https://doi.org/10.21203/rs.3.rs-11898329/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Efficient Multilingual Dialogue Processing via Translation Pipelines and Distilled Language Models](https://arxiv.org/abs/2601.09059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Multilingual Neural Machine Translation via Corpus-Driven Vocabulary Pruning: An English-Arabic Case Study](https://doi.org/10.18653/2026.wmt-main.1) | 2026 | Proceedings of the Eleventh Conference on Machine Translation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Network Inference via Hardware-Aware Architecture Search, Model Pruning &amp; Quantization](https://doi.org/10.1109/icl-gnss70771.2026.11767872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Personalized Reranking with Semi-Autoregressive Generation and Online Knowledge Distillation](https://arxiv.org/abs/2603.07107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Secure Federated Learning via Information-Theoretically Secure Key Distribution: A Medical Imaging Case Study](https://doi.org/10.1145/3842721.3850112) | 2026 | Proceedings of the Twenty-seventh International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient training for compact compression models via sequential distillation](https://arxiv.org/abs/2601.05639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Video Diffusion Models: Advancements and Challenges](https://arxiv.org/abs/2604.15911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient VQ-QAT and Mixed Vector/Linear quantized Neural Networks](https://arxiv.org/abs/2604.23172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EGAD: Entropy-Guided Adaptive Distillation for Token-Level Knowledge Transfer](https://arxiv.org/abs/2605.01732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum](https://arxiv.org/abs/2612.13901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Elite-Driven Support Vector Machines for Classification](https://arxiv.org/abs/2604.25158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

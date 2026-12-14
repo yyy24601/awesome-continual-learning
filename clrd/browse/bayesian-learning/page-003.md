@@ -71,7 +71,7 @@
 | [On the Interplay of Priors and Overparametrization in Bayesian Neural Network Posteriors](https://arxiv.org/abs/2603.22030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Operator-Split Bayesian Learning for Elliptic PDEs with Unequal Interior and Boundary Data](https://arxiv.org/abs/2607.14680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Orthogonalized Design Matrices Speed-ups of Bayesian Semiparametric Regression](https://arxiv.org/abs/2607.09013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PAC-DP: PAC-Bayesian Diffusion Policy Learning](https://arxiv.org/abs/2607.24296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PAC-DP: PAC-Bayesian Diffusion Policy Learning](https://doi.org/10.1109/lra.2026.3761597) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PanelGP: A Probabilistic Factor Model for Asset-Return Panels](https://arxiv.org/abs/2611.04040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PAPA: Online Personalized Active Preference Alignment](https://arxiv.org/abs/2607.00486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter Learning in Active Inference via Variational Message Passing](https://arxiv.org/abs/2610.30899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

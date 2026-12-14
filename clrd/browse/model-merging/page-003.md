@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MergeHEIR: Mitigating Multimodal Hallucinations as the Tax of Model Merging](https://arxiv.org/abs/2609.32422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MergePipe: A Budget-Aware Parameter Management System for Scalable LLM Merging](https://arxiv.org/abs/2602.13273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MergeSE: Post-Hoc Model Merging for Software Engineering Tasks without Retraining](https://doi.org/10.1145/3832783.3834630) | 2026 | Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MergeSurv: Merging-Based Continual Learning for Survival Analysis on Whole-Slide Images](https://arxiv.org/abs/2607.04747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merge++: Universal Merge Refinement Through Data-Free Checkpoint Inversion](https://arxiv.org/abs/2609.22886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging Beyond: Streaming LLM Updates via Activation-Guided Rotations](https://arxiv.org/abs/2602.03237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -48,7 +51,6 @@
 | [On the Sparsity of Direct Preference Optimization: Weight Disentanglement in the NTK Regime](https://arxiv.org/abs/2610.37085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Vulnerability of Parameter-Level Defenses to Model Merging](https://arxiv.org/abs/2606.30360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OptIMerge: Optimization-Based Merging of Diffusion Models](https://arxiv.org/abs/2611.07543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [OPTIMER: Optimal Distribution Vector Merging Is Better than Data Mixing for Continual Pre-Training](https://arxiv.org/abs/2603.28858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimisation of SOUP-GAN and CSR-GAN for High Resolution MR Images Reconstruction](https://arxiv.org/abs/2603.00204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ORBIT: Preserving Foundational Language Capabilities in GenRetrieval via Origin-Regulated Merging](https://arxiv.org/abs/2605.12419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Orthogonal Yet Coupled: Decoupling Geometric Components for Model Merging](https://arxiv.org/abs/2609.37564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -56,11 +58,9 @@
 | [PACT: Preserving Anchored Cores in Task-vectors for Model Merging](https://arxiv.org/abs/2606.18627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Permutation-Based Pre-trained Model Merging via Reciprocal Orthogonality](https://arxiv.org/abs/2611.13016) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Per-parameter Task Arithmetic for Unlearning in Large Language Models](https://arxiv.org/abs/2601.22030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Image Aesthetic Assessment via Preference-rich Sample Mining and Cohort Merging](https://arxiv.org/abs/2607.15752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Personalized Image Aesthetic Assessment via Preference-rich Sample Mining and Cohort Merging](https://doi.org/10.1145/3767308.3835792) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PGSB: Pretrained-Guided Shared Basis for LoRA Model Merging](https://arxiv.org/abs/2610.14558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phase transitions reveal hierarchical structure in deep neural networks](https://doi.org/10.1038/s44488-026-00021-z) | 2026 | Communications AI &amp;amp; Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [PivotMerge: Bridging Heterogeneous Multimodal Pre-training via Post-Alignment Model Merging](https://arxiv.org/abs/2604.22823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PlaM: Training-Free Plateau-Guided Model Merging for Better Visual Grounding in MLLMs](https://arxiv.org/abs/2601.07645) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Platonic Task Arithmetic](https://arxiv.org/abs/2610.00929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Poster Session 5: Education and Basic Science](https://doi.org/10.5489/cuaj.10221) | 2026 | Canadian Urological Association Journal | — | — | Metadata verified | metadata_api |
 | [Predicting and Repairing Merge Collapse in Large Language Models](https://arxiv.org/abs/2610.03199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

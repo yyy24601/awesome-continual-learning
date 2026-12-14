@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Self-Supervised Learning for Speaker Recognition: A study and review](https://doi.org/10.1016/j.specom.2025.103333) | 2026 | Speech Communication | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Temperature-Free Loss Function for Contrastive Learning](https://doi.org/10.1016/j.neunet.2026.109222) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SHFormer: Dynamic Spectral Filtering Convolutional Neural Network and High-pass Kernel Generation Transformer for Adaptive MRI Reconstruction](https://doi.org/10.1016/j.neunet.2025.107334) | 2025 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Self-Supervised Approach for Enhanced Feature Representations in Object Detection Tasks](https://doi.org/10.1109/ijcnn60899.2024.10651388) | 2024 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Deep Learning-Based Identification of Inconsistent Method Names: How Far Are We?](https://doi.org/10.1007/s10664-024-10592-z) | 2024 | Empirical Software Engineering | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Learning Dynamic Graph Representations through Timespan View Contrasts](https://doi.org/10.1016/j.neunet.2024.106384) | 2024 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Self-Supervised Visual Terrain Classification from Unsupervised Acoustic Feature Learning](https://doi.org/10.1109/tro.2020.3031214) | 2021 | IEEE Transactions on Robotics | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Mockingjay: Unsupervised Speech Representation Learning with Deep Bidirectional Transformer Encoders](https://doi.org/10.1109/icassp40776.2020.9054458) | 2020 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unsupervised pretraining transfers well across languages](https://doi.org/10.1109/icassp40776.2020.9054548) | 2020 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Boosting Point-supervised Temporal Action Localization via Text Refinement and Alignment](https://doi.org/10.1016/j.eswa.2026.134333) | 2027 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CAMEL-CLIP: Channel-aware Multimodal Electroencephalography-text Alignment for Generalizable Brain Foundation Models](https://doi.org/10.1016/j.neucom.2026.135900) | 2027 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [BadCLIP++: Stealthy and Persistent Backdoors in Multimodal Contrastive Learning](https://arxiv.org/abs/2602.17168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BAHSD: Bridging the Long-tail Gap via Adaptive Distillation in Black-box Sequential Recommendation](https://arxiv.org/abs/2606.03091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Representations by Identifying and Generating Under-represented Data](https://arxiv.org/abs/2611.02952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BCG-FM: A Foundation Model for Ambient Cardiac Health Sensing](https://arxiv.org/abs/2606.07692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BD-Merging: Bias-Aware Dynamic Model Merging with Evidence-Guided Contrastive Learning](https://arxiv.org/abs/2603.03920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BEACON: Behavioral and Semantic Enrichment of AlphaEarth Embeddings through Tri-Modal Contrastive Learning](https://doi.org/10.1145/3841645.3843383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beat-ssl: Capturing Local ECG Morphology through Heartbeat-level Contrastive Learning with Soft Targets](https://doi.org/10.1109/isbi61048.2026.11515777) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Behavior-Aware Dual-Channel Preference Learning for Heterogeneous Sequential Recommendation](https://arxiv.org/abs/2604.14581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bekko Embedding: Parameter-Efficient Multilingual Retrieval with Ultra-Compact Encoders](https://arxiv.org/abs/2607.25180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Below-ground Fungal Biodiversity Can be Monitored Using Self-Supervised Learning Satellite Features](https://arxiv.org/abs/2604.09818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BenchHAR: Benchmarking Self-Supervised Learning for Generalizable Sensor-based Activity Recognition](https://arxiv.org/abs/2605.08296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

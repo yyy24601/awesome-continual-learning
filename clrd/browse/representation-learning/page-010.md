@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [The Terminal Representation in Reinforcement Learning](https://arxiv.org/abs/2605.31289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Texture-Shape Dilemma: Boundary-Safe Synthetic Generation for 3D Medical Transformers](https://arxiv.org/abs/2603.00985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The TIME Machine: On The Power of Motion for Efficient Perception](https://arxiv.org/abs/2605.23045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Weight Gram Matrix Captures Sequential Feature Linearization in Deep Networks](https://arxiv.org/abs/2605.06258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,6 +192,7 @@
 | [Investigating the Viability of Employing Multi-modal Large Language Models in the Context of Audio Deepfake Detection](https://doi.org/10.1109/ijcb65343.2025.11410761) | 2025 | IEEE International Joint Conference on Biometrics (IJCB) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LatentTune: Efficient Tuning of High Dimensional Database Parameters via Latent Representation Learning](https://doi.org/10.1109/hipc66333.2025.00042) | 2025 | IEEE 32nd International Conference on High Performance Computing, Data, and Analytics (HiPC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Low-Dimensional Representation for O-RAN Testing via Transformer-ESN](https://doi.org/10.1109/mass66014.2025.00030) | 2025 | IEEE 22nd International Conference on Mobile Ad-Hoc and Smart Systems (MASS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Phi-Former: A Pairwise Hierarchical Approach for Compound-Protein Interactions Prediction](https://doi.org/10.1109/bibm66473.2025.11356892) | 2025 | IEEE International Conference on Bioinformatics and Biomedicine (BIBM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A General Framework for Generative Self-supervised Learning in Non-invasive Estimation of Physiological Parameters Using Photoplethysmography](https://doi.org/10.1016/j.bspc.2024.106788) | 2024 | Biomedical Signal Processing and Control | — | — | Metadata verified | metadata_api |
 | [Deep Image Clustering Based on Curriculum Learning and Density Information](https://doi.org/10.1145/3652583.3658081) | 2024 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DINOv2: Learning Robust Visual Features without Supervision](https://arxiv.org/abs/2304.07193) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

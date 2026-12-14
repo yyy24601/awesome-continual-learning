@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Advancing Multiple Instance Learning with Continual Learning for Whole Slide Imaging](https://openaccess.thecvf.com/content/CVPR2025/html/Li_Advancing_Multiple_Instance_Learning_with_Continual_Learning_for_Whole_Slide_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Advancing Prompt-based Methods for Replay-Independent General Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2025/hash/7edc4f114647cea088db4e27ff330d03-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Adversarial Robust Memory-Based Continual Learner](https://openaccess.thecvf.com/content/ICCV2025/html/Mi_Adversarial_Robust_Memory-Based_Continual_Learner_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A Generative Adaptive Replay Continual Learning Model for Temporal Knowledge Graph Reasoning](https://arxiv.org/abs/2506.04083) | 2025 | ACL | A | A&#42; | Metadata verified | curated_label |
 | [ALLaM: Large Language Models for Arabic and English](https://proceedings.iclr.cc/paper_files/paper/2025/hash/54c15a3033686e7999aecd2740c5a7c4-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Rethinking Query-based Transformer for Continual Image Segmentation](https://openaccess.thecvf.com/content/CVPR2025/html/Zhu_Rethinking_Query-based_Transformer_for_Continual_Image_Segmentation_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Rethinking the Stability-Plasticity Trade-off in Continual Learning from an Architectural Perspective](https://proceedings.mlr.press/v267/lu25t.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Retrieval Head Mechanistically Explains Long-Context Factuality](https://proceedings.iclr.cc/paper_files/paper/2025/hash/9b77f07301b1ef1fe810aae96c12cb7b-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Revisiting Pool-based Prompt Learning for Few-shot Class-incremental Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_Revisiting_Pool-based_Prompt_Learning_for_Few-shot_Class-incremental_Learning_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [RobIA: Robust Instance-aware Continual Test-time Adaptation for Deep Stereo](https://proceedings.neurips.cc/paper_files/paper/2025/hash/4241fec6e94221526b0a9b24828bb774-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
