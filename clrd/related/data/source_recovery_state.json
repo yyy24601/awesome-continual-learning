@@ -347,6 +347,7 @@
     },
     "1412.5154|distribution-alignment": {
       "arxiv_id": "1412.5154",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -356,7 +357,7 @@
           "section": "Theory"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "1412.6115|model-compression": {
@@ -496,6 +497,7 @@
     },
     "1503.03832|metric-learning": {
       "arxiv_id": "1503.03832",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -505,7 +507,7 @@
           "section": "Papers 🔬"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "1505.01596|self-supervised-learning": {
@@ -596,6 +598,7 @@
     },
     "1506.02142|uncertainty-estimation": {
       "arxiv_id": "1506.02142",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e2c633c75b012e8bf891538dcf3c9365b7731560",
@@ -612,11 +615,12 @@
           "section": "Papers"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "1506.02158|uncertainty-estimation": {
       "arxiv_id": "1506.02158",
+      "attempts": 1,
       "sources": [
         {
           "blob": "069caaf6c59b1261dba64415d6d3203a617422e0",
@@ -626,7 +630,7 @@
           "section": "Papers"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "1506.02626|model-compression": {
@@ -688,6 +692,7 @@
     },
     "1507.00504|distribution-alignment": {
       "arxiv_id": "1507.00504",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -697,7 +702,7 @@
           "section": "Domain Adaptation"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "1507.00504|transfer-learning": {
@@ -790,6 +795,7 @@
     },
     "1509.01240|model-merging": {
       "arxiv_id": "1509.01240",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -799,7 +805,7 @@
           "section": "Theories or Analysis of Model Merging"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "1509.02971|reinforcement-learning": {
@@ -903,6 +909,7 @@
     },
     "1511.02680|uncertainty-estimation": {
       "arxiv_id": "1511.02680",
+      "attempts": 1,
       "sources": [
         {
           "blob": "069caaf6c59b1261dba64415d6d3203a617422e0",
@@ -912,7 +919,7 @@
           "section": "Papers"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "1511.03575|federated-learning": {
@@ -1324,6 +1331,7 @@
     },
     "1603.04259|metric-learning": {
       "arxiv_id": "1603.04259",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -1333,7 +1341,7 @@
           "section": "Applications 🎮"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "1603.04779|transfer-learning": {
@@ -1367,6 +1375,7 @@
     },
     "1603.05279|model-compression": {
       "arxiv_id": "1603.05279",
+      "attempts": 1,
       "sources": [
         {
           "blob": "c07e4b38ac79d64ca180df6dce2821ca70f22f29",
@@ -1376,7 +1385,7 @@
           "section": "Binarized neural network"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-compression"
     },
     "1603.06668|self-supervised-learning": {
@@ -1458,6 +1467,7 @@
     },
     "1603.09320|metric-learning": {
       "arxiv_id": "1603.09320",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -1467,7 +1477,7 @@
           "section": "Approximate Nearest Neighbors ⚡"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "1604.01360|self-supervised-learning": {
@@ -1521,6 +1531,7 @@
     },
     "1604.04994|metric-learning": {
       "arxiv_id": "1604.04994",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5560131a75c93178bcfa9949efaa2fddb5bbe94d",
@@ -1530,7 +1541,7 @@
           "section": "**2017**"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "1605.05273|graph-learning": {
@@ -1916,6 +1927,7 @@
     },
     "1607.05816|distribution-alignment": {
       "arxiv_id": "1607.05816",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -1925,7 +1937,7 @@
           "section": "Theory"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "1608.03665|model-compression": {
@@ -2658,6 +2670,7 @@
     },
     "1612.01474|uncertainty-estimation": {
       "arxiv_id": "1612.01474",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e2c633c75b012e8bf891538dcf3c9365b7731560",
@@ -2667,11 +2680,12 @@
           "section": "General"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "1612.01543|model-compression": {
       "arxiv_id": "1612.01543",
+      "attempts": 1,
       "sources": [
         {
           "blob": "c07e4b38ac79d64ca180df6dce2821ca70f22f29",
@@ -2681,7 +2695,7 @@
           "section": "Quantization"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-compression"
     },
     "1612.02251|multi-task-learning": {
@@ -3163,6 +3177,7 @@
     },
     "1703.04977|uncertainty-estimation": {
       "arxiv_id": "1703.04977",
+      "attempts": 1,
       "sources": [
         {
           "blob": "069caaf6c59b1261dba64415d6d3203a617422e0",
@@ -3172,7 +3187,7 @@
           "section": "Papers"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "1703.05175|few-shot-learning": {
@@ -3251,6 +3266,7 @@
     },
     "1703.07737|metric-learning": {
       "arxiv_id": "1703.07737",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -3260,7 +3276,7 @@
           "section": "Papers 🔬"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "1703.08033|few-shot-learning": {
@@ -3750,6 +3766,7 @@
     },
     "1705.08848|distribution-alignment": {
       "arxiv_id": "1705.08848",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -3759,7 +3776,7 @@
           "section": "Domain Adaptation"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "1705.08848|transfer-learning": {
@@ -3982,6 +3999,7 @@
     },
     "1706.03762|representation-learning": {
       "arxiv_id": "1706.03762",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -3991,7 +4009,7 @@
           "section": "About transformers"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "1706.05098|multi-task-learning": {
@@ -4381,6 +4399,7 @@
     },
     "1707.07012|model-compression": {
       "arxiv_id": "1707.07012",
+      "attempts": 1,
       "sources": [
         {
           "blob": "c07e4b38ac79d64ca180df6dce2821ca70f22f29",
@@ -4390,7 +4409,7 @@
           "section": "Model and structure"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-compression"
     },
     "1707.08114|multi-task-learning": {
@@ -4480,6 +4499,7 @@
     },
     "1708.01682|metric-learning": {
       "arxiv_id": "1708.01682",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -4489,7 +4509,7 @@
           "section": "Papers 🔬"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "1708.02191|transfer-learning": {
@@ -4643,6 +4663,7 @@
     },
     "1709.00513|model-compression": {
       "arxiv_id": "1709.00513",
+      "attempts": 1,
       "sources": [
         {
           "blob": "c07e4b38ac79d64ca180df6dce2821ca70f22f29",
@@ -4652,7 +4673,7 @@
           "section": "Distilling"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-compression"
     },
     "1709.02929|model-compression": {
@@ -4728,6 +4749,7 @@
     },
     "1710.01878|model-compression": {
       "arxiv_id": "1710.01878",
+      "attempts": 1,
       "sources": [
         {
           "blob": "c07e4b38ac79d64ca180df6dce2821ca70f22f29",
@@ -4737,7 +4759,7 @@
           "section": "Pruning"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-compression"
     },
     "1710.02971|graph-learning": {
@@ -4857,6 +4879,7 @@
     },
     "1710.09505|model-compression": {
       "arxiv_id": "1710.09505",
+      "attempts": 1,
       "sources": [
         {
           "blob": "c07e4b38ac79d64ca180df6dce2821ca70f22f29",
@@ -4866,7 +4889,7 @@
           "section": "Distilling"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-compression"
     },
     "1710.10044|reinforcement-learning": {
@@ -5297,6 +5320,7 @@
     },
     "1711.08740|model-compression": {
       "arxiv_id": "1711.08740",
+      "attempts": 1,
       "sources": [
         {
           "blob": "c07e4b38ac79d64ca180df6dce2821ca70f22f29",
@@ -5306,7 +5330,7 @@
           "section": "System"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-compression"
     },
     "1711.08995|domain-adaptation": {
@@ -5770,6 +5794,7 @@
     },
     "1801.07698|metric-learning": {
       "arxiv_id": "1801.07698",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5560131a75c93178bcfa9949efaa2fddb5bbe94d",
@@ -5786,7 +5811,7 @@
           "section": "Papers 🔬"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "1801.07829|graph-learning": {
@@ -5970,6 +5995,7 @@
     },
     "1802.05751|representation-learning": {
       "arxiv_id": "1802.05751",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -5979,7 +6005,7 @@
           "section": "Self-attention only in local neighborhood"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "1802.05872|online-learning": {
@@ -6184,6 +6210,7 @@
     },
     "1803.00567|distribution-alignment": {
       "arxiv_id": "1803.00567",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -6193,7 +6220,7 @@
           "section": "Books"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "1803.00816|graph-learning": {
@@ -6341,6 +6368,7 @@
     },
     "1803.04899|distribution-alignment": {
       "arxiv_id": "1803.04899",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -6350,7 +6378,7 @@
           "section": "Domain Adaptation"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "1803.04899|transfer-learning": {
@@ -6413,6 +6441,7 @@
     },
     "1803.10081|distribution-alignment": {
       "arxiv_id": "1803.10081",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -6422,7 +6451,7 @@
           "section": "Domain Adaptation"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "1803.10081|transfer-learning": {
@@ -6685,6 +6714,7 @@
     },
     "1804.05132|uncertainty-estimation": {
       "arxiv_id": "1804.05132",
+      "attempts": 1,
       "sources": [
         {
           "blob": "069caaf6c59b1261dba64415d6d3203a617422e0",
@@ -6694,7 +6724,7 @@
           "section": "Papers"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "1804.05271|federated-learning": {
@@ -7036,6 +7066,7 @@
     },
     "1805.08318|representation-learning": {
       "arxiv_id": "1805.08318",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -7045,7 +7076,7 @@
           "section": "Combining CNN with self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "1805.08727|transfer-learning": {
@@ -7375,6 +7406,7 @@
     },
     "1806.05978|uncertainty-estimation": {
       "arxiv_id": "1806.05978",
+      "attempts": 1,
       "sources": [
         {
           "blob": "069caaf6c59b1261dba64415d6d3203a617422e0",
@@ -7384,7 +7416,7 @@
           "section": "Papers"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "1806.06029|transfer-learning": {
@@ -7577,6 +7609,7 @@
     },
     "1807.01771|uncertainty-estimation": {
       "arxiv_id": "1807.01771",
+      "attempts": 1,
       "sources": [
         {
           "blob": "069caaf6c59b1261dba64415d6d3203a617422e0",
@@ -7586,7 +7619,7 @@
           "section": "Papers"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "1807.02552|domain-adaptation": {
@@ -7756,6 +7789,7 @@
     },
     "1807.11037|uncertainty-estimation": {
       "arxiv_id": "1807.11037",
+      "attempts": 1,
       "sources": [
         {
           "blob": "069caaf6c59b1261dba64415d6d3203a617422e0",
@@ -7765,7 +7799,7 @@
           "section": "Papers"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "1807.11293|self-supervised-learning": {
@@ -8221,6 +8255,7 @@
     },
     "1809.06006|uncertainty-estimation": {
       "arxiv_id": "1809.06006",
+      "attempts": 1,
       "sources": [
         {
           "blob": "069caaf6c59b1261dba64415d6d3203a617422e0",
@@ -8230,7 +8265,7 @@
           "section": "Papers"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "1809.07207|self-supervised-learning": {
@@ -8625,6 +8660,7 @@
     },
     "1810.09591|metric-learning": {
       "arxiv_id": "1810.09591",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -8634,7 +8670,7 @@
           "section": "Case Studies ✍️"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "1810.10180|meta-learning": {
@@ -8741,6 +8777,7 @@
     },
     "1811.00908|uncertainty-estimation": {
       "arxiv_id": "1811.00908",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e2c633c75b012e8bf891538dcf3c9365b7731560",
@@ -8750,7 +8787,7 @@
           "section": "General"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "1811.03604|federated-learning": {
@@ -8938,6 +8975,7 @@
     },
     "1811.07253|uncertainty-estimation": {
       "arxiv_id": "1811.07253",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e2c633c75b012e8bf891538dcf3c9365b7731560",
@@ -8947,7 +8985,7 @@
           "section": "NLP"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "1811.07275|model-compression": {
@@ -9556,6 +9594,7 @@
     },
     "1812.05944|metric-learning": {
       "arxiv_id": "1812.05944",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -9565,7 +9604,7 @@
           "section": "Surveys 📖"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "1812.06080|meta-learning": {
@@ -10498,6 +10537,7 @@
     },
     "1903.03838|uncertainty-estimation": {
       "arxiv_id": "1903.03838",
+      "attempts": 1,
       "sources": [
         {
           "blob": "069caaf6c59b1261dba64415d6d3203a617422e0",
@@ -10507,7 +10547,7 @@
           "section": "Papers"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "1903.03894|graph-learning": {
@@ -11178,6 +11218,7 @@
     },
     "1904.08504|uncertainty-estimation": {
       "arxiv_id": "1904.08504",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e2c633c75b012e8bf891538dcf3c9365b7731560",
@@ -11187,7 +11228,7 @@
           "section": "ARXIV"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "1904.08631|domain-adaptation": {
@@ -11284,6 +11325,7 @@
     },
     "1904.09925|representation-learning": {
       "arxiv_id": "1904.09925",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -11293,7 +11335,7 @@
           "section": "Combining CNN with self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "1904.10120|federated-learning": {
@@ -11313,6 +11355,7 @@
     },
     "1904.10509|representation-learning": {
       "arxiv_id": "1904.10509",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -11322,7 +11365,7 @@
           "section": "Scalable approximations to global self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "1904.11088|graph-learning": {
@@ -11904,6 +11947,7 @@
     },
     "1905.10296|uncertainty-estimation": {
       "arxiv_id": "1905.10296",
+      "attempts": 1,
       "sources": [
         {
           "blob": "069caaf6c59b1261dba64415d6d3203a617422e0",
@@ -11913,7 +11957,7 @@
           "section": "Papers"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "1905.10392|domain-adaptation": {
@@ -12130,6 +12174,7 @@
     },
     "1905.12099|metric-learning": {
       "arxiv_id": "1905.12099",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -12139,7 +12184,7 @@
           "section": "Tools ⚒️"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "1905.12265|graph-learning": {
@@ -12412,6 +12457,7 @@
     },
     "1906.02530|uncertainty-estimation": {
       "arxiv_id": "1906.02530",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e2c633c75b012e8bf891538dcf3c9365b7731560",
@@ -12421,11 +12467,12 @@
           "section": "General"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "1906.02634|representation-learning": {
       "arxiv_id": "1906.02634",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -12435,7 +12482,7 @@
           "section": "Scalable approximations to global self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "1906.02717|federated-learning": {
@@ -12658,6 +12705,7 @@
     },
     "1906.05909|representation-learning": {
       "arxiv_id": "1906.05909",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -12667,7 +12715,7 @@
           "section": "Self-attention only in local neighborhood"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "1906.06268|federated-learning": {
@@ -13051,6 +13099,7 @@
     },
     "1907.06890|uncertainty-estimation": {
       "arxiv_id": "1907.06890",
+      "attempts": 1,
       "sources": [
         {
           "blob": "069caaf6c59b1261dba64415d6d3203a617422e0",
@@ -13060,7 +13109,7 @@
           "section": "Papers"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "1907.07157|federated-learning": {
@@ -13370,6 +13419,7 @@
     },
     "1908.02265|representation-learning": {
       "arxiv_id": "1908.02265",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -13379,7 +13429,7 @@
           "section": "Focused on VQA"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "1908.02265|self-supervised-learning": {
@@ -13436,6 +13486,7 @@
     },
     "1908.03557|representation-learning": {
       "arxiv_id": "1908.03557",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -13445,7 +13496,7 @@
           "section": "Focused on VQA"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "1908.04339|multi-task-learning": {
@@ -13524,6 +13575,7 @@
     },
     "1908.06066|representation-learning": {
       "arxiv_id": "1908.06066",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -13533,7 +13585,7 @@
           "section": "Focused on Image Retrieval"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "1908.06287|federated-learning": {
@@ -13604,6 +13656,7 @@
     },
     "1908.07490|representation-learning": {
       "arxiv_id": "1908.07490",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -13613,7 +13666,7 @@
           "section": "Focused on VQA"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "1908.07782|federated-learning": {
@@ -13726,6 +13779,7 @@
     },
     "1908.10396|metric-learning": {
       "arxiv_id": "1908.10396",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -13735,7 +13789,7 @@
           "section": "Approximate Nearest Neighbors ⚡"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "1908.10552|domain-adaptation": {
@@ -14256,6 +14310,7 @@
     },
     "1909.11740|representation-learning": {
       "arxiv_id": "1909.11740",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -14265,7 +14320,7 @@
           "section": "Focused on VQA"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "1909.11740|self-supervised-learning": {
@@ -14998,6 +15053,7 @@
     },
     "1910.09036|distribution-alignment": {
       "arxiv_id": "1910.09036",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -15007,7 +15063,7 @@
           "section": "Clustering/Self-Supervised Learning"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "1910.09172|federated-learning": {
@@ -15203,6 +15259,7 @@
     },
     "1910.11375|uncertainty-estimation": {
       "arxiv_id": "1910.11375",
+      "attempts": 1,
       "sources": [
         {
           "blob": "069caaf6c59b1261dba64415d6d3203a617422e0",
@@ -15212,7 +15269,7 @@
           "section": "Papers"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "1910.11567|federated-learning": {
@@ -15688,6 +15745,7 @@
     },
     "1911.03584|representation-learning": {
       "arxiv_id": "1911.03584",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -15697,7 +15755,7 @@
           "section": "Self-attention only in local neighborhood"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "1911.03654|federated-learning": {
@@ -16554,6 +16612,7 @@
     },
     "1912.02315|representation-learning": {
       "arxiv_id": "1912.02315",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -16563,7 +16622,7 @@
           "section": "Multi-Task"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "1912.03227|self-supervised-learning": {
@@ -16815,6 +16874,7 @@
     },
     "1912.06798|metric-learning": {
       "arxiv_id": "1912.06798",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5560131a75c93178bcfa9949efaa2fddb5bbe94d",
@@ -16824,7 +16884,7 @@
           "section": "**2020**"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "1912.06844|multi-task-learning": {
@@ -17037,6 +17097,7 @@
     },
     "1912.12180|representation-learning": {
       "arxiv_id": "1912.12180",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -17046,7 +17107,7 @@
           "section": "Scalable approximations to global self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "1912.12370|federated-learning": {
@@ -17111,6 +17172,7 @@
     },
     "1912.13318|representation-learning": {
       "arxiv_id": "1912.13318",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -17120,7 +17182,7 @@
           "section": "Focused on OCR"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "1912.13445|federated-learning": {
@@ -17220,6 +17282,7 @@
     },
     "2001.02312|model-merging": {
       "arxiv_id": "2001.02312",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -17236,7 +17299,7 @@
           "section": "Model Merging for Better Out-of-Distribution Generalization"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2001.02610|federated-learning": {
@@ -17364,6 +17427,7 @@
     },
     "2001.05027|metric-learning": {
       "arxiv_id": "2001.05027",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5560131a75c93178bcfa9949efaa2fddb5bbe94d",
@@ -17373,7 +17437,7 @@
           "section": "**2020**"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2001.05071|domain-adaptation": {
@@ -17574,6 +17638,7 @@
     },
     "2001.07966|representation-learning": {
       "arxiv_id": "2001.07966",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -17583,7 +17648,7 @@
           "section": "Focused on Image Retrieval"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2001.08090|federated-learning": {
@@ -17669,6 +17734,7 @@
     },
     "2001.08972|metric-learning": {
       "arxiv_id": "2001.08972",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5560131a75c93178bcfa9949efaa2fddb5bbe94d",
@@ -17678,7 +17744,7 @@
           "section": "**2020**"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2001.09239|self-supervised-learning": {
@@ -18129,6 +18195,7 @@
     },
     "2002.05709|metric-learning": {
       "arxiv_id": "2002.05709",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -18138,7 +18205,7 @@
           "section": "Papers 🔬"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2002.05709|self-supervised-learning": {
@@ -18716,6 +18783,7 @@
     },
     "2002.10857|metric-learning": {
       "arxiv_id": "2002.10857",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5560131a75c93178bcfa9949efaa2fddb5bbe94d",
@@ -18725,7 +18793,7 @@
           "section": "**2020**"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2002.10940|federated-learning": {
@@ -19102,6 +19170,7 @@
     },
     "2003.02037|uncertainty-estimation": {
       "arxiv_id": "2003.02037",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e2c633c75b012e8bf891538dcf3c9365b7731560",
@@ -19118,7 +19187,7 @@
           "section": "ARXIV"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "2003.02089|federated-learning": {
@@ -19446,6 +19515,7 @@
     },
     "2003.07853|representation-learning": {
       "arxiv_id": "2003.07853",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -19455,7 +19525,7 @@
           "section": "Scalable approximations to global self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2003.08040|domain-adaptation": {
@@ -19974,6 +20044,7 @@
     },
     "2004.00849|representation-learning": {
       "arxiv_id": "2004.00849",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -19983,7 +20054,7 @@
           "section": "Focused on VQA"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2004.01377|domain-generalization": {
@@ -20310,6 +20381,7 @@
     },
     "2004.06165|representation-learning": {
       "arxiv_id": "2004.06165",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -20319,7 +20391,7 @@
           "section": "Focused on Image Retrieval"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2004.06165|self-supervised-learning": {
@@ -20849,6 +20921,7 @@
     },
     "2004.13621|representation-learning": {
       "arxiv_id": "2004.13621",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -20858,7 +20931,7 @@
           "section": "Self-attention only in local neighborhood"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2005.00200|self-supervised-learning": {
@@ -21278,6 +21351,7 @@
     },
     "2005.07174|uncertainty-estimation": {
       "arxiv_id": "2005.07174",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e2c633c75b012e8bf891538dcf3c9365b7731560",
@@ -21287,7 +21361,7 @@
           "section": "NLP"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "2005.07427|graph-learning": {
@@ -21587,6 +21661,7 @@
     },
     "2005.12872|representation-learning": {
       "arxiv_id": "2005.12872",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -21596,7 +21671,7 @@
           "section": "DETR Family"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2005.13149|self-supervised-learning": {
@@ -21861,6 +21936,7 @@
     },
     "2006.03677|representation-learning": {
       "arxiv_id": "2006.03677",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -21870,7 +21946,7 @@
           "section": "Combining CNN with self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2006.04088|federated-learning": {
@@ -22931,6 +23007,7 @@
     },
     "2006.10108|uncertainty-estimation": {
       "arxiv_id": "2006.10108",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e2c633c75b012e8bf891538dcf3c9365b7731560",
@@ -22940,7 +23017,7 @@
           "section": "ARXIV"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "uncertainty-estimation"
     },
     "2006.10132|domain-adaptation": {
@@ -24335,6 +24412,7 @@
     },
     "2007.07481|model-merging": {
       "arxiv_id": "2007.07481",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -24344,7 +24422,7 @@
           "section": "Model Merging for Local Knowledge Aggregation"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2007.07645|domain-generalization": {
@@ -24514,6 +24592,7 @@
     },
     "2007.09451|representation-learning": {
       "arxiv_id": "2007.09451",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -24523,7 +24602,7 @@
           "section": "Combining CNN with self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2007.10560|federated-learning": {
@@ -25364,6 +25443,7 @@
     },
     "2009.06732|representation-learning": {
       "arxiv_id": "2009.06732",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -25373,7 +25453,7 @@
           "section": "About transformers"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2009.06946|graph-learning": {
@@ -25474,6 +25554,7 @@
     },
     "2009.09805|metric-learning": {
       "arxiv_id": "2009.09805",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5560131a75c93178bcfa9949efaa2fddb5bbe94d",
@@ -25483,7 +25564,7 @@
           "section": "**2021**"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2009.09805|self-supervised-learning": {
@@ -25656,6 +25737,7 @@
     },
     "2010.01045|distribution-alignment": {
       "arxiv_id": "2010.01045",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -25665,7 +25747,7 @@
           "section": "Domain Adaptation"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "2010.01264|federated-learning": {
@@ -25782,6 +25864,7 @@
     },
     "2010.04159|representation-learning": {
       "arxiv_id": "2010.04159",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -25791,7 +25874,7 @@
           "section": "DETR Family"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2010.04647|domain-adaptation": {
@@ -26082,6 +26165,7 @@
     },
     "2010.11929|representation-learning": {
       "arxiv_id": "2010.11929",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -26091,7 +26175,7 @@
           "section": "Global self-attention with image preprocessing"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2010.12229|federated-learning": {
@@ -26359,6 +26443,7 @@
     },
     "2011.00931|representation-learning": {
       "arxiv_id": "2011.00931",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -26368,7 +26453,7 @@
           "section": "Global self-attention on 3D point clouds"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2011.01783|federated-learning": {
@@ -26418,6 +26503,7 @@
     },
     "2011.02910|representation-learning": {
       "arxiv_id": "2011.02910",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -26427,7 +26513,7 @@
           "section": "Combining CNN with self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2011.03248|federated-learning": {
@@ -26446,6 +26532,7 @@
     },
     "2011.04233|representation-learning": {
       "arxiv_id": "2011.04233",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -26455,7 +26542,7 @@
           "section": "Combining CNN with self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2011.04419|graph-learning": {
@@ -26620,6 +26707,7 @@
     },
     "2011.09094|representation-learning": {
       "arxiv_id": "2011.09094",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -26629,11 +26717,12 @@
           "section": "DETR Family"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2011.09315|representation-learning": {
       "arxiv_id": "2011.09315",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -26643,7 +26732,7 @@
           "section": "DETR Family"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2011.09471|self-supervised-learning": {
@@ -26828,6 +26917,7 @@
     },
     "2011.14503|representation-learning": {
       "arxiv_id": "2011.14503",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -26837,7 +26927,7 @@
           "section": "Combining CNN with self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2011.14540|domain-adaptation": {
@@ -26871,6 +26961,7 @@
     },
     "2012.00364|representation-learning": {
       "arxiv_id": "2012.00364",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -26880,7 +26971,7 @@
           "section": "Global self-attention with image preprocessing"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2012.00417|domain-adaptation": {
@@ -26906,6 +26997,7 @@
     },
     "2012.00759|representation-learning": {
       "arxiv_id": "2012.00759",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -26915,7 +27007,7 @@
           "section": "Scalable approximations to global self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2012.02353|few-shot-learning": {
@@ -27046,6 +27138,7 @@
     },
     "2012.06785|representation-learning": {
       "arxiv_id": "2012.06785",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -27055,7 +27148,7 @@
           "section": "DETR Family"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2012.07297|domain-adaptation": {
@@ -27154,6 +27247,7 @@
     },
     "2012.09841|representation-learning": {
       "arxiv_id": "2012.09841",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -27163,7 +27257,7 @@
           "section": "Combining CNN with self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2012.10595|graph-learning": {
@@ -27294,6 +27388,7 @@
     },
     "2012.12556|representation-learning": {
       "arxiv_id": "2012.12556",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -27303,11 +27398,12 @@
           "section": "About transformers"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2012.12877|representation-learning": {
       "arxiv_id": "2012.12877",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -27317,7 +27413,7 @@
           "section": "Global self-attention with image preprocessing"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2012.13717|transferability-estimation": {
@@ -27351,6 +27447,7 @@
     },
     "2012.14214|representation-learning": {
       "arxiv_id": "2012.14214",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -27360,11 +27457,12 @@
           "section": "Combining CNN with self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2012.15460|representation-learning": {
       "arxiv_id": "2012.15460",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -27374,7 +27472,7 @@
           "section": "Combining CNN with self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2012.15682|few-shot-learning": {
@@ -27401,6 +27499,7 @@
     },
     "2012.15840|representation-learning": {
       "arxiv_id": "2012.15840",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -27410,7 +27509,7 @@
           "section": "Global self-attention with image preprocessing"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2101.00190|few-shot-learning": {
@@ -27475,6 +27574,7 @@
     },
     "2101.01169|representation-learning": {
       "arxiv_id": "2101.01169",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -27484,7 +27584,7 @@
           "section": "About transformers"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2101.01229|graph-learning": {
@@ -27504,6 +27604,7 @@
     },
     "2101.01909|representation-learning": {
       "arxiv_id": "2101.01909",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -27513,11 +27614,12 @@
           "section": "Combining CNN with self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2101.02702|representation-learning": {
       "arxiv_id": "2101.02702",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -27527,7 +27629,7 @@
           "section": "Combining CNN with self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2101.02844|graph-learning": {
@@ -27547,6 +27649,7 @@
     },
     "2101.03961|expert-routing": {
       "arxiv_id": "2101.03961",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e00267b3b6dc7f32d53aa3bd4cd07fa44167ea89",
@@ -27577,7 +27680,7 @@
           "section": "MoE Model"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "expert-routing"
     },
     "2101.05486|graph-learning": {
@@ -27627,6 +27730,7 @@
     },
     "2101.08461|representation-learning": {
       "arxiv_id": "2101.08461",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -27636,7 +27740,7 @@
           "section": "Combining CNN with self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2101.10320|graph-learning": {
@@ -27656,6 +27760,7 @@
     },
     "2101.10804|representation-learning": {
       "arxiv_id": "2101.10804",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -27665,7 +27770,7 @@
           "section": "Focused on Image Captioning"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2101.11525|graph-learning": {
@@ -27685,6 +27790,7 @@
     },
     "2101.11605|representation-learning": {
       "arxiv_id": "2101.11605",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -27694,7 +27800,7 @@
           "section": "Combining CNN with self-attention"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2101.11896|federated-learning": {
@@ -27714,6 +27820,7 @@
     },
     "2101.11986|representation-learning": {
       "arxiv_id": "2101.11986",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -27723,7 +27830,7 @@
           "section": "Global self-attention with image preprocessing"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2101.12204|federated-learning": {
@@ -27861,6 +27968,7 @@
     },
     "2102.03334|representation-learning": {
       "arxiv_id": "2102.03334",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -27870,7 +27978,7 @@
           "section": "Focused on VQA"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2102.03334|self-supervised-learning": {
@@ -27905,6 +28013,7 @@
     },
     "2102.04378|representation-learning": {
       "arxiv_id": "2102.04378",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -27914,7 +28023,7 @@
           "section": "Global self-attention with image preprocessing"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2102.04635|federated-learning": {
@@ -28037,6 +28146,7 @@
     },
     "2102.05644|representation-learning": {
       "arxiv_id": "2102.05644",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -28046,11 +28156,12 @@
           "section": "Focused on Image Retrieval"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2102.05918|metric-learning": {
       "arxiv_id": "2102.05918",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -28060,7 +28171,7 @@
           "section": "Papers 🔬"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2102.05918|self-supervised-learning": {
@@ -28351,6 +28462,7 @@
     },
     "2102.12122|representation-learning": {
       "arxiv_id": "2102.12122",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f4a8680eccbb687f14220f8b1284198b8353b9d0",
@@ -28360,7 +28472,7 @@
           "section": "Global self-attention with image preprocessing"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "representation-learning"
     },
     "2102.12380|graph-learning": {
@@ -28410,6 +28522,7 @@
     },
     "2103.00020|metric-learning": {
       "arxiv_id": "2103.00020",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -28419,7 +28532,7 @@
           "section": "Papers 🔬"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2103.00020|self-supervised-learning": {
@@ -28681,6 +28794,7 @@
     },
     "2103.03606|distribution-alignment": {
       "arxiv_id": "2103.03606",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -28690,7 +28804,7 @@
           "section": "Domain Adaptation"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "2103.03606|domain-adaptation": {
@@ -28877,6 +28991,7 @@
     },
     "2103.09410|metric-learning": {
       "arxiv_id": "2103.09410",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -28886,7 +29001,7 @@
           "section": "Applications 🎮"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2103.10385|few-shot-learning": {
@@ -29066,6 +29181,7 @@
     },
     "2103.14908|metric-learning": {
       "arxiv_id": "2103.14908",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5560131a75c93178bcfa9949efaa2fddb5bbe94d",
@@ -29075,7 +29191,7 @@
           "section": "**2021**"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2103.14958|graph-learning": {
@@ -29152,6 +29268,7 @@
     },
     "2103.16940|metric-learning": {
       "arxiv_id": "2103.16940",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5560131a75c93178bcfa9949efaa2fddb5bbe94d",
@@ -29161,7 +29278,7 @@
           "section": "**2021**"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2104.00323|self-supervised-learning": {
@@ -29328,6 +29445,7 @@
     },
     "2104.06979|metric-learning": {
       "arxiv_id": "2104.06979",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -29337,7 +29455,7 @@
           "section": "Papers 🔬"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2104.07145|federated-learning": {
@@ -29749,6 +29867,7 @@
     },
     "2104.13643|metric-learning": {
       "arxiv_id": "2104.13643",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -29758,7 +29877,7 @@
           "section": "Papers 🔬"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2104.13874|multi-task-learning": {
@@ -31067,6 +31186,7 @@
     },
     "2106.09297|metric-learning": {
       "arxiv_id": "2106.09297",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -31076,7 +31196,7 @@
           "section": "Case Studies ✍️"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2106.09667|self-supervised-learning": {
@@ -31096,6 +31216,7 @@
     },
     "2106.09672|metric-learning": {
       "arxiv_id": "2106.09672",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -31105,7 +31226,7 @@
           "section": "Datasets ℹ️"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2106.09685|multi-task-learning": {
@@ -31411,6 +31532,7 @@
     },
     "2106.16004|model-merging": {
       "arxiv_id": "2106.16004",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -31420,7 +31542,7 @@
           "section": "Weight Alignment"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2107.00249|self-supervised-learning": {
@@ -31840,6 +31962,7 @@
     },
     "2108.02927|metric-learning": {
       "arxiv_id": "2108.02927",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5560131a75c93178bcfa9949efaa2fddb5bbe94d",
@@ -31849,7 +31972,7 @@
           "section": "**2021**"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2108.02982|self-supervised-learning": {
@@ -31934,6 +32057,7 @@
     },
     "2108.05889|metric-learning": {
       "arxiv_id": "2108.05889",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5560131a75c93178bcfa9949efaa2fddb5bbe94d",
@@ -31943,7 +32067,7 @@
           "section": "**2021**"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2108.05988|domain-adaptation": {
@@ -32053,6 +32177,7 @@
     },
     "2108.09335|metric-learning": {
       "arxiv_id": "2108.09335",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5560131a75c93178bcfa9949efaa2fddb5bbe94d",
@@ -32062,11 +32187,12 @@
           "section": "**2021**"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2108.09645|distribution-alignment": {
       "arxiv_id": "2108.09645",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -32076,7 +32202,7 @@
           "section": "Domain Adaptation"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "2108.09875|federated-learning": {
@@ -32096,6 +32222,7 @@
     },
     "2108.10026|metric-learning": {
       "arxiv_id": "2108.10026",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5560131a75c93178bcfa9949efaa2fddb5bbe94d",
@@ -32105,7 +32232,7 @@
           "section": "**2021**"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2108.10252|federated-learning": {
@@ -32318,6 +32445,7 @@
     },
     "2109.01134|parameter-efficient-adaptation": {
       "arxiv_id": "2109.01134",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -32327,7 +32455,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2109.01247|few-shot-learning": {
@@ -32449,6 +32577,7 @@
     },
     "2109.04003|metric-learning": {
       "arxiv_id": "2109.04003",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5560131a75c93178bcfa9949efaa2fddb5bbe94d",
@@ -32458,7 +32587,7 @@
           "section": "**2021**"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2109.04197|federated-learning": {
@@ -32632,6 +32761,7 @@
     },
     "2109.08133|metric-learning": {
       "arxiv_id": "2109.08133",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -32641,7 +32771,7 @@
           "section": "Applications 🎮"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2109.09628|self-supervised-learning": {
@@ -32807,6 +32937,7 @@
     },
     "2110.01786|expert-routing": {
       "arxiv_id": "2110.01786",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e00267b3b6dc7f32d53aa3bd4cd07fa44167ea89",
@@ -32816,7 +32947,7 @@
           "section": "MoE Model"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "expert-routing"
     },
     "2110.01963|self-supervised-learning": {
@@ -32966,6 +33097,7 @@
     },
     "2110.04366|parameter-efficient-adaptation": {
       "arxiv_id": "2110.04366",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -32975,7 +33107,7 @@
           "section": "Unified"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2110.04514|graph-learning": {
@@ -33134,6 +33266,7 @@
     },
     "2110.07431|expert-routing": {
       "arxiv_id": "2110.07431",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e00267b3b6dc7f32d53aa3bd4cd07fa44167ea89",
@@ -33143,7 +33276,7 @@
           "section": "MoE Model"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "expert-routing"
     },
     "2110.08188|self-supervised-learning": {
@@ -33991,6 +34124,7 @@
     },
     "2112.04478|parameter-efficient-adaptation": {
       "arxiv_id": "2112.04478",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -34000,7 +34134,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2112.04482|self-supervised-learning": {
@@ -34064,6 +34198,7 @@
     },
     "2112.06825|parameter-efficient-adaptation": {
       "arxiv_id": "2112.06825",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -34073,7 +34208,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2112.06905|expert-routing": {
@@ -34129,6 +34264,7 @@
     },
     "2112.07899|metric-learning": {
       "arxiv_id": "2112.07899",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -34138,7 +34274,7 @@
           "section": "Applications 🎮"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2112.08654|multi-task-learning": {
@@ -34362,6 +34498,7 @@
     },
     "2112.14397|expert-routing": {
       "arxiv_id": "2112.14397",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e00267b3b6dc7f32d53aa3bd4cd07fa44167ea89",
@@ -34371,7 +34508,7 @@
           "section": "MoE Model"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "expert-routing"
     },
     "2201.00057|domain-generalization": {
@@ -34420,6 +34557,7 @@
     },
     "2201.02605|metric-learning": {
       "arxiv_id": "2201.02605",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -34429,7 +34567,7 @@
           "section": "Applications 🎮"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2201.02639|self-supervised-learning": {
@@ -34471,6 +34609,7 @@
     },
     "2201.05176|metric-learning": {
       "arxiv_id": "2201.05176",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -34480,7 +34619,7 @@
           "section": "Surveys 📖"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2201.05596|expert-routing": {
@@ -34499,6 +34638,7 @@
     },
     "2201.05861|metric-learning": {
       "arxiv_id": "2201.05861",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -34508,7 +34648,7 @@
           "section": "Applications 🎮"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2201.05887|domain-adaptation": {
@@ -34586,6 +34726,7 @@
     },
     "2201.11313|metric-learning": {
       "arxiv_id": "2201.11313",
+      "attempts": 1,
       "sources": [
         {
           "blob": "27c76144592a2171c65379ad2e1964625c71fcf6",
@@ -34595,11 +34736,12 @@
           "section": "Applications 🎮"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "metric-learning"
     },
     "2201.11990|expert-routing": {
       "arxiv_id": "2201.11990",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e00267b3b6dc7f32d53aa3bd4cd07fa44167ea89",
@@ -34609,7 +34751,7 @@
           "section": "MoE Model"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "expert-routing"
     },
     "2201.12023|expert-routing": {
@@ -34754,6 +34896,7 @@
     },
     "2202.01169|expert-routing": {
       "arxiv_id": "2202.01169",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e00267b3b6dc7f32d53aa3bd4cd07fa44167ea89",
@@ -34763,7 +34906,7 @@
           "section": "MoE Model"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "expert-routing"
     },
     "2202.02703|self-supervised-learning": {
@@ -34923,6 +35066,7 @@
     },
     "2202.06687|parameter-efficient-adaptation": {
       "arxiv_id": "2202.06687",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -34932,7 +35076,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2202.07179|graph-learning": {
@@ -34997,6 +35141,7 @@
     },
     "2202.08906|expert-routing": {
       "arxiv_id": "2202.08906",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e00267b3b6dc7f32d53aa3bd4cd07fa44167ea89",
@@ -35020,11 +35165,12 @@
           "section": "MoE Model"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "expert-routing"
     },
     "2202.09368|expert-routing": {
       "arxiv_id": "2202.09368",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e00267b3b6dc7f32d53aa3bd4cd07fa44167ea89",
@@ -35034,7 +35180,7 @@
           "section": "Must Read"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "expert-routing"
     },
     "2202.11453|federated-learning": {
@@ -35251,6 +35397,7 @@
     },
     "2203.05557|parameter-efficient-adaptation": {
       "arxiv_id": "2203.05557",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -35260,7 +35407,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2203.05574|domain-adaptation": {
@@ -35450,6 +35597,7 @@
     },
     "2203.12119|parameter-efficient-adaptation": {
       "arxiv_id": "2203.12119",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -35459,7 +35607,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2203.12121|self-supervised-learning": {
@@ -35707,6 +35855,7 @@
     },
     "2203.16329|parameter-efficient-adaptation": {
       "arxiv_id": "2203.16329",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -35716,7 +35865,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2203.16708|multi-task-learning": {
@@ -35736,6 +35885,7 @@
     },
     "2203.17274|parameter-efficient-adaptation": {
       "arxiv_id": "2203.17274",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -35745,7 +35895,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2204.01397|self-supervised-learning": {
@@ -36365,6 +36515,7 @@
     },
     "2205.10034|expert-routing": {
       "arxiv_id": "2205.10034",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e00267b3b6dc7f32d53aa3bd4cd07fa44167ea89",
@@ -36374,7 +36525,7 @@
           "section": "MoE System"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "expert-routing"
     },
     "2205.10162|federated-learning": {
@@ -36424,6 +36575,7 @@
     },
     "2205.11506|distribution-alignment": {
       "arxiv_id": "2205.11506",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -36433,7 +36585,7 @@
           "section": "Federated Learning"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "2205.11506|federated-learning": {
@@ -36460,6 +36612,7 @@
     },
     "2205.12399|expert-routing": {
       "arxiv_id": "2205.12399",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e00267b3b6dc7f32d53aa3bd4cd07fa44167ea89",
@@ -36476,7 +36629,7 @@
           "section": "MoE Model"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "expert-routing"
     },
     "2205.12755|multi-task-learning": {
@@ -36532,6 +36685,7 @@
     },
     "2205.13535|parameter-efficient-adaptation": {
       "arxiv_id": "2205.13535",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -36541,7 +36695,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2205.14336|expert-routing": {
@@ -36589,6 +36743,7 @@
     },
     "2205.15403|distribution-alignment": {
       "arxiv_id": "2205.15403",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -36598,7 +36753,7 @@
           "section": "Neural Optimal Transport"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "2206.00059|expert-routing": {
@@ -36705,6 +36860,7 @@
     },
     "2206.02107|expert-routing": {
       "arxiv_id": "2206.02107",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e00267b3b6dc7f32d53aa3bd4cd07fa44167ea89",
@@ -36714,7 +36870,7 @@
           "section": "MoE Model"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "expert-routing"
     },
     "2206.02465|federated-learning": {
@@ -36805,6 +36961,7 @@
     },
     "2206.04046|expert-routing": {
       "arxiv_id": "2206.04046",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e00267b3b6dc7f32d53aa3bd4cd07fa44167ea89",
@@ -36814,7 +36971,7 @@
           "section": "MoE Model"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "expert-routing"
     },
     "2206.04615|federated-learning": {
@@ -36834,6 +36991,7 @@
     },
     "2206.04673|parameter-efficient-adaptation": {
       "arxiv_id": "2206.04673",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -36843,7 +37001,7 @@
           "section": "Unified"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2206.05558|federated-learning": {
@@ -36878,6 +37036,7 @@
     },
     "2206.06522|parameter-efficient-adaptation": {
       "arxiv_id": "2206.06522",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -36887,7 +37046,7 @@
           "section": "Others"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2206.06818|federated-learning": {
@@ -36922,6 +37081,7 @@
     },
     "2206.08155|parameter-efficient-adaptation": {
       "arxiv_id": "2206.08155",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -36931,7 +37091,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2206.08213|domain-adaptation": {
@@ -37091,6 +37251,7 @@
     },
     "2206.13559|parameter-efficient-adaptation": {
       "arxiv_id": "2206.13559",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -37100,7 +37261,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2206.14486|self-supervised-learning": {
@@ -37254,6 +37415,7 @@
     },
     "2207.05510|transferability-estimation": {
       "arxiv_id": "2207.05510",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f96c104cc882bfb17ee6452436f288eb322e8b32",
@@ -37263,7 +37425,7 @@
           "section": "2022"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "transferability-estimation"
     },
     "2207.06825|domain-adaptation": {
@@ -37312,6 +37474,7 @@
     },
     "2207.07039|parameter-efficient-adaptation": {
       "arxiv_id": "2207.07039",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -37321,7 +37484,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2207.07110|few-shot-learning": {
@@ -37581,6 +37744,7 @@
     },
     "2207.14381|parameter-efficient-adaptation": {
       "arxiv_id": "2207.14381",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -37590,11 +37754,12 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2208.02812|parameter-efficient-adaptation": {
       "arxiv_id": "2208.02812",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -37604,7 +37769,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2208.03635|federated-learning": {
@@ -37645,6 +37810,7 @@
     },
     "2208.05592|model-merging": {
       "arxiv_id": "2208.05592",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -37654,7 +37820,7 @@
           "section": "Model Merging to Mitigate Catastrophic Forgetting"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2208.07239|graph-learning": {
@@ -37689,6 +37855,7 @@
     },
     "2208.07463|parameter-efficient-adaptation": {
       "arxiv_id": "2208.07463",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -37698,11 +37865,12 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2208.08340|parameter-efficient-adaptation": {
       "arxiv_id": "2208.08340",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -37712,7 +37880,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2208.09215|federated-learning": {
@@ -37851,6 +38019,7 @@
     },
     "2208.13474|parameter-efficient-adaptation": {
       "arxiv_id": "2208.13474",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -37860,7 +38029,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2208.14073|graph-learning": {
@@ -38011,6 +38180,7 @@
     },
     "2209.08953|parameter-efficient-adaptation": {
       "arxiv_id": "2209.08953",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -38020,7 +38190,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2209.10526|federated-learning": {
@@ -38156,6 +38326,7 @@
     },
     "2210.01115|parameter-efficient-adaptation": {
       "arxiv_id": "2210.01115",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -38165,11 +38336,12 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2210.01253|parameter-efficient-adaptation": {
       "arxiv_id": "2210.01253",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -38179,7 +38351,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2210.01384|multi-task-learning": {
@@ -38316,6 +38488,7 @@
     },
     "2210.03117|parameter-efficient-adaptation": {
       "arxiv_id": "2210.03117",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -38325,11 +38498,12 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2210.03265|parameter-efficient-adaptation": {
       "arxiv_id": "2210.03265",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -38339,11 +38513,12 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2210.03794|parameter-efficient-adaptation": {
       "arxiv_id": "2210.03794",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -38353,7 +38528,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2210.03885|domain-adaptation": {
@@ -38372,6 +38547,7 @@
     },
     "2210.04284|parameter-efficient-adaptation": {
       "arxiv_id": "2210.04284",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -38381,7 +38557,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2210.04637|multi-task-learning": {
@@ -38431,6 +38607,7 @@
     },
     "2210.07225|parameter-efficient-adaptation": {
       "arxiv_id": "2210.07225",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -38440,7 +38617,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2210.07239|multi-task-learning": {
@@ -38474,6 +38651,7 @@
     },
     "2210.08823|parameter-efficient-adaptation": {
       "arxiv_id": "2210.08823",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -38483,7 +38661,7 @@
           "section": "Others"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2210.09263|self-supervised-learning": {
@@ -38554,6 +38732,7 @@
     },
     "2210.10362|parameter-efficient-adaptation": {
       "arxiv_id": "2210.10362",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -38563,7 +38742,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2210.10592|graph-learning": {
@@ -38818,6 +38997,7 @@
     },
     "2211.09623|parameter-efficient-adaptation": {
       "arxiv_id": "2211.09623",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -38827,7 +39007,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2211.10412|domain-adaptation": {
@@ -38869,6 +39049,7 @@
     },
     "2211.11635|parameter-efficient-adaptation": {
       "arxiv_id": "2211.11635",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -38878,7 +39059,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2211.11975|domain-adaptation": {
@@ -38898,6 +39079,7 @@
     },
     "2211.12739|parameter-efficient-adaptation": {
       "arxiv_id": "2211.12739",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -38907,11 +39089,12 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2211.12764|parameter-efficient-adaptation": {
       "arxiv_id": "2211.12764",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -38921,7 +39104,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2211.12814|federated-learning": {
@@ -39278,6 +39461,7 @@
     },
     "2212.03145|parameter-efficient-adaptation": {
       "arxiv_id": "2212.03145",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -39287,11 +39471,12 @@
           "section": "Others"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2212.03220|parameter-efficient-adaptation": {
       "arxiv_id": "2212.03220",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -39301,7 +39486,7 @@
           "section": "Others"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2212.04089|multi-task-learning": {
@@ -39393,6 +39578,7 @@
     },
     "2212.07983|parameter-efficient-adaptation": {
       "arxiv_id": "2212.07983",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -39402,7 +39588,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2212.08044|self-supervised-learning": {
@@ -39511,6 +39697,7 @@
     },
     "2212.10556|parameter-efficient-adaptation": {
       "arxiv_id": "2212.10556",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -39520,7 +39707,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2212.10560|federated-learning": {
@@ -39555,6 +39742,7 @@
     },
     "2301.06928|transferability-estimation": {
       "arxiv_id": "2301.06928",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f96c104cc882bfb17ee6452436f288eb322e8b32",
@@ -39564,7 +39752,7 @@
           "section": "2023"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "transferability-estimation"
     },
     "2301.07584|parameter-efficient-adaptation": {
@@ -39605,6 +39793,7 @@
     },
     "2301.07868|parameter-efficient-adaptation": {
       "arxiv_id": "2301.07868",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -39614,7 +39803,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2301.08170|federated-learning": {
@@ -39664,6 +39853,7 @@
     },
     "2301.12065|distribution-alignment": {
       "arxiv_id": "2301.12065",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -39673,11 +39863,12 @@
           "section": "Federated Learning"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "2301.12132|parameter-efficient-adaptation": {
       "arxiv_id": "2301.12132",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -39687,7 +39878,7 @@
           "section": "Unified"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2301.12618|multi-task-learning": {
@@ -39861,6 +40052,7 @@
     },
     "2302.03024|parameter-efficient-adaptation": {
       "arxiv_id": "2302.03024",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -39870,7 +40062,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2302.03109|federated-learning": {
@@ -39905,6 +40097,7 @@
     },
     "2302.04870|parameter-efficient-adaptation": {
       "arxiv_id": "2302.04870",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -39914,7 +40107,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2302.04969|federated-learning": {
@@ -39979,6 +40172,7 @@
     },
     "2302.06600|model-merging": {
       "arxiv_id": "2302.06600",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -39995,11 +40189,12 @@
           "section": "Model Merging to Mitigate Catastrophic Forgetting"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2302.06605|parameter-efficient-adaptation": {
       "arxiv_id": "2302.06605",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40009,7 +40204,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2302.07027|model-merging": {
@@ -40043,6 +40238,7 @@
     },
     "2302.08106|parameter-efficient-adaptation": {
       "arxiv_id": "2302.08106",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40052,11 +40248,12 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2302.08453|parameter-efficient-adaptation": {
       "arxiv_id": "2302.08453",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40066,7 +40263,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2302.09432|federated-learning": {
@@ -40108,6 +40305,7 @@
     },
     "2302.10879|parameter-efficient-adaptation": {
       "arxiv_id": "2302.10879",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40117,7 +40315,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2302.10911|federated-learning": {
@@ -40152,6 +40350,7 @@
     },
     "2302.12242|parameter-efficient-adaptation": {
       "arxiv_id": "2302.12242",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40161,7 +40360,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2302.12433|federated-learning": {
@@ -40226,6 +40425,7 @@
     },
     "2303.00198|parameter-efficient-adaptation": {
       "arxiv_id": "2303.00198",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40235,11 +40435,12 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2303.00690|parameter-efficient-adaptation": {
       "arxiv_id": "2303.00690",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40249,11 +40450,12 @@
           "section": "Unified"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2303.01239|parameter-efficient-adaptation": {
       "arxiv_id": "2303.01239",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40263,7 +40465,7 @@
           "section": "Others"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2303.02943|domain-adaptation": {
@@ -40282,6 +40484,7 @@
     },
     "2303.03369|parameter-efficient-adaptation": {
       "arxiv_id": "2303.03369",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40291,7 +40494,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2303.03379|graph-learning": {
@@ -40311,6 +40514,7 @@
     },
     "2303.05266|parameter-efficient-adaptation": {
       "arxiv_id": "2303.05266",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40320,7 +40524,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2303.05786|federated-learning": {
@@ -40390,6 +40594,7 @@
     },
     "2303.07910|parameter-efficient-adaptation": {
       "arxiv_id": "2303.07910",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40399,11 +40604,12 @@
           "section": "Others"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2303.08138|parameter-efficient-adaptation": {
       "arxiv_id": "2303.08138",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40413,7 +40619,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2303.08678|federated-learning": {
@@ -40433,6 +40639,7 @@
     },
     "2303.09100|parameter-efficient-adaptation": {
       "arxiv_id": "2303.09100",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40442,7 +40649,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2303.09663|multi-task-learning": {
@@ -40462,6 +40669,7 @@
     },
     "2303.09857|parameter-efficient-adaptation": {
       "arxiv_id": "2303.09857",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40471,11 +40679,12 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2303.09992|parameter-efficient-adaptation": {
       "arxiv_id": "2303.09992",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40485,7 +40694,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2303.10343|domain-adaptation": {
@@ -40504,6 +40713,7 @@
     },
     "2303.10428|parameter-efficient-adaptation": {
       "arxiv_id": "2303.10428",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40513,11 +40723,12 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2303.10826|parameter-efficient-adaptation": {
       "arxiv_id": "2303.10826",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40534,7 +40745,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2303.11242|federated-learning": {
@@ -40554,6 +40765,7 @@
     },
     "2303.11313|parameter-efficient-adaptation": {
       "arxiv_id": "2303.11313",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40563,7 +40775,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2303.11511|federated-learning": {
@@ -40583,6 +40795,7 @@
     },
     "2303.11732|parameter-efficient-adaptation": {
       "arxiv_id": "2303.11732",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40592,11 +40805,12 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2303.11866|parameter-efficient-adaptation": {
       "arxiv_id": "2303.11866",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40606,7 +40820,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2303.12317|federated-learning": {
@@ -40685,6 +40899,7 @@
     },
     "2303.15230|parameter-efficient-adaptation": {
       "arxiv_id": "2303.15230",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40694,7 +40909,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2303.15438|self-supervised-learning": {
@@ -40735,6 +40950,7 @@
     },
     "2303.16199|parameter-efficient-adaptation": {
       "arxiv_id": "2303.16199",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40744,7 +40960,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2303.16520|federated-learning": {
@@ -40807,6 +41023,7 @@
     },
     "2303.18181|parameter-efficient-adaptation": {
       "arxiv_id": "2303.18181",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40816,11 +41033,12 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2304.00779|parameter-efficient-adaptation": {
       "arxiv_id": "2304.00779",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40830,7 +41048,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2304.00917|distribution-alignment": {
@@ -40908,6 +41126,7 @@
     },
     "2304.03119|parameter-efficient-adaptation": {
       "arxiv_id": "2304.03119",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -40917,7 +41136,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2304.03251|domain-adaptation": {
@@ -41026,6 +41245,7 @@
     },
     "2304.06094|distribution-alignment": {
       "arxiv_id": "2304.06094",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -41035,7 +41255,7 @@
           "section": "Neural Optimal Transport"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "2304.06364|federated-learning": {
@@ -41077,6 +41297,7 @@
     },
     "2304.07221|parameter-efficient-adaptation": {
       "arxiv_id": "2304.07221",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -41086,7 +41307,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2304.07302|graph-learning": {
@@ -41218,6 +41439,7 @@
     },
     "2304.13639|parameter-efficient-adaptation": {
       "arxiv_id": "2304.13639",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -41227,7 +41449,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2304.13911|federated-learning": {
@@ -41409,6 +41631,7 @@
     },
     "2305.05080|distribution-alignment": {
       "arxiv_id": "2305.05080",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -41418,7 +41641,7 @@
           "section": "Survey"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "2305.05644|federated-learning": {
@@ -41467,6 +41690,7 @@
     },
     "2305.08381|parameter-efficient-adaptation": {
       "arxiv_id": "2305.08381",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -41476,7 +41700,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2305.10697|federated-learning": {
@@ -41630,6 +41854,7 @@
     },
     "2305.15640|distribution-alignment": {
       "arxiv_id": "2305.15640",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -41639,7 +41864,7 @@
           "section": "Out-of-Distribution Detection/Open Set Recognition"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "2305.16001|graph-learning": {
@@ -42234,6 +42459,7 @@
     },
     "2306.12642|parameter-efficient-adaptation": {
       "arxiv_id": "2306.12642",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -42243,11 +42469,12 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2306.14870|model-merging": {
       "arxiv_id": "2306.14870",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -42257,7 +42484,7 @@
           "section": "Basic Merging Methods"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2306.14884|multi-task-learning": {
@@ -42291,6 +42518,7 @@
     },
     "2306.15706|parameter-efficient-adaptation": {
       "arxiv_id": "2306.15706",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -42300,11 +42528,12 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2306.16156|distribution-alignment": {
       "arxiv_id": "2306.16156",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -42314,7 +42543,7 @@
           "section": "Survey"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "2306.18223|federated-learning": {
@@ -42598,6 +42827,7 @@
     },
     "2308.02989|distribution-alignment": {
       "arxiv_id": "2308.02989",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -42607,7 +42837,7 @@
           "section": "Clustering/Self-Supervised Learning"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "2308.03063|few-shot-learning": {
@@ -42671,6 +42901,7 @@
     },
     "2308.05311|distribution-alignment": {
       "arxiv_id": "2308.05311",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -42680,7 +42911,7 @@
           "section": "2D CV Tasks"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "2308.05721|multi-task-learning": {
@@ -42831,6 +43062,7 @@
     },
     "2308.09804|parameter-efficient-adaptation": {
       "arxiv_id": "2308.09804",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -42840,7 +43072,7 @@
           "section": "Unified"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2308.10110|expert-routing": {
@@ -43427,6 +43659,7 @@
     },
     "2310.04799|model-merging": {
       "arxiv_id": "2310.04799",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -43436,7 +43669,7 @@
           "section": "Model Merging for Cross-task Generalization in Zero-shot Learning"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2310.05143|federated-learning": {
@@ -43471,6 +43704,7 @@
     },
     "2310.05719|model-merging": {
       "arxiv_id": "2310.05719",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -43480,7 +43714,7 @@
           "section": "Weight Alignment"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2310.05754|transferability-estimation": {
@@ -43544,6 +43778,7 @@
     },
     "2310.08184|model-merging": {
       "arxiv_id": "2310.08184",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -43553,7 +43788,7 @@
           "section": "Survey"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2310.08370|self-supervised-learning": {
@@ -43572,6 +43807,7 @@
     },
     "2310.08446|transferability-estimation": {
       "arxiv_id": "2310.08446",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f96c104cc882bfb17ee6452436f288eb322e8b32",
@@ -43581,7 +43817,7 @@
           "section": "2023"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "transferability-estimation"
     },
     "2310.08586|self-supervised-learning": {
@@ -43785,6 +44021,7 @@
     },
     "2310.17455|distribution-alignment": {
       "arxiv_id": "2310.17455",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -43794,7 +44031,7 @@
           "section": "Semi-Supervised Learning"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "2310.17594|domain-adaptation": {
@@ -44067,6 +44304,7 @@
     },
     "2311.08011|model-merging": {
       "arxiv_id": "2311.08011",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -44076,7 +44314,7 @@
           "section": "Knowledge Editing/Unlearning of LLMs"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2311.08447|federated-learning": {
@@ -44125,6 +44363,7 @@
     },
     "2311.10847|model-merging": {
       "arxiv_id": "2311.10847",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -44134,7 +44373,7 @@
           "section": "Model Merging for Cross-task Generalization in Zero-shot Learning"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2311.11227|federated-learning": {
@@ -44183,6 +44422,7 @@
     },
     "2311.13600|model-merging": {
       "arxiv_id": "2311.13600",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -44192,7 +44432,7 @@
           "section": "Style Mixing in Generative Models"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2311.16117|federated-learning": {
@@ -44227,6 +44467,7 @@
     },
     "2311.17091|parameter-efficient-adaptation": {
       "arxiv_id": "2311.17091",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -44236,7 +44477,7 @@
           "section": "Others"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2311.18572|domain-adaptation": {
@@ -44290,6 +44531,7 @@
     },
     "2312.04339|model-merging": {
       "arxiv_id": "2312.04339",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -44299,7 +44541,7 @@
           "section": "Weighted-based Merging Methods"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2312.04775|transferability-estimation": {
@@ -44391,6 +44633,7 @@
     },
     "2312.07856|parameter-efficient-adaptation": {
       "arxiv_id": "2312.07856",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -44400,7 +44643,7 @@
           "section": "Others"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2312.07910|federated-learning": {
@@ -44608,6 +44851,7 @@
     },
     "2401.09266|distribution-alignment": {
       "arxiv_id": "2401.09266",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -44624,7 +44868,7 @@
           "section": "Class-Imbalanced/Long-Tailed Learning"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "2401.10070|federated-learning": {
@@ -44644,6 +44888,7 @@
     },
     "2401.10588|parameter-efficient-adaptation": {
       "arxiv_id": "2401.10588",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -44653,7 +44898,7 @@
           "section": "Prompt"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2401.13619|federated-learning": {
@@ -44798,6 +45043,7 @@
     },
     "2402.03660|model-merging": {
       "arxiv_id": "2402.03660",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -44807,7 +45053,7 @@
           "section": "Theories or Analysis of Model Merging"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2402.04005|multi-task-learning": {
@@ -44900,6 +45146,7 @@
     },
     "2402.05966|model-merging": {
       "arxiv_id": "2402.05966",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -44909,7 +45156,7 @@
           "section": "Weight Alignment"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2402.06716|graph-learning": {
@@ -44973,6 +45220,7 @@
     },
     "2402.10058|model-merging": {
       "arxiv_id": "2402.10058",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -44982,7 +45230,7 @@
           "section": "Knowledge Editing/Unlearning of LLMs"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2402.10176|federated-learning": {
@@ -45110,6 +45358,7 @@
     },
     "2402.13037|distribution-alignment": {
       "arxiv_id": "2402.13037",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -45119,7 +45368,7 @@
           "section": "Imitation Learning"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "2402.13718|federated-learning": {
@@ -45314,6 +45563,7 @@
     },
     "2402.18411|distribution-alignment": {
       "arxiv_id": "2402.18411",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -45323,7 +45573,7 @@
           "section": "Clustering/Self-Supervised Learning"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "2402.18913|model-merging": {
@@ -45371,6 +45621,7 @@
     },
     "2403.00041|distribution-alignment": {
       "arxiv_id": "2403.00041",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -45380,7 +45631,7 @@
           "section": "Federated Learning"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "2403.00041|federated-learning": {
@@ -45400,6 +45651,7 @@
     },
     "2403.00108|model-merging": {
       "arxiv_id": "2403.00108",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -45409,7 +45661,7 @@
           "section": "Model Merging as an Attack"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2403.00849|federated-learning": {
@@ -45429,6 +45681,7 @@
     },
     "2403.01439|parameter-efficient-adaptation": {
       "arxiv_id": "2403.01439",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -45438,7 +45691,7 @@
           "section": "Adapter"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2403.02695|domain-adaptation": {
@@ -45609,6 +45862,7 @@
     },
     "2403.09377|parameter-efficient-adaptation": {
       "arxiv_id": "2403.09377",
+      "attempts": 1,
       "sources": [
         {
           "blob": "dfe2267d6bd55871d1b6c9623734fdcc78fdaa36",
@@ -45618,7 +45872,7 @@
           "section": "Unified"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "parameter-efficient-adaptation"
     },
     "2403.09891|model-merging": {
@@ -45758,6 +46012,7 @@
     },
     "2403.13797|transferability-estimation": {
       "arxiv_id": "2403.13797",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f96c104cc882bfb17ee6452436f288eb322e8b32",
@@ -45767,7 +46022,7 @@
           "section": "2024"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "transferability-estimation"
     },
     "2403.14624|federated-learning": {
@@ -45970,6 +46225,7 @@
     },
     "2404.03446|distribution-alignment": {
       "arxiv_id": "2404.03446",
+      "attempts": 1,
       "sources": [
         {
           "blob": "cc66e03e7781d9271400fd45cb407cb7bb3f72b8",
@@ -45979,7 +46235,7 @@
           "section": "Class-Imbalanced/Long-Tailed Learning"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "distribution-alignment"
     },
     "2404.05188|model-merging": {
@@ -46049,6 +46305,7 @@
     },
     "2404.13628|model-merging": {
       "arxiv_id": "2404.13628",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -46058,7 +46315,7 @@
           "section": "Style Mixing in Generative Models"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2404.14099|model-merging": {
@@ -46091,6 +46348,7 @@
     },
     "2404.16792|model-merging": {
       "arxiv_id": "2404.16792",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -46100,7 +46358,7 @@
           "section": "Human Preference Alignment for LLMs"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2404.18848|federated-learning": {
@@ -46259,6 +46517,7 @@
     },
     "2405.11157|model-merging": {
       "arxiv_id": "2405.11157",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -46268,7 +46527,7 @@
           "section": "Model Merging for Cross-task Generalization in Zero-shot Learning"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2405.12209|federated-learning": {
@@ -46316,6 +46575,7 @@
     },
     "2405.13820|model-merging": {
       "arxiv_id": "2405.13820",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -46325,7 +46585,7 @@
           "section": "Human Preference Alignment for LLMs"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2405.14170|graph-learning": {
@@ -46432,6 +46692,7 @@
     },
     "2405.17517|model-merging": {
       "arxiv_id": "2405.17517",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -46448,7 +46709,7 @@
           "section": "Model Merging for Better Out-of-Distribution Generalization"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2405.17897|model-merging": {
@@ -46495,6 +46756,7 @@
     },
     "2406.02500|expert-routing": {
       "arxiv_id": "2406.02500",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e00267b3b6dc7f32d53aa3bd4cd07fa44167ea89",
@@ -46504,7 +46766,7 @@
           "section": "MoE Model"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "expert-routing"
     },
     "2406.02925|model-merging": {
@@ -46523,6 +46785,7 @@
     },
     "2406.03280|model-merging": {
       "arxiv_id": "2406.03280",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -46532,7 +46795,7 @@
           "section": "Benchmark/Evaluation"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2406.04614|federated-learning": {
@@ -46681,6 +46944,7 @@
     },
     "2406.10952|model-merging": {
       "arxiv_id": "2406.10952",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -46690,7 +46954,7 @@
           "section": "Model Merging as a Defense or Intellectual Property Protection"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2406.11385|model-merging": {
@@ -46974,6 +47238,7 @@
     },
     "2406.16768|model-merging": {
       "arxiv_id": "2406.16768",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -46990,7 +47255,7 @@
           "section": "Model Merging for Better Out-of-Distribution Generalization"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2406.16797|model-merging": {
@@ -47233,6 +47498,7 @@
     },
     "2407.03641|model-merging": {
       "arxiv_id": "2407.03641",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -47242,7 +47508,7 @@
           "section": "Model Merging for Better Out-of-Distribution Generalization"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2407.03994|model-merging": {
@@ -47389,6 +47655,7 @@
     },
     "2407.15731|transferability-estimation": {
       "arxiv_id": "2407.15731",
+      "attempts": 1,
       "sources": [
         {
           "blob": "f96c104cc882bfb17ee6452436f288eb322e8b32",
@@ -47398,11 +47665,12 @@
           "section": "2024"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "transferability-estimation"
     },
     "2407.15762|model-merging": {
       "arxiv_id": "2407.15762",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -47412,7 +47680,7 @@
           "section": "Human Preference Alignment for LLMs"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2407.16139|federated-learning": {
@@ -47462,6 +47730,7 @@
     },
     "2407.21770|expert-routing": {
       "arxiv_id": "2407.21770",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e00267b3b6dc7f32d53aa3bd4cd07fa44167ea89",
@@ -47471,7 +47740,7 @@
           "section": "Must Read"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "expert-routing"
     },
     "2408.01119|model-merging": {
@@ -47561,6 +47830,7 @@
     },
     "2408.07666|model-merging": {
       "arxiv_id": "2408.07666",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -47577,7 +47847,7 @@
           "section": "Survey"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2408.07990|model-merging": {
@@ -47668,6 +47938,7 @@
     },
     "2408.12105|model-merging": {
       "arxiv_id": "2408.12105",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -47677,7 +47948,7 @@
           "section": "Model Merging for Knowledge Transfer in Multi-Objective Optimization"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2408.12237|model-merging": {
@@ -47738,6 +48009,7 @@
     },
     "2409.02060|expert-routing": {
       "arxiv_id": "2409.02060",
+      "attempts": 1,
       "sources": [
         {
           "blob": "e00267b3b6dc7f32d53aa3bd4cd07fa44167ea89",
@@ -47754,7 +48026,7 @@
           "section": "Must Read"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "expert-routing"
     },
     "2409.02346|federated-learning": {
@@ -48172,6 +48444,7 @@
     },
     "2410.05583|model-merging": {
       "arxiv_id": "2410.05583",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -48188,7 +48461,7 @@
           "section": "Knowledge Editing/Unlearning of LLMs"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2410.05951|model-merging": {
@@ -48207,6 +48480,7 @@
     },
     "2410.06664|model-merging": {
       "arxiv_id": "2410.06664",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -48216,7 +48490,7 @@
           "section": "Enhancing the Faithfulness (or Generation Quality) of Diffusion Models"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2410.08371|model-merging": {
@@ -48242,6 +48516,7 @@
     },
     "2410.08589|model-merging": {
       "arxiv_id": "2410.08589",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -48251,11 +48526,12 @@
           "section": "Model Merging for Cross-task Generalization in Zero-shot Learning"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2410.08604|model-merging": {
       "arxiv_id": "2410.08604",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -48265,7 +48541,7 @@
           "section": "Model Merging as a Defense or Intellectual Property Protection"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2410.09827|federated-learning": {
@@ -48393,6 +48669,7 @@
     },
     "2410.12927|model-merging": {
       "arxiv_id": "2410.12927",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -48402,7 +48679,7 @@
           "section": "Survey"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2410.12937|model-merging": {
@@ -48883,6 +49160,7 @@
     },
     "2411.16815|model-merging": {
       "arxiv_id": "2411.16815",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -48892,7 +49170,7 @@
           "section": "Subspace-based Merging Method (Sparse or Low-rank Subspace)"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2411.17792|model-merging": {
@@ -49024,6 +49302,7 @@
     },
     "2412.03187|model-merging": {
       "arxiv_id": "2412.03187",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -49033,7 +49312,7 @@
           "section": "Combine the Capabilities of Expert LLMs"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2412.03205|federated-learning": {
@@ -49138,6 +49417,7 @@
     },
     "2412.08147|model-merging": {
       "arxiv_id": "2412.08147",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -49147,11 +49427,12 @@
           "section": "Weighted-based Merging Methods"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2412.10493|model-merging": {
       "arxiv_id": "2412.10493",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -49161,7 +49442,7 @@
           "section": "Human Preference Alignment for LLMs"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2412.11167|model-merging": {
@@ -49208,6 +49489,7 @@
     },
     "2412.13526|model-merging": {
       "arxiv_id": "2412.13526",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -49231,7 +49513,7 @@
           "section": "Other Merging Methods"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2412.14556|federated-learning": {
@@ -49392,6 +49674,7 @@
     },
     "2501.05559|model-merging": {
       "arxiv_id": "2501.05559",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -49401,7 +49684,7 @@
           "section": "Model Merging to Mitigate Catastrophic Forgetting"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2501.09522|model-merging": {
@@ -49469,6 +49752,7 @@
     },
     "2502.01015|model-merging": {
       "arxiv_id": "2502.01015",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -49478,7 +49762,7 @@
           "section": "Theories or Analysis of Model Merging"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2502.02421|model-merging": {
@@ -49574,6 +49858,7 @@
     },
     "2502.06761|model-merging": {
       "arxiv_id": "2502.06761",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -49583,7 +49868,7 @@
           "section": "Model Merging for Better Out-of-Distribution Generalization"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2502.06876|model-merging": {
@@ -49602,6 +49887,7 @@
     },
     "2502.07274|model-merging": {
       "arxiv_id": "2502.07274",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -49611,11 +49897,12 @@
           "section": "Model Merging to Mitigate Catastrophic Forgetting"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2502.09056|model-merging": {
       "arxiv_id": "2502.09056",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -49632,7 +49919,7 @@
           "section": "Combine the Capabilities of Expert LLMs"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2502.10119|model-merging": {
@@ -49686,6 +49973,7 @@
     },
     "2502.10698|model-merging": {
       "arxiv_id": "2502.10698",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -49695,7 +49983,7 @@
           "section": "Subspace-based Merging Method (Sparse or Low-rank Subspace)"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2502.10743|model-merging": {
@@ -49847,6 +50135,7 @@
     },
     "2502.14123|model-merging": {
       "arxiv_id": "2502.14123",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -49856,7 +50145,7 @@
           "section": "Theories or Analysis of Model Merging"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2502.15434|model-merging": {
@@ -49917,6 +50206,7 @@
     },
     "2502.17159|model-merging": {
       "arxiv_id": "2502.17159",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -49954,7 +50244,7 @@
           "section": "Combine the Capabilities of Expert MLLMs"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2502.17340|model-merging": {
@@ -50016,6 +50306,7 @@
     },
     "2502.19159|model-merging": {
       "arxiv_id": "2502.19159",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -50025,7 +50316,7 @@
           "section": "Other Applications"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2502.19752|federated-learning": {
@@ -50234,6 +50525,7 @@
     },
     "2503.05320|model-merging": {
       "arxiv_id": "2503.05320",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -50243,7 +50535,7 @@
           "section": "Subspace-based Merging Method (Sparse or Low-rank Subspace)"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2503.06921|model-merging": {
@@ -50325,6 +50617,7 @@
     },
     "2503.08575|model-merging": {
       "arxiv_id": "2503.08575",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -50334,7 +50627,7 @@
           "section": "Style Mixing in Generative Models"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2503.08998|model-merging": {
@@ -50475,6 +50768,7 @@
     },
     "2503.17239|model-merging": {
       "arxiv_id": "2503.17239",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -50484,7 +50778,7 @@
           "section": "Human Preference Alignment for LLMs"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2503.18008|model-merging": {
@@ -51106,6 +51400,7 @@
     },
     "2505.22697|model-merging": {
       "arxiv_id": "2505.22697",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -51115,7 +51410,7 @@
           "section": "Weight Alignment"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2505.22934|model-merging": {
@@ -51521,6 +51816,7 @@
     },
     "2507.04380|model-merging": {
       "arxiv_id": "2507.04380",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -51537,11 +51833,12 @@
           "section": "Other Applications"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2507.06542|model-merging": {
       "arxiv_id": "2507.06542",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -51551,7 +51848,7 @@
           "section": "Model Merging for Local Knowledge Aggregation"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2507.06782|model-merging": {
@@ -51598,6 +51895,7 @@
     },
     "2507.12297|model-merging": {
       "arxiv_id": "2507.12297",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -51607,7 +51905,7 @@
           "section": "Model Merging to Mitigate Catastrophic Forgetting"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2507.16083|model-merging": {
@@ -51766,6 +52064,7 @@
     },
     "2508.06163|model-merging": {
       "arxiv_id": "2508.06163",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -51775,7 +52074,7 @@
           "section": "Subspace-based Merging Method (Sparse or Low-rank Subspace)"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2508.08165|model-merging": {
@@ -52032,6 +52331,7 @@
     },
     "2509.13211|model-merging": {
       "arxiv_id": "2509.13211",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -52041,7 +52341,7 @@
           "section": "Model Merging to Mitigate Catastrophic Forgetting"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2509.17348|model-merging": {
@@ -52116,6 +52416,7 @@
     },
     "2509.21966|model-merging": {
       "arxiv_id": "2509.21966",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -52132,7 +52433,7 @@
           "section": "Other Applications"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2509.22034|model-merging": {
@@ -52222,6 +52523,7 @@
     },
     "2509.24367|model-merging": {
       "arxiv_id": "2509.24367",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -52231,7 +52533,7 @@
           "section": "Deepfake Detection"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2509.25712|model-merging": {
@@ -52363,6 +52665,7 @@
     },
     "2510.08987|model-merging": {
       "arxiv_id": "2510.08987",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -52372,7 +52675,7 @@
           "section": "Combine the Capabilities of Expert MLLMs"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2510.09658|model-merging": {
@@ -52475,6 +52778,7 @@
     },
     "2510.14697|model-merging": {
       "arxiv_id": "2510.14697",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -52484,7 +52788,7 @@
           "section": "Subspace-based Merging Method (Sparse or Low-rank Subspace)"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2510.14915|model-merging": {
@@ -52657,6 +52961,7 @@
     },
     "2511.08246|model-merging": {
       "arxiv_id": "2511.08246",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -52666,7 +52971,7 @@
           "section": "Combine the Capabilities of Expert MLLMs"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2511.08500|model-merging": {
@@ -52818,6 +53123,7 @@
     },
     "2511.19434|model-merging": {
       "arxiv_id": "2511.19434",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -52827,7 +53133,7 @@
           "section": "Combine the Capabilities of Expert MLLMs"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2511.19561|model-merging": {
@@ -52846,6 +53152,7 @@
     },
     "2511.21437|model-merging": {
       "arxiv_id": "2511.21437",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -52855,7 +53162,7 @@
           "section": "Benchmark/Evaluation"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2511.22697|few-shot-learning": {
@@ -52903,6 +53210,7 @@
     },
     "2512.00724|model-merging": {
       "arxiv_id": "2512.00724",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -52912,7 +53220,7 @@
           "section": "Improving Computational Efficiency of MoE-based LLM"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2512.01461|model-merging": {
@@ -52980,6 +53288,7 @@
     },
     "2512.10772|model-merging": {
       "arxiv_id": "2512.10772",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -52989,7 +53298,7 @@
           "section": "Combine the Capabilities of Expert LLMs"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2512.13043|model-merging": {
@@ -53127,6 +53436,7 @@
     },
     "2601.03506|model-merging": {
       "arxiv_id": "2601.03506",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -53136,7 +53446,7 @@
           "section": "Faster Reasoning of LLMs"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2601.04448|model-merging": {
@@ -53337,6 +53647,7 @@
     },
     "2601.18350|model-merging": {
       "arxiv_id": "2601.18350",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -53346,7 +53657,7 @@
           "section": "Other Applications"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2601.18585|model-merging": {
@@ -53415,6 +53726,7 @@
     },
     "2601.21690|model-merging": {
       "arxiv_id": "2601.21690",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -53424,7 +53736,7 @@
           "section": "Theories or Analysis of Model Merging"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2601.21898|model-merging": {
@@ -53542,6 +53854,7 @@
     },
     "2602.04731|model-merging": {
       "arxiv_id": "2602.04731",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -53551,7 +53864,7 @@
           "section": "Other Applications"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2602.04937|model-merging": {
@@ -53738,6 +54051,7 @@
     },
     "2602.12952|model-merging": {
       "arxiv_id": "2602.12952",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -53747,7 +54061,7 @@
           "section": "Other Merging Methods"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2602.13273|model-merging": {
@@ -54075,6 +54389,7 @@
     },
     "2603.13467|model-merging": {
       "arxiv_id": "2603.13467",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -54084,7 +54399,7 @@
           "section": "Other Merging Methods"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2603.14405|model-merging": {
@@ -54395,6 +54710,7 @@
     },
     "2604.11399|model-merging": {
       "arxiv_id": "2604.11399",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -54404,7 +54720,7 @@
           "section": "Combine the Capabilities of Expert MLLMs"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2604.11998|few-shot-learning": {
@@ -54424,6 +54740,7 @@
     },
     "2604.12935|model-merging": {
       "arxiv_id": "2604.12935",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -54433,11 +54750,12 @@
           "section": "Other Merging Methods"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2604.14016|model-merging": {
       "arxiv_id": "2604.14016",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -54447,7 +54765,7 @@
           "section": "Model Merging to Mitigate Catastrophic Forgetting"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2604.16826|model-merging": {
@@ -54663,6 +54981,7 @@
     },
     "2605.12843|model-merging": {
       "arxiv_id": "2605.12843",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -54679,7 +54998,7 @@
           "section": "Other Merging Methods"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2605.13030|model-merging": {
@@ -55633,6 +55952,7 @@
     },
     "2607.20561|model-merging": {
       "arxiv_id": "2607.20561",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -55642,7 +55962,7 @@
           "section": "Subspace-based Merging Method (Sparse or Low-rank Subspace)"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2607.20887|model-merging": {
@@ -55675,6 +55995,7 @@
     },
     "2607.24465|model-merging": {
       "arxiv_id": "2607.24465",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -55684,7 +56005,7 @@
           "section": "Other Merging Methods"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2607.25366|model-merging": {
@@ -55901,6 +56222,7 @@
     },
     "2608.11797|model-merging": {
       "arxiv_id": "2608.11797",
+      "attempts": 1,
       "sources": [
         {
           "blob": "5783443e83fc66d31fd416771686229c788972c0",
@@ -55910,7 +56232,7 @@
           "section": "Other Merging Methods"
         }
       ],
-      "state": "pending",
+      "state": "resolved",
       "topic": "model-merging"
     },
     "2608.12842|model-merging": {
