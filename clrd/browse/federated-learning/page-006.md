@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated learning for remote IoT over LPWAN: Preliminary insights from structural health monitoring](https://arxiv.org/abs/2611.11156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning for Semantic Communications over Multiple Access Channels](https://doi.org/10.1109/vtc2026-fall68024.2026.11758264) | 2026 | IEEE 104th Vehicular Technology Conference (VTC2026-Fall) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Federated Learning for the Design of Parametric Insurance Indices under Heterogeneous Renewable Production Losses](https://arxiv.org/abs/2601.12178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning for Unmanned Aerial Systems: A Screened Bibliometric Census of an Emergent Sub-Literature](https://arxiv.org/abs/2611.26227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated learning for unpaired multimodal data](https://arxiv.org/abs/2601.17986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning Framework for Privacy-Preserving Kidney Stone Detection](https://arxiv.org/abs/2609.19740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [FPKIQA: Federated Prompt Learning with KAN-based Regression for Image Quality Assessment](https://doi.org/10.1145/3862739.3863358) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [FractalNet-Based Heterogeneous Federated Learning for Orbital Edge Intelligence in Satellite Mega-Constellations: A Wildfire Case Study](https://arxiv.org/abs/2609.00875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fractional-Order Federated Learning](https://doi.org/10.1109/tai.2026.3666843) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Fractional Order Federated Learning for Battery Electric Vehicle Energy Consumption Modeling](https://arxiv.org/abs/2602.12567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FRIEND: Federated Learning for Joint Optimization of multi-RIS Configuration and Eavesdropper Intelligent Detection in B5G Networks](https://doi.org/10.1109/icin69025.2026.11481830) | 2026 | 29th Conference on Innovation in Clouds, Internet and Networks (ICIN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [From Classifier Heads to Encoder Prototypes: Personalized Federated Learning with Head-Derived Clustering](https://arxiv.org/abs/2610.30075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

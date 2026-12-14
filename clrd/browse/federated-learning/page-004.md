@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bypassing Krum: Selection-Aware Backdoor Attacks in Federated Learning](https://doi.org/10.1109/imns67862.2026.11655255) | 2026 | International Conference on Intelligent Multimedia, Networking, and Security (IMNS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Byzantine Machine Learning: MultiKrum and an optimal notion of robustness](https://arxiv.org/abs/2602.03899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Byzantine-Resilient Federated Learning via QUBO-Based Client Selection on Quantum Annealers](https://arxiv.org/abs/2605.16438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Byzantine-Robust and Differentially Private Federated Optimization under Weaker Assumptions](https://arxiv.org/abs/2603.23472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Byzantine-Robust Federated Fire Detection with a Rotating Coordinator](https://arxiv.org/abs/2609.10647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Byzantine-Robust Federated Learning Framework with Post-Quantum Secure Aggregation for Real-Time Threat Intelligence Sharing in Critical IoT Infrastructure](https://arxiv.org/abs/2601.01053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [DP-CondFL: Differentially Private Client-Conditional Federated Learning for Heterogeneous Data](https://arxiv.org/abs/2612.03728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DP-FedAdamW: An Efficient Optimizer for Differentially Private Federated Large Models](https://arxiv.org/abs/2602.19945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DP-FedSOFIM: Differentially Private Federated Stochastic Optimization using Regularized Fisher Information Matrix](https://arxiv.org/abs/2601.09166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DP-FlogTinyLLM: Differentially private federated log anomaly detection using Tiny LLMs](https://arxiv.org/abs/2604.19118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DPxFin: Adaptive Differential Privacy for Anti-Money Laundering Detection via Reputation-Weighted Federated Learning](https://arxiv.org/abs/2603.19314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DROD: Dual-Ratio Ordered Dropout for Federated Continual Learning on Heterogeneous Devices](https://arxiv.org/abs/2610.25220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

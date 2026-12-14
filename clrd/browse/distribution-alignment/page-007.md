@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OLMo-Detect: A Multi-Stage, Confounder-Controlled Benchmark for Membership Inference on Large Language Models](https://arxiv.org/abs/2610.02986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OmniColor: A Unified Framework for Multi-modal Lineart Colorization](https://arxiv.org/abs/2603.27531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OmniMeld: Enhancing Audio-Visual Understanding via Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.33861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OMRF-Rehab: Ordinal Minimal Repair Fields for Multimodal Rehabilitation Assessment](https://doi.org/10.1145/3862739.3863279) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [On a discrete max-plus transportation problem](https://arxiv.org/abs/2602.20136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On a family of one-dimensional oscillation inequalities](https://arxiv.org/abs/2608.04639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On cost-induced Santaló-type inequalities in Polish measure spaces](https://arxiv.org/abs/2609.01460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -173,7 +177,6 @@
 | [Predicting Program Comprehension with Foundation Models of Human Cognition](https://arxiv.org/abs/2607.11372) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PrefO2O: Zero-Shot Preference-Based Reinforcement Learning via Offline-to-Online Latent Preference Transfer](https://arxiv.org/abs/2610.31812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Preliminary analysis of RGB-NIR Image Registration techniques for off-road forestry environments](https://arxiv.org/abs/2603.11952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Preserving Geometric Integrity in Graph Prompting via Measure-Constrained Optimal Transport](https://doi.org/10.1109/tpami.2026.3757009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pretrained Multilingual Transformers Reveal Quantitative Distance Between Human Languages](https://arxiv.org/abs/2603.17912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Price-impact Martingale optimal transport](https://arxiv.org/abs/2611.17247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Primal-Dual Adaptive Subgradient Methods](https://arxiv.org/abs/2610.28300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -183,13 +186,12 @@
 | [Probabilistic Geometric Alignment via Bayesian Latent Transport for Domain-Adaptive Foundation Models](https://arxiv.org/abs/2603.23783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probabilistic Modelling of Operational Design Domains, A New Approach for Testing AI Systems](https://arxiv.org/abs/2609.24397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probability of worthwhile effect of monotone-response treatments](https://arxiv.org/abs/2607.14414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Progressive Pixel-Neighborhood Deformable Cross-Attention for Multispectral Object Detection](https://doi.org/10.3390/s26123825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Progressive Pixel-Neighborhood Deformable Cross-Attention for Multispectral Object Detection](https://doi.org/10.3390/s26123825) | 2026 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Progressive Self-Supervised Learning with Individualized Community Assignment for Brain Network Analysis](https://arxiv.org/abs/2606.29695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Projected McKean--Vlasov Dynamics for Entropic Weak Optimal Transport](https://arxiv.org/abs/2605.30560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Projected Riemannian Gradient Descent for the Bures-Wasserstein Barycenter: Dimension-Independent Linear Convergence at Unit Step Size](https://arxiv.org/abs/2609.03762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prosody as Supervision: Bridging the Non-Verbal--Verbal for Multilingual Speech Emotion Recognition](https://arxiv.org/abs/2604.17647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoEEG: Structured Prototype Alignment for EEG Visual Decoding](https://arxiv.org/abs/2610.33065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototype Matters: Modality-unified Prototype Self-distillation for Unsupervised Visible-infrared Person Re-identification](https://arxiv.org/abs/2609.11514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prototype Matters: Modality-unified Prototype Self-distillation for Unsupervised Visible-infrared Person Re-identification](https://doi.org/10.1145/3767308.3836534) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Pseudo Label NCF for Sparse OHC Recommendation: Dual Representation Learning and the Separability Accuracy Trade off](https://arxiv.org/abs/2603.24750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PsyBer-Agent: A Psychology-Driven User Agent for Recommender Systems](https://arxiv.org/abs/2610.13989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PsyWorld: Profile-Conditioned World Modeling for Human Behavior Prediction](https://arxiv.org/abs/2611.24999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [QDSB: Quantized Diffusion Schrödinger Bridges](https://arxiv.org/abs/2605.11983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QuacamFM: Quaternion-Constrained Flow Matching for Camera Pose Estimation](https://arxiv.org/abs/2609.32455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QuAD: Quantitative Assessment via Distribution-Alignment for Qualitative Data Quality Enabled by a Content-Aware Multi-Agent System](https://arxiv.org/abs/2610.23153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quadratic Optimization over Probability Measures with Coupling Constraints](https://arxiv.org/abs/2608.24184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantifying and Auditing LLM Evaluation via Positive--Unlabeled Learning](https://arxiv.org/abs/2606.19057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

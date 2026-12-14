@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Automated BPMN Model Generation from Textual Process Descriptions: A Multi-Stage LLM-Driven Approach](https://doi.org/10.1109/syscon66367.2026.11503535) | 2026 | IEEE International Systems Conference (SysCon) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Auto-WHATMD : Automated Wasserstein-based High-dimensional feature extraction Analysis of Trajectories from Molecular Dynamics](https://arxiv.org/abs/2603.14414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A variational framework for variance reduction in lattice field theory](https://arxiv.org/abs/2609.28142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Variational Optimal Transport Operator on Incompressible Flow](https://arxiv.org/abs/2609.13729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Averaged Mirror Descent and Dual Gradient Methods: Convergent Algorithms for Entropic Gromov-Wasserstein Problems](https://arxiv.org/abs/2609.31848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Video Diffusion Transformer as a Better Gaussian Atlas Generator Without Rendering Losses](https://arxiv.org/abs/2612.08303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A vision foundation model for single-cell biology via spatial gene cartography](https://arxiv.org/abs/2607.14163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Cross-modal learning for SAR target recognition using optical vision foundation models](https://doi.org/10.1117/12.3118995) | 2026 | Artificial Intelligence for Security and Defence Applications IV | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CrossScale-GLIO: Topology-Preserving Vision-Language Alignment of MRI and Whole-Slide Histopathology for Diffuse Glioma](https://arxiv.org/abs/2609.28524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Subject Generalization for EEG Decoding: A Survey of Deep Learning Methods](https://doi.org/10.1088/2516-1091/ae65f0) | 2026 | Progress in Biomedical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Cross-view geo-localization, Image retrieval, Multiscale geometric modeling, Frequency domain enhancement](https://arxiv.org/abs/2603.02726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CrossWeave: Cross-Modal Scene and Instance Retrieval from Sparse 2D-3D Alignment](https://arxiv.org/abs/2610.40525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CR-Refiner: An Object-Centric Optimal Transport Reranker for Edit-Conditioned 3D Scene Retrieval](https://arxiv.org/abs/2607.19115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CSCWD: Cross-Scale Channel-wise Knowledge Distillation for Lightweight Tiny Object Detection on Edge Devices](https://arxiv.org/abs/2609.30395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

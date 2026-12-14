@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Tracing Copied Pixels and Regularizing Patch Affinity in Copy Detection](https://openaccess.thecvf.com/content/ICCV2025/html/Lu_Tracing_Copied_Pixels_and_Regularizing_Patch_Affinity_in_Copy_Detection_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [UNR-Explainer: Counterfactual Explanations for Unsupervised Node Representation Learning Models](https://proceedings.iclr.cc/paper_files/paper/2024/hash/f6b1b0be903d2c5d599a139a7312b369-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Learning Transferable Visual Models From Natural Language Supervision](https://proceedings.mlr.press/v139/radford21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [A Simple Framework for Contrastive Learning of Visual Representations](https://proceedings.mlr.press/v119/chen20j.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Similarity of Neural Network Representations Revisited](https://proceedings.mlr.press/v97/kornblith19a.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_paper_page |
+| [Measuring, Revealing and Mitigating Harmful Content Propagation in Recommender Systems](https://doi.org/10.1109/tpami.2026.3749985) | 2027 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [3D Segment Anything Model with Visual Mamba for Diagnosing Placenta Accreta Spectrum](https://doi.org/10.1109/tip.2026.3694185) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Action Agent: Agentic Video Generation Meets Flow-Constrained Diffusion](https://doi.org/10.1109/iros61738.2026.11775921) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Stationary (and Therefore Compatible) Representation is All You Need](https://doi.org/10.1109/tpami.2026.3692279) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BioLM-Score: Language-Prior Conditioned Probabilistic Geometric Potentials for Protein-Ligand Scoring](https://doi.org/10.1093/bioinformatics/btag839) | 2026 | Bioinformatics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -27,6 +34,9 @@
 | [NaviNeRF++: Towards Interpretable 3D Reconstruction Via Unsupervised Disentangled Representation Learning](https://doi.org/10.1109/tpami.2025.3601145) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
 | [OmniCodec: Low Frame Rate Universal Audio Codec with Semantic-Acoustic Disentanglement](https://doi.org/10.21437/interspeech.2026-494) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Paving the Way for Point Cloud Video Representation Learning Using A PDE Model](https://doi.org/10.1109/tpami.2026.3697828) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Probing Spatial Structure in Pretrained Audio Representations](https://doi.org/10.21437/interspeech.2026-2506) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Quantifying Dimensional Independence in Speech: An Information-Theoretic Framework for Disentangled Representation Learning](https://doi.org/10.21437/interspeech.2026-1654) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Quantizer-Aware Hierarchical Neural Codec Modeling for Speech Deepfake Detection](https://doi.org/10.21437/interspeech.2026-3212) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Scene Structure Guidance Network: Unfolding Graph Partitioning into Spatial Feature Learning](https://doi.org/10.1007/s11263-026-03159-6) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | metadata_api |
 | [SignFML: Gloss-Free Sign Language Production via Multi-Scale Latent Flow Matching](https://doi.org/10.5244/c.40.25) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DeFM: Learning Foundation Representations from Depth for Robotics](https://doi.org/10.1109/tro.2026.3749449) | 2027 | IEEE Transactions on Robotics | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -194,13 +204,3 @@
 | [An Open Multi-Center Whole-Body FDG PET/CT Foundation Model for Tumor Segmentation](https://arxiv.org/abs/2605.21835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Optimization Framework for Certain Separable Problems using Neural Networks](https://arxiv.org/abs/2606.19720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AnyContrast: Representing Anything with General-Purpose Contrastive Supervision](https://arxiv.org/abs/2612.11604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Any-to-All MRI Synthesis: A Unified Foundation Model for Nasopharyngeal Carcinoma and Its Downstream Applications](https://arxiv.org/abs/2602.08822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Partially Supervised Latent-Space Variational Autoencoder for Generating Neutron Star Equations of State](https://doi.org/10.1088/2632-2153/aea51c) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Physically-Grounded Attack and Adaptive Defense Framework for Real-World Low-Light Image Enhancement](https://arxiv.org/abs/2603.14304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A point-based residual Kolmogorov-Arnold network for haemodynamic parameter prediction under variable inflow conditions](https://arxiv.org/abs/2611.39467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Application Research of a Deep Learning Model Integrating CycleGAN and YOLO in PCB Infrared Defect Detection](https://arxiv.org/abs/2601.00237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Applications of temporal graph learning for predicting the dynamics of biological systems](https://arxiv.org/abs/2605.28659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Approximate Imitation Learning for Event-based Quadrotor Flight in Cluttered Environments](https://arxiv.org/abs/2603.07578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ArcGate: Adaptive Arctangent Gated Activation](https://arxiv.org/abs/2605.14518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Archetypal Graph Generative Models: Explainable and Identifiable Communities via Anchor-Dominant Convex Hulls](https://arxiv.org/abs/2602.21342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Are Emotions Arranged in a Circle? Geometric Analysis of Emotion Representations via Hyperspherical Contrastive Learning](https://arxiv.org/abs/2601.06575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OMNIFLOW: A Physics-Grounded Multimodal Agent for Generalized Scientific Reasoning](https://arxiv.org/abs/2603.15797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OmniPlanner: Universal Exploration and Inspection Path Planning Across Robot Morphologies](https://arxiv.org/abs/2603.04284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OmniVaT: Single Domain Generalization for Multimodal Visual-Tactile Learning](https://arxiv.org/abs/2601.00352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OneFocus: Enabling Real-World X-ray Security Screening with a Unified Vision-Language Model](https://arxiv.org/abs/2606.15663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One for All: A Non-Linear Transformer can Enable Cross-Domain Generalization for In-Context Reinforcement Learning](https://arxiv.org/abs/2605.09727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One scale to rule them all: interpretable multi-scale Deep Learning for predicting cell survival after proton and carbon ion irradiation](https://doi.org/10.3389/frai.2026.1807677) | 2026 | Frontiers in Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live IOS Apps](https://arxiv.org/abs/2610.39264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -64,9 +68,8 @@
 | [ProTAGAD: A Foundation Model for TAG Anomaly Detection with Decoupled Topological and Textual Prototypes](https://arxiv.org/abs/2608.10699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Protegrity-PII Technical Report](https://arxiv.org/abs/2610.30518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Protoreasoning in Tiny Transformers](https://arxiv.org/abs/2608.04980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototype-Anchored Generalized Manifold Regression for Unknown-Domain Object Detection](https://arxiv.org/abs/2607.07192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pruning for Generalization: A Transfer-Oriented Spatiotemporal Graph Framework](https://arxiv.org/abs/2602.04153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pseudodata-guided Invariant Representation Learning Boosts the Out-of-Distribution Generalization in Enzymatic Kinetic Parameter Prediction](https://arxiv.org/abs/2601.07261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pseudodata-guided Invariant Representation Learning Boosts the Out-of-Distribution Generalization in Enzymatic Kinetic Parameter Prediction](https://doi.org/10.1021/acs.jcim.5c03204) | 2026 | Journal of Chemical Information and Modeling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Pseudo-Label Foreground Quality Weighting for Domain-Generalized Fundus Image Segmentation](https://arxiv.org/abs/2610.23911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PsychoSafe: Eliciting Psychologically-Informed Refusals in Large Language Models](https://arxiv.org/abs/2606.09697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Q-TriM: Question-Guided Tri-Modal Attention for Audio-Visual Question Answering](https://arxiv.org/abs/2607.03825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -74,21 +77,18 @@
 | [Qwen3-VL-Seg: Unlocking Open-World Referring Segmentation with Vision-Language Grounding](https://arxiv.org/abs/2605.07141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments](https://arxiv.org/abs/2605.30280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [R2V-LiDARGen: Cross-Embodiment LiDAR Generation from Roadside Infrastructure to Vehicles](https://arxiv.org/abs/2612.14275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RADAR: Reasoning as Discrimination with Aligned Representations for LLM-based Knowledge Graph Reasoning](https://arxiv.org/abs/2602.21951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAFT: Data Refinement and Adaptive Distillation for Domain Fine-Tuning with Alleviated Forgetting](https://arxiv.org/abs/2606.00147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RailVQA: A Benchmark and Framework for Efficient Interpretable Visual Cognition in Automatic Train Operation](https://arxiv.org/abs/2603.27112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RainAtlas: A Multi-Continental Dataset for Precipitation Downscaling](https://arxiv.org/abs/2609.39833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Randomized Scores and Diverse Timbres: Augmenting Automatic Music Transcription with Online-Generated Data](https://arxiv.org/abs/2610.11197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rank2Replace: VLM-Ranked Slot Replacement for Out-of-Distribution Generalization](https://arxiv.org/abs/2611.25834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RASR: Retrieval-Augmented Semantic Reasoning for Fake News Video Detection](https://arxiv.org/abs/2604.06687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RCDN: Real-Centered Detection Network for Robust Face Forgery Identification](https://arxiv.org/abs/2601.12111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RCDN: Real-Centered Detection Network for Robust Face Forgery Identification](https://doi.org/10.1145/3803291.3803320) | 2026 | Proceedings of the  9th International Conference on Information and Computer Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ReaComp: Compiling LLM Reasoning into Symbolic Solvers for Efficient Program Synthesis](https://arxiv.org/abs/2605.05485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RealWeather: Realistic and Scene-Faithful Weather Translation with Driving World Models](https://arxiv.org/abs/2608.02953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reasoning-Guided Grounding: Elevating Video Anomaly Detection through Multimodal Large Language Models](https://arxiv.org/abs/2605.02912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reasoning over Semantic IDs Enhances Generative Recommendation](https://arxiv.org/abs/2603.23183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reasoning-Token Spikes Under Prompted Untruthful Responses in Large Language Models](https://arxiv.org/abs/2610.10405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REATS: LLM Reasoning-based Ensemble Learning for Adaptive Time Series Forecasting](https://arxiv.org/abs/2608.10149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RecycleLoRA: Rank-Revealing QR-Based Dual-LoRA Subspace Adaptation for Domain Generalized Semantic Segmentation](https://arxiv.org/abs/2603.28142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RED-Sphere: Hyperspherical Residual Edge Debiasing for Cross-Population Fundus Disease Domain Generalization](https://arxiv.org/abs/2607.10777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REED: Post-Training Representation Editing for Cross-Domain Linguistic Steganalysis](https://arxiv.org/abs/2605.28298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REFORM v1.0.0: trained plug-ins and fused maps](https://doi.org/10.5281/zenodo.25025614) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

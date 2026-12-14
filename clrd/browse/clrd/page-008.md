@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Prototype Evolution:Learning Online from Non-Stationary Data Streams](https://openaccess.thecvf.com/content/ICCV2021/html/De_Lange_Continual_Prototype_Evolution_Learning_Online_From_Non-Stationary_Data_Streams_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual Semantic Segmentation via Repulsion-Attraction of Sparse and Disentangled Latent Representations](https://openaccess.thecvf.com/content/CVPR2021/html/Michieli_Continual_Semantic_Segmentation_via_Repulsion-Attraction_of_Sparse_and_Disentangled_Latent_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual World: A Robotic Benchmark For Continual Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/ef8446f35513a8d6aa2308357a268a7e-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continuous Coordination As a Realistic Scenario for Lifelong Learning](https://proceedings.mlr.press/v139/nekoei21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Co-Transport for Class-Incremental Learning](https://arxiv.org/abs/2107.12654) | 2021 | ACM MM | A | A&#42; | Conflict | curated_label |
+| [CPR: Classifier-Projection Regularization for Continual Learning](https://arxiv.org/abs/2006.07326) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Cross-Gradient Aggregation for Decentralized Learning from Non-IID data](https://proceedings.mlr.press/v139/esfandiari21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Curriculum-Meta Learning for Order-Robust Continual Relation Extraction](https://arxiv.org/abs/2101.01926) | 2021 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [Dataset Condensation with Differentiable Siamese Augmentation](https://proceedings.mlr.press/v139/zhao21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Deep Metric Learning for Open World Semantic Segmentation](https://openaccess.thecvf.com/content/ICCV2021/html/Cen_Deep_Metric_Learning_for_Open_World_Semantic_Segmentation_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -197,10 +204,3 @@
 | Compositional Continual Language Learning | 2020 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Compositional Language Continual Learning](https://openreview.net/pdf?id=rklnDgHtDS) | 2020 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Continual Relation Learning via Episodic Memory Activation and Reconsolidation](https://aclanthology.org/2020.acl-main.573/) | 2020 | ACL | A | A&#42; | Candidate | curated_label |
-| [GDumb: A Simple Approach that Questions Our Progress in Continual Learning](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3587_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Learning latent representions across multiple data domains using Lifelong VAEGAN](https://arxiv.org/abs/2007.10221) | 2020 | ECCV | B | A&#42; | Conflict | curated_label |
-| [Long Live the Lottery: The Existence of Winning Tickets in Lifelong Learning](https://openreview.net/forum?id=LXMSvPmsm0g) | 2020 | ICLR | A | A&#42; | Candidate | curated_label |
-| [Look-ahead meta learning for continual learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/85b9a5ac91cd629bd3afe396ec07270a-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Mitigating Forgetting in Online Continual Learning via Instance-Aware Parameterization](https://proceedings.neurips.cc/paper_files/paper/2020/hash/ca4b5656b7e193e6bb9064c672ac8dce-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [More Classifiers, Less Forgetting: A Generic Multi-classifier Paradigm for Incremental Learning](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/5564_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [On leveraging pretrained gans for generation with limited data](https://proceedings.mlr.press/v119/zhao20a.html) | 2020 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |

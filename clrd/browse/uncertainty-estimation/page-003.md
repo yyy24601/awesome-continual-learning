@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Binary Correctness: A Surrogate for Confidence Learning in Large Language and Vision-Language Models](https://arxiv.org/abs/2611.30059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Boundary Noise: Aggregated Aleatoric Uncertainty Fails to Capture Presence Ambiguity in 3D Lung Nodule Segmentation](https://arxiv.org/abs/2608.14766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Car Sharing: Uncertainty-Aware Pooling of Vehicular Compute at the Network Edge](https://arxiv.org/abs/2607.17893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Dark Knowledge: Mixup-Based Distillation for Reliable Predictions](https://arxiv.org/abs/2606.12171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Data Splitting: Full-Data Conformal Prediction by Differential Privacy](https://arxiv.org/abs/2603.07522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond ECE: Calibrated Size Ratio, Risk Assessment, and Confidence-Weighted Metrics](https://arxiv.org/abs/2605.01796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Feature Fusion: Contextual Bayesian PEFT for Multimodal Uncertainty Estimation](https://arxiv.org/abs/2604.16615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Homoscedasticity: Decoupled Uncertainty Optimization for Deep Imbalanced Regression](https://doi.org/10.1145/3767308.3835898) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [Conformal Prediction for Neural Operators: Distribution-Free Uncertainty Quantification in Physics Simulation](https://arxiv.org/abs/2606.09923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction for Nonparametric Instrumental Regression](https://arxiv.org/abs/2603.25509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction for Offensive Security](https://doi.org/10.1007/978-3-032-15120-9_14) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Prediction for Regression with Clipped Outcomes](https://arxiv.org/abs/2607.20736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Prediction for Risk-Controlled Medical Entity Extraction Across Clinical Domains](https://arxiv.org/abs/2603.00924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal prediction for uncertainties in the neutron star equation of state](https://doi.org/10.1103/15zm-3bll) | 2026 | Physical Review C | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Conformal Prediction Intervals with Tail-Specific Guarantees](https://arxiv.org/abs/2606.18199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Prediction Regions for Continuous-Time Trajectories under Random Sampling](https://arxiv.org/abs/2608.29559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

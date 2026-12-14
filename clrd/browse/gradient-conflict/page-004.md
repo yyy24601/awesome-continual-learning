@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Objective Optimization for Synthetic-to-Real Style Transfer](https://arxiv.org/abs/2602.03625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Objective Optimization of 6-Inch GaAs Diamond Wire Sawing Process Parameters Based on Orthogonal Experiments](https://doi.org/10.3390/cryst16120787) | 2026 | Crystals | — | — | Metadata verified | metadata_api |
+| [Multi-objective optimization of a sustainable closed-loop supply chain network integrating time-varying life-cycle emission factors and carbon pricing policies](https://doi.org/10.1016/j.envc.2026.101740) | 2026 | Environmental Challenges | — | — | Metadata verified | metadata_api |
 | [Multi objective optimization of EDM process parameters for HCHCr steel](https://doi.org/10.1016/j.matpr.2023.12.028) | 2026 | Materials Today: Proceedings | — | — | Metadata verified | metadata_api |
 | [Multi-Objective Optimization of Electric Vehicle Charging: A Computational Framework for Balancing Electricity Cost and Battery Degradation under Grid Constraints](https://doi.org/10.5281/zenodo.25124436) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Multi-objective optimization of friction stir spot welded Al 6061-T6 incorporated with silicon carbide using hybrid Grey Rational Analysis-Taguchi technique](https://doi.org/10.1016/j.matpr.2022.12.086) | 2026 | Materials Today: Proceedings | — | — | Metadata verified | metadata_api |
@@ -89,7 +92,7 @@
 | [Precision Switching Schedule for Efficient Control Implementations](https://arxiv.org/abs/2603.00616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PredErase: Training-Free Object-and-Effect Removal with Predictive Latent Guidance](https://arxiv.org/abs/2609.00956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting Mergeability of Parameter-Efficient Fine-Tuning Updates](https://arxiv.org/abs/2606.19549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Preference-Agile Multi-Objective Optimization for Real-time Vehicle Dispatching](https://arxiv.org/abs/2604.10664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Preference-Agile Multi-Objective Optimization for Real-time Vehicle Dispatching](https://doi.org/10.1016/j.ejor.2026.04.017) | 2026 | European Journal of Operational Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Preference-Conditioned Group-Relative Policy Optimization for Terminally Constrained Multi-Objective Control](https://arxiv.org/abs/2610.41884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Preference Conditioned Multi-Objective Reinforcement Learning: Decomposed, Diversity-Driven Policy Optimization](https://arxiv.org/abs/2602.07764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PreferRec: Learning and Transferring Pareto Preferences for Multi-objective Re-ranking](https://arxiv.org/abs/2603.22073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -100,25 +103,22 @@
 | [Principal-timestep Restricted Init via Sparse Matrix-decomposition in Flow-matching](https://arxiv.org/abs/2609.15643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRISM: Exposing and Resolving Spurious Isolation in Federated Multimodal Continual Learning](https://arxiv.org/abs/2605.01061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prism-GRPO: Faster VLA Policy Optimization via Splitting Same-outcome Groups](https://arxiv.org/abs/2608.17423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PROBLEMS AND DEVELOPMENT PROSPECTS OF SYSTEM AND PROCESS MODELING](https://doi.org/10.58168/msp2026_348-355) | 2026 | Unknown | — | — | Metadata verified | — |
+| [PROBLEMS AND DEVELOPMENT PROSPECTS OF SYSTEM AND PROCESS MODELING](https://doi.org/10.58168/msp2026_348-355) | 2026 | PROBLEM ISSUES AND PROSPECTS OF MODELING SYSTEMS AND PROCESSES : Materials of the All-Russian Scientific and Practical Conference, Voronezh, October 1 | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Progressive Lower Bound Evaluation for Urban Road Renovation Scheduling](https://doi.org/10.1016/j.cacaie.2026.100174) | 2026 | Computer-Aided Civil and Infrastructure Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Progress Predicts Policy](https://arxiv.org/abs/2611.22491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prompt Interference in LLM Post-Training: Why Pass@k Optimization Can Degrade Pass@1](https://arxiv.org/abs/2602.21189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Propagation and Rate-Aware Cell Switching Optimization in HAPS-Assisted Wireless Networks](https://arxiv.org/abs/2603.10635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Proprioceptive Safe Active Navigation and Exploration for Planetary Environments](https://arxiv.org/abs/2603.08905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PrototypeNAS: Rapid Design of Deep Neural Networks for Microcontroller Units](https://arxiv.org/abs/2603.15106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Provable Speedups From Dynamic Population Sizes in Evolutionary Algorithms for Multiobjective Optimization](https://arxiv.org/abs/2607.23800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Proven Approximation Guarantees for the MOEA/D Multi-Objective Optimizer](https://arxiv.org/abs/2612.13169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PSL-RGHA: Parallel Split Learning with Reference Gradient Half-Space Alignment for Mitigating Gradient Divergence](https://arxiv.org/abs/2611.14312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QCOEM: Quantum Cloud Orchestration with Evolutionary Multi-Objective Optimization](https://doi.org/10.1109/cloud72782.2026.00059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QNAS: A Neural Architecture Search Framework for Accurate and Efficient Quantum Neural Networks](https://arxiv.org/abs/2604.07013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PSL-RGHA: Parallel Split Learning with Reference Gradient Half-Space Alignment for Mitigating Gradient Divergence](https://doi.org/10.1145/3767308.3835121) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [QCOEM: Quantum Cloud Orchestration with Evolutionary Multi-Objective Optimization](https://doi.org/10.1109/cloud72782.2026.00059) | 2026 | IEEE 19th International Conference on Cloud Computing (CLOUD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quality-Diversity Optimization as Multi-Objective Optimization](https://arxiv.org/abs/2602.00478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Approximate Multi-Objective Optimization in Routing Problems](https://arxiv.org/abs/2610.00168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum-Enhanced Multi-Objective Optimization](https://arxiv.org/abs/2607.18848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum ring all-reduce: communication and privacy advantages for distributed learning](https://arxiv.org/abs/2606.20344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Query-Efficient Quantum Multi-Objective Optimization for Materials Configuration Search via Bayesian Weight Selection](https://arxiv.org/abs/2610.41788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QUIVER: Cost-Aware Adaptive Preference Querying in Surrogate-Assisted Evolutionary Multi-Objective Optimization](https://doi.org/10.1145/3795095.3805174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RAD-DPO: Robust Adaptive Denoising Direct Preference Optimization for Generative Retrieval in E-commerce](https://arxiv.org/abs/2602.23964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QUIVER: Cost-Aware Adaptive Preference Querying in Surrogate-Assisted Evolutionary Multi-Objective Optimization](https://doi.org/10.1145/3795095.3805174) | 2026 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ranking Constraints via Topological Dual-Directional Search in Evolutionary Multi-Objective Optimization](https://arxiv.org/abs/2604.04724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ratio Covers of Convex Sets and Optimal Mixture Density Estimation](https://arxiv.org/abs/2602.16142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Pareto Strategy Synthesis for Single-Pursuer Multi-Evader Target Guarding Under Asymmetric Information](https://arxiv.org/abs/2612.05312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

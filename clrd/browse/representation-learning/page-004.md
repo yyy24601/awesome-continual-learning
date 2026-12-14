@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Combined Dictionary Unfolding Network with Gradient-Adaptive Fidelity for Transferable Multi-Source Fusion](https://arxiv.org/abs/2605.00461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoMeT-Net: Consensus Memory Template Network for Real-time Traffic Anomaly Detection](https://doi.org/10.1109/secon68281.2026.11579101) | 2026 | 22nd Annual IEEE International Conference on Sensing, Communication, and Networking (SECON) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CommJEPA: When Predictive Representation Learning Meets Wireless Intelligence](https://arxiv.org/abs/2611.14961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Common Principal Component Networks for Domain Generalization](https://arxiv.org/abs/2605.05136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Communication-Efficient Federated Learning of Latent Patient Representations from Multi-Institutional EHRs](https://arxiv.org/abs/2611.27900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Community-Level Modeling of Gyral Folding Patterns for Robust and Anatomically Informed Individualized Brain Mapping](https://doi.org/10.1016/j.neuroimage.2026.122037) | 2026 | NeuroImage | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CoMNet: A MedNeXt-CorrDiff Framework for Multi-Site Brain Tumor Segmentation](https://arxiv.org/abs/2606.15305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compatible by Construction: Bottom-Up Nonlinear Model Reduction without Interface Bases](https://arxiv.org/abs/2611.17773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Complement Submodular Information Measures for Balanced and Robust Data Selection](https://arxiv.org/abs/2605.24779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compression Tells Intelligence: Visual Coding, Visual Token Technology, and the Unification](https://arxiv.org/abs/2601.20742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Concept frustration: Aligning human concepts and machine representations](https://arxiv.org/abs/2603.29654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Concept Modulation Models: A Unified Framework for Identifiability and Extrapolation](https://arxiv.org/abs/2606.18509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ConceptTracer: Interactive Analysis of Concept Saliency and Selectivity in Neural Representations](https://arxiv.org/abs/2604.07019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Edge AI for Real-Time Industrial Defect Detection](https://doi.org/10.48175/ijarsct-41636) | 2026 | International Journal of Advanced Research in Science Communication and Technology | — | — | Metadata verified | metadata_api |
 | [Edge-Aware Curvature Modeling for Graph Understanding in Large Language Models](https://arxiv.org/abs/2606.06073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EdgeCrafter: Compact ViTs for Edge Dense Prediction via Task-Specialized Distillation](https://arxiv.org/abs/2603.18739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Edge-Local and Qubit-Efficient Quantum Graph Learning for the NISQ Era](https://arxiv.org/abs/2602.16018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EEGDancer: Dynamic Emotion Latent Space Masked Modeling with Reinforcement Learning for EEG Continuous Emotion Prediction](https://arxiv.org/abs/2606.05855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effective Biological Representation Learning by Masking Gene Expression](https://arxiv.org/abs/2605.31562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effective Feature Learning for 3D Medical Registration via Domain-Specialized DINO Pretraining](https://doi.org/10.1109/isbi61048.2026.11515445) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Algorithms for Lifelong Representation Learning in Linear Bandits Beyond Task Diversity](https://arxiv.org/abs/2612.02637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient and accurate steering of Large Language Models through attention-guided feature learning](https://doi.org/10.1073/pnas.2609978123) | 2026 | Proceedings of the National Academy of Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Chest X-ray Representation Learning via Semantic-Partitioned Contrastive Learning](https://arxiv.org/abs/2603.07113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Domain-Adaptive Policy Learning via Kernel Representation with Application to Quadrotor Control under Non-Stationary Disturbances](https://arxiv.org/abs/2606.13842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Optimization of Mechanical Metamaterials via Transferable Representation Learning](https://arxiv.org/abs/2611.28362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient RWKV-based Representation Learning for 3D Point Clouds](https://arxiv.org/abs/2606.10395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

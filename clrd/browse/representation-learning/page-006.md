@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hierarchical Graph Representation Learning with Pooling-Induced Substructures](https://arxiv.org/abs/2611.14126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Latent Structure Learning through Online Inference](https://arxiv.org/abs/2603.19139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Mesh Transformers with Topology-Guided Pretraining for Morphometric Analysis of Brain Structures](https://arxiv.org/abs/2604.05215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Modeling of ICD Codes in EHR Foundation Models](https://arxiv.org/abs/2606.15447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Molecular Representation Learning via Fragment-Based Self-Supervised Embedding Prediction](https://arxiv.org/abs/2602.20344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Pooling for Sheaf Neural Networks](https://arxiv.org/abs/2606.20932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Pre-Training of Vision Encoders with Large Language Model](https://arxiv.org/abs/2604.00086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Semantic Correlation-Aware Masked Autoencoder for Unsupervised Audio-Visual Representation Learning](https://doi.org/10.1109/icme66108.2026.11791867) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hierarchy-Guided Multimodal Representation Learning for Taxonomic Inference](https://arxiv.org/abs/2603.25573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HiERO-StepG @ Ego4D Step Grounding Challenge: hierarchical activity understanding enables zero-shot step grounding](https://arxiv.org/abs/2605.31227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [High-Dimensional Analysis of Gradient Flow for Extensive-Width Quadratic Neural Networks](https://arxiv.org/abs/2601.10483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HiLoRA: Hierarchical Low-Rank Adaptation for Personalized Federated Learning](https://arxiv.org/abs/2603.02785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HiRo: A Compact Four-Directional Hierarchical Reservoir Token-Mixer for Efficient Image Classification](https://doi.org/10.1145/3822454.3822478) | 2026 | Proceedings of the International Conference on Neuromorphic Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -194,13 +204,3 @@
 | [LoHGNet: Infrared Small Target Detection through Lorentz Geometric Encoding with High-Order Relation Learning](https://arxiv.org/abs/2605.07213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LookAnything: A Foundation Model for Holistic Gaze Following](https://arxiv.org/abs/2611.32351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lorentz symmetry in self-supervised representation learning](https://arxiv.org/abs/2611.31011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Loss-Guided Adaptive Scale Refinement for Molecular Force Prediction](https://arxiv.org/abs/2606.09480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lost in the Slots: Revisiting Object-Centric Representations in the era of Foundation Models](https://arxiv.org/abs/2611.38775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low Cost, High Efficiency: LiDAR Place Recognition in Vineyards with Matryoshka Representation Learning](https://doi.org/10.1016/j.ecoinf.2026.103780) | 2026 | Ecological Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Low-Rank-Modulated Functa: Exploring the Latent Space of Implicit Neural Representations for Interpretable Ultrasound Video Analysis](https://arxiv.org/abs/2603.25951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low-rank Orthogonal Subspace Intervention for Generalizable Face Forgery Detection](https://arxiv.org/abs/2601.11915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low-Rank Weight Sharing for Neural Architecture Search](https://arxiv.org/abs/2611.39067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LUCAS-MEGA: A Large-Scale Multimodal Dataset for Representation Learning in Soil-Environment Systems](https://arxiv.org/abs/2605.04323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LUMIR: Decoupled Multimodal Representation Learning from Heterogeneous Data for Next-POI Recommendation](https://arxiv.org/abs/2611.14004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LungCRCT: Causal Representation based Lung CT Processing for Lung Cancer Treatment](https://arxiv.org/abs/2601.18118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LURIA: Cognition-Aware Anatomy-Guided JEPA for Neurodegenerative Representation Learning](https://arxiv.org/abs/2612.09329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Merge and Conquer: Instructing Multilingual Models by Adding Target Language Weights](https://doi.org/10.63317/4k6cgmb8djof) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MergeHEIR: Mitigating Multimodal Hallucinations as the Tax of Model Merging](https://arxiv.org/abs/2609.32422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MergePipe: A Budget-Aware Parameter Management System for Scalable LLM Merging](https://arxiv.org/abs/2602.13273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MergeSE: Post-Hoc Model Merging for Software Engineering Tasks without Retraining](https://doi.org/10.1145/3832783.3834630) | 2026 | Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -74,8 +75,7 @@
 | [Reading the Gate, Not the Interference: Output-Side Interference Measurement Does Not Track Merge Collapse](https://arxiv.org/abs/2608.11797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Real-Time Joint Audio-Video Generation by Parallel Adapter Composition](https://arxiv.org/abs/2610.10343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REAM: Merging Improves Pruning of Experts in LLMs](https://arxiv.org/abs/2604.04356) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReasonAny: Incorporating Reasoning Capability to Any Model via Simple and Effective Model Merging](https://arxiv.org/abs/2601.05560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RecSoup: Efficient Model Merging Approach for Controllable Multi-Objective Recommendation](https://doi.org/10.1145/3799682.3840938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RecSoup: Efficient Model Merging Approach for Controllable Multi-Objective Recommendation](https://doi.org/10.1145/3799682.3840938) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ReForge: Refining Merged Models with Anchor-Regularized Regression](https://arxiv.org/abs/2605.12843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Replay on Demand: An Emergent Curriculum for Balancing Adaptation and Forgetting in Continued Pretraining](https://arxiv.org/abs/2609.40089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ResMerge: Residual-based Spectral Merging of Large Language Models](https://arxiv.org/abs/2606.02252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

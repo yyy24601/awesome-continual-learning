@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Edge Deletion: A Comprehensive Approach to Counterfactual Explanation in Graph Neural Networks](https://arxiv.org/abs/2603.04209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Feature and Structure Alignment: Learning Transferable Propagation Knowledge for Graph Foundation Models](https://arxiv.org/abs/2607.28980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Fixed Features: Architecture-Dependent Sensitivity to Node Representations under Heterophily](https://arxiv.org/abs/2609.33764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Fixed Prompt Configuration: Alternating Policy Learning for Adaptive Topology-Based Prompting in Few-Shot Graph Learning](https://arxiv.org/abs/2611.29950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beyond Flat Netlist: Hierarchical Graph Representation Learning for Scalable Analysis of Sequential Circuits](https://doi.org/10.1145/3770743.3803902) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Foreign-Key Connectivity: Semantic Relationship Representation for Relational Deep Learning](https://arxiv.org/abs/2611.14706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Graph Information Bottleneck: Creating Bimodal Edge Score Distributions for GNN Explanation](https://arxiv.org/abs/2611.36137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Homophily: Towards Generalized Graph Reconstruction Attack and Defense](https://arxiv.org/abs/2606.08067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning](https://arxiv.org/abs/2611.30025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dancing Tokens on the Vocabulary Network from LLM Generation](https://arxiv.org/abs/2611.18248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAPGNet: Dynamic Adaptive Physics-Guided Graph Diffusion Network for Hyperspectral Image Classification](https://arxiv.org/abs/2607.15128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data Centre Networking: A Review of Architectures, Traffic Optimization, Congestion Control, and AI-Based Management](https://doi.org/10.5281/zenodo.25078153) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Data-Driven Deep MIMO Detection:Network Architectures and Generalization Analysis](https://arxiv.org/abs/2602.20178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Driven Glyph Positioning for Handwritten Music Synthesis](https://arxiv.org/abs/2610.28899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Driven Modeling and Control for Tethered Space Systems with Koopman-Informed Graphs](https://arxiv.org/abs/2606.29825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-driven Prediction of Ionic Conductivity in Solid-State Electrolytes with Machine Learning and Large Language Models](https://doi.org/10.1063/5.0307954) | 2026 | The Journal of Chemical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

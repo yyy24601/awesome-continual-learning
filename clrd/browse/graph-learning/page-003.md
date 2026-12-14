@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AFGNN: API Misuse Detection using Graph Neural Networks and Clustering](https://doi.org/10.1145/3793302.3793372) | 2026 | Proceedings of the 23rd International Conference on Mining Software Repositories | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A finite-element-inspired bipartite graph learned simulator for manufacturability assessment in large-deformation sheet forming](https://arxiv.org/abs/2605.22845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A General Framework for Learning Algebraic Properties from Cayley Graphs using Graph Neural Networks](https://arxiv.org/abs/2606.26212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Generalization Theory for JEPA-Based World Models](https://arxiv.org/abs/2606.27014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Generalized Tikhonov Layer for Interpretable-by-design Graph Neural Networks](https://arxiv.org/abs/2605.28578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Generative Adversarial Graph Neural Network for Synthetic Time Series Data](https://arxiv.org/abs/2605.22215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic retrieval-augmented multi-graph gated recurrent network for temporal fraud detection in dynamic transaction networks](https://doi.org/10.1016/j.asej.2026.104550) | 2026 | Ain Shams Engineering Journal | — | — | Metadata verified | metadata_api |
 | [AGENTS4GEOS: agentic platform for open-source multi-physics simulation](https://arxiv.org/abs/2607.18557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Beyond Beryllium: AI-Accelerated Materials Discovery for Interstellar Spacecraft Shielding](https://arxiv.org/abs/2604.00571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Code Contributions: How Network Position, Temporal Bursts, and Code Review Activities Shape Contributor Influence in Large-Scale Open Source Ecosystems](https://arxiv.org/abs/2602.06426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Easy-to-Hard: Investigating Tag-Entropy-Based Training Order in Graph Neural Networks](https://arxiv.org/abs/2612.09803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Edge Deletion: A Comprehensive Approach to Counterfactual Explanation in Graph Neural Networks](https://arxiv.org/abs/2603.04209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Feature and Structure Alignment: Learning Transferable Propagation Knowledge for Graph Foundation Models](https://arxiv.org/abs/2607.28980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Fixed Features: Architecture-Dependent Sensitivity to Node Representations under Heterophily](https://arxiv.org/abs/2609.33764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Fixed Prompt Configuration: Alternating Policy Learning for Adaptive Topology-Based Prompting in Few-Shot Graph Learning](https://arxiv.org/abs/2611.29950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Flat Netlist: Hierarchical Graph Representation Learning for Scalable Analysis of Sequential Circuits](https://doi.org/10.1145/3770743.3803902) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

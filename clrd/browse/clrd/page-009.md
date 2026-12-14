@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GDumb: A Simple Approach that Questions Our Progress in Continual Learning](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3587_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Learning latent representions across multiple data domains using Lifelong VAEGAN](https://arxiv.org/abs/2007.10221) | 2020 | ECCV | B | A&#42; | Conflict | curated_label |
+| [Long Live the Lottery: The Existence of Winning Tickets in Lifelong Learning](https://openreview.net/forum?id=LXMSvPmsm0g) | 2020 | ICLR | A | A&#42; | Candidate | curated_label |
+| [Look-ahead meta learning for continual learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/85b9a5ac91cd629bd3afe396ec07270a-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Mitigating Forgetting in Online Continual Learning via Instance-Aware Parameterization](https://proceedings.neurips.cc/paper_files/paper/2020/hash/ca4b5656b7e193e6bb9064c672ac8dce-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [More Classifiers, Less Forgetting: A Generic Multi-classifier Paradigm for Incremental Learning](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/5564_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [On leveraging pretrained gans for generation with limited data](https://proceedings.mlr.press/v119/zhao20a.html) | 2020 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Online Continual Learning from Imbalanced Data](https://proceedings.mlr.press/v119/chrysakis20a.html) | 2020 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Online fast adaptation and knowledge accumulation (osaka): a new approach to continual learning](https://arxiv.org/abs/2003.05856) | 2020 | NeurIPS | A | A&#42; | Conflict | curated_label |
 | [Organizing recurrent network dynamics by task-computation to enable continual learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/a576eafbce762079f7d1f77fca1c5cc2-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -197,10 +204,3 @@
 | [&#96;PODNet&#96;: PODNet: Pooled Outputs Distillation for Small-Tasks Incremental Learning. ECCV2020](https://arxiv.org/abs/2004.13513) | Unknown | ECCV | B | A&#42; | Conflict | curated_label |
 | Policy and Value Transfer in Lifelong Reinforcement Learning | Unknown | ICML | A | A&#42; | Candidate | curated_label |
 | Preparing the Future for Continual Semantic Segmentation | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
-| PROB: Probabilistic Objectness for Open World Object Detection | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
-| Progressive Reinforcement Learning with Distillation for Multi-Skilled Motion Control | Unknown | ICLR | A | A&#42; | Candidate | curated_label |
-| Random Boxes Are Open-world Object Detectors | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
-| RBC: Rectifying the Biased Context in Continual Semantic Segmentation | Unknown | ECCV | B | A&#42; | Candidate | curated_label |
-| Reinforcement Learning in Presence of Discrete Markovian Context Evolution | Unknown | ICLR | A | A&#42; | Candidate | curated_label |
-| Rewiring Neurons in Non-Stationary Environments | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |
-| [&#96;RMM&#96;: RMM: Reinforced Memory Management for Class-Incremental Learning. NeurIPS2021](https://proceedings.neurips.cc/paper/2021/hash/1cbcaa5abbb6b70f378a3a03d0c26386-Abstract.html) | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |

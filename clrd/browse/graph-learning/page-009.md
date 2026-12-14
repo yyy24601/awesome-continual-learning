@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Logic Gate Graph Neural Networks with Exact Count-Preserving Rules](https://arxiv.org/abs/2612.02147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Long-Horizon Wireless Link Scheduling with State-Augmented Graph Neural Networks](https://arxiv.org/abs/2607.18480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Long-Range Indirect Control-Flow Prediction in Stripped Binaries via Dual Virtual Hubs and Multi-Task Graph Learning](https://doi.org/10.1145/3830454.3846662) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [LoRAP: Low-Rank Aggregation Prompting for Quantized Graph Neural Networks Training](https://arxiv.org/abs/2601.15079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LoReC: Rethinking Large Language Models for Graph Data Analysis](https://arxiv.org/abs/2604.17897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lost in Aggregation: On a Fundamental Expressivity Limit of Message-Passing Graph Neural Networks](https://arxiv.org/abs/2603.14846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lost in Tokenization: Fundamental Trade-offs in Graph Tokenization for Transformers](https://arxiv.org/abs/2605.22471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Complexity and Consistent Graphon Estimation from Multiple Networks](https://arxiv.org/abs/2603.15578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [One Rule to Bring Them All: Investigating Transport Connectivity in Public Transport Route Generation for Equitable Access](https://arxiv.org/abs/2602.15053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-Shot Federated Graph Learning via High-Fidelity Proxies and Transferability-Guided Collaboration](https://arxiv.org/abs/2611.12131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Halting vs Converging in Recurrent Graph Neural Networks](https://arxiv.org/abs/2604.25551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Improving Graph Neural Networks for QSAR by Pre-training on Extended-Connectivity Fingerprints](https://arxiv.org/abs/2605.10722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Bayesian Node Classification on Inductive Graphs under Distribution Shift](https://arxiv.org/abs/2609.13655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On-Meter Graph Machine Learning: A Case Study of PV Power Forecasting for Grid Edge Intelligence](https://doi.org/10.1109/ceepe69795.2026.11552114) | 2026 | 9th International Conference on Energy, Electrical and Power Engineering (CEEPE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [On Preserving Geometrical Invariance for Superpixel Image Classification using Graph Transformer](https://arxiv.org/abs/2607.04262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Sparse Graph Limits for Neural Combinatorial Optimization](https://arxiv.org/abs/2611.01069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

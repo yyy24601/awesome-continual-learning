@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [InterPruner: Interactive Structured Pruning via Taylor-Implicit Criterion and Language-Prior Modulator for Multimodal Object Detection](https://arxiv.org/abs/2608.10724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IntraSlice: Towards High-Performance Structural Pruning with Block-Intra PCA for LLMs](https://arxiv.org/abs/2602.01975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Invariant Gradient Alignment for Robust Reasoning Distillation](https://arxiv.org/abs/2606.05025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [InvarOrd: Self-Supervised Ordinal Knowledge Distillation with Rank-Invariant Alignment for Label-Efficient Cross-Species Hyperspectral Fish Freshness Assessment](https://arxiv.org/abs/2611.19472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Investigating Knowledge Distillation Through Neural Networks for Protein Binding Affinity Prediction](https://arxiv.org/abs/2601.03704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Investigating Model Compression for Neural Machine Translation in the Biomedical Domain](https://doi.org/10.5281/zenodo.19135901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Investigating Target Class Influence on Neural Network Compressibility for Energy-Autonomous Avian Monitoring](https://arxiv.org/abs/2602.17751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IrekoGPT: Turning Structured Pruning into Post-Hoc Slimmable LLMs](https://arxiv.org/abs/2610.00426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Multi-Aspect Knowledge Distillation for Language Model with Low-rank Factorization](https://arxiv.org/abs/2604.03110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Dataset Cross-Domain Knowledge Distillation for Unified Medical Image Segmentation, Classification, and Detection](https://doi.org/10.1016/j.mlwa.2026.101052) | 2026 | Machine Learning with Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Head ProbeRM: Rubric-Guided Reward Modeling from Frozen Model Representations](https://arxiv.org/abs/2611.38668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Emergency Vehicle Classification via Audio-Visual Transformers and Knowledge Distillation](https://arxiv.org/abs/2609.16535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Knowledge Distillation for Gastric Adenocarcinoma Classification from Whole-Slide Images](https://arxiv.org/abs/2610.07913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Semantic Communication using Shared and Unique Representation Decomposition](https://doi.org/10.1109/tvt.2026.3761974) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multimodal Training to Unimodal Deployment: Leveraging Unstructured Data During Training to Optimize Structured Data Only Deployment](https://arxiv.org/abs/2603.22530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective Aligned Small Language Model Framework for SUD Patient Dialogue Generation](https://arxiv.org/abs/2610.09209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EVTradeMatch: A Mobility-Aware Multi-Objective Matching Framework for EV--EV Energy Trading](https://arxiv.org/abs/2609.10551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exact and Evolutionary Algorithms for Sequential Multi-Objective Transmission Topology Planning](https://arxiv.org/abs/2605.03753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exergoeconomic multi-objective optimization of a geothermal steam–organic Rankine cascade hybridized with wind power for combined electricity and hydrogen production via PEM electrolysis](https://doi.org/10.17632/c5gbm2pykp) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [Experimental Realization of Optimized Ternary Mirror Coatings](https://arxiv.org/abs/2601.17886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ExpertVerse: A General-Purpose Benchmark for Expert-Level Reasoning in Knowledge-Intensive Visual Synthesis](https://arxiv.org/abs/2607.19341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Model Routing for Agentic Workflows](https://arxiv.org/abs/2604.03527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Multi-Objective Optimization for Joint Communication and Sensing in Multi-user MIMO Systems: Characterizing the Pareto Boundary](https://arxiv.org/abs/2601.08152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-objective optimization for micro-EDM drilling of nitinol using particle swarm technique](https://doi.org/10.69598/sehs.20.26040009) | 2026 | Science, Engineering and Health Studies | — | — | Metadata verified | metadata_api |
 | [Multi-objective Optimization for Over-the-Air Federated Edge Learning-enabled Collaborative Integrated Sensing and Communications](https://arxiv.org/abs/2603.15783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective Optimization for Synthetic-to-Real Style Transfer](https://arxiv.org/abs/2602.03625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective Optimization of 6-Inch GaAs Diamond Wire Sawing Process Parameters Based on Orthogonal Experiments](https://doi.org/10.3390/cryst16120787) | 2026 | Crystals | — | — | Metadata verified | metadata_api |
-| [Multi-objective optimization of a sustainable closed-loop supply chain network integrating time-varying life-cycle emission factors and carbon pricing policies](https://doi.org/10.1016/j.envc.2026.101740) | 2026 | Environmental Challenges | — | — | Metadata verified | metadata_api |

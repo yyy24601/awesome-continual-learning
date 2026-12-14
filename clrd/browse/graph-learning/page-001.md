@@ -122,8 +122,10 @@
 | [Physics-Informed Coarsening for Multigrid Graph Neural Surrogates](https://proceedings.mlr.press/v306/bazzi26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Plain Transformers are Surprisingly Powerful Link Predictors](https://proceedings.mlr.press/v306/truong26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Position: Graph Condensation Needs a Reset -- Move Beyond Full-dataset Training and Model-Dependence](https://proceedings.mlr.press/v306/gupta26d.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Program Structure-aware Language Models: Targeted Software Testing beyond Textual Semantics](https://doi.org/10.18653/v1/2026.findings-acl.540) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PromptDyG: Test-Time Prompt Adaptation on Dynamic Graphs](https://proceedings.mlr.press/v306/ai26c.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Quantile-Free Uncertainty Quantification in Graph Neural Networks](https://proceedings.mlr.press/v306/park26x.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [RABot: Reinforcement-Guided Graph Augmentation for Imbalanced and Noisy Social Bot Detection](https://doi.org/10.1609/aaai.v40i2.37127) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RADE: Random Add-Drop Edge as a Regularizer](https://proceedings.mlr.press/v306/saber26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [RAPNet: Accelerating Algebraic Multigrid with Learned Sparse Corrections](https://proceedings.mlr.press/v306/fink26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [ReCoG: Relational and Compact Context Graph Learning for Few-shot Molecular Property Prediction](https://proceedings.mlr.press/v306/wang26li.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Self-Supervised Graph Transformer on Large-Scale Molecular Data](https://proceedings.neurips.cc/paper_files/paper/2020/hash/94aef38441efa3380a3bed3faf1f9d5d-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Simple and Deep Graph Convolutional Networks](https://proceedings.mlr.press/v119/chen20v.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Subgraph Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/5bca8566db79f3788be9efd96c9ed70d-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [When Does Self-Supervision Help Graph Convolutional Networks?](https://proceedings.mlr.press/v119/you20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Approximation Ratios of Graph Neural Networks for Combinatorial Problems](https://proceedings.neurips.cc/paper_files/paper/2019/hash/635440afdfc39fe37995fed127d7df4f-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

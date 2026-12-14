@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Conformal Prediction for Regression with Clipped Outcomes](https://arxiv.org/abs/2607.20736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Prediction for Risk-Controlled Medical Entity Extraction Across Clinical Domains](https://arxiv.org/abs/2603.00924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal prediction for uncertainties in the neutron star equation of state](https://doi.org/10.1103/15zm-3bll) | 2026 | Physical Review C | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Conformal Prediction Intervals with Tail-Specific Guarantees](https://arxiv.org/abs/2606.18199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Prediction Regions for Continuous-Time Trajectories under Random Sampling](https://arxiv.org/abs/2608.29559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction Sets for Instance Segmentation](https://arxiv.org/abs/2602.10045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction Through the Lens of Hypothesis Testing: Universality, Impossibility, and Optimality](https://arxiv.org/abs/2608.27310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction via Transported Beta Laws](https://arxiv.org/abs/2605.19024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Energy-Aware NECO for Single-Pass Pixel-wise Out-of-Distribution Detection in Semantic Segmentation](https://arxiv.org/abs/2605.29773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy Score-Guided Neural Gaussian Mixture Model for Predictive Uncertainty Quantification](https://arxiv.org/abs/2603.27672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EngressionTS: Turning Deep Time Series Models into Probabilistic Forecasters](https://arxiv.org/abs/2611.35695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhanced Data-Driven Product Development via Gradient Based Optimization and Conformalized Monte Carlo Dropout Uncertainty Estimation](https://doi.org/10.5220/0014447900004052) | 2026 | Proceedings of the 18th International Conference on Agents and Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Enhanced localized conformal prediction with imperfect auxiliary information](https://doi.org/10.1080/01621459.2026.2687844) | 2026 | Journal of the American Statistical Association | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Enhancing Bayesian Optimization and Active Learning Through Kernel Diversity](https://arxiv.org/abs/2608.24721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Clinician Decision-Making via Uncertainty-Aware Multi-Expert Fusion for Stroke Rehabilitation](https://arxiv.org/abs/2606.24960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Confidence Estimation in Telco LLMs via Twin-Pass CoT-Ensembling](https://doi.org/10.1109/vtc2026-fall68024.2026.11758253) | 2026 | IEEE 104th Vehicular Technology Conference (VTC2026-Fall) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

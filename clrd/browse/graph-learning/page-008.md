@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HT-GNN: Hyper-Temporal Graph Neural Network for Customer Lifetime Value Prediction in Baidu Ads](https://arxiv.org/abs/2601.13013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Human-Centered AI for Safe Shuttle Car Routing in Underground Room-and-Pillar Coal Mines Using Graph Neural Networks](https://arxiv.org/abs/2606.09841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid DeepXAI Fusion Network for Interpretable Big Data Analytics and Secure Cloud Decision-Making Systems](https://doi.org/10.1142/s0218213026400154) | 2026 | International Journal on Artificial Intelligence Tools | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hybrid spatial-temporal graph neural network Powered NDTs:Towards Next-Gen Smart Infrastructure Twins](https://arxiv.org/abs/2608.08306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HyGRAIL: Cost-Aware and Evidence-Grounded Scientific Hypothesis Discovery over Knowledge Graphs](https://arxiv.org/abs/2609.02056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperbolic Graph Neural Networks Under the Microscope: The Role of Geometry-Task Alignment](https://arxiv.org/abs/2602.01828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperbolic Graph Representation Learning: Embed in One Metric, Optimize with Another](https://arxiv.org/abs/2610.06745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperbolic Graph Representation Learning for Differential Diagnosis on Biomedical Knowledge Graphs](https://arxiv.org/abs/2609.18481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Locating and Editing Factual Associations in Graph Transformers](https://arxiv.org/abs/2612.14774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Log-based vs Graph-based Approaches to Fault Diagnosis](https://arxiv.org/abs/2604.14019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Logical Grammar Induction via Graph Kolmogorov Complexity: A Neuro-Symbolic Framework for Self-Healing Clinical Data Integrity](https://arxiv.org/abs/2605.15242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Logic Gate Graph Neural Networks with Exact Count-Preserving Rules](https://arxiv.org/abs/2612.02147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Long-Horizon Wireless Link Scheduling with State-Augmented Graph Neural Networks](https://arxiv.org/abs/2607.18480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Long-Range Indirect Control-Flow Prediction in Stripped Binaries via Dual Virtual Hubs and Multi-Task Graph Learning](https://doi.org/10.1145/3830454.3846662) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [LoRAP: Low-Rank Aggregation Prompting for Quantized Graph Neural Networks Training](https://arxiv.org/abs/2601.15079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LoReC: Rethinking Large Language Models for Graph Data Analysis](https://arxiv.org/abs/2604.17897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

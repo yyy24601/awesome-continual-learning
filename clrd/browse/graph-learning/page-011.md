@@ -6,7 +6,7 @@
 |---|---:|---|---|---|---|---|
 | [Random Wavelet Features for Graph Kernel Machines](https://arxiv.org/abs/2602.15711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RankFormer: A Propose-then-Select Transformer for Multi-Agent Multimodal Trajectory Prediction](https://arxiv.org/abs/2604.07126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RankGraph-2: Lifecycle Co-Design for Billion-Node Graph Learning in Recommendation](https://arxiv.org/abs/2606.18379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RankGraph-2: Lifecycle Co-Design for Billion-Node Graph Learning in Recommendation](https://doi.org/10.1145/3773078.3831843) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rank Is Not Capacity: Spectral Occupancy for Latent Graph Models](https://arxiv.org/abs/2605.11142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rate as a Feature, Not a Nuisance: Curriculum FiLM Training for Event-Based Graph Neural Networks](https://arxiv.org/abs/2610.26933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAwR: Role-Aware Rewiring via Approximate Equitable Partition](https://arxiv.org/abs/2605.09457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -19,13 +19,13 @@
 | [REAP: Learning General Rearrangement Heuristics from Motion-Planner Feedback](https://arxiv.org/abs/2610.23973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RecGOAT: Graph Optimal Adaptive Transport for LLM-Enhanced Multimodal Recommendation with Dual Semantic Alignment](https://arxiv.org/abs/2602.00682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReCoG: Reciprocal Co-Evolution for Multimodal Graph Learning](https://arxiv.org/abs/2608.22786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reconfigurable Computing Challenge: Real-Time Graph Neural Networks for Online Event Selection in Big Science](https://arxiv.org/abs/2605.10612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reconfigurable Computing Challenge: Real-Time Graph Neural Networks for Online Event Selection in Big Science](https://doi.org/10.1109/fccm68464.2026.00074) | 2026 | IEEE 34th Annual International Symposium on Field-Programmable Custom Computing Machines (FCCM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reconstructing GRACE Terrestrial Water Storage with Spatio-Temporal Graph Neural Networks: An Application to South America](https://doi.org/10.1145/3841645.3843352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reconstructing hourly traffic on every street of a capital from a sparse counting network: a graph neural network applied to Paris](https://arxiv.org/abs/2611.12379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reconstruction of cosmic-ray direction and energy in radio arrays using deep ensemble graph neural networks](https://arxiv.org/abs/2602.23321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reconstruction of Shower-like Events in NEON Using Likelihood and Graph Neural Network Methods](https://arxiv.org/abs/2609.03417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recurrent Bipartite Graph Neural Networks for QC-MDPC Error Decoding in McEliece Cryptosystems](https://arxiv.org/abs/2610.38479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recurrent Graph Neural Networks and Arithmetic Circuits](https://arxiv.org/abs/2603.05140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Recurrent Graph Neural Networks and Arithmetic Circuits](https://doi.org/10.24963/kr.2026/78) | 2026 | Proceedings of the TwentyThird International Conference on Principles of Knowledge Representation and Reasoning | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Recurrent Graph Neural Networks with Set-Based Aggregation](https://arxiv.org/abs/2609.15932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReDIL-GNN: Resynthesis Domain Incremental Learning for Circuit Graph Neural Networks](https://arxiv.org/abs/2609.18595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reduced graph-based representations of detonation-containing flows](https://arxiv.org/abs/2610.28486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

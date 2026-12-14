@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cognitive-Uncertainty Guided Knowledge Distillation for Accurate Classification of Student Misconceptions](https://arxiv.org/abs/2605.14752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ColBERT-Zero: To Pre-train Or Not To Pre-train ColBERT models](https://arxiv.org/abs/2602.16609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative Adaptive Curriculum for Progressive Knowledge Distillation](https://doi.org/10.1109/icme66108.2026.11790735) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [COLLEAGUE.SKILL: Automated AI Skill Generation via Expert Knowledge Distillation](https://arxiv.org/abs/2605.31264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compact LLM Deployment and World Model Assisted Offloading in Mobile Edge Computing](https://arxiv.org/abs/2602.13628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compact SO(3) Equivariant Atomistic Foundation Models via Structural Pruning](https://arxiv.org/abs/2605.08885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compatibility-Conditioned Policy Preservation for Continual Vision-Language-Action Learning](https://arxiv.org/abs/2611.38725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compete Then Collaborate: Frontier AI Teachers Build a Verifiable Curriculum to Improve a Coding Student Beyond Imitation](https://arxiv.org/abs/2607.08255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Efficient Epistemic Uncertainty Estimation for Large Language Models via Knowledge Distillation](https://arxiv.org/abs/2602.01956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Knowledge Distillation for LLMs: Offline Top-K Logits and a Fused Chunked KL Loss](https://arxiv.org/abs/2608.03796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient LLM-based Advertising via Model Compression and Parallel Verification](https://arxiv.org/abs/2605.11582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient LLM Distillation for Bangladesh Legal Context: A Smartphone-Compatible Retrieval-Augmented Generation Model](https://arxiv.org/abs/2609.24177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Multi-Granularity Knowledge Transfer for Radiology Report Generation](https://arxiv.org/abs/2610.11303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Multilabel Bangla Cyberbullying Detection: A Deployment-Aware Study of Knowledge Distillation and Structured Pruning](https://doi.org/10.21203/rs.3.rs-11898329/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Efficient Multilingual Dialogue Processing via Translation Pipelines and Distilled Language Models](https://arxiv.org/abs/2601.09059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Multilingual Neural Machine Translation via Corpus-Driven Vocabulary Pruning: An English-Arabic Case Study](https://doi.org/10.18653/2026.wmt-main.1) | 2026 | Proceedings of the Eleventh Conference on Machine Translation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,9 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Federated Causal Inference from Multi-Site Observational Data via Propensity Score Aggregation](https://arxiv.org/abs/2505.17961) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Client-tailored Adapter for Medical Image Segmentation](https://arxiv.org/abs/2504.18020) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Deconfounding and Debiasing Learning for Out-of-Distribution Generalization](https://arxiv.org/abs/2505.04979) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Deep Reinforcement Learning for Energy Efficient Multi-Functional RIS-Assisted Low-Earth Orbit Networks](https://doi.org/10.1109/icc52391.2025.11160945) | 2025 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Detection of Open Charge Point Protocol 1.6 Cyberattacks](https://doi.org/10.20517/ces.2025.04) | 2025 | Complex Engineering Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Discrete Denoising Diffusion Model for Molecular Generation with OpenFL](https://arxiv.org/abs/2501.12523) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +201,6 @@
 | [LiteChain: A Lightweight Blockchain for Verifiable and Scalable Federated Learning in Massive Edge Networks](https://doi.org/10.1109/tmc.2024.3488746) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM-Empowered IoT for 6G Networks: Architecture, Challenges, and Solutions](https://arxiv.org/abs/2503.13819) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM-QFL: Distilling Large Language Model for Quantum Federated Learning](https://arxiv.org/abs/2505.18656) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLMs meet Federated Learning for Scalable and Secure IoT Management](https://arxiv.org/abs/2504.16032) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Local Data Quantity-Aware Weighted Averaging for Federated Learning with Dishonest Clients](https://arxiv.org/abs/2504.12577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LoGoFair: Post-Processing for Local and Global Fairness in Federated Learning](https://arxiv.org/abs/2503.17231) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

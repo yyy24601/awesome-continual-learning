@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Quadratic Optimization over Probability Measures with Coupling Constraints](https://arxiv.org/abs/2608.24184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantifying and Auditing LLM Evaluation via Positive--Unlabeled Learning](https://arxiv.org/abs/2606.19057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying Annotation Agreement in Object Detection with Optimal Transport](https://arxiv.org/abs/2610.19912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying Entanglement via Quantum Wasserstein Distances](https://arxiv.org/abs/2606.04969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying internal variability in large-ensemble climate data with the Wasserstein distance](https://arxiv.org/abs/2608.14455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -17,8 +19,7 @@
 | [Quantitative Stability, Coercivity and Uniqueness of Optimal Transport Plans](https://arxiv.org/abs/2609.35574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantitative Stability of Many-Marginal Schrodinger Bridge](https://arxiv.org/abs/2604.15191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantitative stability of optimal transport via regularization](https://arxiv.org/abs/2610.09640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantitative Uniqueness of Kantorovich Potentials](https://arxiv.org/abs/2603.29595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [QuantSR+: Pushing the Limit of Quantized Image Super-Resolution Networks](https://arxiv.org/abs/2605.22351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantitative Uniqueness of Kantorovich Potentials](https://doi.org/10.1051/cocv/2026075) | 2026 | ESAIM: Control, Optimisation and Calculus of Variations | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quantum Advantage for Sensing Properties of Classical Fields](https://doi.org/10.1103/6ps1-mw9l) | 2026 | Physical Review X | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quantum Chaos and Quantum Optimal Transport](https://arxiv.org/abs/2608.27350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum-Enhanced Similarity Measures for Polarimetric Materials Classification](https://arxiv.org/abs/2606.07766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -33,21 +34,20 @@
 | [RADIUS: Ranking, Distribution, and Significance - A Comprehensive Alignment Suite for Survey Simulation](https://arxiv.org/abs/2603.19002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RadOT-Eval: Auditable Structured-Evidence Transport for Radiology Report Evaluation](https://arxiv.org/abs/2606.08769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAFT-UP: Robust Alignment for Spatial Transcriptomics with Explicit Control of Spatial Distortion](https://arxiv.org/abs/2603.18249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ranking-Guided Semi-Supervised Domain Adaptation for Severity Classification](https://arxiv.org/abs/2604.01834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ranking-Guided Semi-Supervised Domain Adaptation for Severity Classification](https://doi.org/10.1109/isbi61048.2026.11515505) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rare Disease Classification in Video Capsule Endoscopy](https://arxiv.org/abs/2610.03733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rashomon Alignment](https://arxiv.org/abs/2607.25680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rate-Optimal Noise Annealing in Semi-Dual Neural Optimal Transport: Tangential Identifiability, Off-Manifold Ambiguity, and Guaranteed Recovery](https://arxiv.org/abs/2602.04110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAVO: Reliability-Aware Visual On-Policy Distillation](https://arxiv.org/abs/2612.00724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RAW-Flow: Advancing RGB-to-RAW Image Reconstruction with Deterministic Latent Flow Matching](https://arxiv.org/abs/2601.20364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RBMatch: Dual-Level Class Rebalancing for Semi-Supervised Building Footprint Extraction](https://arxiv.org/abs/2610.07698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RCI-M Suspect Screening - Application](https://doi.org/10.48546/workflowhub.workflow.2415.1) | 2026 | WorkflowHub | — | — | Metadata verified | metadata_api |
 | [Reactive Real-Time Flow Policies via Asynchronous Distribution Alignment](https://arxiv.org/abs/2609.36540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Lane Detection via Efficient Feature Alignment and Covariance Optimization for Low-Power Embedded Systems](https://arxiv.org/abs/2601.01696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [REAMP: A Stochastic Resonance Approach for Multi-Change Point Detection in High-Dimensional Data](https://arxiv.org/abs/2601.08084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [REAMP: A Stochastic Resonance Approach for Multi-Change Point Detection in High-Dimensional Data](https://doi.org/10.1038/s41598-026-74928-z) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ReBA-Pred-Net: Weakly-Supervised Regional Brain Age Prediction on MRI](https://arxiv.org/abs/2602.12751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recent progress in generalized Hamiltonian gradient flow: Singularities](https://arxiv.org/abs/2605.04658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RecGOAT: Graph Optimal Adaptive Transport for LLM-Enhanced Multimodal Recommendation with Dual Semantic Alignment](https://arxiv.org/abs/2602.00682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reciprocal Specific Relative Entropy between Continuous Martingales](https://arxiv.org/abs/2602.14776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reciprocal Specific Relative Entropy between Continuous Martingales](https://doi.org/10.1214/26-ecp777) | 2026 | Electronic Communications in Probability | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Recovering Counterfactual Distributions via Wasserstein GANs](https://arxiv.org/abs/2601.17296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recovering Expert Critic-Sourced Network Adjacency between Musical Artists from Acoustic Distributions: A Construct-Validity Approach](https://arxiv.org/abs/2608.27291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rectified Schrödinger Bridge Matching for Few-Step Visual Navigation](https://arxiv.org/abs/2604.05673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

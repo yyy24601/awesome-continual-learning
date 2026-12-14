@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhanced Data-Driven Product Development via Gradient Based Optimization and Conformalized Monte Carlo Dropout Uncertainty Estimation](https://doi.org/10.5220/0014447900004052) | 2026 | Proceedings of the 18th International Conference on Agents and Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Enhanced localized conformal prediction with imperfect auxiliary information](https://doi.org/10.1080/01621459.2026.2687844) | 2026 | Journal of the American Statistical Association | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Enhancing Bayesian Optimization and Active Learning Through Kernel Diversity](https://arxiv.org/abs/2608.24721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Clinician Decision-Making via Uncertainty-Aware Multi-Expert Fusion for Stroke Rehabilitation](https://arxiv.org/abs/2606.24960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Confidence Estimation in Telco LLMs via Twin-Pass CoT-Ensembling](https://doi.org/10.1109/vtc2026-fall68024.2026.11758253) | 2026 | IEEE 104th Vehicular Technology Conference (VTC2026-Fall) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing Tabular Anomaly Detection via Pseudo-Label-Guided Generation](https://arxiv.org/abs/2604.18266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing the Reliability of Medical AI through Expert-guided Uncertainty Modeling](https://arxiv.org/abs/2604.01898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ensemble-Based Dirichlet Modeling for Predictive Uncertainty and Selective Classification](https://arxiv.org/abs/2604.06032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [IDDMBSE: Integrating Data-Driven and Model-Based Systems Engineering for Trusted Autonomous Cyber-Physical Systems](https://doi.org/10.1109/isse70179.2026.11762992) | 2026 | IEEE International Symposium on Systems Engineering (ISSE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Identifiability and likelihood estimation for homogeneous angular regression with random coefficients](https://arxiv.org/abs/2607.06790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying Informative Configurations for Training Machine Learning Potentials](https://arxiv.org/abs/2612.10220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Identifying parameter couplings and uncertainties of mixed-noise stochastic systems via full-covariance Gaussian mixture network](https://arxiv.org/abs/2608.15198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IDRAAK: From Multi-Agent NLP to Few-Shot Prompting for Semantic Drift Detection in Technical Requirements](https://arxiv.org/abs/2608.08801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [I Know What I Don&#x27;t Know: Latent Posterior Factor Models for Multi-Evidence Probabilistic Reasoning](https://arxiv.org/abs/2603.15670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Importance-Sampling Estimation of Gaussian Molecular Shape Overlap: Exact Union Volumes and Confidence-Bounded Virtual Screening](https://arxiv.org/abs/2607.20766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Impossibility of Distribution-Free Predictive Inference for Individual Treatment Effects](https://arxiv.org/abs/2605.05051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fundamental Limits of Neural Network Sparsification: Evidence from Catastrophic Interpretability Collapse](https://doi.org/10.1016/j.neucom.2026.133498) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
+| [Improving post-training structured pruning via two-stage reconstruction](https://doi.org/10.1016/j.eswa.2025.128930) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
+| [MLFCIL: A Multi-Level Forgetting Mitigation Framework for Federated Class-Incremental Learning in LEO Satellites](https://doi.org/10.1109/jiot.2026.3738829) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Neural-mimicking: One-shot prune-and-mimic for accuracy recovery in transfer learning](https://doi.org/10.1016/j.neucom.2026.135939) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [One-shot federated unsupervised domain adaptation with Smoothed Knowledge Distillation and teacher refinement](https://doi.org/10.1016/j.engappai.2026.113946) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Structured pruning of convolutional neural networks with smooth group sparse regularization](https://doi.org/10.1016/j.patrec.2026.09.023) | 2026 | Pattern Recognition Letters | C | — | Metadata verified | metadata_api |
 | [TKRL: Targeted Knowledge Rectification Learning Against Teacher-Originated Defects in Domain Continual Segmentation](https://doi.org/10.1109/jbhi.2026.3656447) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -14,6 +18,7 @@
 | [Boosting Knowledge Diversity, Accuracy, and Stability via Tri-Enhanced Distillation for Domain Continual Medical Image Segmentation](https://doi.org/10.1016/j.media.2024.103112) | 2024 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Twelve Leads to Single: Cross-Lead Knowledge Distillation for Domain-Generalized Atrial Fibrillation Detection](https://doi.org/10.1016/j.bspc.2026.111520) | 2027 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On-Policy Distillation for Vision-Language Model Adaptation, an Effective Paradigm on Low-Quality Multimodal Data](https://doi.org/10.1016/j.inffus.2026.104812) | 2027 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Pruning for efficient deterministic global optimization over trained ReLU neural networks](https://doi.org/10.1016/j.compchemeng.2026.109972) | 2027 | Computers &amp;amp; Chemical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [3D Reconstruction and Knowledge Distillation to Improve Multi-View Image Models to Explore Spike Volume Estimation in Wheat](https://arxiv.org/abs/2605.20940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [4D Radar Perception Algorithms for Autonomous Driving: A Review](https://arxiv.org/abs/2609.19216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AA-SVD : Anchored and Adaptive SVD for Large Language Model Compression](https://arxiv.org/abs/2604.02119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [COEC: Calibrated Orthogonal-Equivalence Compensation for Structured Pruning of Large Language Models](https://arxiv.org/abs/2608.21142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoEvolve: Construct-to-Edit Visual Grounding with Bidirectional State Refinement](https://arxiv.org/abs/2610.01710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COFFEQA: Counterfactual-Guided Few-Shot Distillation for LLM Question Answering](https://arxiv.org/abs/2610.12837) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cognitive-Uncertainty Guided Knowledge Distillation for Accurate Classification of Student Misconceptions](https://arxiv.org/abs/2605.14752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ColBERT-Zero: To Pre-train Or Not To Pre-train ColBERT models](https://arxiv.org/abs/2602.16609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Collaborative Adaptive Curriculum for Progressive Knowledge Distillation](https://doi.org/10.1109/icme66108.2026.11790735) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [COLLEAGUE.SKILL: Automated AI Skill Generation via Expert Knowledge Distillation](https://arxiv.org/abs/2605.31264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compact LLM Deployment and World Model Assisted Offloading in Mobile Edge Computing](https://arxiv.org/abs/2602.13628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

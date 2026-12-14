@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DP-FlogTinyLLM: Differentially private federated log anomaly detection using Tiny LLMs](https://arxiv.org/abs/2604.19118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DPxFin: Adaptive Differential Privacy for Anti-Money Laundering Detection via Reputation-Weighted Federated Learning](https://arxiv.org/abs/2603.19314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DROD: Dual-Ratio Ordered Dropout for Federated Continual Learning on Heterogeneous Devices](https://arxiv.org/abs/2610.25220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual Attention Heads for Personalized Federated Learning in ECG Classification](https://doi.org/10.1109/mwscas67364.2026.11680976) | 2026 | IEEE 69th International Midwest Symposium on Circuits and Systems (MWSCAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dual-Layer Over-the-Air Federated Learning in LEO Satellite Networks: Architecture, Key Technologies and Applications](https://doi.org/10.1109/mcom.001.2600248) | 2026 | IEEE Communications Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dual-Space Discrepancy Sampling for Explainable Federated Active Learning](https://arxiv.org/abs/2612.09536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -201,6 +204,3 @@
 | [Federated Learning for Personalized Micro Large Language Models](https://doi.org/10.4018/979-8-3373-8047-6.ch008) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
 | [Federated Learning for Privacy-Preserving Machine Learning](https://doi.org/10.5281/zenodo.25117329) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Federated Learning for Privacy-Preserving Medical AI](https://arxiv.org/abs/2603.15901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated learning for remote IoT over LPWAN: Preliminary insights from structural health monitoring](https://arxiv.org/abs/2611.11156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning for Semantic Communications over Multiple Access Channels](https://doi.org/10.1109/vtc2026-fall68024.2026.11758264) | 2026 | IEEE 104th Vehicular Technology Conference (VTC2026-Fall) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Federated Learning for the Design of Parametric Insurance Indices under Heterogeneous Renewable Production Losses](https://arxiv.org/abs/2601.12178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

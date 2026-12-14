@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FreKoo++: Learning Continuous Spectral Dynamics for Temporal Domain Generalization](https://arxiv.org/abs/2608.22224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Frequency Adapter with SAM for Generalized Medical Image Segmentation](https://arxiv.org/abs/2605.09925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Frequency-domain general synthetic iterative scheme for efficient simulation of oscillatory rarefied gas flows](https://doi.org/10.1016/j.apm.2026.116900) | 2026 | Applied Mathematical Modelling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Frequency-Domain Mixing Data Augmentation for Malicious Traffic Detection](https://doi.org/10.1145/3830454.3846642) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Abusive Language Classification to Sequence Labeling Identification](https://arxiv.org/abs/2610.06287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Adult Renal Masses to Pediatric Wilms Tumors: Evaluating Cross-Domain Generalization of Kidney Lesion Segmentation on MRI](https://arxiv.org/abs/2610.23568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Articulated Kinematics to Routed Visual Control for Action-Conditioned Surgical Video Generation](https://arxiv.org/abs/2605.08712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [NVAITC AI Scientist: A Governed End-to-End Research System -- A Hypertension GWAS Case Study](https://arxiv.org/abs/2607.11084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OASIS: Observation-Action Space Alignment via SE(3) Trajectory Prediction for Robotic Manipulation](https://arxiv.org/abs/2605.25829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OccAny: Generalized Unconstrained Urban 3D Occupancy](https://arxiv.org/abs/2603.23502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OMNIFLOW: A Physics-Grounded Multimodal Agent for Generalized Scientific Reasoning](https://arxiv.org/abs/2603.15797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmniPlanner: Universal Exploration and Inspection Path Planning Across Robot Morphologies](https://arxiv.org/abs/2603.04284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmniVaT: Single Domain Generalization for Multimodal Visual-Tactile Learning](https://arxiv.org/abs/2601.00352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OneFocus: Enabling Real-World X-ray Security Screening with a Unified Vision-Language Model](https://arxiv.org/abs/2606.15663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

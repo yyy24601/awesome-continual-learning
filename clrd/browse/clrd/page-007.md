@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Endpoints Weight Fusion for Class Incremental Semantic Segmentation](https://openaccess.thecvf.com/content/CVPR2023/html/Xiao_Endpoints_Weight_Fusion_for_Class_Incremental_Semantic_Segmentation_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Enhancing Knowledge Transfer for Task Incremental Learning with Data-free Subnetwork](https://proceedings.neurips.cc/paper_files/paper/2023/hash/d7b3cef7c31b94a4a533db83d01a8882-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| Forgetting to remember: A scalable incremental learning framework for cross-task blind image quality assessment | 2023 | ACM MM | A | A&#42; | Candidate | curated_label |
+| [GKEAL: Gaussian Kernel Embedded Analytic Learning for Few-shot Class Incremental Task](https://openaccess.thecvf.com/content/CVPR2023/html/Zhuang_GKEAL_Gaussian_Kernel_Embedded_Analytic_Learning_for_Few-Shot_Class_Incremental_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [IncDSI: Incrementally Updatable Document Retrieval](https://proceedings.mlr.press/v202/kishore23a.html) | 2023 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| Incremental Learning of Structured Memory via Closed-Loop Transcription | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
+| [Incrementer: Transformer for Class-Incremental Semantic Segmentation with Knowledge Distillation Focusing on Old Class](https://openaccess.thecvf.com/content/CVPR2023/html/Shang_Incrementer_Transformer_for_Class-Incremental_Semantic_Segmentation_With_Knowledge_Distillation_Focusing_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Knowledge Decomposition and Replay: A Novel Cross-modal Image-Text Retrieval Continual Learning Method](https://dl.acm.org/doi/10.1145/3581783.3612207) | 2023 | ACM MM | A | A&#42; | Candidate | curated_label |
 | [Large-scale Lifelong Learning of In-context Instructions and How to Tackle It](https://aclanthology.org/2023.acl-long.703/) | 2023 | ACL | A | A&#42; | Candidate | curated_label |
 | Learning without Prejudices: Continual Unbiased Learning via Benign and Malignant Forgetting | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
@@ -197,10 +204,3 @@
 | [Continual learning via local module composition](https://proceedings.neurips.cc/paper_files/paper/2021/hash/fe5e7cb609bdbe6d62449d61849c38b0-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual learning with recursive gradient optimization](https://arxiv.org/abs/2201.12522) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Continual Neural Mapping: Learning An Implicit Scene Representation from Sequential Observations](https://openaccess.thecvf.com/content/ICCV2021/html/Yan_Continual_Neural_Mapping_Learning_an_Implicit_Scene_Representation_From_Sequential_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual Prototype Evolution:Learning Online from Non-Stationary Data Streams](https://openaccess.thecvf.com/content/ICCV2021/html/De_Lange_Continual_Prototype_Evolution_Learning_Online_From_Non-Stationary_Data_Streams_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual Semantic Segmentation via Repulsion-Attraction of Sparse and Disentangled Latent Representations](https://openaccess.thecvf.com/content/CVPR2021/html/Michieli_Continual_Semantic_Segmentation_via_Repulsion-Attraction_of_Sparse_and_Disentangled_Latent_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual World: A Robotic Benchmark For Continual Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/ef8446f35513a8d6aa2308357a268a7e-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continuous Coordination As a Realistic Scenario for Lifelong Learning](https://proceedings.mlr.press/v139/nekoei21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Co-Transport for Class-Incremental Learning](https://arxiv.org/abs/2107.12654) | 2021 | ACM MM | A | A&#42; | Conflict | curated_label |
-| [CPR: Classifier-Projection Regularization for Continual Learning](https://arxiv.org/abs/2006.07326) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Cross-Gradient Aggregation for Decentralized Learning from Non-IID data](https://proceedings.mlr.press/v139/esfandiari21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

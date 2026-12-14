@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Identifying parameter couplings and uncertainties of mixed-noise stochastic systems via full-covariance Gaussian mixture network](https://arxiv.org/abs/2608.15198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IDRAAK: From Multi-Agent NLP to Few-Shot Prompting for Semantic Drift Detection in Technical Requirements](https://arxiv.org/abs/2608.08801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [I Know What I Don&#x27;t Know: Latent Posterior Factor Models for Multi-Evidence Probabilistic Reasoning](https://arxiv.org/abs/2603.15670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Importance-Sampling Estimation of Gaussian Molecular Shape Overlap: Exact Union Volumes and Confidence-Bounded Virtual Screening](https://arxiv.org/abs/2607.20766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Impossibility of Distribution-Free Predictive Inference for Individual Treatment Effects](https://arxiv.org/abs/2605.05051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Generalization and Uncertainty Quantification of Photometric Redshift Models](https://doi.org/10.3847/1538-3881/ae2ffe) | 2026 | The Astronomical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving PET/CT-Based Whole-Body Lesion Segmentation Using Prediction Uncertainty-Augmented Models](https://arxiv.org/abs/2606.10115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving the Linearized Laplace Approximation via Quadratic Approximations](https://doi.org/10.14428/esann/2026.es2026-154) | 2026 | ESANN  proceesdings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [NRHJSur3dq8: a spectral numerical-relativity surrogate family for non-eccentric aligned-spin binary-black-hole waveforms](https://arxiv.org/abs/2609.09088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nuclear-physics-guided Gaussian Processes](https://arxiv.org/abs/2609.11714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Null-Corrected Conditional Coverage in Materials Property Prediction: A Five-Dataset Replication](https://arxiv.org/abs/2611.14521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Observing the Peculiar Acceleration of our Solar System with Quasar Proper Motions](https://doi.org/10.1051/0004-6361/202660989) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [OLIVIA: Online Learning via Inference-time Action Adaptation for Decision Making in LLM ReAct Agents](https://arxiv.org/abs/2605.11169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OLU-DRNet: Source Code for Ordinal Learning and Uncertainty-Guided CNN-Transformer with Attention-Pooled Retinal Tokens for Diabetic Retinopathy Severity Grading](https://doi.org/10.5281/zenodo.25076768) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [On a Probability Inequality for Order Statistics with Applications to Bootstrap, Conformal Prediction, and more](https://arxiv.org/abs/2604.15229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One CT Unified Model Training Framework to Rule All Scanning Protocols](https://doi.org/10.1145/3767308.3835190) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

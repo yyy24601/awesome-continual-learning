@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AutoPRL: Automated Path Representation Learning via a Learnable View Generator](https://arxiv.org/abs/2610.35032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Vision-Language Foundation Model for Zero-shot Clinical Collaboration and Automated Concept Discovery in Dermatology](https://arxiv.org/abs/2602.10624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AV-JEPA: Extending LeJEPA to Audio-Visual Self-Supervised Learning](https://arxiv.org/abs/2607.15295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AVP-Pro: An Adaptive Multi-Modal Fusion and Contrastive Learning Approach for Comprehensive Two-Stage Antiviral Peptide Identification](https://arxiv.org/abs/2601.11028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A welding penetration prediction model for laser welding process based on self-supervised learning using physics-informed neural networks](https://doi.org/10.1016/j.jmapro.2026.01.035) | 2026 | Journal of Manufacturing Processes | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Width-Matched Comparison of Hybrid Quantum-Classical Self-Supervised Learning for Fingerprint Recognition](https://arxiv.org/abs/2609.39172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Backdoor Attacks on Multi-modal Contrastive Learning](https://arxiv.org/abs/2601.11006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Back to Parsimonious Latents: Learning Task-Centric World Models from Visual Foundations](https://arxiv.org/abs/2605.25620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BadCLIP++: Stealthy and Persistent Backdoors in Multimodal Contrastive Learning](https://arxiv.org/abs/2602.17168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BAHSD: Bridging the Long-tail Gap via Adaptive Distillation in Black-box Sequential Recommendation](https://arxiv.org/abs/2606.03091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Balancing Representations by Identifying and Generating Under-represented Data](https://arxiv.org/abs/2611.02952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BCG-FM: A Foundation Model for Ambient Cardiac Health Sensing](https://arxiv.org/abs/2606.07692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BD-Merging: Bias-Aware Dynamic Model Merging with Evidence-Guided Contrastive Learning](https://arxiv.org/abs/2603.03920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BEACON: Behavioral and Semantic Enrichment of AlphaEarth Embeddings through Tri-Modal Contrastive Learning](https://doi.org/10.1145/3841645.3843383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Contrastive Learning for Multimodal Human Activity Recognition with Limited Labeled Data](https://doi.org/10.1109/smc63593.2026.11789140) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Contrastive Learning for Privacy Enhancements in Industrial Internet of Things](https://arxiv.org/abs/2602.00515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive learning for video reuse detection](https://arxiv.org/abs/2610.17098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive learning in tunable dynamical systems](https://arxiv.org/abs/2603.26969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive learning of extragalactic stellar streams. Sculpting a latent space of representations with DES DR2 photometry](https://arxiv.org/abs/2601.23013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Learning under Noisy Temporal Self-Supervision for Colonoscopy Videos](https://arxiv.org/abs/2605.12320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Learning with Variational Regularization for Multi-Session EEG-to-Speech Decoding](https://arxiv.org/abs/2608.16360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Linearized Laplace: Loss Geometry, Valid Repairs, and Reliable Cores](https://arxiv.org/abs/2610.14875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Mixed Prompt Learning for Incomplete Multimodal Sentiment Analysis with Unseen Modality Combination](https://arxiv.org/abs/2608.20019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Multi-Modal Hypergraph Reasoning for 3D Crowd Mesh Recovery](https://doi.org/10.1109/icme66108.2026.11790375) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Contrastive Neural Algorithmic Reasoning for Graph Coloring](https://arxiv.org/abs/2606.03923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Reinforced Policy Optimization via Privileged Self-Distillation](https://arxiv.org/abs/2607.28026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Representation-Guided Genetic Minority Oversampling for Imbalanced Time-Series Classification](https://arxiv.org/abs/2608.22804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Representation Learning of Longitudinal Disease Trajectories on Temporal Graphs](https://arxiv.org/abs/2607.25609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

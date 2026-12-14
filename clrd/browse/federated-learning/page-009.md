@@ -4,9 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Resilience Beyond Stationary Client Unavailability: Unlocking Efficient and Unbiased Federated Learning](https://arxiv.org/abs/2609.04763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Resilient cellular networks: a comprehensive review of security, privacy, and DDoS mitigation across 4G, 5G, and emerging 6G networks](https://doi.org/10.1186/s13638-026-02711-9) | 2026 | Journal on Wireless Communications and Networking | — | — | Metadata verified | metadata_api |
-| [Resilient Decentralized Wireless Federated Learning via Gradient Tracking with AdamW](https://arxiv.org/abs/2608.25535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resilient Federated Chain: Transforming Blockchain Consensus into an Active Defense Layer for Federated Learning](https://arxiv.org/abs/2602.21841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resilient Federated LQR over Noisy and Lossy Uplinks via Scalar Communication](https://arxiv.org/abs/2611.23913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Res-MIA: A Training-Free Resolution-Based Membership Inference Attack on Federated Learning Models](https://arxiv.org/abs/2601.17378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +201,6 @@
 | [TL++: Accuracy and Privacy Preserving Traversal Learning for Distributed Intelligent Systems](https://arxiv.org/abs/2606.25627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TOFD: Target-Oriented Feature Decoupling against Poisoning Attacks in Split Federated Learning](https://arxiv.org/abs/2608.07274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tokenized Reward Systems for Federated Learning: The Privacy vs. Fairness Tradeoff](https://arxiv.org/abs/2611.16065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topology-Aware Two-Stage Federated Learning via Proxy Models for Sub-THz Heterogeneous LEO Communications](https://arxiv.org/abs/2605.04512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Totoro$^+$: An Adaptive and Scalable Edge Federated Learning System](https://doi.org/10.1109/tpds.2026.3696917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward a Sustainable Federated Learning Ecosystem: A Practical Least Core Mechanism for Payoff Allocation](https://arxiv.org/abs/2602.03387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

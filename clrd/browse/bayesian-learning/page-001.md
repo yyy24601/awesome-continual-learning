@@ -187,6 +187,7 @@
 | [Deep priors for satellite image restoration with accurate uncertainties](https://doi.org/10.1109/tgrs.2025.3633774) | 2025 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Position-Blind Ptychography: Viability of image reconstruction via data-driven variational inference](https://doi.org/10.1137/25m1804716) | 2025 | SIAM Journal on Imaging Sciences | B | — | Metadata verified | metadata_api |
 | [Variational Inference for Quantum HyperNetworks](https://doi.org/10.1109/ijcnn64981.2025.11228637) | 2025 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [PUNCH: Physics-informed Uncertainty-aware Network for Coronary Hemodynamics](https://doi.org/10.1016/j.media.2026.104273) | 2027 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A 65 nm Multi-Modal Bayesian Inference Engine with 16.3 fJ/Sample Calibration-Free GRNG for Risk-Aware At-Home Skin Lesion Screening](https://doi.org/10.1109/tcsi.2026.3707736) | 2026 | IEEE Transactions on Circuits and Systems I: Regular Papers | C | — | Metadata verified | metadata_api |
 | [Static Factorisation of Probabilistic Programs With User-Labelled Sample Statements and While Loops](https://doi.org/10.1145/3798223) | 2026 | Proceedings of the ACM on Programming Languages | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Training of Probabilistic Neural Networks for Survival Analysis](https://doi.org/10.1109/jbhi.2024.3417369) | 2025 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [A Boltzmann-machine-enhanced Transformer For DNA Sequence Classification](https://arxiv.org/abs/2603.26465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerated Regularized Wasserstein Proximal Sampling Algorithms](https://arxiv.org/abs/2601.09848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Acceleration and its Limits in Gaussian Variational Inference](https://arxiv.org/abs/2610.21020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Collective Variational Principle Unifying Bayesian Inference, Game Theory, and Thermodynamics](https://arxiv.org/abs/2604.27942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Grad2Fair: A Gradient-driven Approach for Graph Fairness without Demographics](https://arxiv.org/abs/2607.14705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraD-IBD: Graph Representation Learning from Diagnosis Trajectories for Early Detection of Inflammatory Bowel Disease](https://arxiv.org/abs/2605.27799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient-based Graph Structure Optimisation for Research Networks](https://arxiv.org/abs/2612.04368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GRAFT: Auditing Graph Neural Networks via Global Feature Attribution](https://arxiv.org/abs/2605.03377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GRAFT: Biological Graph and Hypergraph Benchmarks for Linked Gene Expression and Phenotypic Trait Prediction in Arabidopsis thaliana](https://arxiv.org/abs/2606.27413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRAFT: Graphlet-Triggered Backdoor Attack on GNN-Based Hardware Security Systems](https://arxiv.org/abs/2606.10163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraIP: A Benchmarking Framework For Neural Graph Inverse Problems](https://arxiv.org/abs/2601.18917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraLagGS: Physics-Aware Graph Lagrangian Dynamics for Predictive 3D Gaussian Splatting](https://arxiv.org/abs/2612.06543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [How the Graph Construction Technique Shapes Performance in IoT Botnet Detection](https://arxiv.org/abs/2603.06654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How unconstrained machine-learning models learn physical symmetries](https://doi.org/10.1103/cnsd-p8nc) | 2026 | PRX Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HP-JEPA: Hierarchical Partitioning for Multi-Resolution Graph Joint-Embedding Predictive Learning](https://arxiv.org/abs/2608.00491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HT-GNN: Hyper-Temporal Graph Neural Network for Customer Lifetime Value Prediction in Baidu Ads](https://arxiv.org/abs/2601.13013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Human-Centered AI for Safe Shuttle Car Routing in Underground Room-and-Pillar Coal Mines Using Graph Neural Networks](https://arxiv.org/abs/2606.09841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid DeepXAI Fusion Network for Interpretable Big Data Analytics and Secure Cloud Decision-Making Systems](https://doi.org/10.1142/s0218213026400154) | 2026 | International Journal on Artificial Intelligence Tools | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Hybrid spatial-temporal graph neural network Powered NDTs:Towards Next-Gen Smart Infrastructure Twins](https://arxiv.org/abs/2608.08306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HyGRAIL: Cost-Aware and Evidence-Grounded Scientific Hypothesis Discovery over Knowledge Graphs](https://arxiv.org/abs/2609.02056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Advancing General-Purpose Reasoning Models with Modular Gradient Surgery](https://arxiv.org/abs/2602.02301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AE-LLM: Adaptive Efficiency Optimization for Large Language Models](https://arxiv.org/abs/2603.20492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AERIAL: Adversarial Evaluation of Robustness in Accuracy-Preserving Low-Precision EEG Decoders](https://arxiv.org/abs/2609.30037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A family of spectral restart conjugate gradient methods with iterative complexity, and their applications to image restoration](https://arxiv.org/abs/2612.02940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Fisher-Geometric View of Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2610.26525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Game-Theoretic Decision Framework for Optimal Selection of Coordination Detection Methods in Multi-UAV Fleet Operations](https://arxiv.org/abs/2606.02383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Evolutionary Multi-Task Optimization for LLM-Guided Program Discovery](https://arxiv.org/abs/2605.22613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolutionary Rule Extraction from Corporate Default Prediction Models](https://arxiv.org/abs/2605.29478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolve to Learn: Gradient-aligned experience evolution for model self-improvement](https://arxiv.org/abs/2611.32390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EVTradeMatch: A Mobility-Aware Multi-Objective Matching Framework for EV--EV Energy Trading](https://arxiv.org/abs/2609.10551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exact and Evolutionary Algorithms for Sequential Multi-Objective Transmission Topology Planning](https://arxiv.org/abs/2605.03753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exergoeconomic multi-objective optimization of a geothermal steam–organic Rankine cascade hybridized with wind power for combined electricity and hydrogen production via PEM electrolysis](https://doi.org/10.17632/c5gbm2pykp) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |

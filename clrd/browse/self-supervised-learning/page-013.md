@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [NanoHTNet: Nano Human Topology Network for Efficient 3D Human Pose Estimation](https://doi.org/10.1109/tip.2025.3608662.) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [neuro2voc: Decoding Vocalizations from Neural Activity](https://arxiv.org/abs/2502.07800) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Noise-Robust Target-Speaker Voice Activity Detection Through Self-Supervised Pretraining](https://arxiv.org/abs/2501.03184) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NVS-SQA: Exploring Self-Supervised Quality Representation Learning for Neurally Synthesized Scenes without References](https://arxiv.org/abs/2501.06488) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -19,6 +18,7 @@
 | [Prostate-Specific Foundation Models for Enhanced Detection of Clinically Significant Cancer](https://arxiv.org/abs/2502.00366) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QSCL-EWIL: Quantum Stochastic Contrast Learning for Enhanced WiFi-Based Indoor Localization](https://arxiv.org/abs/2501.02884) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum-inspired Embeddings Projection and Similarity Metrics for Representation Learning](https://arxiv.org/abs/2501.04591) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Randomly Initialized Networks Can Learn from Peer-to-Peer Consensus](https://doi.org/10.1109/chilecon66915.2025.11476136) | 2025 | IEEE CHILEAN Conference on Electrical, Electronics Engineering, Information and Communication Technologies (CHILECON) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reframing Dense Action Detection (RefDense): A Paradigm Shift in Problem Solving &amp; a Novel Optimization Strategy](https://arxiv.org/abs/2501.18509) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reliable Pseudo-labeling via Optimal Transport with Attention for Short Text Clustering](https://arxiv.org/abs/2501.15194) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Learning of Lab Values via Masked AutoEncoders](https://arxiv.org/abs/2501.02648) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

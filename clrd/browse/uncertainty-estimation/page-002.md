@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A critical review of neural network methods for aero-engine performance prediction](https://doi.org/10.1017/aer.2026.10289) | 2026 | The Aeronautical Journal | — | — | Metadata verified | metadata_api |
+| [Activation-Space Uncertainty Quantification for Pretrained Networks](https://arxiv.org/abs/2602.14934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Active Calibration of Reachable Sets Using Approximate Pick-to-Learn](https://doi.org/10.1109/lcsys.2026.3710205) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Active Inference for Micro-Gesture Recognition: EFE-Guided Temporal Sampling and Adaptive Learning](https://arxiv.org/abs/2603.07559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Active Learning for Molecular Discovery: A Retrospective Test toward TMC-1](https://arxiv.org/abs/2611.16741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active learning for photonic crystals](https://doi.org/10.1364/oe.589388) | 2026 | Optics Express | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Active Perception for Radio Map Reconstruction in Uncharted 3D Air-Ground Environments](https://arxiv.org/abs/2606.12844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Act, Think or Abstain: Complexity-Aware Adaptive Inference for Vision-Language-Action Models](https://arxiv.org/abs/2603.05147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Benchmarking non-conformity score functions in conformal prediction](https://arxiv.org/abs/2605.24983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Between the Layers Lies the Truth: Uncertainty Estimation in LLMs Using Intra-Layer Local Information Scores](https://arxiv.org/abs/2603.22299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Accuracy: Benchmarking Uncertainty Quantification in Retinal Disease Screening](https://arxiv.org/abs/2611.23344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Binary Correctness: A Surrogate for Confidence Learning in Large Language and Vision-Language Models](https://arxiv.org/abs/2611.30059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Boundary Noise: Aggregated Aleatoric Uncertainty Fails to Capture Presence Ambiguity in 3D Lung Nodule Segmentation](https://arxiv.org/abs/2608.14766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Car Sharing: Uncertainty-Aware Pooling of Vehicular Compute at the Network Edge](https://arxiv.org/abs/2607.17893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Dark Knowledge: Mixup-Based Distillation for Reliable Predictions](https://arxiv.org/abs/2606.12171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Data Splitting: Full-Data Conformal Prediction by Differential Privacy](https://arxiv.org/abs/2603.07522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CropVLM: A Domain-Adapted Vision-Language Model for Open-Set Crop Analysis](https://arxiv.org/abs/2605.03259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Activity Transfer Learning for Wearable Heart Rate Forecasting During Loaded Marching](https://arxiv.org/abs/2612.02827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Anesthetic ECoG State Decoding Fails at the Decision Threshold, Not the Representation](https://arxiv.org/abs/2608.02646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Asset Knowledge Transfer for Early Fault Detection of Data-Scarce Assets Without Target Fault Data](https://arxiv.org/abs/2611.06194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [From Language Priors to Field Adaptation: Preference Learning for Traversability Estimation](https://arxiv.org/abs/2610.02974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From matrix inversion to constraints: provably tighter confidence regions for importance weights in label shift](https://arxiv.org/abs/2609.14802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Physician Expertise to Clinical Agents: Preserving, Standardizing, and Scaling Physicians&#x27; Medical Expertise with Lightweight LLM](https://arxiv.org/abs/2603.23520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From raw data to neutrino candidates: a neural-network pipeline for Baikal-GVD](https://arxiv.org/abs/2605.11176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

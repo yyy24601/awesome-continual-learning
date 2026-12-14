@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Does Self-Supervision Help Graph Convolutional Networks?](https://proceedings.mlr.press/v119/you20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Approximation Ratios of Graph Neural Networks for Combinatorial Problems](https://proceedings.neurips.cc/paper_files/paper/2019/hash/635440afdfc39fe37995fed127d7df4f-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [D-VAE: A Variational Autoencoder for Directed Acyclic Graphs](https://proceedings.neurips.cc/paper_files/paper/2019/hash/e205ee2a5de471a70c1fd1b46033a75f-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [End to end learning and optimization on graphs](https://proceedings.neurips.cc/paper_files/paper/2019/hash/8bd39eae38511daad6152e84545e504d-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [GNNExplainer: Generating Explanations for Graph Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2019/hash/d80b7040b773199015de6d3b4293c8ff-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -59,6 +61,9 @@
 | [Multi-Phonation Graph Learning with Self-Supervised Speech Embeddings for ALS Detection and Progression Prediction](https://doi.org/10.21437/interspeech.2026-844) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Octopus-inspired Distributed Control for Soft Robotic Arms: A Graph Neural Network-Based Attention Policy with Environmental Interaction](https://doi.org/10.1109/iros61738.2026.11777598) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Paediatric-HGNN: A Hybrid Heterogeneous Graph Neural Network for Detecting Disfluency in Children&#x27;s Speech via Multiscale Acoustic Fusion](https://doi.org/10.21437/interspeech.2026-1131) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Preserving Geometric Integrity in Graph Prompting via Measure-Constrained Optimal Transport](https://doi.org/10.1109/tpami.2026.3757009) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [PUFFIN: Protein Unit Discovery with Functional Supervision](https://doi.org/10.1093/bioinformatics/btag265) | 2026 | Bioinformatics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [RADAR: Closed-Loop Robotic Data Generation via Semantic Planning and Autonomous Causal Environment Reset](https://doi.org/10.1109/iros61738.2026.11777111) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Relation-aware heterogeneous graph learning for robust cell-type annotation transfer with scHetGTL](https://doi.org/10.1093/bioinformatics/btag911) | 2026 | Bioinformatics | A | — | Metadata verified | metadata_api |
 | [GIANT - Global Path Integration and Attentive Graph Networks for Multi-Agent Trajectory Planning](https://doi.org/10.1109/iros60139.2025.11246312) | 2025 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LineMVGNN: Anti-Money Laundering with Line-Graph-Assisted Multi-View Graph Neural Networks](https://doi.org/10.3390/ai6040069) | 2025 | AI | A | Australasian B | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [Adversarial Water-Filling: Theory, Algorithms, and a Domain-Specific Wireless Foundation Model](https://doi.org/10.1109/jstsp.2026.3753083) | 2026 | IEEE Journal of Selected Topics in Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AdvSynGNN: Structure-Adaptive Graph Neural Nets via Adversarial Synthesis and Self-Corrective Propagation](https://arxiv.org/abs/2602.17071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Fair Evaluation of Graph Foundation Models for Node Property Prediction](https://arxiv.org/abs/2606.24509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AFGNN: API Misuse Detection using Graph Neural Networks and Clustering](https://doi.org/10.1145/3793302.3793372) | 2026 | Proceedings of the 23rd International Conference on Mining Software Repositories | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A finite-element-inspired bipartite graph learned simulator for manufacturability assessment in large-deformation sheet forming](https://arxiv.org/abs/2605.22845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A General Framework for Learning Algebraic Properties from Cayley Graphs using Graph Neural Networks](https://arxiv.org/abs/2606.26212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Generalization Theory for JEPA-Based World Models](https://arxiv.org/abs/2606.27014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Generalized Tikhonov Layer for Interpretable-by-design Graph Neural Networks](https://arxiv.org/abs/2605.28578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

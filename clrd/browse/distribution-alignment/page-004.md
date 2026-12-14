@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cross-view geo-localization, Image retrieval, Multiscale geometric modeling, Frequency domain enhancement](https://arxiv.org/abs/2603.02726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CrossWeave: Cross-Modal Scene and Instance Retrieval from Sparse 2D-3D Alignment](https://arxiv.org/abs/2610.40525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CR-Refiner: An Object-Centric Optimal Transport Reranker for Edit-Conditioned 3D Scene Retrieval](https://arxiv.org/abs/2607.19115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CSCWD: Cross-Scale Channel-wise Knowledge Distillation for Lightweight Tiny Object Detection on Edge Devices](https://arxiv.org/abs/2609.30395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CSO: Refining Robotic Policies via Skill Distribution Alignment and Skill-Grained Optimization](https://arxiv.org/abs/2610.38357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CtrlCoT: Dual-Granularity Chain-of-Thought Compression for Controllable Reasoning](https://arxiv.org/abs/2601.20467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curvature bounds for the cost of coherence in conditional optimal transport](https://arxiv.org/abs/2610.09738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [FedHypeVAE: Federated Learning with Hypernetwork Generated Conditional VAEs for Differentially Private Embedding Sharing](https://arxiv.org/abs/2601.00785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedMPT: Federated Multi-label Prompt Tuning of Vision-Language Models](https://arxiv.org/abs/2605.28347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedSSMCoOp: SSM Encoders for light-weight Federated Prompt Learning for Few-shot Classification](https://arxiv.org/abs/2610.09907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fenchel-Young Duality Gaps: Certified Early Stopping for Regularized Inverse Problems](https://arxiv.org/abs/2609.17629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-Shot Distribution-Aligned Flow Matching for Data Synthesis in Medical Image Segmentation](https://arxiv.org/abs/2604.02868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FGML-DG: Feynman-Inspired Cognitive Science Paradigm for Cross-Domain Medical Image Segmentation](https://doi.org/10.3233/faia251276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fidelity-Diversity Metrics for Text](https://arxiv.org/abs/2607.04563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On Evaluating Quantum Kernel Robustness for Low-Resource Cross-Corpus Audio Deepfake Detection](https://arxiv.org/abs/2610.00649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Sleep-Wake Disorder Identification from Polysomnographic Representations](https://arxiv.org/abs/2610.17451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data](https://arxiv.org/abs/2612.10226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Open-source, no-code AI for triage of paranasal sinus CT: external validation for worklist prioritization](https://doi.org/10.1186/s43055-026-01924-8) | 2026 | The Egyptian Journal of Radiology and Nuclear Medicine | — | — | Metadata verified | metadata_api |
 | [Open-Source Reproduction and Explainability Analysis of Corrective Retrieval Augmented Generation](https://arxiv.org/abs/2603.16169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Operation-aware Multimodal Clinical Decision Support System for ICU Discharge Risk Assessment](https://arxiv.org/abs/2611.11960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -66,7 +69,7 @@
 | [Predicting Deep Neural Network Training Outcomes from Early Training Telemetry](https://arxiv.org/abs/2608.03709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting Steel Fatigue Life from Micrographs Using Physics-Informed Deep Learning](https://arxiv.org/abs/2607.28695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting Therapeutic Outcome via Aligning Patient-Specific Knowledge Graph and Gene-Level Perturbation Representations](https://arxiv.org/abs/2607.04557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prediction-Oriented Transfer Learning for Survival Analysis](https://arxiv.org/abs/2603.11465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prediction-Oriented Transfer Learning for Survival Analysis](https://doi.org/10.1093/biomtc/ujag209) | 2026 | Biometrics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Predictive degradation of CNNs with transfer learning under environmental variability in wheat leaf images: A systematic review](https://doi.org/10.5281/zenodo.25028687) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Preferences Order, Ratings Anchor: From Fused Expert Aesthetic Ground Truth to Self-Distillation](https://arxiv.org/abs/2605.19776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PreFeR: Preservation-aware Feature Refinement for Partially Relevant Video Retrieval](https://arxiv.org/abs/2612.06996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -74,8 +77,7 @@
 | [Pre-trained Encoders for Global Child Development: Transfer Learning Enables Deployment in Data-Scarce Settings](https://arxiv.org/abs/2601.20987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pre-training Enables Extraordinary All-optical Image Denoising](https://arxiv.org/abs/2605.07810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRG-GDRNet: Physics- and Reliability-Guided Monocular Spacecraft 6D Pose Estimation across Hardware-in-the-Loop Domain Gaps](https://arxiv.org/abs/2612.07141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PRIMA: Pose Refined Inductive Motion Adapter for Zero Shot Social Bodily Behavior Recognition](https://doi.org/10.1145/3767308.3835063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prior-Guided Implicit Neural Representations for Single-Subject Diffusion MRI Super-Resolution](https://arxiv.org/abs/2609.00981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PRIMA: Pose Refined Inductive Motion Adapter for Zero Shot Social Bodily Behavior Recognition](https://doi.org/10.1145/3767308.3835063) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Probabilistic Contrastive Pretraining for Multi-task ADME Property Prediction](https://arxiv.org/abs/2606.11508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probabilistic Geometric Alignment via Bayesian Latent Transport for Domain-Adaptive Foundation Models](https://arxiv.org/abs/2603.23783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probe Generalization as Subspace Selection for OOD Deception Detection](https://arxiv.org/abs/2609.02893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -85,16 +87,16 @@
 | [PTL-PINNs: Perturbation-Guided Transfer Learning with Physics- Informed Neural Networks for Nonlinear Systems](https://arxiv.org/abs/2601.12093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Public Machine Learning Solver Framework for Novices in the Machine Learning Domain](https://arxiv.org/abs/2606.08212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PYTHIA, a transferable machine learning framework for simultaneous defect and adsorption site optimization](https://arxiv.org/abs/2610.31539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Q-DIVER: Integrated Quantum Transfer Learning and Differentiable Quantum Architecture Search with EEG Data](https://arxiv.org/abs/2603.28122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Q-DIVER: Integrated Quantum Transfer Learning and Differentiable Quantum Architecture Search with EEG Data](https://doi.org/10.1109/qcnc69040.2026.00147) | 2026 | International Conference on Quantum Communications, Networking, and Computing (QCNC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [QSTAR: Quantum Selective Transfer with Adaptive Routing](https://arxiv.org/abs/2607.21411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quality Detection of Stored Potatoes via Transfer Learning: A CNN and Vision Transformer Approach](https://arxiv.org/abs/2601.00645) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying Explanation Consistency: The C-Score Metric for CAM-Based Explainability in Medical Image Classification](https://arxiv.org/abs/2604.08502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantifying Memorization and Privacy Risks in Genomic Language Models](https://arxiv.org/abs/2603.08913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantifying Memorization and Privacy Risks in Genomic Language Models](https://doi.org/10.1145/3807503.3819470) | 2026 | Proceedings of the 17th ACM International Conference on Bioinformatics, Computational Biology and Health Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quantifying Prior Dominance in RAG Systems](https://arxiv.org/abs/2606.23695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantitative Evaluation of the Severity of Posttraumatic Stress Disorder through Transfer Learning from Specific Phobia Data](https://arxiv.org/abs/2605.25933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantized Machine Learning Models for Medical Imaging in Low-Resource Healthcare Settings](https://arxiv.org/abs/2605.19207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantizing Intent: Cross-Domain Semantic IDs from Organic Activity for Industrial Ranking](https://arxiv.org/abs/2606.01396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum-Enhanced Learning Framework for Intelligent and AI-Native 6G Wireless Networks](https://arxiv.org/abs/2609.06814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum-Enhanced Learning Framework for Intelligent and AI-Native 6G Wireless Networks](https://doi.org/10.1109/mcom.001.2500736) | 2026 | IEEE Communications Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quantum-enhanced satellite image classification](https://arxiv.org/abs/2602.18350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum machine learning interatomic potential: Application of variational quantum algorithm](https://arxiv.org/abs/2607.27841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Model Parallelism for MRI-Based Classification of Alzheimer&#x27;s Disease Stages](https://arxiv.org/abs/2602.00128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -104,12 +106,10 @@
 | [RAAR: Retrieval Augmented Agentic Reasoning for Cross-Domain Misinformation Detection](https://arxiv.org/abs/2601.04853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rabies diagnosis in low-data settings: A comparative study on the impact of data augmentation and transfer learning](https://doi.org/10.1109/icmi68585.2026.11539811) | 2026 | IEEE 5th International Conference on Computing and Machine Intelligence (ICMI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RADAR: Relative Angular Divergence Across Representations](https://arxiv.org/abs/2605.23028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RAFL: Generalizable Sim-to-Real of Soft Robots with Residual Acceleration Field Learning](https://arxiv.org/abs/2603.22039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RCAP: Robust, Class-Aware, Probabilistic Dynamic Dataset Pruning](https://arxiv.org/abs/2606.11761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Face Emotion Recognition Using Fine-Tuned ResNet18 on FER2013 Dataset with Webcam Integration](https://doi.org/10.25258/ijddt.16.79s.70) | 2026 | International Journal of Drug Delivery Technology | — | — | Conflict | metadata_api |
 | [Real-world and simulated thermal data from 960 residential multi-zone buildings in Central Europe](https://arxiv.org/abs/2606.01994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [REATS: LLM Reasoning-based Ensemble Learning for Adaptive Time Series Forecasting](https://arxiv.org/abs/2608.10149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Re-calibrated Contrastive Loss for Transformation-Aware Prompt Conditioning in Vision-Language Models](https://arxiv.org/abs/2609.06967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RECaST-Surv: A Calibrated Borrowing Method for Survival Endpoints in Unequal Randomized Trials](https://arxiv.org/abs/2609.19109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReCoG: Relative Node Contexts for Multi-Domain Graph Pre-training](https://arxiv.org/abs/2611.01753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reconstructing firm-level production networks through cross-country transfer learning](https://arxiv.org/abs/2612.01820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

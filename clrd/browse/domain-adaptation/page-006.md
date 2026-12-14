@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Motus2: A Self-Evolving General World Model for Dexterous Manipulation](https://arxiv.org/abs/2608.30237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Move What Matters: Parameter-Efficient Domain Adaptation via Optimal Transport Flow for Collaborative Perception](https://arxiv.org/abs/2602.11565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Moving beyond spatial and random cross-validation in environmental modelling: a call for prediction-domain adaptive evaluation](https://doi.org/10.1002/ecog.08938) | 2026 | Ecography | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multiaccuracy as an Error Benchmark for Learning with Distribution Shift](https://arxiv.org/abs/2611.19701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -101,7 +102,7 @@
 | [Pre-training, Reasoning, Benchmarking: X-ray Report Generation on CheXpert Plus Dataset](https://arxiv.org/abs/2610.08813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pretrain-to-alignment learning paradigm to improve geophysical AI applicability under scarce field labels and synthetic-to-field gaps: A case study of relative geologic time estimation in global shelf-edge clinothems](https://arxiv.org/abs/2605.16783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRISM: Prioritized Channel Importance with Semi-supervised Domain Adaptation for Cross-Subject EEG Emotion Recognition](https://arxiv.org/abs/2607.00358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Privacy-Aware 5G Traffic Classification: A Few-Shot RAN Telemetry Framework](https://arxiv.org/abs/2611.34947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Privacy-Aware 5G Traffic Classification: A Few-Shot RAN Telemetry Framework](https://doi.org/10.1109/icccn69946.2026.11663021) | 2026 | 35th International Conference on Computer Communications and Networks (ICCCN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Privacy-Preserving Object Detection for Vision Transformer-Based Models](https://arxiv.org/abs/2608.20712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probabilistic Geometric Alignment via Bayesian Latent Transport for Domain-Adaptive Foundation Models](https://arxiv.org/abs/2603.23783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probing Non-Equilibrium Grain Boundary Dynamics with XPCS and Domain-Adaptive Machine Learning](https://arxiv.org/abs/2605.12194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -114,7 +115,7 @@
 | [Prune the Leaky Neurons: Mitigating Private Data Leakage in Fine-Tuned LLMs via Joint-Embedding-Guided Pruning](https://arxiv.org/abs/2610.22792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pseudo-Labeling for Unsupervised Domain Adaptation with Kernel GLMs](https://arxiv.org/abs/2603.19422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Punctuated Equilibria in Artificial Intelligence: The Institutional Scaling Law and the Speciation of Sovereign AI](https://arxiv.org/abs/2603.14664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PVminer: A Domain-Specific Tool to Detect the Patient Voice in Patient Generated Data](https://arxiv.org/abs/2602.21165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PVminer: A Domain-Specific Tool to Detect the Patient Voice in Patient Generated Data](https://doi.org/10.1038/s41598-026-72916-x) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [QD-PCQA: Quality-Aware Domain Adaptation for Point Cloud Quality Assessment](https://arxiv.org/abs/2603.03726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantifying geographic domain shift to decouple the geospatial transferability of human mobility flow generation models](https://doi.org/10.1080/24694452.2026.2733292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QU-NLP at QIAS 2026: Multi-Stage QLoRA Fine-Tuning for Arabic Islamic Inheritance Reasoning](https://doi.org/10.63317/2xw2ocj47xav) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -130,7 +131,7 @@
 | [RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs](https://arxiv.org/abs/2612.08801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RailSyn: Diagnosis-Guided Image Generation for Traceable Data Completion in Railway Foreign Object Detection](https://arxiv.org/abs/2608.30709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAN-JEPA: An Action-Conditioned World Model for Energy-efficient Mobile Network Control](https://arxiv.org/abs/2610.17584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ranking-Guided Semi-Supervised Domain Adaptation for Severity Classification](https://arxiv.org/abs/2604.01834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ranking-Guided Semi-Supervised Domain Adaptation for Severity Classification](https://doi.org/10.1109/isbi61048.2026.11515505) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ranking-PE: Ranking-Aware Prompt Evolution for Clinical Vision-Language Models](https://arxiv.org/abs/2609.40361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reading Anxiety or Reading the Label? Comparing Fine-Tuned and Frontier Models for Anxiety Detection on Social Media](https://arxiv.org/abs/2609.20847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reasoning-Guided Grounding: Elevating Video Anomaly Detection through Multimodal Large Language Models](https://arxiv.org/abs/2605.02912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -142,7 +143,6 @@
 | [REED: Post-Training Representation Editing for Cross-Domain Linguistic Steganalysis](https://arxiv.org/abs/2605.28298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reference-Free Singing Pitch Correction via Music-Constrained Sequence Editing](https://arxiv.org/abs/2610.11524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReFilter: Improving Robustness of Retrieval-Augmented Generation via Gated Filter](https://arxiv.org/abs/2602.12709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Refining Pseudo-Audio Prompts with Speech-Text Alignment for Text-Only Domain Adaptation in LLM-Based ASR](https://arxiv.org/abs/2605.14340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RegGuard: AI-Powered Retrieval-Enhanced Assistant for Pharmaceutical Regulatory Compliance](https://arxiv.org/abs/2601.17826) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regularized Transport Weights: A Principled Approach for Active Domain Adaptation](https://arxiv.org/abs/2611.39072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforced Curriculum Pre-Alignment for Domain-Adaptive VLMs](https://arxiv.org/abs/2602.10740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

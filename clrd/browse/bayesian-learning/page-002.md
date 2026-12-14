@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Collective Variational Principle Unifying Bayesian Inference, Game Theory, and Thermodynamics](https://arxiv.org/abs/2604.27942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Comprehensive Bayesian Approach to Entity Resolution for Data with Multiple Truths](https://arxiv.org/abs/2608.20601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cross-Domain Simulator and Benchmark for Uncertainty Quantification in Global 21-cm Inference](https://arxiv.org/abs/2611.30444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active Inference as the Test-Time Scaling Law for Physical AI Agents](https://arxiv.org/abs/2606.22813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Inferring Neural Activity Changes under Recording Uncertainty with Transformers and Variational Inference](https://arxiv.org/abs/2611.24767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Geometry of Message Passing](https://arxiv.org/abs/2608.15922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Theory, Inference, and Learning Algorithms (MacKay, 2003): summary, key models and critical review](https://doi.org/10.5281/zenodo.24976707) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Input-driven analysis in predicting nuclear charge radii using Monte Carlo dropout Bayesian neural network](https://arxiv.org/abs/2606.22937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

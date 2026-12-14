@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EvtGraph: Event-Adaptive Compression for Sparse Temporal Graph Learning in Multimodal Time Series](https://arxiv.org/abs/2608.04368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exact Graph Learning via Integer Programming](https://arxiv.org/abs/2601.20589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exact Rank-Space KL Projection for Shared-Marginal Low-Rank Factors: Application to Doubly Stochastic Clustering](https://arxiv.org/abs/2608.08642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exascale Multi-Task Graph Foundation Models for Imbalanced, Multi-Fidelity Atomistic Data](https://arxiv.org/abs/2604.15380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ExCellRep: Explicit Cellular Representations for Biologically Grounded Molecular Prediction from Histology](https://arxiv.org/abs/2612.06177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Experimentally Grounded Machine Learning of PrecursorSurface-Reactant Chemistry in Atomic Layer Deposition](https://arxiv.org/abs/2611.10024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable AI for Jet Tagging: A Comparative Study of GNNExplainer, GNNShap, and GradCAM for Jet Tagging in the Lund Jet Plane](https://arxiv.org/abs/2604.25885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Fuzzy GNNs for Leak Detection in Water Distribution Networks](https://arxiv.org/abs/2601.03062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [GPlaceRL: An Open-Source Graph Reinforcement Learning Framework for Detailed Placement](https://arxiv.org/abs/2610.06489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GQD-AdsNet: Graph Neural Networks Unlock Rapid Exploration of Transition Metal Adsorption on Graphene Quantum Dots](https://arxiv.org/abs/2607.18591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraCo: A Unified Toolkit of Graph Coarsening Algorithms and Metrics](https://arxiv.org/abs/2611.01200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Grad2Fair: A Gradient-driven Approach for Graph Fairness without Demographics](https://arxiv.org/abs/2607.14705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraD-IBD: Graph Representation Learning from Diagnosis Trajectories for Early Detection of Inflammatory Bowel Disease](https://arxiv.org/abs/2605.27799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradient-based Graph Structure Optimisation for Research Networks](https://arxiv.org/abs/2612.04368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GRAFT: Auditing Graph Neural Networks via Global Feature Attribution](https://arxiv.org/abs/2605.03377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GRAFT: Biological Graph and Hypergraph Benchmarks for Linked Gene Expression and Phenotypic Trait Prediction in Arabidopsis thaliana](https://arxiv.org/abs/2606.27413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,7 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Prior-Guided Implicit Neural Representations for Single-Subject Diffusion MRI Super-Resolution](https://doi.org/10.5244/c.40.161) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [QINA: Quantum-Inspired Nonlinear Adapters for Pretrained Vision Models](https://doi.org/10.5244/c.40.311) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [RAFL: Generalizable Sim-to-Real of Soft Robots with Residual Acceleration Field Learning](https://doi.org/10.1109/iros61738.2026.11777071) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Re-calibrated Contrastive Loss for Transformation-Aware Prompt Conditioning in Vision-Language Models](https://doi.org/10.5244/c.40.187) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Subnetwork-Lossless Robust Watermarking for Hostile Theft Attacks in Deep Transfer Learning Models](https://doi.org/10.1109/tdsc.2022.3194704) | 2026 | IEEE Transactions on Dependable and Secure Computing | A | — | Metadata verified | metadata_api |
 | [Toward Zero-Shot Point Cloud Registration Across Diverse Scales, Scenes, and Sensor Setups](https://doi.org/10.1109/tpami.2026.3722524) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VISTA: Visually Guided Acoustic Transfer Filtering for 360-Degree Video-to-Spatial-Audio Generation](https://doi.org/10.1109/tpami.2026.3761821) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [Beat-ssl: Capturing Local ECG Morphology through Heartbeat-level Contrastive Learning with Soft Targets](https://doi.org/10.1109/isbi61048.2026.11515777) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bee Detection and Tracking at Hive Entrance using YOLO11 and ByteTrack](https://arxiv.org/abs/2608.23213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Deep Learning and Vision Foundation Models for Atypical vs. Normal Mitosis Classification with Cross-Dataset Evaluation](https://doi.org/10.59275/j.melba.2026-6c1g) | 2026 | Machine Learning for Biomedical Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Benchmarking for Practice: Few-Shot Time-Series Crop-Type Classification on the EuroCropsML Dataset](https://doi.org/10.1016/j.ophoto.2026.100117) | 2026 | ISPRS Open Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Benchmarking Foundation Models and Parameter-Efficient Fine-Tuning for Prognosis Prediction in Medical Imaging](https://doi.org/10.1016/j.cmpb.2025.109196) | 2026 | Computer Methods and Programs in Biomedicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Benchmarking Multi-fidelity Neural Operators on Complex PDE Problems with Non-trivial Fidelity Differences](https://arxiv.org/abs/2608.04708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,9 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [LLMs meet Federated Learning for Scalable and Secure IoT Management](https://arxiv.org/abs/2504.16032) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Local Data Quantity-Aware Weighted Averaging for Federated Learning with Dishonest Clients](https://arxiv.org/abs/2504.12577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LoGoFair: Post-Processing for Local and Global Fairness in Federated Learning](https://arxiv.org/abs/2503.17231) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Look Back for More: Harnessing Historical Sequential Updates for Personalized Federated Adapter Tuning](https://arxiv.org/abs/2501.01653) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lossless Privacy-Preserving Aggregation for Decentralized Federated Learning](https://arxiv.org/abs/2501.04409) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAB-Based Channel Scheduling for Asynchronous Federated Learning in Non-Stationary Environments](https://arxiv.org/abs/2503.01324) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -81,6 +78,7 @@
 | [PM-MOE: Mixture of Experts on Private Model Parameters for Personalized Federated Learning](https://doi.org/10.1145/3696410.3714561) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Poisoning Attacks and Defenses to Federated Unlearning](https://arxiv.org/abs/2501.17396) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [POPri: Private Federated Learning using Preference-Optimized Synthetic Data](https://arxiv.org/abs/2504.16438) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Potentials and Pitfalls of Applying Federated Learning in Hardware Assurance](https://doi.org/10.31399/asm.cp.istfa2025p0302) | 2025 | International Symposium for Testing and Failure Analysis | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Power-Efficient Over-the-Air Aggregation with Receive Beamforming for Federated Learning](https://arxiv.org/abs/2501.18058) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PQBFL: A Post-Quantum Blockchain-based Protocol for Federated Learning](https://arxiv.org/abs/2502.14464) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Practical Federated Learning without a Server](https://doi.org/10.1145/3721146.3721938) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -101,11 +99,13 @@
 | [Privacy Protection in Prosumer Energy Management Based on Federated Learning](https://arxiv.org/abs/2503.06455) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Privacy Risks in Health Big Data: A Systematic Literature Review](https://arxiv.org/abs/2502.03811) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Private Federated Learning In Real World Application -- A Case Study](https://arxiv.org/abs/2502.04565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PrivEraserVerify: Efficient, Private, and Verifiable Federated Unlearning](https://doi.org/10.1109/iccit68739.2025.11491311) | 2025 | 28th International Conference on Computer and Information Technology (ICCIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ProFed: a Benchmark for Proximity-based non-IID Federated Learning](https://arxiv.org/abs/2503.20618) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Proof-of-Data: A Consensus Protocol for Collaborative Intelligence](https://arxiv.org/abs/2501.02971) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototype-based Heterogeneous Federated Learning for Blade Icing Detection in Wind Turbines with Class Imbalanced Data](https://arxiv.org/abs/2503.08325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Provable Reduction in Communication Rounds for Non-Smooth Convex Federated Learning](https://arxiv.org/abs/2503.21627) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QFAL: Quantum Federated Adversarial Learning](https://arxiv.org/abs/2502.21171) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QFed: Parameter-Compact Quantum-Classical Federated Learning](https://doi.org/10.1109/mecom67453.2025.11439468) | 2025 | IEEE Middle East Conference on Communications and Networking (MECOM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [QualBench: Benchmarking Chinese LLMs with Localized Professional Qualifications for Vertical Domain Evaluation](https://arxiv.org/abs/2505.05225) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantized Analog Beamforming Enabled Multi-task Federated Learning Over-the-air](https://arxiv.org/abs/2503.17649) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum-Evolutionary Neural Networks for Multi-Agent Federated Learning](https://arxiv.org/abs/2505.15836) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

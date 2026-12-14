@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Input-driven analysis in predicting nuclear charge radii using Monte Carlo dropout Bayesian neural network](https://arxiv.org/abs/2606.22937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instance-Adaptive Parametrization for Amortized Variational Inference](https://arxiv.org/abs/2604.06796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Latent Block Models into Variational Autoencoders for Disentangled Representation Learning](https://arxiv.org/abs/2611.20253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Iterative HOMER with uncertainties](https://doi.org/10.21468/scipostphys.20.2.042) | 2026 | SciPost Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -83,19 +84,18 @@
 | [PiVoT: A Variational Solution for Real-time Large-scale Multi-object Detection and Tracking under Heavy Clutter](https://arxiv.org/abs/2607.13891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Posterior Contraction Rates for Sparse Kolmogorov-Arnold Networks in Anisotropic Besov Spaces](https://arxiv.org/abs/2605.11652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PowerModels-ACOPF-AI: On-the-Fly Machine Learning Approach for Solving AC Optimal Power Flow Integrating Renewable Energy Sources](https://arxiv.org/abs/2609.19360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Precise and Rapid Parameter Inference of Kilonova with Conditional Variational Autoencoder](https://arxiv.org/abs/2605.17377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Precise and Rapid Parameter Inference of Kilonova with Conditional Variational Autoencoder](https://doi.org/10.1088/1538-3873/ae6e6f) | 2026 | Publications of the Astronomical Society of the Pacific | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Predictive variational inference for flexible regression models](https://arxiv.org/abs/2602.22582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prior Choice and the Cold Posterior Effect in Practical Bayesian Neural Networks](https://arxiv.org/abs/2611.38844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probabilistic adjustment of seasonal forecasts using cVAE with a non-parametric decoder: A case study of Arctic sea ice predictions](https://arxiv.org/abs/2605.29172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probabilistic Federated Learning on Uncertain and Heterogeneous Data with Model Personalization](https://doi.org/10.1109/tetci.2026.3683744) | 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Probabilistic Forecasting of Norwegian Wind Power Generation Two Days Ahead](https://doi.org/10.5617/nmi.13614) | 2026 | Nordic Machine Intelligence | — | — | Metadata verified | metadata_api |
 | [Probabilistic Memory for Trustworthy Edge Intelligence](https://arxiv.org/abs/2607.02465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Probabilistic Stellar Mass and Radius Estimation with Bayesian Hierarchical Stacking](https://arxiv.org/abs/2610.37968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Probabilistic Stellar Mass and Radius Estimation with Bayesian Hierarchical Stacking](https://doi.org/10.1051/0004-6361/202661363) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Probabilistic Time Series Prediction of Wireless Signal Strength using Bayesian Neural Networks](https://doi.org/10.14445/23488549/ijece-v13i11p118) | 2026 | International Journal of Electronics and Communication Engineering | — | — | Metadata verified | metadata_api |
 | [Probability-Flow Distillation: Distribution Matching in Parameter Space](https://arxiv.org/abs/2605.09071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PUNCH: Physics-informed Uncertainty-aware Network for Coronary Hemodynamics](https://arxiv.org/abs/2601.17192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PYPM-GGD: Pitman-Yor Process Mixture with Generalized Gaussian Density using ADAM](https://arxiv.org/abs/2607.24583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantized Probabilistic AI for Gear Fault Diagnosis in Motor Drives](https://arxiv.org/abs/2605.05032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantized Probabilistic AI for Gear Fault Diagnosis in Motor Drives](https://doi.org/10.23919/ipec-nagasaki2026-ec64663.2026.11596624) | 2026 | International Power Electronics Conference (IPEC-Nagasaki  - ECCE Asia) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quantum-Inspired Score-Based Variational Inference](https://arxiv.org/abs/2609.39164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Measurement Statistics as Bayesian Uncertainty Estimators for Physics-Constrained Learning](https://arxiv.org/abs/2604.10896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quasar photometric redshifts beyond the spectroscopic coverage: Uncertainty models and redshift distributions in the Kilo-Degree Survey DR5](https://arxiv.org/abs/2603.19882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

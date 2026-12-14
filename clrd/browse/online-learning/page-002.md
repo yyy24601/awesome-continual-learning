@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Smoothed Online Classification can be Harder than Batch Classification](https://proceedings.neurips.cc/paper_files/paper/2024/hash/7ddf0b49a46f57b8d7835e942c45f7fe-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Stabilizing Linear Passive-Aggressive Online Learning with Weighted Reservoir Sampling](https://proceedings.neurips.cc/paper_files/paper/2024/hash/38d88c3296eafb09d3971d091a19cf6b-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Stochastic Zeroth-Order Optimization under Strongly Convexity and Lipschitz Hessian: Minimax Sample Complexity](https://proceedings.neurips.cc/paper_files/paper/2024/hash/b444ad72520a5f5c467343be88e352ed-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Strategic Linear Contextual Bandits](https://proceedings.neurips.cc/paper_files/paper/2024/hash/d390199c28b467315b454789b6584f19-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [T4P: Test-Time Training of Trajectory Prediction via Masked Autoencoder and Actor-specific Token Memory](https://openaccess.thecvf.com/content/CVPR2024/html/Park_T4P_Test-Time_Training_of_Trajectory_Prediction_via_Masked_Autoencoder_and_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Computationally Tractable Robust Nonlinear Model Predictive Control using DC Programming](https://arxiv.org/abs/2602.01164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compute-Aware Submodular Online Learning in Open Multi-Agent Systems](https://arxiv.org/abs/2611.34211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confidence-driven lightweight adaptive online deep learning for IoT intrusion detection](https://doi.org/10.1007/s44595-026-00001-9) | 2026 | Discover Telecommunications | — | — | Metadata verified | metadata_api |
-| [Conformal Prediction Algorithms for Time Series Forecasting: Methods and Benchmarking](https://arxiv.org/abs/2601.18509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conic-Lifting for Learning-rate-free Convex Optimization](https://arxiv.org/abs/2610.39531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

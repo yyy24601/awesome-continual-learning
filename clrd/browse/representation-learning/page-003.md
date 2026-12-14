@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Any-to-All MRI Synthesis: A Unified Foundation Model for Nasopharyngeal Carcinoma and Its Downstream Applications](https://arxiv.org/abs/2602.08822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Partially Supervised Latent-Space Variational Autoencoder for Generating Neutron Star Equations of State](https://doi.org/10.1088/2632-2153/aea51c) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Physically-Grounded Attack and Adaptive Defense Framework for Real-World Low-Light Image Enhancement](https://arxiv.org/abs/2603.14304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A point-based residual Kolmogorov-Arnold network for haemodynamic parameter prediction under variable inflow conditions](https://arxiv.org/abs/2611.39467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Application Research of a Deep Learning Model Integrating CycleGAN and YOLO in PCB Infrared Defect Detection](https://arxiv.org/abs/2601.00237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Applications of temporal graph learning for predicting the dynamics of biological systems](https://arxiv.org/abs/2605.28659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Approximate Imitation Learning for Event-based Quadrotor Flight in Cluttered Environments](https://arxiv.org/abs/2603.07578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ArcGate: Adaptive Arctangent Gated Activation](https://arxiv.org/abs/2605.14518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Archetypal Graph Generative Models: Explainable and Identifiable Communities via Anchor-Dominant Convex Hulls](https://arxiv.org/abs/2602.21342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Are Emotions Arranged in a Circle? Geometric Analysis of Emotion Representations via Hyperspherical Contrastive Learning](https://arxiv.org/abs/2601.06575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are UFOs Real? Introducing Unified Factored Organizers](https://arxiv.org/abs/2611.11862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Review of Loss Functions in Deep Learning with Emphasis on Mathematical Properties, Optimisation Dynamics and Generalisation](https://doi.org/10.5281/zenodo.25036006) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [ARMA-C3: A Contrastive ARMA Convolutional Framework for Unsupervised and Semi-supervised Classification](https://arxiv.org/abs/2605.25657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Collision-Aware Vision-Language Learning for End-to-End Driving with Multimodal Infraction Datasets](https://arxiv.org/abs/2603.25946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Combating Spurious Correlations in Graph Interpretability via Self-Reflection](https://arxiv.org/abs/2601.11021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Combating Visual Neglect and Semantic Drift in Large Multimodal Models for Enhanced Cross-Modal Retrieval](https://arxiv.org/abs/2604.25273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Combined Dictionary Unfolding Network with Gradient-Adaptive Fidelity for Transferable Multi-Source Fusion](https://arxiv.org/abs/2605.00461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoMeT-Net: Consensus Memory Template Network for Real-time Traffic Anomaly Detection](https://doi.org/10.1109/secon68281.2026.11579101) | 2026 | 22nd Annual IEEE International Conference on Sensing, Communication, and Networking (SECON) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CommJEPA: When Predictive Representation Learning Meets Wireless Intelligence](https://arxiv.org/abs/2611.14961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Common Principal Component Networks for Domain Generalization](https://arxiv.org/abs/2605.05136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient Federated Learning of Latent Patient Representations from Multi-Institutional EHRs](https://arxiv.org/abs/2611.27900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Community-Level Modeling of Gyral Folding Patterns for Robust and Anatomically Informed Individualized Brain Mapping](https://doi.org/10.1016/j.neuroimage.2026.122037) | 2026 | NeuroImage | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CoMNet: A MedNeXt-CorrDiff Framework for Multi-Site Brain Tumor Segmentation](https://arxiv.org/abs/2606.15305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compatible by Construction: Bottom-Up Nonlinear Model Reduction without Interface Bases](https://arxiv.org/abs/2611.17773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Complement Submodular Information Measures for Balanced and Robust Data Selection](https://arxiv.org/abs/2605.24779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compression Tells Intelligence: Visual Coding, Visual Token Technology, and the Unification](https://arxiv.org/abs/2601.20742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

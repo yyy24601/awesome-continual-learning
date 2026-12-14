@@ -4,9 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GPUSimBench: Towards Scalable and Reliable GPU-Accelerated Simulators in Embodied AI](https://doi.org/10.1109/iros61738.2026.11777149) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GraphBEV++: Multi-Modal Feature Alignment for Autonomous Driving](https://doi.org/10.1007/s11263-026-03065-x) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HumAIN: Human-Aware Implicit Social Robot Navigation](https://doi.org/10.1109/iros61738.2026.11776430) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Resolution Alignment for Voxel Sparsity in Camera-Based 3D Semantic Scene Completion](https://doi.org/10.1109/tip.2026.3660576) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [OFERA: Blendshape-driven 3D Gaussian Control for Occluded Facial Expression to Realistic Avatars in VR](https://doi.org/10.1109/tvcg.2026.3680590) | 2026 | IEEE Transactions on Visualization and Computer Graphics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Preserving Geometric Integrity in Graph Prompting via Measure-Constrained Optimal Transport](https://doi.org/10.1109/tpami.2026.3757009) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [QuantSR+: Pushing the Limit of Quantized Image Super-Resolution Networks](https://doi.org/10.1109/tpami.2026.3697683) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-Supervised Trusted Dual Information Bottleneck for Multi-Modal Clustering](https://doi.org/10.1109/tip.2026.3757242) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | metadata_api |
 | [Target-Aware Data Augmentation (TADA) for Cross-Project Defect Prediction](https://doi.org/10.1145/3872431) | 2026 | ACM Transactions on Software Engineering and Methodology | A | — | Metadata verified | metadata_api |
 | [WACV 2021&#93; Zero-Shot Recognition via Optimal Transport&#91;&#91;pdf](https://openaccess.thecvf.com/content/WACV2021/papers/Wang_Zero-Shot_Recognition_via_Optimal_Transport_WACV_2021_paper.pdf) | Unknown | WACV | — | A | Candidate | publisher_url_hint |
@@ -200,7 +204,3 @@
 | [A universal support theorem for 1-Wasserstein optimal transport](https://arxiv.org/abs/2606.15249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoFFS: Adversarial Deformations for Facial Feminization Surgery Planning](https://arxiv.org/abs/2603.02288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoLumNet: Monotone Optimal Transport for Single-Shot Exposure Correction](https://arxiv.org/abs/2608.19860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automated BPMN Model Generation from Textual Process Descriptions: A Multi-Stage LLM-Driven Approach](https://doi.org/10.1109/syscon66367.2026.11503535) | 2026 | IEEE International Systems Conference (SysCon) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Auto-WHATMD : Automated Wasserstein-based High-dimensional feature extraction Analysis of Trajectories from Molecular Dynamics](https://arxiv.org/abs/2603.14414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A variational framework for variance reduction in lattice field theory](https://arxiv.org/abs/2609.28142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Variational Optimal Transport Operator on Incompressible Flow](https://arxiv.org/abs/2609.13729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
