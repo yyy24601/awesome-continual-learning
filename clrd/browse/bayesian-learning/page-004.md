@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Variational Dual-path Attention Network for CSI-Based Gesture Recognition](https://arxiv.org/abs/2601.13745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Free Energy Pivot Selection for Pivoted Cholesky](https://arxiv.org/abs/2606.01821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational inference and density estimation with non-negative tensor of hierarchical tucker format](https://arxiv.org/abs/2606.23949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference for Bayesian MIDAS Regression](https://arxiv.org/abs/2602.19610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference for Bird&#x27;s Eye View Segmentation in Autonomous Driving](https://arxiv.org/abs/2607.14710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference for Evidential Deep Learning](https://arxiv.org/abs/2605.26477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -16,12 +19,10 @@
 | [Variational inference via radial transport](https://arxiv.org/abs/2602.17525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational meta-learning inference for low dimensional neural system identification](https://arxiv.org/abs/2607.18965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Mixtures and Multi-Marginal Flow Matching: Advancing Statistical Inference with Biological Applications](https://arxiv.org/abs/2609.36911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Neural Belief Parameterizations for Robust Dexterous Grasping under Multimodal Uncertainty](https://arxiv.org/abs/2604.25897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational objectives for amortized Bayesian inference in inverse problems: The role of posterior conditioning](https://arxiv.org/abs/2609.25145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational predictive resampling](https://arxiv.org/abs/2605.11168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Proximal Policy Optimization](https://arxiv.org/abs/2606.08032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VaSST: Variational Inference for Symbolic Regression using Soft Symbolic Trees](https://arxiv.org/abs/2602.23561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VBGS-SLAM: Variational Bayesian Gaussian Splatting Simultaneous Localization and Mapping](https://arxiv.org/abs/2604.02696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VBO-MI: A Differentiable Black-Box Optimization Framework via Variational Mutual Information Estimation](https://arxiv.org/abs/2610.24491) | 2026 | TMLR | — | — | Metadata verified | metadata_api |
 | [Vectorized Bayesian Inference for Latent Dirichlet-Tree Allocation](https://arxiv.org/abs/2602.18795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vector Vine Copula Models for Multivariate Longitudinal Data](https://arxiv.org/abs/2609.19547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -29,7 +30,6 @@
 | [VIBES -- A Two-Stage Scalable Bayesian Uncertainty Quantification Framework: Application to a Biomass Valorization Process](https://arxiv.org/abs/2607.06743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VIDS-Seg: Towards Reliable Uncertainty Quantification in Pediatric Cardiac Ultrasound Segmentation](https://arxiv.org/abs/2608.10903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VRM: Teaching Reward Models to Understand Authentic Human Preferences](https://arxiv.org/abs/2603.04974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VSE: Variational state estimation of complex model-free process](https://arxiv.org/abs/2601.21887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Wasserstein Contraction of Coordinate Ascent Variational Inference](https://arxiv.org/abs/2605.30253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weak Limits and Phase Transitions in Variational Inference for Mixture Models](https://arxiv.org/abs/2612.16309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Weight-Space Programming for Materials Science](https://arxiv.org/abs/2611.22013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

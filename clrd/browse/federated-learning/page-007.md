@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Floe: Federated Specialization for Real-Time LLM-SLM Inference](https://arxiv.org/abs/2602.14302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FLoKD: Adaptive Knowledge Distillation for Federated Low-Rank LLM over Wireless Networks](https://arxiv.org/abs/2609.13580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flower Hub: A Reproducible Benchmarking Platform for Federated Learning in Simulation and Deployment](https://arxiv.org/abs/2608.25114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FL-PBM: Pre-Training Backdoor Mitigation for Federated Learning](https://arxiv.org/abs/2603.28673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLRSP: Privacy-Preserving Federated Learning Using Randomly Selected Model Parameters](https://doi.org/10.1108/atsip-01-2026-0004) | 2026 | APSIPA Transactions on Signal and Information Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FL-Sailer: Efficient and Privacy-Preserving Federated Learning for Scalable Single-Cell Epigenetic Data Analysis via Adaptive Sampling](https://arxiv.org/abs/2605.04519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fluid Antenna-Enabled Hybrid NOMA and AirFL Networks Under Imperfect CSI and SIC](https://arxiv.org/abs/2605.11273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [MUFFLe: Efficient Model Update Compression via Generalized Deduplication for Federated Learning](https://doi.org/10.1109/edge72783.2026.00036) | 2026 | IEEE International Conference on Edge Computing and Communications (EDGE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Agent Privacy Game in Federated Learning: A Unified Mean-Field View](https://arxiv.org/abs/2607.23029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi Agent Reinforcement Learning enhanced Federated Learning for Predicting Remaining Useful Lifetime](https://arxiv.org/abs/2611.31880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-center Medical Data Mining with FL-Net - A One-stop Shop for Federated Learning](https://arxiv.org/abs/2609.20650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MultiMental-IAS: A Multimodal Driver Mental State Analysis Dataset for Context-Aware Non-IID Evaluation](https://arxiv.org/abs/2611.02790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal data security and privacy challenges in AR/VR-enabled intelligent immersive systems](https://doi.org/10.1049/pbse031e_ch4) | 2026 | Unknown | — | — | Metadata verified | — |
-| [Multimodal Federated Learning under Dual-Axis Modality Missingness](https://arxiv.org/abs/2608.09240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

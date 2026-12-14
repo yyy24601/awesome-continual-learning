@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HKD-ACPA: Heterogeneous Knowledge Distillation Adversarial Cyber-Physical Attacks in Power Grids](https://arxiv.org/abs/2611.29418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HME-PFD: Heterogeneous Mixture-of-Experts Privileged Feature Distillation](https://arxiv.org/abs/2611.29094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HOPE: Hessian-Optimized Structured Pruning of LLMs for Efficient Inference](https://openreview.net/forum?id=YlMvm5k5Vv) | 2026 | TMLR | — | — | Metadata verified | metadata_api |
+| [How Far Can Foundation Models Be Distilled for Efficient Jet Tagging?](https://arxiv.org/abs/2610.29439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Far Can Sub-3B Open Language Models Go in Zero-Shot Essay Scoring on an 8 GB Consumer GPU?](https://doi.org/10.22144/ctujoisd.2026.060) | 2026 | CTU Journal of Innovation and Sustainable Development | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [How Is Uncertainty Propagated in Knowledge Distillation?](https://arxiv.org/abs/2601.18909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Language Models Compress and Compare: Understanding Selection with Token Covariance Maps](https://arxiv.org/abs/2611.26874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Query Visibility Changes KV-Cache Compression Rankings: A Matched-Budget Audit](https://arxiv.org/abs/2607.11942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How to Choose Your Teacher for Fine Grained Image Recognition](https://arxiv.org/abs/2605.15689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HQP: Sensitivity-Aware Hybrid Quantization and Pruning for Ultra-Low-Latency Edge AI Inference](https://arxiv.org/abs/2602.06069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HSI Image Enhancement Classification Based on Knowledge Distillation: A Study on Forgetting](https://arxiv.org/abs/2603.20292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HumP-KD: A Hybrid Uncertainty-Aware Multi-Stage Progressive Knowledge Distillation Framework for Efficient Fire Classification](https://arxiv.org/abs/2606.14684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [MedThink: Enhancing Diagnostic Accuracy in Small Models via Teacher-Guided Reasoning Correction](https://arxiv.org/abs/2605.08094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedTimeQ: Query-guided fusion of time-series foundation models and LLMs for multi-lead ECG classification](https://arxiv.org/abs/2611.29690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meeting SLOs, Slashing Hours: Automated Enterprise LLM Optimization with OptiKIT](https://arxiv.org/abs/2601.20408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Memorization Dynamics in Knowledge Distillation for Language Models](https://arxiv.org/abs/2601.15394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Memory-Efficient EDA Denoising via Knowledge Distillation for Wearable IoT Under Severe Motion Artifacts and Underwater Conditions](https://arxiv.org/abs/2605.05246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Memory Efficient Tabular Foundation Models](https://arxiv.org/abs/2607.27546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Memory-Efficient Transfer Learning with Fading Side Networks via Masked Dual Path Distillation](https://arxiv.org/abs/2604.09088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MemReranker: Reasoning-Aware Reranking for Agent Memory Retrieval](https://arxiv.org/abs/2605.06132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MeSIF-Net: Multi-level cross-scale information fusion via knowledge distillation for low-resolution industrial surface defect detection](https://doi.org/10.1016/j.inffus.2026.104508) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
-| [Meta-Learning Guided Pruning for Few-Shot Plant Pathology on Edge Devices](https://arxiv.org/abs/2601.02353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MGVQ: Synergizing Multi-dimensional Sensitivity-Aware and Gradient-Hessian Fusion for Vector Quantization](https://arxiv.org/abs/2605.24019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mic-drop: Bridging device gaps in acoustic scene classification via unsupervised domain adaptation](https://arxiv.org/abs/2611.39158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

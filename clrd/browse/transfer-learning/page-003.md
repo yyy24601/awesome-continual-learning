@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Automated identification of ivory carvings using machine learning: A proof-of-concept approach to detecting the illegal wildlife trade](https://arxiv.org/abs/2610.33243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Automated Temporal Tracking of Post-Tornado Housing Recovery Using Street-View Imagery, Deep Learning, and GIS](https://doi.org/10.1016/j.rcns.2026.11.006) | 2026 | Resilient Cities and Structures | — | — | Metadata verified | metadata_api |
+| [Automatic Speech Recognition for Low-Resource Sinhala: A Critical Review of Methods, Challenges, and Future Directions](https://arxiv.org/abs/2610.05681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Autotuning T-PaiNN: Enabling Data-Efficient GNN Interatomic Potential Development via Classical-to-Quantum Transfer Learning](https://arxiv.org/abs/2603.24752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Auxiliary-Channel-Assisted Cross-Talk Noise Removal in LISA Pathfinder](https://doi.org/10.1103/x83z-4pn5) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [AVP-Pro: An Adaptive Multi-Modal Fusion and Contrastive Learning Approach for Comprehensive Two-Stage Antiviral Peptide Identification](https://arxiv.org/abs/2601.11028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Awareness of Technological Isomorphism: Integrating AI into Elementary Mathematics Teaching on Data and Prediction,A Case Study of the Compound Line Graph](https://arxiv.org/abs/2606.09598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Background Bias Assessment and Mitigation in Plant Disease Detection Using EfficientNet-B0 with Image Processing](https://doi.org/10.1109/cspa68262.2026.11517900) | 2026 | 22nd IEEE International Colloquium on Signal Processing &amp;amp;amp; Its Applications (CSPA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Backpropagation as a Nilpotent Linear System](https://arxiv.org/abs/2607.11289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backstepping-Guided Reinforcement Learning for Wide-Range Saint-Venant Canal Regulation](https://arxiv.org/abs/2608.20089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Diffusive Alignment of Heterogeneous Features for Visual Classification](https://doi.org/10.1145/3862739.3863225) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [Digital FAST: An AI-Driven Multimodal Framework for Rapid and Early Stroke Screening](https://doi.org/10.15625/1813-9663/24199) | 2026 | Journal of Computer Science and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Digital Image Forgery Detection Using Transfer Learning](https://arxiv.org/abs/2605.08167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Digital Twin-Conditioned RSS-Fingerprint Localization in Cell-Free Millimeter-Wave Networks](https://arxiv.org/abs/2610.20933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Digital Twin Enhanced Channel Twin for AI-Native CSI Inference: Generalizability and Scalability](https://arxiv.org/abs/2609.27017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Directional Noise-Domain Transfer in Data-Driven Diesel Engine Fault Diagnosis: A Cross-SNR Benchmark on the 3500-DEFault Database](https://doi.org/10.64808/engineeringperspective.2011517) | 2026 | Engineering Perspective | — | — | Metadata verified | metadata_api |
-| [DISC: Domain-Integrated Similarity Cost for Time-Series Dataset](https://arxiv.org/abs/2610.31288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discovery by Dreaming: Cross-Domain Recombination in Artificial Memory](https://arxiv.org/abs/2607.16256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discrete Bridges for Mutual Information Estimation](https://arxiv.org/abs/2602.08894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discriminant-Preserving Causal Riemannian Alignment for Zero-Calibration Online Motor Imagery Decoding](https://doi.org/10.21203/rs.3.rs-11912618/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |

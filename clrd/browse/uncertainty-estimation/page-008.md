@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RareCP: Regime-Aware Retrieval for Efficient Conformal Prediction](https://arxiv.org/abs/2605.08857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RCPT: Towards Reliable Confidence Post-Training in Object Detection](https://arxiv.org/abs/2612.05020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Real-Time Trustworthiness Scoring for LLM Structured Outputs and Data Extraction](https://arxiv.org/abs/2603.18014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reasoning in Two Dimensions: Quantifying Chain-of-Thought Faithfulness and Efficiency](https://arxiv.org/abs/2611.27100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reasoning Provenance for Autonomous AI Agents: Structured Behavioral Analytics Beyond State Checkpoints and Execution Traces](https://arxiv.org/abs/2603.21692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReCBM: Uncertainty-Gated Relational Reasoning for Concept Bottleneck Models](https://arxiv.org/abs/2608.10004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Recent advances in statistical methodology applied to the Hjort liver index time series (1859-2012) and associated influential factors](https://arxiv.org/abs/2605.14000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reconstructing and forecasting disease trajectories of patients with Alzheimer&#x27;s disease using routine data in resource-constrained settings](https://arxiv.org/abs/2606.07798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reconstructing Galactic Gravitational Potentials from Stellar Kinematics with Physics-Informed Neural Networks](https://arxiv.org/abs/2606.18386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reconstructing the depth of first interaction in extensive air showers from fluorescence detector profiles with a physics-motivated neural network](https://arxiv.org/abs/2611.30661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reconstruction of cosmic-ray direction and energy in radio arrays using deep ensemble graph neural networks](https://arxiv.org/abs/2602.23321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReDAct: Uncertainty-Aware Deferral for LLM Agents](https://arxiv.org/abs/2604.07036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReDiff: Reliability-Guided Diffusion for Trustworthy Ultra-Low-Field to High-Field MRI Synthesis](https://arxiv.org/abs/2603.11325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reflective Prompt Tuning through Language Model Function-Calling](https://arxiv.org/abs/2605.21781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost](https://arxiv.org/abs/2612.15802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RegimeFormer: A Large Protein Model of Global Perturbation Regimes](https://arxiv.org/abs/2608.26586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning over Predictive Distributions for LLM Regression](https://arxiv.org/abs/2605.20740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rejections Based on Predictive Uncertainty Enable Reliable Routine Soil Spectroscopy](https://arxiv.org/abs/2606.21179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Releasing Low-Carbon Concrete Mixes on Model Predictions: A Case Study of Miscalibration at the Selected Mix and of Release Protocols with a Guaranteed Failure Rate](https://arxiv.org/abs/2611.35497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [Supervised Learning of Functional Outcomes with Predictors at Different Scales: A Functional Gaussian Process Approach](https://arxiv.org/abs/2602.09351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SURE-CP: Support-Driven Calibration Sharing for Grouped Conformal Prediction with Extremely Data-Scarce Classes](https://arxiv.org/abs/2612.12149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SURE: Dual-Source Uncertainty-Aware Historical Memory for Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.03878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Surrogate Assisted Pedestrian Protection Design via a Foundation Model Orchestrated Workflow](https://arxiv.org/abs/2606.17577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Surrogate Modeling of Stochastic Simulators: A Review of Methods and Applications](https://arxiv.org/abs/2612.16168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SWARM-LLM: Collaborative Inference for Edge-based Small Language Models](https://doi.org/10.1109/vtc2026-spring68026.2026.11757728) | 2026 | IEEE 103rd Vehicular Technology Conference (VTC2026-Spring) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Synthetic Corruptions Understate Class-Wise Conformal Failures under Real Shift](https://arxiv.org/abs/2612.05740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Systematic selection of surrogate models for nonequilibrium chemistry](https://doi.org/10.1051/0004-6361/202658937) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [TabPFN Extensions for Interpretable Geotechnical Modelling](https://doi.org/10.1080/17499518.2026.2707500) | 2026 | Georisk: Assessment and Management of Risk for Engineered Systems and Geohazards | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Tailoring Teaching to Aptitude: Direction-Adaptive Self-Distillation for LLM Reasoning](https://arxiv.org/abs/2605.22263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Taming Perception Jitter: Uncertainty-Aware LiDAR Object Detection for Reliable Motion Classification](https://doi.org/10.1109/iv66570.2026.11623849) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Taming Tail Risk in Financial Markets: Conformal Calibration for Nonstationary Portfolio VaR](https://arxiv.org/abs/2602.03903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tangent-Plane Evidential Uncertainty in Active Learning for Magnetic Interatomic Potentials](https://doi.org/10.1103/9hcx-wmmm) | 2026 | Physical Review Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Target leakage, not model class, explains reported accuracy in survey-based cardiovascular screening: a leakage-tiered audit of glass-box and tabular foundation models](https://arxiv.org/abs/2609.11838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Target Trial Emulation with the R Package TTE: A Tutorial and Methodological Guide](https://arxiv.org/abs/2608.01625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task Aware Modulation Using Representation Learning for Upsaling of Terrestrial Carbon Fluxes](https://arxiv.org/abs/2603.09974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-Oriented Active Learning of Residual Dynamics for Model Predictive Path Integral Control](https://arxiv.org/abs/2609.19378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-Specific Multimodal Question Answering Agents via Confidence Calibration and Incremental Reasoning for QANTA 2026](https://arxiv.org/abs/2607.09623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Teacher Should Think Ahead: Adaptive Continuations for Reliable On-Policy Distillation](https://arxiv.org/abs/2609.22254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

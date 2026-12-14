@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning from Semantic Dictionaries: Discriminative Codebook Contrastive Learning for Unified Visual Representation and Generation](https://arxiv.org/abs/2605.25012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation](https://arxiv.org/abs/2612.13337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Language-Driven Sequence-Level Modal-Invariant Representations for Video-Based Visible-Infrared Person Re-Identification](https://arxiv.org/abs/2601.12062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Multi-Modal Trajectory Policies for Data-Efficient Robotic Manipulation](https://arxiv.org/abs/2606.01047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Physiology-Informed Vocal Spectrotemporal Representations for Speech Emotion Recognition](https://arxiv.org/abs/2602.13259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Rate Transfer and Feature Learning Across Depth for Constrained Spectral Optimizers: Complete Scion](https://arxiv.org/abs/2611.15291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Reconstructive Embeddings in Reproducing Kernel Hilbert Spaces via the Representer Theorem](https://doi.org/10.1109/ojcs.2026.3682462) | 2026 | IEEE Open Journal of the Computer Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Learning Representations from Incomplete EHR Data with Dual-Masked Autoencoding](https://arxiv.org/abs/2602.15159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Sparse Latent Predictive Foundation Model for Multimodal Neuroimaging](https://arxiv.org/abs/2606.14957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Stochastic Treatment Effects under Incremental Propensity Score Intervention](https://arxiv.org/abs/2612.11848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Subspace-Preserving Sparse Attention Graphs from Heterogeneous Multiview Data](https://arxiv.org/abs/2605.11881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning temporal embeddings from electronic health records of chronic kidney disease patients](https://arxiv.org/abs/2601.18675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Discover: A Generalized Framework for Raga Identification without Forgetting](https://doi.org/10.1109/ncc68160.2026.11478900) | 2026 | National Conference on Communications (NCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning to Solve Compositional Geometry Routing Problems](https://arxiv.org/abs/2605.18094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Test: Latent Representation Learning for Dynamic Instability Detection](https://arxiv.org/abs/2604.10967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [No Image, No Problem: End-to-End Multi-Task Cardiac Analysis from Undersampled k-Space](https://arxiv.org/abs/2603.09945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Noise-Aware Visual Representation Learning for Medical Visual Question Answering](https://arxiv.org/abs/2606.05535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Non-Contrastive Vision-Language Learning with Predictive Embedding Alignment](https://arxiv.org/abs/2602.00653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nonlinear Representation Learning in Deep Generative Models for Out-of-distribution Generation](https://arxiv.org/abs/2611.41411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nonlocal operator learning for fMRI encoding and decoding tasks](https://arxiv.org/abs/2605.20389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nonparametric Identification and Inference for Counterfactual Distributions with Confounding](https://arxiv.org/abs/2602.15916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Norm-Hierarchy Transitions in Representation Learning: When and Why Neural Networks Abandon Shortcuts](https://arxiv.org/abs/2603.07323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NTR: Neural Token Reconstruction for Scene Token Bottleneck in End-to-End Driving](https://arxiv.org/abs/2605.31116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Objective-Specific Privileged Bases via Full-Prefix Matryoshka Learning](https://arxiv.org/abs/2605.09160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OCCAM: Improved Single-Cell Representation Learning and Perturbation Effect Prediction](https://arxiv.org/abs/2611.21959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OCS: Orthographic Configuration Supervision and Residual Feature Enhancement for Tibetan Scene Text Recognition](https://doi.org/10.21203/rs.3.rs-11921544/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [ODELoRA: Training Low-Rank Adaptation by Solving Ordinary Differential Equations](https://arxiv.org/abs/2602.07479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Omni-3DEdit: Generalized Versatile 3D Editing in One-Pass](https://arxiv.org/abs/2603.17841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmniSpectra: A Unified Foundation Model for Universal Spectra Representation Learning](https://arxiv.org/abs/2601.15351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OmniStream: Mastering Perception, Reconstruction and Action in Continuous Streams](https://arxiv.org/abs/2603.12265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

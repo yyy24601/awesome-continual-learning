@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Lifelong Learning of End-to-end ASR](https://doi.org/10.21437/interspeech.2021-563) | 2021 | INTERSPEECH | B | A | Metadata verified | curated_label |
+| [Continual Learning for Neural Machine Translation](https://aclanthology.org/2021.naacl-main.310/) | 2021 | NAACL | B | A | Candidate | curated_label |
+| [ADER: Adaptively Distilled Exemplar Replay Towards Continual Learning for Session-based Recommendation](https://arxiv.org/abs/2007.12000) | 2020 | RecSys | B | A | Metadata verified | curated_label |
+| [Class-incremental Learning via Deep Model Consolidation](https://arxiv.org/abs/1903.07864) | 2020 | WACV | — | A | Metadata verified | curated_label |
+| [Continual Learning for Multi-Dialect Acoustic Models](https://doi.org/10.21437/interspeech.2020-1797) | 2020 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Continual Learning in Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2020-2962) | 2020 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Continual Learning Using Bayesian Neural Networks](https://arxiv.org/abs/1910.04112) | 2020 | TPAMI | A | — | Metadata verified | curated_label |
+| [Continual Representation Learning for Biometric Identification](https://arxiv.org/abs/2006.04455) | 2020 | WACV | — | A | Metadata verified | curated_label |
+| [GraphSAIL: Graph Structure Aware Incremental Learning for Recommender Systems](https://doi.org/10.1145/3340531.3412754) | 2020 | CIKM | B | A | Metadata verified | curated_label |
 | [Initial Classifier Weights Replay for Memoryless Class Incremental Learning](https://arxiv.org/abs/2008.13710) | 2020 | BMVC | C | A | Conflict | curated_label |
 | [Learning to Continually Learn](https://arxiv.org/abs/2002.09571) | 2020 | ECAI | B | A | Conflict | curated_label |
 | [Orthogonal Gradient Descent for Continual Learning](https://arxiv.org/abs/1910.07104) | 2020 | AISTATS | C | A | Metadata verified | curated_label |
@@ -195,12 +204,3 @@
 | [FSE: Continual Learning for Named Entity Recognition by Fast-Slow Experts](https://doi.org/10.1016/j.patrec.2026.07.027) | 2026 | Pattern Recognition Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Gated Adaptation for Continual Learning in Human Activity Recognition](https://doi.org/10.1109/jiot.2026.3717877) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Local Updates, Global Learning (LUGL): Playing Games with non-incremental Learners](https://doi.org/10.1109/tg.2026.3728111) | 2026 | IEEE Transactions on Games | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Long-term Power Grid Planning via Answer Set Programming](https://doi.org/10.1017/s1471068426100490) | 2026 | Theory and Practice of Logic Programming | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [MLFCIL: A Multi-Level Forgetting Mitigation Framework for Federated Class-Incremental Learning in LEO Satellites](https://doi.org/10.1109/jiot.2026.3738829) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Qalb: Largest State-of-the-Art Urdu Large Language Model for 230M Speakers with Systematic Continued Pre-training](https://doi.org/10.1145/3839365) | 2026 | ACM Transactions on Asian and Low-Resource Language Information Processing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Reducing catastrophic forgetting via gradient-based task organization in class-incremental learning](https://doi.org/10.1016/j.neucom.2026.134964) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
-| [Robust emotion recognition via bi-level self-supervised continual learning](https://arxiv.org/abs/2505.10575) | 2026 | Neurocomputing | C | — | Metadata verified | curated_label |
-| [TKRL: Targeted Knowledge Rectification Learning Against Teacher-Originated Defects in Domain Continual Segmentation](https://doi.org/10.1109/jbhi.2026.3656447) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Towards Open World Sound Event Detection](https://doi.org/10.1016/j.sigpro.2026.110707) | 2026 | Signal Processing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Towards Reliable Prediction: A Bayesian Continual Learning Approach for Clinical Time-Series Data](https://doi.org/10.1109/jbhi.2025.3598718) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
-| [Overcoming replay in Online Continual Self-Supervised Learning via multi-patch representations](https://www.sciencedirect.com/science/article/pii/S0262885626004002) | 2026 | Image and Vision Computing | C | — | Candidate | curated_label |

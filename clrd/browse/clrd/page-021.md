@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unlearning-based sliding window for continual learning under concept drift](https://arxiv.org/abs/2603.14484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Unleashing the Potential of Large Language Models: A Blueprint for Real-Time, Enterprise-Ready Deployments](https://doi.org/10.1109/mc.2026.3664470) | 2026 | Computer | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Unlocking Compositional Generalization in Continual Few-Shot Learning](https://arxiv.org/abs/2605.11710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Unlocking Patch-Level Features for CLIP-Based Class-Incremental Learning](https://arxiv.org/abs/2605.13835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Unlocking Positive Transfer in Incrementally Learning Surgical Instruments: A Self-reflection Hierarchical Prompt Framework](https://arxiv.org/abs/2604.02877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Unlocking Prototype Potential: An Efficient Tuning Framework for Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2602.05271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Unseen-Codebases-Domain Data Synthesis and Training Based on Code Graphs](https://arxiv.org/abs/2602.20799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -12,18 +16,15 @@
 | [Unsupervised Video Class-Incremental Learning via Deep Embedded Clustering Management](https://arxiv.org/abs/2601.14069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [UpgradeBench: A Decision-Centric Benchmark for Upgrading Fine-Tuned LLM Specialists](https://arxiv.org/abs/2608.20918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Use and Disuse: Intent-Structured Experience Consolidation for Memory and Learning in LLM Agents](https://arxiv.org/abs/2610.12124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Useful Learning Experiences: A Qualitative Study of Corporate Training in Brazilian Software Engineering](https://arxiv.org/abs/2604.05209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Useful Learning Experiences: A Qualitative Study of Corporate Training in Brazilian Software Engineering](https://doi.org/10.5753/sbes.2026.26496) | 2026 | Anais do XL Simpósio Brasileiro de Engenharia de Software (SBES ) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training](https://arxiv.org/abs/2612.05507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Value-Based Pre-Training With Downstream Feedback: Meta-Learn Your Pre-Training Objectives](https://arxiv.org/abs/2601.22108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Value Mirror Descent for Reinforcement Learning](https://arxiv.org/abs/2604.06039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Variance Restoration over Covariance Rank: Memory-Budgeted Analytic Continual Learning](https://arxiv.org/abs/2611.23040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [VBGS-SLAM: Variational Bayesian Gaussian Splatting Simultaneous Localization and Mapping](https://arxiv.org/abs/2604.02696) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Vector-Quantized World Model: Latent Feedback Motion Planning for Robot Manipulation](https://arxiv.org/abs/2610.25600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Venus-DefakerOne2: A Vision-Forensics Foundation Model with Broader Coverage](https://arxiv.org/abs/2610.37918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [VERDICT: Verifiable Evolving Reasoning with Directive-Informed Collegial Teams for Legal Judgment Prediction](https://arxiv.org/abs/2603.19306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Verify Less, Evolve More: Training Idea-Level Critics for Verification-Efficient ML Evolving Agents](https://arxiv.org/abs/2610.08993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Versatile On-device Adaptation at the Edge by Unifying Few-shot, Zero-shot, Continual, and In-context Learning](https://arxiv.org/abs/2607.29353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [VFA: Empowering Multilingual MLLMs via Vision-Free Adaptation](https://arxiv.org/abs/2608.26155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Video Prediction Policy 2: Predict Better, Act Better](https://arxiv.org/abs/2610.10270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [VIGIL: Verifier-Informed Gated Improvement Loop for Spreadsheet Question Answering](https://arxiv.org/abs/2610.04287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Vision-Language Agents Can Learn in Their Own Latent Worlds](https://arxiv.org/abs/2610.36925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -42,8 +43,7 @@
 | [Weak uniqueness and autonomous approximation for the SLE-reversible Weil-Petersson response diffusion](https://arxiv.org/abs/2611.04417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Weather-Conditioned Depth Anything](https://arxiv.org/abs/2609.04827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [WeightRec: Evolving Sequential Recommenders with LLM-Guided Weight Edits](https://arxiv.org/abs/2611.36398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [We Need a More Robust Classifier: Dual Causal Learning Empowers Domain-Incremental Time Series Classification](https://arxiv.org/abs/2601.10312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [What Does Layer-Importance Reveal About Transformers and State-Space Models?](https://arxiv.org/abs/2609.16537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [We Need a More Robust Classifier: Dual Causal Learning Empowers Domain-Incremental Time Series Classification](https://doi.org/10.1145/3774904.3792373) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [What Does Model Growth Really Add? Functional Capacity Beyond Parameter Count](https://arxiv.org/abs/2607.14571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement](https://arxiv.org/abs/2611.37168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [What Is the Influence of Task Order in Continual Learning? An Empirical Study and Order-Aware Evaluation for Motion Forecasting](https://arxiv.org/abs/2611.04309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

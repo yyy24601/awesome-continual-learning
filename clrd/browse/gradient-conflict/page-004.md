@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-objective financial optimization of residential hybrid PV–wind systems under time-varying tariffs](https://doi.org/10.6084/m9.figshare.35281036) | 2026 | Figshare | — | — | Conflict | metadata_api |
+| [Multi-objective financial optimization of residential hybrid PV–wind systems under time-varying tariffs](https://doi.org/10.1080/15567249.2026.2775445) | 2026 | Energy Sources Part B Economics Planning and Policy | — | — | Conflict | metadata_api |
 | [Multi-Objective Hierarchical Optimization with Large Language Models](https://arxiv.org/abs/2601.13892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-objective Integer Linear Programming approach for Automatic Software Cognitive Complexity Reduction](https://arxiv.org/abs/2601.21565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Kinodynamic Planning in Stochastic Environments](https://arxiv.org/abs/2607.19284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Stochastic set-valued optimization and its application to robust learning](https://arxiv.org/abs/2603.17691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning](https://arxiv.org/abs/2612.06289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Supervised Metric Regularization Through Alternating Optimization for Multi-Regime Physics-Informed Neural Networks](https://arxiv.org/abs/2602.09980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Supervised Semantic Differential for Cross-Cultural Concept Analysis: A Case Study of Human Affect](https://arxiv.org/abs/2605.28225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SURF: Steering the Scalarization Weight to Uniformly Traverse the Pareto Front](https://arxiv.org/abs/2605.20619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

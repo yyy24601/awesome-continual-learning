@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Contrastive Multi-View Representation Learning on Graphs](https://proceedings.mlr.press/v119/hassani20a.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Design Space for Graph Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/c5c3d4fe6b2cc463c7d7ecba17cc9de7-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [GNNGuard: Defending Graph Neural Networks against Adversarial Attacks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/690d83983a63aa1818423fd6edd3bfdb-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Graph Contrastive Learning with Augmentations](https://proceedings.neurips.cc/paper_files/paper/2020/hash/3fe230348e9a12c13120749e3f9fa4cd-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Graph Meta Learning via Local Subgraphs](https://proceedings.neurips.cc/paper_files/paper/2020/hash/412604be30f701b1b1e3124c252065e6-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Graph Structure of Neural Networks](https://proceedings.mlr.press/v119/you20b.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Handling Missing Data with Graph Representation Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/dc36f18a9a0a776671d4879cae69b551-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -153,6 +157,7 @@
 | [Scalable end-to-end multi-view clustering via adaptive bipartite graph learning](https://doi.org/10.1016/j.eswa.2026.135449) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Stochastic Sequential Decision Making over Expanding Networks with Graph Filtering](https://doi.org/10.1109/lsp.2026.3704060) | 2026 | IEEE Signal Processing Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Federated Long-Tailed Graph Learning: An Energy-Guided Dual Decoupling Approach](https://doi.org/10.1016/j.knosys.2026.116954) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TypeBandit: Type-Level Context Allocation and Reweighting for Effective Attribute Completion in Heterogeneous Graph Neural Networks](https://doi.org/10.1109/tbdata.2026.3725915) | 2026 | IEEE Transactions on Big Data | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [What Artificial Intelligence can do for High-Performance Computing systems?](https://doi.org/10.1016/j.engappai.2025.113248) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [When sources disagree: Source-independent domain adaptation for multi-source graph transfer learning](https://doi.org/10.1016/j.eswa.2026.131584) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [A Gated Graph Neural Network Approach to Fast-Convergent Dynamic Average Estimation](https://doi.org/10.1145/3725857) | 2025 | ACM Transactions on Intelligent Systems and Technology | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [A Completion-Aware Framework for Impactful Counterfactual Explainability in Graph Neural Networks](https://arxiv.org/abs/2606.22033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Constraint-Aware Generative Framework for Synthetic Origin-Destination Demand in Logistics Networks](https://arxiv.org/abs/2609.04345) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AcOrch: Accelerating Sampling-based GNN Training under CPU-NPU Heterogeneous Environments](https://doi.org/10.1007/s11704-025-50893-0) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A covariance-based reduced-order framework for solving acoustic scattering problems](https://arxiv.org/abs/2609.07083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Covariance Matching Approach to Graph Topology Identification](https://arxiv.org/abs/2601.15999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Critical Audit of Spatiotemporal Forecasting Benchmark Datasets and Models](https://arxiv.org/abs/2608.20980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Cross-Domain Graph Learning Protocol for Single-Step Molecular Geometry Refinement](https://doi.org/10.1021/acs.jctc.6c01080) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Actionable Real-Time Modeling of Surgical Team Dynamics via Time-Expanded Interaction Graphs](https://arxiv.org/abs/2605.04169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

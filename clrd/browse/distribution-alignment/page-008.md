@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Price-impact Martingale optimal transport](https://arxiv.org/abs/2611.17247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Primal-Dual Adaptive Subgradient Methods](https://arxiv.org/abs/2610.28300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PRiSM: Prototype Regularization for Few-Shot VLMs](https://arxiv.org/abs/2607.17820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PRISM-T: Pre-processing via Reference-aligned Information-aware Sinkhorn Mapping Transport](https://doi.org/10.48786/edbt.2027.39) | 2026 | OpenProceedings | — | — | Metadata verified | metadata_api |
+| [Probabilistic Geodesic Flow Matching on Location-Scale Families](https://arxiv.org/abs/2609.34613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Probabilistic Geometric Alignment via Bayesian Latent Transport for Domain-Adaptive Foundation Models](https://arxiv.org/abs/2603.23783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probabilistic Modelling of Operational Design Domains, A New Approach for Testing AI Systems](https://arxiv.org/abs/2609.24397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probability of worthwhile effect of monotone-response treatments](https://arxiv.org/abs/2607.14414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Progressive Pixel-Neighborhood Deformable Cross-Attention for Multispectral Object Detection](https://doi.org/10.3390/s26123825) | 2026 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -198,9 +204,3 @@
 | [Semi-discrete Optimal Transport for Time-Varying Multi-Agent Coverage Control](https://arxiv.org/abs/2601.21753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SemiGDA: Generative Dual-distribution Alignment for Semi-Supervised Medical Image Segmentation](https://arxiv.org/abs/2604.23274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SEMIKHORN: Globally balanced affinities for mmWave Localization in MU mMIMO systems](https://doi.org/10.1109/icc59461.2026.11587399) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Semimartingale Optimal Transport with Jumps: A General Framework and Equivalent Formulations](https://arxiv.org/abs/2606.27078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semiparametric Efficiency for Entropic Optimal Transport under Structured Distribution Shift](https://arxiv.org/abs/2611.27261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Semismooth Newton methods for degenerate polyhedral projection](https://arxiv.org/abs/2607.12551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SEP-YOLO: Fourier-Domain Feature Representation for Transparent Object Instance Segmentation](https://doi.org/10.1109/iscas66217.2026.11562174) | 2026 | IEEE International Symposium on Circuits and Systems (ISCAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Sequential Entropic Optimal Transport for Bayesian Inverse Problems via Multilevel Monte Carlo](https://arxiv.org/abs/2610.29546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sequential Transport for Causal Mediation Analysis](https://arxiv.org/abs/2603.15182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

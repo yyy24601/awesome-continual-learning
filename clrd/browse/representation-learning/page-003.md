@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AGOP as Explanation: From Feature Learning to Per-Sample Attribution in Image Classifiers](https://arxiv.org/abs/2605.12816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A graphformer fusion network with ocotillo optimization detects facial paralysis using landmark graphs and transformer features](https://doi.org/10.1038/s41598-026-79608-6) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
+| [Agree to Disagree: Multimodal Autonomous Negotiation and Calibration for Entity Representation Learning](https://arxiv.org/abs/2611.36986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Hierarchical Sheaf Spectral Embedding Framework for Single-Cell RNA-seq Analysis](https://doi.org/10.1137/26m1866271) | 2026 | SIAM Journal on Life Sciences | — | — | Metadata verified | metadata_api |
+| [A Human-Inspired Decoupled Architecture for Efficient Audio Representation Learning](https://arxiv.org/abs/2603.26098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Hybrid Mamba-SAM Architecture for Efficient 3D Medical Image Segmentation](https://arxiv.org/abs/2602.00650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AI DRIVEN GEO-SPATIAL INTELLIGENCE FRAMEWORK FOR AERIAL THREAT DETECTION USING SELF-SUPERVISED LEARNING](https://doi.org/10.5281/zenodo.24998275) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [AI Driven MedFusion -X: An Extended Multimodal CNN–Transformer Framework for Biomedical Image and Clinical Data Fusion](https://doi.org/10.25258/ijddt.16.79s.118) | 2026 | International Journal of Drug Delivery Technology | — | — | Metadata verified | metadata_api |
+| [AIWizards at MULTIPRIDE: A Hierarchical Approach to Slur Reclamation Detection](https://arxiv.org/abs/2602.12818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ALADIN:Attribute-Language Distillation Network for Person Re-Identification](https://arxiv.org/abs/2603.21482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Alcmean&#x27;s: Unsupervised community detection using local Laplacian, automatic detection of the number of centers](https://doi.org/10.22103/jmmr.2026.25756.1849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Lightweight Library for Energy-Based Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2602.03604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Align and Adapt: Multimodal Multiview Human Activity Recognition under Arbitrary View Combinations](https://doi.org/10.1109/jsen.2026.3718255) | 2026 | IEEE Sensors Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Aligning Implied Statements for Implicit Hate Speech Generalizability with Context-Bounded Semi-hard Negative Mining](https://arxiv.org/abs/2606.18852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning the Unseen in Attributed Graphs: Interplay between Graph Geometry and Node Attributes Manifold](https://arxiv.org/abs/2601.22806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Causality-Driven Disentangled Representation Learning in Multiplex Graphs](https://arxiv.org/abs/2603.24105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causality is Key for Interpretability Claims to Generalise](https://arxiv.org/abs/2602.16698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Manifold Fairness: Enforcing Geometric Invariance in Representation Learning](https://arxiv.org/abs/2601.03032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Representation Learning for Generalisable Recommendation](https://arxiv.org/abs/2605.27043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Representation Learning from General Environments under Nonparametric Mixing](https://arxiv.org/abs/2604.23800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Representation Learning on High-Dimensional Data: Benchmarks, Reproducibility, and Evaluation Metrics](https://arxiv.org/abs/2603.17405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Representation Meets Stochastic Modeling under Generic Geometry](https://arxiv.org/abs/2602.05033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Transfer in Medical Image Analysis](https://arxiv.org/abs/2603.24388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CDPM-Align: Multi-Scale Guidance-Aligned Diffusion Pretraining for Robust Few-Shot Anatomical Landmark Detection](https://arxiv.org/abs/2606.04898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CDRL: A Reinforcement Learning Framework Inspired by Cerebellar Circuits and Dendritic Computational Strategies](https://arxiv.org/abs/2602.15367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cell-JEPA: Latent Representation Learning for Single-Cell Transcriptomics](https://arxiv.org/abs/2602.02093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CFD-HAR: User-controllable Privacy through Conditional Feature Disentanglement](https://arxiv.org/abs/2603.11526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CGRL: Causal-Guided Representation Learning for Node-Level Out-of-Distribution Generalization](https://arxiv.org/abs/2603.24304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Channel-Level Semantic Perturbations: Unlearnable Examples for Diverse Training Paradigms](https://arxiv.org/abs/2605.05224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cheeger--Hodge Contrastive Learning for Structurally Robust Graph Representation Learning](https://arxiv.org/abs/2604.26301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

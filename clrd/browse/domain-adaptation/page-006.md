@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mic-drop: Bridging device gaps in acoustic scene classification via unsupervised domain adaptation](https://arxiv.org/abs/2611.39158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Million-scale multimodal pollen microscopy with expert-guided foundation models](https://arxiv.org/abs/2606.17809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mind the Gap: Quantifying the Domain Gap in Cross-Sensor Diffusion Super-Resolution](https://arxiv.org/abs/2606.28039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mine-JEPA: In-Domain Self-Supervised Learning for Mine-Like Object Classification in Side-Scan Sonar](https://arxiv.org/abs/2604.00383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Minkowski-Type Wasserstein Metrics and Barycenters for Location-Scale Mixtures with Application to Domain Adaptation](https://arxiv.org/abs/2606.26482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mira-Embeddings-V1: Domain-Adapted Semantic Reranking for Recruitment via LLM-Synthesized Data](https://arxiv.org/abs/2604.17738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MIRANDA: MId-feature RANk-adversarial Domain Adaptation toward climate change-robust ecological forecasting with deep learning](https://arxiv.org/abs/2604.00800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Missingness-Aware Prior-Data Fitted Network for Irregular Clinical Time-Series](https://arxiv.org/abs/2611.01851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating Domain Shift in Conditioned Floor Plan Generation: Synthetic Pre-training for Data-Efficient Adaptation](https://arxiv.org/abs/2607.06483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [RO-N3WS: Enhancing Generalization in Low-Resource ASR with Diverse Romanian Speech Benchmarks](https://arxiv.org/abs/2603.02368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SA-CycleGAN-2.5D: Self-Attention CycleGAN with Tri-Planar Context for Multi-Site MRI Harmonization](https://arxiv.org/abs/2603.17219) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SafeAnchor: Preventing Cumulative Safety Erosion in Continual Domain Adaptation of Large Language Models](https://arxiv.org/abs/2604.17691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SafeCOMM: A Study on Safety Degradation in Fine-Tuned Telecom Large Language Models](https://doi.org/10.1109/wcnc65185.2026.11555432) | 2026 | IEEE Wireless Communications and Networking Conference (WCNC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Safe Domain Adaptation for Physics: Overcoming Nuisances, Label Shifts, and Simulation Priors](https://arxiv.org/abs/2608.18190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safeguarding Mutual Correction in Source-Free Domain Adaptation via Cut Statistics](https://arxiv.org/abs/2610.02981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safe-Subspace Pseudo-Label Refinement for Source-Free Graph Domain Adaptation](https://arxiv.org/abs/2606.00808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safety-oriented sidewalk and road segmentation for smartphone-based assistive navigation](https://arxiv.org/abs/2607.21137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safety-Regulated Transfer Reinforcement Learning with Adaptive Teacher Guidance](https://arxiv.org/abs/2606.26527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

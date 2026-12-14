@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Echo: Learning from Experience Data via User-Driven Refinement](https://arxiv.org/abs/2605.21984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [ECR-LoRA: Evolving Core LoRA and Complementary Residual LoRAs for Class-Incremental Learning](https://arxiv.org/abs/2612.02986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Educating the Agentic Engineer: Curricula, Collaboration, and Continuous Learning in the AI Era](https://arxiv.org/abs/2607.29610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [EEGForceFusion: Joint Tokenised-Continuous Representation Learning for Subject-Independent Grasp Force Decoding](https://doi.org/10.1109/smc63593.2026.11788575) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Effective User-defined Keyword Spotting with Dual-stage Matching, Multi-modal Enrollment, and Continual Adaptation](https://doi.org/10.1109/taslpro.2026.3695299) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Effect of Spherical Parameter Space on Number of Non-Forgetting Tasks and Capacity of Continual Learning](https://arxiv.org/abs/2610.17453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Algorithms for Lifelong Representation Learning in Linear Bandits Beyond Task Diversity](https://arxiv.org/abs/2612.02637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Continual Learning in Language Models via Thalamically Routed Cortical Columns](https://arxiv.org/abs/2602.22479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Dataset Selection for Continual Adaptation of Generative Recommenders](https://arxiv.org/abs/2604.07739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Efficiently Adapting Spoken Language Models for the Singaporean Context](https://arxiv.org/abs/2607.10092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Efficient Online Continual Foundation Model Fine-Tuning for Predictive Process Monitoring](https://arxiv.org/abs/2608.28237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Efficient physiological control of an integrated system architecture for continuous-flow ventricular assist devices: in-silico study](https://arxiv.org/abs/2609.24966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -195,12 +204,3 @@
 | [Guided Prompt Evolution for Vision-Language Models Adaptation](https://arxiv.org/abs/2603.09493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Guiding Sparse Neural Networks with Neurobiological Principles to Elicit Biologically Plausible Representations](https://arxiv.org/abs/2603.03234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [H2LooP Spark Preview: Continual Pretraining of Large Language Models for Low-Level Embedded Systems Code](https://arxiv.org/abs/2603.11139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [H2LooP Telecom Model v1: From Telecom Comprehension to Autonomous Issue and PR Resolution](https://arxiv.org/abs/2609.22241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [HAIC: Humanoid Agile Object Interaction Control via Dynamics-Aware World Model](https://doi.org/10.15607/rss.2026.xxii.013) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Harmonised benchmarking of foundation models for single-cell and spatial transcriptomics reveals context-dependent generalisation](https://arxiv.org/abs/2607.17227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Harness Continual Learning: Continual Adaptation Beyond Model Parameters](https://arxiv.org/abs/2608.19013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Harness Evolution as Learning: Approximation, Generalization, and Optimization Limits of Self-Improving Personal Agents](https://arxiv.org/abs/2609.36892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [HarnessEvolve: Learning from Reference Trajectories for Reliable Agent Self-Evolution](https://arxiv.org/abs/2609.00829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Harness Learning Enables Generalizable Test-Time Adaptation](https://arxiv.org/abs/2609.35738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Harness-Model Collaboration for Long-Horizon Continual Learning](https://arxiv.org/abs/2610.34724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [HAVANA: A Hierarchical Video-Action Model for Vision-Language Navigation](https://arxiv.org/abs/2610.24122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

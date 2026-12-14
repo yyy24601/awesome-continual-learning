@@ -4,22 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Voices, Faces, and Feelings: Multi-modal Emotion-Cognition Captioning for Mental Health Understanding](https://arxiv.org/abs/2603.01816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning](https://arxiv.org/abs/2603.14482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VLM2Rec: Resolving Modality Collapse in Vision-Language Models for Sequential Recommendation](https://arxiv.org/abs/2603.17450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms](https://arxiv.org/abs/2612.15175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VMF-GOS: Geometry-guided virtual Outlier Synthesis for Long-Tailed OOD Detection](https://arxiv.org/abs/2602.05415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VOICE: A Vision-Omics Foundation Model Integrating Direct and Retrieval-Based Prediction of In-situ Single-Cell Gene Expression](https://arxiv.org/abs/2608.08366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vol-Mark: A Watermark for 3D Medical Volume Data Via Cubic Difference Expansion and Contrastive Learning](https://arxiv.org/abs/2605.04705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VolTA-3D: Self-Supervised Learning for Brain MRI using 3D Volumetric Token Alignment](https://arxiv.org/abs/2605.16775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VoxAnchor: Grounding Speech Authenticity in Throat Vibration via mmWave Radar](https://arxiv.org/abs/2603.27562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VQ-Style: Disentangling Style and Content in Motion with Residual Quantized Representations](https://doi.org/10.1111/cgf.70377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VTaMo: Video-Text Alignment Model for Sign Language Translation](https://arxiv.org/abs/2607.09126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VTrajEmbed: Aligning Text with Video Object Trajectories via Spatiotemporal Embeddings](https://arxiv.org/abs/2610.22842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [W2Rep: Learning Visual Representations by Watching the World Change](https://arxiv.org/abs/2609.35464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [wav2tok 2.0: Scalable Audio Tokenization Maintaining Explicit Pairwise Token Alignment for Efficient Audio Retrieval](https://arxiv.org/abs/2606.26824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WavCube: Unifying Speech Representation for Understanding and Generation via Semantic-Acoustic Joint Modeling](https://arxiv.org/abs/2605.06407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Waveform-based pulse timing enhanced by self-supervised neural regression models for digital nuclear instrumentation](https://arxiv.org/abs/2611.17356) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WavesFM: Hierarchical Representation Learning for Longitudinal Wearable Sensor Waveforms](https://arxiv.org/abs/2605.09173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weakly Supervised Contrastive Learning for Histopathology Patch Embeddings](https://arxiv.org/abs/2602.09477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weakly Supervised Patch Annotation for Improved Screening of Diabetic Retinopathy](https://arxiv.org/abs/2603.03991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WebFAQ 2.0: A Multilingual QA Dataset with Mined Hard Negatives for Dense Retrieval](https://arxiv.org/abs/2602.17327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Webly Supervised Multi-Label Recognition: Evaluation Benchmark and Dual-Branch Multi-Label Contrastive Learning](https://arxiv.org/abs/2607.20874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Actually Makes Correlation-Based SSL Distillation Noise-Robust? A Mechanistic Correction](https://arxiv.org/abs/2610.02823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What and Where: Side-Decoupled Language-Image Pre-Training](https://arxiv.org/abs/2612.02243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Does the Brain See? Multiview Neural Representations to Demystify the Brain-Visual Alignment](https://arxiv.org/abs/2606.25718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

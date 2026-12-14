@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Online Variance Reduction for Domain Adaptation on Streaming Data](https://arxiv.org/abs/2607.20374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Online Versatile Incremental Learning: Towards Class and Domain-Agnostic Adaptation at Any Time](https://arxiv.org/abs/2609.36442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [On-Policy Distillation for LLM Safety: A Routing Approach to Template-Robust Realignment](https://arxiv.org/abs/2607.27081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [On-Policy Distillation with Best-of-N Teacher Rollout Selection](https://arxiv.org/abs/2605.09725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [On-Policy or Off-Policy Learning? A Systematic Study of Distillation Dynamics](https://arxiv.org/abs/2609.35259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [On-Policy Replay for Continual Supervised Fine-Tuning](https://arxiv.org/abs/2605.29495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability](https://arxiv.org/abs/2608.30320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [On the Implicit Reward Overfitting and the Low-rank Dynamics in RLVR](https://arxiv.org/abs/2605.06523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [On the Stability of Growth in Structural Plasticity: Forward-Active yet Backward-Starved](https://arxiv.org/abs/2605.15435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OpenEvoShield: Dual Non-Stationary Continual Defense for Open-World Multi-Agent System Attacks](https://arxiv.org/abs/2607.19351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OpenKAGE: Open-Ended Lifelong Learning in the Open World via Knowledge-Sharing Agent-Group Evolution](https://arxiv.org/abs/2611.24302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Operator-Guided Invariance Learning for Continuous Reinforcement Learning](https://arxiv.org/abs/2605.06500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -195,12 +204,3 @@
 | [Rethinking Speech Codecs: From Compression to Autoregressive Generative Modeling](https://doi.org/10.1145/3767308.3835963) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rethinking the Teacher-Student Framework for Test-Time Adaptation](https://arxiv.org/abs/2609.02507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Rethinking Transfer in Continual Learning: A Replay-Based Realisation](https://arxiv.org/abs/2607.15587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Rethinking Visual Reasoning in Text-to-Image Reward Modeling](https://arxiv.org/abs/2611.17585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Rethinking Weight Tying: Pseudo-Inverse Tying for LM Stable Training and Updates](https://arxiv.org/abs/2602.04556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Retroactive Concept Bottleneck Models for Exemplar-Free Class-Incremental Learning](https://arxiv.org/abs/2611.24445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RetroAgent: From Solving to Evolving via Retrospective Dual Intrinsic Feedback](https://arxiv.org/abs/2603.08561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [RetroNav: Scene-Grounded Retrospection and Retry for Self-Evolving Lifelong Navigation](https://arxiv.org/abs/2610.35172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [REVERE: Reflective Evolving Research Engineer](https://arxiv.org/abs/2603.20667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Reversible Lifelong Model Editing via Semantic Routing-Based LoRA](https://arxiv.org/abs/2603.11239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Revisiting Catastrophic Forgetting in Continual Knowledge Graph Embedding](https://arxiv.org/abs/2604.19401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Revisiting Continual Learning in Language Models: A Three-Interface Diagnosis of Stability and Plasticity](https://arxiv.org/abs/2611.30151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

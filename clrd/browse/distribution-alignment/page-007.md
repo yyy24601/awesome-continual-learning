@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MViewRouter: Internalizing Geometric Equivariance via Multi-view Alternating Attention for Combinatorial Routing](https://arxiv.org/abs/2606.01084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Möbius transport on spheres](https://arxiv.org/abs/2607.29280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NAGDiff: Pixel-Space Diffusion with Null-Space Guidance and Adaptive Token Granularity for Image Super-Resolution](https://arxiv.org/abs/2612.12848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Near-Linear Time Generalized Sinkhorn Algorithms for Bounded Genus Graphs](https://arxiv.org/abs/2605.09782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Near-optimality of conservative driving in discrete systems](https://arxiv.org/abs/2602.18321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NetLexicon: Learning Discrete Behavioral Representations for Encrypted Web Traffic Analysis](https://arxiv.org/abs/2609.37672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Centroidal Voronoi Tessellations](https://arxiv.org/abs/2609.08497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Cluster First, Route Second: Capacitated Vehicle Routing via Differentiable Optimal Transport](https://arxiv.org/abs/2605.09301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Message Passing on Structural Interaction Graphs for Fully-Inductive Graph Neural Networks](https://arxiv.org/abs/2608.08567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [PrefO2O: Zero-Shot Preference-Based Reinforcement Learning via Offline-to-Online Latent Preference Transfer](https://arxiv.org/abs/2610.31812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Preliminary analysis of RGB-NIR Image Registration techniques for off-road forestry environments](https://arxiv.org/abs/2603.11952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pretrained Multilingual Transformers Reveal Quantitative Distance Between Human Languages](https://arxiv.org/abs/2603.17912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Price-impact Martingale optimal transport](https://arxiv.org/abs/2611.17247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Primal-Dual Adaptive Subgradient Methods](https://arxiv.org/abs/2610.28300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PRiSM: Prototype Regularization for Few-Shot VLMs](https://arxiv.org/abs/2607.17820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PRISM-T: Pre-processing via Reference-aligned Information-aware Sinkhorn Mapping Transport](https://doi.org/10.48786/edbt.2027.39) | 2026 | OpenProceedings | — | — | Metadata verified | metadata_api |
-| [Probabilistic Geodesic Flow Matching on Location-Scale Families](https://arxiv.org/abs/2609.34613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Probabilistic Geometric Alignment via Bayesian Latent Transport for Domain-Adaptive Foundation Models](https://arxiv.org/abs/2603.23783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

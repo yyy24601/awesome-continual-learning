@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Convex Potential Learning for Optimal Transport Between Medical Images](https://arxiv.org/abs/2610.37844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convex Relaxations for the Optimization of Markov Processes](https://arxiv.org/abs/2607.09423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Copulas farthest from independence in quadratic Wasserstein distance](https://arxiv.org/abs/2609.23940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CORE: In-Context Reconstruction for Unified Tabular Anomaly Detection](https://arxiv.org/abs/2607.27615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Correcting CondOT: Exact Finite-Step Sampling in Gaussian Flow Matching](https://arxiv.org/abs/2609.39488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CosmosAlign: Adapting a World Foundation Model for Generative Traffic Video Forecasting](https://arxiv.org/abs/2608.07693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COT-FM: Cluster-wise Optimal Transport Flow Matching](https://arxiv.org/abs/2603.13395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Counterexamples and Sufficient Conditions: Comments on &quot;Optimally-Transported Generalized Method of Moments&quot;](https://arxiv.org/abs/2609.20260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Counterfactually Fair Regression via Optimal Transport](https://arxiv.org/abs/2605.28251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Exponential Convergence of the Sinkhorn Algorithm for the Schrödinger Bridge with Regime Switching](https://arxiv.org/abs/2607.19176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Extension of coupling via the Projection of Optimal Transport](https://arxiv.org/abs/2603.27535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FADA: Accessible fetal ultrasound interpretation and annotation with a selectively distilled unified vision-language model](https://arxiv.org/abs/2606.11106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FA-DETR: A Structure-Prior and Feature-Alignment-Enhanced Real-Time Detection Transformer for Small-Object Detection in UAV Imagery](https://doi.org/10.3390/electronics15235725) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
-| [Failure of ambient closed-set large-deviation upper bounds in entropic optimal transport](https://arxiv.org/abs/2604.20827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FairDiff: Mitigating the Self-Reinforcing Matthew Effect in Diffusion Recommender Models](https://arxiv.org/abs/2609.36671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FAIR Universe Weak Lensing ML Uncertainty Challenge: Dataset and Cosmological Inference Competition](https://arxiv.org/abs/2611.10228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast and Large-Scale Unbalanced Optimal Transport via its Semi-Dual and Adaptive Gradient Methods](https://arxiv.org/abs/2602.10697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast and Scalable Multi-Agent Distribution Matching via Partitioned Optimal Transport](https://arxiv.org/abs/2609.38960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

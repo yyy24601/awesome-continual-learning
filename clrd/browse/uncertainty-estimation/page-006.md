@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hierarchical Rank Aggregation: A Unified Framework for Conformal Prediction](https://arxiv.org/abs/2612.14238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchy-Aware Supervised Uncertainty Estimation for Black-box LLM Taxonomic Reasoning](https://arxiv.org/abs/2608.22839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Higgs boson pair production in HEFT and SMEFT: NLO QCD cross sections as functions of Wilson coefficients](https://arxiv.org/abs/2612.11206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [High Performance, Low Reliability: Uncertainty Benchmarking for Tabular Foundation Models](https://doi.org/10.14428/esann/2026.es2026-261) | 2026 | ESANN  proceesdings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [High-precision ab initio nuclear theory: Learning to overcome model-space limitations](https://arxiv.org/abs/2604.08253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Histo-MExNet: A Unified Framework for Real-World, Cross-Magnification, and Trustworthy Breast Cancer Histopathology](https://arxiv.org/abs/2603.14416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [History-Aware Conformal Prediction Sets for Censored Time-to-Event Outcomes](https://arxiv.org/abs/2605.06581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HJ-SafeDMP: Hamilton-Jacobi Reachability-Guided Dynamic Movement Primitives for Provably Safe Robot Motion](https://arxiv.org/abs/2606.28995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Confident Is the First Token? An Uncertainty-Calibrated Prompt Optimization Framework for Large Language Model Classification and Understanding](https://arxiv.org/abs/2603.18009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Do Uncertainty Estimators Align with Hallucination Occurrence in LLMs?](https://arxiv.org/abs/2605.27016) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Surprising Is Historical Italian to Language Models? Tokenization Tax, Comprehension Tax, and a Simple Mitigation](https://arxiv.org/abs/2606.27275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How to Do Statistical Evaluations in ECE/CS Papers: A Practical Playbook for Defensible Results](https://arxiv.org/abs/2605.00428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Uncertain Is the Grade? A Benchmark of Uncertainty Metrics for LLM-Based Automatic Assessment](https://arxiv.org/abs/2602.16039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Uncertainty Estimation Scales with Sampling in Reasoning Models](https://arxiv.org/abs/2603.19118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Wrong Can Your Counterfactual Be? Quantifying Confounding Bias for Continuous Treatments without a Control Group](https://arxiv.org/abs/2603.07438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HSEmotion Team at the 11th ABAW Challenge: Multi-Task Learning and Ambivalence/Hesitancy Video Recognition](https://arxiv.org/abs/2607.12774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Human-Centred Risk Mitigation for AI-Mediated Information Manipulation: A SOCMINT Framework Based on Information Manipulation Sets](https://arxiv.org/abs/2606.09754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyan: State-Adaptive Hidden Perturbations for Efficient Ensemble Weather Forecasting](https://arxiv.org/abs/2612.05152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HybPriCare-QJM v1.0: An Integrated Geospatial Dataset for Hybrid Primary-Care Network Design and Digital Vulnerability Analysis](https://doi.org/10.5281/zenodo.22232372) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -188,19 +204,3 @@
 | [Multi-Channel Feature Fusion and Monte Carlo Dropout for Uncertainty-Aware Diabetic Retinopathy Grading](https://arxiv.org/abs/2608.15234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi‐Criteria Dynamic Weighting for Batch Mode Active Learning in Aero‐Engine Remaining Useful Life Prediction](https://doi.org/10.1002/qre.70549) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
 | [Multi-Decadal Effective Decline of Chlordecone in Martinique Soils: Bayesian Inference from Left-Censored Monitoring Data](https://doi.org/10.1016/j.envpol.2026.129598) | 2026 | Environmental Pollution | — | — | Metadata verified | metadata_api |
-| [Multifidelity Monte Carlo for Efficient Estimation of Drag-Coefficient Statistics in Rarefied Satellite Aerodynamics](https://arxiv.org/abs/2604.21943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Fidelity Quantile Regression](https://arxiv.org/abs/2605.10406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Granularity Conformal Prediction for Reliable Neural-Operator Automotive Aerodynamic Surrogates](https://arxiv.org/abs/2607.17297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Learning on Low-Quality Data with Conformal Predictive Self-Calibration](https://arxiv.org/abs/2605.03820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multimodal Skin Lesion Classification with Swin Transformer and Clinical Metadata Fusion](https://arxiv.org/abs/2608.07574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multiscale Hypersonic Boundary Layer Reconstruction via Spectral Binning and Subdomain-wise Conditional Diffusion](https://arxiv.org/abs/2606.15023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-source conformal prediction: leveraging heterogeneity via localization](https://arxiv.org/abs/2609.14531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Crack Foundation Model for Engineering-Reliable Crack Representation and Topology Preservation in Civil Infrastructure](https://doi.org/10.1016/j.autcon.2026.107190) | 2026 | Automation in Construction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-Variable Conformal Prediction: Optimizing Prediction Sets using Multiple Calibration Variables](https://arxiv.org/abs/2605.12341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MUSE: Multi-Task Uncertainty-Aware Self-Supervised Encoder for mmWave ISAC](https://arxiv.org/abs/2611.34122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MWA tied-array processing V: Super-resolved localisation via amplitude-only maximum likelihood direction finding](https://doi.org/10.1017/pasa.2026.10174) | 2026 | Publications of the Astronomical Society of Australia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Network Epidemic Control via Model Predictive Control: Extended Version](https://doi.org/10.1109/lcsys.2026.3707462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Conjugate Aggregation: Identifiable Unsupervised Multi-Sensor Regression under Heterogeneous Sensor Bias](https://arxiv.org/abs/2606.22200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Processes Maintain Calibrated Biomass Estimates Across Spatiotemporal Gaps and Disturbance](https://arxiv.org/abs/2604.03874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NeuroDDAF: Neural Dynamic Diffusion-Advection Fields with Evidential Fusion for Air Quality Forecasting](https://arxiv.org/abs/2604.01175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neuromorphic Monocular Depth Estimation with Uncertainty Modeling](https://arxiv.org/abs/2605.10675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

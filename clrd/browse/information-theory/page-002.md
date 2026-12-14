@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Causal Tracing of Audio-Text Fusion in Large Audio Language Models](https://doi.org/10.21437/interspeech.2026-1118) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distilling Transitional Patterns to Multimodal Large Language Models for Session-based Recommendation](https://doi.org/10.1145/3856985) | 2026 | ACM Transactions on Information Systems | A | — | Metadata verified | metadata_api |
 | [Edge-Assisted Multimodal UAV Localization with Resource-Efficient Compression and Robust Fusion](https://doi.org/10.1109/tmc.2026.3742778) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Formal Verification of Learned Multi-Agent Communication Policies via Decision Tree Distillation](https://doi.org/10.1109/iros61738.2026.11776229) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -13,6 +14,7 @@
 | [Self-Supervised Trusted Dual Information Bottleneck for Multi-Modal Clustering](https://doi.org/10.1109/tip.2026.3757242) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | metadata_api |
 | [StyleStream: Real-Time Zero-Shot Voice Style Conversion](https://doi.org/10.21437/interspeech.2026-404) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Super Agents and Confounders: Influence of surrounding agents on vehicle trajectory prediction](https://doi.org/10.1109/iros61738.2026.11777389) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [VIB-AVSR: Variational Information Bottleneck for Noise-Robust LLM-Based Audio-Visual Speech Recognition](https://doi.org/10.21437/interspeech.2026-1903) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Embracing the Power of Known Class Bias in Open Set Recognition From a Reconstruction Perspective](https://doi.org/10.1109/tip.2025.3644791) | 2025 | IEEE Transactions on Image Processing | A | — | Metadata verified | metadata_api |
 | [Learning Subgraph-Based Normality for Interpretable Graph-Level Anomaly Detection](https://doi.org/10.1109/tifs.2025.3647221) | 2025 | IEEE Transactions on Information Forensics and Security | A | — | Metadata verified | metadata_api |
 | [Semantic Covert Communication: Concealing Sensitive Image Information via Covertness-Oriented Artificial Noise](https://doi.org/10.1109/jsac.2025.3648706) | 2025 | IEEE Journal on Selected Areas in Communications | A | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [LDGuid: A Framework for Robust Change Detection via Latent Difference Guidance](https://doi.org/10.1109/igarss60577.2026.11730797) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Lean 4 formalization of &quot;Discriminative Mutual Information Estimation for the Design of Channel Capacity Driven Autoencoders&quot; (arXiv:2111.07606)](https://github.com/google-deepmind/formal-papers-2021/tree/main/arxiv/2111.07606) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Lean 4 formalization of &quot;Mutual Information Estimation via Score-to-Fisher Bridge for Nonlinear Gaussian Noise Channels&quot; (arXiv:2510.05496)](https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2510.05496) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
-| [Lean 4 formalization of &quot;Tight Mutual Information Estimation With Contrastive Fenchel-Legendre Optimization&quot; (arXiv:2107.01131)](https://github.com/google-deepmind/formal-papers-2021/tree/main/arxiv/2107.01131) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
-| [Learn Before Represent: Bridging Generative and Contrastive Learning for Domain-Specific LLM Embeddings](https://arxiv.org/abs/2601.11124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

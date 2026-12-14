@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bayesian Adaptation of Network Depth and Width for Continual Learning](https://proceedings.mlr.press/v235/thapa24b.html) | 2024 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Calibrating Prompt from History for Continual Vision-Language Retrieval and Grounding](https://dl.acm.org/doi/10.1145/3664647.3681387) | 2024 | ACM MM | A | A&#42; | Candidate | curated_label |
+| [Canonical Shape Projection is All You Need for 3D Few-shot Class Incremental Learning](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/5717_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Class-Incremental Learning: Cross-Class Feature Augmentation for Class Incremental Learning](https://arxiv.org/abs/2304.01899) | 2024 | AAAI | A | A&#42; | Conflict | curated_label |
+| [Class Incremental Learning with Multi-Teacher Distillation](https://openaccess.thecvf.com/content/CVPR2024/html/Wen_Class_Incremental_Learning_with_Multi-Teacher_Distillation_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [CLIFF: Continual Latent Diffusion for Open-Vocabulary Object Detection](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7221_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [CLOSER: Towards Better Representation Learning for Few-Shot Class-Incremental Learning](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6497_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [CoIN: A Benchmark of Continual Instruction Tuning for Multimodal Large Language Models](https://proceedings.neurips.cc/paper_files/paper/2024/file/6a45500d9eda640deed90d8a62742be5-Paper-Datasets_and_Benchmarks_Track.pdf) | 2024 | NeurIPS | A | A&#42; | Candidate | curated_label |
 | [Continual Learning and Unknown Object Discovery in 3D Scenes via Self-Distillation](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9349_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Continual Learning in the Frequency Domain](https://proceedings.neurips.cc/paper_files/paper/2024/hash/9b224ace8963c9385ad5e2b5c9039b97-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Continual Learning in the Presence of Spurious Correlations: Analyses and a Simple Baseline](https://proceedings.iclr.cc/paper_files/paper/2024/hash/a46adbe2f0ca0e16ef8857e188991ad7-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -196,11 +204,3 @@
 | [Transformers learn through gradual rank increase](https://proceedings.neurips.cc/paper_files/paper/2023/hash/4d69c1c057a8bd570ba4a7b71aae8331-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [TriRE: A Multi-Mechanism Learning Paradigm for Continual Knowledge Retention and Promotion](https://proceedings.neurips.cc/paper_files/paper/2023/hash/e991e5587c1daa49bbf9a818b3f02f9a-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Understanding Incremental Learning of Gradient Descent: A Fine-grained Analysis of Matrix Sensing](https://proceedings.mlr.press/v202/jin23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [VIBE: Topic-Driven Temporal Adaptation for Twitter Classification](https://doi.org/10.18653/v1/2023.emnlp-main.203) | 2023 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Visually Grounded Continual Language Learning with Selective Specialization](https://arxiv.org/abs/2310.15571) | 2023 | EMNLP | B | A&#42; | Metadata verified | curated_label |
-| [When Prompt-based Incremental Learning Does Not Meet Strong Pretraining](https://openaccess.thecvf.com/content/ICCV2023/html/Tang_When_Prompt-based_Incremental_Learning_Does_Not_Meet_Strong_Pretraining_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| 3EF: Class-Incremental Learning via Efficient Energy-Based Expansion and Fusion | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
-| A Model or 603 Exemplars: Towards Memory-Efficient Class-Incremental Learning | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
-| [An Efficient Dataset Condensation Plugin and Its Application to Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/d5f34e7e70d80f5037ab16a48e2d186e-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Augmented Memory Replay-based Continual Learning Approaches for Network Intrusion Detection](https://proceedings.neurips.cc/paper_files/paper/2023/hash/3755a02b1035fbadd5f93a022170e46f-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| BEEF: Class-Incremental Learning via Efficient Energy-Based Expansion and Fusion | 2023 | ICLR | A | A&#42; | Candidate | curated_label |

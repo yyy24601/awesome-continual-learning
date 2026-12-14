@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ColorFM: An Optimization-to-Learning Framework for Color Transfer via Flow Matching](https://arxiv.org/abs/2607.07119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Combinatorial Allocation Bandits with Nonlinear Arm Utility](https://arxiv.org/abs/2603.07005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compositional Online Learning for Multi-Objective System Co-Design](https://arxiv.org/abs/2604.22624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compositional Online Learning for Semantic Data Processing Systems](https://arxiv.org/abs/2608.27244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Computationally Efficient Reinforcement Learning under Linear Bellman Completeness](https://arxiv.org/abs/2612.08768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Koopman-Based Robust Model Predictive Control for Nonlinear Systems with Stochastic Intermittent Measurements](https://arxiv.org/abs/2609.02079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Koopman Model-Based Reinforcement Learning](https://arxiv.org/abs/2611.14186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [K-prop: Deep Online Learning by Backpropagating Temporal Kernels](https://arxiv.org/abs/2611.12530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lagrangian Index Policy for Restless Bandits with Average Reward](https://doi.org/10.1007/s11134-026-09976-3) | 2026 | Queueing Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Language Learning Principles](https://doi.org/10.1017/9781009875325.004) | 2026 | Cambridge University Press eBooks | — | — | Metadata verified | metadata_api |

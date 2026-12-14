@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FiLMMeD: Feature-wise Linear Modulation for Cross-Problem Multi-Depot Vehicle Routing](https://arxiv.org/abs/2604.28102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Finch: Toxicity Dose Response Curve Prediction of Chemical Compounds and Mixtures](https://arxiv.org/abs/2608.23821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-Tuning a Large Vision-Language Model for Artwork&#x27;s Scoring and Critique](https://arxiv.org/abs/2602.13306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FISHER: Gradient-Decoupled Hierarchical Multi-Task Learning for Fine-Grained Aquatic Species Recognition](https://arxiv.org/abs/2607.20523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLAME: Adaptive Mixture-of-Experts for Continual Multimodal Multi-Task Learning](https://arxiv.org/abs/2605.09355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Task-Routed Mixture-of-Experts with Cognitive Appraisal for Implicit Sentiment Analysis](https://arxiv.org/abs/2605.20916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task Specialization Fine-Tuning for Contextual Reinforcement Learning](https://arxiv.org/abs/2608.17180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Specific Feature Fusion Method for Multi-Task Affective Behavior Analysis](https://arxiv.org/abs/2607.13986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Teacher-guided multi-task learning for integrated plasma monitoring on EAST](https://arxiv.org/abs/2610.41134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Teaching a Robot Dog New Tricks: Diverse Quadruped Skills via Combined Reinforcement and Imitation Learning with Adversarial Task Selection](https://arxiv.org/abs/2610.10601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

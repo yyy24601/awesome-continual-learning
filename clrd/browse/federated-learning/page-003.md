@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Training Speech Recognition Models with Federated Learning: A Quality/Cost Framework](https://doi.org/10.1109/icassp39728.2021.9413397) | 2021 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Crowdsourcing Framework for On-Device Federated Learning](https://doi.org/10.1109/twc.2020.2971981) | 2020 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | metadata_api |
+| [FedA2L: Adaptive layer-wise learning rate adjustment in decentralized federated learning](https://doi.org/10.1016/j.future.2026.108743) | 2027 | Future Generation Computer Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Federated Ensemble Learning with Progressive Model Personalization](https://doi.org/10.1016/j.eswa.2026.134790) | 2027 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedVAR: Prototype-Aligned Federated Framework for Video Anomaly Recognition](https://doi.org/10.1016/j.future.2026.108745) | 2027 | Future Generation Computer Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Semantic Communication for the Internet of Underwater Things: Architectures, Applications, Challenges, and Future Directions](https://doi.org/10.1016/j.adhoc.2026.104432) | 2027 | Ad Hoc Networks | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Model Fusion-based Personalized Federated Learning for Maritime Internet of Things Intelligent Intrusion Detection](https://doi.org/10.1016/j.engappai.2026.116837) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [Beyond Weather Correlation: A Comparative Study of Static and Temporal Neural Architectures for Fine-Grained Residential Energy Consumption Forecasting in Melbourne, Australia](https://arxiv.org/abs/2604.12304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Weights and Gradients: A Taxonomy of Federated Learning Messages](https://arxiv.org/abs/2606.16891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiCoLoR: Communication-Efficient Optimization with Bidirectional Compression and Local Training](https://arxiv.org/abs/2601.12400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BiFedKD: Bidirectional Federated Knowledge Distillation Framework for Non-IID and Long-Tailed ECG Monitoring](https://arxiv.org/abs/2605.14886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bikelution: Federated Gradient-Boosting for Scalable Shared Micro-Mobility Demand Forecasting](https://arxiv.org/abs/2602.20671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bi-level Heterogeneous Learning for Time Series Foundation Models: A Federated Learning Approach](https://arxiv.org/abs/2604.06727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BlackCATT: Black-box Collusion Aware Traitor Tracing in Federated Learning](https://arxiv.org/abs/2602.12138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

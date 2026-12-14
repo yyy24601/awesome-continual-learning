@@ -4,7 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Uncertainty Quantification in LLM Agents: Foundations, Emerging Challenges, and Opportunities](https://arxiv.org/abs/2602.05073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty Quantification for EO Regression Tasks: Building Height, Tree Canopy Height and Above-ground Biomass Estimation](https://arxiv.org/abs/2607.11412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty quantification for expectation-calibrated predictions](https://arxiv.org/abs/2608.26703) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty Quantification for Flow-Based Generalist Robot Policies](https://arxiv.org/abs/2606.18043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty Quantification for Free Energy Calculations by Generalized Hierarchical Bayesian Inference](https://doi.org/10.1021/acs.jctc.6c01533) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Uncertainty Quantification for Named Entity Recognition via Full-Sequence and Subsequence Conformal Prediction](https://arxiv.org/abs/2601.16999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty Quantification in CNN Through the Bootstrap of Convex Neural Networks](https://doi.org/10.1609/aaai.v35i13.17434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty quantification in neural network-based glucose prediction for diabetes](https://arxiv.org/abs/2603.04955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Quantification in PINNs for Turbulent Flows: Bayesian Inference and Repulsive Ensembles](https://arxiv.org/abs/2604.17156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Quantification of Spline Predictors on Compact Riemannian Manifolds](https://arxiv.org/abs/2603.24259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -14,23 +19,21 @@
 | [Uncertainty-quantified Pulse Signal Recovery from Facial Video using Regularized Stochastic Interpolants](https://arxiv.org/abs/2604.10777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Reliability Under Domain Shift: An Investigation for Data-Driven Blood Pressure Estimation in Photoplethysmography](https://arxiv.org/abs/2605.18008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Signals for Network Intent Translation: Risk Ranking and Ambiguity Localization](https://arxiv.org/abs/2609.04486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-Weighted Experience Replay for Continual MIMO Channel Prediction](https://arxiv.org/abs/2604.13038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-Weighted Experience Replay for Continual MIMO Channel Prediction](https://doi.org/10.1109/icc59461.2026.11587571) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [UnGAP: Uncertainty-Guided Affine Prompting for Real-Time Crack Segmentation](https://arxiv.org/abs/2605.02380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Approach for Weakly Supervised Multicalibration](https://arxiv.org/abs/2605.09857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Multimodal Uncertain Inference](https://arxiv.org/abs/2604.08701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Zero-Shot Time Series Forecasting: A Darts Foundation](https://arxiv.org/abs/2606.27438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unifying Conformal Language Tasks with In-Context Ensembles](https://arxiv.org/abs/2609.03005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UNIQ: Conformal Calibration for Adaptive Conservatism in Offline Reinforcement Learning](https://arxiv.org/abs/2606.07592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unlocking accretion rate diagnostics for high-mass protostars using JWST/MIRI HI lines](https://doi.org/10.1051/0004-6361/202558585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unscented KalmanNet: Structure-Preserving Deep Learning with Calibrated Posterior Uncertainty under Incomplete Physics and Unknown Noise](https://arxiv.org/abs/2608.04201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UNTRACE: Visual Analytics of Uncertainty Dynamics in LLM Reasoning Traces](https://arxiv.org/abs/2612.14917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [UP-Fuse: Uncertainty-guided LiDAR-Camera Fusion for 3D Panoptic Segmentation](https://arxiv.org/abs/2602.19349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UP-Fuse: Uncertainty-guided LiDAR-Camera Fusion for 3D Panoptic Segmentation](https://doi.org/10.15607/rss.2026.xxii.048) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Upper Entropy for 2-Monotone Lower Probabilities](https://arxiv.org/abs/2603.23558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UQ-Loc: Uncertainty-Aware LiDAR Scene Coordinate Regression](https://arxiv.org/abs/2608.06307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UQMIA: An Open, Hands-On Tutorial on Uncertainty Quantification in Medical Imaging Analysis with Large Language Model-Based Assessment of Educational Content](https://arxiv.org/abs/2609.23241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UQ-SHRED: uncertainty quantification of shallow recurrent decoder networks for sparse sensing via engression](https://arxiv.org/abs/2604.01305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [URAG: A Benchmark for Uncertainty Quantification in Retrieval-Augmented Large Language Models](https://arxiv.org/abs/2603.19281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [U-SEG: Uncertainty in SEGmentation -- A systematic multi-variable exploration](https://arxiv.org/abs/2605.15421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Use of synthetic data for training dose estimation neural networks in CT dosimetry](https://arxiv.org/abs/2601.09235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting](https://arxiv.org/abs/2612.01170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Using Semantic Distance to Estimate Uncertainty in LLM-Based Code Generation](https://arxiv.org/abs/2605.09023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -38,19 +41,16 @@
 | [Variables in S-PLUS: I. Multiband period-luminosity relations and reddening maps of the Magellanic Clouds using classical Cepheids](https://doi.org/10.1051/0004-6361/202557281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variance-Gated Ensembles: An Epistemic-Aware Framework for Uncertainty Estimation](https://arxiv.org/abs/2602.08142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Inference for Evidential Deep Learning](https://arxiv.org/abs/2605.26477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Sparse Paired Autoencoders (vsPAIR) for Inverse Problems and Uncertainty Quantification](https://arxiv.org/abs/2602.02948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Sparse Paired Autoencoders (vsPAIR) for Inverse Problems and Uncertainty Quantification](https://doi.org/10.1007/s10851-026-01345-2) | 2026 | Journal of Mathematical Imaging and Vision | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VAR-PZnn: A machine-learning framework for AGN photometric redshifts using color and variability-based features](https://arxiv.org/abs/2607.16434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VAUQ: Vision-Aware Uncertainty Quantification for LVLM Self-Evaluation](https://arxiv.org/abs/2602.21054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VB: Visibility Benchmark for Visibility and Perspective Reasoning in Images](https://arxiv.org/abs/2603.06680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Verbal Confidence Saturation in 3-9B Open-Weight Instruction-Tuned LLMs: A Pre-Registered Psychometric Validity Screen](https://arxiv.org/abs/2604.22215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VIBES -- A Two-Stage Scalable Bayesian Uncertainty Quantification Framework: Application to a Biomass Valorization Process](https://arxiv.org/abs/2607.06743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VIDS-Seg: Towards Reliable Uncertainty Quantification in Pediatric Cardiac Ultrasound Segmentation](https://arxiv.org/abs/2608.10903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [View-Structured Conformal Prediction for 3D Gaussian Splatting](https://arxiv.org/abs/2609.10307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VIG: Visual Information Gain as a Reward Signal for Multimodal Chain-of-Thought Compression](https://arxiv.org/abs/2608.21883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VIHD: Visual Intervention-based Hallucination Detection for Medical Visual Question Answering](https://arxiv.org/abs/2605.20772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision-Based Safe Human-Robot Collaboration with Uncertainty Guarantees](https://arxiv.org/abs/2604.15221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Visual Semantic Entropy: Do Vision Language Models Recognize Visual Ambiguity?](https://arxiv.org/abs/2606.31407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VL-Calibration: Decoupled Confidence Calibration for Large Vision-Language Models Reasoning](https://arxiv.org/abs/2604.09529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VLMaterial: Vision-Language Model-Based Camera-Radar Fusion for Physics-Grounded Material Identification](https://arxiv.org/abs/2604.11671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VLM Judges Can Rank but Cannot Score: Task-Dependent Uncertainty in Multimodal Evaluation](https://arxiv.org/abs/2604.25235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [V-Loop: Visual Logical Loop Verification for Hallucination Detection in Medical Visual Question Answering](https://arxiv.org/abs/2601.18240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

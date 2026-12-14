@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GNN Based Joint Beamforming Design for Extremely Large-Scale RIS Assisted Near-Field ISAC Systems](https://arxiv.org/abs/2603.01379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GNN-Based Joint Split Processing and Fronthaul Bit Allocation for Cell-Free Massive MIMO](https://arxiv.org/abs/2611.37192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GNN-based Multi-Agent Control of Traffic Shockwaves in Sparse Vehicular Ad-hoc Networks](https://doi.org/10.1109/instcon69741.2026.11691795) | 2026 | IEEE 1st International Conference on Instrumentation (INSTCon) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GNN-based Online Beamforming Design for HAPS-Assisted NTN](https://doi.org/10.1109/vtc2026-fall68024.2026.11758068) | 2026 | IEEE 104th Vehicular Technology Conference (VTC2026-Fall) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GNN-based Path-aware multi-view Circuit Learning for Technology Mapping](https://arxiv.org/abs/2601.14286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GNN-Based Polarforming for Multi-User MISO Short-Packet URLLC under Imperfect CSI](https://arxiv.org/abs/2609.14006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GNN-based track reconstruction for MUonE experiment](https://doi.org/10.5506/aphyspolb.57.10-a4) | 2026 | Acta Physica Polonica B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GNN-Enhanced TCN Algorithms for ECG Anomaly Detection](https://arxiv.org/abs/2611.16648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Hierarchical Graph Learning for Calendar Spread Strategies in Commodity Futures Markets](https://arxiv.org/abs/2606.25811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Graph Representation Learning with Pooling-Induced Substructures](https://arxiv.org/abs/2611.14126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Multi-Scale Graph Learning with Knowledge-Guided Attention for Whole-Slide Image Survival Analysis](https://doi.org/10.1109/isbi61048.2026.11515563) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Hierarchical Perfusion Graphs for Tumor Heterogeneity Modeling in Glioma Molecular Subtyping](https://arxiv.org/abs/2605.07156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Pooling and Explainability in Graph Neural Networks for Tumor and Tissue-of-Origin Classification Using RNA-seq Data](https://arxiv.org/abs/2601.06381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Pooling for Sheaf Neural Networks](https://arxiv.org/abs/2606.20932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Sparse Circuit Extraction from Billion-Parameter Language Models through Scalable Attribution Graph Decomposition](https://arxiv.org/abs/2601.12879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchy-Aware Semantic Losses for Knowledge Graph Link Prediction](https://arxiv.org/abs/2608.22981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

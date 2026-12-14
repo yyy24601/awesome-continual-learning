@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Implicit and explicit reparameterizations of the Folded Normal and Rice distributions](https://arxiv.org/abs/2610.17151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Implicit Variational Rejection Sampling](https://arxiv.org/abs/2606.14235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ImprovedVBGS: Real-time Continual Variational Bayes Gaussian Splatting](https://arxiv.org/abs/2607.15542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Generalization and Uncertainty Quantification of Photometric Redshift Models](https://doi.org/10.3847/1538-3881/ae2ffe) | 2026 | The Astronomical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Indirect Variational Inference: Applications to Earnings Dynamics](https://arxiv.org/abs/2607.15168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inductive Inference of Cellular Automata](https://doi.org/10.4204/eptcs.451.16) | 2026 | Electronic Proceedings in Theoretical Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Inferring Neural Activity Changes under Recording Uncertainty with Transformers and Variational Inference](https://arxiv.org/abs/2611.24767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Geometry of Message Passing](https://arxiv.org/abs/2608.15922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information Theory, Inference, and Learning Algorithms (MacKay, 2003): summary, key models and critical review](https://doi.org/10.5281/zenodo.24976707) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -178,7 +184,6 @@
 | [Towards Reliable Simulation-based Inference](https://arxiv.org/abs/2603.08947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trajectory CPHD Filtering for Multiple Turning Vehicles With Decoupled Orientation and Axial-Scale Estimation](https://arxiv.org/abs/2609.17242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transit Destination Inference from Tap-In-Only Bus Smart-Card Data: A Hierarchical Bayesian Approach](https://arxiv.org/abs/2608.11223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [U-DAVI: Uncertainty-Aware Diffusion-Prior-Based Amortized Variational Inference for Image Reconstruction](https://arxiv.org/abs/2602.11704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [U-FaceBP: Uncertainty-aware Bayesian Ensemble Deep Learning for Face Video-based Blood Pressure Estimation](https://doi.org/10.1109/tim.2026.3687304) | 2026 | IEEE Transactions on Instrumentation and Measurement | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Ultra Low-Power, Lightweight, Probabilistic RSS-Based Path Reconstruction: A System for Landscape-Scale Bee Tracking](https://arxiv.org/abs/2608.27152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unbiased Diffusion Variational Inversion via Principled Posterior Matching](https://arxiv.org/abs/2605.25042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,20 +192,15 @@
 | [Uncertainty-Aware Deep Learning for Genomics Applications: Insights from an Empirical Study](https://arxiv.org/abs/2608.11054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Forecasting of Shield Tunneling Parameters Using Variational Bayesian Neural Networks](https://doi.org/10.1061/ajrua6.rueng-1893) | 2026 | ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part A: Civil Engineering | — | — | Metadata verified | metadata_api |
 | [Uncertainty-aware Machine Learning Interatomic Potentials via Learned Functional Perturbations](https://arxiv.org/abs/2605.19939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty quantification for trustworthy deep learning: Methods and measures](https://arxiv.org/abs/2607.28248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncovering Latent Reasoning Strategies in Language Models](https://arxiv.org/abs/2607.17674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding Gradient Dynamics of Restricted Boltzmann Machines for Variational Inference](https://arxiv.org/abs/2612.05267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Universal Latent Homeomorphic Manifolds: A Framework for Cross-Domain Representation Unification](https://arxiv.org/abs/2601.09025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Universal sampling of spin systems across quenched disorder](https://arxiv.org/abs/2609.11336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UQMIA: An Open, Hands-On Tutorial on Uncertainty Quantification in Medical Imaging Analysis with Large Language Model-Based Assessment of Educational Content](https://arxiv.org/abs/2609.23241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [URA-Net: Uncertainty-Integrated Anomaly Perception and Restoration Attention Network for Unsupervised Anomaly Detection](https://arxiv.org/abs/2603.22840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Using Variational Inference to Improve the Efficiency of MCMC Algorithms](https://arxiv.org/abs/2606.29205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VampPrior Unleashed](https://arxiv.org/abs/2610.27322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational and Monte Carlo Methods for Bayesian Inversion of Dynamic Subsurface Flow Simulations Using Seismic and Fluid Pressure Data](https://arxiv.org/abs/2602.02993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational and Monte Carlo Methods for Bayesian Inversion of Dynamic Subsurface Flow Simulations Using Seismic and Fluid Pressure Data](https://doi.org/10.1029/2025wr042519) | 2026 | Water Resources Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Variational Approach for Job Shop Scheduling](https://doi.org/10.1016/j.jmsy.2026.08.015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational approximate penalized credible regions for Bayesian grouped regression](https://arxiv.org/abs/2601.16585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Blind Equalization for Dual-Polarization Free-Space Quantum Communications](https://arxiv.org/abs/2610.27358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Consensus Monte Carlo for Bayesian Mixture](https://arxiv.org/abs/2606.19643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Dual-path Attention Network for CSI-Based Gesture Recognition](https://arxiv.org/abs/2601.13745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Free Energy Pivot Selection for Pivoted Cholesky](https://arxiv.org/abs/2606.01821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational inference and density estimation with non-negative tensor of hierarchical tucker format](https://arxiv.org/abs/2606.23949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

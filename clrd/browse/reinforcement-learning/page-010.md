@@ -4,6 +4,27 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MASTARS: Multi-Agent Sequential Trajectory Augmentation with Return-Conditioned Subgoals](https://arxiv.org/abs/2611.17793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mastering the Game of Go with Self-play Experience Replay](https://arxiv.org/abs/2601.03306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Materials Informatics: Emergence To Autonomous Discovery In The Age Of AI](https://doi.org/10.1002/adma.202515941) | 2026 | Advanced Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [$\mathcal{X}$-KD: General Experiential Knowledge Distillation for Large Language Models](https://arxiv.org/abs/2602.12674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MaxCode: A Max-Reward Reinforcement Learning Framework for Automated Code Optimization](https://arxiv.org/abs/2601.05475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MaxIM: Maximally Informative Incremental Summarization via Reinforcement Learning](https://arxiv.org/abs/2611.12825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MC-GRPO: Median-Centered Group Relative Policy Optimization for Small-Rollout Reinforcement Learning](https://arxiv.org/abs/2601.22582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MCTS Is Counting the Wrong Thing: Learning Exploration Counts for LLM Reasoning](https://arxiv.org/abs/2611.22301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MDAgent2: Large Language Model for Code Generation and Knowledge Q&amp;A in Molecular Dynamics](https://arxiv.org/abs/2601.02075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mean-Field Control on Sparse Graphs: From Local Limits to GNNs via Neighborhood Distributions](https://arxiv.org/abs/2601.21477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mean-Field Reinforcement Learning without Synchrony](https://arxiv.org/abs/2602.18026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mechanistic Interpretability for Large Language Model Alignment: Progress, Challenges, and Future Directions](https://arxiv.org/abs/2602.11180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Med3D-R1: Incentivizing Clinical Reasoning in 3D Medical Vision-Language Models for Abnormality Diagnosis](https://arxiv.org/abs/2602.01200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MedGuard: an LLM-based gatekeeper for detecting clinical risks in Chinese telemedicine consultations](https://doi.org/10.1038/s41746-026-03116-0) | 2026 | npj Digital Medicine | — | — | Metadata verified | metadata_api |
+| [Media Trading with Censored Auction Prices: A Stochastic Control and Reinforcement Learning Approach](https://arxiv.org/abs/2611.16992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MedMO: Grounding and Understanding Multimodal Large Language Model for Medical Images](https://arxiv.org/abs/2602.06965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MeDocVL: A Visual Language Model for Medical Document Understanding and Parsing](https://arxiv.org/abs/2602.06402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [medR: Reward Engineering for Clinical Offline Reinforcement Learning via Tri-Drive Potential Functions](https://arxiv.org/abs/2602.03305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MedSAM-Agent: Empowering Interactive Medical Image Segmentation with Multi-turn Agentic Reinforcement Learning](https://arxiv.org/abs/2602.03320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MEDVISTAGYM: A Scalable Training Environment for Thinking with Medical Images via Tool-Integrated Reinforcement Learning](https://arxiv.org/abs/2601.07107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MedXIAOHE: A Comprehensive Recipe for Building Medical MLLMs](https://arxiv.org/abs/2602.12705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Memex(RL): Scaling Long-Horizon LLM Agents via Indexed Experience Memory](https://arxiv.org/abs/2603.04257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Memory-Based Advantage Shaping for LLM-Guided Reinforcement Learning](https://arxiv.org/abs/2602.17931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Memory-Efficient Parallel Policy Learning for Collapse-Reactive Retreat via Hybrid Terrain Modeling](https://arxiv.org/abs/2611.16337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -183,24 +204,3 @@
 | [PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching](https://arxiv.org/abs/2611.37622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PEARL: Plan Exploration and Adaptive Reinforcement Learning for Multihop Tool Use](https://arxiv.org/abs/2601.20439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pencil Puzzle Bench: A Benchmark for Multi-Step Verifiable Reasoning](https://arxiv.org/abs/2603.02119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Perceptive Humanoid Parkour: Chaining Dynamic Human Skills via Motion Matching](https://doi.org/10.15607/rss.2026.xxii.020) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Periodic Regularized Q-Learning](https://arxiv.org/abs/2602.03301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PersonaAct: Simulating Short-Video Users with Personalized Agents for Counterfactual Filter Bubble Auditing](https://arxiv.org/abs/2601.22547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personality-Aware Reinforcement Learning for Persuasive Dialogue with LLM-Driven Simulation](https://arxiv.org/abs/2601.06877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Group Relative Policy Optimization for Heterogenous Preference Alignment](https://arxiv.org/abs/2603.10009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalized Privacy-Aware MARL Offloading in the Edge-Cloud Continuum](https://arxiv.org/abs/2611.25800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pessimistic Auxiliary Policy for Offline Reinforcement Learning](https://arxiv.org/abs/2602.23974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Photonic spiking reinforcement learning for intelligent routing](https://doi.org/10.29026/oes.2026.260005) | 2026 | Opto-Electronic Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [PhyPrompt: RL-based Prompt Refinement for Physically Plausible Text-to-Video Generation](https://arxiv.org/abs/2603.03505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Phys4D: Fine-Grained Physics-Consistent 4D Modeling from Video Diffusion](https://arxiv.org/abs/2603.03485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PhysOPSD: Code as Privilege for Physically Plausible Video Generation](https://arxiv.org/abs/2611.12411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PhysRVG: Physics-Aware Unified Reinforcement Learning for Video Generative Models](https://arxiv.org/abs/2601.11087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Piece of CAKE: Adaptive Execution Engines via Microsecond-Scale Learning](https://arxiv.org/abs/2602.04181) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PILOT: A Perceptive Integrated Low-level Controller for Loco-manipulation over Unstructured Scenes](https://doi.org/10.1109/tie.2026.3718165) | 2026 | IEEE Transactions on Industrial Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents](https://arxiv.org/abs/2611.24362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pixel2Catch: Multi-Agent Sim-to-Real Transfer for Agile Manipulation with a Single RGB Camera](https://doi.org/10.1109/lra.2026.3703582) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Pixel is All You Need](https://arxiv.org/abs/2611.22820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Plasticity vs. Rigidity: The Impact of Low-Rank Adapters on Reasoning on a Micro-Budget](https://arxiv.org/abs/2601.06677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PlatoLTL: Scaling LTL-Guided Multi-Task RL](https://arxiv.org/abs/2601.22891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [POINTS-GUI-G: GUI-Grounding Journey](https://arxiv.org/abs/2602.06391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Policy-Based Deep Reinforcement Learning Hyperheuristics for Job-Shop Scheduling Problems](https://arxiv.org/abs/2601.11189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

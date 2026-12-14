@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RATT: Recurrent Attention to Transient Tasks for Continual Image Captioning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/c2964caac096f26db222cb325aa267cb-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Remembering for the right reasons: Explanations reduce catastrophic forgetting](https://arxiv.org/abs/2010.01528) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Remind your neural network to prevent catastrophic forgetting](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/609_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Reparameterizing convolutions for incremental multi-task learning without task interference](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3590_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Reset-Free Lifelong Learning with Skill-Space Planning](https://arxiv.org/abs/2012.03548) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Residual Continual Learning](https://arxiv.org/abs/2002.06774) | 2020 | AAAI | A | A&#42; | Metadata verified | curated_label |
+| [Scalable and Order-robust Continual Learning with Additive Parameter Decomposition](https://arxiv.org/abs/1902.09432) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Semantic drift compensation for class-incremental learning](https://arxiv.org/abs/2004.00440) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Sequential Mastery of Multiple Visual Tasks: Networks Naturally Learn to Learn and Forget to Forget](https://arxiv.org/abs/1905.10837) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Side-tuning: a baseline for network adaptation via additive side networks](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/1104_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Steady State Analysis of Episodic Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/69bfa2aa2b7b139ff581a806abf0a886-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -196,11 +204,3 @@
 | Generating Instance-level Prompts for Rehearsal-free Continual Learning | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
 | Geometry and Uncertainty-Aware 3D Point Cloud Class-Incremental Semantic Segmentation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | GFM: Building Geospatial Foundation Models via Continual Pretraining | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
-| GOAT-Bench: A Benchmark for Multi-modal Lifelong Navigation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
-| Grad-Match: Gradient Matching Based Data Subset Selection for Efficient Deep Model Training | Unknown | ICML | A | A&#42; | Candidate | curated_label |
-| Growing a Brain with Sparsity-Inducing Generation for Continual Learning | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
-| [&#96;iCaRL&#96;: Incremental Classifier and Representation Learning. CVPR2017](https://arxiv.org/abs/1611.07725) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
-| ICON: Incremental CONfidence for Joint Pose and Radiance Field Optimization | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
-| Label-Efficient Online Continual Object Detection in Streaming Video | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
-| Label-Guided Knowledge Distillation for Continual Semantic Segmentation on 2D Images and 3D Point Clouds | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
-| [Learning an Embedding Space for Transferable Robot Skills](https://openreview.net/forum?id=rk07ZXZRb) | Unknown | ICLR | A | A&#42; | Candidate | curated_label |

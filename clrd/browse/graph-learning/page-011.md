@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Quantifying Explanation Quality in Graph Neural Networks using Out-of-Distribution Generalization](https://arxiv.org/abs/2602.07708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantized SO(3)-Equivariant Graph Neural Networks for Efficient Molecular Property Prediction](https://arxiv.org/abs/2601.02213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum-Circuit Residuals for Receptor Functional Potency Prediction: Predictive Gains and Quadratic Structure](https://arxiv.org/abs/2610.13037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum enhanced identification of boosted jets with quantum graph neural networks](https://arxiv.org/abs/2605.18416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum framework for event graphs](https://arxiv.org/abs/2608.06058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Graph Convolutional Networks: Implementation and Trainability Analysis](https://arxiv.org/abs/2609.19983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Graph Neural Networks: Architectures, Trainability, and Applications](https://arxiv.org/abs/2611.17886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Graph Neural Networks for Double-Sided Reconfigurable Intelligent Surface Optimization](https://doi.org/10.1109/lwc.2026.3717649) | 2026 | IEEE Wireless Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [SevenNet-Polar for MultiTask Prediction of Energy, Forces, Stress, and Born Effective Charges: Development and Application to ZrO$_2$, Li$_3$PO$_4$, and Perovskites](https://arxiv.org/abs/2607.14827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SGR3 Model: Scene Graph Retrieval-Reasoning Model in 3D](https://arxiv.org/abs/2603.04614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shallow- and Deep-fake Image Manipulation Localization Using Vision Mamba and Guided Graph Neural Network](https://arxiv.org/abs/2601.02566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shared-Roadmap Generation and Evaluator for Multi-Agent Path Planning Using Heterogeneous Graph Neural Network](https://arxiv.org/abs/2610.09034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sharp Root Anti-Concentration via Projective Incidence and Ordered Root Laws](https://arxiv.org/abs/2608.01670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sheaf-Based Geometric Transport for Structure-Based Drug Design](https://arxiv.org/abs/2612.11198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sheaf-MPNN: A Library for Sheaf Neural Networks as Message Passing](https://arxiv.org/abs/2611.04670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sheaf Neural Networks and biomedical applications](https://arxiv.org/abs/2602.00159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

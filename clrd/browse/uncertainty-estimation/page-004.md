@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Conformal Constraint Tightening for Chance-Constrained Motion Planning with Unknown Dynamics](https://doi.org/10.1109/lcsys.2026.3746351) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Conformal Graph Prediction with Z-Gromov-Wasserstein Distances](https://arxiv.org/abs/2603.02460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ConformalHDC: Uncertainty-Aware Hyperdimensional Computing with Application to Neural Decoding](https://arxiv.org/abs/2602.21446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Individual Treatment Effect Estimation under Networked Interference](https://arxiv.org/abs/2609.15254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformalized Data-Driven Reachability Analysis with PAC Guarantees](https://arxiv.org/abs/2603.12220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformalized Lee Inference: Distribution-Free Prediction Sets for Individual Treatment Effect under Monotone Sample Selection](https://arxiv.org/abs/2607.02898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformalized Neural Networks for Federated Uncertainty Quantification under Dual Heterogeneity](https://arxiv.org/abs/2602.23296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformalized Percentile Interval: Finite Sample Validity and Improved Conditional Performance](https://arxiv.org/abs/2605.03233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformalized Robust Principal Component Analysis](https://doi.org/10.1007/s11222-026-10940-7) | 2026 | Statistics and Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Conformalized Signal Temporal Logic Inference under Covariate Shift](https://arxiv.org/abs/2603.27062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformalized Super Learner](https://arxiv.org/abs/2604.22391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformalized Transfer Learning for Li-ion Battery State of Health Forecasting under Manufacturing and Usage Variability](https://arxiv.org/abs/2603.24475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Kelly: When Marginal Coverage Transfers and the Economics Do Not](https://doi.org/10.1145/3858063.3858791) | 2026 | Proceedings of the 7th ACM International Conference on AI in Finance | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Conformal Language Modeling via Posterior Sampling](https://arxiv.org/abs/2606.03731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Margin Risk Minimization: An Envelope Framework for Robust Learning under Label Noise](https://arxiv.org/abs/2604.06468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Margins for Electrical Transmission Capacity Under Fixed Balancing Policies](https://arxiv.org/abs/2609.11823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal PM2.5 Mapping Under Spatial Covariate Shift: Satellite-Reanalysis Fusion for Africa&#x27;s Green Industrial Transition](https://arxiv.org/abs/2604.22787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction Algorithms for Time Series Forecasting: Methods and Benchmarking](https://arxiv.org/abs/2601.18509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction Assessment: A Framework for Conditional Coverage Evaluation and Selection](https://arxiv.org/abs/2603.27189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [DVD: Discrete Voxel Diffusion for 3D Generation and Editing](https://arxiv.org/abs/2605.07971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Distribution-Aware Uncertainty Tracking in Vision-Language Representation Learning](https://doi.org/10.1145/3767308.3836486) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dynamic Regime-Aware Conformal Calibration for Reliable Economic Forecast Intervals under Multiple Distribution Shifts](https://arxiv.org/abs/2608.17079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [E2-Conditioned Finite-Horizon Effective Capacity for Public-Safety MCX over Shared O-RAN](https://arxiv.org/abs/2608.25442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [E$^2$DT: Efficient and Effective Decision Transformer with Experience-Aware Sampling for Robotic Manipulation](https://arxiv.org/abs/2605.00159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Early-Warning Learner Satisfaction Forecasting in MOOCs via Temporal Event Transformers and LLM Text Embeddings](https://arxiv.org/abs/2604.13241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EarthLD: Towards Unified Open-World Landslide Understanding via Vision-Language Guided Diffusion Models](https://arxiv.org/abs/2609.00712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [eCP: Equivariant Conformal Prediction with pre-trained models](https://arxiv.org/abs/2602.03986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ECUAS$_n$: A family of metrics for principled evaluation of uncertainty-augmented systems](https://arxiv.org/abs/2605.20490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Edge Reliability Gap in Vision-Language Models: Quantifying Failure Modes of Compressed VLMs Under Visual Corruption](https://arxiv.org/abs/2603.26769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Effect of Photoplethysmogram Artifacts on Uncertainty in Atrial Fibrillation Detection](https://arxiv.org/abs/2608.09204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Analytic Uncertainty Quantification for Multi-Modal Regression](https://arxiv.org/abs/2606.25188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Bayesian Deep Ensembles via Analytic Predictive Inference](https://arxiv.org/abs/2607.06776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Conformal Volumetry for Template-Based Segmentation](https://arxiv.org/abs/2603.00798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Epistemic Uncertainty Estimation for Large Language Models via Knowledge Distillation](https://arxiv.org/abs/2602.01956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Federated Conformal Prediction with Group-Conditional Guarantee](https://arxiv.org/abs/2603.14198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Hybrid CNN-GNN Architecture for Monocular Depth Estimation](https://arxiv.org/abs/2605.10251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Knowledge Transfer in Federated Bayesian Optimization through Neural Network Surrogates](https://arxiv.org/abs/2611.15707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Online Conformal Selection with Limited Feedback](https://arxiv.org/abs/2605.14953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VIBE: Topic-Driven Temporal Adaptation for Twitter Classification](https://doi.org/10.18653/v1/2023.emnlp-main.203) | 2023 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Visually Grounded Continual Language Learning with Selective Specialization](https://arxiv.org/abs/2310.15571) | 2023 | EMNLP | B | A&#42; | Metadata verified | curated_label |
+| [When Prompt-based Incremental Learning Does Not Meet Strong Pretraining](https://openaccess.thecvf.com/content/ICCV2023/html/Tang_When_Prompt-based_Incremental_Learning_Does_Not_Meet_Strong_Pretraining_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| 3EF: Class-Incremental Learning via Efficient Energy-Based Expansion and Fusion | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
+| A Model or 603 Exemplars: Towards Memory-Efficient Class-Incremental Learning | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
+| [An Efficient Dataset Condensation Plugin and Its Application to Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/d5f34e7e70d80f5037ab16a48e2d186e-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Augmented Memory Replay-based Continual Learning Approaches for Network Intrusion Detection](https://proceedings.neurips.cc/paper_files/paper/2023/hash/3755a02b1035fbadd5f93a022170e46f-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| BEEF: Class-Incremental Learning via Efficient Energy-Based Expansion and Fusion | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Bilevel Coreset Selection in Continual Learning: A New Formulation and Algorithm](https://proceedings.neurips.cc/paper_files/paper/2023/hash/a0251e494a7e75d59e06d37e646f46b7-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Building a Subspace of Policies for Scalable Continual Reinforcement Learning](https://arxiv.org/abs/2211.10445) | 2023 | ICLR | A | A&#42; | Conflict | curated_label |
 | [CL-NeRF: Continual Learning of Neural Radiance Fields for Evolving Scene Representation](https://proceedings.neurips.cc/paper_files/paper/2023/hash/6c7154e394e24c69409256ccf8bf0804-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -196,11 +204,3 @@
 | [AdapterFusion: Non-Destructive Task Composition for Transfer Learning](https://doi.org/10.18653/v1/2021.eacl-main.39) | 2021 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Aggregation Networks for Class-Incremental Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Liu_Adaptive_Aggregation_Networks_for_Class-Incremental_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Addressing Catastrophic Forgetting in Few-Shot Problems](https://proceedings.mlr.press/v139/yap21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Afec: Active forgetting of negative transfer in continual learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/bc6dc48b743dc5d013b1abaebd2faed2-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Always Be Dreaming: A New Approach for Data-Free Class-Incremental Learning](https://openaccess.thecvf.com/content/ICCV2021/html/Smith_Always_Be_Dreaming_A_New_Approach_for_Data-Free_Class-Incremental_Learning_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [An EM Framework for Online Incremental Learning of Semantic Segmentation](https://arxiv.org/abs/2108.03613) | 2021 | ACM MM | A | A&#42; | Metadata verified | curated_label |
-| [A Procedural World Generation Framework for Systematic Evaluation of Continual Learning](https://arxiv.org/abs/2106.02585) | 2021 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
-| [BooVAE: Boosting Approach for Continual Learning of VAE](https://arxiv.org/abs/1908.11853) | 2021 | NeurIPS | A | A&#42; | Conflict | curated_label |
-| [Bridging Non Co-occurrence with Unlabeled In-the-wild Data for Incremental Object Detection](https://proceedings.neurips.cc/paper_files/paper/2021/hash/ffc58105bf6f8a91aba0fa2d99e6f106-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [CAM-GAN: Continual Adaptation Modules for Generative Adversarial Networks](https://proceedings.neurips.cc/paper_files/paper/2021/hash/8073bd4ed0fe0c330290c58056a2cd5e-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [CLASSIC: Continual and Contrastive Learning of Aspect Sentiment Classification Tasks](https://arxiv.org/abs/2112.02714) | 2021 | EMNLP | B | A&#42; | Metadata verified | curated_label |

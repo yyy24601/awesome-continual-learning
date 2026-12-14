@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A singular profile for the relativistic heat cost and the special Lagrangian curvature equation](https://arxiv.org/abs/2607.26970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ASMa: Asymmetric Spatio-temporal Masking for Skeleton Action Representation Learning](https://arxiv.org/abs/2602.06251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Source Domain is All You Need: Source-Only Cross-OS Transfer Learning for APT Anomaly Detection via Semantic Alignment and Optimal Transport](https://arxiv.org/abs/2606.10216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A spatiotemporal fusion model for cross-condition remaining useful life prediction of rolling bearings using vibration signals](https://doi.org/10.1177/10775463261516299) | 2026 | Journal of Vibration and Control | — | — | Metadata verified | metadata_api |
+| [Assessing and Improving the Representativeness of Code Generation Benchmarks Using Knowledge Units (KUs) of Programming Languages -- An Empirical Study](https://arxiv.org/abs/2601.03780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Assessing LLM Reliability on Temporally Recent Open-Domain Questions](https://arxiv.org/abs/2602.11165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASTRA-Net: Anatomy-Specific Transfer and Representation Alignment for Drug-Induced Sleep Endoscopy Segmentation](https://arxiv.org/abs/2607.21370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Asymptotic transportation cost of the optimal matching subject to different boundary conditions](https://arxiv.org/abs/2611.17066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Systematic Evaluation of Cross-Lingual Consistency Enhancement Methods in Multilingual Language Models](https://arxiv.org/abs/2609.04409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Convergence of the Sinkhorn Riemannian metric for finitely supported measures](https://arxiv.org/abs/2609.14651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convergence Rates for Distribution Matching with Sliced Optimal Transport](https://arxiv.org/abs/2602.10691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convex extensions and optimal transport](https://hal.science/hal-05413245) | 2026 | HAL | — | — | Metadata verified | metadata_api |
-| [Convex Potential Learning for Optimal Transport Between Medical Images](https://arxiv.org/abs/2610.37844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Convex Relaxations for the Optimization of Markov Processes](https://arxiv.org/abs/2607.09423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Copulas farthest from independence in quadratic Wasserstein distance](https://arxiv.org/abs/2609.23940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CORE: In-Context Reconstruction for Unified Tabular Anomaly Detection](https://arxiv.org/abs/2607.27615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Correcting CondOT: Exact Finite-Step Sampling in Gaussian Flow Matching](https://arxiv.org/abs/2609.39488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CosmosAlign: Adapting a World Foundation Model for Generative Traffic Video Forecasting](https://arxiv.org/abs/2608.07693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

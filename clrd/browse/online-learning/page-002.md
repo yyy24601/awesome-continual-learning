@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ScaleDreamer: Scalable Text-to-3D Synthesis with Asynchronous Score Distillation](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1046_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [SCALE: Self-Correcting Visual Navigation for Mobile Robots via Anti-Novelty Estimation](https://doi.org/10.1109/icra57147.2024.10610847) | 2024 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sequential Probability Assignment with Contexts: Minimax Regret, Contextual Shtarkov Sums, and Contextual Normalized Maximum Likelihood](https://proceedings.neurips.cc/paper_files/paper/2024/hash/19a94fdf9e1c5b387830e4c4fef6972a-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Smoothed Online Classification can be Harder than Batch Classification](https://proceedings.neurips.cc/paper_files/paper/2024/hash/7ddf0b49a46f57b8d7835e942c45f7fe-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -57,6 +58,7 @@
 | [Multimodal Online Federated Learning with Modality Missing in Internet of Things](https://doi.org/10.1109/tmc.2025.3608269) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Shaping Wind-Tunnel Airflow for Unmanned Aerial Vehicles using Online Learning](https://doi.org/10.1109/iros61738.2026.11777146) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Topological Online Learning for Displacement-based Formation Control](https://doi.org/10.1109/iros61738.2026.11777503) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Truthful Online Preference Aggregation for LLM Fine-Tuning in Mobile Crowdsourcing](https://doi.org/10.1109/tmc.2026.3696583) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AFANet: Adaptive Frequency-Aware Network for Weakly-Supervised Few-Shot Semantic Segmentation](https://doi.org/10.1109/tmm.2025.3535348) | 2025 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Online Optimization-Based Trajectory Planning Approach for Cooperative Landing Tasks](https://doi.org/10.1109/iros60139.2025.11245920) | 2025 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Continuous Learning for Children&#x27;s ASR: Overcoming Catastrophic Forgetting with Elastic Weight Consolidation and Synaptic Intelligence](https://doi.org/10.21437/interspeech.2025-2393) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Cogentic: Multi-Agent Orchestration for Automated Proof Discovery](https://arxiv.org/abs/2609.40324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COIN-GP: Cooperative Online Learning in Networked Distributed Systems with Partial Measurements via Gaussian Process Regression](https://arxiv.org/abs/2609.20598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cold-Start Pricing of LLM Services under Two-Sided Learning](https://arxiv.org/abs/2611.03199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ColorFM: An Optimization-to-Learning Framework for Color Transfer via Flow Matching](https://arxiv.org/abs/2607.07119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Combinatorial Allocation Bandits with Nonlinear Arm Utility](https://arxiv.org/abs/2603.07005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

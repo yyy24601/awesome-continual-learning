@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Learning-Assisted Optimization of Mobile Transmission with Digital Twins](https://arxiv.org/abs/2602.18627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning at the Forefront of Fairness: A Multifaceted Perspective](https://arxiv.org/abs/2602.00718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning by Utility-Constrained Stochastic Aggregation for Improving Rational Participation](https://arxiv.org/abs/2605.18020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning-driven Beam Management in LEO 6G Non-Terrestrial Networks](https://arxiv.org/abs/2603.10983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated learning for cell-free massive MIMO: analysis and performances: Power-Aware Client Selection, Quantized Model Exchange, and Analogue In-Memory Inference](https://hal.science/hal-05903521) | 2026 | HAL | — | — | Metadata verified | metadata_api |
 | [Federated Learning for Cross-Modality Medical Image Segmentation via Augmentation-Driven Generalization](https://arxiv.org/abs/2602.20773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning for Cross-Regional Epidemic Forecasting with Asynchronous Outbreaks](https://arxiv.org/abs/2611.14272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [FL-MAESTRO: Multi-Agent LLM Orchestration for Resource-Constrained Federated Learning](https://arxiv.org/abs/2608.20518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FL-MedSegBench: A Comprehensive Benchmark for Federated Learning on Medical Image Segmentation](https://arxiv.org/abs/2603.11659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FL-OA: A Byzantine-Robust Federated Learning Framework with Outsourced Auditing for Intelligent Devices](https://arxiv.org/abs/2608.01095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Floe: Federated Specialization for Real-Time LLM-SLM Inference](https://arxiv.org/abs/2602.14302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FLoKD: Adaptive Knowledge Distillation for Federated Low-Rank LLM over Wireless Networks](https://arxiv.org/abs/2609.13580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flower Hub: A Reproducible Benchmarking Platform for Federated Learning in Simulation and Deployment](https://arxiv.org/abs/2608.25114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FL-PBM: Pre-Training Backdoor Mitigation for Federated Learning](https://arxiv.org/abs/2603.28673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

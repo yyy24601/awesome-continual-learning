@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [NeighborDiv: Training-free Zero-shot Generalist Graph Anomaly Detection via Neighbor Diversity](https://arxiv.org/abs/2605.20879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Certificate Pricing for Combinatorial Optimization Problems](https://arxiv.org/abs/2607.01185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural operator preconditioning from mixed dataset for the Helmholtz equations: Application to transcranial ultrasound](https://arxiv.org/abs/2607.16906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural-POD: A Plug-and-Play Neural Operator Framework for Infinite-Dimensional Functional Nonlinear Proper Orthogonal Decomposition](https://arxiv.org/abs/2602.15632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Spline Flow Diffeomorphisms for Pullback Finite Element Methods on Complex Domains](https://arxiv.org/abs/2610.19092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural-Symbolic Integration for Depth-Wise Out-of-Distribution Generalization: Bottleneck Diagnosis and Verification-Guided Rule Reasoning in Large Language Models](https://doi.org/10.5281/zenodo.25076940) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Neural Symbollic Regression Using Deep Learning and Sparse Modelling](https://arxiv.org/abs/2609.01102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [STIndex: A Context-Aware Multi-Dimensional Spatiotemporal Information Extraction System](https://arxiv.org/abs/2604.08597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stress-Testing Visual Recognition and Reasoning in the Goldilocks Zone](https://arxiv.org/abs/2611.39918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structural Priors Enhance Gait Recognition with Large Vision Models](https://arxiv.org/abs/2612.08814) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structure-agnostic Causal Representation Learning](https://arxiv.org/abs/2610.00968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Structure as Computation: Developmental Generation of Minimal Neural Circuits](https://arxiv.org/abs/2604.15143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stylizing ViT: Anatomy-Preserving Instance Style Transfer for Domain Generalization](https://doi.org/10.1109/isbi61048.2026.11515498) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Survey on Remote Sensing Scene Classification: From Traditional Methods to Large Generative AI Models](https://doi.org/10.1007/s44443-026-00694-7) | 2026 | Journal of King Saud University Computer and Information Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

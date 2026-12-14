@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BridgeFlow: Fast and Robust SE(2)-Equivariant Motion Planning with Flow Matching](https://doi.org/10.1109/iros61738.2026.11776681) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CAPE-JEPA - Cross-modal Adversarial Probabilistic Embedding JEPA](https://doi.org/10.5244/c.40.174) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Cross360: 360° Monocular Depth Estimation via Cross Projections Across Scales](https://doi.org/10.1109/tip.2026.3659033) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cycle Consistency in Video Object-Centric Learning](https://doi.org/10.5244/c.40.16) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Decoupled Hierarchical Distillation for Multimodal Emotion Recognition](https://doi.org/10.1109/tpami.2026.3660754) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Domain Elastic Transform: Bayesian Function Registration for High-Dimensional Scientific Data](https://doi.org/10.1109/tpami.2026.3733393) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -24,6 +27,7 @@
 | [Structured prototype regularization for synthetic-to-real driving scene parsing](https://doi.org/10.1007/s11432-025-5039-y) | 2026 | Science China Information Sciences | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Target-Aware Data Augmentation (TADA) for Cross-Project Defect Prediction](https://doi.org/10.1145/3872431) | 2026 | ACM Transactions on Software Engineering and Methodology | A | — | Metadata verified | metadata_api |
 | [TraceRouter++: Causal Semantic Routing Realignment via Optimal Transport](https://doi.org/10.1109/tpami.2026.3747849) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Unsupervised Domain Adaptation for Sim-to-Real Object Pose Estimation with Contrastive Alignment and Pseudo-Label Refinement](https://doi.org/10.1109/iros61738.2026.11777319) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [WACV 2021&#93; Zero-Shot Recognition via Optimal Transport&#91;&#91;pdf](https://openaccess.thecvf.com/content/WACV2021/papers/Wang_Zero-Shot_Recognition_via_Optimal_Transport_WACV_2021_paper.pdf) | Unknown | WACV | — | A | Candidate | publisher_url_hint |
 | [Addressing Spatial Indistinguishability in Spatiotemporal Prediction via Optimal Transport-Guided Masking](https://doi.org/10.1016/j.patcog.2026.115059) | 2027 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TACoS: Weakly Supervised Learning of Two-Dimensional Materials from Scribble Annotations to Precise Segmentation](https://doi.org/10.1016/j.patcog.2026.115084) | 2027 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -54,6 +58,7 @@
 | [SWT: Self-Supervised Video Object Segmentation via Sliding, Wavelet and Transportation](https://doi.org/10.1145/3857356) | 2026 | ACM Transactions on Multimedia Computing, Communications, and Applications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Effective and Efficient Graph Alignment without Supervision](https://doi.org/10.1007/s11280-026-01411-0) | 2026 | World Wide Web | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unsupervised visible-infrared person re-identification via locally reliable matching and global distribution alignment](https://doi.org/10.1016/j.neunet.2026.109263) | 2026 | Neural Networks | B | — | Metadata verified | metadata_api |
+| [VCR: Variance-Driven Channel Recalibration for Robust Low-Light Enhancement](https://doi.org/10.1109/tcsvt.2026.3689584) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TorchMorph: CUDA-accelerated Morphological Transforms](https://doi.org/10.1016/j.patrec.2026.11.008) | 2027 | Pattern Recognition Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive distribution calibration via optimal transport for imbalanced SAR automatic target recognition](https://doi.org/10.1016/j.sigpro.2026.110772) | 2026 | Signal Processing | C | — | Metadata verified | metadata_api |
 | [Adversarial Batch Representation Augmentation for Batch Correction in High-Content Cellular Screening](https://doi.org/10.1016/j.knosys.2026.115829) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -65,6 +70,7 @@
 | [Optimal transport-guided multivariable model for point set matching problems](https://doi.org/10.1016/j.sigpro.2025.110090) | 2026 | Signal Processing | C | — | Metadata verified | metadata_api |
 | [RIHA: Report-Image Hierarchical Alignment for Radiology Report Generation](https://doi.org/10.1109/jbhi.2026.3670023) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sound Field Estimation Using Optimal Transport Barycenters in the Presence of Phase Errors](https://doi.org/10.1109/lsp.2026.3719604) | 2026 | IEEE Signal Processing Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Unsupervised Deformable Image Registration with Local-Global Attention and Image Decomposition](https://doi.org/10.1016/j.eswa.2026.131820) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bridging the climate to energy data gap: simulated annealing for representative climate year selection](https://doi.org/10.1016/j.apenergy.2026.129090) | 2027 | Applied Energy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Inverse Stochastic Control via Generalized Schrödinger Problems](https://doi.org/10.1016/j.sysconle.2026.106614) | 2027 | Systems &amp;amp; Control Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Pairwise comparisons meet optimal transport theory](https://doi.org/10.1016/j.ejor.2026.10.026) | 2027 | European Journal of Operational Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -198,9 +204,3 @@
 | [A sharp hypocoercive entropy decay estimate for underdamped Langevin dynamics](https://arxiv.org/abs/2605.01933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Sheaf-Theoretic and Topological Perspective on Complex Network Modeling and Attention Mechanisms in Graph Neural Models](https://arxiv.org/abs/2601.21207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A simple proof of the Slicing Theorem via Gaussian transport](https://arxiv.org/abs/2611.41211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A singular profile for the relativistic heat cost and the special Lagrangian curvature equation](https://arxiv.org/abs/2607.26970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ASMa: Asymmetric Spatio-temporal Masking for Skeleton Action Representation Learning](https://arxiv.org/abs/2602.06251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Source Domain is All You Need: Source-Only Cross-OS Transfer Learning for APT Anomaly Detection via Semantic Alignment and Optimal Transport](https://arxiv.org/abs/2606.10216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A spatiotemporal fusion model for cross-condition remaining useful life prediction of rolling bearings using vibration signals](https://doi.org/10.1177/10775463261516299) | 2026 | Journal of Vibration and Control | — | — | Metadata verified | metadata_api |
-| [Assessing and Improving the Representativeness of Code Generation Benchmarks Using Knowledge Units (KUs) of Programming Languages -- An Empirical Study](https://arxiv.org/abs/2601.03780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Assessing LLM Reliability on Temporally Recent Open-Domain Questions](https://arxiv.org/abs/2602.11165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

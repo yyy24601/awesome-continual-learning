@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multifidelity Monte Carlo for Efficient Estimation of Drag-Coefficient Statistics in Rarefied Satellite Aerodynamics](https://arxiv.org/abs/2604.21943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Fidelity Quantile Regression](https://arxiv.org/abs/2605.10406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Granularity Conformal Prediction for Reliable Neural-Operator Automotive Aerodynamic Surrogates](https://arxiv.org/abs/2607.17297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Learning on Low-Quality Data with Conformal Predictive Self-Calibration](https://arxiv.org/abs/2605.03820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multimodal Skin Lesion Classification with Swin Transformer and Clinical Metadata Fusion](https://arxiv.org/abs/2608.07574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multiscale Hypersonic Boundary Layer Reconstruction via Spectral Binning and Subdomain-wise Conditional Diffusion](https://arxiv.org/abs/2606.15023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-source conformal prediction: leveraging heterogeneity via localization](https://arxiv.org/abs/2609.14531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Task Crack Foundation Model for Engineering-Reliable Crack Representation and Topology Preservation in Civil Infrastructure](https://doi.org/10.1016/j.autcon.2026.107190) | 2026 | Automation in Construction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Variable Conformal Prediction: Optimizing Prediction Sets using Multiple Calibration Variables](https://arxiv.org/abs/2605.12341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MUSE: Multi-Task Uncertainty-Aware Self-Supervised Encoder for mmWave ISAC](https://arxiv.org/abs/2611.34122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MWA tied-array processing V: Super-resolved localisation via amplitude-only maximum likelihood direction finding](https://doi.org/10.1017/pasa.2026.10174) | 2026 | Publications of the Astronomical Society of Australia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Network Epidemic Control via Model Predictive Control: Extended Version](https://doi.org/10.1109/lcsys.2026.3707462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Conjugate Aggregation: Identifiable Unsupervised Multi-Sensor Regression under Heterogeneous Sensor Bias](https://arxiv.org/abs/2606.22200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Processes Maintain Calibrated Biomass Estimates Across Spatiotemporal Gaps and Disturbance](https://arxiv.org/abs/2604.03874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NeuroDDAF: Neural Dynamic Diffusion-Advection Fields with Evidential Fusion for Air Quality Forecasting](https://arxiv.org/abs/2604.01175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neuromorphic Monocular Depth Estimation with Uncertainty Modeling](https://arxiv.org/abs/2605.10675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neuronal Stochastic Attention Circuit (NSAC) for Probabilistic Representation Learning](https://arxiv.org/abs/2605.26061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeuroPareto: Calibrated Acquisition for Costly Many-Goal Search in Vast Parameter Spaces](https://arxiv.org/abs/2602.03901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neutrosophic Structural Biology: Molecular Architecture, Evidence and Indeterminacy](https://doi.org/10.17613/qhsw3-nj060) | 2026 | PhilPapers (PhilPapers Foundation) | — | — | Metadata verified | metadata_api |
@@ -188,19 +204,3 @@
 | [Random forest-guided trust-region Bayesian optimisation for constrained structural design in mixed-variable, conditional design spaces](https://arxiv.org/abs/2612.00459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Random Forests as Statistical Procedures: Design, Variance, and Dependence](https://arxiv.org/abs/2602.13104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Randomized neural operator for parametric PDEs with fast training and conformal uncertainty quantification](https://arxiv.org/abs/2606.29440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RareCP: Regime-Aware Retrieval for Efficient Conformal Prediction](https://arxiv.org/abs/2605.08857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RCPT: Towards Reliable Confidence Post-Training in Object Detection](https://arxiv.org/abs/2612.05020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Real-Time Trustworthiness Scoring for LLM Structured Outputs and Data Extraction](https://arxiv.org/abs/2603.18014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reasoning in Two Dimensions: Quantifying Chain-of-Thought Faithfulness and Efficiency](https://arxiv.org/abs/2611.27100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reasoning Provenance for Autonomous AI Agents: Structured Behavioral Analytics Beyond State Checkpoints and Execution Traces](https://arxiv.org/abs/2603.21692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReCBM: Uncertainty-Gated Relational Reasoning for Concept Bottleneck Models](https://arxiv.org/abs/2608.10004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recent advances in statistical methodology applied to the Hjort liver index time series (1859-2012) and associated influential factors](https://arxiv.org/abs/2605.14000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reconstructing and forecasting disease trajectories of patients with Alzheimer&#x27;s disease using routine data in resource-constrained settings](https://arxiv.org/abs/2606.07798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reconstructing Galactic Gravitational Potentials from Stellar Kinematics with Physics-Informed Neural Networks](https://arxiv.org/abs/2606.18386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reconstructing the depth of first interaction in extensive air showers from fluorescence detector profiles with a physics-motivated neural network](https://arxiv.org/abs/2611.30661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reconstruction of cosmic-ray direction and energy in radio arrays using deep ensemble graph neural networks](https://arxiv.org/abs/2602.23321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReDAct: Uncertainty-Aware Deferral for LLM Agents](https://arxiv.org/abs/2604.07036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReDiff: Reliability-Guided Diffusion for Trustworthy Ultra-Low-Field to High-Field MRI Synthesis](https://arxiv.org/abs/2603.11325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reflective Prompt Tuning through Language Model Function-Calling](https://arxiv.org/abs/2605.21781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost](https://arxiv.org/abs/2612.15802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RegimeFormer: A Large Protein Model of Global Perturbation Regimes](https://arxiv.org/abs/2608.26586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

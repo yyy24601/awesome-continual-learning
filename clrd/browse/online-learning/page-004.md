@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Lagrangian Index Policy for Restless Bandits with Average Reward](https://doi.org/10.1007/s11134-026-09976-3) | 2026 | Queueing Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Language Learning Principles](https://doi.org/10.1017/9781009875325.004) | 2026 | Cambridge University Press eBooks | — | — | Metadata verified | metadata_api |
 | [LAPS: Improving Incremental LiDAR Mapping using Active Pooling and Sampling for Neural Distance Fields](https://doi.org/10.1109/lra.2026.3699255) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Latent Geometry Beyond Search: Amortizing Planning in World Models](https://arxiv.org/abs/2605.08732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LayerCanvas: Infographic Generation in AI Learning Assistants via Hybrid Layer-Set Diffusion](https://arxiv.org/abs/2610.18763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [PAC Learning to Sample: On Computational Aspects of Language Generation](https://arxiv.org/abs/2611.33464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Robust MPPI for Safe Online Learning of Unknown Parameters](https://doi.org/10.1109/lra.2026.3662531) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Parameter Update Laws for Adaptive Control with Affine Equality Parameter Constraints](https://arxiv.org/abs/2602.18376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Partial Feedback Online Learning](https://arxiv.org/abs/2601.21462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Partially Lazy Gradient Descent for Smoothed Online Learning](https://arxiv.org/abs/2601.15984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

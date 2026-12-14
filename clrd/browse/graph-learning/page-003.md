@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A covariance-based reduced-order framework for solving acoustic scattering problems](https://arxiv.org/abs/2609.07083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Covariance Matching Approach to Graph Topology Identification](https://arxiv.org/abs/2601.15999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Critical Audit of Spatiotemporal Forecasting Benchmark Datasets and Models](https://arxiv.org/abs/2608.20980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Cross-Domain Graph Learning Protocol for Single-Step Molecular Geometry Refinement](https://doi.org/10.1021/acs.jctc.6c01080) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Actionable Real-Time Modeling of Surgical Team Dynamics via Time-Expanded Interaction Graphs](https://arxiv.org/abs/2605.04169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ACuRe: Adaptive Curvature-Aware Rewiring for Heterophilic Node Classification](https://arxiv.org/abs/2612.10670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaKernel: Learning Adaptive Kernel Parameters for Spatiotemporal Graph Neural Networks](https://arxiv.org/abs/2606.01283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive attention routing multimodal expert graph neural network for drug-drug interaction prediction](https://arxiv.org/abs/2611.33200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [A Weisfeiler-Leman Characterization of Global-Attention Graph Transformers for Mixed-Integer Linear Programs](https://arxiv.org/abs/2607.17570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A zone-based training approach for last-mile routing using Graph Neural Networks and Pointer Networks](https://arxiv.org/abs/2601.04705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backend-Aware Graph Learning for Denoising Outcome Distributions in Quantum Program Testing](https://arxiv.org/abs/2607.23211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BadGCL: Towards Persistent Backdoor Attack on Graph Continual Learning Systems](https://arxiv.org/abs/2611.19656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack](https://arxiv.org/abs/2612.11681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BadImplant: Injection-based Multi-Targeted Graph Backdoor Attack](https://arxiv.org/abs/2601.15474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BadSKP: Backdoor Attacks on Knowledge Graph-Enhanced LLMs with Soft Prompts](https://arxiv.org/abs/2605.11996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BandPC: Learning Residual-Band Preconditioner Combinations for Flexible Conjugate Gradient Solvers](https://arxiv.org/abs/2609.37140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

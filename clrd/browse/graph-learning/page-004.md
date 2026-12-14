@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BadGCL: Towards Persistent Backdoor Attack on Graph Continual Learning Systems](https://arxiv.org/abs/2611.19656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack](https://arxiv.org/abs/2612.11681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BadImplant: Injection-based Multi-Targeted Graph Backdoor Attack](https://arxiv.org/abs/2601.15474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BadSKP: Backdoor Attacks on Knowledge Graph-Enhanced LLMs with Soft Prompts](https://arxiv.org/abs/2605.11996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BandPC: Learning Residual-Band Preconditioner Combinations for Flexible Conjugate Gradient Solvers](https://arxiv.org/abs/2609.37140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Cosmic Void Finding with Graph Flows](https://doi.org/10.33232/001c.160855) | 2026 | The Open Journal of Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bayesian Evidence Accumulation for Graph-Based Learning in Dynamic Data-Driven Applications Systems](https://arxiv.org/abs/2610.36190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Membership Privacy for Graph Neural Networks](https://arxiv.org/abs/2606.04069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Crash Assessment via Mesh-Based Graph Neural Networks and Physics-Aware Attention](https://arxiv.org/abs/2605.11784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CREST: A Hardware-Aware GNN-Based Framework for High-Fidelity and Robust Superconducting Quantum Compilation](https://arxiv.org/abs/2611.24886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Crop Recommendation and Agricultural Query Answering System Using Spatio-Temporal Graph Neural Networks and Hybrid Retrieval Augmentation](https://arxiv.org/abs/2606.09160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CrossADR: enhancing adverse drug reactions prediction for combination pharmacotherapy with cross-layer feature integration and cross-level associative learning](https://arxiv.org/abs/2603.15047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-attentive Cohesive Subgraph Embedding to Mitigate Oversquashing in GNNs](https://arxiv.org/abs/2603.27529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CrossHGL: A Text-Free Foundation Model for Cross-Domain Heterogeneous Graph Learning](https://arxiv.org/abs/2603.27685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Layer Graph-RL Uplink Routing with Decentralized Slot Leasing for UAV-UGV Meshes](https://arxiv.org/abs/2612.03287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Modality Learning on Heavily Noisy Attributed Graphs](https://arxiv.org/abs/2611.38713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

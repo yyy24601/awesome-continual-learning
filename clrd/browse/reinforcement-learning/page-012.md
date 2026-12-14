@@ -4,6 +4,27 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ReSPEC: A Framework for Online Multispectral Sensor Reconfiguration in Dynamic Environments](https://arxiv.org/abs/2602.10547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReSyn: Autonomously Scaling Synthetic Environments for Reasoning Models](https://arxiv.org/abs/2602.20117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Retell, Reward, Repeat: Reinforcement Learning for Narrative Theory-Informed Story Retelling](https://arxiv.org/abs/2601.17226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking &quot;RL Generalizes, SFT Memorizes&quot;: The Role of SFT Data](https://arxiv.org/abs/2611.14912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking the Efficiency and Effectiveness of Reinforcement Learning for Radiology Report Generation](https://arxiv.org/abs/2603.04022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RetouchIQ: MLLM Agents for Instruction-Based Image Retouching with Generalist Reward](https://arxiv.org/abs/2602.17558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints](https://arxiv.org/abs/2611.18003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reversible Simplex Supervision with Post-Action Debt Accounting for Goal-Reaching RL](https://arxiv.org/abs/2601.19499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reward-Conditioned Reinforcement Learning](https://arxiv.org/abs/2603.05066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reward-Driven Collider Physics Challenges for Self-Improving Agentic AI via Reinforcement Learning](https://arxiv.org/abs/2611.15885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reward-Estimated Hypergradient for Bilevel Reinforcement Learning with Black-Box Follower](https://arxiv.org/abs/2611.11998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rewarding Creativity: A Human-Aligned Generative Reward Model for Reinforcement Learning in Storytelling](https://arxiv.org/abs/2601.07149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rewarding How Models Think Pedagogically: Integrating Pedagogical Reasoning and Thinking Rewards for LLMs in Education](https://arxiv.org/abs/2601.14560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rewarding Intellectual Humility Learning When Not To Answer In Large Language Models](https://arxiv.org/abs/2601.20126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reward Integrity in Adversarial Reinforcement Learning for LLM Guardrail Red-Teaming](https://arxiv.org/abs/2611.26998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reward Modeling for Reinforcement Learning-Based LLM Reasoning: Design, Challenges, and Evaluation](https://arxiv.org/abs/2602.09305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reward-Preserving Attacks For Robust Reinforcement Learning](https://arxiv.org/abs/2601.07118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rewards as Labels: Revisiting RLVR from a Classification Perspective](https://arxiv.org/abs/2602.05630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReWorld: Multi-Dimensional Reward Modeling for Embodied Video Generation](https://arxiv.org/abs/2601.12428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RFM-Pose:Reinforcement-Guided Flow Matching for Fast Category-Level 6D Pose Estimation](https://arxiv.org/abs/2602.05257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RGBX-R1: Visual Modality Chain-of-Thought Guided Reinforcement Learning for Multimodal Grounding](https://arxiv.org/abs/2602.00504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rhythm: Learning Interactive Whole-Body Control for Dual Humanoids](https://doi.org/10.15607/rss.2026.xxii.034) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rich-Media Re-Ranker: A User Satisfaction-Driven LLM Re-ranking Framework for Rich-Media Search](https://doi.org/10.1145/3799682.3841105) | 2026 | ACM International Conference on Information and Knowledge Management (CIKM) | — | — | Metadata verified | metadata_api |
 | [RiDEx: Reward-Informed Directional Exploration for Diffusion Reinforcement Learning](https://arxiv.org/abs/2611.22052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -183,24 +204,3 @@
 | [Spreads Don&#x27;t Price a Rival Market Maker&#x27;s Information](https://doi.org/10.1145/3858063.3858747) | 2026 | Proceedings of the 7th ACM International Conference on AI in Finance | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Squint: Fast Visual Reinforcement Learning for Sim-to-Real Robotics](https://doi.org/10.1109/lra.2026.3730387) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SRT: Accelerating Reinforcement Learning via Speculative Rollout with Tree-Structured Cache](https://arxiv.org/abs/2601.09083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SSL: Sweet Spot Learning for Differentiated Guidance in Agentic Optimization](https://arxiv.org/abs/2601.22491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STA: A Split Temporal Adversary Method for Evaluating Robustness of Multimodal RL-based Driving Policies](https://arxiv.org/abs/2611.20765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stabilizing Off-policy LLM Optimization with Prefix Importance Ratio](https://arxiv.org/abs/2601.22718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stabilizing Policy Optimization via Logits Convexity](https://arxiv.org/abs/2603.00963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StackPlanner: A Centralized Hierarchical Multi-Agent System with Task-Experience Memory Management](https://arxiv.org/abs/2601.05890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Staged Voxel-Level Deep Reinforcement Learning for 3D Medical Image Segmentation with Noisy Annotations](https://arxiv.org/abs/2601.03875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StagePilot: Stage-Level Planning for Long-Horizon Dialogue Simulation in Cybergrooming](https://doi.org/10.18653/v1/2026.sigdial-1.37) | 2026 | Proceedings of the 27th Annual Meeting of the Special Interest Group on Discourse and Dialogue | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Stagewise Reinforcement Learning and the Geometry of the Regret Landscape](https://arxiv.org/abs/2601.07524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StaleFlow: Staleness-Aware Data Management for Mitigating Data Skewness in Fully Disaggregated RL Post-Training](https://arxiv.org/abs/2601.12784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STAPO: Stabilizing Reinforcement Learning for LLMs by Silencing Rare Spurious Tokens](https://arxiv.org/abs/2602.15620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [State-Action Inpainting Diffuser for Continuous Control with Delay](https://arxiv.org/abs/2603.01553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StateAlign: Internalizing State-Aware Decision-Making for Reliable Multi-Turn Tool Agents via Reinforcement Learning](https://arxiv.org/abs/2611.16304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StealthRL: Reinforcement Learning Paraphrase Attacks for Multi-Detector Evasion of AI-Text Detectors](https://arxiv.org/abs/2602.08934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Steering Away from Memorization: Reachability-Constrained Reinforcement Learning for Text-to-Image Diffusion](https://arxiv.org/abs/2603.00140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Steering LLMs via Scalable Interactive Oversight](https://arxiv.org/abs/2602.04210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Step 3.5 Flash: Open Frontier-Level Intelligence with 11B Active Parameters](https://arxiv.org/abs/2602.10604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STEP3-VL-10B Technical Report](https://arxiv.org/abs/2601.09668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STEP-LLM: Generating CAD STEP Models from Natural Language with Large Language Models](https://arxiv.org/abs/2601.12641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StepScorer: Accelerating Reinforcement Learning with Step-wise Scoring and Psychological Regret Modeling](https://arxiv.org/abs/2602.03171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stepwise Intrinsic Rewards for Reasoning in Large Language Models](https://arxiv.org/abs/2602.01034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stepwise Penalization for Length-Efficient Chain-of-Thought Reasoning](https://arxiv.org/abs/2603.00296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

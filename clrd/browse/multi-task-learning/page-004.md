@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Teacher-guided multi-task learning for integrated plasma monitoring on EAST](https://arxiv.org/abs/2610.41134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Teaching a Robot Dog New Tricks: Diverse Quadruped Skills via Combined Reinforcement and Imitation Learning with Adversarial Task Selection](https://arxiv.org/abs/2610.10601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teaching Robots to Interpret Social Interactions through Lexically-guided Dynamic Graph Learning](https://arxiv.org/abs/2604.10895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporally Consistent Label Interpolation for Robust Surgical Multi-Task Learning under Challenging Conditions](https://arxiv.org/abs/2606.26634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Bell Boundary of Shared Representations](https://arxiv.org/abs/2610.16828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -27,15 +29,13 @@
 | [TTLab at StanceEval-2026: A Cloze-Style Prompting Approach for Arabic-Language Stance Detection (CLASP-Ar)](https://doi.org/10.18653/v1/2026.arabicnlp-sharedtasks.66) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TTNet: Multi-Task Deep Learning for Table Tennis Player Analysis with Smart Racket](https://arxiv.org/abs/2610.07823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TwoHead-SwinFPN: A Unified DL Architecture for Synthetic Manipulation, Detection and Localization in Identity Documents](https://arxiv.org/abs/2601.12895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UGD: An Unsupervised Geometric Distance for Evaluating Real-world Noisy Point Cloud Denoising](https://doi.org/10.1109/tvcg.2026.3685664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Multi-Task Learning for Joint Modulation Recognition and SINR Estimation](https://arxiv.org/abs/2608.28865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Driven Anomaly Detection for Psychotic Relapse Using Smartwatches: Forecasting and Multi-Task Learning Fusion](https://arxiv.org/abs/2605.13816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniAfford: Token-Routed Multitask Learning for Generalizable 2D-3D Affordance Perception](https://arxiv.org/abs/2609.37264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniCAD: A Unified Benchmark and Universal Model for Multi-Modal Multi-Task CAD](https://arxiv.org/abs/2606.05058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unified Multimodal and Multilingual Retrieval via Multi-Task Learning with NLU Integration](https://arxiv.org/abs/2601.14714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Optimization of Source Weights and Transfer Quantities in Multi-Source Transfer Learning: An Asymptotic Framework](https://arxiv.org/abs/2601.10779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniH$^3$: Unifying Hierarchical Homogeneity and Heterogeneity for All-in-One Medical Image Restoration](https://arxiv.org/abs/2609.11156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uni-HOI:A Unified framework for Learning the Joint distribution of Text and Human-Object Interaction](https://arxiv.org/abs/2604.27491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uni-HOI:A Unified framework for Learning the Joint distribution of Text and Human-Object Interaction](https://doi.org/10.1145/3767308.3835105) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [UniPINN: A Unified PINN Framework for Multi-task Learning of Diverse Navier-Stokes Equations](https://arxiv.org/abs/2603.10466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniPoRA: A Unified Prompt–LoRA Framework with Shared-Aware Prompt Pruning for Parameter-Efficient Multi-Task Learning](https://doi.org/10.1145/3862739.3863221) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
 | [Universal Hypernetworks for Arbitrary Models](https://arxiv.org/abs/2604.02215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -45,7 +45,7 @@
 | [Video-Text Temporal Localization via Multi-Scale Convolution and Dynamic Routing](https://arxiv.org/abs/2607.05093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VisNet: Efficient Person Re-Identification via Alpha-Divergence Loss, Feature Fusion and Dynamic Multi-Task Learning](https://arxiv.org/abs/2601.00307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Voxel Deformation-Aware Neural Intersection Function](https://arxiv.org/abs/2604.24666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VQActFlow: Vector-Quantized Action Mode Steering for Multi-Task Robot Manipulation](https://arxiv.org/abs/2606.21600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VQActFlow: Vector-Quantized Action Mode Steering for Multi-Task Robot Manipulation](https://doi.org/10.1109/lra.2026.3748668) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Weight and Height Estimation from a Single Human Image Captured in the Wild](https://arxiv.org/abs/2607.26104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [When Gradients Collide: Failure Modes of Multi-Objective Prompt Optimization for LLM Judges](https://arxiv.org/abs/2605.26046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WILLIE: A Unified Framework and Benchmark for Wound Classification, Segmentation, and Localization](https://arxiv.org/abs/2610.05341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

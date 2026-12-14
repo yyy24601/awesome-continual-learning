@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Convergence Analysis of Nyström Subsampling in Covariate Shift Adaptation for Misspecified case](https://arxiv.org/abs/2606.22259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conversational Domain Adaptation of IndicTrans2 across 21 Indic Languages via Experience Replay and Model Soups](https://arxiv.org/abs/2606.29024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoRe-DA: Contrastive Regression for Unsupervised Domain Adaptation in Surgical Skill Assessment](https://arxiv.org/abs/2603.29666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoRE: Relating Fine-Grained Chest X-ray Findings in Anatomical Context](https://arxiv.org/abs/2610.30584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoRe-SAM3: Conditional Semantic--Visual Reconciliation for SAM3 Crack Segmentation](https://arxiv.org/abs/2609.05816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [COSMO: Consensus-Driven Shift Modulation for Source-Free Domain Adaptation](https://arxiv.org/abs/2608.04604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cost-Penalized Fitness in FMA-Orchestrated Mixture of Experts: Experimental Evidence for Molecular Memory in Domain Adaptation](https://arxiv.org/abs/2604.00812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoughSense: Five-Class Respiratory Disease Classification via Whisper Encoder Fine-Tuning and Dual-Encoder Cross-Attention Fusion with Balanced Contrastive Learning](https://arxiv.org/abs/2606.02998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Counterfactual Auditing of Bias in Open-Source Large Language Models for Clinical Triage](https://arxiv.org/abs/2610.01963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Few-Shot Personalized Age Estimation](https://arxiv.org/abs/2604.09125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-Tuning Cycle-GAN for Domain Adaptation of MRI Images](https://arxiv.org/abs/2601.12512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-Tuning DialoGPT on Common Diseases in Rural Nepal for Medical Conversations](https://doi.org/10.3126/injet-indev.v2i2.95701) | 2026 | International Journal on Engineering Technology and Infrastructure Development | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Fine-Tuning Strategy, Not Just Data: A Statistically Rigorous Audit of Gender and Stereotypical Bias in Embedding Models for HR Recommendation Systems](https://arxiv.org/abs/2610.14579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinixDoc: Rethinking Financial Document Parsing Beyond Saturated Benchmarks](https://arxiv.org/abs/2608.22842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinVector-Market-4B: A Controlled Study of LoRA Adaptation for Structured Financial Tasks](https://arxiv.org/abs/2610.08882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinVision: Multimodal AI for Visualizing Financial Narratives](https://arxiv.org/abs/2611.19956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ForensicNet: Lightweight Attention-Enhanced MobileNetV2 for Automated Face Identification](https://doi.org/10.48084/etasr.18636) | 2026 | Engineering, Technology &amp;amp; Applied Science Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FORGE: Fine-grained Multimodal Evaluation for Manufacturing Scenarios](https://arxiv.org/abs/2604.07413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Pathology Foundation Models are Scanner Sensitive: Benchmark and Mitigation with Contrastive ScanGen Loss](https://arxiv.org/abs/2507.22092) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PeftCD: Leveraging Vision Foundation Models with Parameter-Efficient Fine-Tuning for Remote Sensing Change Detection](https://arxiv.org/abs/2509.09572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Per-Domain Generalizing Policies: On Validation Instances and Scaling Behavior](https://arxiv.org/abs/2505.00439) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Guided Image Dehazing Diffusion](https://arxiv.org/abs/2504.21385) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [VCode: a Multimodal Coding Benchmark with SVG as Symbolic Visual Representation](https://arxiv.org/abs/2511.02778) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Verifiable Natural Language to Linear Temporal Logic Translation: A Benchmark Dataset and Evaluation Suite](https://arxiv.org/abs/2507.00877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VerifyBench: A Systematic Benchmark for Evaluating Reasoning Verifiers Across Domains](https://arxiv.org/abs/2507.09884) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VideoSSR: Video Self-Supervised Reinforcement Learning](https://arxiv.org/abs/2511.06281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

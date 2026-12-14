@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Lean 4 formalization of &quot;Tight Mutual Information Estimation With Contrastive Fenchel-Legendre Optimization&quot; (arXiv:2107.01131)](https://github.com/google-deepmind/formal-papers-2021/tree/main/arxiv/2107.01131) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
+| [Learn Before Represent: Bridging Generative and Contrastive Learning for Domain-Specific LLM Embeddings](https://arxiv.org/abs/2601.11124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning 1-Bit LiDAR-based Localization with Auxiliary Objective](https://arxiv.org/abs/2606.27729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning-Driven Channel Representation for Wireless Localization: From Channel Observations to Location Inference](https://arxiv.org/abs/2607.14938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving](https://arxiv.org/abs/2612.02720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -162,26 +164,24 @@
 | [Training-Adaptive Convolutional Sparse Coding via Information Bottleneck for Robust Visual Representation](https://arxiv.org/abs/2609.19122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training deep physical neural networks with local physical information bottleneck](https://arxiv.org/abs/2602.09569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training Deep Physics-Informed Kolmogorov-Arnold Networks](https://doi.org/10.1016/j.cma.2026.118761) | 2026 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Translation from the Information Bottleneck Perspective: an Efficiency Analysis of Spatial Prepositions in Bitexts](https://arxiv.org/abs/2603.19924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UG-UMRE: Uncertainty-Guided Modality Augmentation and Distributional Calibration for Unified Multimodal Relation Extraction](https://arxiv.org/abs/2608.04949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Translation from the Information Bottleneck Perspective: an Efficiency Analysis of Spatial Prepositions in Bitexts](https://doi.org/10.63317/35xqh9dxbax3) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [UG-UMRE: Uncertainty-Guided Modality Augmentation and Distributional Calibration for Unified Multimodal Relation Extraction](https://doi.org/10.1145/3767308.3835772) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unifying Latent Collapse Metrics: What They Measure and What They Miss](https://arxiv.org/abs/2605.15965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unlocking Latent Personalization in LLMs](https://arxiv.org/abs/2609.33182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Causal Prototypical Networks for De-biased Interpretable Dermoscopy Diagnosis](https://arxiv.org/abs/2602.23752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [URMF: Uncertainty-aware Robust Multimodal Fusion for Multimodal Sarcasm Detection](https://arxiv.org/abs/2604.06728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variable Input Masked Autoencoders for Wrist-Worn Accelerometry](https://arxiv.org/abs/2610.17383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Dual-path Attention Network for CSI-Based Gesture Recognition](https://arxiv.org/abs/2601.13745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Variational Garrote for Sparse Inverse Problems](https://arxiv.org/abs/2603.12562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Variational Garrote for Sparse Inverse Problems](https://doi.org/10.1016/j.jocs.2026.102980) | 2026 | Journal of Computational Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VBO-MI: A Differentiable Black-Box Optimization Framework via Variational Mutual Information Estimation](https://arxiv.org/abs/2610.24491) | 2026 | TMLR | — | — | Metadata verified | metadata_api |
 | [Vector Quantized Information Bottleneck Mitigation of Adversarial Attacks on Modulation Classifiers](https://arxiv.org/abs/2611.33456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VETime: Vision Enhanced Zero-Shot Time Series Anomaly Detection](https://arxiv.org/abs/2602.16681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VFAD: Variational Semantic Prompting Meets Frequency-Adaptive Representation Learning for Zero-Shot Anomaly Detection](https://arxiv.org/abs/2607.29370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VIB-AVSR: Variational Information Bottleneck for Noise-Robust LLM-Based Audio-Visual Speech Recognition](https://arxiv.org/abs/2606.29632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VIB-Probe: Detecting and Mitigating Hallucinations in Vision-Language Models via Variational Information Bottleneck](https://arxiv.org/abs/2601.05547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VINO: Video-driven Invariance for Non-contextual Objects via Structural Prior Guided De-contextualization](https://arxiv.org/abs/2603.07222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VISion On Request: Enhanced VLLM efficiency with sparse, dynamically selected, vision-language interactions](https://arxiv.org/abs/2603.23495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VNDUQE: Information-Theoretic Novelty Detection using Deep Variational Information Bottleneck](https://arxiv.org/abs/2605.11551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WaterVIB: Learning Minimal Sufficient Watermark Representations via Variational Information Bottleneck](https://arxiv.org/abs/2602.21508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [What Breaks in Multi-Image Schema Application? Factorial Oracle Interventions Reveal an Instance-Information Bottleneck](https://arxiv.org/abs/2610.19611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [What Breaks in Multi-Image Schema Application? Factorial Oracle Interventions Reveal an Instance-Information Bottleneck](https://doi.org/10.23919/fruct72713.2026.11787757) | 2026 | 40th Conference of Open Innovations Association (FRUCT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [What Do Neural Networks Learn for TDOA Estimation? A Cross-Architecture Probing Study](https://arxiv.org/abs/2606.22020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Fits (Into Few Tokens) Doesn&#x27;t Overfit: Compression and Generalization in ML Research Agents](https://arxiv.org/abs/2606.11045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What Should an Information Bottleneck Encoder Learn? Separating Representation Learning from Rate Control](https://arxiv.org/abs/2610.36255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

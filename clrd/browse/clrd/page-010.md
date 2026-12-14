@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| GOAT-Bench: A Benchmark for Multi-modal Lifelong Navigation | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
+| Grad-Match: Gradient Matching Based Data Subset Selection for Efficient Deep Model Training | Unknown | ICML | A | A&#42; | Candidate | curated_label |
+| Growing a Brain with Sparsity-Inducing Generation for Continual Learning | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
+| [&#96;iCaRL&#96;: Incremental Classifier and Representation Learning. CVPR2017](https://arxiv.org/abs/1611.07725) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
+| ICON: Incremental CONfidence for Joint Pose and Radiance Field Optimization | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
+| Label-Efficient Online Continual Object Detection in Streaming Video | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
+| Label-Guided Knowledge Distillation for Continual Semantic Segmentation on 2D Images and 3D Point Clouds | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
+| [Learning an Embedding Space for Transferable Robot Skills](https://openreview.net/forum?id=rk07ZXZRb) | Unknown | ICLR | A | A&#42; | Candidate | curated_label |
 | Learning Multiple Dense Prediction Tasks from Partially Annotated Data | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
 | Lifelong Graph Learning | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
 | Lifelong Person Re-identification by Pseudo Task Knowledge Preservation | Unknown | AAAI | A | A&#42; | Candidate | curated_label |
@@ -67,6 +75,7 @@
 | [SELECT: SELEctive Context Transfer for Class-Incremental Semantic Segmentation](https://doi.org/10.5244/c.40.49) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Task Relevance-Driven Prompt Expansion for Federated Continual Learning](https://doi.org/10.1109/tpami.2026.3748054) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TCL: Enabling Fast and Efficient Cross-Hardware Tensor Program Optimization via Continual Learning](https://doi.org/10.1145/3858615) | 2026 | ACM Transactions on Architecture and Code Optimization | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Unified Gradient Projection: Language-Balanced Continual Learning for Multilingual Low-Resource ASR](https://doi.org/10.21437/interspeech.2026-1915) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TempRetriever: Fusion-based Temporal Dense Passage Retrieval for Time-Sensitive Questions](https://dl.acm.org/doi/10.1145/3773966.3777938) | 2026 | WSDM | B | A | Candidate | curated_label |
 | [Unsupervised Continual Clustering via Forward-Backward Knowledge Distillation](https://link.springer.com/chapter/10.1007/978-3-032-37657-2_4) | 2026 | ECML PKDD | B | A | Candidate | curated_label |
 | [A3-TTA: Adaptive Anchor Alignment Test-Time Adaptation for Image Segmentation](https://doi.org/10.1109/tip.2025.3644789) | 2025 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -195,12 +204,3 @@
 | [Self-Supervised Training Enhances Online Continual Learning](https://arxiv.org/abs/2103.14010) | 2021 | BMVC | C | A | Conflict | curated_label |
 | [Studying Catastrophic Forgetting in Neural Ranking Models](https://arxiv.org/abs/2101.06984) | 2021 | ECIR | C | A | Metadata verified | curated_label |
 | [Towards Continual Learning for Multilingual Machine Translation via Vocabulary Substitution](https://arxiv.org/abs/2103.06799) | 2021 | NAACL | B | A | Metadata verified | curated_label |
-| [Towards Lifelong Learning of End-to-end ASR](https://doi.org/10.21437/interspeech.2021-563) | 2021 | INTERSPEECH | B | A | Metadata verified | curated_label |
-| [Continual Learning for Neural Machine Translation](https://aclanthology.org/2021.naacl-main.310/) | 2021 | NAACL | B | A | Candidate | curated_label |
-| [ADER: Adaptively Distilled Exemplar Replay Towards Continual Learning for Session-based Recommendation](https://arxiv.org/abs/2007.12000) | 2020 | RecSys | B | A | Metadata verified | curated_label |
-| [Class-incremental Learning via Deep Model Consolidation](https://arxiv.org/abs/1903.07864) | 2020 | WACV | — | A | Metadata verified | curated_label |
-| [Continual Learning for Multi-Dialect Acoustic Models](https://doi.org/10.21437/interspeech.2020-1797) | 2020 | INTERSPEECH | B | A | Metadata verified | metadata_api |
-| [Continual Learning in Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2020-2962) | 2020 | INTERSPEECH | B | A | Metadata verified | metadata_api |
-| [Continual Learning Using Bayesian Neural Networks](https://arxiv.org/abs/1910.04112) | 2020 | TPAMI | A | — | Metadata verified | curated_label |
-| [Continual Representation Learning for Biometric Identification](https://arxiv.org/abs/2006.04455) | 2020 | WACV | — | A | Metadata verified | curated_label |
-| [GraphSAIL: Graph Structure Aware Incremental Learning for Recommender Systems](https://doi.org/10.1145/3340531.3412754) | 2020 | CIKM | B | A | Metadata verified | curated_label |

@@ -4,9 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [VideoSSR: Video Self-Supervised Reinforcement Learning](https://arxiv.org/abs/2511.06281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViP$^2$-CLIP: Visual-Perception Prompting with Unified Alignment for Zero-Shot Anomaly Detection](https://arxiv.org/abs/2505.17692) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vision and Language Integration for Domain Generalization](https://arxiv.org/abs/2504.12966) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vision Foundation Models for Domain Generalisable Cross-View Localisation in Planetary Ground-Aerial Robotic Teams](https://doi.org/10.1109/isparo66239.2025.11437007) | 2025 | International Conference on Space Robotics (iSpaRo) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Vision-Language Semantic Aggregation Leveraging Foundation Model for Generalizable Medical Image Segmentation](https://arxiv.org/abs/2509.08570) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Visual Bridge: Universal Visual Perception Representations Generating](https://arxiv.org/abs/2511.07877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weight Averaging for Out-of-Distribution Generalization and Few-Shot Domain Adaptation](https://arxiv.org/abs/2501.08361) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

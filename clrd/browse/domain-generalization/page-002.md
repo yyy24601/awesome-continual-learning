@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [One-Step Generalization Ratio Guided Optimization for Domain Generalization](https://proceedings.mlr.press/v267/cho25c.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [On the Out-of-Distribution Generalization of Self-Supervised Learning](https://proceedings.mlr.press/v267/qiang25a.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [OSLoPrompt: Bridging Low-Supervision Challenges and Open-Set Domain Generalization in CLIP](https://openaccess.thecvf.com/content/CVPR2025/html/C_OSLoPrompt_Bridging_Low-Supervision_Challenges_and_Open-Set_Domain_Generalization_in_CLIP_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Out-of-distribution Generalization for Total Variation based Invariant Risk Minimization](https://proceedings.iclr.cc/paper_files/paper/2025/hash/1feddcfb42229ca84d3070c7d540daaa-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [PEER pressure: Model-to-Model Regularization for Single Source Domain Generalization](https://openaccess.thecvf.com/content/CVPR2025/html/Cho_PEER_Pressure_Model-to-Model_Regularization_for_Single_Source_Domain_Generalization_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -109,6 +111,8 @@
 | [Multi-view multi-scale adapter squeeze excitation network with domain generalization for cross-subject emotion recognition](https://doi.org/10.1016/j.eswa.2025.129222) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Out-of-distribution generalization on molecular graphs via causal-spurious subgraph decoupling and counterfactual generation](https://doi.org/10.1016/j.eswa.2026.133354) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Semi-Supervised Domain Adaptation with Latent Diffusion for Pathology Image Classification](https://doi.org/10.1109/jbhi.2026.3727978) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [UniPAR: A Unified Framework for Pedestrian Attribute Recognition](https://doi.org/10.1049/cvi2.70081) | 2026 | IET Computer Vision | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [UniPET: a universal network for high-quality PET image denoising across varied dose reduction factors](https://doi.org/10.1016/j.media.2026.104059) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CLIP-aware Domain-Adaptive Super-Resolution](https://doi.org/10.1007/s00530-025-01849-8) | 2025 | Multimedia Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [UBMF: Uncertainty-Aware Bayesian Meta-Learning Framework for Fault Diagnosis with Imbalanced Industrial Data](https://doi.org/10.1016/j.knosys.2025.113772) | 2025 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Twelve Leads to Single: Cross-Lead Knowledge Distillation for Domain-Generalized Atrial Fibrillation Detection](https://doi.org/10.1016/j.bspc.2026.111520) | 2027 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [BamiBERT: A New BERT-based Language Model for Vietnamese](https://arxiv.org/abs/2607.02259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BanglaSentNet: An Explainable Hybrid Deep Learning Framework for Multi-Aspect Sentiment Analysis with Cross-Domain Transfer Learning](https://doi.org/10.1007/s42979-026-05053-x) | 2026 | SN Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Benchmark-Based Comparative Assessment of Publicly Benchmarked Indian Foundation Models: A Capability and Evaluation-Maturity Framework](https://arxiv.org/abs/2608.11891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking bandgap prediction in semiconductors under experimental and realistic evaluation settings](https://arxiv.org/abs/2604.25568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Computational Pathology Foundation Models For Semantic Segmentation](https://arxiv.org/abs/2602.18747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Vision Foundation Models for Domain-Generalizable Face Anti-Spoofing](https://arxiv.org/abs/2604.19196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BenthicDINO: Physics-Informed Self-Distillation for View-Invariant Side-Scan Sonar Representations](https://arxiv.org/abs/2608.23215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

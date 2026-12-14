@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Probabilistic Programming with Programmable Variational Inference](https://doi.org/10.1145/3656463) | 2024 | Proceedings of the ACM on Programming Languages | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Bayesian neural network correction of RANS turbulence models with uncertainty quantification in separated flows](https://doi.org/10.1016/j.compfluid.2026.107370) | 2027 | Computers &amp;amp; Fluids | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Modelling magnetic material properties with uncertainty-aware neural networks](https://doi.org/10.1016/j.commatsci.2026.115073) | 2027 | Computational Materials Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [System-level nonequivalence between integrated information and expected free energy in noisy permutation networks](https://doi.org/10.1016/j.neuroscience.2026.11.021) | 2027 | Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [4D Parallelism Unlocks Exascale Bayesian Neural Networks for High-Fidelity Atmospheric Modeling](https://arxiv.org/abs/2609.12815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A 185 TOPS/W/mm2 Bayesian Inference Engine with 640 aJ Write-Free FeFET GRNG for Uncertainty-Aware Aerial Search and Rescue](https://doi.org/10.1109/tcasai.2026.3707133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [A Boltzmann-machine-enhanced Transformer For DNA Sequence Classification](https://arxiv.org/abs/2603.26465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerated Regularized Wasserstein Proximal Sampling Algorithms](https://arxiv.org/abs/2601.09848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Acceleration and its Limits in Gaussian Variational Inference](https://arxiv.org/abs/2610.21020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [HyperMC: Multi-Fidelity Hyperparameter Tuning for Stochastic Gradient MCMC](https://arxiv.org/abs/2609.02138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying cross-species communication with XenoComm](https://doi.org/10.1186/s13059-026-04381-8) | 2026 | Genome biology | — | — | Metadata verified | metadata_api |
 | [Impact of Gaia-Sausage-Enceladus merger revealed by a single cosmic clock: thick-to-thin disc transition, gas disc shrinking and bar formation](https://arxiv.org/abs/2610.30237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Implicit and explicit reparameterizations of the Folded Normal and Rice distributions](https://arxiv.org/abs/2610.17151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Implicit Variational Rejection Sampling](https://arxiv.org/abs/2606.14235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ImprovedVBGS: Real-time Continual Variational Bayes Gaussian Splatting](https://arxiv.org/abs/2607.15542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Generalization and Uncertainty Quantification of Photometric Redshift Models](https://doi.org/10.3847/1538-3881/ae2ffe) | 2026 | The Astronomical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Indirect Variational Inference: Applications to Earnings Dynamics](https://arxiv.org/abs/2607.15168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inductive Inference of Cellular Automata](https://doi.org/10.4204/eptcs.451.16) | 2026 | Electronic Proceedings in Theoretical Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

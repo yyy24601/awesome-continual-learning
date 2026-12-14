@@ -4,6 +4,23 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Optimized Multi-Contrast Self-Supervised MRI Reconstruction using Learned k-space Partitioning](https://doi.org/10.1109/tbme.2026.3713846) | 2026 | IEEE Transactions on Biomedical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Optimizing EEG Graph Structure for Seizure Detection: An Information Bottleneck and Self-Supervised Learning Approach](https://doi.org/10.1109/ichi69079.2026.00035) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Optimizing Multi-Modal Models for Image-Based Shape Retrieval: The Role of Pre-Alignment and Hard Contrastive Learning](https://arxiv.org/abs/2603.06982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ORACLE: Orchestrate NPC Daily Activities using Contrastive Learning with Transformer-CVAE](https://arxiv.org/abs/2603.23933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Orthogonalized Multimodal Contrastive Learning with Asymmetric Masking for Structured Representations](https://arxiv.org/abs/2602.14983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OSCS-SupCon: Orthogonal Sigmoid-based Common and Style Supervised Contrastive Learning for Robust Feature Disentanglement](https://arxiv.org/abs/2606.11233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Outcome-Guided Contrastive Learning for Survival Prediction from Histopathology Images](https://arxiv.org/abs/2612.08446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OVA-IB: One vs All Information Bottleneck for Multi-Modal Alignment](https://arxiv.org/abs/2605.29900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Overlap-Aware Soft-InfoNCE for Fine-Grained Emotion Classification](https://arxiv.org/abs/2612.11754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PACD-Net: Pseudo-Augmented Contrastive Distillation for Glycemic Control Estimation from SMBG](https://arxiv.org/abs/2605.20751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PACE-ECG: Patient-Aware Contrastive ECG Pretraining; Leveraging Longitudinal Structure for Transferable Representations](https://arxiv.org/abs/2611.12307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pailitao-VL: Unified Embedding and Reranker for Real-Time Multi-Modal Industrial Search](https://arxiv.org/abs/2602.13704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PAIR: Depiction-Invariant Representation Learning for Optical Chemical Structure Recognition](https://arxiv.org/abs/2611.40395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PAIR: Proprioception-Aligned Image-Ray Representations for Viewpoint-Robust Manipulation](https://arxiv.org/abs/2611.11798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Panda Diplomacy: Sensor-level Representation Learning across High-Energy and Nuclear Physics](https://arxiv.org/abs/2609.00611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pan-FM: A Pan-Organ Foundation Model with Saliency-Guided Masking for Missing Robustness](https://arxiv.org/abs/2605.07055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parameter-Efficient Domain Adaption for CSI Crowd-Counting via Self-Supervised Learning with Adapter Modules](https://arxiv.org/abs/2601.02203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Self-Supervised Adaptation for EEG-FM under Fixed Computational Budgets](https://arxiv.org/abs/2608.24727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PassSum: Leveraging Paths of Abstract Syntax Trees and Self-Supervision for Code Summarization](https://arxiv.org/abs/2610.15435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PAST-TIDE: Prototype-Anchored Statement Tuning with Topic-Invariant Normalization for Stance Detection](https://doi.org/10.63317/4an3eqwpdtpf) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,20 +204,3 @@
 | [RoAD Benchmark: How LiDAR Models Fail under Coupled Domain Shifts and Label Evolution](https://arxiv.org/abs/2601.07855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Road Maps as Free Geometric Priors: Weather-Invariant Drone Geo-Localization with GeoFuse](https://arxiv.org/abs/2605.14925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RoboKA: KAN Informed Multimodal Learning for RoboCall Surveillance System](https://arxiv.org/abs/2605.00156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust and Generalizable Atrial Fibrillation Detection from ECG Using Time-Frequency Fusion and Supervised Contrastive Learning](https://doi.org/10.1038/s41598-026-64715-1) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Robust Audio-Text Retrieval via Cross-Modal Attention and Hybrid Loss](https://arxiv.org/abs/2604.23323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Cross-Domain Generalization Using Unlabeled Target Data with Source-Domain Supervision](https://doi.org/10.1016/j.compbiomed.2026.111788) | 2026 | Computers in Biology and Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Robustness in Foundation Models](https://doi.org/10.1108/ftcgv-05-2026-0117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust parameter inference for Taiji via time-frequency contrastive learning and normalizing flows](https://arxiv.org/abs/2604.13867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Scene Transfer for PointGoal Navigation via Privileged Sensor Guided Contrastive Learning](https://doi.org/10.1109/lra.2026.3728340) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Robust Smart Contract Vulnerability Detection via Contrastive Learning-Enhanced Granular-ball Training](https://doi.org/10.1109/tnse.2026.3742375) | 2026 | IEEE Transactions on Network Science and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Robust Transfer Learning for Paper ECG Recognition](https://arxiv.org/abs/2609.39581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RoCoMark: Robust Code Watermarking Against LLM-Based Functionality-Preserving Rewriting Attacks](https://arxiv.org/abs/2611.11399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ROGLE: Robust Global-Local Alignment with Automated Region Supervision for Text-Based Person Search](https://arxiv.org/abs/2606.01825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RPNT: Robust Pre-trained Neural Transformer -- A Pathway for Generalized Motor Decoding](https://arxiv.org/abs/2601.17641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [R-SLPR: Region-based Small-to-Large Point-cloud Registration with Contrastive Learning](https://doi.org/10.1016/j.jmsy.2026.09.006) | 2026 | Journal of Manufacturing Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [RumorGuard: An Invariant Rationale Guided Graph Contrastive Learning Approach for Robust Rumor Detection](https://arxiv.org/abs/2611.37126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RuntimeSlicer: Towards Generalizable Unified Runtime State Representation for Failure Management](https://doi.org/10.1145/3803437.3805559) | 2026 | Proceedings of the 34th ACM International Conference on the Foundations of Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [RVLoss: Runoff Vote Loss for Self-Supervised LiDAR Scene Flow Estimation](https://arxiv.org/abs/2608.18864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RxnCLF: Contrastive Transformation-Aware Reaction Foundation Model for Improved Reactivity Prediction](https://arxiv.org/abs/2608.06259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [S$^2$COPE: Self-Supervised Concept Discovery via Preference Learning](https://arxiv.org/abs/2606.14586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

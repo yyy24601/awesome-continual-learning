@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Comprehensive Framework for Long-Term Resiliency Investment Planning under Extreme Weather Uncertainty for Electric Utilities](https://arxiv.org/abs/2604.02504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A connectedness result for convex polynomial multi-objective optimization without boundedness](https://arxiv.org/abs/2610.01029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapting Polyhedral Dominance Cones to Ordinal Preference Structures](https://arxiv.org/abs/2601.02796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Multi-Objective Tiered Storage Configuration for KV Cache in LLM Service](https://arxiv.org/abs/2603.08739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Smooth Tchebycheff Attention for Multi-Objective Policy Optimization](https://doi.org/10.15607/rss.2026.xxii.134) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Enhancing Language Models for Robust Greenwashing Detection](https://arxiv.org/abs/2601.21722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enlight: Fast Low-Light Image Enhancement via Multi-Objective Optimization and Shadow-Aware Refinement](https://arxiv.org/abs/2606.21674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropy Pacing Policy Optimization for Multi-Task Agentic Reinforcement Learning](https://arxiv.org/abs/2607.07178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Eradicating Negative Transfer in Multi-Physics Foundation Models via Sparse Mixture-of-Experts Routing](https://arxiv.org/abs/2605.15179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ERFSL: An Efficient Reward Function Searcher via Language Models for Custom-Environment Multi-Objective Optimization (Student Abstract)](https://arxiv.org/abs/2605.19259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

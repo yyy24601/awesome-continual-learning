@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [IFCMemoryBench: Evaluating Long-Term Memory of LLM-Based Agents in BIM Information Retrieval](https://arxiv.org/abs/2607.26072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IGAA: Intent-Driven General Agentic AI for Edge Services Scheduling using Generative Meta Learning](https://arxiv.org/abs/2601.13702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [iGSP:Implicit Gradient Subspace Projection for Efficient Continual Learning of Vision-Language Models](https://arxiv.org/abs/2605.19301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IIns-VAE+: A Robust Transfer Learning Framework for Environmental Identification in Wireless Sensing](https://arxiv.org/abs/2609.06131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ILSIC: Corpora for Identifying Indian Legal Statutes from Queries by Laypeople](https://arxiv.org/abs/2602.00881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Image-based binary classification of concrete carbonation using MobileNetV2 and Grad-CAM](https://doi.org/10.20528/cjcrl.2026.1238) | 2026 | Challenge Journal of Concrete Research Letters | — | — | Metadata verified | metadata_api |
+| [Image-Based Classification of Olive Species Specific to Turkiye with Deep Neural Networks](https://arxiv.org/abs/2603.00168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Image-Based Classification of Olive Varieties Native to Turkiye Using Multiple Deep Learning Architectures: Analysis of Performance, Complexity, and Generalization](https://arxiv.org/abs/2602.18530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Image-Based Malware Type Classification on MalNet-Image Tiny: Effects of Multi-Scale Fusion, Transfer Learning, Data Augmentation, and Schedule-Free Optimization](https://arxiv.org/abs/2604.21153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Image Rotation Angle Estimation: Five Circular-Aware Methods Across Sixteen Architectures](https://arxiv.org/abs/2603.25351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Nepali Currency Denomination Classification Using Convolutional Neural Networks (CNNs) and MobileNetV2: An Experimental Comparison](https://arxiv.org/abs/2611.33713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Net4Meows: A Lightweight Convolutional Architecture for Cat Vocalization Classification on Real-Time Embedded Applications](https://doi.org/10.3390/ani16243968) | 2026 | Animals | — | — | Metadata verified | metadata_api |
 | [Network sampling: a comparative review](https://arxiv.org/abs/2611.18736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Cellular Automata Learn General Features in their Hidden Channels](https://arxiv.org/abs/2609.21870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural ensemble Kalman filter: Data assimilation for compressible flows with shocks](https://doi.org/10.1016/j.jcp.2026.115136) | 2026 | Journal of Computational Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Neural Network Conversion of Machine Learning Pipelines](https://arxiv.org/abs/2603.25699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Organ Transplantation (NOT): Checkpoint-Based Modular Adaptation for Transformer Models](https://arxiv.org/abs/2601.13580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Video Compression with Domain Transfer](https://doi.org/10.1109/iscas66217.2026.11561917) | 2026 | IEEE International Symposium on Circuits and Systems (ISCAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [NeuroAdaptTrainer: A Fiji/ImageJ Plugin for YOLO-Based Neuron Segmentation, InteractiveCorrection and Transfer Learning](https://doi.org/10.1016/j.softx.2026.103150) | 2026 | SoftwareX | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Neuron Incidence Redistribution for Fairness in Medical Image Classification](https://arxiv.org/abs/2605.19393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

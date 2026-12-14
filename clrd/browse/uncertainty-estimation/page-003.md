@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bayes, E-values and Testing](https://arxiv.org/abs/2602.04146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian 3D Steerable CNNs: Enabling Equivariance and Uncertainty Quantification Simultaneously](https://arxiv.org/abs/2606.15479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Complete-Pooling in Cross-Subject Classification for Motor Imagery Electroencephalogram](https://doi.org/10.1088/2057-1976/aec567) | 2026 | Biomedical Physics &amp;amp; Engineering Express | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Bayesian Conformal Prediction as a Decision Risk Problem](https://arxiv.org/abs/2602.03331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Doppler Imaging: Simultaneous Inference of Surface Maps and Geometric Parameters](https://doi.org/10.3847/1538-4357/ae6fa7) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Bayesian Elicitation with LLMs: Model Size Helps, Extra &quot;Reasoning&quot; Doesn&#x27;t Always](https://doi.org/10.1109/mipro70003.2026.11591918) | 2026 | 49th MIPRO ICT and Electronics Convention (MIPRO) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Bayesian estimation of spectral parameters of the 6.7-GHz methanol maser G339.884-1.259 from GRAO observations](https://doi.org/10.1093/mnras/stag1039) | 2026 | Monthly Notices of the Royal Astronomical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Bayesian Generalized Network Autoregressive Model with Structured Shrinkage and Persistence Priors](https://arxiv.org/abs/2609.07257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Graphical Memory for Active Evidence Retrieval in Large Language Models](https://arxiv.org/abs/2612.01614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Inference for Extracting Barrier Distributions from Fusion Excitation Functions](https://doi.org/10.1016/j.physletb.2026.141168) | 2026 | Physics Letters B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Bayesian inference for ordinary differential equations models with heteroscedastic measurement error](https://arxiv.org/abs/2603.21549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Interpolating Neural Network (B-INN): a scalable and reliable Bayesian model for large-scale physical systems](https://arxiv.org/abs/2601.22860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian learning and data assimilation with differentiable glacier mass-balance models](https://arxiv.org/abs/2612.01539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Learning of (n,p) Reaction Cross Sections with Quantified Uncertainties](https://arxiv.org/abs/2603.04789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Localization and Uncertainty Quantification of Trace Species in Two-Dimensional SIMS Imaging](https://arxiv.org/abs/2608.08495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian NB-GARMA Count Time Series](https://doi.org/10.5281/zenodo.24457307) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Bayesian Neural Networks and Conventional Machine Learning for High-Entropy Alloy Phase Classification under Alloy-System Validation](https://doi.org/10.5281/zenodo.25036483) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Bayesian Optimization of a Multi-Product Chemical Reactor Using Composite Models and Partial Physics Knowledge](https://arxiv.org/abs/2606.08611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Rate Inference for Sequence Motif Dynamics in Systems of Reactive Nucleic Acids](https://arxiv.org/abs/2604.25701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [Conformal Candidate Certification for Offline Model-Based Optimization](https://arxiv.org/abs/2606.15217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Cascade: Distribution-Free Accuracy Guarantees for Multi-Tier LLM Inference](https://arxiv.org/abs/2607.25018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal confidence intervals with an application to small area estimation](https://arxiv.org/abs/2608.02766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Constraint Tightening for Chance-Constrained Motion Planning with Unknown Dynamics](https://doi.org/10.1109/lcsys.2026.3746351) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Conformal Graph Prediction with Z-Gromov-Wasserstein Distances](https://arxiv.org/abs/2603.02460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ConformalHDC: Uncertainty-Aware Hyperdimensional Computing with Application to Neural Decoding](https://arxiv.org/abs/2602.21446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Individual Treatment Effect Estimation under Networked Interference](https://arxiv.org/abs/2609.15254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformalized Data-Driven Reachability Analysis with PAC Guarantees](https://arxiv.org/abs/2603.12220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformalized Lee Inference: Distribution-Free Prediction Sets for Individual Treatment Effect under Monotone Sample Selection](https://arxiv.org/abs/2607.02898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformalized Neural Networks for Federated Uncertainty Quantification under Dual Heterogeneity](https://arxiv.org/abs/2602.23296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformalized Percentile Interval: Finite Sample Validity and Improved Conditional Performance](https://arxiv.org/abs/2605.03233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformalized Robust Principal Component Analysis](https://doi.org/10.1007/s11222-026-10940-7) | 2026 | Statistics and Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Conformalized Signal Temporal Logic Inference under Covariate Shift](https://arxiv.org/abs/2603.27062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformalized Super Learner](https://arxiv.org/abs/2604.22391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformalized Transfer Learning for Li-ion Battery State of Health Forecasting under Manufacturing and Usage Variability](https://arxiv.org/abs/2603.24475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Kelly: When Marginal Coverage Transfers and the Economics Do Not](https://doi.org/10.1145/3858063.3858791) | 2026 | Proceedings of the 7th ACM International Conference on AI in Finance | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Conformal Language Modeling via Posterior Sampling](https://arxiv.org/abs/2606.03731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Margin Risk Minimization: An Envelope Framework for Robust Learning under Label Noise](https://arxiv.org/abs/2604.06468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Margins for Electrical Transmission Capacity Under Fixed Balancing Policies](https://arxiv.org/abs/2609.11823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

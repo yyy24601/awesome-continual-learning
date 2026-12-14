@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FA-DETR: A Structure-Prior and Feature-Alignment-Enhanced Real-Time Detection Transformer for Small-Object Detection in UAV Imagery](https://doi.org/10.3390/electronics15235725) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
+| [Failure of ambient closed-set large-deviation upper bounds in entropic optimal transport](https://arxiv.org/abs/2604.20827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FairDiff: Mitigating the Self-Reinforcing Matthew Effect in Diffusion Recommender Models](https://arxiv.org/abs/2609.36671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FAIR Universe Weak Lensing ML Uncertainty Challenge: Dataset and Cosmological Inference Competition](https://arxiv.org/abs/2611.10228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast and Large-Scale Unbalanced Optimal Transport via its Semi-Dual and Adaptive Gradient Methods](https://arxiv.org/abs/2602.10697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast and Scalable Multi-Agent Distribution Matching via Partitioned Optimal Transport](https://arxiv.org/abs/2609.38960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Computation of Free-Support Wasserstein Medians](https://arxiv.org/abs/2606.19148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast distance computation of multivariate distributions via nonparanormal transport](https://arxiv.org/abs/2603.00322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Faster Algorithms for Multimarginal Optimal Transport](https://arxiv.org/abs/2608.09513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Image Editing Models are Numerical Solvers](https://arxiv.org/abs/2607.18787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Immersed Boundary Electrodiffusion in the Wasserstein Gradient Flow Formalism: Global Well-Posedness, Non-Equilibrium Thermodynamics, and Singular Asymptotics](https://arxiv.org/abs/2610.40942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IMPACT-Seg: Consistent Anatomical Segmentation and Representation Learning Across CT, CBCT, and MRI](https://arxiv.org/abs/2611.32903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Implicit Neural Optimal Transport via Fixed-Point Optimization](https://arxiv.org/abs/2605.10792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Function Space Flow Matching with Kernel Optimal Transport](https://arxiv.org/abs/2609.38049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Generalization of Deep Learning for Brain Metastases Segmentation Across Institutions](https://arxiv.org/abs/2604.00397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Hybrid Attention for Efficient Autoregressive Video Generation](https://arxiv.org/abs/2612.13428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [In-Context Operator Learning on the Space of Probability Measures](https://arxiv.org/abs/2601.09979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inexact Bregman Sparse Newton Method for Efficient Optimal Transport](https://arxiv.org/abs/2603.07156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

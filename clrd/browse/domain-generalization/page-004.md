@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedUDG: Federated Domain Generalization with Unlabeled Clients](https://arxiv.org/abs/2611.01498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FGML-DG: Feynman-Inspired Cognitive Science Paradigm for Cross-Domain Medical Image Segmentation](https://doi.org/10.3233/faia251276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Findings of the Counter Turing Test: AI-Generated Text Detection](https://arxiv.org/abs/2605.20761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FlatASCEND: Autoregressive Clinical Sequence Generation with Continuous Time Prediction and Association-Based Pharmacological Testing](https://arxiv.org/abs/2605.04071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flatness and Gradient Alignment Are Both Necessary: Spectral-Aware Gradient-Aligned Exploration for Multi-Distribution Learning](https://arxiv.org/abs/2605.07914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FloMo: 3D Scene Flow as a World Action Model Intermediate for Learning from Human Video](https://arxiv.org/abs/2611.05062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLOW: Feature-Level Optimal Warping for Generalized Remote Physiological Measurement](https://arxiv.org/abs/2609.38913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [NADI 2026: The Second Multidialectal Arabic Speech Processing Shared Task](https://doi.org/10.18653/2026.arabicnlp-sharedtasks.1) | 2026 | Proceedings of The Fourth Arabic Natural Language Processing Conference: Shared Tasks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Need for Speed: Zero-Shot Depth Completion with Single-Step Diffusion](https://arxiv.org/abs/2603.10584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NeighborDiv: Training-free Zero-shot Generalist Graph Anomaly Detection via Neighbor Diversity](https://arxiv.org/abs/2605.20879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Certificate Pricing for Combinatorial Optimization Problems](https://arxiv.org/abs/2607.01185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural operator preconditioning from mixed dataset for the Helmholtz equations: Application to transcranial ultrasound](https://arxiv.org/abs/2607.16906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural-POD: A Plug-and-Play Neural Operator Framework for Infinite-Dimensional Functional Nonlinear Proper Orthogonal Decomposition](https://arxiv.org/abs/2602.15632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

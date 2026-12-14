@@ -4,37 +4,38 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Tri-Efficient Transfer Learning for Point Cloud Videos](https://arxiv.org/abs/2606.24175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TRUST: Efficient Abdominal Trauma Recognition via Image-to-Ultrasound-Video Transfer Learning](https://arxiv.org/abs/2606.27777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Trust-Region Guided Selective Representation Transfer for Prompt-Based Continual Learning](https://arxiv.org/abs/2612.14792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [TuneNSearch: a hybrid transfer learning and local search approach for solving vehicle routing problems](https://doi.org/10.1016/j.cor.2026.107433) | 2026 | Computers &amp;amp; Operations Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TurboAngle: Near-Lossless KV Cache Compression via Uniform Angle Quantization](https://arxiv.org/abs/2603.27467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TwistNet-2D: Learning Second-Order Channel Interactions via Spiral Twisting for Texture Recognition](https://arxiv.org/abs/2602.07262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Two-Stage Fine-Tuning of ResNet50 for High-Sensitivity Melanoma Detection on Dermoscopic Images](https://arxiv.org/abs/2606.17504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unapologetically Distributed: A Call for Decentralized Document Analysis](https://arxiv.org/abs/2609.39684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-Aware Transfer Learning for Cross-Building Energy Forecasting: Toward Robust and Scalable District-Level Energy Management](https://arxiv.org/abs/2605.29733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-Aware Transfer Learning for Cross-Building Energy Forecasting: Toward Robust and Scalable District-Level Energy Management](https://doi.org/10.1145/3765611.3815363) | 2026 | Proceedings of the  ACM Sustainability Week | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Uncertainty Quantification in CNN Through the Bootstrap of Convex Neural Networks](https://doi.org/10.1609/aaai.v35i13.17434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding Task Aggregation for Generalizable Ultrasound Foundation Models](https://arxiv.org/abs/2603.18123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniCRSS-75: A Human-Curated Remote Sensing Scene Classification Dataset (75 Classes, 200,183 Images)](https://doi.org/10.17632/db7w6zrs8v) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [UniCSI Towards a Universal Wi-Fi CSI Encoder for Ubiquitous Human Sensing](https://arxiv.org/abs/2610.09559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [UNICS: Multilingual Code Search via Unified Pseudocode and Contrastive Transfer Learning](https://doi.org/10.1145/3797067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [UNICS: Multilingual Code Search via Unified Pseudocode and Contrastive Transfer Learning](https://doi.org/10.1145/3797067) | 2026 | Proceedings of the ACM on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unified Heterogeneous Feature Interaction via Effective-Rank Scaling for Recommender Systems](https://arxiv.org/abs/2610.35318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Optimization of Source Weights and Transfer Quantities in Multi-Source Transfer Learning: An Asymptotic Framework](https://arxiv.org/abs/2601.10779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniPINN: A Unified PINN Framework for Multi-task Learning of Diverse Navier-Stokes Equations](https://arxiv.org/abs/2603.10466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Universal Latent Homeomorphic Manifolds: A Framework for Cross-Domain Representation Unification](https://arxiv.org/abs/2601.09025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniversalVTG: A Universal and Lightweight Foundation Model for Video Temporal Grounding](https://arxiv.org/abs/2604.08522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Domain Adaptation for Audio Deepfake Detection with Modular Statistical Transformations](https://arxiv.org/abs/2603.07935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised domain transfer: Overcoming signal degradation in sleep monitoring by increasing scoring realism](https://arxiv.org/abs/2604.13988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unsupervised domain transfer: Overcoming signal degradation in sleep monitoring by increasing scoring realism](https://doi.org/10.1088/1741-2552/ae9f96) | 2026 | Journal of Neural Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unsupervised Equivalent Contrastive Learning for Radio Signal Recognition](https://arxiv.org/abs/2604.10906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Multidomain Approaches to Named Entity Recognition with Small Datasets](https://arxiv.org/abs/2608.00984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unveiling Invariant and Transferable Latent Factors Across Heterogeneous Environments via ATLAS](https://arxiv.org/abs/2607.18209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UrbanFlow-3K: A Dataset of 3,000 Lattice-Boltzmann Simulations of Random Building Layouts](https://arxiv.org/abs/2603.16554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [USA: Update-aware SAM for Cross-domain On-Policy Disitllation of Language Agents](https://arxiv.org/abs/2609.34225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Using Legacy Polysomnography Data to Train a Radar System to Quantify Sleep in Older Adults and People living with Dementia](https://arxiv.org/abs/2601.04057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Using Machine Learning to Enhance the Detection of Obfuscated Abusive Words in Swahili: A Focus on Child Safety](https://arxiv.org/abs/2602.13455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Using Legacy Polysomnography Data to Train a Radar System to Quantify Sleep in Older Adults and People living with Dementia](https://doi.org/10.1109/tbme.2026.3701134) | 2026 | IEEE Transactions on Biomedical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Utility-WAM: Correcting Future-Induced Action Changes](https://arxiv.org/abs/2610.39367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UV-M3TL: A Unified and Versatile Multimodal Multi-Task Learning Framework for Assistive Driving Perception](https://arxiv.org/abs/2602.01594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$\varepsilon$-MemEvo: Adaptive Cross-Task Memory Transfer for LLM Program Evolution](https://arxiv.org/abs/2608.12522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Quantum Physics-Informed Neural Networks for Hydrological PDE-Constrained Learning with Inherent Uncertainty Quantification](https://arxiv.org/abs/2604.09374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [VCSEL-based PAM-4 transmission system emulator: A data-driven deep learning perspective](https://arxiv.org/abs/2605.18917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VCSEL-based PAM-4 transmission system emulator: A data-driven deep learning perspective](https://doi.org/10.1364/ao.588513) | 2026 | Applied Optics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VERDI:Verified Contradictions for Continual World-Model Optimization](https://arxiv.org/abs/2608.09537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Verifier-Free RL for LLMs via Intrinsic Gradient-Norm Reward](https://arxiv.org/abs/2605.09920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Verifying AI Agent Completion Claims Through Claim Action State Alignment](https://doi.org/10.5281/zenodo.24856003) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Very Exciting: Zero-Shot Model Predictive Control of Buildings via Excitation-Based Generalized Transfer Learning Models](https://arxiv.org/abs/2609.12853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VGG Induced Deep Hand Sign Language Detection](https://doi.org/10.1007/978-981-16-4807-6_47) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -43,7 +44,6 @@
 | [Visual Chart Representations for Cryptocurrency Regime Prediction: A Systematic Deep Learning Study](https://arxiv.org/abs/2605.00875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ViTAMINS: An Empirical Study of Training Self-Supervised Vision Transformers with Synthetic Hard Negatives](https://arxiv.org/abs/2609.01041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VIVID-Med: LLM-Supervised Structured Pretraining for Deployable Medical ViTs](https://arxiv.org/abs/2603.09109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Voices, Faces, and Feelings: Multi-modal Emotion-Cognition Captioning for Mental Health Understanding](https://arxiv.org/abs/2603.01816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Volumetric Optical Scattering Neural Networks](https://arxiv.org/abs/2605.13177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VQ-VAD: Vector-quantized Motion Representation Learning for Human-centric Video Anomaly Detection](https://arxiv.org/abs/2608.05069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Waste Image Classification Using EfficientNet-B3 Transfer Learning with Non-Waste Rejection](https://doi.org/10.32877/bt.v9i2.4408) | 2026 | bit-Tech | — | — | Metadata verified | metadata_api |

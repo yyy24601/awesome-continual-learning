@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Memorization Dynamics in Knowledge Distillation for Language Models](https://arxiv.org/abs/2601.15394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Memory-Efficient EDA Denoising via Knowledge Distillation for Wearable IoT Under Severe Motion Artifacts and Underwater Conditions](https://arxiv.org/abs/2605.05246) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Memory Efficient Tabular Foundation Models](https://arxiv.org/abs/2607.27546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Memory-Efficient Transfer Learning with Fading Side Networks via Masked Dual Path Distillation](https://arxiv.org/abs/2604.09088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MemReranker: Reasoning-Aware Reranking for Agent Memory Retrieval](https://arxiv.org/abs/2605.06132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MeSIF-Net: Multi-level cross-scale information fusion via knowledge distillation for low-resolution industrial surface defect detection](https://doi.org/10.1016/j.inffus.2026.104508) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
+| [Meta-Learning Guided Pruning for Few-Shot Plant Pathology on Edge Devices](https://arxiv.org/abs/2601.02353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MGVQ: Synergizing Multi-dimensional Sensitivity-Aware and Gradient-Hessian Fusion for Vector Quantization](https://arxiv.org/abs/2605.24019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mic-drop: Bridging device gaps in acoustic scene classification via unsupervised domain adaptation](https://arxiv.org/abs/2611.39158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MINDI: The Missing Instance Dimension in Visual Foundation Models](https://arxiv.org/abs/2612.06304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mind the Approximation: Fisher-Weighted SVD Compression for ViTs](https://arxiv.org/abs/2609.07155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mini-JEPA Foundation Model Fleet Enables Agentic Hydrologic Intelligence](https://arxiv.org/abs/2605.14120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [REALM: Retrospective Encoder Alignment for LFP Modeling](https://arxiv.org/abs/2605.14867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Hybrid Performance-MIDI-to-Score Transcription with Offline-to-Online Knowledge Distillation](https://arxiv.org/abs/2611.38049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real-Time Semantic Segmentation with Optimized RetinaNet Architectures for Embedded Automotive Systems](https://arxiv.org/abs/2607.22714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reasoning as a Distribution: Generative Plan Latents for Vision-Language-Action Models](https://arxiv.org/abs/2610.28166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReCal: Calibrating Structured Pruning for On-Policy Distillation Recovery](https://arxiv.org/abs/2610.11332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReCCur: A Recursive Corner-Case Curation Framework for Robust Vision-Language Understanding in Open and Edge Scenarios](https://arxiv.org/abs/2601.03011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReCo-KD: Region- and Context-Aware Knowledge Distillation for Efficient 3D Medical Image Segmentation](https://arxiv.org/abs/2601.08301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recovering Aggressively Pruned Vision-Language-Action Models with Offline Hidden-State Distillation](https://arxiv.org/abs/2609.19579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recover-LoRA for Aggressive Quantization: Reclaiming Accuracy in 2-Bit Language Models via Low-Rank Adaptation with Knowledge Distillation on Synthetic Data](https://arxiv.org/abs/2606.04238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recovery Guarantees for Continual Learning of Dependent Tasks: Memory, Data-Dependent Regularization, and Data-Dependent Weights](https://arxiv.org/abs/2604.17578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recursive CLIP: Vision-Language Distillation with Looped Transformer Blocks](https://arxiv.org/abs/2610.34563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recursive memory for prediction and generation](https://arxiv.org/abs/2611.13760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

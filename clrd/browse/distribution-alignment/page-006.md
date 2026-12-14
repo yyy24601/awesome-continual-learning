@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Implicit Neural Optimal Transport via Fixed-Point Optimization](https://arxiv.org/abs/2605.10792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Function Space Flow Matching with Kernel Optimal Transport](https://arxiv.org/abs/2609.38049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Generalization of Deep Learning for Brain Metastases Segmentation Across Institutions](https://arxiv.org/abs/2604.00397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Hybrid Attention for Efficient Autoregressive Video Generation](https://arxiv.org/abs/2612.13428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [In-Context Operator Learning on the Space of Probability Measures](https://arxiv.org/abs/2601.09979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inexact Bregman Sparse Newton Method for Efficient Optimal Transport](https://arxiv.org/abs/2603.07156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference-Time Attribute Distribution Alignment for Unconditional Diffusion](https://arxiv.org/abs/2605.07456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Initialization Stability and Convergence of Projected Langevin Dynamics](https://arxiv.org/abs/2610.35369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Input-to-State Stability of Gradient Flows in Distributional Space](https://arxiv.org/abs/2603.28910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [MuSID-KD: Multigranularity Knowledge Distillation for Generative Recommendation with Semantic IDs](https://arxiv.org/abs/2610.35218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MUST: Modality-Specific Representation-Aware Transformer for Diffusion-Enhanced Survival Prediction with Missing Modality](https://arxiv.org/abs/2603.26071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mutually c-Conjugate Potentials in Multimarginal Optimal Transport: Dual Representation and Stability](https://arxiv.org/abs/2601.17171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MViewRouter: Internalizing Geometric Equivariance via Multi-view Alternating Attention for Combinatorial Routing](https://arxiv.org/abs/2606.01084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Möbius transport on spheres](https://arxiv.org/abs/2607.29280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NAGDiff: Pixel-Space Diffusion with Null-Space Guidance and Adaptive Token Granularity for Image Super-Resolution](https://arxiv.org/abs/2612.12848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Near-Linear Time Generalized Sinkhorn Algorithms for Bounded Genus Graphs](https://arxiv.org/abs/2605.09782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Near-optimality of conservative driving in discrete systems](https://arxiv.org/abs/2602.18321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NetLexicon: Learning Discrete Behavioral Representations for Encrypted Web Traffic Analysis](https://arxiv.org/abs/2609.37672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

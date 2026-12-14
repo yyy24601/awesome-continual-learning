@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Eradicating Negative Transfer in Multi-Physics Foundation Models via Sparse Mixture-of-Experts Routing](https://arxiv.org/abs/2605.15179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ERFSL: An Efficient Reward Function Searcher via Language Models for Custom-Environment Multi-Objective Optimization (Student Abstract)](https://arxiv.org/abs/2605.19259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Escaping Offline Pessimism: Vector-Field Reward Shaping for Safe Frontier Exploration](https://arxiv.org/abs/2603.18326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimating and Orthogonalizing Unknown Pre-training Gradients for Continual Fine-tuning of Large Language Models](https://arxiv.org/abs/2609.30935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimating Decision Uncertainty from Preference Uncertainty: Application to Ground Vehicle Design](https://doi.org/10.1080/24725854.2026.2765533) | 2026 | IISE Transactions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Multi-Objective Compliance-Integrated Coevolution For Simulated And Real-World Deployment Of Multi-Robot Marine Autonomy](https://arxiv.org/abs/2607.26279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Coverage via Constraint Active Search](https://arxiv.org/abs/2602.15595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Evolutionary Optimization of Chance-Constrained Multiple-Choice Knapsack Problems with Implicit Probability Distributions](https://arxiv.org/abs/2603.08209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-objective financial optimization of residential hybrid PV–wind systems under time-varying tariffs](https://doi.org/10.6084/m9.figshare.35281036) | 2026 | Figshare | — | — | Conflict | metadata_api |
-| [Multi-objective financial optimization of residential hybrid PV–wind systems under time-varying tariffs](https://doi.org/10.1080/15567249.2026.2775445) | 2026 | Energy Sources Part B Economics Planning and Policy | — | — | Conflict | metadata_api |

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Enhancing deep learning models for time series classification via knowledge distillation](https://doi.org/10.1007/s10115-026-02818-x) | 2026 | Knowledge and Information Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FedDetox: Robust Federated SLM Alignment via On-Device Data Sanitization](https://doi.org/10.1109/ijcnn69854.2026.11729361) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FedMTFI: Feature Importance Based Optimized Multi Teacher Knowledge Distillation in Heterogeneous Federated Learning Environment](https://doi.org/10.1109/ijcnn69854.2026.11729429) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Goal-oriented Communication for Fast and Robust Robotic Fault Detection and Recovery](https://doi.org/10.1109/tcomm.2026.3734317) | 2026 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Heterogeneous Knowledge Distillation Fostered Pre-training for remote sensing object detection](https://doi.org/10.1016/j.patcog.2026.114030) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [Investigating the Robustness of Subtask Distillation under Spurious Correlation](https://doi.org/10.1109/ijcnn69854.2026.11728813) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [IQ-LUT: interpolated and quantized LUT for efficient image super-resolution](https://doi.org/10.1109/icassp55912.2026.11461965) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [KD4MT: A Survey of Knowledge Distillation for Machine Translation](https://doi.org/10.1162/coli.a.651) | 2026 | Computational Linguistics | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [KD-MARL: Resource-Aware Knowledge Distillation in Multi-Agent Reinforcement Learning](https://doi.org/10.1109/ijcnn69854.2026.11729587) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Knowledge Distillation for mmWave Beam Prediction Using Sub-6 GHz Channels](https://doi.org/10.1109/icassp55912.2026.11461506) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Latency-Aware Pruning and Quantization of Self-Supervised Speech Transformers for Edge Devices](https://doi.org/10.1145/3746638) | 2026 | ACM Transactions on Embedded Computing Systems | B | — | Metadata verified | metadata_api |
@@ -19,6 +27,7 @@
 | [S-SONDO: Self-Supervised Knowledge Distillation for General Audio Foundation Models](https://doi.org/10.1109/icassp55912.2026.11462257) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Synergistic knowledge distillation via reciprocal and self learning](https://doi.org/10.1016/j.patcog.2026.114112) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Temporal multimodal knowledge distillation for modality-missing RGBT tracking](https://doi.org/10.1016/j.patcog.2026.113991) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [Triage knowledge distillation for speaker verification](https://doi.org/10.1109/icassp55912.2026.11461888) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Contrastive Knowledge Distillation for Embedding Refinement in Personalized Speech Enhancement](https://doi.org/10.1109/icassp49660.2025.10887609) | 2025 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MemKD: Memory-Discrepancy Knowledge Distillation for Efficient Time Series Classification](https://doi.org/10.1109/icassp49660.2025.10888308) | 2025 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Selective Transfer Learning of Cross-Modality Distillation for Monocular 3D Object Detection](https://doi.org/10.1109/tcsvt.2024.3405992) | 2024 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -195,12 +204,3 @@
 | [CABS+: Efficient and Scalable Model Merging via Conflict-Aware Sparsification and Adaptive Weight Allocation](https://arxiv.org/abs/2608.12842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cached LLM Probability Retrieval for Speech Recognition](https://arxiv.org/abs/2608.16023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CADENCE: Closing the Reasoning Gap via Coverage-Adaptive On-Policy Distillation](https://arxiv.org/abs/2607.16955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CalibCause: A Quality-Gated, Interpretable and Calibrated Deep Learning Framework for Diabetic Retinopathy Grading](https://arxiv.org/abs/2610.40699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Caliber: Cross-Architecture Extraction-Cost Control for Score-Returning APIs](https://arxiv.org/abs/2608.01023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CANAL: Channel-Aware Noise Allocation for Differentially Private Feature Distillation in Medical Image Segmentation](https://arxiv.org/abs/2609.13271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can Jev Improve Demonstration Retrieval for In-Context Learning?](https://arxiv.org/abs/2611.00737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CANMentor: A Large-Small Model Collaboration Framework for CAN Bus Intrusion Detection](https://arxiv.org/abs/2611.07853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can Native Safety Travel? Reusing Safety Pretraining Across Models via On-Policy Distillation](https://arxiv.org/abs/2610.27555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CanonicalPhys: Pose-Robust Remote Photoplethysmography via Canonical-Space Priors](https://doi.org/10.1109/ijcb69177.2026.11800848) | 2026 | IEEE International Joint Conference on Biometrics (IJCB) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Capability-Guided Compression: Toward Interpretability-Aware Budget Allocation for Large Language Models](https://arxiv.org/abs/2603.16440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAR-SAM: Cross-Attention Reconstruction for Post-Training Quantization of the Segment Anything Model](https://arxiv.org/abs/2605.16901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

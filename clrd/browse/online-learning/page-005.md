@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Partial Feedback Online Learning](https://arxiv.org/abs/2601.21462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Partially Lazy Gradient Descent for Smoothed Online Learning](https://arxiv.org/abs/2601.15984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Participation-Sensitive Convergence and the Fragment First, Converge Later Pattern in Asynchronous Online Learning: A Topological Analysis Across 22 OULAD Courses](https://arxiv.org/abs/2610.01738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PCap: Personalized Retrieval-Stage Diversity Capping in Facebook Marketplace](https://arxiv.org/abs/2609.16452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PDE-constrained optimization for virtual sensing in structural dynamics: Full-field displacement and force recovery from sparse sensors](https://arxiv.org/abs/2606.29349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +197,10 @@
 | [TRIAGE: Three-level Routing and Intelligent Agent Guidance for Efficient Execution](https://arxiv.org/abs/2609.01428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trivium: Temporal Regret as a First-Class Objective for Causal-Memory Controllers](https://arxiv.org/abs/2606.04421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tropical Gaussian Anticoncentration: Optimal Instance-Dependent Bounds for Online Learning in Extensive-Form Games](https://arxiv.org/abs/2611.11877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Truthful Online Preference Aggregation for LLM Fine-Tuning in Mobile Crowdsourcing](https://arxiv.org/abs/2605.24052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Truthful Reverse Auctions for Adaptive Selection via Contextual Multi-Armed Bandits](https://arxiv.org/abs/2602.14476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [tttLRM: Test-Time Training for Long Context and Autoregressive 3D Reconstruction](https://arxiv.org/abs/2602.20160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tube-Based Robust Data-Driven Predictive Control for Linear Time-Invariant Systems](https://arxiv.org/abs/2604.15252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TwinBridge: Digital Twin-Driven Policy and Reward Transfer for Real-World Reinforcement Learning in Laboratory Robotics](https://arxiv.org/abs/2611.06442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TwinLoop: Simulation-in-the-Loop Digital Twins for Online Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2604.06610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TwinLoop: Simulation-in-the-Loop Digital Twins for Online Multi-Agent Reinforcement Learning](https://doi.org/10.1109/mdm71479.2026.00092) | 2026 | 27th IEEE International Conference on Mobile Data Management (MDM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [UniFlow-RS: Unified Generative Prediction for Heterogeneous Remote-Sensing Tasks](https://arxiv.org/abs/2611.14281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Universal Decision Learners](https://arxiv.org/abs/2605.30694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities](https://arxiv.org/abs/2612.12438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

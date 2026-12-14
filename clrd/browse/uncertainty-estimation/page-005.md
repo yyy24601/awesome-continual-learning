@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [E2-Conditioned Finite-Horizon Effective Capacity for Public-Safety MCX over Shared O-RAN](https://arxiv.org/abs/2608.25442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [E$^2$DT: Efficient and Effective Decision Transformer with Experience-Aware Sampling for Robotic Manipulation](https://arxiv.org/abs/2605.00159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Early-Warning Learner Satisfaction Forecasting in MOOCs via Temporal Event Transformers and LLM Text Embeddings](https://arxiv.org/abs/2604.13241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EarthLD: Towards Unified Open-World Landslide Understanding via Vision-Language Guided Diffusion Models](https://arxiv.org/abs/2609.00712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [eCP: Equivariant Conformal Prediction with pre-trained models](https://arxiv.org/abs/2602.03986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ECUAS$_n$: A family of metrics for principled evaluation of uncertainty-augmented systems](https://arxiv.org/abs/2605.20490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Edge Reliability Gap in Vision-Language Models: Quantifying Failure Modes of Compressed VLMs Under Visual Corruption](https://arxiv.org/abs/2603.26769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Effect of Photoplethysmogram Artifacts on Uncertainty in Atrial Fibrillation Detection](https://arxiv.org/abs/2608.09204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Analytic Uncertainty Quantification for Multi-Modal Regression](https://arxiv.org/abs/2606.25188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Bayesian Deep Ensembles via Analytic Predictive Inference](https://arxiv.org/abs/2607.06776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Conformal Volumetry for Template-Based Segmentation](https://arxiv.org/abs/2603.00798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Epistemic Uncertainty Estimation for Large Language Models via Knowledge Distillation](https://arxiv.org/abs/2602.01956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Federated Conformal Prediction with Group-Conditional Guarantee](https://arxiv.org/abs/2603.14198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Hybrid CNN-GNN Architecture for Monocular Depth Estimation](https://arxiv.org/abs/2605.10251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Knowledge Transfer in Federated Bayesian Optimization through Neural Network Surrogates](https://arxiv.org/abs/2611.15707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Online Conformal Selection with Limited Feedback](https://arxiv.org/abs/2605.14953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Post-hoc Calibration in Object Detection without Held-Out Data](https://arxiv.org/abs/2612.01529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Robust Optimization via an Adaptive Mono-Level Gaussian Process Surrogate](https://arxiv.org/abs/2611.22467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Electromagnetic Twin: From Sparse Measurements to Persistent Wireless Intelligence](https://arxiv.org/abs/2609.27895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring](https://arxiv.org/abs/2605.30834) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Contrastive Learning for Multi-Domain Protein-Ligand Binding](https://arxiv.org/abs/2605.19902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HierarchicalDAEW: Domain-Aware Edge-Weighted Graph Convolution with Evidential Uncertainty for Multi-Section Spatial Gene Expression Prediction from H&amp;E Histology](https://arxiv.org/abs/2607.20896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Rank Aggregation: A Unified Framework for Conformal Prediction](https://arxiv.org/abs/2612.14238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchy-Aware Supervised Uncertainty Estimation for Black-box LLM Taxonomic Reasoning](https://arxiv.org/abs/2608.22839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Higgs boson pair production in HEFT and SMEFT: NLO QCD cross sections as functions of Wilson coefficients](https://arxiv.org/abs/2612.11206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High Performance, Low Reliability: Uncertainty Benchmarking for Tabular Foundation Models](https://doi.org/10.14428/esann/2026.es2026-261) | 2026 | ESANN  proceesdings | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [High-precision ab initio nuclear theory: Learning to overcome model-space limitations](https://arxiv.org/abs/2604.08253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Histo-MExNet: A Unified Framework for Real-World, Cross-Magnification, and Trustworthy Breast Cancer Histopathology](https://arxiv.org/abs/2603.14416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [History-Aware Conformal Prediction Sets for Censored Time-to-Event Outcomes](https://arxiv.org/abs/2605.06581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HJ-SafeDMP: Hamilton-Jacobi Reachability-Guided Dynamic Movement Primitives for Provably Safe Robot Motion](https://arxiv.org/abs/2606.28995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Confident Is the First Token? An Uncertainty-Calibrated Prompt Optimization Framework for Large Language Model Classification and Understanding](https://arxiv.org/abs/2603.18009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Do Uncertainty Estimators Align with Hallucination Occurrence in LLMs?](https://arxiv.org/abs/2605.27016) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Surprising Is Historical Italian to Language Models? Tokenization Tax, Comprehension Tax, and a Simple Mitigation](https://arxiv.org/abs/2606.27275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How to Do Statistical Evaluations in ECE/CS Papers: A Practical Playbook for Defensible Results](https://arxiv.org/abs/2605.00428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Uncertain Is the Grade? A Benchmark of Uncertainty Metrics for LLM-Based Automatic Assessment](https://arxiv.org/abs/2602.16039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Uncertainty Estimation Scales with Sampling in Reasoning Models](https://arxiv.org/abs/2603.19118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How Wrong Can Your Counterfactual Be? Quantifying Confounding Bias for Continuous Treatments without a Control Group](https://arxiv.org/abs/2603.07438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HSEmotion Team at the 11th ABAW Challenge: Multi-Task Learning and Ambivalence/Hesitancy Video Recognition](https://arxiv.org/abs/2607.12774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

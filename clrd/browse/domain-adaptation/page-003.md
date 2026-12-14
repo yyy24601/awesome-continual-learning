@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ADAPT: Adapting Vision Foundation Models to Dermatology on a Single GPU](https://arxiv.org/abs/2611.38005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptation-efficient modulation-format recognition in THz-band fiber-wireless integrated systems via microwave-to-THz cross-band transfer learning](https://doi.org/10.1364/oe.614483) | 2026 | Optics Express | — | — | Metadata verified | metadata_api |
+| [Adapter Merging Reactivates Latent Reasoning Traces: A Mechanism Analysis](https://arxiv.org/abs/2601.18350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Adapting Natural Language Processing Models Across Jurisdictions: A pilot Study in Canadian Cancer Registries](https://arxiv.org/abs/2601.00787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Bregman Alternating Projections for Feasible Gromov-Wasserstein Learning](https://arxiv.org/abs/2610.04264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive-CaRe: Adaptive Causal Regularization for Robust Outcome Prediction](https://arxiv.org/abs/2602.06611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive few-shot learning for robust part quality classification in two-photon lithography](https://arxiv.org/abs/2601.08885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Memory Admission Control for LLM Agents](https://arxiv.org/abs/2603.04549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Multi-Stage Patent Claim Generation with Unified Quality Assessment](https://arxiv.org/abs/2601.09120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Contrastive meta-domain adaptation for robust skin lesion classification across clinical and acquisition conditions](https://doi.org/10.1109/isbi61048.2026.11515673) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Contrast Matters: Understanding Robustness of In-Context Fine-Tuning to Target-Context Relatedness](https://arxiv.org/abs/2604.01601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Controlling Authority Retrieval: A Missing Retrieval Objective for Authority-Governed Knowledge](https://arxiv.org/abs/2604.14488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Convergence Analysis of Nyström Subsampling in Covariate Shift Adaptation for Misspecified case](https://arxiv.org/abs/2606.22259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conversational Domain Adaptation of IndicTrans2 across 21 Indic Languages via Experience Replay and Model Soups](https://arxiv.org/abs/2606.29024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoRe-DA: Contrastive Regression for Unsupervised Domain Adaptation in Surgical Skill Assessment](https://arxiv.org/abs/2603.29666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoRE: Relating Fine-Grained Chest X-ray Findings in Anatomical Context](https://arxiv.org/abs/2610.30584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoRe-SAM3: Conditional Semantic--Visual Reconciliation for SAM3 Crack Segmentation](https://arxiv.org/abs/2609.05816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [COSMO: Consensus-Driven Shift Modulation for Source-Free Domain Adaptation](https://arxiv.org/abs/2608.04604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
