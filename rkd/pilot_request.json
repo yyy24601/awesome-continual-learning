@@ -1,0 +1,6 @@
+{
+  "requested": "2026-12-14",
+  "pilot": "unified index plus abstract availability",
+  "limit": 40,
+  "retention": "aggregate logs only"
+}
