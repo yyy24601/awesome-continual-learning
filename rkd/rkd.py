@@ -42,13 +42,15 @@ def catalog():
             aid=norm_id(r.get("arxiv_id"),"arxiv_id");doi=norm_id(r.get("doi"),"doi")
             conflict=bool(r.get("identity_review") or r.get("core_identity_review"))
             # No merge of title-only, flagged, or conflicting identities.
-            key=(lib.canon(title),aid or "",doi or "") if not conflict and (aid or doi) else ("row",label,str(i))
+            fallback=r.get("record_id") or hashlib.sha256(json.dumps(r,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+            key=(lib.canon(title),aid or "",doi or "") if not conflict and (aid or doi) else ("row",label,lib.canon(title),fallback)
             groups[key].append((label,i,r,aid,doi,conflict))
     for key,items in groups.items():
         r=max((x[2] for x in items),key=lambda x:(bool(x.get("publication_evidence")),x.get("status")=="metadata_verified"))
         memberships=set();links=[]
         for label,i,row,aid,doi,conflict in items:
-            memberships.update(row.get("libraries") or ([label] if label=="CLRD" else []))
+            if label=="CLRD":memberships.add("CLRD")
+            memberships.update(row.get("libraries") or [])
             memberships.update(row.get("topics") or [])
             links.append(dict(catalog=label,row=i,record_id=row.get("record_id"),title=row.get("title"),arxiv_id=aid,doi=doi))
         ident=hashlib.sha256(json.dumps(key,ensure_ascii=False).encode()).hexdigest()[:24]
@@ -100,7 +102,10 @@ def probe(db,limit):
     rows=[json.loads(x[0]) for x in db.execute("SELECT metadata FROM papers WHERE active=1")]
     rows=[r for r in rows if r["arxiv_id"] and not r["identity_conflict"]]
     rows.sort(key=lambda r:(not bool(set(r["memberships"]) & {"prototype-learning","few-shot-learning","metric-learning"}),not bool(r["ccf"] or r["icore"]),r["id"]))
-    chosen={r["arxiv_id"]:r for r in rows[:limit]}
+    chosen={}
+    for r in rows:
+        chosen.setdefault(r["arxiv_id"],r)
+        if len(chosen)>=limit:break
     counts=Counter(requested=len(chosen))
     for start in range(0,len(chosen),20):
         ids=list(chosen)[start:start+20]
