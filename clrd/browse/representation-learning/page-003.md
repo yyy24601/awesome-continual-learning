@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Align and Adapt: Multimodal Multiview Human Activity Recognition under Arbitrary View Combinations](https://doi.org/10.1109/jsen.2026.3718255) | 2026 | IEEE Sensors Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Aligning Implied Statements for Implicit Hate Speech Generalizability with Context-Bounded Semi-hard Negative Mining](https://arxiv.org/abs/2606.18852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aligning the Unseen in Attributed Graphs: Interplay between Graph Geometry and Node Attributes Manifold](https://arxiv.org/abs/2601.22806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Machine Learning-Based Framework for Discovering Huntington&#x27;s Disease Stages: Integrating Graph Representation Learning and clustering to Uncover Progression Dynamics in Longitudinal Enroll-HD Dataset](https://doi.org/10.1145/3829376.3829377) | 2026 | Proceedings of the  10th International Conference on Medical and Health Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Mechanistic Analysis of Adversarial Fine-tuning of Vision Transformers](https://arxiv.org/abs/2606.07593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Minimal Model of Representation Collapse: Frustration, Stop-Gradient, and Dynamics](https://arxiv.org/abs/2604.09979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Mixture of Experts Foundation Model for Scanning Electron Microscopy Image Analysis](https://arxiv.org/abs/2604.05960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Multimodal 3D Foundation Model for Light Sheet Fluorescence Microscopy Enables Few-Shot Segmentation, Classification, and Deblurring](https://arxiv.org/abs/2605.26026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Multimodal Framework for Dementia Detection via Linguistic and Acoustic Representation Learning](https://arxiv.org/abs/2605.25540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Multimodal Pre-trained Network for Integrated EEG-Video Seizure Detection](https://arxiv.org/abs/2604.26379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A multi-stage soft computing framework for complex disease modelling and decision support: A liver cirrhosis case study](https://arxiv.org/abs/2604.24796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Multi-Task Learning Framework for Long-Horizon Trajectory Prediction with Intent Fusion and Guidance](https://doi.org/10.4271/2026-99-3111) | 2026 | SAE technical papers on CD-ROM/SAE technical paper series | — | — | Metadata verified | metadata_api |
+| [A Mutual Information Perspective on Combining Sample-Wise and Feature-Wise Contrastive Learning](https://arxiv.org/abs/2611.37018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Adapter-free Fine-tuning Approach for Tuning 3D Foundation Models](https://arxiv.org/abs/2603.23730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Anatomy-Anchored Self-Supervision: Distilling Vision Foundation Models for Invariant Ultrasound Representation](https://arxiv.org/abs/2605.25402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Attention Mechanism for Robust Multimodal Integration in a Global Workspace Architecture](https://arxiv.org/abs/2602.08597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anchored Alignment: Preventing Positional Collapse in Multimodal Recommender Systems](https://arxiv.org/abs/2603.12726) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AnchorFlow: Learning Anchor Placement for Faithful and Editable SVG Reconstruction](https://arxiv.org/abs/2605.19551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anchoring the Eigengap: Cross-Modal Spectral Stabilization for Sample-Efficient Representation Learning](https://arxiv.org/abs/2605.08764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [CGRL: Causal-Guided Representation Learning for Node-Level Out-of-Distribution Generalization](https://arxiv.org/abs/2603.24304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Channel-Level Semantic Perturbations: Unlearnable Examples for Diverse Training Paradigms](https://arxiv.org/abs/2605.05224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cheeger--Hodge Contrastive Learning for Structurally Robust Graph Representation Learning](https://arxiv.org/abs/2604.26301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChemFlow:A Hierarchical Neural Network for Multiscale Representation Learning in Chemical Mixtures](https://arxiv.org/abs/2603.02810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChemoMAE: Self-Supervised Spectral Representation Learning Reveals Chemical Heterogeneity in Historical Wood](https://arxiv.org/abs/2611.34581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Chem-PerturBridge: a harmonized compendium of small molecule perturbation transcriptomic effects](https://arxiv.org/abs/2605.31522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChemVD: Constructing Open-world Reaction Variable Spaces via Hierarchical Contrastive Alignment](https://arxiv.org/abs/2612.12286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CHRep: Cross-modal Histology Representation and Post-hoc Calibration for Spatial Gene Expression Prediction](https://arxiv.org/abs/2604.21573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChronoEarth-492K: A Large Scale and Long Horizon Spatiotemporal Hyperspectral Earth Observation Dataset and Benchmark](https://arxiv.org/abs/2605.15666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChronoSpike: An Adaptive Spiking Graph Neural Network for Dynamic Graphs](https://arxiv.org/abs/2602.01124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CIPER: A Unified Framework for Cross-view Image-retrieval and Pose-estimation](https://arxiv.org/abs/2606.05011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Circuit-Inspired High-Order Neural Networks with Unified Neural Dynamics Modeling for PDE Solving and Visual Perception](https://arxiv.org/abs/2603.23977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Circuit Tracing in Autoregressive Protein Language Models](https://arxiv.org/abs/2606.16044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CITYREP: A Unified Benchmark for Urban Representations Across Cities, Tasks, and Modalities](https://arxiv.org/abs/2605.26036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Classifying by Proxy: Explainable and Reproducible Ensemble of Proxy Tasks for Child Sexual Abuse Imagery Classification](https://doi.org/10.1145/3805689.3806745) | 2026 | Proceedings of the  ACM Conference on Fairness, Accountability, and Transparency | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CLEAR: Null-Space Projection for Cross-Modal De-Redundancy in Multimodal Recommendation](https://arxiv.org/abs/2603.01536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLEF: EEG Foundation Model for Learning Clinical Semantics](https://arxiv.org/abs/2605.10817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clinical-Injection Transformer with Domain-Adapted MAE for Lupus Nephritis Prognosis Prediction](https://arxiv.org/abs/2603.05535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clinically-Grounded Counterfactual Reasoning for Medical Video Diagnosis](https://arxiv.org/abs/2605.26483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

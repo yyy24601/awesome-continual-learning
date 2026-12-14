@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Parameter-Efficient Transfer Learning for NLP](https://proceedings.mlr.press/v97/houlsby19a.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Task2Vec: Task Embedding for Meta-Learning](https://doi.org/10.1109/iccv.2019.00653) | 2019 | ICCV | A | A&#42; | Metadata verified | metadata_api |
 | [A Modulation Module for Multi-task Learning with Applications in Image Retrieval](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Xiangyun_Zhao_A_Modulation_Module_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Multi-task learning as multi-objective optimization](https://arxiv.org/abs/1810.04650) | 2018 | NeurIPS | A | A&#42; | Conflict | publisher_url_hint |
@@ -39,6 +40,7 @@
 | [Learning Feature Encoder with Synthetic Anomalies for Weakly Supervised Graph Anomaly Detection](https://doi.org/10.1109/tkde.2026.3656821) | 2026 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MATS: A novel multi-modality multi-task learning framework for 3D perception in autonomous driving](https://doi.org/10.1109/tmm.2026.3732956) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RobuMTL: Enhancing Multi-Task Learning Robustness Against Weather Conditions](https://doi.org/10.1109/wacv61042.2026.00542) | 2026 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TCL: Enabling Fast and Efficient Cross-Hardware Tensor Program Optimization via Continual Learning](https://doi.org/10.1145/3858615) | 2026 | ACM Transactions on Architecture and Code Optimization | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Survey on Mixture of Experts in Large Language Models](https://doi.org/10.1109/tkde.2025.3554028) | 2025 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Developing a High-performance Framework for Speech Emotion Recognition in Naturalistic Conditions Challenge for Emotional Attribute Prediction](https://doi.org/10.21437/interspeech.2025-1082) | 2025 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Task Grouping Through Samplewise Optimisation Landscape Analysis](https://doi.org/10.1109/tpami.2025.3588685) | 2025 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -60,6 +62,7 @@
 | [Revolutionizing Turn-by-Turn Navigation with Cloud-Edge Deep Learning](https://doi.org/10.1109/tits.2026.3662685) | 2026 | IEEE Transactions on Intelligent Transportation Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Shared Representation Learning for Reference-Guided Targeted Sound Detection](https://doi.org/10.1109/icassp55912.2026.11463923) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sim-MSTNet: sim2real based Multi-task SpatioTemporal Network Traffic Forecasting](https://doi.org/10.1109/icassp55912.2026.11463013) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards noise-robust speech inversion through multi-task learning with speech enhancement](https://doi.org/10.1109/icassp55912.2026.11462056) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Tracking Large-scale Shared Bikes with Inertial Motion Learning in GNSS Blocked Environments](https://doi.org/10.1109/tits.2026.3708215) | 2026 | IEEE Transactions on Intelligent Transportation Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transferable Physics-Informed Representations via Closed-Form Head Adaptation](https://doi.org/10.1109/ijcnn69854.2026.11729888) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Knowledge Transfer in Model-Based Reinforcement Learning Agents for Efficient Multi-Task Learning](https://doi.org/10.65109/ikof8512) | 2025 | International Joint Conference on Autonomous Agents and Multiagent Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Few-shot Multi-Task Learning of Linear Invariant Features with Meta Subspace Pursuit](https://doi.org/10.4208/csiam-am.so-2024-0040) | 2026 | CSIAM Transactions on Applied Mathematics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FiLMMeD: Feature-wise Linear Modulation for Cross-Problem Multi-Depot Vehicle Routing](https://arxiv.org/abs/2604.28102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finch: Toxicity Dose Response Curve Prediction of Chemical Compounds and Mixtures](https://arxiv.org/abs/2608.23821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Tuning a Large Vision-Language Model for Artwork&#x27;s Scoring and Critique](https://arxiv.org/abs/2602.13306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FISHER: Gradient-Decoupled Hierarchical Multi-Task Learning for Fine-Grained Aquatic Species Recognition](https://arxiv.org/abs/2607.20523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FLAME: Adaptive Mixture-of-Experts for Continual Multimodal Multi-Task Learning](https://arxiv.org/abs/2605.09355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

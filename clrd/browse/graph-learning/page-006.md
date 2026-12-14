@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Equivariant Graph Neural Networks Improve Optical Spectra Prediction for Materials Screening](https://arxiv.org/abs/2606.19133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Equivariant Many-body Message Passing Interatomic Potentials for Magnetic Materials](https://arxiv.org/abs/2604.08143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Equivariant Multi-agent Reinforcement Learning for Multimodal Vehicle-to-Infrastructure Systems](https://doi.org/10.1109/tmlcn.2026.3683038) | 2026 | IEEE Transactions on Machine Learning in Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Equivariant Neural Network-Augmented Polarizable Force Fields for Solvent Simulations: Water as an Example](https://arxiv.org/abs/2612.00567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Equivariant Sheaf Neural Networks: Learning Geometric Transport on Graphs](https://arxiv.org/abs/2608.28853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Escaping the Phylogenetic Trap: Persistent Homology Enables Cross-Species Ion Channel Classification via Multimodal Graph Neural Networks](https://arxiv.org/abs/2610.30394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EssentialGIN: a new approach for gene essentiality prediction based on graph isomorphism neural networks](https://arxiv.org/abs/2606.07700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Estimating Condition Number with Graph Neural Networks](https://arxiv.org/abs/2603.10277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Estimating Subgraph Importance with Structural Prior Domain Knowledge](https://arxiv.org/abs/2605.12009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ETHEREAL: A 25.6-$μ$s/inf. Low-latency Event-driven Graph-neural-network Processor for High-resolution Vision at the Edge](https://arxiv.org/abs/2608.17787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Euclidean Crowding-Driven Adaptive Euclidean-Hyperbolic Graph Learning](https://arxiv.org/abs/2610.37373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evacuation Traffic Prediction for Dynamic Transportation Networks over Multiple Hurricanes: A Generalized Graph Learning Approach](https://arxiv.org/abs/2611.34687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Assurance Cases as Text-Attributed Graphs for Structure and Provenance Analysis](https://arxiv.org/abs/2604.20577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating GNNs for Success Prediction in Artist Collaboration Networks](https://arxiv.org/abs/2609.02920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [GNN-based Multi-Agent Control of Traffic Shockwaves in Sparse Vehicular Ad-hoc Networks](https://doi.org/10.1109/instcon69741.2026.11691795) | 2026 | IEEE 1st International Conference on Instrumentation (INSTCon) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GNN-based Online Beamforming Design for HAPS-Assisted NTN](https://doi.org/10.1109/vtc2026-fall68024.2026.11758068) | 2026 | IEEE 104th Vehicular Technology Conference (VTC2026-Fall) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GNN-based Path-aware multi-view Circuit Learning for Technology Mapping](https://arxiv.org/abs/2601.14286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GNN-Based Polarforming for Multi-User MISO Short-Packet URLLC under Imperfect CSI](https://arxiv.org/abs/2609.14006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GNN-based track reconstruction for MUonE experiment](https://doi.org/10.5506/aphyspolb.57.10-a4) | 2026 | Acta Physica Polonica B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [GNN-Enhanced TCN Algorithms for ECG Anomaly Detection](https://arxiv.org/abs/2611.16648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GNN For Muon Particle Momentum estimation](https://arxiv.org/abs/2603.06675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GNN for Structural Displacement Prediction](https://arxiv.org/abs/2605.08303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GNN-Guided Graph Coarsening and Adaptive QUBO Penalties for the Capacitated Vehicle Routing Problem with Time Windows on a Quantum Annealer](https://arxiv.org/abs/2609.04593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GNN-Guided Local Refinement for Efficient Layout Decomposition with DSA-MP](https://arxiv.org/abs/2610.22214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GNN-Guided Network Reduction for Centralized Urban Traffic Routing](https://arxiv.org/abs/2610.36981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GNN-Guided Ordered-Statistics Decoding with MCTS-Based MRB Refinement](https://arxiv.org/abs/2612.04997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GNN-GVAE pipeline for DNA-gyrase inhibitor antibiotic discovery: a case study on ChEMBL data](https://arxiv.org/abs/2612.12201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GNN-RSMA: An Interference Management Framework for a Large-Scale HAPS Network](https://arxiv.org/abs/2608.00380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

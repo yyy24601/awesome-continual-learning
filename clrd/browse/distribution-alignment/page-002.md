@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cycle Consistency in Video Object-Centric Learning](https://doi.org/10.5244/c.40.16) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Decoupled Hierarchical Distillation for Multimodal Emotion Recognition](https://doi.org/10.1109/tpami.2026.3660754) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Domain Elastic Transform: Bayesian Function Registration for High-Dimensional Scientific Data](https://doi.org/10.1109/tpami.2026.3733393) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dual-Exposure Imaging with Events](https://doi.org/10.1109/tmm.2026.3740202) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -22,8 +23,10 @@
 | [Self-Supervised Trusted Dual Information Bottleneck for Multi-Modal Clustering](https://doi.org/10.1109/tip.2026.3757242) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | metadata_api |
 | [Structured prototype regularization for synthetic-to-real driving scene parsing](https://doi.org/10.1007/s11432-025-5039-y) | 2026 | Science China Information Sciences | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Target-Aware Data Augmentation (TADA) for Cross-Project Defect Prediction](https://doi.org/10.1145/3872431) | 2026 | ACM Transactions on Software Engineering and Methodology | A | — | Metadata verified | metadata_api |
+| [TraceRouter++: Causal Semantic Routing Realignment via Optimal Transport](https://doi.org/10.1109/tpami.2026.3747849) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [WACV 2021&#93; Zero-Shot Recognition via Optimal Transport&#91;&#91;pdf](https://openaccess.thecvf.com/content/WACV2021/papers/Wang_Zero-Shot_Recognition_via_Optimal_Transport_WACV_2021_paper.pdf) | Unknown | WACV | — | A | Candidate | publisher_url_hint |
 | [Addressing Spatial Indistinguishability in Spatiotemporal Prediction via Optimal Transport-Guided Masking](https://doi.org/10.1016/j.patcog.2026.115059) | 2027 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TACoS: Weakly Supervised Learning of Two-Dimensional Materials from Scribble Annotations to Precise Segmentation](https://doi.org/10.1016/j.patcog.2026.115084) | 2027 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accelerated Sinkhorn Algorithms for Partial Optimal Transport](https://doi.org/10.1109/icassp55912.2026.11463886) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Distribution Matching Approach to Neural Piano Transcription with Optimal Transport](https://doi.org/10.1109/icassp55912.2026.11461003) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AlignMamba-2: Enhancing Multimodal Fusion and Sentiment Analysis with Modality-Aware Mamba](https://doi.org/10.1016/j.patcog.2026.113517) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -47,7 +50,11 @@
 | [SGMA: Semantic-Guided Modality-Aware Segmentation for Remote Sensing with Incomplete Multimodal Data](https://doi.org/10.1109/tgrs.2026.3692798) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sinkhorn-CPD: Robust point cloud registration via unbalanced entropic optimal transport](https://doi.org/10.1016/j.cad.2026.104104) | 2026 | Computer-Aided Design | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Stride-Net: Fairness-Aware Disentangled Representation Learning for Chest X-Ray Diagnosis](https://doi.org/10.1109/ijcnn69854.2026.11729819) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Surface Quadrilateral Meshing from Integrable Odeco Fields](https://doi.org/10.1111/cgf.70492) | 2026 | Computer Graphics Forum | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SWT: Self-Supervised Video Object Segmentation via Sliding, Wavelet and Transportation](https://doi.org/10.1145/3857356) | 2026 | ACM Transactions on Multimedia Computing, Communications, and Applications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards Effective and Efficient Graph Alignment without Supervision](https://doi.org/10.1007/s11280-026-01411-0) | 2026 | World Wide Web | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unsupervised visible-infrared person re-identification via locally reliable matching and global distribution alignment](https://doi.org/10.1016/j.neunet.2026.109263) | 2026 | Neural Networks | B | — | Metadata verified | metadata_api |
+| [TorchMorph: CUDA-accelerated Morphological Transforms](https://doi.org/10.1016/j.patrec.2026.11.008) | 2027 | Pattern Recognition Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive distribution calibration via optimal transport for imbalanced SAR automatic target recognition](https://doi.org/10.1016/j.sigpro.2026.110772) | 2026 | Signal Processing | C | — | Metadata verified | metadata_api |
 | [Adversarial Batch Representation Augmentation for Batch Correction in High-Content Cellular Screening](https://doi.org/10.1016/j.knosys.2026.115829) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BAC-TL: Behavior analogical construction transfer learning for P2P network threat detection](https://doi.org/10.1007/s12083-026-02317-4) | 2026 | Peer-to-Peer Networking and Applications | C | — | Metadata verified | metadata_api |
@@ -197,10 +204,3 @@
 | [A spatiotemporal fusion model for cross-condition remaining useful life prediction of rolling bearings using vibration signals](https://doi.org/10.1177/10775463261516299) | 2026 | Journal of Vibration and Control | — | — | Metadata verified | metadata_api |
 | [Assessing and Improving the Representativeness of Code Generation Benchmarks Using Knowledge Units (KUs) of Programming Languages -- An Empirical Study](https://arxiv.org/abs/2601.03780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Assessing LLM Reliability on Temporally Recent Open-Domain Questions](https://arxiv.org/abs/2602.11165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ASTRA-Net: Anatomy-Specific Transfer and Representation Alignment for Drug-Induced Sleep Endoscopy Segmentation](https://arxiv.org/abs/2607.21370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Asymptotic transportation cost of the optimal matching subject to different boundary conditions](https://arxiv.org/abs/2611.17066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Systematic Evaluation of Cross-Lingual Consistency Enhancement Methods in Multilingual Language Models](https://arxiv.org/abs/2609.04409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Temporal Spatial Minimax Rate for Smoothly-Varying Distributions in Wasserstein Space](https://arxiv.org/abs/2606.07325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Test for Treatment Heterogeneity under a Distributional Difference-in-Difference Framework](https://arxiv.org/abs/2606.21840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Atomic Gradient Flows: Gradient Flows on Sparse Representations](https://arxiv.org/abs/2603.25675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Transport-Based Geometry of Belief-Cost](https://arxiv.org/abs/2606.21585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

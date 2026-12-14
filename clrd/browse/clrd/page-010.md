@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| Learning Multiple Dense Prediction Tasks from Partially Annotated Data | Unknown | CVPR | A | A&#42; | Candidate | curated_label |
+| Lifelong Graph Learning | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
+| Lifelong Person Re-identification by Pseudo Task Knowledge Preservation | Unknown | AAAI | A | A&#42; | Candidate | curated_label |
+| Lipschitz Lifelong Reinforcement Learning | Unknown | AAAI | A | A&#42; | Candidate | curated_label |
+| [Liu Z, Fu G, Du C, et al. &#42;&#42;Continual Reinforcement Learning by Planning with Online World Models&#42;&#42; (Spotlight)&#91;J&#93;. arXiv preprint arXiv:2507.09177, 2025](https://icml.cc/virtual/2025/poster/44151) | Unknown | ICML | A | A&#42; | Candidate | venue_url_hint |
+| [&#96;LwF&#96;:  Learning without Forgetting. ECCV2016](https://arxiv.org/abs/1606.09282) | Unknown | ECCV | B | A&#42; | Conflict | curated_label |
 | Mining Unseen Classes via Regional Objectness: A Simple Baseline for Incremental Segmentation | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |
 | Model-based Lifelong Reinforcement Learning with Bayesian Exploration | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |
 | Non-Stationary Markov Decision Processes a Worst-Case Approach using Model-Based Reinforcement Learning | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |
@@ -59,6 +65,8 @@
 | [Robust Reasoning Segmentation for Open-World MLLMs without Catastrophic Forgetting](https://doi.org/10.1007/s11263-026-03118-1) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | metadata_api |
 | [Scaling few-shot spoken word classification with generative meta-continual learning](https://doi.org/10.21437/interspeech.2026-408) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SELECT: SELEctive Context Transfer for Class-Incremental Semantic Segmentation](https://doi.org/10.5244/c.40.49) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Task Relevance-Driven Prompt Expansion for Federated Continual Learning](https://doi.org/10.1109/tpami.2026.3748054) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TCL: Enabling Fast and Efficient Cross-Hardware Tensor Program Optimization via Continual Learning](https://doi.org/10.1145/3858615) | 2026 | ACM Transactions on Architecture and Code Optimization | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TempRetriever: Fusion-based Temporal Dense Passage Retrieval for Time-Sensitive Questions](https://dl.acm.org/doi/10.1145/3773966.3777938) | 2026 | WSDM | B | A | Candidate | curated_label |
 | [Unsupervised Continual Clustering via Forward-Backward Knowledge Distillation](https://link.springer.com/chapter/10.1007/978-3-032-37657-2_4) | 2026 | ECML PKDD | B | A | Candidate | curated_label |
 | [A3-TTA: Adaptive Anchor Alignment Test-Time Adaptation for Image Segmentation](https://doi.org/10.1109/tip.2025.3644789) | 2025 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [Continual Learning Using Bayesian Neural Networks](https://arxiv.org/abs/1910.04112) | 2020 | TPAMI | A | — | Metadata verified | curated_label |
 | [Continual Representation Learning for Biometric Identification](https://arxiv.org/abs/2006.04455) | 2020 | WACV | — | A | Metadata verified | curated_label |
 | [GraphSAIL: Graph Structure Aware Incremental Learning for Recommender Systems](https://doi.org/10.1145/3340531.3412754) | 2020 | CIKM | B | A | Metadata verified | curated_label |
-| [Initial Classifier Weights Replay for Memoryless Class Incremental Learning](https://arxiv.org/abs/2008.13710) | 2020 | BMVC | C | A | Conflict | curated_label |
-| [Learning to Continually Learn](https://arxiv.org/abs/2002.09571) | 2020 | ECAI | B | A | Conflict | curated_label |
-| [Orthogonal Gradient Descent for Continual Learning](https://arxiv.org/abs/1910.07104) | 2020 | AISTATS | C | A | Metadata verified | curated_label |
-| [ScaIL: Classifier Weights Scaling for Class Incremental Learning](https://doi.org/10.1109/wacv45572.2020.9093562) | 2020 | WACV | — | A | Metadata verified | curated_label |
-| [SERIL: Noise Adaptive Speech Enhancement Using Regularization-based Incremental Learning](https://doi.org/10.21437/interspeech.2020-2213) | 2020 | INTERSPEECH | B | A | Metadata verified | curated_label |
-| [Continual Learning with Knowledge Transfer for Sentiment Classification](https://www.cs.uic.edu/~liub/publications/ECML-PKDD-2020.pdf) | 2020 | ECML PKDD | B | A | Candidate | curated_label |
-| [RPSNet An Adaptive Random Path Selection Approach for Incremental Learning](https://arxiv.org/abs/1906.01120) | 2020 | TPAMI | A | — | Conflict | curated_label |
-| [Adaptive Compression-based Lifelong Learning](https://arxiv.org/abs/1907.09695) | 2019 | BMVC | C | A | Metadata verified | curated_label |

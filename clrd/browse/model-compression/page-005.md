@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HQP: Sensitivity-Aware Hybrid Quantization and Pruning for Ultra-Low-Latency Edge AI Inference](https://arxiv.org/abs/2602.06069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HSI Image Enhancement Classification Based on Knowledge Distillation: A Study on Forgetting](https://arxiv.org/abs/2603.20292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HumP-KD: A Hybrid Uncertainty-Aware Multi-Stage Progressive Knowledge Distillation Framework for Efficient Fire Classification](https://arxiv.org/abs/2606.14684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid Compression: Integrating Pruning and Quantization for Optimized Neural Networks](https://arxiv.org/abs/2606.22935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid Distillation with CoT Guidance for Edge-Drone Control Code Generation](https://arxiv.org/abs/2601.08412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HydraLLM: Adaptive Width Slicing for Elastic Text and Vision-Language Models](https://arxiv.org/abs/2610.23455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hyperbolic Distillation: Geometry-Guided Cross-Modal Transfer for Robust 3D Object Detection](https://arxiv.org/abs/2605.09899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [If You Hear It, Help Find It: Orthogonal Knowledge Distillation for Open-Vocabulary Audio-Visual Event Localization](https://doi.org/10.1145/3767308.3835302) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Imagine Smarter, Drive Faster: Efficient World Modeling for Decision-Aware Autonomous Driving](https://arxiv.org/abs/2611.28779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Implicit Neural Representation Facilitates Unified Universal Vision Encoding](https://arxiv.org/abs/2601.14256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ImplicitTerrainV2: Wavelet-Guided Spatially Adaptive Neural Terrain Representation](https://doi.org/10.1145/3841645.3843428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Importance-Aware Low-Rank Distillation of Diffusion Transformers](https://arxiv.org/abs/2609.04646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Imprinting: Knowledge Distillation Can Shift Student Behavior](https://arxiv.org/abs/2610.18517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Cross Tokenizer Distillation via Sequence Alignment Maximization](https://arxiv.org/abs/2612.16905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Knowledge Distillation for Land-Use Image Classification](https://doi.org/10.1109/igarss60577.2026.11730214) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -192,15 +204,3 @@
 | [Meta-Learning Guided Pruning for Few-Shot Plant Pathology on Edge Devices](https://arxiv.org/abs/2601.02353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MGVQ: Synergizing Multi-dimensional Sensitivity-Aware and Gradient-Hessian Fusion for Vector Quantization](https://arxiv.org/abs/2605.24019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mic-drop: Bridging device gaps in acoustic scene classification via unsupervised domain adaptation](https://arxiv.org/abs/2611.39158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MINDI: The Missing Instance Dimension in Visual Foundation Models](https://arxiv.org/abs/2612.06304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mind the Approximation: Fisher-Weighted SVD Compression for ViTs](https://arxiv.org/abs/2609.07155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mini-JEPA Foundation Model Fleet Enables Agentic Hydrologic Intelligence](https://arxiv.org/abs/2605.14120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mining the Shadows: Distilling Dark Ranking Knowledge for OOD Detection](https://arxiv.org/abs/2611.40337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MIS-HCC: Hierarchical Channel Clustering for Efficient Medical Image Segmentation](https://doi.org/10.1109/smc63593.2026.11788780) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Missing-Token Prompted Reliability-Aware Fusion for Robust Polyglot Speaker Identification](https://doi.org/10.1145/3767308.3836614) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Mitigating Prompt-Induced Hallucinations in Large Language Models via Structured Reasoning](https://arxiv.org/abs/2601.02739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mitigating Strong-Modality Collapse in Multimodal Learning via Inverted Asymmetric Fusion](https://arxiv.org/abs/2608.26879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MixMoMo: Accelerating Extra--Large MoE Inference with Mixed--Precision GPU--NPU Execution on Mobile Devices](https://arxiv.org/abs/2611.33981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MobileSAM2: Lightweight Segment Anything for Spatial Intelligence](https://arxiv.org/abs/2607.12297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mobile-VTON: High-Fidelity On-Device Virtual Try-On](https://arxiv.org/abs/2603.00947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Model Compression and Hardware-Aware Acceleration for Deep Learning on FPGAs: A Co-Design Taxonomy and Comparative Analysis](https://arxiv.org/abs/2608.21657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

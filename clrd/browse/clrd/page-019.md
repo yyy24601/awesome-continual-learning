@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Revisiting Human-in-the-Loop Object Retrieval with Pre-Trained Vision Transformers](https://arxiv.org/abs/2604.00809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Revitalizing the Beginning: Avoiding Storage Dependency for Model Merging in Continual Learning](https://arxiv.org/abs/2605.08311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [REVOLVE: An Automated Closed-Loop Framework for Evolving Robot Manipulation with Minimal Human Intervention](https://arxiv.org/abs/2609.14633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Reward-Free Continual Adaptation for Resilient Space Robots](https://arxiv.org/abs/2608.23452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation](https://arxiv.org/abs/2611.31053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [RIFAR: Reliability-Informed and Forgetting-Aware Replay for Continual Robot Learning with World-Action Models](https://arxiv.org/abs/2610.03079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [RightNow-Arabic-0.5B-Turbo: An Open Sub-1B Arabic Language Model via Vocabulary Injection and Edge-First Deployment](https://arxiv.org/abs/2605.28827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [RL Forgets! Towards Continual Policy Optimization](https://arxiv.org/abs/2607.04364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [RoAD Benchmark: How LiDAR Models Fail under Coupled Domain Shifts and Label Evolution](https://arxiv.org/abs/2601.07855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Roadside units placement for total travel time minimization in I2X-enabled road networks based on a dynamic traffic flow model](https://arxiv.org/abs/2607.25717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [RoboBridge: A Self-Evolving Embodied Agent Framework for Sim-to-Real Transfer](https://arxiv.org/abs/2610.02717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [RoboEvolve: Co-Evolving Planner-Simulator for Robotic Manipulation with Limited Data](https://arxiv.org/abs/2605.13775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Robust by Design: A Continuous Monitoring and Data Integration Framework for Medical AI](https://doi.org/10.1109/isbi61048.2026.11515466) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Dynamic Expansion for Continual Learning under Backdoor Attacks via Purification and Selective Recovery](https://arxiv.org/abs/2609.06346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Robust Embodied Perception in Dynamic Environments via Disentangled Weight Fusion](https://doi.org/10.1109/icme66108.2026.11790911) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -192,15 +204,3 @@
 | [State Representation and Termination for Recursive Reasoning Systems](https://arxiv.org/abs/2605.06690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Static Gradient Attribution Underperforms a Density-Matched Random Mask on Loss-Based Forgetting Within LoRA B-Matrix](https://arxiv.org/abs/2610.12744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Statistically Meaningful Geometry (SMG) Beyond the Euclidean Paradigm, with Application to Generative AI](https://arxiv.org/abs/2607.03329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Statistical Roughness-Informed Machine Unlearning](https://arxiv.org/abs/2602.09304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [STEM Agent: A Self-Adapting, Tool-Enabled, Extensible Architecture for Multi-Protocol AI Agent Systems](https://arxiv.org/abs/2603.22359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Stochastic approximation in non-markovian environments revisited](https://arxiv.org/abs/2603.21091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Stochastic resilience thresholds and early warning signals in water-energy-food systems: A safety science framework for preventing catastrophic transitions](https://doi.org/10.1016/j.jnlssr.2026.100304) | 2026 | Journal of Safety Science and Resilience | — | — | Metadata verified | metadata_api |
-| [Stop Marginalizing My Dreams: Model Inversion via Laplace Kernel for Continual Learning](https://arxiv.org/abs/2605.11804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [STP: A Parameter-level Sharing CFD Surrogate Model for Steady and Transient Tasks](https://arxiv.org/abs/2612.11738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Streaming Hierarchical Inference with Tabular Foundation Models](https://arxiv.org/abs/2609.07956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Stress-testing Alignment Midtraining](https://arxiv.org/abs/2609.20412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Strong relaxed dynamics in stochastic control](https://arxiv.org/abs/2611.10590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Structural Abstraction as an Inductive Bias for Non-Stationary Language Model Training](https://arxiv.org/abs/2603.17198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Structural Learning Theory: A Metric-Topology Factorization Approach](https://arxiv.org/abs/2602.07974) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Studying Image Tokenizers as Visual Languages in Unified Multimodal Models](https://arxiv.org/abs/2609.09143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Neuronal Stochastic Attention Circuit (NSAC) for Probabilistic Representation Learning](https://arxiv.org/abs/2605.26061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NeuroPareto: Calibrated Acquisition for Costly Many-Goal Search in Vast Parameter Spaces](https://arxiv.org/abs/2602.03901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neutrosophic Structural Biology: Molecular Architecture, Evidence and Indeterminacy](https://doi.org/10.17613/qhsw3-nj060) | 2026 | PhilPapers (PhilPapers Foundation) | — | — | Metadata verified | metadata_api |
+| [Next-to-next-to-leading order event generation for $t\bar{t}H$ production with approximate two-loop amplitude](https://doi.org/10.1007/jhep06%282026%29070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neyshekar: An Open Persian Read-Speech Corpus for Automatic Speech Recognition](https://arxiv.org/abs/2609.14542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Njord: A Probabilistic Graph Neural Network for Ensemble Ocean Forecasting](https://arxiv.org/abs/2605.15470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Non-Gaussian Uncertainty Estimation via Semi-nonparametric Density](https://arxiv.org/abs/2604.09375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Normalizing Flow-Based Bayesian Parameter Estimation for Noisy Quantum States](https://arxiv.org/abs/2609.19534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No Single Metric Tells the Whole Story: A Multi-Dimensional Evaluation Framework for Uncertainty Attributions](https://arxiv.org/abs/2603.24524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not All Claims Are Equally Risky: FACTOR for Adaptive Verification in Factual Long-Form Generation](https://arxiv.org/abs/2606.22474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Reflective Prompt Tuning through Language Model Function-Calling](https://arxiv.org/abs/2605.21781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost](https://arxiv.org/abs/2612.15802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RegimeFormer: A Large Protein Model of Global Perturbation Regimes](https://arxiv.org/abs/2608.26586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reinforcement Learning over Predictive Distributions for LLM Regression](https://arxiv.org/abs/2605.20740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rejections Based on Predictive Uncertainty Enable Reliable Routine Soil Spectroscopy](https://arxiv.org/abs/2606.21179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Releasing Low-Carbon Concrete Mixes on Model Predictions: A Case Study of Miscalibration at the Selected Mix and of Release Protocols with a Guaranteed Failure Rate](https://arxiv.org/abs/2611.35497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reliability-Aware ETF Tail-Risk Monitoring](https://doi.org/10.1109/smc63593.2026.11789313) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Reliability-Aware Hybrid-K Ensemble Selection for Cervical Cytology Classification: Integrating Discrimination, Calibration, and Selective Prediction](https://arxiv.org/abs/2609.09189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reliability-aware model-dependent uncertainty placement under data asymmetry for probabilistic load forecasting](https://doi.org/10.1016/j.segan.2026.102641) | 2026 | Sustainable Energy, Grids and Networks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Reliability-calibrated deep residual full-waveform inversion using geometry-invariant physics encoding: synthetic validation and zero-shot Marmousi-2 testing](https://arxiv.org/abs/2607.28535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

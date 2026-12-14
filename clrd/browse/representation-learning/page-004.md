@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ChemFlow:A Hierarchical Neural Network for Multiscale Representation Learning in Chemical Mixtures](https://arxiv.org/abs/2603.02810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ChemoMAE: Self-Supervised Spectral Representation Learning Reveals Chemical Heterogeneity in Historical Wood](https://arxiv.org/abs/2611.34581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Chem-PerturBridge: a harmonized compendium of small molecule perturbation transcriptomic effects](https://arxiv.org/abs/2605.31522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ChemVD: Constructing Open-world Reaction Variable Spaces via Hierarchical Contrastive Alignment](https://arxiv.org/abs/2612.12286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CHRep: Cross-modal Histology Representation and Post-hoc Calibration for Spatial Gene Expression Prediction](https://arxiv.org/abs/2604.21573) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ChronoEarth-492K: A Large Scale and Long Horizon Spatiotemporal Hyperspectral Earth Observation Dataset and Benchmark](https://arxiv.org/abs/2605.15666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ChronoSpike: An Adaptive Spiking Graph Neural Network for Dynamic Graphs](https://arxiv.org/abs/2602.01124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CIPER: A Unified Framework for Cross-view Image-retrieval and Pose-estimation](https://arxiv.org/abs/2606.05011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Circuit-Inspired High-Order Neural Networks with Unified Neural Dynamics Modeling for PDE Solving and Visual Perception](https://arxiv.org/abs/2603.23977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Circuit Tracing in Autoregressive Protein Language Models](https://arxiv.org/abs/2606.16044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CITYREP: A Unified Benchmark for Urban Representations Across Cities, Tasks, and Modalities](https://arxiv.org/abs/2605.26036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Classifying by Proxy: Explainable and Reproducible Ensemble of Proxy Tasks for Child Sexual Abuse Imagery Classification](https://doi.org/10.1145/3805689.3806745) | 2026 | Proceedings of the  ACM Conference on Fairness, Accountability, and Transparency | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CLEAR: Null-Space Projection for Cross-Modal De-Redundancy in Multimodal Recommendation](https://arxiv.org/abs/2603.01536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLEF: EEG Foundation Model for Learning Clinical Semantics](https://arxiv.org/abs/2605.10817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clinical-Injection Transformer with Domain-Adapted MAE for Lupus Nephritis Prognosis Prediction](https://arxiv.org/abs/2603.05535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clinically-Grounded Counterfactual Reasoning for Medical Video Diagnosis](https://arxiv.org/abs/2605.26483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clinically-Informed Modeling for Pediatric Brain Tumor Classification from Whole-Slide Histopathology Images](https://doi.org/10.1109/ichi69079.2026.00070) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [C-LiTE: A Lightweight Foundation Model for Cellular feature learning in Histopathology](https://arxiv.org/abs/2611.26316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closing the Alignment-Maturity Gap in Federated Prototype Learning](https://arxiv.org/abs/2606.02172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [DMDSC: A Dynamic-Margin Deep Simplex Classifier for Open-Set Recognition on Medical Image Datasets](https://arxiv.org/abs/2605.00675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DMMRL: Disentangled Multi-Modal Representation Learning via Variational Autoencoders for Molecular Property Prediction](https://arxiv.org/abs/2603.21108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DMT: Demographic Conditioning, Morphology-Enhanced Transformer for Cuffless Blood Pressure Estimation from PPG Signals](https://arxiv.org/abs/2606.11125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DOLA: Latent Action Representation Learning from Delta Observations](https://arxiv.org/abs/2612.06391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Adaptive Arrhythmia Classification Using a Hybrid Transformer on Wearable Heart Signals](https://arxiv.org/abs/2605.08199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Aware Hierarchical Contrastive Learning for Semi-Supervised Generalization Fault Diagnosis](https://arxiv.org/abs/2604.20928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Specific Data Synthesis for LLMs via Minimal Sufficient Representation Learning](https://arxiv.org/abs/2605.30039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do Sparse Autoencoders Capture Concept Manifolds?](https://arxiv.org/abs/2604.28119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do Vision Transformers Need All-to-All Attention? Global Communication Through Elastic Learned Cores](https://arxiv.org/abs/2605.12491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DREAM: Extending Vision-Language Models with Dual-Objective Encoding for Cross-Modal Retrieval](https://arxiv.org/abs/2606.19062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DRGW: Learning Disentangled Representations for Robust Graph Watermarking](https://doi.org/10.1145/3774904.3792543) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DSBA: Dynamic Stealthy Backdoor Attack with Collaborative Optimization in Self-Supervised Learning](https://arxiv.org/abs/2603.02849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DSXFormer: Dual-Pooling Spectral Squeeze-Expansion and Dynamic Context Attention Transformer for Hyperspectral Image Classification](https://arxiv.org/abs/2602.01906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DT-BEHRT: Disease Trajectory-aware Transformer for Interpretable Patient Representation Learning](https://arxiv.org/abs/2603.10180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-Channel Grounded World Modeling (DCGWM): Structural Prevention of Objective Interference Collapse via Heterogeneous External Grounding with Inward-Only Gradient Flow](https://arxiv.org/abs/2606.18688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-Foundation Models for Unsupervised Domain Adaptation](https://arxiv.org/abs/2605.03365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dual-Head Embedded Neural Network for Automated Galactic Substructure Classification](https://doi.org/10.3390/universe12120390) | 2026 | Universe | — | — | Metadata verified | metadata_api |
-| [DualMark: A Dual-Stage Watermarking Framework for Robust Invisible Watermarking Against Diffusion-Based Image Editing](https://doi.org/10.1145/3862739.3863300) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
-| [DUAL-Med: Dynamic Unified Aggregation of Layerwise Representations for Global-Local Medical Vision-Language Pre-training](https://arxiv.org/abs/2612.06730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

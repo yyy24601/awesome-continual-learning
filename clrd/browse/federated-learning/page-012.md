@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Federated Deep Reinforcement Learning for Energy Efficient Multi-Functional RIS-Assisted Low-Earth Orbit Networks](https://doi.org/10.1109/icc52391.2025.11160945) | 2025 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Detection of Open Charge Point Protocol 1.6 Cyberattacks](https://doi.org/10.20517/ces.2025.04) | 2025 | Complex Engineering Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Discrete Denoising Diffusion Model for Molecular Generation with OpenFL](https://arxiv.org/abs/2501.12523) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Dynamic Modeling and Learning for Spatiotemporal Data Forecasting](https://arxiv.org/abs/2503.04528) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [LLMs meet Federated Learning for Scalable and Secure IoT Management](https://arxiv.org/abs/2504.16032) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Data Quantity-Aware Weighted Averaging for Federated Learning with Dishonest Clients](https://arxiv.org/abs/2504.12577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoGoFair: Post-Processing for Local and Global Fairness in Federated Learning](https://arxiv.org/abs/2503.17231) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Look Back for More: Harnessing Historical Sequential Updates for Personalized Federated Adapter Tuning](https://arxiv.org/abs/2501.01653) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

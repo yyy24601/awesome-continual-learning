@@ -4,10 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Distilling Transitional Patterns to Multimodal Large Language Models for Session-based Recommendation](https://doi.org/10.1145/3856985) | 2026 | ACM Transactions on Information Systems | A | — | Metadata verified | metadata_api |
+| [Edge-Assisted Multimodal UAV Localization with Resource-Efficient Compression and Robust Fusion](https://doi.org/10.1109/tmc.2026.3742778) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Formal Verification of Learned Multi-Agent Communication Policies via Decision Tree Distillation](https://doi.org/10.1109/iros61738.2026.11776229) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HFedMoE: Resource-aware Heterogeneous Federated Learning with Mixture-of-Experts](https://doi.org/10.1109/tmc.2026.3725213) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Linguistic Bias Mitigation for Spoofing Detection via Gradient Reversal and A Variational Information Bottleneck](https://doi.org/10.21437/interspeech.2026-676) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multimodal Information Interactions Bottleneck for Multimodal Self-Supervised Learning](https://doi.org/10.1109/tpami.2026.3751756) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-Supervised Trusted Dual Information Bottleneck for Multi-Modal Clustering](https://doi.org/10.1109/tip.2026.3757242) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | metadata_api |
+| [StyleStream: Real-Time Zero-Shot Voice Style Conversion](https://doi.org/10.21437/interspeech.2026-404) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Super Agents and Confounders: Influence of surrounding agents on vehicle trajectory prediction](https://doi.org/10.1109/iros61738.2026.11777389) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Embracing the Power of Known Class Bias in Open Set Recognition From a Reconstruction Perspective](https://doi.org/10.1109/tip.2025.3644791) | 2025 | IEEE Transactions on Image Processing | A | — | Metadata verified | metadata_api |
 | [Learning Subgraph-Based Normality for Interpretable Graph-Level Anomaly Detection](https://doi.org/10.1109/tifs.2025.3647221) | 2025 | IEEE Transactions on Information Forensics and Security | A | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [Lean 4 formalization of &quot;Mutual Information Estimation via Score-to-Fisher Bridge for Nonlinear Gaussian Noise Channels&quot; (arXiv:2510.05496)](https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2510.05496) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Lean 4 formalization of &quot;Tight Mutual Information Estimation With Contrastive Fenchel-Legendre Optimization&quot; (arXiv:2107.01131)](https://github.com/google-deepmind/formal-papers-2021/tree/main/arxiv/2107.01131) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Learn Before Represent: Bridging Generative and Contrastive Learning for Domain-Specific LLM Embeddings](https://arxiv.org/abs/2601.11124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning 1-Bit LiDAR-based Localization with Auxiliary Objective](https://arxiv.org/abs/2606.27729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning-Driven Channel Representation for Wireless Localization: From Channel Observations to Location Inference](https://arxiv.org/abs/2607.14938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving](https://arxiv.org/abs/2612.02720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Physically Meaningful and Actionable Key Geometries via Multimodal Information Bottlenecks for Molecule--Surface System Discovery](https://arxiv.org/abs/2611.35504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

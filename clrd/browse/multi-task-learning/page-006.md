@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Multi-task Learning with Active Learning for Arabic Offensive Speech Detection](https://arxiv.org/abs/2506.02753) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning with Covariate-Overlap Regularization](https://arxiv.org/abs/2505.24281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Learning with Extended Temporal Shift Module for Temporal Action Localization](https://arxiv.org/abs/2512.11189) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning with Feature-Similarity Laplacian Graphs for Predicting Alzheimer&#x27;s Disease Progression](https://doi.org/10.1109/bibm66473.2025.11357078) | 2025 | IEEE International Conference on Bioinformatics and Biomedicine (BIBM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -145,6 +144,7 @@
 | [Task-Specific Sparse Feature Masks for Molecular Toxicity Prediction with Chemical Language Models](https://arxiv.org/abs/2512.11412) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teacher-Student Model for Detecting and Classifying Mitosis in the MIDOG 2025 Challenge](https://arxiv.org/abs/2509.03614) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TEM^3-Learning: Time-Efficient Multimodal Multi-Task Learning for Advanced Assistive Driving](https://arxiv.org/abs/2506.18084) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TempoNet: Learning Realistic Communication and Timing Patterns for Network Traffic Simulation](https://doi.org/10.1109/acsac67867.2025.00097) | 2025 | IEEE Annual Computer Security Applications Conference (ACSAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Temporal-Spatial Attention Network (TSAN) for DoS Attack Detection in Network Traffic](https://arxiv.org/abs/2503.16047) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tensorized Multi-Task Learning for Personalized Modeling of Heterogeneous Individuals with High-Dimensional Data](https://arxiv.org/abs/2508.15676) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ThanoRA: Task Heterogeneity-Aware Multi-Task Low-Rank Adaptation](https://arxiv.org/abs/2505.18640) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

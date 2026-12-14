@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fine-Tuning a Large Vision-Language Model for Artwork&#x27;s Scoring and Critique](https://arxiv.org/abs/2602.13306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FISHER: Gradient-Decoupled Hierarchical Multi-Task Learning for Fine-Grained Aquatic Species Recognition](https://arxiv.org/abs/2607.20523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FLAME: Adaptive Mixture-of-Experts for Continual Multimodal Multi-Task Learning](https://arxiv.org/abs/2605.09355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flatness and Gradient Alignment Are Both Necessary: Spectral-Aware Gradient-Aligned Exploration for Multi-Distribution Learning](https://arxiv.org/abs/2605.07914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Food-R1: A Unified Multi-Task Food Vision-Language Model with Reinforcement Learning](https://arxiv.org/abs/2606.04986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Foundation Model Challenge for Ultrasound Image Analysis](https://arxiv.org/abs/2612.08724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -195,12 +198,9 @@
 | [Syntax Without Semantics: Teaching Large Language Models to Code in an Unseen Language](https://arxiv.org/abs/2605.15607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TabPFN-MT: A Natively Multitask In-Context Learner for Tabular Data](https://arxiv.org/abs/2605.20234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Aware LoRA Adapter Composition via Similarity Retrieval in Vector Databases](https://arxiv.org/abs/2602.21222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task-Blind No MORE: Multi-Task Information Flow in Unified Ranking Backbones](https://doi.org/10.1145/3799682.3840113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Task Prototype-Based Knowledge Retrieval for Multi-Task Learning from Partially Annotated Data](https://arxiv.org/abs/2601.07474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Task-Blind No MORE: Multi-Task Information Flow in Unified Ranking Backbones](https://doi.org/10.1145/3799682.3840113) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Task-Routed Mixture-of-Experts with Cognitive Appraisal for Implicit Sentiment Analysis](https://arxiv.org/abs/2605.20916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task Specialization Fine-Tuning for Contextual Reinforcement Learning](https://arxiv.org/abs/2608.17180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task-Specific Feature Fusion Method for Multi-Task Affective Behavior Analysis](https://arxiv.org/abs/2607.13986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TCL: Enabling Fast and Efficient Cross-Hardware Tensor Program Optimization via Continual Learning](https://arxiv.org/abs/2604.12891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teacher-guided multi-task learning for integrated plasma monitoring on EAST](https://arxiv.org/abs/2610.41134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Teaching a Robot Dog New Tricks: Diverse Quadruped Skills via Combined Reinforcement and Imitation Learning with Adversarial Task Selection](https://arxiv.org/abs/2610.10601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Teaching Robots to Interpret Social Interactions through Lexically-guided Dynamic Graph Learning](https://arxiv.org/abs/2604.10895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

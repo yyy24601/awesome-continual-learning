@@ -133,7 +133,7 @@
 | [Towards Efficient Reasoning in LLM-Based Recommender Systems via Model Merging](https://arxiv.org/abs/2608.10447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Merging-conditional Backdoor Unalignment against Large Language Models](https://arxiv.org/abs/2610.14701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Truly Multilingual ASR: Generalizing Code-Switching ASR to Unseen Language Pairs](https://arxiv.org/abs/2606.05846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TPMM-DPO: Trajectory-aware Preference-guided Model Merging for Iterative Direct Preference Optimization](https://arxiv.org/abs/2605.23398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TPMM-DPO: Trajectory-aware Preference-guided Model Merging for Iterative Direct Preference Optimization](https://doi.org/10.1109/aiea70743.2026.11633248) | 2026 | 7th International Conference on Artificial Intelligence and Electromechanical Automation (AIEA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Tracing and Coordinating Cross-Layer Influence for Multimodal Model Merging](https://arxiv.org/abs/2609.12897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tracing Perceptual Transfer in Vision-Language Models via Model Merging](https://arxiv.org/abs/2612.05958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Trade-offs in Ensembling, Merging and Routing Among Parameter-Efficient Experts](https://arxiv.org/abs/2603.03535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

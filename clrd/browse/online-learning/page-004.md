@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LAPS: Improving Incremental LiDAR Mapping using Active Pooling and Sampling for Neural Distance Fields](https://doi.org/10.1109/lra.2026.3699255) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Latent Geometry Beyond Search: Amortizing Planning in World Models](https://arxiv.org/abs/2605.08732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LayerCanvas: Infographic Generation in AI Learning Assistants via Hybrid Layer-Set Diffusion](https://arxiv.org/abs/2610.18763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lean 4 formalization of &quot;Curvature-Independent Regret Bounds for Distributed Online Optimization on Hadamard Manifolds&quot; (arxiv:2609.13646)](https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2609.13646) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Lean 4 formalization of &quot;Online Optimization on Hadamard Manifolds: Curvature Independent Regret Bounds on Horospherically Convex Objectives&quot; (arXiv:2509.11236)](https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2509.11236) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Parameter Update Laws for Adaptive Control with Affine Equality Parameter Constraints](https://arxiv.org/abs/2602.18376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Partial Feedback Online Learning](https://arxiv.org/abs/2601.21462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Partially Lazy Gradient Descent for Smoothed Online Learning](https://arxiv.org/abs/2601.15984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Participation-Sensitive Convergence and the Fragment First, Converge Later Pattern in Asynchronous Online Learning: A Topological Analysis Across 22 OULAD Courses](https://arxiv.org/abs/2610.01738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PCap: Personalized Retrieval-Stage Diversity Capping in Facebook Marketplace](https://arxiv.org/abs/2609.16452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Objective Hierarchical Optimization with Large Language Models](https://arxiv.org/abs/2601.13892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-objective Integer Linear Programming approach for Automatic Software Cognitive Complexity Reduction](https://arxiv.org/abs/2601.21565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Objective Kinodynamic Planning in Stochastic Environments](https://arxiv.org/abs/2607.19284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse](https://arxiv.org/abs/2612.17322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-objective optimization and quantum hybridization of equivariant deep learning interatomic potentials](https://doi.org/10.1016/j.commatsci.2026.114742) | 2026 | Computational Materials Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Objective Optimization for Joint Communication and Sensing in Multi-user MIMO Systems: Characterizing the Pareto Boundary](https://arxiv.org/abs/2601.08152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-objective optimization for micro-EDM drilling of nitinol using particle swarm technique](https://doi.org/10.69598/sehs.20.26040009) | 2026 | Science, Engineering and Health Studies | — | — | Metadata verified | metadata_api |
 | [Multi-objective Optimization for Over-the-Air Federated Edge Learning-enabled Collaborative Integrated Sensing and Communications](https://arxiv.org/abs/2603.15783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Optimization for Synthetic-to-Real Style Transfer](https://arxiv.org/abs/2602.03625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Supervised Metric Regularization Through Alternating Optimization for Multi-Regime Physics-Informed Neural Networks](https://arxiv.org/abs/2602.09980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Supervised Semantic Differential for Cross-Cultural Concept Analysis: A Case Study of Human Affect](https://arxiv.org/abs/2605.28225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SURF: Steering the Scalarization Weight to Uniformly Traverse the Pareto Front](https://arxiv.org/abs/2605.20619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Surrogate-assisted multi-objective optimization and design of a compact triple band-notched UWB monopole microstrip filtenna](https://doi.org/10.1038/s41598-026-82889-6) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
-| [Surrogate Ensemble in Expensive Multi-Objective Optimization via Deep Q-Learning](https://arxiv.org/abs/2602.00540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Suspicious Alignment of SGD: A Fine-Grained Step Size Condition Analysis](https://arxiv.org/abs/2601.11789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sustained Gradient Alignment Mediates Subliminal Learning in a Multi-Step Setting: Evidence from MNIST Auxiliary Logit Distillation Experiment](https://arxiv.org/abs/2604.25779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Symbiotic-MoE: Unlocking the Synergy between Generation and Understanding](https://arxiv.org/abs/2604.07753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Synthesizing Best Abstract Transformers via Parallel Bit-Vector Optimization](https://arxiv.org/abs/2606.16229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

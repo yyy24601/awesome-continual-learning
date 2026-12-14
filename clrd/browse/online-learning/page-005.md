@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Participation-Sensitive Convergence and the Fragment First, Converge Later Pattern in Asynchronous Online Learning: A Topological Analysis Across 22 OULAD Courses](https://arxiv.org/abs/2610.01738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PCap: Personalized Retrieval-Stage Diversity Capping in Facebook Marketplace](https://arxiv.org/abs/2609.16452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PDE-constrained optimization for virtual sensing in structural dynamics: Full-field displacement and force recovery from sparse sensors](https://arxiv.org/abs/2606.29349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Peng&#x27;s Q($λ$) for Conservative Value Estimation in Offline Reinforcement Learning](https://arxiv.org/abs/2605.14779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Peran Guru PAK dalam Penggunaan Media Google Meet pada Pembelajaran Online di SD Negeri Osiloa Tarus Kabupaten Kupang](https://doi.org/10.55967/manthano.v1i2.16) | 2026 | Manthano: Jurnal Pendidikan Kristen | — | — | Metadata verified | metadata_api |
@@ -177,16 +179,14 @@
 | [To Defer or Not to Defer? Online Learning with LLMs and Congested Experts](https://arxiv.org/abs/2610.15128) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tools and Practices Supporting High-Quality Online and Blended Learning](https://doi.org/10.4324/9781003623601-12) | 2026 | Routledge eBooks | — | — | Metadata verified | metadata_api |
 | [Topological Feasibility Guarantees for Differentiable Predictive Control](https://arxiv.org/abs/2608.10332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Topological Online Learning for Displacement-based Formation Control](https://arxiv.org/abs/2606.23901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [To Retain or to Adapt? Generalizing Continual Learning](https://arxiv.org/abs/2607.05609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward all-optical unsupervised Hebbian learning in deep photonic neuromorphic networks](https://arxiv.org/abs/2601.22300) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards a Cloud Fog Edge System for Smart Building](https://arxiv.org/abs/2610.01647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards a Theory of Learnability via Debate](https://arxiv.org/abs/2611.17303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Breaking the Learning System Wall Using Multimodal Tutoring Transcriptions](https://arxiv.org/abs/2609.36502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards End-to-End Alignment of User Satisfaction via Questionnaire in Video Recommendation](https://arxiv.org/abs/2601.20215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Industrial Application: Differentiable Predictive Current Control for PMSM Drives](https://arxiv.org/abs/2611.36292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Online Adaptive LLM-based Semantic Filtering](https://arxiv.org/abs/2611.24518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Online Malware Detection using Process Resource Utilization Metrics](https://arxiv.org/abs/2601.10164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Online Malware Detection using Process Resource Utilization Metrics](https://doi.org/10.1109/saner67736.2026.00077) | 2026 | IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Tracking in a Pneumatic Soft Robot with Learned Koopman Controllers: An Experimental Comparison](https://arxiv.org/abs/2612.09952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Training with (Swap) Regret Loss in a Single-Layer Self-Attention Model: A Case Study on the Probability Simplex](https://arxiv.org/abs/2607.23333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trajectory Optimization for Unknown Maneuvering Target Tracking with Bearing-only Measurements](https://doi.org/10.1016/j.oceaneng.2025.123308) | 2026 | Ocean Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

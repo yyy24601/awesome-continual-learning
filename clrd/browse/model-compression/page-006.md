@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MINDI: The Missing Instance Dimension in Visual Foundation Models](https://arxiv.org/abs/2612.06304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mind the Approximation: Fisher-Weighted SVD Compression for ViTs](https://arxiv.org/abs/2609.07155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mini-JEPA Foundation Model Fleet Enables Agentic Hydrologic Intelligence](https://arxiv.org/abs/2605.14120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mining the Shadows: Distilling Dark Ranking Knowledge for OOD Detection](https://arxiv.org/abs/2611.40337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MIS-HCC: Hierarchical Channel Clustering for Efficient Medical Image Segmentation](https://doi.org/10.1109/smc63593.2026.11788780) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Missing-Token Prompted Reliability-Aware Fusion for Robust Polyglot Speaker Identification](https://doi.org/10.1145/3767308.3836614) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Mitigating Prompt-Induced Hallucinations in Large Language Models via Structured Reasoning](https://arxiv.org/abs/2601.02739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mitigating Strong-Modality Collapse in Multimodal Learning via Inverted Asymmetric Fusion](https://arxiv.org/abs/2608.26879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MixMoMo: Accelerating Extra--Large MoE Inference with Mixed--Precision GPU--NPU Execution on Mobile Devices](https://arxiv.org/abs/2611.33981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MobileSAM2: Lightweight Segment Anything for Spatial Intelligence](https://arxiv.org/abs/2607.12297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mobile-VTON: High-Fidelity On-Device Virtual Try-On](https://arxiv.org/abs/2603.00947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Model Compression and Hardware-Aware Acceleration for Deep Learning on FPGAs: A Co-Design Taxonomy and Comparative Analysis](https://arxiv.org/abs/2608.21657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Compression with Exact Budget Constraints via Riemannian Manifolds](https://arxiv.org/abs/2605.00649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model-Free DRL Control for Power Inverters: From Policy Learning to Real-Time Implementation via Knowledge Distillation](https://arxiv.org/abs/2603.07964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modeling Cross-vision Synergy for Unified Large Vision Model](https://arxiv.org/abs/2603.03564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [Recovery Guarantees for Continual Learning of Dependent Tasks: Memory, Data-Dependent Regularization, and Data-Dependent Weights](https://arxiv.org/abs/2604.17578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recursive CLIP: Vision-Language Distillation with Looped Transformer Blocks](https://arxiv.org/abs/2610.34563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Recursive memory for prediction and generation](https://arxiv.org/abs/2611.13760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recursive Meta-Distillation: An Axiomatic Framework for Iterative Knowledge Refinement](https://arxiv.org/abs/2601.13100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [REDistill: Robust Estimator Distillation for Balancing Robustness and Efficiency](https://arxiv.org/abs/2602.04677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reduced-Order Models: The Mother of World Models](https://arxiv.org/abs/2607.03198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reducing Representational Interference in Retrieval Embeddings with Trainable Prefix Tokens](https://doi.org/10.1145/3799682.3840002) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Refinement and Performance Benchmark for Range-Separated Water Force Field](https://doi.org/10.1063/5.0324748) | 2026 | The Journal of Chemical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Reinforced Attention Learning](https://arxiv.org/abs/2602.04884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reinforcement Learning-based Semi-supervised Knowledge Distillation with LLM-as-a-Judge](https://arxiv.org/abs/2604.02621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Relational Knowledge Distillation Brings DNN Representations Close Enough to Humans to Be Aligned Without Supervision](https://arxiv.org/abs/2608.27877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Relational Knowledge Distillation Using Fine-tuned Function Vectors](https://arxiv.org/abs/2601.08169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Relative Kinetic Utility: Calibrating Cross-Layer Credit for Global Structured LLM Pruning](https://arxiv.org/abs/2605.09008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Relative Repairability: A Calibration-Based Diagnostic for High-Sparsity Post-Pruning Allocation](https://arxiv.org/abs/2605.25508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reliability Gated Multi-Teacher Distillation for Low Resource Abstractive Summarization](https://arxiv.org/abs/2604.03192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

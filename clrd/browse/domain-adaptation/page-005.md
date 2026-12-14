@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Forgetting-Resistant and Lesion-Aware Source-Free Domain Adaptive Fundus Image Analysis with Vision-Language Model](https://arxiv.org/abs/2602.19471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ForgeWM: Progressive Causal Training for Few-Step Action-Conditioned Video World Models](https://arxiv.org/abs/2608.14022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Forward Pass Domain Adaptation (Without Cross-Layer Backpropagation)](https://arxiv.org/abs/2608.14563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Foundation Model Guided Dual-Branch Co-Adaptation for Source-Free EEG Decoding](https://doi.org/10.1145/3767308.3835689) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Foundations and Architectures of Artificial Intelligence for Motor Insurance](https://arxiv.org/abs/2603.18508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FragFuse: Bypassing Access Control of Large Language Model Agents via Memory-Based Query Fragmentation and Fusion](https://arxiv.org/abs/2606.15609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frame2Freq: Spectral Adapters for Fine-Grained Video Understanding](https://arxiv.org/abs/2602.18977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Atoms to Chains: Divergence-Guided Reasoning Curriculum for Unlabeled LLM Domain Adaptation](https://arxiv.org/abs/2601.19588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Attribution to Abstention: Training-Free Attention-Based Auditing for Clinical Summarization](https://arxiv.org/abs/2601.16397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Mine-JEPA: In-Domain Self-Supervised Learning for Mine-Like Object Classification in Side-Scan Sonar](https://arxiv.org/abs/2604.00383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minkowski-Type Wasserstein Metrics and Barycenters for Location-Scale Mixtures with Application to Domain Adaptation](https://arxiv.org/abs/2606.26482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mira-Embeddings-V1: Domain-Adapted Semantic Reranking for Recruitment via LLM-Synthesized Data](https://arxiv.org/abs/2604.17738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MIRANDA: MId-feature RANk-adversarial Domain Adaptation toward climate change-robust ecological forecasting with deep learning](https://arxiv.org/abs/2604.00800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Missingness-Aware Prior-Data Fitted Network for Irregular Clinical Time-Series](https://arxiv.org/abs/2611.01851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mitigating Domain Shift in Conditioned Floor Plan Generation: Synthetic Pre-training for Data-Efficient Adaptation](https://arxiv.org/abs/2607.06483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MixedPEFT: Combining Multiple PEFT Methods with Mixed Objectives for Unsupervised Domain Adaptation](https://doi.org/10.1109/ubmk71847.2026.11745289) | 2026 | 11th International Conference on Computer Science and Engineering (UBMK) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Mixture Proportion Estimation and Weakly-supervised Kernel Test for Conditional Independence](https://arxiv.org/abs/2604.07191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoASE++: Mixture of Activation Sparsity Experts with Domain-Adaptive On-policy Distillation for Continual Test Time Adaptation](https://arxiv.org/abs/2605.17743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

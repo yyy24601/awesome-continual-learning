@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Initial Classifier Weights Replay for Memoryless Class Incremental Learning](https://arxiv.org/abs/2008.13710) | 2020 | BMVC | C | A | Conflict | curated_label |
+| [Learning to Continually Learn](https://arxiv.org/abs/2002.09571) | 2020 | ECAI | B | A | Conflict | curated_label |
+| [Orthogonal Gradient Descent for Continual Learning](https://arxiv.org/abs/1910.07104) | 2020 | AISTATS | C | A | Metadata verified | curated_label |
+| [ScaIL: Classifier Weights Scaling for Class Incremental Learning](https://doi.org/10.1109/wacv45572.2020.9093562) | 2020 | WACV | — | A | Metadata verified | curated_label |
+| [SERIL: Noise Adaptive Speech Enhancement Using Regularization-based Incremental Learning](https://doi.org/10.21437/interspeech.2020-2213) | 2020 | INTERSPEECH | B | A | Metadata verified | curated_label |
+| [Continual Learning with Knowledge Transfer for Sentiment Classification](https://www.cs.uic.edu/~liub/publications/ECML-PKDD-2020.pdf) | 2020 | ECML PKDD | B | A | Candidate | curated_label |
+| [RPSNet An Adaptive Random Path Selection Approach for Incremental Learning](https://arxiv.org/abs/1906.01120) | 2020 | TPAMI | A | — | Conflict | curated_label |
+| [Adaptive Compression-based Lifelong Learning](https://arxiv.org/abs/1907.09695) | 2019 | BMVC | C | A | Metadata verified | curated_label |
 | [Continual Learning for Sentence Representations Using Conceptors](https://arxiv.org/abs/1904.09187) | 2019 | NAACL | B | A | Metadata verified | curated_label |
 | [Continual Rare-Class Recognition with Emerging Novel Subclasses](https://arxiv.org/abs/1906.12218) | 2019 | ECML PKDD | B | A | Metadata verified | curated_label |
 | [An End-to-End Architecture for Class-Incremental Object Detection with Knowledge Distillation](https://ieeexplore.ieee.org/document/8784755/) | 2019 | ICME | B | A | Candidate | curated_label |
@@ -50,6 +58,8 @@
 | [Position Paper: Neurotransmitters as a Missing Dimension in Artificial Neural Networks](https://doi.org/10.1109/ijcnn69854.2026.11729214) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SONAR: Self-Distilled Continual Pre-training for Domain Adaptive Audio Representation](https://doi.org/10.1109/icassp55912.2026.11465067) | 2026 | ICASSP | B | — | Metadata verified | curated_label |
 | [SSVD-O: Parameter-Efficient Fine-Tuning with Structured SVD for Speech Recognition](https://doi.org/10.1109/icassp55912.2026.11462142) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Task-Oriented Formation Decision via Reinforcement Learning: Herding an Attacking Swarm](https://doi.org/10.1109/tase.2026.3723454) | 2026 | IEEE Transactions on Automation Science and Engineering | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [The Metric Slingshot: Navigational Reuse as Width-Optimal Structural Decoupling in Continual Learning](https://doi.org/10.1162/neco.a.1590) | 2026 | Neural Computation | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Understanding Textual Capability Degradation in Speech LLMs via Parameter Importance Analysis](https://doi.org/10.1109/icassp55912.2026.11461684) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
 | [Confusion distillation for Continual Self-Supervised Learning](https://www.sciencedirect.com/science/article/pii/S0031320326010368) | 2026 | Pattern Recognition | B | — | Candidate | curated_label |
 | [Lamer-SSL: Layer-aware Mixture of LoRA Experts for Continual Multilingual Expansion of Self-supervised Models without Forgetting](https://ieeexplore.ieee.org/document/11460741) | 2026 | ICASSP | B | — | Candidate | curated_label |
@@ -191,16 +201,6 @@
 | [Reducing catastrophic forgetting via gradient-based task organization in class-incremental learning](https://doi.org/10.1016/j.neucom.2026.134964) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [Robust emotion recognition via bi-level self-supervised continual learning](https://arxiv.org/abs/2505.10575) | 2026 | Neurocomputing | C | — | Metadata verified | curated_label |
 | [TKRL: Targeted Knowledge Rectification Learning Against Teacher-Originated Defects in Domain Continual Segmentation](https://doi.org/10.1109/jbhi.2026.3656447) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards Open World Sound Event Detection](https://doi.org/10.1016/j.sigpro.2026.110707) | 2026 | Signal Processing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Reliable Prediction: A Bayesian Continual Learning Approach for Clinical Time-Series Data](https://doi.org/10.1109/jbhi.2025.3598718) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [Overcoming replay in Online Continual Self-Supervised Learning via multi-patch representations](https://www.sciencedirect.com/science/article/pii/S0262885626004002) | 2026 | Image and Vision Computing | C | — | Candidate | curated_label |
-| [Adaptive federated class-Incremental learning for reducing catastrophic forgetting](https://doi.org/10.1016/j.eswa.2025.128442) | 2025 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
-| [FCLLM-DT: Enpowering Federated Continual Learning With Large Language Models for Digital-Twin-Based Industrial IoT](https://doi.org/10.1109/jiot.2024.3510553) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
-| [Federated Class-Incremental Learning via Weighted Aggregation and Distillation](https://doi.org/10.1109/jiot.2025.3553901) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
-| [Federated Class-Incremental Learning with Prompting](https://doi.org/10.1016/j.eswa.2025.129416) | 2025 | ESWA | C | — | Metadata verified | curated_label |
-| [Federated Continual Learning Based on Weakly Supervised Diffusion Models for Disease Diagnosis](https://doi.org/10.1109/jiot.2025.3535628) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
-| [Federated Continual Learning: Concepts, Challenges, and Solutions](https://doi.org/10.1016/j.neucom.2025.130844) | 2025 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Fed-GCC: Global classifier consensus for conventional/task-free federated class-incremental learning](https://doi.org/10.1016/j.knosys.2025.114131) | 2025 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
-| [Few-Shot Class-Incremental Learning with Non-IID Decentralized Data](https://doi.org/10.1109/jiot.2025.3605647) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Fully Fine-tuned CLIP Models are Efficient Few-Shot Learners](https://doi.org/10.1016/j.knosys.2025.113819) | 2025 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Low-Resource Speech Recognition of Radiotelephony Communications Based on Continuous Learning of In-Domain and Out-of-Domain Knowledge](https://doi.org/10.1109/lsp.2025.3545955) | 2025 | IEEE Signal Processing Letters | C | — | Metadata verified | metadata_api |
-| [Rethinking Data Imbalance in Class Incremental Surgical Instrument Segmentation](https://doi.org/10.1016/j.media.2025.103728) | 2025 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GNN-Based Polarforming for Multi-User MISO Short-Packet URLLC under Imperfect CSI](https://arxiv.org/abs/2609.14006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GNN-based track reconstruction for MUonE experiment](https://doi.org/10.5506/aphyspolb.57.10-a4) | 2026 | Acta Physica Polonica B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GNN-Enhanced TCN Algorithms for ECG Anomaly Detection](https://arxiv.org/abs/2611.16648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GNN For Muon Particle Momentum estimation](https://arxiv.org/abs/2603.06675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GNN for Structural Displacement Prediction](https://arxiv.org/abs/2605.08303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GNN-Guided Graph Coarsening and Adaptive QUBO Penalties for the Capacitated Vehicle Routing Problem with Time Windows on a Quantum Annealer](https://arxiv.org/abs/2609.04593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GNN-Guided Local Refinement for Efficient Layout Decomposition with DSA-MP](https://arxiv.org/abs/2610.22214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GNN-Guided Network Reduction for Centralized Urban Traffic Routing](https://arxiv.org/abs/2610.36981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GNN-Guided Ordered-Statistics Decoding with MCTS-Based MRB Refinement](https://arxiv.org/abs/2612.04997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GNN-GVAE pipeline for DNA-gyrase inhibitor antibiotic discovery: a case study on ChEMBL data](https://arxiv.org/abs/2612.12201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GNN-RSMA: An Interference Management Framework for a Large-Scale HAPS Network](https://arxiv.org/abs/2608.00380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GNNVerifier: Graph-based Verifier for LLM Task Planning](https://arxiv.org/abs/2603.14730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GNSS Coordinate Residual Forecasting Under Consecutive Observation Outages via State Estimation and Adaptive Spatiotemporal Graph Learning](https://doi.org/10.3390/app162412173) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [GOAL: Graph-based Objective-Aligned Diffusion Solvers for Dynamic Multi-Objective Optimization](https://arxiv.org/abs/2605.19119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Hierarchical Pooling for Sheaf Neural Networks](https://arxiv.org/abs/2606.20932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Sparse Circuit Extraction from Billion-Parameter Language Models through Scalable Attribution Graph Decomposition](https://arxiv.org/abs/2601.12879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchy-Aware Semantic Losses for Knowledge Graph Link Prediction](https://arxiv.org/abs/2608.22981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High-accuracy reconstruction of machine-learning Hamiltonians in a fixed atomic-orbital representation from plane-wave projector augmented-wave calculations](https://arxiv.org/abs/2611.35420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High energy probes of Higgs self-coupling via $W$ boson fusion at future lepton colliders](https://arxiv.org/abs/2608.05096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Higher-Order Cell Tracking Transformer](https://arxiv.org/abs/2607.11754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Higher-Order Positional Encodings for Graph Representation Learning](https://arxiv.org/abs/2610.01903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HI-MeshGraphNets: Efficient and Accurate Mesh-based Physics Learning with Hierarchical Multi-scale Graph Neural Networks](https://arxiv.org/abs/2608.13827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HiSE: A Lightweight Hierarchical Semantic Explainer for Heterogeneous Graph Neural Networks](https://arxiv.org/abs/2606.03495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hodge Spectral Concentration in Simplicial Complex Neural Networks](https://arxiv.org/abs/2611.41894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HoGS: Homophily-Oriented Graph Synthesis for Local Differentially Private GNN Training](https://arxiv.org/abs/2602.08762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HoloGraph: All-Optical Graph Learning via Light Diffraction](https://arxiv.org/abs/2602.07724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Homology Features for X-Ray Hyperspectral Images Segmentation](https://arxiv.org/abs/2611.06230) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Homomorphism Indistinguishability Beyond Graphs: Relational Weisfeiler--Leman and Hypertree Width](https://arxiv.org/abs/2607.07934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

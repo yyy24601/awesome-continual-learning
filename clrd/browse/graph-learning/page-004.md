@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bayesian Cosmic Void Finding with Graph Flows](https://doi.org/10.33232/001c.160855) | 2026 | The Open Journal of Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Bayesian Evidence Accumulation for Graph-Based Learning in Dynamic Data-Driven Applications Systems](https://arxiv.org/abs/2610.36190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Membership Privacy for Graph Neural Networks](https://arxiv.org/abs/2606.04069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Neighborhood Adaptation for Graph Neural Networks](https://arxiv.org/abs/2602.05358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [B-cos GNNs: Faithful Explanations through Dynamic Linearity](https://arxiv.org/abs/2605.19778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BDIP-Net: Dual-Interaction Graph Learning for Property Prediction of Bilayer Materials](https://arxiv.org/abs/2608.14640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BEACON: Bridging Multimodal Semantics and Asynchronous Propagation for Cloud System Anomaly Detection](https://arxiv.org/abs/2610.27542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Beamforming Design Via GNN in mmWave Cell-Free Massive MIMO Using Sub-6 GHz CSI](https://arxiv.org/abs/2608.30524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Behavior-Aware Dual-Channel Preference Learning for Heterogeneous Sequential Recommendation](https://arxiv.org/abs/2604.14581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Behavior-Centric Malware Classification with Fine-Grained Malicious Logic Localization](https://arxiv.org/abs/2609.38390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Belief or Circuitry? Causal Evidence for In-Context Graph Learning](https://arxiv.org/abs/2605.08405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking bandgap prediction in semiconductors under experimental and realistic evaluation settings](https://arxiv.org/abs/2604.25568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Graph Neural Networks for AC Power Flow: The Role of Inductive Biases and Physical Constraints](https://arxiv.org/abs/2610.38985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Graph Neural Networks in Solving Hard Constraint Satisfaction Problems](https://arxiv.org/abs/2602.18419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [CrossHGL: A Text-Free Foundation Model for Cross-Domain Heterogeneous Graph Learning](https://arxiv.org/abs/2603.27685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Layer Graph-RL Uplink Routing with Decentralized Slot Leasing for UAV-UGV Meshes](https://arxiv.org/abs/2612.03287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Modality Learning on Heavily Noisy Attributed Graphs](https://arxiv.org/abs/2611.38713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Representation Knowledge Transfer for Improved Sequential Recommendations](https://arxiv.org/abs/2602.23471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Resolution Semantic Learning for Graph Domain Adaptation](https://arxiv.org/abs/2607.29365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-System Neural Precoder: Exploiting Structural Consistency for Fast Adaptation](https://arxiv.org/abs/2607.23738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CryptoFlowBench: Benchmarking Multi-Hop Reasoning on Blockchains for Cryptocurrency Fund Tracing](https://arxiv.org/abs/2610.16449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Crystal Fractional Graph Neural Network for Energy Prediction of High-Entropy Alloys](https://arxiv.org/abs/2605.08103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Crystalite: A Lightweight Transformer for Efficient Crystal Modeling](https://arxiv.org/abs/2604.02270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Crystal Structure Based Graph Neural Network And LLM Multi-Modal Approach for Material Magnetic Ordering Prediction](https://arxiv.org/abs/2610.25775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Crystal structure prediction using graph neural combinatorial optimization](https://arxiv.org/abs/2604.23921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CSTS: A Canonical Security Telemetry Substrate for AI-Native Cyber Detection](https://arxiv.org/abs/2603.23459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CTQWformer: A CTQW-based Transformer for Graph Classification](https://arxiv.org/abs/2605.09486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CTS-Bench: Benchmarking Graph Coarsening Trade-offs for GNNs in Clock Tree Synthesis](https://arxiv.org/abs/2602.19330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

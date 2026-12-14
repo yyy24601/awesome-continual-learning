@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Quantum Graph Convolutional Networks: Implementation and Trainability Analysis](https://arxiv.org/abs/2609.19983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum Graph Neural Networks: Architectures, Trainability, and Applications](https://arxiv.org/abs/2611.17886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum Graph Neural Networks for Double-Sided Reconfigurable Intelligent Surface Optimization](https://doi.org/10.1109/lwc.2026.3717649) | 2026 | IEEE Wireless Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Quantum Graph Neural Networks for Jet Tagging on Quantum Hardware](https://arxiv.org/abs/2609.04367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum-Informed Regularized Poisson Learning for Graph-Based Semi-Supervised Classification](https://arxiv.org/abs/2611.27609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum Injection Pathways for Implicit Graph Neural Networks](https://arxiv.org/abs/2605.09226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantum Port-Hamiltonian Neural Networks: Learning Conservative and Dissipative Dynamics via Measurement-Induced Nonlinearity](https://arxiv.org/abs/2607.12269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [QUBO-Compatible Active Learning for Inverse Design of High-Entropy Alloys](https://arxiv.org/abs/2608.28239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Query-Efficient Quantum Approximate Optimization via Graph-Conditioned Trust Regions](https://arxiv.org/abs/2604.24803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Query Entity-Oriented Graph Neural Networks for Knowledge Graph Completion](https://arxiv.org/abs/2606.05639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [R2G: A Multi-View Circuit Graph Benchmark Suite from RTL to GDSII](https://arxiv.org/abs/2604.08810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RACE: Relation-Level Counterfactual Explanations for Heterogeneous Graph Neural Networks](https://arxiv.org/abs/2609.37650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RaDAR: Relation-aware Diffusion-Asymmetric Graph Contrastive Learning for Recommendation](https://doi.org/10.1145/3774904.3792463) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RAD: Rule-Augmented Relational Anomaly Detection](https://doi.org/10.1145/3799682.3841086) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -193,14 +204,3 @@
 | [Sheaf-Based Geometric Transport for Structure-Based Drug Design](https://arxiv.org/abs/2612.11198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sheaf-MPNN: A Library for Sheaf Neural Networks as Message Passing](https://arxiv.org/abs/2611.04670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sheaf Neural Networks and biomedical applications](https://arxiv.org/abs/2602.00159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Should They Shoot?](https://arxiv.org/abs/2611.41124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Show Me How You Reason and I&#x27;ll Tell You Who You Are: Reasoning Graphs for Robust LLM Authorship Attribution](https://arxiv.org/abs/2607.14905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SHSP: Structure-Aware Hierarchical Solution Prediction for Mixed-Integer Linear Programming](https://arxiv.org/abs/2608.25282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SIGMA: A Versatile Streaming Graph Partitioner for Vertex- and Edge-Balanced Distributed GNN Training](https://arxiv.org/abs/2606.03519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Signed Graph Pre-Training and Prompt Learning](https://arxiv.org/abs/2609.25722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [SIGNN++: Robust Graph Neural Star Identification on Earth](https://arxiv.org/abs/2610.30186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Simple Network Graph Comparative Learning](https://arxiv.org/abs/2601.10150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Single-Edge Node Injection Threats to GNN-Based Security Monitoring in Industrial Graph Systems](https://arxiv.org/abs/2602.01113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SiST-GNN: Simultaneous Spatial-Temporal Message Passing for Dynamic Graph Representation Learning](https://arxiv.org/abs/2605.25548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Size-Transferability of Graph Transformers with Convolutional Positional Encodings](https://arxiv.org/abs/2602.15239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SLAC: Access-Driven CPU-to-GPU Side-channel Attacks via System-Level Cache on Apple Silicon](https://doi.org/10.1145/3830454.3846599) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

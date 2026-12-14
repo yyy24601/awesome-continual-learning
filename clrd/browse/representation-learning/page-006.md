@@ -4,6 +4,22 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Gradient Descent with Projection Finds Over-Parameterized Neural Networks for Learning Low-Degree Polynomials with Nearly Minimax Optimal Rate](https://arxiv.org/abs/2603.21062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Granite Embedding Multilingual R2 Models](https://arxiv.org/abs/2605.13521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Attention-Based Virtual Metrology for Film Deposition Processes in Semiconductor Manufacturing](https://doi.org/10.1115/detc2026-195072) | 2026 | Volume 2A: 46th Computers and Information in Engineering Conference (CIE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Graph-Based Financial Fraud Detection with Calibrated Risk Scoring and Structural Regularization](https://doi.org/10.1145/3811839.3811865) | 2026 | Proceedings of the  International Conference on AI Decision-Making and Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Graph Hierarchical Recurrence for Long-Range Generalization](https://arxiv.org/abs/2605.18387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GrapHist: Graph Self-Supervision for Histopathology](https://arxiv.org/abs/2603.00143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graphlet Histogram Representation Database of Inorganic Crystals](https://arxiv.org/abs/2606.10195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Mamba Survival Analysis Based on Topology-Aware ordering](https://arxiv.org/abs/2606.02602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-regularized deep tensor decomposition for multi-view clustering of heterogeneous healthcare data](https://arxiv.org/abs/2612.09125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Representation Learning and Its Applications to Integer-valued Parameter Estimation in Linear Models](https://arxiv.org/abs/2611.35486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Representation Learning Augmented Model Manipulation on Federated Fine-Tuning of LLMs](https://arxiv.org/abs/2605.07961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Structured Deep Learning Framework for Multi-task Contention Identification with High-dimensional Metrics](https://doi.org/10.1109/emc68537.2026.11441938) | 2026 | International Conference on Embedded Systems, Mobile Communication and Computing (EMC²) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Graph Topology Information Enhanced Heterogeneous Graph Representation Learning](https://arxiv.org/abs/2604.05732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraphVec: Cross-Domain Graph Vectorization for Graph-Level Representation Learning](https://arxiv.org/abs/2602.04244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GreenPhase: A Green Learning Approach for Earthquake Phase Picking](https://arxiv.org/abs/2603.03344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Group Contrastive Learning for Weakly Paired Multimodal Data](https://arxiv.org/abs/2602.04021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GS-CLIP: Zero-shot 3D Anomaly Detection by Geometry-Aware Prompt and Synergistic View Representation Learning](https://arxiv.org/abs/2602.19206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GuardAgent: A Memory-Augmented Agentic Framework for Adaptive Detection of Adversarial Promotions in LLM-Based Recommendation](https://arxiv.org/abs/2611.22274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GyroViBA: Gyroscope-Guided Correspondence and Differentiable Bundle Adjustment for Visual Odometry](https://arxiv.org/abs/2612.03749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -188,19 +204,3 @@
 | [Learning Stochastic Treatment Effects under Incremental Propensity Score Intervention](https://arxiv.org/abs/2612.11848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Subspace-Preserving Sparse Attention Graphs from Heterogeneous Multiview Data](https://arxiv.org/abs/2605.11881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning temporal embeddings from electronic health records of chronic kidney disease patients](https://arxiv.org/abs/2601.18675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Discover: A Generalized Framework for Raga Identification without Forgetting](https://doi.org/10.1109/ncc68160.2026.11478900) | 2026 | National Conference on Communications (NCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning to Solve Compositional Geometry Routing Problems](https://arxiv.org/abs/2605.18094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Test: Latent Representation Learning for Dynamic Instability Detection](https://arxiv.org/abs/2604.10967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Transferable Channels for Exact-Budget Domain Generalization in Cross-Subject EEG Emotion Recognition](https://arxiv.org/abs/2612.09349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning What to Transfer: Reasoning-Guided Multimodal Representation Learning for Cross-Domain Recommendation](https://arxiv.org/abs/2606.04448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning with Adaptive Prototype Manifolds for Out-of-Distribution Detection](https://arxiv.org/abs/2602.05349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learn Temporal Consistency For Robust Satellite Video Detector](https://arxiv.org/abs/2606.15112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LeCellModel: Interpretable Density Estimation over the Gene Expression Manifold](https://arxiv.org/abs/2611.30955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lecture notes: From Gaussian processes to feature learning](https://arxiv.org/abs/2602.12855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LEDGER: LLM-Evidence-Driven Graph-Encoded Clustering-Friendly Representations for Short Texts](https://arxiv.org/abs/2611.18806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LeGend: A Data-Driven Framework for Lemma Generation in Hardware Model Checking](https://doi.org/10.1145/3770743.3803986) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [LEMON: a foundation model for nuclear morphology in Computational Pathology](https://arxiv.org/abs/2603.25802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Le MuMo JEPA: Multi-Modal Self-Supervised Representation Learning with Learnable Fusion Tokens](https://arxiv.org/abs/2603.24327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Less is More: Compact-Token Masked Feature Prediction for Skeleton Representation Learning](https://arxiv.org/abs/2603.10648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LESSViT: Robust Hyperspectral Representation Learning under Spectral Configuration Shift](https://arxiv.org/abs/2605.18541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Let Vision-Language Models Generate Images through Their Representations](https://arxiv.org/abs/2611.31237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

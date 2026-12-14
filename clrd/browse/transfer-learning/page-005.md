@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Image-Based Classification of Olive Varieties Native to Turkiye Using Multiple Deep Learning Architectures: Analysis of Performance, Complexity, and Generalization](https://arxiv.org/abs/2602.18530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Image-Based Malware Type Classification on MalNet-Image Tiny: Effects of Multi-Scale Fusion, Transfer Learning, Data Augmentation, and Schedule-Free Optimization](https://arxiv.org/abs/2604.21153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Image Rotation Angle Estimation: Five Circular-Aware Methods Across Sixteen Architectures](https://arxiv.org/abs/2603.25351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Impact of Age Specialized Models for Hypoglycemia Classification](https://doi.org/10.1109/cai68641.2026.11536643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Importance inversion transfer identifies shared principles for cross-domain learning](https://arxiv.org/abs/2602.09116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Collaboration among Heterogeneous Models through Knowledge Transfer and Multi-Model Inference](https://doi.org/10.25781/kaust-ig2d8) | 2026 | King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology) | — | — | Metadata verified | metadata_api |
 | [Improving Generalization and Uncertainty Quantification of Photometric Redshift Models](https://doi.org/10.3847/1538-3881/ae2ffe) | 2026 | The Astronomical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving Minimax Estimation Rates for Contaminated Mixture of Multinomial Logistic Experts via Expert Heterogeneity](https://arxiv.org/abs/2602.00939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Survival Prediction with Heterogeneous Auxiliary Information: A Concordance-Based Transfer Approach](https://arxiv.org/abs/2612.09510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Neural Video Compression with Domain Transfer](https://doi.org/10.1109/iscas66217.2026.11561917) | 2026 | IEEE International Symposium on Circuits and Systems (ISCAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [NeuroAdaptTrainer: A Fiji/ImageJ Plugin for YOLO-Based Neuron Segmentation, InteractiveCorrection and Transfer Learning](https://doi.org/10.1016/j.softx.2026.103150) | 2026 | SoftwareX | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neuron Incidence Redistribution for Fairness in Medical Image Classification](https://arxiv.org/abs/2605.19393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neuro-Symbolic Multitasking: A Unified Framework for Discovering Generalizable Solutions to PDE Families](https://arxiv.org/abs/2602.11630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nonlinear machine learning for cloud controlling factor analysis: from historical cloud variability to cloud feedbacks](https://doi.org/10.1088/3049-4753/aeccee) | 2026 | Machine Learning Earth | — | — | Metadata verified | metadata_api |
-| [Nonparametric Kernel Regression for Coordinated Energy Storage Peak Shaving with Stacked Services](https://doi.org/10.1109/pesgm58988.2026.11693320) | 2026 | IEEE Power &amp;amp; Energy Society General Meeting (PESGM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Not as Specialized as You Think: Auditing In-Domain Retention after VLM Post-Training](https://arxiv.org/abs/2611.38139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Not Just How Much, But Where: Decomposing Epistemic Uncertainty into Per-Class Contributions](https://arxiv.org/abs/2602.21160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Novel bearing fault diagnosis model for wind turbine: PSR-CNN-DLSTM combined with transfer learning](https://doi.org/10.1016/j.cjme.2025.100204) | 2026 | Chinese Journal of Mechanical Engineering | — | — | Metadata verified | metadata_api |

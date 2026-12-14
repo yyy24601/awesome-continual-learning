@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Escaping Offline Pessimism: Vector-Field Reward Shaping for Safe Frontier Exploration](https://arxiv.org/abs/2603.18326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Estimating and Orthogonalizing Unknown Pre-training Gradients for Continual Fine-tuning of Large Language Models](https://arxiv.org/abs/2609.30935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Estimating Decision Uncertainty from Preference Uncertainty: Application to Ground Vehicle Design](https://doi.org/10.1080/24725854.2026.2765533) | 2026 | IISE Transactions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Evaluating Small Language Models for Front-Door Routing: A Harmonized Benchmark and Synthetic-Traffic Experiment](https://arxiv.org/abs/2604.02367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evolutionary Data Theory: On the Similarities between Data Problems and Evolutionary Games](https://arxiv.org/abs/2605.26685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evolutionary Multi-Task Optimization for LLM-Guided Program Discovery](https://arxiv.org/abs/2605.22613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolutionary Rule Extraction from Corporate Default Prediction Models](https://arxiv.org/abs/2605.29478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolve to Learn: Gradient-aligned experience evolution for model self-improvement](https://arxiv.org/abs/2611.32390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EVTradeMatch: A Mobility-Aware Multi-Objective Matching Framework for EV--EV Energy Trading](https://arxiv.org/abs/2609.10551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Multi-Objective Evolutionary Optimization of Chance-Constrained Multiple-Choice Knapsack Problems with Implicit Probability Distributions](https://arxiv.org/abs/2603.08209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-objective financial optimization of residential hybrid PV–wind systems under time-varying tariffs](https://doi.org/10.6084/m9.figshare.35281036) | 2026 | Figshare | — | — | Conflict | metadata_api |
 | [Multi-objective financial optimization of residential hybrid PV–wind systems under time-varying tariffs](https://doi.org/10.1080/15567249.2026.2775445) | 2026 | Energy Sources Part B Economics Planning and Policy | — | — | Conflict | metadata_api |
-| [Multi-Objective Hierarchical Optimization with Large Language Models](https://arxiv.org/abs/2601.13892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-objective Integer Linear Programming approach for Automatic Software Cognitive Complexity Reduction](https://arxiv.org/abs/2601.21565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective Kinodynamic Planning in Stochastic Environments](https://arxiv.org/abs/2607.19284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse](https://arxiv.org/abs/2612.17322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-objective optimization and quantum hybridization of equivariant deep learning interatomic potentials](https://doi.org/10.1016/j.commatsci.2026.114742) | 2026 | Computational Materials Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-Objective Optimization for Joint Communication and Sensing in Multi-user MIMO Systems: Characterizing the Pareto Boundary](https://arxiv.org/abs/2601.08152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

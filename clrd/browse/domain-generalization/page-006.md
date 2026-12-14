@@ -4,16 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SVC 2026: the Second Multimodal Deception Detection Challenge and the First Domain Generalized Remote Physiological Measurement Challenge](https://arxiv.org/abs/2604.05748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Synthetic Cardiac MRI Image Generation using Deep Generative Models](https://arxiv.org/abs/2603.24764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SynthHair: Leveraging MetaHumans for a High-Quality 4K Hair Matting Dataset](https://arxiv.org/abs/2611.35303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SynWeaver: Website-Prior Task and Trajectory Co-Synthesis for Web Agents](https://arxiv.org/abs/2608.12429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Systematic Morphometric Brain Autoencoding for Representation Learning in Neurodegenerative Diseases](https://arxiv.org/abs/2610.37074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TA-GGAD: Testing-time Adaptive Graph Model for Generalist Graph Anomaly Detection](https://arxiv.org/abs/2603.09349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tape: A Cellular Automata Benchmark for Evaluating Rule-Shift Generalization in Reinforcement Learning](https://arxiv.org/abs/2601.04695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Taxonomy of the Retrieval System Framework: Pitfalls and Paradigms](https://arxiv.org/abs/2601.20131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TaxonRL: Reinforcement Learning with Intermediate Rewards for Interpretable Fine-Grained Visual Reasoning](https://arxiv.org/abs/2603.04380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TDSL: Text-Guided Dual-Stream Learning with CLIP for Generalized Multimodal Face Anti-Spoofing](https://arxiv.org/abs/2612.12860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Teach Me After You Learn It: Lookahead Self-Distillation for RLVR](https://arxiv.org/abs/2610.18256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Test-Time Computing for Referring Multimodal Large Language Models](https://arxiv.org/abs/2602.19505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test Time Training for Supervised Causal Learning](https://arxiv.org/abs/2605.30015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Test-Time Training for Zero-Resource Dense Retrieval Reranking](https://arxiv.org/abs/2606.01070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TexSketch: Bringing Texture-Aware Colorization to Sketches](https://arxiv.org/abs/2607.24261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -31,7 +31,7 @@
 | [THE META-LEVEL ACCESS-CAUSAL TRANSFORMATION LIMITATION THEORY (MACTL)](https://doi.org/10.5281/zenodo.25062360) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Multipath Blind Spot: $K$-Agnostic Robust Calibration for Sparse-Anchor Metric Depth from Frozen Foundations](https://arxiv.org/abs/2607.04101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Theoretical Grounding of Out-Of-Distribution Detection With Reinforcement Learning Optimizer](https://arxiv.org/abs/2606.17477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Paradigm Shift: A Comprehensive Survey on Large Vision Language Models for Multimodal Fake News Detection](https://doi.org/10.1016/j.cosrev.2026.100893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Paradigm Shift: A Comprehensive Survey on Large Vision Language Models for Multimodal Fake News Detection](https://doi.org/10.1016/j.cosrev.2026.100893) | 2026 | Computer Science Review | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The Periodic Table of LLM Reasoning: A Structured Survey of Reasoning Paradigms, Methods, and Failure Modes](https://arxiv.org/abs/2606.11470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [THE PROTECTIVE-AGENT CATEGORY-OVERLAP PARADOX (PACOP): A Universal Mechanical and Systemic Theory of Protective-Agent Inclusion, Category-Based Classification Dilemmas, Operational Overlap, Semantic Divergence, Systemic Contradiction, Paradoxical Outcomes, and Protective Nullification](https://doi.org/10.5281/zenodo.24947176) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [The Semantic Lifecycle in Embodied AI: Acquisition, Representation and Storage via Foundation Models](https://arxiv.org/abs/2601.08876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive few-shot learning for robust part quality classification in two-photon lithography](https://arxiv.org/abs/2601.08885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Memory Admission Control for LLM Agents](https://arxiv.org/abs/2603.04549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Multi-Stage Patent Claim Generation with Unified Quality Assessment](https://arxiv.org/abs/2601.09120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Transfer of Representational Signatures for LLM Reliability Detection](https://arxiv.org/abs/2610.33442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Virtual PIN-Button Recognition on Passive NFC Cards via Domain Adaptation and Uncertainty Quantification](https://arxiv.org/abs/2611.05719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AdaptMIL: Domain Adaptation for Multiple Instance Learning in Digital Pathology](https://arxiv.org/abs/2610.28007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Addressing Exacerbated Attention Sink for Source-Free Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2605.25799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A domain-general framework for factual-unit extraction and accident-process role classification](https://arxiv.org/abs/2609.22081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A dual-source intraoral image dataset for robust dental crack detection in complex real-world and home-care scenarios](https://doi.org/10.1038/s41597-026-09088-w) | 2026 | Scientific Data | — | — | Metadata verified | metadata_api |
@@ -198,9 +204,3 @@
 | [CoRE: Relating Fine-Grained Chest X-ray Findings in Anatomical Context](https://arxiv.org/abs/2610.30584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoRe-SAM3: Conditional Semantic--Visual Reconciliation for SAM3 Crack Segmentation](https://arxiv.org/abs/2609.05816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COSMO: Consensus-Driven Shift Modulation for Source-Free Domain Adaptation](https://arxiv.org/abs/2608.04604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cost-Penalized Fitness in FMA-Orchestrated Mixture of Experts: Experimental Evidence for Molecular Memory in Domain Adaptation](https://arxiv.org/abs/2604.00812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoughSense: Five-Class Respiratory Disease Classification via Whisper Encoder Fine-Tuning and Dual-Encoder Cross-Attention Fusion with Balanced Contrastive Learning](https://arxiv.org/abs/2606.02998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Counterfactual Auditing of Bias in Open-Source Large Language Models for Clinical Triage](https://arxiv.org/abs/2610.01963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Countering Catastrophic Forgetting of Large Language Models for Better Instruction Following via Weight-Space Model Merging](https://arxiv.org/abs/2604.01538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Counting Events, Not Seeing Them: Diagnosing and Repairing the Readout Failure in Video LLMs](https://arxiv.org/abs/2611.09949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coverage-Aware Web Crawling for Domain-Specific Supplier Discovery via a Web--Knowledge--Web Pipeline](https://doi.org/10.1145/3813822.3814125) | 2026 | Proceedings of the  7th International Conference on Computer Information and Big Data Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

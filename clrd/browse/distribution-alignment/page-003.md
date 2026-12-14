@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ASTRA-Net: Anatomy-Specific Transfer and Representation Alignment for Drug-Induced Sleep Endoscopy Segmentation](https://arxiv.org/abs/2607.21370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Asymptotic transportation cost of the optimal matching subject to different boundary conditions](https://arxiv.org/abs/2611.17066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Systematic Evaluation of Cross-Lingual Consistency Enhancement Methods in Multilingual Language Models](https://arxiv.org/abs/2609.04409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Temporal Spatial Minimax Rate for Smoothly-Varying Distributions in Wasserstein Space](https://arxiv.org/abs/2606.07325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Test for Treatment Heterogeneity under a Distributional Difference-in-Difference Framework](https://arxiv.org/abs/2606.21840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Atomic Gradient Flows: Gradient Flows on Sparse Representations](https://arxiv.org/abs/2603.25675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Transport-Based Geometry of Belief-Cost](https://arxiv.org/abs/2606.21585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Transport Geometry of Benign Overfitting](https://arxiv.org/abs/2604.08625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Attained convex certificates for optimal boundary mass caps](https://doi.org/10.5281/zenodo.25058934) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Attention-Guided Flow-Matching for Sparse 3D Geological Generation](https://arxiv.org/abs/2604.09700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [CORE: In-Context Reconstruction for Unified Tabular Anomaly Detection](https://arxiv.org/abs/2607.27615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Correcting CondOT: Exact Finite-Step Sampling in Gaussian Flow Matching](https://arxiv.org/abs/2609.39488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CosmosAlign: Adapting a World Foundation Model for Generative Traffic Video Forecasting](https://arxiv.org/abs/2608.07693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [COT-FM: Cluster-wise Optimal Transport Flow Matching](https://arxiv.org/abs/2603.13395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Counterexamples and Sufficient Conditions: Comments on &quot;Optimally-Transported Generalized Method of Moments&quot;](https://arxiv.org/abs/2609.20260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Counterfactually Fair Regression via Optimal Transport](https://arxiv.org/abs/2605.28251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Counting Trees from Satellite Imagery with Noisy Supervision](https://arxiv.org/abs/2606.24786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coupled Optimal Transport with Landmark Constraints](https://arxiv.org/abs/2608.19783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Covariance-Aware Goodness for Scalable Forward-Forward Learning](https://arxiv.org/abs/2605.04346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Covariance Shrinkage via Stochastic Interpolation](https://arxiv.org/abs/2606.07382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

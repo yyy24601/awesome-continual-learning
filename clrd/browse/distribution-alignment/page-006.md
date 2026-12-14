@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Inference-Time Attribute Distribution Alignment for Unconditional Diffusion](https://arxiv.org/abs/2605.07456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Initialization Stability and Convergence of Projected Langevin Dynamics](https://arxiv.org/abs/2610.35369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Input-to-State Stability of Gradient Flows in Distributional Space](https://arxiv.org/abs/2603.28910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instability of the ray-monotone selector for $W_1$-optimal transport](https://arxiv.org/abs/2604.15474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [InstructMontage: Beat-Aware Learning for Instruction-Guided Multi-Track Video Editing](https://arxiv.org/abs/2611.36998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrating Structure and Attributes for Transportation Network Partitioning via Optimal Transport](https://arxiv.org/abs/2607.24506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interplay of Electrode Coupling Engineering, Quasiperiodicity, and Magnetic Flux in Quantum Transport through a Su-Schrieffer-Heeger Ring](https://arxiv.org/abs/2606.28846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Multimodal Data Fusion via Optimal Transport Alignment and Feature Graph Embedding](https://arxiv.org/abs/2612.11624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Invariant Multi-Marginal Optimal Transport](https://arxiv.org/abs/2612.16592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Inverse Problems for the Monge-Ampère Equation: Linearization and Nonlinear Recovery](https://arxiv.org/abs/2606.13939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Near-Linear Time Generalized Sinkhorn Algorithms for Bounded Genus Graphs](https://arxiv.org/abs/2605.09782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Near-optimality of conservative driving in discrete systems](https://arxiv.org/abs/2602.18321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NetLexicon: Learning Discrete Behavioral Representations for Encrypted Web Traffic Analysis](https://arxiv.org/abs/2609.37672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Centroidal Voronoi Tessellations](https://arxiv.org/abs/2609.08497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Cluster First, Route Second: Capacitated Vehicle Routing via Differentiable Optimal Transport](https://arxiv.org/abs/2605.09301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Message Passing on Structural Interaction Graphs for Fully-Inductive Graph Neural Networks](https://arxiv.org/abs/2608.08567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Optimal Transport in Hilbert Spaces](https://arxiv.org/abs/2602.14086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural solver for Wasserstein Geodesics and optimal transport dynamics](https://doi.org/10.1007/s10915-026-03359-9) | 2026 | Journal of Scientific Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Newton Method for Fixed-Support Doubly Entropic Wasserstein Barycenter](https://arxiv.org/abs/2607.29109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Newton&#x27;s method for optimal transport problem on graphs](https://arxiv.org/abs/2605.07408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

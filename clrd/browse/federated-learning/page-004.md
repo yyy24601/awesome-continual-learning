@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BlazeFL: Fast and Deterministic Federated Learning Simulation](https://arxiv.org/abs/2604.03606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BLEND: Balancing Personalization vs. Generalization in Federated Vision-Language Models](https://arxiv.org/abs/2610.12907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Blind Transpiler: An open-source library for universally blind and homomorphic quantum computations](https://arxiv.org/abs/2607.17131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Blockchain-Enabled Artificial Intelligence and AI Agents for Secure Data Sharing and Cybersecurity Applications](https://doi.org/10.18535/ijsrm/v14i08.ec03) | 2026 | International Journal of Scientific Research and Management (IJSRM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BlockGuard: Serverless Selective Homomorphic Encryption for Federated Learning](https://doi.org/10.1145/3861043.3861052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting Multimodal Federated Learning via Chained Modality Optimization](https://arxiv.org/abs/2606.01856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking the Privacy Promise: Gradient Inversion Attacks on Federated Low-Rank Adapted Vision Transformers](https://arxiv.org/abs/2611.09652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Distributed Learning with Selective State Space Models: Architecture-Aware Convergence Analysis](https://arxiv.org/abs/2610.02659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributed LLM Pretraining During Renewable Curtailment Windows: A Feasibility Study](https://arxiv.org/abs/2602.22760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributed Stochastic Approximation Algorithms and Heavy-Tailed Age of Information](https://arxiv.org/abs/2609.27499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributed Subliminal Learning: Replacing Model Updates with Random-Carrier Outputs](https://arxiv.org/abs/2610.05378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributionally Robust Federated Learning with Multi-Source Data](https://arxiv.org/abs/2609.20501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributionally robust federated learning with outlier resilience](https://doi.org/10.1016/j.automatica.2026.113401) | 2026 | Automatica | — | — | Metadata verified | metadata_api |
-| [Diversity-Aware Client Selection for Communication-Efficient Federated Learning](https://arxiv.org/abs/2611.09278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

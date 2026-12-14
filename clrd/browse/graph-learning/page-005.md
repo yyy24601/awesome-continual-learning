@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cross-Representation Knowledge Transfer for Improved Sequential Recommendations](https://arxiv.org/abs/2602.23471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Resolution Semantic Learning for Graph Domain Adaptation](https://arxiv.org/abs/2607.29365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-System Neural Precoder: Exploiting Structural Consistency for Fast Adaptation](https://arxiv.org/abs/2607.23738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CryptoFlowBench: Benchmarking Multi-Hop Reasoning on Blockchains for Cryptocurrency Fund Tracing](https://arxiv.org/abs/2610.16449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Crystal Fractional Graph Neural Network for Energy Prediction of High-Entropy Alloys](https://arxiv.org/abs/2605.08103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Crystalite: A Lightweight Transformer for Efficient Crystal Modeling](https://arxiv.org/abs/2604.02270) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Crystal Structure Based Graph Neural Network And LLM Multi-Modal Approach for Material Magnetic Ordering Prediction](https://arxiv.org/abs/2610.25775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Crystal structure prediction using graph neural combinatorial optimization](https://arxiv.org/abs/2604.23921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CSTS: A Canonical Security Telemetry Substrate for AI-Native Cyber Detection](https://arxiv.org/abs/2603.23459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CTQWformer: A CTQW-based Transformer for Graph Classification](https://arxiv.org/abs/2605.09486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CTS-Bench: Benchmarking Graph Coarsening Trade-offs for GNNs in Clock Tree Synthesis](https://arxiv.org/abs/2602.19330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cumulant Neural Networks](https://arxiv.org/abs/2612.07490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CUNO: Curriculum and Preference Optimization for Stable Graph Unlearning under Mass Deletion](https://arxiv.org/abs/2609.08244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curriculum Learning with GNN-based Reinforcement Learning for Job Shop Scheduling](https://arxiv.org/abs/2609.28085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [EpiDiffVO: Geometry-Aware Epipolar Diffusion for Robust Visual Odometry](https://arxiv.org/abs/2605.19556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Epipolar-Constrained Graph Representation Learning for Geometric Pose Estimation](https://arxiv.org/abs/2604.04554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EquiformerV3: Scaling Efficient, Expressive, and General SE(3)-Equivariant Graph Attention Transformers](https://arxiv.org/abs/2604.09130) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Equivariant Graph Neural Networks Improve Optical Spectra Prediction for Materials Screening](https://arxiv.org/abs/2606.19133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Equivariant Many-body Message Passing Interatomic Potentials for Magnetic Materials](https://arxiv.org/abs/2604.08143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Equivariant Multi-agent Reinforcement Learning for Multimodal Vehicle-to-Infrastructure Systems](https://doi.org/10.1109/tmlcn.2026.3683038) | 2026 | IEEE Transactions on Machine Learning in Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Equivariant Neural Network-Augmented Polarizable Force Fields for Solvent Simulations: Water as an Example](https://arxiv.org/abs/2612.00567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Equivariant Sheaf Neural Networks: Learning Geometric Transport on Graphs](https://arxiv.org/abs/2608.28853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Escaping the Phylogenetic Trap: Persistent Homology Enables Cross-Species Ion Channel Classification via Multimodal Graph Neural Networks](https://arxiv.org/abs/2610.30394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EssentialGIN: a new approach for gene essentiality prediction based on graph isomorphism neural networks](https://arxiv.org/abs/2606.07700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimating Condition Number with Graph Neural Networks](https://arxiv.org/abs/2603.10277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimating Subgraph Importance with Structural Prior Domain Knowledge](https://arxiv.org/abs/2605.12009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ETHEREAL: A 25.6-$μ$s/inf. Low-latency Event-driven Graph-neural-network Processor for High-resolution Vision at the Edge](https://arxiv.org/abs/2608.17787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Euclidean Crowding-Driven Adaptive Euclidean-Hyperbolic Graph Learning](https://arxiv.org/abs/2610.37373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

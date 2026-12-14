@@ -164,7 +164,7 @@
 | [Structured Dimension-Matching Variational Transdimensional Inference](https://arxiv.org/abs/2608.05607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structured Nonparametric Variational Inference for Dependent Latent Modeling](https://arxiv.org/abs/2606.15458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structured SIR: Efficient and Expressive Importance-Weighted Inference for High-Dimensional Image Registration](https://arxiv.org/abs/2603.17415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Study of Randomness in Quantum Random Number Generator using Bayesian Neural Networks](https://arxiv.org/abs/2611.19334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Study of Randomness in Quantum Random Number Generator using Bayesian Neural Networks](https://doi.org/10.1109/jqe.2026.3762078) | 2026 | IEEE Journal of Quantum Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Surprisal-Rényi Free Energy](https://arxiv.org/abs/2603.03405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SVI-DAG: A Structured Variational Inference Approach to Bayesian Causal Discovery](https://arxiv.org/abs/2608.04930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Symmetry Guarantees Statistic Recovery in Variational Inference](https://arxiv.org/abs/2604.18310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -172,7 +172,7 @@
 | [The Bayesian Gaussian Process Latent Variable Model for Spatio-Temporal Stream Networks](https://arxiv.org/abs/2605.21307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Curious Case of the Default Settings: Evaluating Default Performance of Variational Inference Software](https://arxiv.org/abs/2608.01403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Impact of Likelihood Tempering on the Limiting Predictive Moments of Variational Bayesian Linear Neural Networks](https://arxiv.org/abs/2610.09132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The radial component of the local Galactic magnetic field in 3D](https://arxiv.org/abs/2604.01093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The radial component of the local Galactic magnetic field in 3D](https://doi.org/10.1093/mnras/stag640) | 2026 | Monthly Notices of the Royal Astronomical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards a Unified Theory of MoE: Variational Inference, Entropy, and Orthogonality](https://arxiv.org/abs/2601.03577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards E-Value Based Stopping Rules for Bayesian Deep Ensembles](https://arxiv.org/abs/2604.18089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Reliable Simulation-based Inference](https://arxiv.org/abs/2603.08947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

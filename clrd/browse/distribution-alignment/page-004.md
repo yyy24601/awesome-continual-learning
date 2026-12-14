@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [COT-FM: Cluster-wise Optimal Transport Flow Matching](https://arxiv.org/abs/2603.13395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Counterexamples and Sufficient Conditions: Comments on &quot;Optimally-Transported Generalized Method of Moments&quot;](https://arxiv.org/abs/2609.20260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Counterfactually Fair Regression via Optimal Transport](https://arxiv.org/abs/2605.28251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Counting Trees from Satellite Imagery with Noisy Supervision](https://arxiv.org/abs/2606.24786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coupled Optimal Transport with Landmark Constraints](https://arxiv.org/abs/2608.19783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Covariance-Aware Goodness for Scalable Forward-Forward Learning](https://arxiv.org/abs/2605.04346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Covariance Shrinkage via Stochastic Interpolation](https://arxiv.org/abs/2606.07382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoverPrune: Coverage-Driven Token Pruning for 3D VLMs via Optimal Transport](https://arxiv.org/abs/2608.13226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CPDA: Class-Conditional Path Distribution Alignment for Unsupervised Time-Series Domain Adaptation](https://arxiv.org/abs/2608.09193) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [C-PINN: A neural network framework based on the Cordès condition for solving linear and fully nonlinear equations in non-divergence form and its applications](https://arxiv.org/abs/2604.25606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [FAIR Universe Weak Lensing ML Uncertainty Challenge: Dataset and Cosmological Inference Competition](https://arxiv.org/abs/2611.10228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast and Large-Scale Unbalanced Optimal Transport via its Semi-Dual and Adaptive Gradient Methods](https://arxiv.org/abs/2602.10697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast and Scalable Multi-Agent Distribution Matching via Partitioned Optimal Transport](https://arxiv.org/abs/2609.38960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast Computation of Free-Support Wasserstein Medians](https://arxiv.org/abs/2606.19148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast distance computation of multivariate distributions via nonparanormal transport](https://arxiv.org/abs/2603.00322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Faster Algorithms for Multimarginal Optimal Transport](https://arxiv.org/abs/2608.09513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast Log-Domain Sinkhorn Optimal Transport with Warp-Level GPU Reductions](https://arxiv.org/abs/2605.00837) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast rigid rotational alignment of voxelized 3-D density maps in sliced Wasserstein distance](https://arxiv.org/abs/2610.39214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FD-CanKD: Frequency-Decoupled Cross-Attention Distillation as a Refinement Prior for Compact Object Detectors](https://arxiv.org/abs/2608.18590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FDMA-Net: four-directional Mamba alignment for tiny object detection in visible and thermal imagery](https://doi.org/10.1038/s41598-026-82501-x) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |

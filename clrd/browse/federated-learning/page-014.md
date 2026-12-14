@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [The Impact Analysis of Delays in Asynchronous Federated Learning with Data Heterogeneity for Edge Intelligence](https://arxiv.org/abs/2503.04052) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The More is not the Merrier: Investigating the Effect of Client Size on Federated Learning](https://arxiv.org/abs/2504.08198) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Other Side of the Coin: Unveiling the Downsides of Model Aggregation in Federated Learning from a Layer-peeled Perspective](https://arxiv.org/abs/2502.03231) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Robustness of Spiking Neural Networks in Federated Learning with Compression Against Non-omniscient Byzantine Attacks](https://doi.org/10.1109/vtc2025-spring65109.2025.11174863) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -21,6 +20,7 @@
 | [Towards Privacy-Preserving Data-Driven Education: The Potential of Federated Learning](https://arxiv.org/abs/2503.13550) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Resilient Federated Learning in CyberEdge Networks: Recent Advances and Future Trends](https://arxiv.org/abs/2504.01240) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Seamless Hierarchical Federated Learning under Intermittent Client Participation: A Stagewise Decision-Making Methodology](https://arxiv.org/abs/2502.09303) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Secure and Scalable Energy Theft Detection: A Federated Learning Approach for Resource-Constrained Smart Meters](https://doi.org/10.1109/swc65939.2025.00035) | 2025 | IEEE Smart World Congress (SWC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards Trustworthy Federated Learning](https://arxiv.org/abs/2503.03684) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trading-off Accuracy and Communication Cost in Federated Learning](https://arxiv.org/abs/2503.14246) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Traversal Learning: A Lossless And Efficient Distributed Learning Framework](https://arxiv.org/abs/2504.07471) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

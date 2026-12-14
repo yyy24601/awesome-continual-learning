@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ACuRe: Adaptive Curvature-Aware Rewiring for Heterophilic Node Classification](https://arxiv.org/abs/2612.10670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AdaKernel: Learning Adaptive Kernel Parameters for Spatiotemporal Graph Neural Networks](https://arxiv.org/abs/2606.01283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive attention routing multimodal expert graph neural network for drug-drug interaction prediction](https://arxiv.org/abs/2611.33200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Interaction Graphs for Particle Simulation](https://arxiv.org/abs/2609.30822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Learned Image Compression with Graph Neural Networks](https://arxiv.org/abs/2603.25316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive regularized temporal graph learning for robust network intrusion detection](https://doi.org/10.1038/s41598-026-81623-6) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
+| [Adaptive Spatial-Temporal Graph Learning-Enabled Short-Term Voltage Stability Assessment against Time-Varying Topological Conditions](https://doi.org/10.1109/tpwrs.2026.3685861) | 2026 | IEEE Transactions on Power Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Dependency-Aware Multi-GPU Training Framework for Temporal Graph Neural Networks](https://arxiv.org/abs/2610.15730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ADEPT-PolyGraphMT: Automated Molecular Simulation and Multi-Task Multi-Fidelity Machine Learning for Polymer Property Generation and Prediction](https://arxiv.org/abs/2603.27106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Diagnostic Protocol for GNNs in Electricity Load Forecasting: Separating Parameter Sharing from Neighborhood Access](https://arxiv.org/abs/2610.35074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Diffusion-Contrastive Graph Neural Network with Virtual Nodes for Wind Nowcasting in Unmonitored Locations](https://doi.org/10.1016/j.jag.2026.105708) | 2026 | International Journal of Applied Earth Observation and Geoinformation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AdNGCL: Adaptive Negative Scheduling for Graph Contrastive Learning](https://arxiv.org/abs/2605.03076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdsNet: A Graph Neural Network for Direct Adsorption Energy Prediction](https://arxiv.org/abs/2611.25646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adsorbate-Free Screening of Dissociative Water Adsorption on Nickel Nanoparticles via Graph Neural Networks](https://arxiv.org/abs/2611.20706) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [BadImplant: Injection-based Multi-Targeted Graph Backdoor Attack](https://arxiv.org/abs/2601.15474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BadSKP: Backdoor Attacks on Knowledge Graph-Enhanced LLMs with Soft Prompts](https://arxiv.org/abs/2605.11996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BandPC: Learning Residual-Band Preconditioner Combinations for Flexible Conjugate Gradient Solvers](https://arxiv.org/abs/2609.37140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Cosmic Void Finding with Graph Flows](https://doi.org/10.33232/001c.160855) | 2026 | The Open Journal of Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Bayesian Evidence Accumulation for Graph-Based Learning in Dynamic Data-Driven Applications Systems](https://arxiv.org/abs/2610.36190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Membership Privacy for Graph Neural Networks](https://arxiv.org/abs/2606.04069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Neighborhood Adaptation for Graph Neural Networks](https://arxiv.org/abs/2602.05358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [B-cos GNNs: Faithful Explanations through Dynamic Linearity](https://arxiv.org/abs/2605.19778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BDIP-Net: Dual-Interaction Graph Learning for Property Prediction of Bilayer Materials](https://arxiv.org/abs/2608.14640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BEACON: Bridging Multimodal Semantics and Asynchronous Propagation for Cloud System Anomaly Detection](https://arxiv.org/abs/2610.27542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beamforming Design Via GNN in mmWave Cell-Free Massive MIMO Using Sub-6 GHz CSI](https://arxiv.org/abs/2608.30524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Behavior-Aware Dual-Channel Preference Learning for Heterogeneous Sequential Recommendation](https://arxiv.org/abs/2604.14581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Behavior-Centric Malware Classification with Fine-Grained Malicious Logic Localization](https://arxiv.org/abs/2609.38390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Belief or Circuitry? Causal Evidence for In-Context Graph Learning](https://arxiv.org/abs/2605.08405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

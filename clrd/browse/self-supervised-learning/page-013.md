@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Noise-Robust Target-Speaker Voice Activity Detection Through Self-Supervised Pretraining](https://arxiv.org/abs/2501.03184) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NVS-SQA: Exploring Self-Supervised Quality Representation Learning for Neurally Synthesized Scenes without References](https://arxiv.org/abs/2501.06488) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Continual Learning: A Systematic Literature Review of Approaches, Challenges, and Benchmarks](https://arxiv.org/abs/2501.04897) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenGLT: A Comprehensive Benchmark of Graph Neural Networks for Graph-Level Tasks](https://arxiv.org/abs/2501.00773) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -45,6 +44,7 @@
 | [TACTIC: Task-Agnostic Contrastive pre-Training for Inter-Agent Communication](https://arxiv.org/abs/2501.02174) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TCMM: Token Constraint and Multi-Scale Memory Bank of Contrastive Learning for Unsupervised Person Re-identification](https://arxiv.org/abs/2501.09044) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$\texttt{InfoHier}$: Hierarchical Information Extraction via Encoding and Embedding](https://arxiv.org/abs/2501.08717) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TMR-GGNN: Credit Card Fraud Detection based on Time-Aware Multi-Relational Guided Graph Neural Network](https://doi.org/10.1109/ssitcon66133.2025.11342193) | 2025 | 2nd International Conference on Software, Systems and Information Technology (SSITCON) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards a Generalizable Speech Marker for Parkinson&#x27;s Disease Diagnosis](https://arxiv.org/abs/2501.03581) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Automated Self-Supervised Learning for Truly Unsupervised Graph Anomaly Detection](https://arxiv.org/abs/2501.14694) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Early Prediction of Self-Supervised Speech Model Performance](https://arxiv.org/abs/2501.05966) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

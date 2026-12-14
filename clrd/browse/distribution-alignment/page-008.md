@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Probabilistic Modelling of Operational Design Domains, A New Approach for Testing AI Systems](https://arxiv.org/abs/2609.24397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Probability of worthwhile effect of monotone-response treatments](https://arxiv.org/abs/2607.14414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Progressive Pixel-Neighborhood Deformable Cross-Attention for Multispectral Object Detection](https://doi.org/10.3390/s26123825) | 2026 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Progressive Self-Supervised Learning with Individualized Community Assignment for Brain Network Analysis](https://arxiv.org/abs/2606.29695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Projected McKean--Vlasov Dynamics for Entropic Weak Optimal Transport](https://arxiv.org/abs/2605.30560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Projected Riemannian Gradient Descent for the Bures-Wasserstein Barycenter: Dimension-Independent Linear Convergence at Unit Step Size](https://arxiv.org/abs/2609.03762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ProtoEEG: Structured Prototype Alignment for EEG Visual Decoding](https://arxiv.org/abs/2610.33065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototype Matters: Modality-unified Prototype Self-distillation for Unsupervised Visible-infrared Person Re-identification](https://doi.org/10.1145/3767308.3836534) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Pseudo Label NCF for Sparse OHC Recommendation: Dual Representation Learning and the Separability Accuracy Trade off](https://arxiv.org/abs/2603.24750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PsyBer-Agent: A Psychology-Driven User Agent for Recommender Systems](https://arxiv.org/abs/2610.13989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [SEP-YOLO: Fourier-Domain Feature Representation for Transparent Object Instance Segmentation](https://doi.org/10.1109/iscas66217.2026.11562174) | 2026 | IEEE International Symposium on Circuits and Systems (ISCAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sequential Entropic Optimal Transport for Bayesian Inverse Problems via Multilevel Monte Carlo](https://arxiv.org/abs/2610.29546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sequential Transport for Causal Mediation Analysis](https://arxiv.org/abs/2603.15182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SG-Layout: Structured Scene Graph-Guided Layout Generation with LLMs](https://arxiv.org/abs/2608.01106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation](https://arxiv.org/abs/2611.35591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shannon and Relative Entropy as Optimal Transport Distances: A Partial Matching Perspective](https://arxiv.org/abs/2612.13056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shape-constrained density estimation with Wasserstein projection](https://arxiv.org/abs/2603.08939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shape-of-You: Fused Gromov-Wasserstein Optimal Transport for Semantic Correspondence in-the-Wild](https://arxiv.org/abs/2603.11618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SHAPE: Structure-aware Hierarchical Unsupervised Domain Adaptation with Plausibility Evaluation for Medical Image Segmentation](https://arxiv.org/abs/2603.21904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sharp Asymptotics for Regularized Optimal Transport](https://arxiv.org/abs/2607.18191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Blessing of Heterogeneity in Federated Q-Learning: Linear Speedup and Beyond](https://proceedings.mlr.press/v202/woo23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [The Flan Collection: Designing Data and Methods for Effective Instruction Tuning](https://proceedings.mlr.press/v202/longpre23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [The Resource Problem of Using Linear Layer Leakage Attack in Federated Learning](https://openaccess.thecvf.com/content/CVPR2023/html/Zhao_The_Resource_Problem_of_Using_Linear_Layer_Leakage_Attack_in_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Towards Unbiased Training in Federated Open-world Semi-supervised Learning](https://proceedings.mlr.press/v202/zhang23af.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Vertical Federated Graph Neural Network for Recommender System](https://proceedings.mlr.press/v202/mai23b.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -133,6 +135,8 @@
 | [Multimodal Online Federated Learning with Modality Missing in Internet of Things](https://doi.org/10.1109/tmc.2025.3608269) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Range Penalization: Theoretical Insights with Applications in Federated Learning](https://doi.org/10.1109/tit.2026.3702696) | 2026 | IEEE Transactions on Information Theory | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SpecGradFilter: A Spectral Gradient Filtering Framework for Taming Federated Heterogeneity](https://doi.org/10.1109/tpami.2026.3747377) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Tackling Heterogeneity in Quantum Federated Learning: An Integrated Sporadic-Personalized Approach](https://doi.org/10.1109/tc.2026.3654037) | 2026 | IEEE Transactions on Computers | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Towards Personalized Federated Learning for Dysarthric Speech Recognition](https://doi.org/10.21437/interspeech.2026-1559) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unlocking In-Context Learning in Audio-Language Models from Decentralized Medical Audio](https://doi.org/10.21437/interspeech.2026-430) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Wireless Federated Multi-Task LLM Fine-Tuning via Sparse-and-Orthogonal LoRA](https://doi.org/10.1109/tmc.2026.3740159) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DeRelayL: Sustainable Decentralized Relay Learning](https://doi.org/10.1109/tmc.2025.3558544) | 2025 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [A Crowdsourcing Framework for On-Device Federated Learning](https://doi.org/10.1109/twc.2020.2971981) | 2020 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | metadata_api |
 | [FedA2L: Adaptive layer-wise learning rate adjustment in decentralized federated learning](https://doi.org/10.1016/j.future.2026.108743) | 2027 | Future Generation Computer Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Ensemble Learning with Progressive Model Personalization](https://doi.org/10.1016/j.eswa.2026.134790) | 2027 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FedVAR: Prototype-Aligned Federated Framework for Video Anomaly Recognition](https://doi.org/10.1016/j.future.2026.108745) | 2027 | Future Generation Computer Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Semantic Communication for the Internet of Underwater Things: Architectures, Applications, Challenges, and Future Directions](https://doi.org/10.1016/j.adhoc.2026.104432) | 2027 | Ad Hoc Networks | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Adaptive Model Fusion-based Personalized Federated Learning for Maritime Internet of Things Intelligent Intrusion Detection](https://doi.org/10.1016/j.engappai.2026.116837) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | metadata_api |
-| [Adaptive personalized federated learning method based on layer awareness](https://doi.org/10.1016/j.future.2026.108950) | 2026 | Future Generation Computer Systems | C | — | Metadata verified | metadata_api |

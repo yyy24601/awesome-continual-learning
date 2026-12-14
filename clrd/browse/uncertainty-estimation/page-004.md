@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Conformal PM2.5 Mapping Under Spatial Covariate Shift: Satellite-Reanalysis Fusion for Africa&#x27;s Green Industrial Transition](https://arxiv.org/abs/2604.22787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Prediction Algorithms for Time Series Forecasting: Methods and Benchmarking](https://arxiv.org/abs/2601.18509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Prediction Assessment: A Framework for Conditional Coverage Evaluation and Selection](https://arxiv.org/abs/2603.27189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal prediction for censored life history data](https://arxiv.org/abs/2611.15724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Prediction for Dyadic Regression Under Complex Missingness](https://arxiv.org/abs/2606.11136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal prediction for full and sparse polynomial chaos expansions](https://doi.org/10.1016/j.cma.2026.119244) | 2026 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Conformal prediction for functional time series: Application to age-specific mortality rates](https://doi.org/10.1007/s12546-026-09422-4) | 2026 | Journal of Population Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Conformal Prediction for Generative Models via Adaptive Cluster-Based Density Estimation](https://arxiv.org/abs/2601.22298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction for Generative Surrogates of Particle Accelerator Beams at FACET-II](https://arxiv.org/abs/2612.08395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal prediction for high-dimensional functional time series: Applications to subnational mortality](https://arxiv.org/abs/2603.10674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Efficient Hybrid CNN-GNN Architecture for Monocular Depth Estimation](https://arxiv.org/abs/2605.10251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Knowledge Transfer in Federated Bayesian Optimization through Neural Network Surrogates](https://arxiv.org/abs/2611.15707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Online Conformal Selection with Limited Feedback](https://arxiv.org/abs/2605.14953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Post-hoc Calibration in Object Detection without Held-Out Data](https://arxiv.org/abs/2612.01529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Robust Optimization via an Adaptive Mono-Level Gaussian Process Surrogate](https://arxiv.org/abs/2611.22467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Electromagnetic Twin: From Sparse Measurements to Persistent Wireless Intelligence](https://arxiv.org/abs/2609.27895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Elements of Conformal Prediction](https://doi.org/10.1146/annurev-statistics-042925-071657) | 2026 | Annual Review of Statistics and Its Application | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ELMO: An Uncertainty-Aware Simulation-to-Surrogate Workflow for Fast Pedestal Linear-Stability Prediction](https://arxiv.org/abs/2608.28763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Embedding Model-form Uncertainty in Probabilistic Calibration of Digital Twins for Bridges](https://arxiv.org/abs/2609.10171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?](https://arxiv.org/abs/2611.37053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

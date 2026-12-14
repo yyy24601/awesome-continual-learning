@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Human-Centred Risk Mitigation for AI-Mediated Information Manipulation: A SOCMINT Framework Based on Information Manipulation Sets](https://arxiv.org/abs/2606.09754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hyan: State-Adaptive Hidden Perturbations for Efficient Ensemble Weather Forecasting](https://arxiv.org/abs/2612.05152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HybPriCare-QJM v1.0: An Integrated Geospatial Dataset for Hybrid Primary-Care Network Design and Digital Vulnerability Analysis](https://doi.org/10.5281/zenodo.22232372) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Hybrid Adaptive Kalman Filtering for Data-Efficient Joint Tracking and Classification](https://arxiv.org/abs/2606.02767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid Belief Reinforcement Learning for Efficient Coordinated Spatial Exploration](https://arxiv.org/abs/2603.03595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid epistemic uncertainty modeling for open-world gas turbine fault diagnosis based on sine-focal evidential deep learning and scalable prototype learning](https://doi.org/10.1088/1361-6501/aecd11) | 2026 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
+| [Hybrid Neural World Models](https://arxiv.org/abs/2605.28317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid Probabilistic Zonotopes for Identifiable and Refinable Predictive Uncertainty](https://arxiv.org/abs/2608.05454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hypergraph Neural Stochastic Diffusion: An SDE Framework for Uncertainty Estimation](https://arxiv.org/abs/2607.07330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperMC: Multi-Fidelity Hyperparameter Tuning for Stochastic Gradient MCMC](https://arxiv.org/abs/2609.02138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Neural Processes Maintain Calibrated Biomass Estimates Across Spatiotemporal Gaps and Disturbance](https://arxiv.org/abs/2604.03874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeuroDDAF: Neural Dynamic Diffusion-Advection Fields with Evidential Fusion for Air Quality Forecasting](https://arxiv.org/abs/2604.01175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neuromorphic Monocular Depth Estimation with Uncertainty Modeling](https://arxiv.org/abs/2605.10675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neuronal Stochastic Attention Circuit (NSAC) for Probabilistic Representation Learning](https://arxiv.org/abs/2605.26061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NeuroPareto: Calibrated Acquisition for Costly Many-Goal Search in Vast Parameter Spaces](https://arxiv.org/abs/2602.03901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neutrosophic Structural Biology: Molecular Architecture, Evidence and Indeterminacy](https://doi.org/10.17613/qhsw3-nj060) | 2026 | PhilPapers (PhilPapers Foundation) | — | — | Metadata verified | metadata_api |
-| [Next-to-next-to-leading order event generation for $t\bar{t}H$ production with approximate two-loop amplitude](https://doi.org/10.1007/jhep06%282026%29070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neyshekar: An Open Persian Read-Speech Corpus for Automatic Speech Recognition](https://arxiv.org/abs/2609.14542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Njord: A Probabilistic Graph Neural Network for Ensemble Ocean Forecasting](https://arxiv.org/abs/2605.15470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Non-Gaussian Uncertainty Estimation via Semi-nonparametric Density](https://arxiv.org/abs/2604.09375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

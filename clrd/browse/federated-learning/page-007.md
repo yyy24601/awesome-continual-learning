@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FLRSP: Privacy-Preserving Federated Learning Using Randomly Selected Model Parameters](https://doi.org/10.1108/atsip-01-2026-0004) | 2026 | APSIPA Transactions on Signal and Information Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FL-Sailer: Efficient and Privacy-Preserving Federated Learning for Scalable Single-Cell Epigenetic Data Analysis via Adaptive Sampling](https://arxiv.org/abs/2605.04519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fluid Antenna-Enabled Hybrid NOMA and AirFL Networks Under Imperfect CSI and SIC](https://arxiv.org/abs/2605.11273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FMCL: Class-Aware Client Clustering with Foundation Model Representations for Heterogeneous Federated Learning](https://arxiv.org/abs/2604.27510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FoggyTrust: Robust Federated Learning with Hierarchical Trust Networks](https://arxiv.org/abs/2606.27622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Forecasting Energy Availability in Local Energy Communities via LSTM Federated Learning](https://doi.org/10.1007/978-3-031-93598-5_2) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Forensic Readiness for the Internet of Vehicles: A Review of Evidence Sources, Detection Signals, and Investigation Workflows](https://doi.org/10.5281/zenodo.25055957) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [MultiMental-IAS: A Multimodal Driver Mental State Analysis Dataset for Context-Aware Non-IID Evaluation](https://arxiv.org/abs/2611.02790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal data security and privacy challenges in AR/VR-enabled intelligent immersive systems](https://doi.org/10.1049/pbse031e_ch4) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Multimodal Federated Learning under Dual-Axis Modality Missingness](https://arxiv.org/abs/2608.09240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Modal Multi-Task (M3T) Federated Foundation Models for Embodied AI: Potentials and Challenges for Edge Integration](https://doi.org/10.1109/miot.2025.3604330) | 2026 | IEEE Internet of Things Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Multi-Task Learning Framework for Reservoir Water Temperature Field Prediction Using Modal Decomposition and Federated Learning](https://doi.org/10.3390/su182211450) | 2026 | Sustainability | — | — | Metadata verified | metadata_api |
-| [Nautilus: A Verifiable Hierarchical Federated Learning Framework for Vehicular-Edge-Cloud Systems](https://arxiv.org/abs/2606.23017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NBCLT: Parameter-Agnostic Norm-Ball Clipped Local Training](https://arxiv.org/abs/2610.17913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

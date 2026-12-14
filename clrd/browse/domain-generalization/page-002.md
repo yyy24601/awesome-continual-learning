@@ -69,6 +69,8 @@
 | [Prototype-Anchored Generalized Manifold Regression for Unknown-Domain Object Detection](https://doi.org/10.1109/tpami.2026.3714053) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Scalable Open-Source Visuotactile Sensor for 6-Axis Contact Wrench Estimation in Tensegrity Robots](https://doi.org/10.1109/iros61738.2026.11777361) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Spectral Invariant Fusion and Refinement for Domain Generalized Semantic Segmentation](https://doi.org/10.1109/tmm.2026.3739471) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [TaxonRL: Reinforcement Learning with Intermediate Rewards for Interpretable Fine-Grained Visual Reasoning](https://doi.org/10.1109/wacv61042.2026.00245) | 2026 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Test-Time Computing for Referring Multimodal Large Language Models](https://doi.org/10.1007/s11263-026-03100-x) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VISTA: Visually Guided Acoustic Transfer Filtering for 360-Degree Video-to-Spatial-Audio Generation](https://doi.org/10.1109/tpami.2026.3761821) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Diff9D: Diffusion-Based Domain-Generalized Category-Level 9-DoF Object Pose Estimation](https://doi.org/10.1109/tpami.2025.3552132) | 2025 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GeneralizeFormer: Layer-Adaptive Model Generation across Test-Time Distribution Shifts](https://doi.org/10.1109/wacv61041.2025.00638) | 2025 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Benchmarking Computational Pathology Foundation Models For Semantic Segmentation](https://arxiv.org/abs/2602.18747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Vision Foundation Models for Domain-Generalizable Face Anti-Spoofing](https://arxiv.org/abs/2604.19196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BenthicDINO: Physics-Informed Self-Distillation for View-Invariant Side-Scan Sonar Representations](https://arxiv.org/abs/2608.23215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Best-of-Both Worlds Proportionality in Structured Committee Elections](https://arxiv.org/abs/2610.28151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Anatomy: Interpreting Graph-Based ASD Classification Across ABIDE Settings](https://arxiv.org/abs/2603.02518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

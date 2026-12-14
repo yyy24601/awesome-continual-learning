@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bilevel Coreset Selection in Continual Learning: A New Formulation and Algorithm](https://proceedings.neurips.cc/paper_files/paper/2023/hash/a0251e494a7e75d59e06d37e646f46b7-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Building a Subspace of Policies for Scalable Continual Reinforcement Learning](https://arxiv.org/abs/2211.10445) | 2023 | ICLR | A | A&#42; | Conflict | curated_label |
+| [CL-NeRF: Continual Learning of Neural Radiance Fields for Evolving Scene Representation](https://proceedings.neurips.cc/paper_files/paper/2023/hash/6c7154e394e24c69409256ccf8bf0804-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [ConStruct-VL: Data-Free Continual Structured VL Concepts Learning](https://openaccess.thecvf.com/content/CVPR2023/html/Smith_ConStruct-VL_Data-Free_Continual_Structured_VL_Concepts_Learning_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| Continual evaluation for lifelong learning: Identifying the stability gap | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
+| Continual Learning of Language Models | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | Continual Unsupervised Disentangling of Self-Organizing Representations | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Contrastive Continuity on Augmentation Stability Rehearsal for Continual Self-Supervised Learning](https://openaccess.thecvf.com/content/ICCV2023/html/Cheng_Contrastive_Continuity_on_Augmentation_Stability_Rehearsal_for_Continual_Self-Supervised_Learning_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [COOM: A game benchmark for continual reinforcement learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/d61d9f4fe4357296cb658795fd7999f0-Abstract-Datasets_and_Benchmarks.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -198,9 +204,3 @@
 | [Bridging Non Co-occurrence with Unlabeled In-the-wild Data for Incremental Object Detection](https://proceedings.neurips.cc/paper_files/paper/2021/hash/ffc58105bf6f8a91aba0fa2d99e6f106-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [CAM-GAN: Continual Adaptation Modules for Generative Adversarial Networks](https://proceedings.neurips.cc/paper_files/paper/2021/hash/8073bd4ed0fe0c330290c58056a2cd5e-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [CLASSIC: Continual and Contrastive Learning of Aspect Sentiment Classification Tasks](https://arxiv.org/abs/2112.02714) | 2021 | EMNLP | B | A&#42; | Metadata verified | curated_label |
-| [Class-Incremental Instance Segmentation via Multi-Teacher Networks](https://doi.org/10.1609/aaai.v35i2.16238) | 2021 | AAAI | A | A&#42; | Metadata verified | metadata_api |
-| [Class-Incremental Learning for Action Recognition in Videos](https://openaccess.thecvf.com/content/ICCV2021/html/Park_Class-Incremental_Learning_for_Action_Recognition_in_Videos_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Co2l: Contrastive continual learning](https://openaccess.thecvf.com/content/ICCV2021/html/Cha_Co2L_Contrastive_Continual_Learning_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual Adaptation of Visual Representations via Domain Randomization and Meta-learning](https://openaccess.thecvf.com/content/CVPR2021/html/Volpi_Continual_Adaptation_of_Visual_Representations_via_Domain_Randomization_and_Meta-Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual Auxiliary Task Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/68331ff0427b551b68e911eebe35233b-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual Learning by Using Information of Each Class Holistically](https://doi.org/10.1609/aaai.v35i9.16952) | 2021 | AAAI | A | A&#42; | Metadata verified | metadata_api |

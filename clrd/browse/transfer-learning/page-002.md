@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From High-SNR Radar Signal to ECG: A Transfer Learning Model with Cardio-Focusing Algorithm for Scenarios with Limited Data](https://doi.org/10.1109/tmc.2025.3625051) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hybrid Continual Learning for Low-Resource Australian Aboriginal Language Identification](https://doi.org/10.21437/interspeech.2026-1789) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MambAdapter: Lightweight Mamba-Based Adapters for Parameter-Efficient Transfer Learning in Speech and Audio](https://doi.org/10.21437/interspeech.2026-1522) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MEG-to-MEG Transfer Learning and Cross-Task Speech/Silence Detection with Limited Data](https://doi.org/10.21437/interspeech.2026-439) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Osmosis Distillation: Model Hijacking with the Fewest Samples](https://doi.org/10.1109/tdsc.2026.3749737) | 2026 | IEEE Transactions on Dependable and Secure Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Paired Geometric Supervision for Generalizable Deepfake Detection](https://doi.org/10.5244/c.40.163) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Parameter-Efficient Multi-Task Fine-Tuning in Code-Related Tasks](https://doi.org/10.1145/3860535) | 2026 | ACM Transactions on Software Engineering and Methodology | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -13,6 +17,7 @@
 | [RAFL: Generalizable Sim-to-Real of Soft Robots with Residual Acceleration Field Learning](https://doi.org/10.1109/iros61738.2026.11777071) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Re-calibrated Contrastive Loss for Transformation-Aware Prompt Conditioning in Vision-Language Models](https://doi.org/10.5244/c.40.187) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Subnetwork-Lossless Robust Watermarking for Hostile Theft Attacks in Deep Transfer Learning Models](https://doi.org/10.1109/tdsc.2022.3194704) | 2026 | IEEE Transactions on Dependable and Secure Computing | A | — | Metadata verified | metadata_api |
+| [SynMVCrowd: A Large Synthetic Benchmark for Multi-view Crowd Counting and Localization](https://doi.org/10.1007/s11263-026-02778-3) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Toward Zero-Shot Point Cloud Registration Across Diverse Scales, Scenes, and Sensor Setups](https://doi.org/10.1109/tpami.2026.3722524) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [VISTA: Visually Guided Acoustic Transfer Filtering for 360-Degree Video-to-Spatial-Audio Generation](https://doi.org/10.1109/tpami.2026.3761821) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Dimensional Balance Improves Large Scale Spatiotemporal Prediction Performance](https://doi.org/10.1016/j.neunet.2026.109434) | 2027 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -67,6 +72,7 @@
 | [Neural operator accelerated atomistic to continuum concurrent multiscale simulations of viscoelasticity](https://doi.org/10.1016/j.cma.2026.119433) | 2027 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Portable Medical Imaging in Modern Healthcare: Fundamentals, AI-Based Taxonomy, Image Quality, and Open Challenges](https://doi.org/10.1016/j.bspc.2026.111876) | 2027 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SegRAG: Retrieval Augmented Spatial Prompting for Open Vocabulary Semantic Segmentation](https://doi.org/10.1016/j.ipm.2026.105190) | 2027 | Information Processing &amp;amp; Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Target-Guided Selective Reweighting for Physics-Informed Neural Network Inverse Problems: A Transfer Learning Approach](https://doi.org/10.1016/j.enganabound.2026.107100) | 2027 | Engineering Analysis with Boundary Elements | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [3D Diffusion Models for Medical Imaging](https://doi.org/10.1016/j.imu.2026.101832) | 2026 | Informatics in Medicine Unlocked | — | — | Metadata verified | metadata_api |
 | [3DLAND: 3D Lesion Abdominal Anomaly Localization Dataset](https://arxiv.org/abs/2602.12820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aberration-Free Optical Spectrometer](https://arxiv.org/abs/2606.05686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Auxiliary-Channel-Assisted Cross-Talk Noise Removal in LISA Pathfinder](https://doi.org/10.1103/x83z-4pn5) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AVP-Pro: An Adaptive Multi-Modal Fusion and Contrastive Learning Approach for Comprehensive Two-Stage Antiviral Peptide Identification](https://arxiv.org/abs/2601.11028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Awareness of Technological Isomorphism: Integrating AI into Elementary Mathematics Teaching on Data and Prediction,A Case Study of the Compound Line Graph](https://arxiv.org/abs/2606.09598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Background Bias Assessment and Mitigation in Plant Disease Detection Using EfficientNet-B0 with Image Processing](https://doi.org/10.1109/cspa68262.2026.11517900) | 2026 | 22nd IEEE International Colloquium on Signal Processing &amp;amp;amp; Its Applications (CSPA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Backpropagation as a Nilpotent Linear System](https://arxiv.org/abs/2607.11289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Backstepping-Guided Reinforcement Learning for Wide-Range Saint-Venant Canal Regulation](https://arxiv.org/abs/2608.20089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Battery detection of XRay images using transfer learning](https://doi.org/10.14428/esann/2022.es2022-60) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [bayesgrid: An Open-Source Python Tool for Generating Probabilistic Synthetic Transmission-Distribution Grids Using Bayesian Hierarchical Models](https://arxiv.org/abs/2603.04393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bayesian Distance-to-Set Models: from Latent Variable to Latent Projection](https://arxiv.org/abs/2604.10178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

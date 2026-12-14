@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fast Computation of Free-Support Wasserstein Medians](https://arxiv.org/abs/2606.19148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast distance computation of multivariate distributions via nonparanormal transport](https://arxiv.org/abs/2603.00322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Faster Algorithms for Multimarginal Optimal Transport](https://arxiv.org/abs/2608.09513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast Log-Domain Sinkhorn Optimal Transport with Warp-Level GPU Reductions](https://arxiv.org/abs/2605.00837) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast rigid rotational alignment of voxelized 3-D density maps in sliced Wasserstein distance](https://arxiv.org/abs/2610.39214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FD-CanKD: Frequency-Decoupled Cross-Attention Distillation as a Refinement Prior for Compact Object Detectors](https://arxiv.org/abs/2608.18590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FDMA-Net: four-directional Mamba alignment for tiny object detection in visible and thermal imagery](https://doi.org/10.1038/s41598-026-82501-x) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [fdWasserstein: Optimal Transport Methods for Covariance Operators of Functional Data](https://arxiv.org/abs/2608.22921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feasible sub-replicating portfolios for basket options via the block rearrangement algorithm](https://arxiv.org/abs/2611.26119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature-Aligned Speech Watermarking for Robustness to Reconstruction Distortions](https://doi.org/10.1109/icme66108.2026.11791693) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -197,10 +204,3 @@
 | [Improving Hybrid Attention for Efficient Autoregressive Video Generation](https://arxiv.org/abs/2612.13428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [In-Context Operator Learning on the Space of Probability Measures](https://arxiv.org/abs/2601.09979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inexact Bregman Sparse Newton Method for Efficient Optimal Transport](https://arxiv.org/abs/2603.07156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inference-Time Attribute Distribution Alignment for Unconditional Diffusion](https://arxiv.org/abs/2605.07456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Initialization Stability and Convergence of Projected Langevin Dynamics](https://arxiv.org/abs/2610.35369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Input-to-State Stability of Gradient Flows in Distributional Space](https://arxiv.org/abs/2603.28910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instability of the ray-monotone selector for $W_1$-optimal transport](https://arxiv.org/abs/2604.15474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InstructMontage: Beat-Aware Learning for Instruction-Guided Multi-Track Video Editing](https://arxiv.org/abs/2611.36998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating Structure and Attributes for Transportation Network Partitioning via Optimal Transport](https://arxiv.org/abs/2607.24506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Interplay of Electrode Coupling Engineering, Quasiperiodicity, and Magnetic Flux in Quantum Transport through a Su-Schrieffer-Heeger Ring](https://arxiv.org/abs/2606.28846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Flatness and Gradient Alignment Are Both Necessary: Spectral-Aware Gradient-Aligned Exploration for Multi-Distribution Learning](https://arxiv.org/abs/2605.07914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FloMo: 3D Scene Flow as a World Action Model Intermediate for Learning from Human Video](https://arxiv.org/abs/2611.05062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLOW: Feature-Level Optimal Warping for Generalized Remote Physiological Measurement](https://arxiv.org/abs/2609.38913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLUXtrapolation: A benchmark on extrapolating ecosystem fluxes](https://arxiv.org/abs/2605.19812) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FM SO.P: A Progressive Task Mixture Framework with Automatic Evaluation for Cross-Domain SOP Understanding](https://arxiv.org/abs/2602.09336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Neural Certificate Pricing for Combinatorial Optimization Problems](https://arxiv.org/abs/2607.01185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural operator preconditioning from mixed dataset for the Helmholtz equations: Application to transcranial ultrasound](https://arxiv.org/abs/2607.16906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural-POD: A Plug-and-Play Neural Operator Framework for Infinite-Dimensional Functional Nonlinear Proper Orthogonal Decomposition](https://arxiv.org/abs/2602.15632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Spline Flow Diffeomorphisms for Pullback Finite Element Methods on Complex Domains](https://arxiv.org/abs/2610.19092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural-Symbolic Integration for Depth-Wise Out-of-Distribution Generalization: Bottleneck Diagnosis and Verification-Guided Rule Reasoning in Large Language Models](https://doi.org/10.5281/zenodo.25076940) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

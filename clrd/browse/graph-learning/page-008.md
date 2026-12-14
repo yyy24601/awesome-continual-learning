@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [High-accuracy reconstruction of machine-learning Hamiltonians in a fixed atomic-orbital representation from plane-wave projector augmented-wave calculations](https://arxiv.org/abs/2611.35420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [High energy probes of Higgs self-coupling via $W$ boson fusion at future lepton colliders](https://arxiv.org/abs/2608.05096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Higher-Order Cell Tracking Transformer](https://arxiv.org/abs/2607.11754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Higher-Order Positional Encodings for Graph Representation Learning](https://arxiv.org/abs/2610.01903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HI-MeshGraphNets: Efficient and Accurate Mesh-based Physics Learning with Hierarchical Multi-scale Graph Neural Networks](https://arxiv.org/abs/2608.13827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HiSE: A Lightweight Hierarchical Semantic Explainer for Heterogeneous Graph Neural Networks](https://arxiv.org/abs/2606.03495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hodge Spectral Concentration in Simplicial Complex Neural Networks](https://arxiv.org/abs/2611.41894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HoGS: Homophily-Oriented Graph Synthesis for Local Differentially Private GNN Training](https://arxiv.org/abs/2602.08762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HoloGraph: All-Optical Graph Learning via Light Diffraction](https://arxiv.org/abs/2602.07724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Homology Features for X-Ray Hyperspectral Images Segmentation](https://arxiv.org/abs/2611.06230) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Homomorphism Indistinguishability Beyond Graphs: Relational Weisfeiler--Leman and Hypertree Width](https://arxiv.org/abs/2607.07934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Homophily-aware Supervised Contrastive Counterfactual Augmented Fair Graph Neural Network](https://doi.org/10.1109/satml68715.2026.00011) | 2026 | IEEE Conference on Secure and Trustworthy Machine Learning (SaTML) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HOPE: Heterophily-Aware Open-Set Node Classification with Pseudo-Extrapolation](https://arxiv.org/abs/2609.08685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HOPPER: Learnable Hop Extraction for Linearized Graph Sequence Models](https://arxiv.org/abs/2608.09031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [LGNNIC: Acceleration of Large-Scale GNN Training using SmartNICs](https://arxiv.org/abs/2608.07733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LiftGCN: Efficient Energy-Preserving Graph Learning via Joukowski Spectral Lifting for Finite Element Stress Prediction](https://arxiv.org/abs/2609.14977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LimeTree: Linear-Memory Graph Neural Networks over Tree-Graphs for Resource-Efficient Language Modeling and Context Extrapolation](https://arxiv.org/abs/2611.30934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Limit Analysis of Graph Neural Networks with Wireless Conflict Graphs](https://arxiv.org/abs/2606.03794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Linear-Scaling Quantum Transport from Machine-Learning Density Functional Theory Hamiltonians](https://arxiv.org/abs/2609.37058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Linking information entropy to atomistic thermodynamics by dynamically coarse-graining graph latent representations](https://arxiv.org/abs/2611.39626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LINK: Lightweight and Inductive Node-to-Node Propagation Rule Learning for Traffic Kriging](https://arxiv.org/abs/2611.20521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LION: A Clifford Neural Paradigm for Multimodal-Attributed Graph Learning](https://arxiv.org/abs/2601.21453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [LION: A Clifford Neural Paradigm for Multimodal-Attributed Graph Learning](https://arxiv.org/abs/2608.24795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [LLM as Graph Kernel: Rethinking Message Passing on Text-Rich Graphs](https://arxiv.org/abs/2603.14937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM-Driven Cross-Paradigm Design for Quantum Optimal Control](https://arxiv.org/abs/2607.17498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM-Enhanced Heterogeneous Graph Learning with Business Semantics for Financial Fraud Detection](https://arxiv.org/abs/2610.35298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM-Enhanced Hierarchical Heterogeneous Graph Representation Learning for Malicious Python Package Detection](https://arxiv.org/abs/2607.03350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM-Enhanced Rumor Detection via Virtual Node Induced Edge Prediction](https://arxiv.org/abs/2602.13279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

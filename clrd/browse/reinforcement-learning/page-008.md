@@ -4,6 +4,31 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Ambiguity to Action: A POMDP Perspective on Partial Multi-Label Ambiguity and Its Horizon-One Resolution](https://arxiv.org/abs/2602.04255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Brute Force to Semantic Insight: Performance-Guided Data Transformation Design with LLMs](https://arxiv.org/abs/2601.03808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Classical to Quantum Reinforcement Learning and Its Applications in Quantum Control: A Beginner&#x27;s Tutorial](https://doi.org/10.1063/10.0044783) | 2026 | Low Temperature Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [From Classification to Ranking: Enhancing LLM Reasoning Capabilities for MBTI Personality Detection](https://arxiv.org/abs/2601.18582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research](https://arxiv.org/abs/2611.17041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Entropy to Calibrated Uncertainty: Training Language Models to Reason About Uncertainty](https://arxiv.org/abs/2603.06317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Gameplay Traces to Game Mechanics: Causal Induction with Large Language Models](https://arxiv.org/abs/2602.00190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors](https://arxiv.org/abs/2611.21908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Intents to Actions: Agentic AI in Autonomous Networks](https://arxiv.org/abs/2602.01271) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Logs to Language: Learning Optimal Verbalization for LLM-Based Recommendation at Industry Scale](https://arxiv.org/abs/2602.20558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Meta-Thought to Execution: Cognitively Aligned Post-Training for Generalizable and Reliable LLM Reasoning](https://arxiv.org/abs/2601.21909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Observations to Events: Event-Aware World Model for Reinforcement Learning](https://arxiv.org/abs/2601.19336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Pairs to Sequences: Track-Aware Policy Gradients for Keypoint Detection](https://arxiv.org/abs/2602.20630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Restoration to Redrawing: Revitalizing Ancient Chinese Characters by SVG Code Generation and Editing](https://arxiv.org/abs/2611.24084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From RLHF to Direct Alignment: A Theoretical Unification of Preference Learning for Large Language Models](https://arxiv.org/abs/2601.06108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Robotics to Sepsis Treatment: Offline RL via Geometric Pessimism](https://arxiv.org/abs/2602.08655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Score to Sound: An End-to-End MIDI-to-Motion Pipeline for Robotic Cello Performance](https://arxiv.org/abs/2601.03562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Self-Evolving Synthetic Data to Verifiable-Reward RL: Post-Training Multi-turn Interactive Tool-Using Agents](https://arxiv.org/abs/2601.22607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Self-Play RL to Constrained Control: Distilling DiffMPC Students with DAgger](https://arxiv.org/abs/2611.25197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Simulation to Reality: Practical Deep Reinforcement Learning-based Link Adaptation for Cellular Networks](https://arxiv.org/abs/2603.00689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Temperature-Limited to Battery-Limited Legged Locomotion](https://arxiv.org/abs/2611.22231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Tokens to Numbers: Continuous Number Modeling for SVG Generation](https://arxiv.org/abs/2602.02820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FRoM-W1: Towards General Humanoid Whole-Body Control with Language Instructions](https://arxiv.org/abs/2601.12799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From &quot;What&quot; to &quot;How&quot;: Constrained Reasoning for Autoregressive Image Generation](https://arxiv.org/abs/2603.02712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Frozen Policy Iteration: Computationally Efficient RL under Linear $Q^π$ Realizability for Deterministic Dynamics](https://arxiv.org/abs/2603.00716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Full-Stack Domain Enhancement for Combustion LLMs: Construction and Optimization](https://arxiv.org/abs/2603.19268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Future-as-Label: Scalable Supervision from Real-World Outcomes](https://arxiv.org/abs/2601.06336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Future-KL Regularized GRPO: Process-Level Credit Assignment from $f$-Divergence Regularization](https://arxiv.org/abs/2601.10201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -179,28 +204,3 @@
 | [Intrinsic Reward Policy Optimization for Sparse-Reward Environments](https://arxiv.org/abs/2601.21391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inverse-Optimal Fixed-Time Integral Reinforcement Learning for Unknown Nonlinear Leader-Follower Multi-Agent Systems](https://arxiv.org/abs/2611.14927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Investigating Group Relative Policy Optimization for Diffusion Transformer based Text-to-Audio Generation](https://arxiv.org/abs/2603.01565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IPD: Boosting Sequential Policy with Imaginary Planning Distillation in Offline Reinforcement Learning](https://arxiv.org/abs/2603.04289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IR$^3$: Contrastive Inverse Reinforcement Learning for Interpretable Detection and Mitigation of Reward Hacking](https://arxiv.org/abs/2602.19416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IRL-DAL: Safe and Adaptive Trajectory Planning for Autonomous Driving via Energy-Guided Diffusion Models](https://arxiv.org/abs/2601.23266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [iScheduler: Reinforcement Learning-Driven Continual Optimization for Large-Scale Resource Investment Problems](https://doi.org/10.1007/s11704-026-60177-w) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Issues with Measuring Task Complexity via Random Policies in Robotic Tasks](https://arxiv.org/abs/2602.18856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is the Importance Ratio Necessary for Stable Reinforcement Learning in LLMs?](https://arxiv.org/abs/2611.15404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Jackpot: Optimal Budgeted Rejection Sampling for Extreme Actor-Policy Mismatch Reinforcement Learning](https://arxiv.org/abs/2602.06107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Jailbreaking Large Language Models through Iterative Tool-Disguised Attacks via Reinforcement Learning](https://arxiv.org/abs/2601.05466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Janus-Q: End-to-End Event-Driven Trading via Hierarchical-Gated Reward Modeling](https://arxiv.org/abs/2602.19919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Jaxolotl: A Unified High-Performance Benchmark Suite for LTL-Based Multi-Task RL](https://arxiv.org/abs/2609.38065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Jet-RL: Enabling On-Policy FP8 Reinforcement Learning with Unified Training and Rollout Precision Flow](https://arxiv.org/abs/2601.14243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Jev-as-a-Reward: Validating Probabilistic Safety Judges for Reinforcement Learning](https://arxiv.org/abs/2611.20955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JEV-VAD: Efficient Semantic Endpointing via Task-First Conditioning and Decoder-Prefix Pruning](https://arxiv.org/abs/2611.15362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Antenna Positioning and Dynamic Beam Tracking for MA-Enabled Full-Duplex Secure ISAC Systems: A Flow Matching DRL Approach](https://arxiv.org/abs/2611.20439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Continual Learning of Local Language Models and Cloud Offloading Decisions with Budget Constraints](https://arxiv.org/abs/2602.00166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint MDPs and Reinforcement Learning in Coupled-Dynamics Environments](https://arxiv.org/abs/2603.06946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Reward Modeling: Internalizing Chain-of-Thought for Efficient Visual Reward Models](https://arxiv.org/abs/2602.07533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Sleep Mode Activation and Load Balancing with Dynamic Cell Load: A Combinatorial Bandit Approach](https://doi.org/10.1109/wcnc65185.2026.11555664) | 2026 | IEEE Wireless Communications and Networking Conference (WCNC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [JudgeRLVR: Judge First, Generate Second for Efficient Reasoning](https://arxiv.org/abs/2601.08468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [K2-Horizon: A Frontier Fleet of Open Source Language Models](https://arxiv.org/abs/2611.21003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KairosVL: Orchestrating Time Series and Semantics for Unified Reasoning](https://arxiv.org/abs/2602.20494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KARL: Knowledge Agents via Reinforcement Learning](https://arxiv.org/abs/2603.05218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KEPO: Knowledge-Enhanced Preference Optimization for Multimodal Reasoning with Applications to Medical VQA](https://arxiv.org/abs/2602.00400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KernelBlaster: Continual Cross-Task CUDA Optimization via Memory-Augmented In-Context Reinforcement Learning](https://arxiv.org/abs/2602.14293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Keyframe-Based Feed-Forward Visual Odometry](https://arxiv.org/abs/2601.16020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

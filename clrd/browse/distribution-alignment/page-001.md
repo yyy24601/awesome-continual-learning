@@ -117,6 +117,7 @@
 | [SpecSteer: Synergizing Local Context and Global Reasoning for Efficient Personalized Generation](https://doi.org/10.18653/2026.emnlp-main.47) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SpecTr-GBV: Multi-Draft Block Verification Accelerating Speculative Decoding](https://doi.org/10.18653/2026.emnlp-main.1340) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SPOT: Span-level Pause-of-Thought for Efficient and Interpretable Latent Reasoning in Large Language Models](https://doi.org/10.1145/3770855.3818055) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Temporally Consistent Long-Term Memory for 3D Single Object Tracking](https://doi.org/10.1109/cvprf71909.2026.00805) | 2026 | CVPR | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The Art of Interrogation: Consistency Amplifies Factuality in Spatial Reasoning](https://proceedings.mlr.press/v306/uscidda26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [TIGaussian: Disentangle Gaussians for Spatial-Awared Text-Image-3D Alignment](https://proceedings.iclr.cc/paper_files/paper/2026/hash/0234a34d7c581d82dd94dfa6517841de-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [TimeLAVA: Learning-Agnostic Valuation for Time Series Data](https://proceedings.mlr.press/v306/liu26dh.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [BridgeFlow: Fast and Robust SE(2)-Equivariant Motion Planning with Flow Matching](https://doi.org/10.1109/iros61738.2026.11776681) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CAPE-JEPA - Cross-modal Adversarial Probabilistic Embedding JEPA](https://doi.org/10.5244/c.40.174) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross360: 360° Monocular Depth Estimation via Cross Projections Across Scales](https://doi.org/10.1109/tip.2026.3659033) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Cycle Consistency in Video Object-Centric Learning](https://doi.org/10.5244/c.40.16) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |

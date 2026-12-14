@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated learning for cell-free massive MIMO: analysis and performances: Power-Aware Client Selection, Quantized Model Exchange, and Analogue In-Memory Inference](https://hal.science/hal-05903521) | 2026 | HAL | — | — | Metadata verified | metadata_api |
+| [Federated Learning for Cross-Modality Medical Image Segmentation via Augmentation-Driven Generalization](https://arxiv.org/abs/2602.20773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning for Cross-Regional Epidemic Forecasting with Asynchronous Outbreaks](https://arxiv.org/abs/2611.14272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning for Distributed CNC Tool Wear Prediction](https://arxiv.org/abs/2608.11281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning for Early Prediction of EV Charging Demand](https://arxiv.org/abs/2605.04993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning for Global Carbon Emission Forecasting: A Hybrid Time-Series Approach with Statistical and Neural Models](https://arxiv.org/abs/2606.22618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning for LLMs over Mobile Networks: Issues and Solutions in the RAN Transport](https://arxiv.org/abs/2610.01304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [FLoKD: Adaptive Knowledge Distillation for Federated Low-Rank LLM over Wireless Networks](https://arxiv.org/abs/2609.13580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flower Hub: A Reproducible Benchmarking Platform for Federated Learning in Simulation and Deployment](https://arxiv.org/abs/2608.25114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FL-PBM: Pre-Training Backdoor Mitigation for Federated Learning](https://arxiv.org/abs/2603.28673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FLRSP: Privacy-Preserving Federated Learning Using Randomly Selected Model Parameters](https://doi.org/10.1108/atsip-01-2026-0004) | 2026 | APSIPA Transactions on Signal and Information Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FL-Sailer: Efficient and Privacy-Preserving Federated Learning for Scalable Single-Cell Epigenetic Data Analysis via Adaptive Sampling](https://arxiv.org/abs/2605.04519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fluid Antenna-Enabled Hybrid NOMA and AirFL Networks Under Imperfect CSI and SIC](https://arxiv.org/abs/2605.11273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FMCL: Class-Aware Client Clustering with Foundation Model Representations for Heterogeneous Federated Learning](https://arxiv.org/abs/2604.27510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

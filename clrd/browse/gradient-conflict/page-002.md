@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adapting Polyhedral Dominance Cones to Ordinal Preference Structures](https://arxiv.org/abs/2601.02796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Multi-Objective Tiered Storage Configuration for KV Cache in LLM Service](https://arxiv.org/abs/2603.08739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Smooth Tchebycheff Attention for Multi-Objective Policy Optimization](https://doi.org/10.15607/rss.2026.xxii.134) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Decomposition-Based Framework for Joint Optimization and Spatial Packaging of Interconnected Systems with Physical Interactions](https://arxiv.org/abs/2607.06087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A distributed motion planning approach to cooperative underwater acoustic source tracking](https://doi.org/10.1016/j.oceaneng.2025.123305) | 2026 | Ocean Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adjoint inverse design of microresonator frequency combs](https://arxiv.org/abs/2605.23688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advanced Materials for Automotive Braking Systems: A Critical Review](https://doi.org/10.30939/ijastech..2030882) | 2026 | International Journal of Automotive Science And Technology | — | — | Metadata verified | metadata_api |
 | [Advanced Quantum Annealing for the Bi-Objective Traveling Thief Problem: An $\varepsilon$-Constraint-based Approach](https://doi.org/10.1109/tqe.2026.3674551) | 2026 | IEEE Transactions on Quantum Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Advancing General-Purpose Reasoning Models with Modular Gradient Surgery](https://arxiv.org/abs/2602.02301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Entropy Pacing Policy Optimization for Multi-Task Agentic Reinforcement Learning](https://arxiv.org/abs/2607.07178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Eradicating Negative Transfer in Multi-Physics Foundation Models via Sparse Mixture-of-Experts Routing](https://arxiv.org/abs/2605.15179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ERFSL: An Efficient Reward Function Searcher via Language Models for Custom-Environment Multi-Objective Optimization (Student Abstract)](https://arxiv.org/abs/2605.19259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Escaping Offline Pessimism: Vector-Field Reward Shaping for Safe Frontier Exploration](https://arxiv.org/abs/2603.18326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimating and Orthogonalizing Unknown Pre-training Gradients for Continual Fine-tuning of Large Language Models](https://arxiv.org/abs/2609.30935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimating Decision Uncertainty from Preference Uncertainty: Application to Ground Vehicle Design](https://doi.org/10.1080/24725854.2026.2765533) | 2026 | IISE Transactions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Evaluating Small Language Models for Front-Door Routing: A Harmonized Benchmark and Synthetic-Traffic Experiment](https://arxiv.org/abs/2604.02367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolutionary Data Theory: On the Similarities between Data Problems and Evolutionary Games](https://arxiv.org/abs/2605.26685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolutionary Multi-Task Optimization for LLM-Guided Program Discovery](https://arxiv.org/abs/2605.22613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

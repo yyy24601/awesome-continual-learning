@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Uncertainty Quantification in CNN Through the Bootstrap of Convex Neural Networks](https://doi.org/10.1609/aaai.v35i13.17434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Quantification in LLM Agents: Foundations, Emerging Challenges, and Opportunities](https://arxiv.org/abs/2602.05073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty quantification in neural network-based glucose prediction for diabetes](https://arxiv.org/abs/2603.04955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Quantification in PINNs for Turbulent Flows: Bayesian Inference and Repulsive Ensembles](https://arxiv.org/abs/2604.17156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -102,6 +101,7 @@
 | [Periodic Bootstrap Thompson Sampling For Periodically Non-Stationary Bandit Problems](https://doi.org/10.5220/0014410100004861) | 2025 | Proceedings of the 3rd International Conference on Data Science, Advanced Algorithms, and Intelligent Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Right-sizing Recommendations (RSR): Cloud Workload Conformal Prediction for Virtual Machines in Data Center Operations](https://doi.org/10.1109/wi-iat67162.2025.00037) | 2025 | IEEE/WIC International Conference on Web Intelligence and Intelligent Agent Technology (WI-IAT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ROSA: Roundabout Optimized Speed Advisory with Multi-Agent Trajectory Prediction in Multimodal Traffic](https://doi.org/10.1109/itsc60802.2025.11423540) | 2025 | IEEE 28th International Conference on Intelligent Transportation Systems (ITSC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [The SLAM Confidence Trap](https://doi.org/10.1109/icar65334.2025.11338690) | 2025 | IEEE International Conference on Advanced Robotics (ICAR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TRIDENT: Efficient Triple-Task Learning of Dehazing, Depth, and Uncertainty Estimation for Underwater 3-D Robot Visual Perception](https://doi.org/10.1109/jsen.2024.3488495) | 2025 | IEEE Sensors Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification](https://arxiv.org/abs/2107.07511) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can You Trust Your Model&#x27;s Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift](https://arxiv.org/abs/1906.02530) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

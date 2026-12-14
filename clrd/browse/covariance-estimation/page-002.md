@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Inference for conditional Fréchet means via Riemannian Robust Bias Correction](https://arxiv.org/abs/2611.01857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inference for High-Dimensional Network Data](https://arxiv.org/abs/2608.26522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference for High-Dimensional Sparse Spectral Precision Matrices](https://arxiv.org/abs/2606.07986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference for Newton Methods with Accelerated Sketch-and-Project via Random Scaling](https://arxiv.org/abs/2609.12421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference Theory for Functional Covariance Structure Across Sampling Regimes](https://arxiv.org/abs/2611.41049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -130,7 +132,6 @@
 | [Streaming robust covariance estimation and sequential outlier detection](https://arxiv.org/abs/2601.03957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structural Exposure and Subsequent Neighborhood Stability in Temporal Networks: Evidence and Limits of Generalizability](https://arxiv.org/abs/2610.40838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structured Covariate-Informed Empirical Orthogonal Functions for Spatio-Temporal Environmental Fields](https://arxiv.org/abs/2609.13850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Support Vector Data Description for Radar Target Detection](https://arxiv.org/abs/2602.18486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Symmetric hybrid transformations for robust mean estimation under stratified systematic sampling](https://doi.org/10.3934/math.20261260) | 2026 | AIMS Mathematics | — | — | Metadata verified | metadata_api |
 | [Symmetry-Aware Convex Shrinkage for High-Dimensional Covariance Estimation](https://arxiv.org/abs/2605.17111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SynthSentry: Detecting Synthetic Data Contamination in Language Model Training Data](https://arxiv.org/abs/2609.12353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -140,7 +141,6 @@
 | [\textit{Euclid} preparation. Baryon acoustic oscillations extraction techniques: comparison and optimisation](https://doi.org/10.1051/0004-6361/202660781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Decision Geometry of Covariance Estimation for the Global Minimum-Variance Portfolio under Heavy Tails](https://arxiv.org/abs/2606.27462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Fundamental Structure of Risk: From Characteristics to Covariance](https://arxiv.org/abs/2607.24410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Hallucination Signal Is a Mean Shift: Why Simple Probes Suffice](https://arxiv.org/abs/2608.28930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topics in Missing Data and Deep Learning Theory](https://doi.org/10.17863/cam.137371) | 2026 | Apollo (University of Cambridge) | — | — | Metadata verified | metadata_api |
 | [TorchDCM: A Unified PyTorch-Native Package for Discrete Choice Modeling](https://arxiv.org/abs/2608.19231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tractable Gaussian Phase Retrieval with Heavy Tails and Adversarial Corruption with Near-Linear Sample Complexity](https://arxiv.org/abs/2601.18245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

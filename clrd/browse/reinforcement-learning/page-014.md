@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [UniRef-Image-Edit: Towards Scalable and Consistent Multi-Reference Image Editing](https://arxiv.org/abs/2602.14186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unitary fault-tolerant encoding of Pauli states in surface codes](https://doi.org/10.1038/s41534-026-01362-4) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unleashing the Potential of Diffusion Models for End-to-End Autonomous Driving](https://arxiv.org/abs/2602.22801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unleashing Tool Engineering and Intelligence for Agentic AI in Next-Generation Communication Networks](https://arxiv.org/abs/2601.08259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -167,6 +166,7 @@
 | [TDPNavigator-Placer: Thermal- and Wirelength-Aware Chiplet Placement in 2.5D Systems Through Multi-Agent Reinforcement Learning](https://doi.org/10.1109/eptc67330.2025.11392651) | 2025 | IEEE 27th Electronics Packaging Technology Conference (EPTC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Discovery of new antiviral agents through artificial intelligence: in vitro and in vivo results](https://doi.org/10.1016/j.antiviral.2024.105818) | 2024 | Antiviral Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated TD Learning in Heterogeneous Environments with Average Rewards: A Two-timescale Approach with Polyak-Ruppert Averaging](https://doi.org/10.1109/cdc56724.2024.10885965) | 2024 | IEEE 63rd Conference on Decision and Control (CDC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Task-oriented grasping for dexterous robots using postural synergies and reinforcement learning](https://doi.org/10.1109/irc63610.2024.00016) | 2024 | Eighth IEEE International Conference on Robotic Computing (IRC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Uncertainty-Aware Rank-One MIMO Q Network Framework for Accelerated Offline Reinforcement Learning](https://doi.org/10.1109/access.2024.3404474) | 2024 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Introduction to Deep Reinforcement Learning](https://doi.org/10.1561/2200000071) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Painterly Harmonization](https://arxiv.org/abs/1804.03189) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

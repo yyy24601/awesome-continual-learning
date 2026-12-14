@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Neuro-Symbolic Multitasking: A Unified Framework for Discovering Generalizable Solutions to PDE Families](https://arxiv.org/abs/2602.11630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Nonlinear machine learning for cloud controlling factor analysis: from historical cloud variability to cloud feedbacks](https://doi.org/10.1088/3049-4753/aeccee) | 2026 | Machine Learning Earth | — | — | Metadata verified | metadata_api |
+| [Nonparametric Kernel Regression for Coordinated Energy Storage Peak Shaving with Stacked Services](https://doi.org/10.1109/pesgm58988.2026.11693320) | 2026 | IEEE Power &amp;amp; Energy Society General Meeting (PESGM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Not as Specialized as You Think: Auditing In-Domain Retention after VLM Post-Training](https://arxiv.org/abs/2611.38139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Not Just How Much, But Where: Decomposing Epistemic Uncertainty into Per-Class Contributions](https://arxiv.org/abs/2602.21160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Novel bearing fault diagnosis model for wind turbine: PSR-CNN-DLSTM combined with transfer learning](https://doi.org/10.1016/j.cjme.2025.100204) | 2026 | Chinese Journal of Mechanical Engineering | — | — | Metadata verified | metadata_api |
 | [NPDR Detection System Using Deep Learning](https://doi.org/10.5281/zenodo.25080034) | 2026 | International Journal of Advance Engineering and Research Development | — | — | Metadata verified | metadata_api |
 | [Object Detection Using Quantum Transfer Learning](https://arxiv.org/abs/2609.15394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ODELoRA: Training Low-Rank Adaptation by Solving Ordinary Differential Equations](https://arxiv.org/abs/2602.07479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Signal from Space: Detecting Schools and Towers to Bridge the Digital Divide](https://arxiv.org/abs/2607.02724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Signed Graph Pre-Training and Prompt Learning](https://arxiv.org/abs/2609.25722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Signera: An AI-Based Bidirectional Communication and Learning Platform for Deaf and Hard-Of-Hearing Students](https://doi.org/10.5281/zenodo.25083560) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Sign Language Recognition and Translation for Low-Resource Languages: Challenges and Pathways Forward](https://arxiv.org/abs/2605.12096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Silicon Language: A Robot-Native Knowledge Exchange Framework for Heterogeneous Robots](https://arxiv.org/abs/2610.07650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sim2Radar: Toward Bridging the Radar Sim-to-Real Gap with VLM-Guided Scene Reconstruction](https://arxiv.org/abs/2602.13314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SimCast-S2S: A Computationally Efficient Diffusion Model for Subseasonal Precipitation Forecasting](https://arxiv.org/abs/2608.26594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Similarity-Aware Personalized Federated Learning in Heterogeneous Environments](https://arxiv.org/abs/2609.02241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Simulation-Supervised Foundation Models for Retention Time Prediction in High-Performance Liquid Chromatography beyond Experimental Data Coverage](https://arxiv.org/abs/2609.07531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

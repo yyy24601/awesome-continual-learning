@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Background Bias Assessment and Mitigation in Plant Disease Detection Using EfficientNet-B0 with Image Processing](https://doi.org/10.1109/cspa68262.2026.11517900) | 2026 | 22nd IEEE International Colloquium on Signal Processing &amp;amp;amp; Its Applications (CSPA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Backpropagation as a Nilpotent Linear System](https://arxiv.org/abs/2607.11289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Backstepping-Guided Reinforcement Learning for Wide-Range Saint-Venant Canal Regulation](https://arxiv.org/abs/2608.20089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Battery detection of XRay images using transfer learning](https://doi.org/10.14428/esann/2022.es2022-60) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [bayesgrid: An Open-Source Python Tool for Generating Probabilistic Synthetic Transmission-Distribution Grids Using Bayesian Hierarchical Models](https://arxiv.org/abs/2603.04393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Distance-to-Set Models: from Latent Variable to Latent Projection](https://arxiv.org/abs/2604.10178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian transfer for offline Q-learning with multi-task Gaussian processes](https://arxiv.org/abs/2611.10965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BBOmix: A Tabular Benchmark for Hyperparameter Optimization of Unsupervised Biological Representation Learning](https://arxiv.org/abs/2606.05139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [B-CALM: Bias-Limited Bayesian Borrowing for RCT-Anchored Treatment Effects under Covariate Mismatch](https://arxiv.org/abs/2607.04036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Discovery by Dreaming: Cross-Domain Recombination in Artificial Memory](https://arxiv.org/abs/2607.16256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discrete Bridges for Mutual Information Estimation](https://arxiv.org/abs/2602.08894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discriminant-Preserving Causal Riemannian Alignment for Zero-Calibration Online Motor Imagery Decoding](https://doi.org/10.21203/rs.3.rs-11912618/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Disentangling multispecific antibody function with graph neural networks](https://arxiv.org/abs/2601.23212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentangling Shared and Task-Specific Representations from Multi-Modal Clinical Data](https://arxiv.org/abs/2605.03570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentangling Task Conflicts in Multi-Task LoRA via Orthogonal Gradient Projection](https://arxiv.org/abs/2601.09684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dissecting In-Context Continual Learning Under Passive and Active Non-Stationarity](https://arxiv.org/abs/2612.16519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Distance generalization in transformers: why bother with positional encoding?](https://arxiv.org/abs/2609.11913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling first-principles accuracy into compact machine learning potentials for condensed-phase chemistry](https://doi.org/10.1021/acs.jctc.6c01131) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

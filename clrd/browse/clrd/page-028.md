@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Self-Evolving LLMs via Continual Instruction Tuning](https://arxiv.org/abs/2509.18133) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Self-Organising Memristive Networks as Physical Learning Systems](https://arxiv.org/abs/2509.00747) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Self-Organizing Language](https://arxiv.org/abs/2506.23293) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Semantic-aware Graph-guided Behavior Sequences Generation with Large Language Models for Smart Homes](https://arxiv.org/abs/2508.03484) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -175,6 +174,7 @@
 | [Towards Robust Visual Continual Learning with Multi-Prototype Supervision](https://arxiv.org/abs/2509.16011) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards Safe AI Clinicians: A Comprehensive Study on Large Language Model Jailbreaking in Healthcare](https://arxiv.org/abs/2501.18632) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards Specialized Wireless Networks Using an ML-Driven Radio Interface](https://arxiv.org/abs/2502.20996) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Toward Vision-Language Assistants for Radio Astronomical Source Analysis](https://doi.org/10.1017/s1743921325105085) | 2025 | Proceedings of the International Astronomical Union | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Tower+: Bridging Generality and Translation Specialization in Multilingual LLMs](https://arxiv.org/abs/2506.17080) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Trade-offs in Cross-Domain Generalization of Foundation Model Fine-Tuned for Biometric Applications](https://arxiv.org/abs/2509.14921) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [TRAIL: Joint Inference and Refinement of Knowledge Graphs with Large Language Models](https://arxiv.org/abs/2508.04474) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

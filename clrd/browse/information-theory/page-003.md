@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning 1-Bit LiDAR-based Localization with Auxiliary Objective](https://arxiv.org/abs/2606.27729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning-Driven Channel Representation for Wireless Localization: From Channel Observations to Location Inference](https://arxiv.org/abs/2607.14938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving](https://arxiv.org/abs/2612.02720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Physically Meaningful and Actionable Key Geometries via Multimodal Information Bottlenecks for Molecule--Surface System Discovery](https://arxiv.org/abs/2611.35504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lessons from Skill Development Programs -- Livelihood College of Dhamtari](https://doi.org/10.1007/978-3-031-80829-6_13) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LightSplit: Practical Privacy-Preserving Split Learning via Orthogonal Projections (Full Version)](https://arxiv.org/abs/2605.13265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM as Graph Kernel: Rethinking Message Passing on Text-Rich Graphs](https://arxiv.org/abs/2603.14937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -117,10 +121,8 @@
 | [Steganalysis of Adaptive Covert Collusion in Tool-Using Agent Populations: A Black-Box, Cross-Principal Approach](https://arxiv.org/abs/2608.02698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [STRIDE: Learnable Stepwise Language Feedback for LLM Reasoning](https://arxiv.org/abs/2605.18851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [String-Level Ground Fault Localization for TN-Earthed Three-Phase Photovoltaic Systems](https://arxiv.org/abs/2602.12289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StyleStream: Real-Time Zero-Shot Voice Style Conversion](https://arxiv.org/abs/2602.20113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Superadditivity of Entanglement Distillation with Limited Forward Classical Communication](https://arxiv.org/abs/2611.40660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Support sufficiency as action-sufficient compression: a single-cycle rate-regret formulation](https://arxiv.org/abs/2606.09858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SyncThink: A Training-Free Strategy to Align Inference Termination with Reasoning Saturation](https://arxiv.org/abs/2601.03649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synergistic Information Disentanglement for Omni-modal Slide Representation Learning in Computational Pathology](https://arxiv.org/abs/2609.02118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synergy-Aware Symbol Allocation for Distributed Semantic Communication](https://arxiv.org/abs/2611.00648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SynIB: Informational Bottleneck for Maximizing Synergy in Multimodal Learning](https://arxiv.org/abs/2606.09853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -136,23 +138,21 @@
 | [The Information Bottleneck and the Privacy Funnel are NP-hard](https://arxiv.org/abs/2610.22272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Layer Mystery of VLA: An Information-Theoretical Analysis of VLA Latent Interface](https://arxiv.org/abs/2609.36118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Mathematical Foundation and Optimization Methods of the Core Modules of Multimodal Large Models](https://doi.org/10.54254/2753-8818/2027.ta39198) | 2026 | Theoretical and Natural Science | — | — | Metadata verified | metadata_api |
-| [The Paradox of Outcome Optimization: A Causal Information-Theoretic Bound on Reasoning Shortcuts in LLMs](https://arxiv.org/abs/2606.00674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Posterior-Prior Epistemic Gap: When World Model Imagination Fails to Carry Task-Relevant Signals](https://arxiv.org/abs/2611.14955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Semantic Least-Energy Principle: A Hypothesis for Intelligence](https://arxiv.org/abs/2607.24287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The SIGReg Objective as Variational Free Energy: A Theoretical Active-Inference Account of JEPA World Models](https://arxiv.org/abs/2607.13612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Sufficiency-Conciseness Trade-off in LLM Self-Explanation from an Information Bottleneck Perspective](https://arxiv.org/abs/2602.14002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Sufficiency-Conciseness Trade-off in LLM Self-Explanation from an Information Bottleneck Perspective](https://doi.org/10.63317/4y3jedgirr4b) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The Wittgensteinian Representation Hypothesis: Is Language the Attractor of Multimodal Convergence?](https://arxiv.org/abs/2605.09352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Think, Compress, Answer: Reinforcement Learning for Multimodal Grounding via Reasoning Compression](https://arxiv.org/abs/2610.25640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ThinkFlow: Self-Evolving Probabilistic Latent Memory for Lifelong Conversational Agents](https://arxiv.org/abs/2609.17010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Think with Extra-Image: A Farmland Segmentation Agent Driven by Spatio-Temporal Information Gain](https://arxiv.org/abs/2607.28186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Three Conjectures on Binary Channels for the Doubly Symmetric Binary Source](https://arxiv.org/abs/2609.27991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Three Costs of Amortizing Gaussian Process Inference with Neural Processes](https://arxiv.org/abs/2605.21798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TIBECG: Temporal Information Bottleneck for Lead-Specific Demographic Privacy in ECG Waveform Release](https://arxiv.org/abs/2611.21694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TIB: Sample-wise Tempered Information Bottleneck for Multimodal Attribution beyond Alignment Assumption](https://arxiv.org/abs/2611.12997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Time-TK: A Multi-Offset Temporal Interaction Framework Combining Transformer and Kolmogorov-Arnold Networks for Time Series Forecasting](https://arxiv.org/abs/2602.11190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TOIB: Task-Oriented Orthogonalised Information Bottleneck for Distributed Semantic Communication](https://arxiv.org/abs/2604.11053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TOIB: Task-Oriented Orthogonalised Information Bottleneck for Distributed Semantic Communication](https://doi.org/10.1109/pimrc69400.2026.11711927) | 2026 | IEEE 37th International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ToLL: Topological Layout Learning with Asymmetric Cross-View Structural Distillation for 3D Scene Graph Generation Pretraining](https://arxiv.org/abs/2603.28178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Agentic AI: Task-Oriented Communication for Hierarchical Planning of Long-Horizon Tasks](https://arxiv.org/abs/2601.13685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Toward Agentic AI: Task-Oriented Communication for Hierarchical Planning of Long-Horizon Tasks](https://doi.org/10.1109/icc59461.2026.11587786) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards an Incremental Unified Multimodal Anomaly Detection: Augmenting Multimodal Denoising From an Information Bottleneck Perspective](https://arxiv.org/abs/2603.02629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards A Unified Information Bottleneck Framework for Time Series Explanations](https://arxiv.org/abs/2608.25897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Diverse and Comprehensive Benchmarks for Mutual Information Estimation](https://arxiv.org/abs/2607.03487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

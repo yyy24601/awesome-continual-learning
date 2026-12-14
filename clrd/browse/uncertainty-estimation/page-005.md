@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Post-hoc Calibration in Object Detection without Held-Out Data](https://arxiv.org/abs/2612.01529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Robust Optimization via an Adaptive Mono-Level Gaussian Process Surrogate](https://arxiv.org/abs/2611.22467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Electromagnetic Twin: From Sparse Measurements to Persistent Wireless Intelligence](https://arxiv.org/abs/2609.27895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Elements of Conformal Prediction](https://doi.org/10.1146/annurev-statistics-042925-071657) | 2026 | Annual Review of Statistics and Its Application | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ELMO: An Uncertainty-Aware Simulation-to-Surrogate Workflow for Fast Pedestal Linear-Stability Prediction](https://arxiv.org/abs/2608.28763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Embedding Model-form Uncertainty in Probabilistic Calibration of Digital Twins for Bridges](https://arxiv.org/abs/2609.10171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?](https://arxiv.org/abs/2611.37053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EmoRouter: Adaptive Modality Cascading for Multimodal Emotion Recognition](https://arxiv.org/abs/2611.28960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empirical Bayes 1-bit matrix completion](https://arxiv.org/abs/2605.09509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empirical Bayes Conformal Prediction for Vision and Language Models](https://arxiv.org/abs/2605.23189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [How Uncertainty Estimation Scales with Sampling in Reasoning Models](https://arxiv.org/abs/2603.19118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Wrong Can Your Counterfactual Be? Quantifying Confounding Bias for Continuous Treatments without a Control Group](https://arxiv.org/abs/2603.07438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HSEmotion Team at the 11th ABAW Challenge: Multi-Task Learning and Ambivalence/Hesitancy Video Recognition](https://arxiv.org/abs/2607.12774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Human-Centred Risk Mitigation for AI-Mediated Information Manipulation: A SOCMINT Framework Based on Information Manipulation Sets](https://arxiv.org/abs/2606.09754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hyan: State-Adaptive Hidden Perturbations for Efficient Ensemble Weather Forecasting](https://arxiv.org/abs/2612.05152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HybPriCare-QJM v1.0: An Integrated Geospatial Dataset for Hybrid Primary-Care Network Design and Digital Vulnerability Analysis](https://doi.org/10.5281/zenodo.22232372) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Hybrid Adaptive Kalman Filtering for Data-Efficient Joint Tracking and Classification](https://arxiv.org/abs/2606.02767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Belief Reinforcement Learning for Efficient Coordinated Spatial Exploration](https://arxiv.org/abs/2603.03595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid epistemic uncertainty modeling for open-world gas turbine fault diagnosis based on sine-focal evidential deep learning and scalable prototype learning](https://doi.org/10.1088/1361-6501/aecd11) | 2026 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
-| [Hybrid Neural World Models](https://arxiv.org/abs/2605.28317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

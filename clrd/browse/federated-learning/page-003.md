@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedVAR: Prototype-Aligned Federated Framework for Video Anomaly Recognition](https://doi.org/10.1016/j.future.2026.108745) | 2027 | Future Generation Computer Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Semantic Communication for the Internet of Underwater Things: Architectures, Applications, Challenges, and Future Directions](https://doi.org/10.1016/j.adhoc.2026.104432) | 2027 | Ad Hoc Networks | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Model Fusion-based Personalized Federated Learning for Maritime Internet of Things Intelligent Intrusion Detection](https://doi.org/10.1016/j.engappai.2026.116837) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | metadata_api |
+| [Adaptive personalized federated learning method based on layer awareness](https://doi.org/10.1016/j.future.2026.108950) | 2026 | Future Generation Computer Systems | C | — | Metadata verified | metadata_api |
 | [AI-driven Intrusion Detection for UAV in Smart Urban Ecosystems: A Comprehensive Survey](https://doi.org/10.1016/j.comcom.2026.108435) | 2026 | Computer Communications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ARMOR: Adaptive Resilience Against Model Poisoning Attacks in Continual Federated Learning for Mobile Indoor Localization](https://doi.org/10.1016/j.pmcj.2026.102209) | 2026 | Pervasive and Mobile Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Robust Framework for Secure Cardiovascular Risk Prediction: An Architectural Case Study of Differentially Private Federated Learning](https://doi.org/10.1007/s12083-026-02265-z) | 2026 | Peer-to-Peer Networking and Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Bikelution: Federated Gradient-Boosting for Scalable Shared Micro-Mobility Demand Forecasting](https://arxiv.org/abs/2602.20671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bi-level Heterogeneous Learning for Time Series Foundation Models: A Federated Learning Approach](https://arxiv.org/abs/2604.06727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BlackCATT: Black-box Collusion Aware Traitor Tracing in Federated Learning](https://arxiv.org/abs/2602.12138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BlazeFL: Fast and Deterministic Federated Learning Simulation](https://arxiv.org/abs/2604.03606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BLEND: Balancing Personalization vs. Generalization in Federated Vision-Language Models](https://arxiv.org/abs/2610.12907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Blind Transpiler: An open-source library for universally blind and homomorphic quantum computations](https://arxiv.org/abs/2607.17131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Blockchain-Enabled Artificial Intelligence and AI Agents for Secure Data Sharing and Cybersecurity Applications](https://doi.org/10.18535/ijsrm/v14i08.ec03) | 2026 | International Journal of Scientific Research and Management (IJSRM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
