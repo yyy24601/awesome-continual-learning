@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Achieving a Better Stability-Plasticity Trade-off via Auxiliary Networks in Continual Learning](https://openaccess.thecvf.com/content/CVPR2023/html/Kim_Achieving_a_Better_Stability-Plasticity_Trade-Off_via_Auxiliary_Networks_in_Continual_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Active Neural Mapping](https://openaccess.thecvf.com/content/ICCV2023/html/Yan_Active_Neural_Mapping_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [A Data-Free Approach to Mitigate Catastrophic Forgetting in Federated Class Incremental Learning for Vision Tasks](https://proceedings.neurips.cc/paper_files/paper/2023/hash/d160ea01902c33e30660851dfbac5980-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [A Definition of Continual Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/9d8cf1247786d6dfeefeeb53b8b5f6d7-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Aging with GRACE: Lifelong Model Editing with Discrete Key-Value Adaptors](https://proceedings.neurips.cc/paper_files/paper/2023/hash/95b6e2ff961580e03c0a662a63a71812-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Analyzing and Reducing the Performance Gap in Cross-Lingual Transfer with Fine-tuning Slow and Fast](https://arxiv.org/abs/2305.11449) | 2023 | ACL | A | A&#42; | Metadata verified | curated_label |
 | [A Neural Span-Based Continual Named Entity Recognition Model](https://doi.org/10.1609/aaai.v37i11.26638) | 2023 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Probabilistic Framework for Lifelong Test-Time Adaptation](https://openaccess.thecvf.com/content/CVPR2023/html/Brahma_A_Probabilistic_Framework_for_Lifelong_Test-Time_Adaptation_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -199,8 +204,3 @@
 | [CoMPS: Continual Meta Policy Search](https://arxiv.org/abs/2112.04467) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Constrained Few-shot Class-incremental Learning](https://openaccess.thecvf.com/content/CVPR2022/html/Hersche_Constrained_Few-Shot_Class-Incremental_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [ConTinTin: Continual Learning from Task Instructions](https://arxiv.org/abs/2203.08512) | 2022 | ACL | A | A&#42; | Metadata verified | curated_label |
-| [Continual Federated Learning Based on Knowledge Distillation](https://doi.org/10.24963/ijcai.2022/303) | 2022 | IJCAI | B | A&#42; | Metadata verified | metadata_api |
-| [Continual Few-shot Relation Learning via Embedding Space Regularization and Data Augmentation](https://arxiv.org/abs/2203.02135) | 2022 | ACL | A | A&#42; | Metadata verified | curated_label |
-| [Continual learning: a feature extraction formalization, an efficient algorithm, and fundamental obstructions](https://proceedings.neurips.cc/paper_files/paper/2022/hash/b63a24a1832bd14fa945c71f535c0095-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual Learning for Visual Search with Backward Consistent Feature Embedding](https://openaccess.thecvf.com/content/CVPR2022/html/Wan_Continual_Learning_for_Visual_Search_With_Backward_Consistent_Feature_Embedding_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Continual Learning In Environments With Polynomial Mixing Times](https://proceedings.neurips.cc/paper_files/paper/2022/hash/89c61fce5a8b73871d1c4073f486b134-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

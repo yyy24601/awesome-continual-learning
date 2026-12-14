@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Compass-Embedding v4: Robust Contrastive Learning for Multilingual E-commerce Embeddings](https://arxiv.org/abs/2601.11565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Compensating Distribution Drifts in Class-incremental Learning of Pre-trained Vision Transformers](https://arxiv.org/abs/2511.09926) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Complementary Learning System Empowers Online Continual Learning of Vehicle Motion Forecasting in Smart Cities](https://arxiv.org/abs/2508.19597) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Completely Weakly Supervised Class-Incremental Learning for Semantic Segmentation](https://arxiv.org/abs/2505.10781) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Composition-Incremental Learning for Compositional Generalization](https://arxiv.org/abs/2511.09082) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -151,6 +149,7 @@
 | [Distributed Gossip-GAN for Low-overhead CSI Feedback Training in FDD mMIMO-OFDM Systems](https://arxiv.org/abs/2509.10490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Distributed Log-driven Anomaly Detection System based on Evolving Decision Making](https://arxiv.org/abs/2504.02322) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Distribution-aware Forgetting Compensation for Exemplar-Free Lifelong Person Re-identification](https://arxiv.org/abs/2504.15041) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Divide and Conquer: Static-Dynamic Collaboration for Few-Shot Class-Incremental Learning](https://doi.org/10.1145/3731715.3733310) | 2025 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DNN-Powered MLOps Pipeline Optimization for Large Language Models: A Framework for Automated Deployment and Resource Management](https://arxiv.org/abs/2501.14802) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Does Learning Mathematical Problem-Solving Generalize to Broader Reasoning?](https://arxiv.org/abs/2507.04391) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Does Prior Data Matter? Exploring Joint Training in the Context of Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2503.10003) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -162,6 +161,7 @@
 | [Domain Generalization via Discrete Codebook Learning](https://arxiv.org/abs/2504.06572) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Domain-Incremental Semantic Segmentation for Autonomous Driving under Adverse Driving Conditions](https://arxiv.org/abs/2501.05246) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Domain-incremental White Blood Cell Classification with Privacy-aware Continual Learning](https://arxiv.org/abs/2503.19819) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Don&#x27;t Look Back in Anger: MAGIC Net for Streaming Continual Learning with Temporal Dependence](https://doi.org/10.1109/bigdata66926.2025.11401614) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DPFormer: Dynamic Prompt Transformer for Continual Learning](https://arxiv.org/abs/2506.07414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DRAE: Dynamic Retrieval-Augmented Expert Networks for Lifelong Learning and Task Adaptation in Robotics](https://arxiv.org/abs/2507.04661) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Drift-aware Collaborative Assistance Mixture of Experts for Heterogeneous Multistream Learning](https://arxiv.org/abs/2508.01598) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

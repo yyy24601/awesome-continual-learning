@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Causal Inference via Style Transfer for Out-of-distribution Generalisation](https://doi.org/10.1145/3580305.3599270) | 2023 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [NICO++: Towards Better Benchmarking for Domain Generalization](https://openaccess.thecvf.com/content/CVPR2023/html/Zhang_NICO_Towards_Better_Benchmarking_for_Domain_Generalization_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [PromptStyler: Prompt-driven Style Generation for Source-free Domain Generalization](https://openaccess.thecvf.com/content/ICCV2023/html/Cho_PromptStyler_Prompt-driven_Style_Generation_for_Source-free_Domain_Generalization_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Cross-Domain Ensemble Distillation for Domain Generalization](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/4593_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Diverse weight averaging for out-of-distribution generalization](https://proceedings.neurips.cc/paper_files/paper/2022/hash/46108d807b50ad4144eb353b5d0e8851-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -31,6 +33,7 @@
 | [A hybrid dual-augmentation constraint framework for single-source domain generalization in medical image segmentation](https://doi.org/10.1016/j.patcog.2025.112082) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [bi-modal textual prompt learning for vision-language models in remote sensing](https://doi.org/10.1109/icassp55912.2026.11461955) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-modal domain generalization for intelligent fault diagnosis across heterogeneously instrumented machines](https://doi.org/10.1016/j.aei.2026.105501) | 2026 | Advanced Engineering Informatics | B | — | Metadata verified | metadata_api |
+| [Dementia Etiology Diagnosis via Collaborative Meta Knowledge Enhancement](https://doi.org/10.1109/tmi.2026.3727981) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Domain-generalizable Face Anti-Spoofing with Patch-based Multi-tasking and Artifact Pattern Conversion](https://doi.org/10.1016/j.patcog.2026.113640) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generalizable speech deepfake detection via meta-learned LoRA](https://doi.org/10.1109/icassp55912.2026.11463170) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GeoDINO: A Unified Geometry-Aware Framework for Multimodal Remote Sensing Semantic Segmentation Across Domains](https://doi.org/10.1109/tgrs.2026.3755058) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Collaborative AI agents uncover compact symbolic patterns in human behaviour](https://arxiv.org/abs/2612.01742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Collaborative Temporal Feature Generation via Critic-Free Reinforcement Learning for Cross-User Sensor-Based Activity Recognition](https://arxiv.org/abs/2603.16043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Color Fundus Photography Analysis: Co-evolution of Data, Preprocessing, and Modeling toward Multimodal AI](https://arxiv.org/abs/2607.23972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Common Principal Component Networks for Domain Generalization](https://arxiv.org/abs/2605.05136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient Federated Domain Generalization in Edge Networks via Dynamic Prototype Regulation](https://arxiv.org/abs/2610.25810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Community Driving-Safety Deterioration as a Push Factor for Public Endorsement of AI Driving Capability](https://arxiv.org/abs/2604.04775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

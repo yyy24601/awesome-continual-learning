@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DGCPath: Distribution-Aware Generative Contrastive Framework for Self-supervised Path Representation Learning -- Extended Version](https://arxiv.org/abs/2609.07316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diamond transports in quadratic-form and distorted optimal transport](https://arxiv.org/abs/2607.22589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiability and Convexity of the Solution Maps for Fully Non-linear Parabolic HJB Equations](https://arxiv.org/abs/2610.35476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Differentiable Systematic Resampling for Variational Sequential Monte Carlo](https://arxiv.org/abs/2610.12094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -17,7 +18,7 @@
 | [Directly Maximizing On-policy Expected Accepted Length for Speculative Decoding](https://arxiv.org/abs/2611.31256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discontinuities in optimal transport between nonconvex domains](https://arxiv.org/abs/2611.03950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DISCOVER: A Solver for Distributional Counterfactual Explanations](https://arxiv.org/abs/2603.16436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discovering new photovoltaics using optimal transport theory](https://arxiv.org/abs/2602.22036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discovering new photovoltaics using optimal transport theory](https://doi.org/10.1039/d6fd00016a) | 2026 | Faraday Discussions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Discovering Sparse Counterfactual Factors via Latent Adjustment for Survey-based Community Intervention](https://arxiv.org/abs/2605.04460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discovery of a Barred-Spiral Galaxy at $z_{spec}$ = 3.16 I: Bar Identification and Properties](https://doi.org/10.3847/1538-4357/ae8023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Discrete Einstein metrics on unicyclic graphs](https://arxiv.org/abs/2607.14748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -39,12 +40,11 @@
 | [Distributional Process Reward Models: Calibrated Prediction of Future Rewards via Conditional Optimal Transport](https://arxiv.org/abs/2605.06785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributional Reward Calibration and Budget-Neutral Credit Assignment for Multimodal RLVR](https://arxiv.org/abs/2610.40250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distribution Steering via Sliced Optimal Transport Control](https://arxiv.org/abs/2608.12828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Divide-Prompt-Refine: a Training-Free, Structure-Aware Framework for Biomedical Abstract Generation](https://arxiv.org/abs/2605.20628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Divide-Prompt-Refine: a Training-Free, Structure-Aware Framework for Biomedical Abstract Generation](https://doi.org/10.18653/v1/2026.bionlp-1.64) | 2026 | BioNLP | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DMD-augmented Unpaired Neural Schrödinger Bridge for Ultra-Low Field MRI Enhancement](https://arxiv.org/abs/2603.03769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DMGD: Train-Free Dataset Distillation with Semantic-Distribution Matching in Diffusion Models](https://arxiv.org/abs/2605.03877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does Agreement with Clonal Fate Measure Inferred Cell Dynamics?](https://arxiv.org/abs/2611.36326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Feature Attributions Need Generative Flows? A Theoretical and Empirical Reality Check](https://arxiv.org/abs/2611.36030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Elastic Transform: Bayesian Function Registration for High-Dimensional Scientific Data](https://doi.org/10.1109/tpami.2026.3733393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Don&#x27;t Miss the Forest for the Trees: Zero-Shot Skeleton Action Recognition with Hyperbolic Hierarchical Semantic Prototypes](https://arxiv.org/abs/2611.31877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do We Really Need Multimodal Emotion Language Models Larger Than 1B Parameters?](https://arxiv.org/abs/2607.12787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DQE-CIR: Distinctive Query Embeddings through Learnable Attribute Weights and Target Relative Negative Sampling in Composed Image Retrieval](https://arxiv.org/abs/2603.04037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

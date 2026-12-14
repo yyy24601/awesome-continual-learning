@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Thermodynamics of Reinforcement Learning Curricula](https://arxiv.org/abs/2603.12324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The role of class encoding in neural collapse](https://arxiv.org/abs/2606.00344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Role of Weight Decay in Training Data Reconstruction from Feature-Learning Networks](https://arxiv.org/abs/2612.09583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Rules-and-Facts Model for Simultaneous Generalization and Memorization in Neural Networks](https://arxiv.org/abs/2603.25579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,6 +194,7 @@
 | [Efficient Neural Architectures for Real-Time ECG Interpretation on Limited Hardware](https://doi.org/10.1109/bigdata66926.2025.11402097) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ICARE: cross-domain text classification with incremental class-aware representation and distillation learning](https://doi.org/10.1007/s13042-025-02572-6) | 2025 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A General Framework for Generative Self-supervised Learning in Non-invasive Estimation of Physiological Parameters Using Photoplethysmography](https://doi.org/10.1016/j.bspc.2024.106788) | 2024 | Biomedical Signal Processing and Control | — | — | Metadata verified | metadata_api |
+| [Deep Image Clustering Based on Curriculum Learning and Density Information](https://doi.org/10.1145/3652583.3658081) | 2024 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DINOv2: Learning Robust Visual Features without Supervision](https://arxiv.org/abs/2304.07193) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prevalence of Neural Collapse during the Terminal Phase of Deep Learning Training](https://doi.org/10.1073/pnas.2015509117) | 2020 | Proceedings of the National Academy of Sciences | — | — | Metadata verified | metadata_api |
 | [VideoBERT: A Joint Model for Video and Language Representation Learning](https://arxiv.org/abs/1904.01766) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

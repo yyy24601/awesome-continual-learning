@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Fast and principled equation discovery from chaos to climate](https://arxiv.org/abs/2604.11929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast undersampled dynamic MRI reconstruction using explicit representation learning with Gaussian splatting](https://arxiv.org/abs/2603.21980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FaultXformer: A Transformer-Encoder Based Fault Classification and Location Identification model in PMU-Integrated Active Electrical Distribution System](https://arxiv.org/abs/2602.24254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FDAM: A Frequency-Direction-Aware Multi-Task Framework for Pavement Crack Grid Localization](https://arxiv.org/abs/2611.19089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Identifiability of Potentially Degenerate Gaussian Mixture Models With Piecewise Affine Mixing](https://arxiv.org/abs/2604.13218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifiable Multimodal Causal Representation Learning under Partial Latent Sharing](https://arxiv.org/abs/2605.19135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identify then Realize: Contrastive Learning of Latent Port-Hamiltonian Dynamics from Partial Observations](https://arxiv.org/abs/2605.16682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Identity-Aware U-Net: Fine-grained Cell Segmentation via Identity-Aware Representation Learning](https://arxiv.org/abs/2604.09702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

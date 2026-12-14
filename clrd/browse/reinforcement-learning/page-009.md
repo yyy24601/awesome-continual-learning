@@ -4,10 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [LLaDA2.1: Speeding Up Text Diffusion via Token Editing](https://arxiv.org/abs/2602.08676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Llama-3.1-FoundationAI-SecurityLLM-Reasoning-8B Technical Report](https://arxiv.org/abs/2601.21051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM-assisted Semantic Option Discovery for Facilitating Adaptive Deep Reinforcement Learning](https://arxiv.org/abs/2603.01488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM-Enhanced Deep Reinforcement Learning with Human-in-the-Loop Calibration for Real-Time Optimal Power Flow](https://arxiv.org/abs/2611.15003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM-Enhanced Reinforcement Learning for Long-Term User Satisfaction in Interactive Recommendation](https://doi.org/10.1007/978-981-92-0363-5_28) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM-Enhanced Reinforcement Learning for Time Series Anomaly Detection](https://arxiv.org/abs/2601.02511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM-Guided Decentralized Exploration with Self-Organizing Robot Teams](https://arxiv.org/abs/2603.04762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +200,7 @@
 | [One Ring to Rule Them All: Unifying Group-Based RL via Dynamic Power-Mean Geometry](https://arxiv.org/abs/2601.22521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Sample to Rule Them All: Extreme Data Efficiency in Multidiscipline Reasoning with Reinforcement Learning](https://arxiv.org/abs/2601.03111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-Step Bellman Alignment Enables Provably Efficient Transfer in Online RL](https://arxiv.org/abs/2601.21924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Action-Stacking Improves Reinforcement Learning Performance for Air Traffic Control](https://doi.org/10.2514/6.2026-2746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Adaptive Reinforcement Learning with Echo State Networks for Non-Stationary Dynamics](https://arxiv.org/abs/2602.06326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Causal Kalman Filtering for Stable and Effective Policy Optimization](https://arxiv.org/abs/2602.10609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Finetuning Decision Transformers with Pure RL Gradients](https://arxiv.org/abs/2601.00167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

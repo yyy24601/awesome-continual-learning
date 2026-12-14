@@ -123,7 +123,7 @@
 | [Disentangling Dynamical Systems: Causal Representation Learning Meets Local Sparse Attention](https://arxiv.org/abs/2603.14483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling Model and Human Data Uncertainty in Apparent Facial Age Estimation](https://arxiv.org/abs/2607.16378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distractor-Robust Reinforcement Learning via Variational Bisimulation](https://arxiv.org/abs/2611.34641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributionally Robust Control via Stein Variational Inference for Contact-Rich Manipulation](https://arxiv.org/abs/2605.19029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributionally Robust Control via Stein Variational Inference for Contact-Rich Manipulation](https://doi.org/10.15607/rss.2026.xxii.061) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DnNP: Denoising Input Uncertainty in Neural Processes](https://arxiv.org/abs/2611.14424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DP-Splat: Bayesian Nonparametric Complexity Control for Gaussian Splatting](https://arxiv.org/abs/2607.10912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DRL-Based Antenna Position Optimization For MA-Assisted OTFS System Under Imperfect CSI](https://doi.org/10.1109/lcomm.2026.3688633) | 2026 | IEEE Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

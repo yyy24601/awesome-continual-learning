@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Streaming Continual Learning for Unified Adaptive Intelligence in Dynamic Environments](https://arxiv.org/abs/2603.01695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Streaming Hierarchical Inference with Tabular Foundation Models](https://arxiv.org/abs/2609.07956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Stress-testing Alignment Midtraining](https://arxiv.org/abs/2609.20412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Strong relaxed dynamics in stochastic control](https://arxiv.org/abs/2611.10590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [StructAlign: Structured Cross-Modal Alignment for Continual Text-to-Video Retrieval](https://arxiv.org/abs/2601.20597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +202,5 @@
 | [Unified Factored Representations Resist Catastrophic Forgetting](https://arxiv.org/abs/2611.11020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Unified Gradient Projection: Language-Balanced Continual Learning for Multilingual Low-Resource ASR](https://arxiv.org/abs/2607.11163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [UniMem: Complementary Episodic-to-Parametric Memory for Boundary-Agnostic Task Streams](https://arxiv.org/abs/2607.26017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Unipolar Neuron Networks Trained by Recirculation for Reward-Based Continual Learning](https://arxiv.org/abs/2611.14153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [UniSkill: Learning Actor-Aligned Skill Proposals for an Evolving Policy](https://arxiv.org/abs/2610.10164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

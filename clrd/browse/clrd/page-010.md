@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PromptDSI: Prompt-based Rehearsal-free Continual Learning for Document Retrieval](https://arxiv.org/abs/2406.12593) | 2025 | ECML PKDD | B | A | Metadata verified | curated_label |
+| [RankAdaptor: Hierarchical Rank Allocation for Efficient Fine-Tuning Pruned LLMs via Performance Model](https://doi.org/10.18653/v1/2025.findings-naacl.321) | 2025 | NAACL | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Rehearsal with Auxiliary-Informed Sampling for Audio Deepfake Detection](https://doi.org/10.21437/interspeech.2025-2298) | 2025 | INTERSPEECH | B | A | Metadata verified | curated_label |
+| [Sparse-FCL: Sparse Federated Continual Learning for Evolving Mobile Edge Computing Environments](https://doi.org/10.1109/tsc.2025.3583174) | 2025 | IEEE Transactions on Services Computing | A | — | Metadata verified | metadata_api |
+| [Unsupervised Video Continual Learning via Non-Parametric Deep Embedded Clustering](https://arxiv.org/abs/2508.21773) | 2025 | BMVC | C | A | Metadata verified | curated_label |
+| [Weight Factorization and Centralization for Continual Learning in Speech Recognition](https://doi.org/10.21437/interspeech.2025-1701) | 2025 | INTERSPEECH | B | A | Metadata verified | curated_label |
 | [Continual Unsupervised Generative Modeling](https://ieeexplore.ieee.org/document/10977656) | 2025 | TPAMI | A | — | Candidate | curated_label |
 | [(ECML-PKDD) ChordPrompt: Orchestrating Cross-Modal Prompt Synergy for Multi-Domain Incremental Learning in CLIP](https://arxiv.org/abs/2506.19608) | 2025 | ECML PKDD | B | A | Conflict | curated_label |
 | [Mutual-pairing Data Augmentation for Fewshot Continual Relation Extraction](https://aclanthology.org/2025.naacl-long.205.pdf) | 2025 | NAACL | B | A | Candidate | curated_label |
@@ -151,6 +157,7 @@
 | [CRoSS: A Continual Robotic Simulation Suite for Scalable Reinforcement Learning with High Task Diversity and Realistic Physics Simulation](https://doi.org/10.1109/ijcnn69854.2026.11729562) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Modal Knowledge Distillation for Speech Large Language Models](https://doi.org/10.1109/icassp55912.2026.11464272) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
 | [DELNet: Continuous All-in-One Weather Removal via Dynamic Expert Library](https://doi.org/10.1109/icassp55912.2026.11463538) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DistilMOS: Layer-Wise Self-Distillation For Self-Supervised Learning Model-Based MOS Prediction](https://doi.org/10.1109/icassp55912.2026.11464858) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Geodesic-SVDD Latent Mixup for One-Shot Distributed Tabular Learning](https://doi.org/10.1109/ijcnn69854.2026.11728825) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Incremental mixture of experts: Continual learning for object detection in forestry scenarios](https://doi.org/10.1016/j.patcog.2025.113001) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Inverse-Hessian Regularization for Continual Learning in ASR](https://doi.org/10.1109/icassp55912.2026.11461503) | 2026 | ICASSP | B | — | Metadata verified | curated_label |
@@ -197,10 +204,3 @@
 | [Cross-Domain Continual Learning via CLAMP](https://doi.org/10.1016/j.ins.2024.120813) | 2024 | Information Sciences | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dynamic Environment Responsive Online Meta-Learning with Fairness Awareness](https://doi.org/10.1145/3648684) | 2024 | ACM Transactions on Knowledge Discovery from Data | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dynamic Recognition of Speakers for Consent Management by Contrastive Embedding Replay](https://doi.org/10.1109/tnnls.2023.3317493) | 2024 | TNNLS | B | — | Metadata verified | metadata_api |
-| [FCIL-MSN: A Federated Class-Incremental Learning Method for Multisatellite Networks](https://doi.org/10.1109/tgrs.2024.3406817) | 2024 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | metadata_api |
-| [FusDom: Combining in-Domain and Out-of-Domain Knowledge for Continuous Self-Supervised Learning](https://doi.org/10.1109/icassp48485.2024.10448147) | 2024 | ICASSP | B | — | Metadata verified | metadata_api |
-| [GLIDE-RL: Grounded Language Instruction through DEmonstration in RL](https://doi.org/10.65109/jspm5155) | 2024 | International Joint Conference on Autonomous Agents and Multiagent Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Improving Continual Learning of Acoustic Scene Classification via Mutual Information Optimization](https://doi.org/10.1109/icassp48485.2024.10446846) | 2024 | ICASSP | B | — | Metadata verified | metadata_api |
-| [InfRS: Incremental Few-Shot Object Detection in Remote Sensing Images](https://doi.org/10.1109/tgrs.2024.3475482) | 2024 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning a Low-Rank Feature Representation: Achieving Better Trade-Off between Stability and Plasticity in Continual Learning](https://arxiv.org/abs/2312.08740) | 2024 | ICASSP | B | — | Metadata verified | curated_label |
-| [Mask and Compress: Efficient Skeleton-based Action Recognition in Continual Learning](https://arxiv.org/abs/2407.01397) | 2024 | ICPR | C | B | Metadata verified | curated_label |

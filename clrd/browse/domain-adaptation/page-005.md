@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [H2LooP Telecom Model v1: From Telecom Comprehension to Autonomous Issue and PR Resolution](https://arxiv.org/abs/2609.22241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HADUA: Hierarchical Attention and Dynamic Uniform Alignment for Robust Cross-Subject Emotion Recognition](https://arxiv.org/abs/2601.21488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Haiku to Opus in Just 10 bits: LLMs Unlock Large Compression Gains](https://arxiv.org/abs/2604.02343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hallucinations and Truth: A Comprehensive Accuracy Evaluation of RAG, LoRA and DoRA](https://doi.org/10.1109/flics70075.2026.11621926) | 2026 | 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -204,3 +203,4 @@
 | [Move What Matters: Parameter-Efficient Domain Adaptation via Optimal Transport Flow for Collaborative Perception](https://arxiv.org/abs/2602.11565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Moving beyond spatial and random cross-validation in environmental modelling: a call for prediction-domain adaptive evaluation](https://arxiv.org/abs/2605.13689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multiaccuracy as an Error Benchmark for Learning with Distribution Shift](https://arxiv.org/abs/2611.19701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MultiCover: Cross-Cultural and Cross-Instrumental Music Cover Generation](https://arxiv.org/abs/2612.13366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

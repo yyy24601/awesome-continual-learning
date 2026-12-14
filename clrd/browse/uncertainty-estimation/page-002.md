@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Agentic multi-fidelity learning of quasiparticle and excitonic properties](https://arxiv.org/abs/2606.07836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aggregation of Statistical Evidence under Exchangeability](https://arxiv.org/abs/2607.15823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aging gracefully? Reliability profiling and temporal forensics of frozen and adapted text classifiers](https://doi.org/10.1016/j.array.2026.101561) | 2026 | Array | — | — | Metadata verified | metadata_api |
 | [A Graph Neural Network--Guided Genetic Algorithm for Physical Internet Supply Chain Optimization under Cost Uncertainty](https://doi.org/10.1109/sscet69323.2026.11735531) | 2026 | Southeast Symposium on Contemporary Engineering Topics (SSCET) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Agreement in Representation Space for Open-Ended Self-Consistency](https://arxiv.org/abs/2606.12003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Breaking Diversity Collapse in Spiking Pseudo-Ensembles for Efficient OOD Detection in Remote Sensing](https://arxiv.org/abs/2608.01090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking the Prototype Bias Loop: Confidence-Aware Federated Contrastive Learning for Highly Imbalanced Clients](https://arxiv.org/abs/2603.03007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Conformal Prediction and Scenario Optimization: Discarded Constraints and Modular Risk Allocation](https://arxiv.org/abs/2603.19396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging Predictive Uncertainty and Safe Action: Sample-Conditioned Differentiable Planning for Autonomous Driving](https://arxiv.org/abs/2606.03296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BSN-VII: Photometric Light Curve Study of Three Cool, Large-Amplitude, Low Mass, W-Subtype Contact Binaries](https://doi.org/10.1088/1538-3873/ae98b4) | 2026 | Publications of the Astronomical Society of the Pacific | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

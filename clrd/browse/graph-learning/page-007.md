@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Graph Learning with Spectral Connectivity Priors for Scarce Data](https://arxiv.org/abs/2609.27278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Mamba Operator: A Latent Simulator for Interacting Particle Systems](https://arxiv.org/abs/2606.09432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphMAR: Geometry-Aware Graph Learning Framework for Spatially Adaptive CT Metal Artifact Reduction](https://arxiv.org/abs/2605.17343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphMAS: A Systematic Benchmark of Multi-Agent Coordination for Graph Learning](https://arxiv.org/abs/2609.39777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Improving Spatial Allocation for Energy System Coupling with Graph Neural Networks](https://arxiv.org/abs/2602.22249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incident-Guided Spatiotemporal Traffic Forecasting](https://arxiv.org/abs/2602.02528) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Including Node Textual Metadata in Laplacian-constrained Gaussian Graphical Models](https://arxiv.org/abs/2602.15920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [In-Context Residual Calibration for Uncertainty Quantification of Energy Time Series over Graphs](https://arxiv.org/abs/2606.31804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

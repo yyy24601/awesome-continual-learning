@@ -39,7 +39,7 @@
 | [Distributed Dynamic Invariant Causal Prediction in Environmental Time Series](https://arxiv.org/abs/2603.02902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributed Hierarchical Temporal Memory with Shared Associative Memory for Cross-Entity Preemptive Warning](https://arxiv.org/abs/2606.31789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributed Model-Free Turbine Repositioning for Wake Overlap Minimization in Floating Offshore Wind Farms](https://arxiv.org/abs/2610.08646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributed Online Convex Optimization with Nonseparable Costs and Constraints](https://arxiv.org/abs/2602.10452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributed Online Convex Optimization with Nonseparable Costs and Constraints](https://doi.org/10.1109/lcsys.2026.3696347) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distributed Online Learning for Time-Critical Communication in 6G Industrial Subnetworks](https://arxiv.org/abs/2605.06437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributed online learning with growing dimensions for stochastic large regression](https://arxiv.org/abs/2610.39197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributionally Robust Listwise Preference Optimization](https://arxiv.org/abs/2607.01715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Biomed-DPT: Dual Modality Prompt Tuning for Biomedical Vision-Language Models](https://arxiv.org/abs/2505.05189) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Black-Box Time-Series Domain Adaptation via Cross-Prompt Foundation Models](https://arxiv.org/abs/2510.00487) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BlendCLIP: Bridging Synthetic and Real Domains for Zero-Shot 3D Object Classification with Multimodal Pretraining](https://arxiv.org/abs/2510.18244) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bluetooth Fingerprint Identification Under Domain Shift Through Transient Phase Derivative](https://arxiv.org/abs/2510.09940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -149,6 +148,7 @@
 | [Detecting Malicious Intents in Smart Contracts with Pre-trained Programming Language Models](https://arxiv.org/abs/2508.20086) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detecting Proxy Gaming in RL and LLM Alignment via Evaluator Stress Tests](https://arxiv.org/abs/2507.05619) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Detecting PTSD in Clinical Interviews: A Comparative Analysis of NLP Methods and Large Language Models](https://arxiv.org/abs/2504.01216) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Device Invariance using Domain Adaptation on Acoustic Scene Classification](https://doi.org/10.1109/icei68356.2025.11603720) | 2025 | IEEE Conference on Engineering Informatics (ICEI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DExNet: Combining Observations of Domain Adapted Critics for Leaf Disease Classification with Limited Data](https://arxiv.org/abs/2506.18173) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [D-GAP: Improving Out-of-Domain Robustness via Dataset-Agnostic and Gradient-Guided Augmentation in Frequency and Pixel Spaces](https://arxiv.org/abs/2511.11286) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DGSense: A Domain Generalization Framework for Wireless Sensing](https://arxiv.org/abs/2502.08155) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

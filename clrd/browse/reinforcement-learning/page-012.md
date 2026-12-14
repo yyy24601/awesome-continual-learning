@@ -4,10 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Safe Multi-Agent Deep Reinforcement Learning for Privacy-Aware Edge-Device Collaborative DNN Inference](https://arxiv.org/abs/2603.00129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SAFE-QAQ: End-to-End Slow-Thinking Audio-Text Fraud Detection via Reinforcement Learning](https://arxiv.org/abs/2601.01392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safe Reinforcement Learning Beyond Baseline Control: A Hierarchical Framework for Space Triangle Tethered Formation System](https://arxiv.org/abs/2601.04957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Safe Reinforcement Learning for Multi-Turn Clinical Agents: When Dense Rewards Beat Outcome Rewards](https://arxiv.org/abs/2611.12728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safe Reinforcement Learning via Recovery-based Shielding with Gaussian Process Dynamics Models](https://doi.org/10.65109/eahu8566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safe Reinforcement Learning with Hard Constraints: Policy Gradient Methods with Intersample Guarantees](https://arxiv.org/abs/2611.21987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SaFeR: Safety-Critical Scenario Generation for Autonomous Driving Test via Feasibility-Constrained Token Resampling](https://arxiv.org/abs/2603.04071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +200,7 @@
 | [SuperGlance: Driving at a Glance with a Vision-Language Model](https://arxiv.org/abs/2611.19138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Supplemental Materials for: Multi-agent reinforcement learning in a quantum evolutionary game for low-carbon building decisions](https://doi.org/10.5281/zenodo.25080612) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Support-Constrained Offline Policy Improvement for Pediatric ECMO from Limited Clinical Data](https://arxiv.org/abs/2611.17134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Surgical Post-Training: Proximal On-Policy Distillation for Reasoning with Knowledge Retention](https://arxiv.org/abs/2603.01683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Surrogate Ensemble in Expensive Multi-Objective Optimization via Deep Q-Learning](https://arxiv.org/abs/2602.00540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Survival Dynamics of Neural and Programmatic Policies in Evolutionary Reinforcement Learning](https://arxiv.org/abs/2601.04365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SuS: Strategy-aware Surprise for Intrinsic Exploration](https://arxiv.org/abs/2601.10349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

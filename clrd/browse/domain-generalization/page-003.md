@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Common Principal Component Networks for Domain Generalization](https://arxiv.org/abs/2605.05136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Communication-Efficient Federated Domain Generalization in Edge Networks via Dynamic Prototype Regulation](https://arxiv.org/abs/2610.25810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Community Driving-Safety Deterioration as a Push Factor for Public Endorsement of AI Driving Capability](https://arxiv.org/abs/2604.04775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Commutative topological algebras on translation-invariant reproducing kernel Hilbert spaces](https://doi.org/10.1007/s11785-026-02063-8) | 2026 | Complex Analysis and Operator Theory | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Compositional Semantic Communication for Physical AI: Category Theory Meets Game Theory](https://arxiv.org/abs/2607.18115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compositional Zero-Shot Recognition based on Tangent Space Disentanglement for Composite Modulation Signals](https://arxiv.org/abs/2607.13463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -53,12 +56,9 @@
 | [Deep learning-powered digital image forensics: techniques, challenges, and emerging trends](https://doi.org/10.1049/pbse031e_ch7) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Deep Neural Networks Training Efficiency: Does Grokking Modify its Dynamics?](https://arxiv.org/abs/2611.18396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Reinforcement Learning for Spacecraft Attitude Control During Atmospheric Re-Entry](https://arxiv.org/abs/2606.31291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dementia Etiology Diagnosis via Collaborative Meta Knowledge Enhancement](https://arxiv.org/abs/2607.22770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DemoPSD: Disagreement-Modulated Policy Self-Distillation](https://arxiv.org/abs/2607.02502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DependencyAI: Detecting AI Generated Text through Dependency Parsing](https://arxiv.org/abs/2602.15514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Description-Guided CLIP Adaptation with Local Evidence Calibration for Few-Shot Plant Disease Recognition](https://arxiv.org/abs/2611.16373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detecting Hallucinations in SpeechLLMs at Inference Time Using Attention Maps](https://arxiv.org/abs/2604.19565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DetectRL-X: Towards Reliable Multilingual and Real-World LLM-Generated Text Detection](https://arxiv.org/abs/2605.15518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Development and Validation of a Faculty Artificial Intelligence Literacy and Competency (FALCON-AI) Scale for Higher Education](https://arxiv.org/abs/2603.20220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DexWorldModel: Causal Latent World Modeling towards Automated Learning of Embodied Tasks](https://arxiv.org/abs/2604.16484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DINOv3 Meets YOLO26 for Weed Detection in Vegetable Crops](https://arxiv.org/abs/2603.00160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -76,7 +76,7 @@
 | [Domain-Aware Pruning: Sparsity and Domain Generalization via Regularized Probabilistic Masking](https://arxiv.org/abs/2608.08624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalizable Adaptation of 3D Vision-Language Models via Regularized Fine-Tuning](https://arxiv.org/abs/2606.18472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain-Generalizable Semantic Communications With Pilot-Assisted Adaptation over Wireless Channels](https://arxiv.org/abs/2611.33758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain generalization and synthetic data in object detection: the enabler, the probe, and the gap](https://arxiv.org/abs/2610.00030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain generalization and synthetic data in object detection: the enabler, the probe, and the gap](https://doi.org/10.1117/12.3119086) | 2026 | Artificial Intelligence for Security and Defence Applications IV | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Domain Generalization for Smartphone-Based Human Activity Recognition: A Systematic Analysis of Components and Interactions](https://arxiv.org/abs/2609.14863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization for Style-Debiased Object Detection via Label-Consistent Training across Multiple Styles](https://arxiv.org/abs/2611.10262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization for Time Series: Enhancing Drilling Regression Models for Stick-Slip Index Prediction](https://arxiv.org/abs/2601.02884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -84,7 +84,7 @@
 | [Domain Generalization under Sampling Pattern Shifts in Irregular Time Series](https://arxiv.org/abs/2609.33279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization via Text-Anchored Information Bottleneck](https://arxiv.org/abs/2607.01657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Generalization with Quantum Enhancement for Medical Image Classification: A Lightweight Approach for Cross-Center Deployment](https://arxiv.org/abs/2601.17862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain-Generalized Adaptive Semantic Communication for Collaborative Perception](https://arxiv.org/abs/2608.00056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain-Generalized Adaptive Semantic Communication for Collaborative Perception](https://doi.org/10.1109/iccc70295.2026.11680176) | 2026 | IEEE/CIC International Conference on Communications in China (ICCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Domain-Invariant Prompt Learning for Vision-Language Models](https://arxiv.org/abs/2603.28555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DRAFE: Domain-Robust Asymmetric Fusion of Heterogeneous Detection Transformers for Cross-City Fine-Grained Traffic Object Detection](https://arxiv.org/abs/2608.16632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DreamActor-M2: Universal Character Image Animation via Spatiotemporal In-Context Learning](https://arxiv.org/abs/2601.21716) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

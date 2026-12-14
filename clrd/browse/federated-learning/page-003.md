@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Meta-Aggregation Federated Learning for Intrusion Detection in Heterogeneous Internet of Things](https://arxiv.org/abs/2602.12541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Selection of LoRA Components in Privacy-Preserving Federated Learning](https://arxiv.org/abs/2605.05769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Data-Free Membership Inference Attack on Federated Learning in Hardware Assurance](https://doi.org/10.1109/isqed69900.2026.11534734) | 2026 | 27th International Symposium on Quality Electronic Design (ISQED) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Differentially Private Federated Proximal Optimization Framework for Customer Churn Prediction in Heterogeneous Federated Telecom Networks](https://arxiv.org/abs/2609.12470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ADP-FL-MedSeg: Adaptive Differential Privacy for Federated Medical Segmentation Across Diverse Modalities](https://doi.org/10.1117/12.3075111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Drift Stable Quantum Federated Learning for Intelligent Services](https://arxiv.org/abs/2607.21647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Code, derived data and frozen specifications: climate-aware multi-source corn yield prediction in Iowa and Kansas (2019-2025)](https://doi.org/10.5281/zenodo.25078446) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Coding-Enforced Resilient and Secure Aggregation for Hierarchical Federated Learning](https://doi.org/10.1109/icc59461.2026.11587757) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CoeF-SFL: Preserving Collaborative Server-Client Learning with Enhanced Communication Efficiency](https://arxiv.org/abs/2609.34360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coherence-Aware Over-the-Air Distributed Learning under Heterogeneous Link Impairments](https://doi.org/10.1109/jsait.2026.3672794) | 2026 | IEEE Journal on Selected Areas in Information Theory | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CollabBank: Compact Collaborative Memory for Accurate Federated Recommendation](https://arxiv.org/abs/2611.40811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Collaborative Synthetic Data for Privacy-Preserving Financial Fraud Detection Across Organizational Silos](https://arxiv.org/abs/2609.33754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

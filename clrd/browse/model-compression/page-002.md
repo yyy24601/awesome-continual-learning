@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Hierarchical Importance-Guided Multi-objective Evolutionary Framework for Deep Neural Network Pruning](https://doi.org/10.1016/j.cor.2026.107602) | 2026 | Computers &amp;amp; Operations Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Hippocampus for Linear Attention: An Exact Memory for What the Recurrent State Forgets](https://arxiv.org/abs/2607.02303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AHMAD: Adaptive Hybrid Multi-task Vision Learning with Assisted Distillation for Keypoint Detection](https://arxiv.org/abs/2609.35490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Human-Inspired Decoupled Architecture for Efficient Audio Representation Learning](https://arxiv.org/abs/2603.26098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Knowledge Distillation-Based Deep Learning Approach to Estimate Metasurface Responses](https://doi.org/10.1109/lmwt.2026.3698605) | 2026 | IEEE Microwave and Wireless Technology Letters | — | — | Metadata verified | metadata_api |
+| [Algorithmic Simplification of Neural Networks with Mosaic-of-Motifs](https://arxiv.org/abs/2602.14896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Lightweight Hybrid Transformer-CRF Architecture for Multi-Type Bangla Medical Entity Recognition](https://arxiv.org/abs/2605.25463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Lightweight Universal Machine-Learning Interatomic Potential via Knowledge Distillation for Scalable Atomistic Simulations](https://doi.org/10.1021/acs.jcim.6c01103) | 2026 | Journal of Chemical Information and Modeling | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Lightweight Voice Activity Detection Model for Scene-Aware Cochlear Implant Processing](https://doi.org/10.1007/978-3-032-37870-5_30) | 2026 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
@@ -198,9 +204,3 @@
 | [CTC-Based Token-to-Frame Knowledge Distillation for End-to-End Speech Translation](https://arxiv.org/abs/2612.14442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Curriculum Learning-Guided Progressive Distillation in Large Language Models](https://arxiv.org/abs/2605.11260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CutClean: Neural Network Pruning for Privacy-Preserving Inference](https://doi.org/10.1007/978-3-032-31452-9_30) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cyberattack Detection in Virtualized Microgrids Using LightGBM and Knowledge-Distilled Classifiers](https://arxiv.org/abs/2601.03495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cyber-Secure Wearable, Ultra-Low-Power Networked Sensors for Soldier Health Monitoring: Insights from the CAPSARII project](https://doi.org/10.1016/j.micpro.2026.105355) | 2026 | Microprocessors and Microsystems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [D3ER: Supporting Multi-Modal Recommendation via Disentangle and Distillation-based Dynamic Ensemble](https://doi.org/10.1145/3767308.3835793) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DAC-Loop: Distillation-Aware Compression for Remote Sensing CNN](https://doi.org/10.1109/igarss60577.2026.11730294) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DADP: Dynamic Activity-Dependent Pruning, A Reverse Hebbian-Inspired Structural Pruning Method](https://arxiv.org/abs/2610.11853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DAGFormer: Global Topology Prediction for Transformer Cross-Layer Connections](https://arxiv.org/abs/2610.19625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

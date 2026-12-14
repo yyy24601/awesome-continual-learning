@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Natural continual learning: success is a journey, not (just) a destination](https://proceedings.neurips.cc/paper_files/paper/2021/hash/ec5aa0b7846082a2415f0902f0da88f2-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Neural Architecture Search of Deep Priors: Towards Continual Learning Without Catastrophic Interference](https://arxiv.org/abs/2104.06788) | 2021 | CVPR | A | A&#42; | Metadata verified | curated_label |
+| [On learning the geodesic path for incremental learning](https://openaccess.thecvf.com/content/CVPR2021/html/Simon_On_Learning_the_Geodesic_Path_for_Incremental_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Online class-incremental continual learning with adversarial shapley value](https://arxiv.org/abs/2009.00093) | 2021 | AAAI | A | A&#42; | Metadata verified | curated_label |
+| [Online Continual Learning with Natural Distribution Shifts: An Empirical Study with Visual Data](https://openaccess.thecvf.com/content/ICCV2021/html/Cai_Online_Continual_Learning_With_Natural_Distribution_Shifts_An_Empirical_Study_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Online coreset selection for rehearsal-based continual learning](https://arxiv.org/abs/2106.01085) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Online Limited Memory Neural-Linear Bandits with Likelihood Matching](https://proceedings.mlr.press/v139/nabati21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Optimizing reusable knowledge for continual learning via metalearning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/761e6675f9e54673cc778e7fdb2823d2-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -199,8 +204,3 @@
 | [Lifelong Learning with a Changing Action Set](https://arxiv.org/abs/1906.01770) | 2019 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [Memory Efficient Experience Replay for Streaming Learning](https://arxiv.org/abs/1809.05922) | 2019 | ICRA | B | A&#42; | Metadata verified | curated_label |
 | [Meta-Learning Representations for Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2019/hash/f4dd765c12f2ef67f98f3558c282a9cd-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Online Continual Learning with Maximally Interfered Retrieval](https://arxiv.org/abs/1908.04742) | 2019 | NeurIPS | A | A&#42; | Metadata verified | curated_label |
-| [Online Meta-Learning](https://proceedings.mlr.press/v97/finn19a.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Online Object and Task Learning via Human Robot Interaction](https://arxiv.org/abs/1809.08722) | 2019 | ICRA | B | A&#42; | Metadata verified | curated_label |
-| [Overcoming catastrophic forgetting with unlabeled data in the wild](https://arxiv.org/abs/1903.12648) | 2019 | ICCV | A | A&#42; | Metadata verified | curated_label |
-| [Parameter-Efficient Transfer Learning for NLP](https://proceedings.mlr.press/v97/houlsby19a.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

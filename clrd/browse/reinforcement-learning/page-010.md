@@ -4,10 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Online Action-Stacking Improves Reinforcement Learning Performance for Air Traffic Control](https://doi.org/10.2514/6.2026-2746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Adaptive Reinforcement Learning with Echo State Networks for Non-Stationary Dynamics](https://arxiv.org/abs/2602.06326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Causal Kalman Filtering for Stable and Effective Policy Optimization](https://arxiv.org/abs/2602.10609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Finetuning Decision Transformers with Pure RL Gradients](https://arxiv.org/abs/2601.00167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning in MDPs with Partially Adversarial Transitions and Losses](https://arxiv.org/abs/2602.09474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Markov Decision Processes with Terminal Law Constraints](https://arxiv.org/abs/2601.07492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online World Modeling Enables Real-World Inverse Reinforcement Learning from Observation](https://arxiv.org/abs/2602.24121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +200,7 @@
 | [R$^3$L: Reflect-then-Retry Reinforcement Learning with Language-Guided Exploration, Pivotal Credit, and Positive Amplification](https://arxiv.org/abs/2601.03715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [R^3: Replay, Reflection, and Ranking Rewards for LLM Reinforcement Learning](https://arxiv.org/abs/2601.19620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [R3S: Refining and Recovering Reinforcement Signals for Multilingual Understanding and Reasoning](https://arxiv.org/abs/2602.05940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAAR: Retrieval Augmented Agentic Reasoning for Cross-Domain Misinformation Detection](https://arxiv.org/abs/2601.04853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RABot: Reinforcement-Guided Graph Augmentation for Imbalanced and Noisy Social Bot Detection](https://arxiv.org/abs/2602.21749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RADAR: Reasoning as Discrimination with Aligned Representations for LLM-based Knowledge Graph Reasoning](https://arxiv.org/abs/2602.21951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAIL: Representation-Aligned Imitation Learning for Student-Compatible Teacher Policies](https://arxiv.org/abs/2611.12251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

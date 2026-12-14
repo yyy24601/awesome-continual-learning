@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning multiple visual domains with residual adapters](https://proceedings.neurips.cc/paper_files/paper/2017/hash/e7b24b112a44fdd9ee93bdf998c6ca0e-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Modular Multitask Reinforcement Learning with Policy Sketches](https://proceedings.mlr.press/v70/andreas17a.html) | 2017 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Learning values across many orders of magnitude](https://proceedings.neurips.cc/paper_files/paper/2016/hash/5227b6aaf294f5f027273aebf16015f2-Abstract.html) | 2016 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Aligned-MTL&#93;&#42;&#42; Senushkin, D., Patakin, N., Kuznetsov, A., &amp; Konushin, A. &#91;Independent Component Alignment for Multi-Task Learning](https://openaccess.thecvf.com/content/CVPR2023/papers/Senushkin_Independent_Component_Alignment_for_Multi-Task_Learning_CVPR_2023_paper.pdf) | 2023 (hint) | CVPR | A | A&#42; | Candidate | publisher_url_hint |
@@ -39,6 +40,8 @@
 | [Advanced Modeling of Interlanguage Speech Intelligibility Benefit with L1-L2 Multi-Task Learning Using Differentiable K-Means for Accent-Robust Discrete Token-Based ASR](https://doi.org/10.1109/icassp55912.2026.11462241) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Assessing the Impact of Speaker Identity in Speech Spoofing Detection](https://doi.org/10.1109/icassp55912.2026.11462102) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Unified Framework for Fair and Personalized Decentralized Learning under Communication Constraints](https://doi.org/10.1109/tcomm.2026.3734329) | 2026 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Deep Auxiliary Learning via Bilevel Feature Optimization for Label-Efficient Medical Image Segmentation](https://doi.org/10.1109/tmi.2026.3756872) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Dementia Etiology Diagnosis via Collaborative Meta Knowledge Enhancement](https://doi.org/10.1109/tmi.2026.3727981) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Domain-generalizable Face Anti-Spoofing with Patch-based Multi-tasking and Artifact Pattern Conversion](https://doi.org/10.1016/j.patcog.2026.113640) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multitask Learning with Learned Task Relationships](https://doi.org/10.1109/icassp55912.2026.11461466) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PathRWKV: Enhancing Whole Slide Image Inference with Asymmetric Recurrent Modeling](https://doi.org/10.1109/tmi.2026.3700967) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -139,12 +142,10 @@
 | [DDCCNet: Physics-enhanced Multitask Neural Networks for Data-driven Coupled-cluster](https://doi.org/10.1021/acs.jctc.6c00906) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Decentralized Multitask Learning over Learned Task Graphs](https://arxiv.org/abs/2608.26989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralized Optimization with Mixed Affine Constraints](https://arxiv.org/abs/2602.04479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Auxiliary Learning via Bilevel Feature Optimization for Label-Efficient Medical Image Segmentation](https://arxiv.org/abs/2610.26954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning-Based Active Trim Panels for Enhanced Aircraft Interior Noise Control](https://arxiv.org/abs/2608.02421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepMTL2R: A Library for Deep Multi-task Learning to Rank](https://arxiv.org/abs/2602.14519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Multitask Learning for Mixed-Type Outcomes with Shared Sparsity](https://arxiv.org/abs/2607.00995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Delve into the Applicability of Advanced Optimizers for Multi-Task Learning](https://arxiv.org/abs/2604.08939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dementia Etiology Diagnosis via Collaborative Meta Knowledge Enhancement](https://arxiv.org/abs/2607.22770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeMMO: Longitudinal and Cross-Disease Modelling of Digital Mobility Outcomes via Multi-Task Learning](https://arxiv.org/abs/2608.25073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DepthPolyp: Pseudo-Depth Guided Lightweight Segmentation for Real-Time Colonoscopy](https://arxiv.org/abs/2605.16519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DexJoCo-X: Benchmarking Action Representations for Multi-Hand Dexterous Manipulation](https://arxiv.org/abs/2610.03278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -154,7 +155,6 @@
 | [Disentangling Shared and Task-Specific Representations from Multi-Modal Clinical Data](https://arxiv.org/abs/2605.03570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling Task Conflicts in Multi-Task LoRA via Orthogonal Gradient Projection](https://arxiv.org/abs/2601.09684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributed Multi-Task Learning for Joint Wireless Signal Enhancement and Recognition](https://doi.org/10.1109/tccn.2025.3612750) | 2026 | IEEE Transactions on Cognitive Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DIVINE: Coordinating Multimodal Disentangled Representations for Oro-Facial Neurological Disorder Assessment](https://arxiv.org/abs/2601.07014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts](https://arxiv.org/abs/2612.06549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DoGMA: A Central-Dogma-Guided Foundation Model for Multi-Omics Alignment and Multi-Task Learning in Oncology](https://arxiv.org/abs/2608.08148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DPNeXt: A Lightweight Multi-Scale Feature Fusion Framework for Efficient ViT-Based Multi-Task Dense Prediction](https://arxiv.org/abs/2607.16012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ADCA: Attention-Driven Multi-Party Collusion Attack in Federated Self-Supervised Learning](https://arxiv.org/abs/2602.05612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ADEPT: Adaptive Dual-Path Evolution with Per-User Tuning for Graph-Based Recommendation](https://arxiv.org/abs/2612.09496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AdNGCL: Adaptive Negative Scheduling for Graph Contrastive Learning](https://arxiv.org/abs/2605.03076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Dual-Expert Strategy Integrating LLMs to Mitigate Negative Transfer in Cross-Domain Sequential Recommendation](https://doi.org/10.1145/3799682.3840999) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Advanced Machine Learning Approaches for Enhancing Person Re-Identification Performance](https://arxiv.org/abs/2601.01356) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Contrastive Learning for LLM Quantization Attacks](https://arxiv.org/abs/2601.02680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Question Answering Robustness: A Multi-Level Error Analysis and Mitigation Study](https://arxiv.org/abs/2601.02700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AEF-Econ: Toward Plug-and-Play Socioeconomic Foundation Embeddings from AlphaEarth for Urban Remote Sensing](https://arxiv.org/abs/2606.20697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aerial-ground LiDAR place recognition with patch-level self-supervised learning and expanded reciprocal re-ranking](https://doi.org/10.1016/j.isprsjprs.2026.07.018) | 2026 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A few-shot class-incremental fault diagnosis model for non-analytical indicator diagrams based on serialization and contrastive learning](https://doi.org/10.1088/1361-6501/aec0b8) | 2026 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
+| [Affinity Contrastive Learning for Skeleton-based Human Activity Understanding](https://doi.org/10.1109/tbiom.2026.3652637) | 2026 | IEEE Transactions on Biometrics, Behavior, and Identity Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A fully nonlinear structural vector autoregressive model identified via independent innovation analysis](https://arxiv.org/abs/2608.03486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Gated Hybrid Contrastive Collaborative Filtering Recommendation](https://arxiv.org/abs/2604.27117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AGE: Adaptive-masking for Graph Embedding in Graph Retrieval-Augmented Generation](https://arxiv.org/abs/2607.00052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A generalizable large-scale foundation model for musculoskeletal radiographs](https://arxiv.org/abs/2602.03076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [BRIDGE: Biological Evidence Refinement and Heterogeneous Dynamic Gating for Gene Regulatory Networks](https://arxiv.org/abs/2606.14734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Catalog-to-Real Gap: Scalable Product Recognition via Multi-Stage Contrastive Learning](https://arxiv.org/abs/2607.09888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the EHR Divide: Asymmetric Contrastive Learning for Cross-National Medical Representation Transfer](https://arxiv.org/abs/2610.04946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building a User Foundation Model for the Open Web](https://doi.org/10.1145/3773078.3831931) | 2026 | Proceedings of the 20th ACM Conference on Recommender Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Bypassing Direct Reconstruction: Speech Detection from MEG via Large-Scale Audio Retrieval](https://arxiv.org/abs/2605.13099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [$C^3$ASD: Multi-Level Consistency-Driven Representation Learning for Robust Active Speaker Detection](https://arxiv.org/abs/2607.03018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CA-GCL: Cross-Anatomy Global-Local Contrastive Learning for Robust 3D Medical Image Understanding](https://arxiv.org/abs/2605.13544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAKE: Real-time Action Detection via Motion Distillation and Background-aware Contrastive Learning](https://arxiv.org/abs/2603.23988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CALAD: Channel-Aware contrastive Learning for multivariate time series Anomaly Detection](https://arxiv.org/abs/2605.23139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAMMSR: Category-Guided Attentive Mixture of Experts for Multimodal Sequential Recommendation](https://doi.org/10.1109/icde65706.2026.00166) | 2026 | IEEE 42nd International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Can Frontier LLMs Match Natively Multimodal Embeddings? A Comparison on Hard-Negative Text-to-Image Retrieval](https://arxiv.org/abs/2608.11343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can LLM-Generated Text Empower Surgical Vision-Language Pre-training?](https://arxiv.org/abs/2604.18134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can Motion-Language Models Ground Structure? STRIDE for Evaluating the Evaluators](https://arxiv.org/abs/2609.32462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can Video Diffusion Models Predict Past Frames? Bidirectional Cycle Consistency for Reversible Interpolation](https://arxiv.org/abs/2604.01700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can We Trust LLM Detectors?](https://arxiv.org/abs/2601.15301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

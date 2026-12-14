@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bridging Predictive Uncertainty and Safe Action: Sample-Conditioned Differentiable Planning for Autonomous Driving](https://arxiv.org/abs/2606.03296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BSN-VII: Photometric Light Curve Study of Three Cool, Large-Amplitude, Low Mass, W-Subtype Contact Binaries](https://doi.org/10.1088/1538-3873/ae98b4) | 2026 | Publications of the Astronomical Society of the Pacific | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BVFLMSP : Bayesian Vertical Federated Learning for Multimodal Survival with Privacy](https://arxiv.org/abs/2604.02248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [C2RM-Seg: Causal Counterfactual Reasoning with Structural-Semantic Priors for Weakly Supervised Histopathological Tissue Segmentation](https://arxiv.org/abs/2606.25508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAAL: Confidence-Aware Active Learning for Heteroscedastic Atmospheric Regression](https://arxiv.org/abs/2602.11825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Contrastive Conformal Sets](https://arxiv.org/abs/2603.26261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Control Barrier--Value Functions under Partial Observability: Safety Guarantees via Conformal Prediction](https://arxiv.org/abs/2608.13819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Controllable Diversity in Normalization-Based Implicit Ensembles via Softmax-Temperature Modulation](https://arxiv.org/abs/2607.23860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Convolutionally Low-Rank Models with Modified Quantile Regression for Interval Time Series Forecasting](https://arxiv.org/abs/2604.15791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Convolution Smoothed Quantile Regression for XGBoost](https://arxiv.org/abs/2608.15290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

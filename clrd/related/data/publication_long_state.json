@@ -71565,6 +71565,4231 @@
       "state": "retry",
       "utc": "2026-12-14T06:22:32.998543+00:00",
       "providers_completed": 1
+    },
+    "decentralizedoptimizationwithmixedaffineconstraints": {
+      "state": "retry",
+      "utc": "2026-12-14T06:22:51.263575+00:00",
+      "providers_completed": 1
+    },
+    "decentralizedparameterfreeonlinelearningwithcompressedgossip": {
+      "state": "retry",
+      "utc": "2026-12-14T06:22:54.925840+00:00",
+      "providers_completed": 1
+    },
+    "decepgptschemadrivendeceptiondetectionwithmulticulturaldatasetsandrobustmultimodallearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:22:58.018982+00:00",
+      "providers_completed": 1
+    },
+    "dechwheterogeneousdecentralizedfederatedlearningexploitingsecondorderinformation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:02.332332+00:00",
+      "providers_completed": 1
+    },
+    "decidingtwovariablelogicwithglobalandlocalpresburgerquantification": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:05.754425+00:00",
+      "providers_completed": 1
+    },
+    "decifrdomainawareexfiltrationofcircuitinformationfromfederatedgradientreconstruction": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:08.754462+00:00",
+      "providers_completed": 1
+    },
+    "decisionalignedevaluationofuncertaintyquantification": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:11.708710+00:00",
+      "providers_completed": 1
+    },
+    "decisionboundaryawaregenerationforlongtailedlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:14.588304+00:00",
+      "providers_completed": 1
+    },
+    "decisionfocusedcovariancehybridforportfoliooptimization": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:17.232332+00:00",
+      "providers_completed": 1
+    },
+    "decisionfocusedfederatedlearningunderheterogeneousobjectivesandconstraints": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:20.406224+00:00",
+      "providers_completed": 1
+    },
+    "decisionfocusedlearningwhenandwhytraditionalpredictionmodelsfail": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:23.442756+00:00",
+      "providers_completed": 1
+    },
+    "decisionfocusedoptimaltransport": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:26.558984+00:00",
+      "providers_completed": 1
+    },
+    "decisionfocusedreinforcementlearningforllmposttraining": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:29.499633+00:00",
+      "providers_completed": 1
+    },
+    "decisionfocusedsequentialexperimentaldesignadirectionaluncertaintyguidedapproach": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:32.805174+00:00",
+      "providers_completed": 1
+    },
+    "decisionlevelfusionforrobustwearableaffectrecognition": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:35.651253+00:00",
+      "providers_completed": 1
+    },
+    "decisionllmlargelanguagemodelsforlongsequencedecisionexploration": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:39.677860+00:00",
+      "providers_completed": 1
+    },
+    "decisionnativemultimodalclinicalmodelingviaanatomicalgroundingandconfidencecalibration": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:42.221204+00:00",
+      "providers_completed": 1
+    },
+    "decisionorienteduncertaintyquantificationforriskcontrolinearthsystemspatiotemporalfoundationmodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:44.877775+00:00",
+      "providers_completed": 1
+    },
+    "decisionsupportunderpredictioninducedcensoring": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:47.771316+00:00",
+      "providers_completed": 1
+    },
+    "decisiontransformerwithtaskawarerepresentationsforofflinemetareinforcementlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:50.977533+00:00",
+      "providers_completed": 1
+    },
+    "decisionvariableanalysisguideddifferentiatedfuzzysearchforlargescalemultiobjectiveoptimization": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:53.791633+00:00",
+      "providers_completed": 1
+    },
+    "declarativeexplanationsforgraphneuralnetworksademonstration": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:56.759275+00:00",
+      "providers_completed": 1
+    },
+    "decliningmodularityofintellectualbasesduringtheemergenceofresearchareas": {
+      "state": "retry",
+      "utc": "2026-12-14T06:23:59.844548+00:00",
+      "providers_completed": 1
+    },
+    "decodedualenhancedconditioneddiffusionforeegforecasting": {
+      "state": "matched",
+      "utc": "2026-12-14T06:24:03.573297+00:00",
+      "providers_completed": 1
+    },
+    "decoderbasedsenseknowledgedistillation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:24:07.245551+00:00",
+      "providers_completed": 1
+    },
+    "decoderfreedistillationforquantizedimagerestoration": {
+      "state": "retry",
+      "utc": "2026-12-14T06:24:11.489021+00:00",
+      "providers_completed": 1
+    },
+    "decoderfreesupervoxelgnnforaccuratebraintumorlocalizationinmultimodalmri": {
+      "state": "retry",
+      "utc": "2026-12-14T06:24:15.806735+00:00",
+      "providers_completed": 1
+    },
+    "decodetacklingrepresentationanddecisiondegradationincontinualaigeneratedimagedetection": {
+      "state": "retry",
+      "utc": "2026-12-14T06:24:18.725669+00:00",
+      "providers_completed": 1
+    },
+    "decodingcellsignalingviaoptimaltransportandinformationtheory": {
+      "state": "retry",
+      "utc": "2026-12-14T06:24:22.818080+00:00",
+      "providers_completed": 1
+    },
+    "decodingfunctionalnetworksforvisualcategoriesviagnns": {
+      "state": "matched",
+      "utc": "2026-12-14T06:24:26.159957+00:00",
+      "providers_completed": 1
+    },
+    "decodinginsectsongamultitasksemisupervisedorthopterabioacousticclassifier": {
+      "state": "retry",
+      "utc": "2026-12-14T06:24:29.320221+00:00",
+      "providers_completed": 1
+    },
+    "decodingphenotypesaframeworkforfusinggenomiclanguagemodelsandneuroimaging": {
+      "state": "retry",
+      "utc": "2026-12-14T06:24:32.461360+00:00",
+      "providers_completed": 1
+    },
+    "decodingpsychologicalstatesthroughmovementinferringhumankinesicfunctionswithapplicationtobuiltenvironments": {
+      "state": "retry",
+      "utc": "2026-12-14T06:24:36.278311+00:00",
+      "providers_completed": 1
+    },
+    "decodingthemicromagnetichamiltonianfrommagneticfingerprints": {
+      "state": "retry",
+      "utc": "2026-12-14T06:24:39.826672+00:00",
+      "providers_completed": 1
+    },
+    "decomposemixadaptaunifiedframeworkforparameterefficientneuralnetworkrecombinationandcompression": {
+      "state": "retry",
+      "utc": "2026-12-14T06:24:43.958661+00:00",
+      "providers_completed": 1
+    },
+    "decomposingearthembeddingswithsparseautoencoders": {
+      "state": "retry",
+      "utc": "2026-12-14T06:24:47.306738+00:00",
+      "providers_completed": 1
+    },
+    "decomposingsgddynamicsinneuralnetworksteacherinducedspikesandvarianceinflation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:24:50.667890+00:00",
+      "providers_completed": 1
+    },
+    "decomposingsubjectdrivenimagegenerationviaintermediatestructuralprediction": {
+      "state": "matched",
+      "utc": "2026-12-14T06:24:54.112917+00:00",
+      "providers_completed": 1
+    },
+    "decompositionadaptive2fwlefficientgraphrepresentationlearningviacutverticesandseparationpairs": {
+      "state": "retry",
+      "utc": "2026-12-14T06:24:56.955589+00:00",
+      "providers_completed": 1
+    },
+    "deconfoundedlifelonglearningforautonomousdrivingviadynamicknowledgespaces": {
+      "state": "retry",
+      "utc": "2026-12-14T06:25:00.306735+00:00",
+      "providers_completed": 1
+    },
+    "deconfoundingscoresandrepresentationlearningforcausaleffectestimationwithweakoverlap": {
+      "state": "retry",
+      "utc": "2026-12-14T06:25:04.578407+00:00",
+      "providers_completed": 1
+    },
+    "deconstructingmultitaskactivelearningtheparadoxofgradientconflictandorthogonaldecomposition": {
+      "state": "retry",
+      "utc": "2026-12-14T06:25:08.412486+00:00",
+      "providers_completed": 1
+    },
+    "decouplebeforeintegrationtesttimesynthesisofsftandrlvrtaskvectors": {
+      "state": "retry",
+      "utc": "2026-12-14T06:25:12.986954+00:00",
+      "providers_completed": 1
+    },
+    "decoupledanddivergenceconditionedpromptformultidomaindynamicgraphfoundationmodels": {
+      "state": "matched",
+      "utc": "2026-12-14T06:25:17.540375+00:00",
+      "providers_completed": 1
+    },
+    "decoupledcontinuoustimereinforcementlearningviahamiltonianflow": {
+      "state": "retry",
+      "utc": "2026-12-14T06:25:21.523290+00:00",
+      "providers_completed": 1
+    },
+    "decoupledmodeconnectivityforbasetonovelgeneralizationinvisionlanguagemodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:25:25.329335+00:00",
+      "providers_completed": 1
+    },
+    "decoupledmotionrepresentationlearningformovinginfraredsmalltargetdetection": {
+      "state": "retry",
+      "utc": "2026-12-14T06:25:30.065876+00:00",
+      "providers_completed": 1
+    },
+    "decoupledorthogonaldynamicsregularizationfordeepnetworkoptimizers": {
+      "state": "retry",
+      "utc": "2026-12-14T06:25:33.071926+00:00",
+      "providers_completed": 1
+    },
+    "decoupledpruneandreconstructtrainingonacompactcorewithdoublelayersparsification": {
+      "state": "retry",
+      "utc": "2026-12-14T06:25:37.010043+00:00",
+      "providers_completed": 1
+    },
+    "decoupledreasoningwithimplicitfacttokensdriftadualmodelframeworkforefficientlongcontextinference": {
+      "state": "matched",
+      "utc": "2026-12-14T06:25:40.020635+00:00",
+      "providers_completed": 1
+    },
+    "decoupledstructurefeaturealignmentviaalternatingoptimizationforgraphlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:25:43.588149+00:00",
+      "providers_completed": 1
+    },
+    "decouplemixdecoupledratiosearchandconvexallocationforscalablevlmdatarecipes": {
+      "state": "retry",
+      "utc": "2026-12-14T06:25:46.840434+00:00",
+      "providers_completed": 1
+    },
+    "decouplingklandtrajectoriesaunifiedperspectiveforsftdaggerofflinerlandopdinllmdistillation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:25:49.956941+00:00",
+      "providers_completed": 1
+    },
+    "decouplingknowledgeandprivacyposttaskselfdistillationreplayforllmcontinuallearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:25:53.144330+00:00",
+      "providers_completed": 1
+    },
+    "decouplingmemoryfromcontextstructuredmemoryfortokenefficienttesttimecontinuallearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:25:57.760074+00:00",
+      "providers_completed": 1
+    },
+    "decouplingreturntogoforefficientdecisiontransformer": {
+      "state": "retry",
+      "utc": "2026-12-14T06:26:01.427995+00:00",
+      "providers_completed": 1
+    },
+    "decouplingsemanticsfromdistortionsmultiscaletwostreamvisionlanguagealignmentforaigeneratedimagequalityassessment": {
+      "state": "matched",
+      "utc": "2026-12-14T06:26:05.174038+00:00",
+      "providers_completed": 1
+    },
+    "decouplingstabilityandplasticityformultimodaltesttimeadaptation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:26:09.859156+00:00",
+      "providers_completed": 1
+    },
+    "decouplingstrategyandexecutionintaskfocuseddialogueviagoalorientedpreferenceoptimization": {
+      "state": "retry",
+      "utc": "2026-12-14T06:26:12.707410+00:00",
+      "providers_completed": 1
+    },
+    "decouplingtaskandbehavioratwostagerewardcurriculuminreinforcementlearningforrobotics": {
+      "state": "retry",
+      "utc": "2026-12-14T06:26:15.876725+00:00",
+      "providers_completed": 1
+    },
+    "decouplingtheeffectofchainofthoughtreasoningahumanlabelvariationperspective": {
+      "state": "matched",
+      "utc": "2026-12-14T06:26:18.590041+00:00",
+      "providers_completed": 1
+    },
+    "decouplingtimeandriskrisksensitivereinforcementlearningwithgeneraldiscounting": {
+      "state": "retry",
+      "utc": "2026-12-14T06:26:21.081976+00:00",
+      "providers_completed": 1
+    },
+    "decouplingvisionandlanguagecodebookanchoredvisualadaptation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:26:23.834588+00:00",
+      "providers_completed": 1
+    },
+    "decouplingwaveletsubbandsforsinglesourcedomaingeneralizationinfundusimagesegmentation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:26:26.486402+00:00",
+      "providers_completed": 1
+    },
+    "decoytracetoxicdecoysforactivedefenseindecentralizedfederatedlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:26:28.972469+00:00",
+      "providers_completed": 1
+    },
+    "deduplicationwhiletrainingaresilientparadigmforprivacypreservingcrossclientdeduplicationinfederatedlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:26:31.396230+00:00",
+      "providers_completed": 1
+    },
+    "deepandprobabilisticmodelsforgeneregulatorynetworkinference": {
+      "state": "retry",
+      "utc": "2026-12-14T06:26:34.097548+00:00",
+      "providers_completed": 1
+    },
+    "deepandshallowbiasesinlanguagemodels": {
+      "state": "matched",
+      "utc": "2026-12-14T06:26:37.564162+00:00",
+      "providers_completed": 1
+    },
+    "deepauxiliarylearningviabilevelfeatureoptimizationforlabelefficientmedicalimagesegmentation": {
+      "state": "matched",
+      "utc": "2026-12-14T06:26:40.484794+00:00",
+      "providers_completed": 1
+    },
+    "deepbarycentricregressionforoptimaltransportmapestimationanditsstatisticaloptimality": {
+      "state": "retry",
+      "utc": "2026-12-14T06:26:43.915328+00:00",
+      "providers_completed": 1
+    },
+    "deepbayesianfilteringfornonlinearstructuralsystemidentificationatutorialonstructuralandphysicalinductivebiases": {
+      "state": "retry",
+      "utc": "2026-12-14T06:26:46.770424+00:00",
+      "providers_completed": 1
+    },
+    "deepbundleadjustment": {
+      "state": "retry",
+      "utc": "2026-12-14T06:26:51.054290+00:00",
+      "providers_completed": 1
+    },
+    "deepclusteringwithassociativememories": {
+      "state": "retry",
+      "utc": "2026-12-14T06:26:55.107063+00:00",
+      "providers_completed": 1
+    },
+    "deepconditionaldistributionestimationvianonparametricexponentialtiltmodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:26:58.259124+00:00",
+      "providers_completed": 1
+    },
+    "deepcoroclipamultiviewfoundationmodelforcomprehensivecoronaryangiographyvideotextanalysisandexternalvalidation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:27:01.791654+00:00",
+      "providers_completed": 1
+    },
+    "deepdenseexplorationforllmreinforcementlearningviapivotdrivenresampling": {
+      "state": "retry",
+      "utc": "2026-12-14T06:27:04.536691+00:00",
+      "providers_completed": 1
+    },
+    "deepdoublydebiasedlongitudinaleffectestimationwithicegcomputation": {
+      "state": "matched",
+      "utc": "2026-12-14T06:27:07.514410+00:00",
+      "providers_completed": 1
+    },
+    "deepevidentialregressionforsparseforestheightestimationfrommultimodalsatelliteimagery": {
+      "state": "retry",
+      "utc": "2026-12-14T06:27:09.899851+00:00",
+      "providers_completed": 1
+    },
+    "deepfakedetectioninsocialmediaatemporalartifactanalysisusing3dconvolutionalneuralnetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T06:27:12.829550+00:00",
+      "providers_completed": 1
+    },
+    "deepfakesynthesisvsdetectionanunevencontest": {
+      "state": "retry",
+      "utc": "2026-12-14T06:27:15.269893+00:00",
+      "providers_completed": 1
+    },
+    "deepfednasefficienthardwareawarearchitectureadaptationforheterogeneousiotfederationsviaparetoguidedsupernettraining": {
+      "state": "retry",
+      "utc": "2026-12-14T06:27:18.945320+00:00",
+      "providers_completed": 1
+    },
+    "deepfenseaunifiedmodularandextensibleframeworkforrobustdeepfakeaudiodetection": {
+      "state": "retry",
+      "utc": "2026-12-14T06:27:21.488419+00:00",
+      "providers_completed": 1
+    },
+    "deepfusionmemoryachunklevelparametricmemoryforlargelanguagemodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:27:24.028728+00:00",
+      "providers_completed": 1
+    },
+    "deepgen10alightweightunifiedmultimodalmodelforadvancingimagegenerationandediting": {
+      "state": "retry",
+      "utc": "2026-12-14T06:27:27.211524+00:00",
+      "providers_completed": 1
+    },
+    "deepgraphlanguagefusionforstructureawarecodegeneration": {
+      "state": "matched",
+      "utc": "2026-12-14T06:27:29.927197+00:00",
+      "providers_completed": 1
+    },
+    "deepgraphragabalancedapproachtohierarchicalretrievalandadaptiveintegration": {
+      "state": "retry",
+      "utc": "2026-12-14T06:27:32.509419+00:00",
+      "providers_completed": 1
+    },
+    "deepimageclusteringbasedoncurriculumlearninganddensityinformation": {
+      "state": "matched",
+      "utc": "2026-12-14T06:27:35.438371+00:00",
+      "providers_completed": 1
+    },
+    "deepimagesegmentationviadiscriminantfeaturelearning": {
+      "state": "matched",
+      "utc": "2026-12-14T06:27:38.241455+00:00",
+      "providers_completed": 1
+    },
+    "deepinterestgrminingdeepmultiinterestusingmultimodalllmsforgenerativerecommendation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:27:41.148223+00:00",
+      "providers_completed": 1
+    },
+    "deepintrinsicsurpriseregularizedcontroldisrcabiologicallyinspiredmechanismforefficientdeepqlearninginsparseenvironments": {
+      "state": "matched",
+      "utc": "2026-12-14T06:27:43.905007+00:00",
+      "providers_completed": 1
+    },
+    "deepinvanovelselfsupervisedlearningapproachforfastandaccuratediffusioninversion": {
+      "state": "retry",
+      "utc": "2026-12-14T06:27:47.154905+00:00",
+      "providers_completed": 1
+    },
+    "deepjebfoundationmodeldrivenlargescale3dengineeringdatasetvia2dlatentspaceaugmentation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:27:49.509553+00:00",
+      "providers_completed": 1
+    },
+    "deepkernelvideoapproximationforunsupervisedactionsegmentation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:27:51.905800+00:00",
+      "providers_completed": 1
+    },
+    "deeplatentthinkwithimagesviaparallellatentvisualreasoning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:27:55.655343+00:00",
+      "providers_completed": 1
+    },
+    "deepleakagewithgenerativeflowmatchingdenoiser": {
+      "state": "retry",
+      "utc": "2026-12-14T06:27:58.606156+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningaccelerateddopantselectionforhighkhfo2dielectricsadisorderresolvedstudyofysiandal": {
+      "state": "retry",
+      "utc": "2026-12-14T06:28:02.702162+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningalgorithmforindeterminatethyroidnodulescomparisonandcombinationwithmoleculartesting": {
+      "state": "retry",
+      "utc": "2026-12-14T06:28:05.130677+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningandconformalpredictionforuncertaintyawaresolarirradianceforecastinginruralmicrogridsinlimpopoprovince": {
+      "state": "retry",
+      "utc": "2026-12-14T06:28:07.621963+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningapproachestoquantumerrormitigation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:28:10.847694+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningasneurallowdegreefilteringaspectraltheoryofhierarchicalfeaturelearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:28:13.765132+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningbasedactivetrimpanelsforenhancedaircraftinteriornoisecontrol": {
+      "state": "retry",
+      "utc": "2026-12-14T06:28:16.629038+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningbasedassessmentoftherelationbetweenthethirdmolarandmandibularcanalonpanoramicradiographsusinglocalcentralizedandfederatedlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:28:19.222292+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningbasedbehavioraldriftmodelingforcontinuousbiometricauthentication": {
+      "state": "retry",
+      "utc": "2026-12-14T06:28:22.710186+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningbasedcnnmodelforautomateddetectionofpneumoniafromchestxrayimages": {
+      "state": "retry",
+      "utc": "2026-12-14T06:28:25.455581+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningbasedframeworkforautomatedmeasurementsofexperimentalandnumericalsootfoils": {
+      "state": "retry",
+      "utc": "2026-12-14T06:28:29.435454+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningbasedmethodforexpressingknowledgeboundaryofblackboxllm": {
+      "state": "retry",
+      "utc": "2026-12-14T06:28:32.438330+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningbasedsingleshotcompositefringeprojectionprofilometrywithpixelwiseuncertaintyquantification": {
+      "state": "retry",
+      "utc": "2026-12-14T06:28:35.211411+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningbasedsurrogatemodelsforplasmaexhaustsimulationssolpsnn": {
+      "state": "matched",
+      "utc": "2026-12-14T06:28:38.156462+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningbasedthreestagesolutionforisacbeamformingoptimization": {
+      "state": "matched",
+      "utc": "2026-12-14T06:28:41.350829+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningenableddissolvedoxygensensinginbiofoulingenvironmentsforoceanmonitoring": {
+      "state": "retry",
+      "utc": "2026-12-14T06:28:44.254872+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningenabledpredictionofgeoeffectivecmesusingsohoandsdoobservations": {
+      "state": "matched",
+      "utc": "2026-12-14T06:28:47.876881+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningestimationofsexageheightandweightfromctderiveddigitallyreconstructedradiographs": {
+      "state": "retry",
+      "utc": "2026-12-14T06:28:50.699312+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningforcontextualizednetflowbasednetworkintrusiondetectionmethodsdataevaluationanddeployment": {
+      "state": "retry",
+      "utc": "2026-12-14T06:28:53.433589+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningfordeepfakeimagedetectioncomparativemodelevaluationandgradientbasedvisualattribution": {
+      "state": "retry",
+      "utc": "2026-12-14T06:28:56.692701+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningforphysicistsfromlinearregressiontoreasoningmodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:28:59.481961+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningimputationofmissingradiusofmaximumwindsrmaxvaluesintropicalcyclonebesttrackdata": {
+      "state": "retry",
+      "utc": "2026-12-14T06:29:02.980208+00:00",
+      "providers_completed": 1
+    },
+    "deeplearninginseismicinterpretationfederatedadvancesinsaltdomesegmentation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:29:06.367169+00:00",
+      "providers_completed": 1
+    },
+    "deeplearningpowereddigitalimageforensicstechniqueschallengesandemergingtrends": {
+      "state": "retry",
+      "utc": "2026-12-14T06:29:09.276435+00:00",
+      "providers_completed": 1
+    },
+    "deepmicrocompressionstructuredpruningandbitpackedquantizationformicrocontrollers": {
+      "state": "retry",
+      "utc": "2026-12-14T06:29:12.046341+00:00",
+      "providers_completed": 1
+    },
+    "deepmtl2ralibraryfordeepmultitasklearningtorank": {
+      "state": "retry",
+      "utc": "2026-12-14T06:29:14.474534+00:00",
+      "providers_completed": 1
+    },
+    "deepmultitasklearningformixedtypeoutcomeswithsharedsparsity": {
+      "state": "retry",
+      "utc": "2026-12-14T06:29:17.279590+00:00",
+      "providers_completed": 1
+    },
+    "deepncafastgnnbasedpreverificationsurrogatefortsnconfiguration": {
+      "state": "retry",
+      "utc": "2026-12-14T06:29:20.431998+00:00",
+      "providers_completed": 1
+    },
+    "deepneuralnetworksforlearningintentfromsemgsignalstosupporthardwaredevicesforpoststrokeneurorehabilitation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:29:23.741237+00:00",
+      "providers_completed": 1
+    },
+    "deepneuralnetworkstrainingefficiencydoesgrokkingmodifyitsdynamics": {
+      "state": "retry",
+      "utc": "2026-12-14T06:29:26.213521+00:00",
+      "providers_completed": 1
+    },
+    "deepneuralregressioncollapse": {
+      "state": "retry",
+      "utc": "2026-12-14T06:29:29.489458+00:00",
+      "providers_completed": 1
+    },
+    "deepneuralsheafdiffusion": {
+      "state": "retry",
+      "utc": "2026-12-14T06:29:32.409825+00:00",
+      "providers_completed": 1
+    },
+    "deepprobabilisticmodelsynthesisenablesunifiedmodelingofwholebrainneuralactivityacrossindividualsubjects": {
+      "state": "retry",
+      "utc": "2026-12-14T06:29:34.971933+00:00",
+      "providers_completed": 1
+    },
+    "deepqlearningbasedgainschedulingfornonlinearquadcopterdynamics": {
+      "state": "matched",
+      "utc": "2026-12-14T06:29:37.531117+00:00",
+      "providers_completed": 1
+    },
+    "deepqnetworkbasedresilientdronecommunicationneutralizingfirstordermarkovjammers": {
+      "state": "retry",
+      "utc": "2026-12-14T06:29:40.492701+00:00",
+      "providers_completed": 1
+    },
+    "deeprecurrenthiddenmarkovlearningframeworkformultistageadvancedpersistentthreatprediction": {
+      "state": "retry",
+      "utc": "2026-12-14T06:29:43.600381+00:00",
+      "providers_completed": 1
+    },
+    "deepregressionforrepeatedmeasurementsundercovariateshift": {
+      "state": "retry",
+      "utc": "2026-12-14T06:29:45.895457+00:00",
+      "providers_completed": 1
+    },
+    "deepreinforcementlearningassistedautomatedoperatorportfolioforconstrainedmultiobjectiveoptimization": {
+      "state": "matched",
+      "utc": "2026-12-14T06:29:48.642078+00:00",
+      "providers_completed": 1
+    },
+    "deepreinforcementlearningbasedblockcoordinatedescentfordownlinkweightedsumratemaximizationonainativewirelessnetworks": {
+      "state": "matched",
+      "utc": "2026-12-14T06:29:51.856261+00:00",
+      "providers_completed": 1
+    },
+    "deepreinforcementlearningbasedcontroldesignforaircraftrecoveryfromlossofcontrolscenario": {
+      "state": "matched",
+      "utc": "2026-12-14T06:29:54.702340+00:00",
+      "providers_completed": 1
+    },
+    "deepreinforcementlearningbaseddynamicresourceallocationincellfreemassivemimo": {
+      "state": "matched",
+      "utc": "2026-12-14T06:29:58.258962+00:00",
+      "providers_completed": 1
+    },
+    "deepreinforcementlearningdrivenedgeoffloadingforlatencyconstrainedxrpipelines": {
+      "state": "matched",
+      "utc": "2026-12-14T06:30:02.378644+00:00",
+      "providers_completed": 1
+    },
+    "deepreinforcementlearningfor6gairanacomprehensivesurvey": {
+      "state": "retry",
+      "utc": "2026-12-14T06:30:05.915924+00:00",
+      "providers_completed": 1
+    },
+    "deepreinforcementlearningforfaultadaptiveroutingineisensteinjacobiinterconnectiontopologies": {
+      "state": "matched",
+      "utc": "2026-12-14T06:30:09.700751+00:00",
+      "providers_completed": 1
+    },
+    "deepreinforcementlearningforheatpumpandunderfloorheatingcontrolanendtoendcasestudy": {
+      "state": "retry",
+      "utc": "2026-12-14T06:30:14.866851+00:00",
+      "providers_completed": 1
+    },
+    "deepreinforcementlearningforhybridrisassistedmimocommunications": {
+      "state": "matched",
+      "utc": "2026-12-14T06:30:18.038446+00:00",
+      "providers_completed": 1
+    },
+    "deepreinforcementlearningforinterferencesuppressioninrisaidedspaceairgroundintegratednetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T06:30:21.015902+00:00",
+      "providers_completed": 1
+    },
+    "deepreinforcementlearningforoptimalportfolioallocationacomparativestudywithmeanvarianceoptimization": {
+      "state": "retry",
+      "utc": "2026-12-14T06:30:24.768186+00:00",
+      "providers_completed": 1
+    },
+    "deepreinforcementlearningforoptimizingenergyconsumptioninsmartgridsystems": {
+      "state": "retry",
+      "utc": "2026-12-14T06:30:28.280823+00:00",
+      "providers_completed": 1
+    },
+    "deepreinforcementlearningforoptimumorderexecutionmitigatingriskandmaximizingreturns": {
+      "state": "retry",
+      "utc": "2026-12-14T06:30:33.625756+00:00",
+      "providers_completed": 1
+    },
+    "deepreinforcementlearningforspacecraftattitudecontrolduringatmosphericreentry": {
+      "state": "retry",
+      "utc": "2026-12-14T06:30:37.642132+00:00",
+      "providers_completed": 1
+    },
+    "deepreinforcementlearningonitemcompatibilitygraphsforonedimensionalbinpacking": {
+      "state": "retry",
+      "utc": "2026-12-14T06:30:41.194467+00:00",
+      "providers_completed": 1
+    },
+    "deepresearch9kachallengingbenchmarkdatasetofdeepresearchagent": {
+      "state": "matched",
+      "utc": "2026-12-14T06:30:44.810946+00:00",
+      "providers_completed": 1
+    },
+    "deepresearchpretrainingviapredictivenavigation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:30:48.041029+00:00",
+      "providers_completed": 1
+    },
+    "deeprockaseismicfoundationmodelbenchmark": {
+      "state": "retry",
+      "utc": "2026-12-14T06:30:50.554351+00:00",
+      "providers_completed": 1
+    },
+    "deepspatiallyregularizedandsuperpixelbaseddiffusionlearningforunsupervisedhyperspectralimageclustering": {
+      "state": "matched",
+      "utc": "2026-12-14T06:30:54.446113+00:00",
+      "providers_completed": 1
+    },
+    "deepstagelearningautonomousdefensepoliciesagainstmultistageaptcampaigns": {
+      "state": "matched",
+      "utc": "2026-12-14T06:30:58.198228+00:00",
+      "providers_completed": 1
+    },
+    "deepsupervisedcontrastivelearningofpitchcontoursforrobustpitchaccentclassificationinseoulkorean": {
+      "state": "matched",
+      "utc": "2026-12-14T06:31:01.755091+00:00",
+      "providers_completed": 1
+    },
+    "deeptutortowardsagenticpersonalizedtutoring": {
+      "state": "retry",
+      "utc": "2026-12-14T06:31:06.442019+00:00",
+      "providers_completed": 1
+    },
+    "deepvariationalcontrastivelearningforjointriskstratificationandtimetoeventestimation": {
+      "state": "matched",
+      "utc": "2026-12-14T06:31:10.258942+00:00",
+      "providers_completed": 1
+    },
+    "deepvariationalinferencesymbolicregression": {
+      "state": "retry",
+      "utc": "2026-12-14T06:31:13.443639+00:00",
+      "providers_completed": 1
+    },
+    "deepvision103kavisuallydiversebroadcoverageandverifiablemathematicaldatasetformultimodalreasoning": {
+      "state": "matched",
+      "utc": "2026-12-14T06:31:16.549090+00:00",
+      "providers_completed": 1
+    },
+    "deepvisioninsmartmanufacturingmodernframeworkforintelligentqualitymonitoringanddiagnosis": {
+      "state": "retry",
+      "utc": "2026-12-14T06:31:20.275527+00:00",
+      "providers_completed": 1
+    },
+    "deepwaverlselfsupervisedfullwaveforminversionviareinforcementlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:31:23.510110+00:00",
+      "providers_completed": 1
+    },
+    "deepxplainxaiguidedautonomousdefenseagainstmultistageaptcampaigns": {
+      "state": "retry",
+      "utc": "2026-12-14T06:31:26.330516+00:00",
+      "providers_completed": 1
+    },
+    "defakeqenablingrealtimedeepfakedetectiononedgedevicesviaadaptivebidirectionalquantization": {
+      "state": "retry",
+      "utc": "2026-12-14T06:31:29.864574+00:00",
+      "providers_completed": 1
+    },
+    "defaultgnnadualperspectivegnnframeworkforpredictingcorporatedefaultfrombuyersellertransactionnetworks": {
+      "state": "matched",
+      "utc": "2026-12-14T06:31:33.584568+00:00",
+      "providers_completed": 1
+    },
+    "defeatstitchingfragmentedfileiocontextsforearlyransomwaredetection": {
+      "state": "retry",
+      "utc": "2026-12-14T06:31:38.738834+00:00",
+      "providers_completed": 1
+    },
+    "defedgmmdadiladecentralizedfederatedframeworkfordomainadaptation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:31:43.075116+00:00",
+      "providers_completed": 1
+    },
+    "defendingagainstbackdoorattacksviaalignmentcheckinginmodelcontrastivefederatedlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:31:47.412445+00:00",
+      "providers_completed": 1
+    },
+    "defendingagainstmodelextractionforgnnswithmodelreprogramming": {
+      "state": "matched",
+      "utc": "2026-12-14T06:31:52.151538+00:00",
+      "providers_completed": 1
+    },
+    "defendingnetworkintrusiondetectionsystemsbasedongraphneuralnetworksagainststructuraladversarialattacks": {
+      "state": "matched",
+      "utc": "2026-12-14T06:31:55.264363+00:00",
+      "providers_completed": 1
+    },
+    "defenseagainstpromptinversionattacksaninformationtheoreticapproachforllmcollaborativeinference": {
+      "state": "retry",
+      "utc": "2026-12-14T06:32:00.571623+00:00",
+      "providers_completed": 1
+    },
+    "defensiveboostingforonlineprobabilisticforecasting": {
+      "state": "retry",
+      "utc": "2026-12-14T06:32:04.926034+00:00",
+      "providers_completed": 1
+    },
+    "deficitdrivenstratifiedacquisitionforbuildingstratas12anopensaropticalcorpusforselfsupervisedlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:32:09.997283+00:00",
+      "providers_completed": 1
+    },
+    "definingdecentralizationanontologicalperspective": {
+      "state": "retry",
+      "utc": "2026-12-14T06:32:13.797693+00:00",
+      "providers_completed": 1
+    },
+    "defirankfederatedpairwiserankingforgovernanceindecentralizedfinancialnetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T06:32:18.078701+00:00",
+      "providers_completed": 1
+    },
+    "defmlearningfoundationrepresentationsfromdepthforrobotics": {
+      "state": "matched",
+      "utc": "2026-12-14T06:32:21.633512+00:00",
+      "providers_completed": 1
+    },
+    "defoeyepythonbasedsoftwareforfacilitatingtimeseriesinsaranalysisofsentinel1remotesensingdata": {
+      "state": "retry",
+      "utc": "2026-12-14T06:32:27.481895+00:00",
+      "providers_completed": 1
+    },
+    "defsynusrealtimepatientspecificintrahepaticvesselidentificationviadeformationawarectusdomainadaptation": {
+      "state": "matched",
+      "utc": "2026-12-14T06:32:30.468496+00:00",
+      "providers_completed": 1
+    },
+    "deftdisentanglementenhancedfinetuningforeegfoundationmodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:32:35.036043+00:00",
+      "providers_completed": 1
+    },
+    "deftdistributionguidedefficientfinetuningforhumanalignment": {
+      "state": "matched",
+      "utc": "2026-12-14T06:32:41.279982+00:00",
+      "providers_completed": 1
+    },
+    "defusegeneralizablebackdoordefenseforselfsupervisedencoderswithgenerativepriors": {
+      "state": "matched",
+      "utc": "2026-12-14T06:32:44.529094+00:00",
+      "providers_completed": 1
+    },
+    "degasgradientbasedoptimizationofprobabilisticprogramswithoutsampling": {
+      "state": "retry",
+      "utc": "2026-12-14T06:32:47.535399+00:00",
+      "providers_completed": 1
+    },
+    "degeneracyawareresilientresourceallocationincellfreecacheaidedmumimonetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T06:32:51.342521+00:00",
+      "providers_completed": 1
+    },
+    "degeneracyresilientteachandrepeatforgeometricallychallengingenvironmentsusingfmcwlidar": {
+      "state": "retry",
+      "utc": "2026-12-14T06:32:54.567679+00:00",
+      "providers_completed": 1
+    },
+    "degradationawarefrequencyregulationofaheterogeneousbatteryfleetviareinforcementlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:32:57.598154+00:00",
+      "providers_completed": 1
+    },
+    "degradationoffeaturespaceincontinuallearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:33:00.938360+00:00",
+      "providers_completed": 1
+    },
+    "degradedbutnotentirelyineffectivepebaseddeformablegraphneuralnetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T06:33:03.892091+00:00",
+      "providers_completed": 1
+    },
+    "degreemassmessagepassingforbetweennessrankingindirectedandundirectednetworks": {
+      "state": "matched",
+      "utc": "2026-12-14T06:33:07.087228+00:00",
+      "providers_completed": 1
+    },
+    "dekordecomposedknowledgeroutingforefficientgnnllmfusion": {
+      "state": "retry",
+      "utc": "2026-12-14T06:33:09.723790+00:00",
+      "providers_completed": 1
+    },
+    "delayedheuristicbehaviortargetcouplingforoffpolicyreinforcementlearningininventorycontrol": {
+      "state": "retry",
+      "utc": "2026-12-14T06:33:12.462251+00:00",
+      "providers_completed": 1
+    },
+    "delbert2pretrainedfingerprintlanguagemodelsfordelproteinbinderprediction": {
+      "state": "retry",
+      "utc": "2026-12-14T06:33:15.337673+00:00",
+      "providers_completed": 1
+    },
+    "delegateevalevaluatingplatformsforpersonalexternalserviceagents": {
+      "state": "retry",
+      "utc": "2026-12-14T06:33:18.119248+00:00",
+      "providers_completed": 1
+    },
+    "delta2gammabandwiseadaptivecontrastivelearningofeegforalzheimersdiseasedetection": {
+      "state": "retry",
+      "utc": "2026-12-14T06:33:21.346648+00:00",
+      "providers_completed": 1
+    },
+    "deltadeliberativemultiagentreasoningwithreinforcementlearningformultimodalpsychologicalcounseling": {
+      "state": "retry",
+      "utc": "2026-12-14T06:33:23.822661+00:00",
+      "providers_completed": 1
+    },
+    "deltaworldphysicallyconsistentinteractiveworldsimulatorsviaactionconditionedlatentincrementlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:33:26.430183+00:00",
+      "providers_completed": 1
+    },
+    "delveintotheapplicabilityofadvancedoptimizersformultitasklearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:33:29.474224+00:00",
+      "providers_completed": 1
+    },
+    "demandacceptanceusingreinforcementlearningfordynamicvehicleroutingproblemwithemissionquota": {
+      "state": "retry",
+      "utc": "2026-12-14T06:33:32.408238+00:00",
+      "providers_completed": 1
+    },
+    "dementiaetiologydiagnosisviacollaborativemetaknowledgeenhancement": {
+      "state": "matched",
+      "utc": "2026-12-14T06:33:35.246824+00:00",
+      "providers_completed": 1
+    },
+    "dementiar1reinforcedpretrainingandreasoningfromunstructuredclinicalnotesforrealworlddementiaprognosis": {
+      "state": "matched",
+      "utc": "2026-12-14T06:33:38.478048+00:00",
+      "providers_completed": 1
+    },
+    "demmolongitudinalandcrossdiseasemodellingofdigitalmobilityoutcomesviamultitasklearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:33:41.144837+00:00",
+      "providers_completed": 1
+    },
+    "demobotefficientlearningofbimanualmanipulationwithdexteroushandsfromthirdpersonhumanvideos": {
+      "state": "matched",
+      "utc": "2026-12-14T06:33:43.503459+00:00",
+      "providers_completed": 1
+    },
+    "democratizingfederatedlearningwithblockchainandmultitaskpeerprediction": {
+      "state": "retry",
+      "utc": "2026-12-14T06:33:46.198653+00:00",
+      "providers_completed": 1
+    },
+    "democratizinglargescalereoptimizationwithllmguidedmodelpatches": {
+      "state": "retry",
+      "utc": "2026-12-14T06:33:48.627271+00:00",
+      "providers_completed": 1
+    },
+    "demographicallyinformedheatmortalityriskcurvesviariskgraphneuralnetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T06:33:51.352077+00:00",
+      "providers_completed": 1
+    },
+    "demographicawareselfsupervisedanomalydetectionpretrainingforequitablerarecardiacdiagnosis": {
+      "state": "matched",
+      "utc": "2026-12-14T06:33:53.884497+00:00",
+      "providers_completed": 1
+    },
+    "demographicawaretransferlearningforsleepstageclassificationinclinicalpolysomnography": {
+      "state": "matched",
+      "utc": "2026-12-14T06:33:56.804086+00:00",
+      "providers_completed": 1
+    },
+    "demographicparitytailsforregression": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:00.251061+00:00",
+      "providers_completed": 1
+    },
+    "demographicsofcloseintessexoplanetsorbitingfgkmainsequencestars": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:03.623190+00:00",
+      "providers_completed": 1
+    },
+    "demographictrendsindigitallifelonglearningintheageofai": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:06.590747+00:00",
+      "providers_completed": 1
+    },
+    "demonstrationfreeskillcompositionfornavigationandmanipulation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:10.358043+00:00",
+      "providers_completed": 1
+    },
+    "demopsddisagreementmodulatedpolicyselfdistillation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:13.879236+00:00",
+      "providers_completed": 1
+    },
+    "demystifyinglowrankknowledgedistillationinlargelanguagemodelsconvergencegeneralizationandinformationtheoreticguarantees": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:16.681112+00:00",
+      "providers_completed": 1
+    },
+    "demystifyingonpolicydistillationwheredoestheteachersadvantagelive": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:19.599640+00:00",
+      "providers_completed": 1
+    },
+    "denasgndeterministicneighborhoodaggregationforverifiedspikinggraphinference": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:22.779307+00:00",
+      "providers_completed": 1
+    },
+    "dendriticincontextlearninginasinglelayerspikingneuralnetwork": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:25.520319+00:00",
+      "providers_completed": 1
+    },
+    "denoisedvariancebasedpruningwithoptimalbrainbiascompensation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:29.025652+00:00",
+      "providers_completed": 1
+    },
+    "denoisingdeterministicnetworksusingiterativefouriertransforms": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:31.361962+00:00",
+      "providers_completed": 1
+    },
+    "denoisingenhancedcoarsetofineinfraredsmalltargetdetectionwithattentionpriorguidedknowledgedistillation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:34.380900+00:00",
+      "providers_completed": 1
+    },
+    "denoisingimplicitvariationalinference": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:37.350727+00:00",
+      "providers_completed": 1
+    },
+    "denoisingtexturesisadifferentballgamealtogether": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:40.314972+00:00",
+      "providers_completed": 1
+    },
+    "densecontrolinstancelevelcontrollablesynthesisofdensecrowdimage": {
+      "state": "matched",
+      "utc": "2026-12-14T06:34:42.888738+00:00",
+      "providers_completed": 1
+    },
+    "densefeaturelearningvialinearstructurepreservationinmedicaldata": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:45.110449+00:00",
+      "providers_completed": 1
+    },
+    "densejointbasedobstacleaidedlocomotionwithajointrepositionablesnakerobot": {
+      "state": "matched",
+      "utc": "2026-12-14T06:34:47.416832+00:00",
+      "providers_completed": 1
+    },
+    "denserneqbetterlimitsofonpolicyselfdistillationforcontinualposttraining": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:49.704440+00:00",
+      "providers_completed": 1
+    },
+    "densestructuralcompressionoftransformersviagaugecorrectchannelremoval": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:52.477171+00:00",
+      "providers_completed": 1
+    },
+    "densetrftextureawareunsupervisedrepresentationadaptationforsurgicalscenedenseprediction": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:54.833808+00:00",
+      "providers_completed": 1
+    },
+    "densetwinsdensemodalitydecouplingformultimodalselfsupervision": {
+      "state": "retry",
+      "utc": "2026-12-14T06:34:57.570404+00:00",
+      "providers_completed": 1
+    },
+    "densityinformedpseudocountsforcalibratedevidentialdeeplearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:00.267686+00:00",
+      "providers_completed": 1
+    },
+    "densitylevelbackwarderrorforlownfegenerativeflows": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:03.998844+00:00",
+      "providers_completed": 1
+    },
+    "densitymatrixrnndmrnnaquantuminformationtheoreticframeworkformodelingmusicalcontextandpolyphony": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:06.954113+00:00",
+      "providers_completed": 1
+    },
+    "densityreweightedentropicoptimaltransportdecouplinggeometryfromsamplingdensity": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:10.168588+00:00",
+      "providers_completed": 1
+    },
+    "dentalpanoramicradiographanalysisusingyolo26fromtoothdetectiontodiseasediagnosis": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:13.526028+00:00",
+      "providers_completed": 1
+    },
+    "dependencemeasuresviaadaptedoptimaltransportstabilityandratesofconvergence": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:16.714397+00:00",
+      "providers_completed": 1
+    },
+    "dependencyaidetectingaigeneratedtextthroughdependencyparsing": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:19.189849+00:00",
+      "providers_completed": 1
+    },
+    "dependencycompressionandsynergyaunifiedinformationtheoreticviewofmultimodallearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:21.428679+00:00",
+      "providers_completed": 1
+    },
+    "deployingahybridpvfinderalgorithmforprimaryvertexreconstructioninlhcbsgpuresidenthlt1": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:23.947084+00:00",
+      "providers_completed": 1
+    },
+    "deployingselfsupervisedlearningforrealseismicdatadenoising": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:26.309486+00:00",
+      "providers_completed": 1
+    },
+    "deploymentefficiencyclaimsinfederatediotintrusiondetectionevidencecomplexityandcosttradeoffs": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:29.279099+00:00",
+      "providers_completed": 1
+    },
+    "deploymentefficientshorttermloadforecastinginaidatacentersviasequencetopointknowledgedistillation": {
+      "state": "matched",
+      "utc": "2026-12-14T06:35:31.714712+00:00",
+      "providers_completed": 1
+    },
+    "depsearchlearningdependencyawarereasoningtraceswithpersistentmemory": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:34.509902+00:00",
+      "providers_completed": 1
+    },
+    "deptglaparallelframeworkformemorybasedtgnntrainingwithadaptivetemporaldatadependencymanagement": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:38.170651+00:00",
+      "providers_completed": 1
+    },
+    "depthbeforebreadthreversetoforwardcurriculumwithadvantagedecompositionforllmagent": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:41.729513+00:00",
+      "providers_completed": 1
+    },
+    "depthguidedcontrastivelearningfor2drepresentationswith3dspatialawareness": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:44.489082+00:00",
+      "providers_completed": 1
+    },
+    "depthonlyopenvocabulary3dsemanticsegmentationforprivacypreservingroboticapplications": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:47.167541+00:00",
+      "providers_completed": 1
+    },
+    "depthpolyppseudodepthguidedlightweightsegmentationforrealtimecolonoscopy": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:49.496816+00:00",
+      "providers_completed": 1
+    },
+    "depththroughrecurrencetowardsultraefficientondeviceasr": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:52.967756+00:00",
+      "providers_completed": 1
+    },
+    "depthwiserepresentationdevelopmentunderblockwiseselfsupervisedlearningforvideovisiontransformers": {
+      "state": "retry",
+      "utc": "2026-12-14T06:35:57.677369+00:00",
+      "providers_completed": 1
+    },
+    "deraggregatorsinwholesaleelectricitymarketsahybridmeanfieldframeworkwithendogenouspricefeedback": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:00.451669+00:00",
+      "providers_completed": 1
+    },
+    "derecodecouplingrepresentationandcoordinationlearningforobjectadaptivedecentralizedmultirobotcooperativegraspingandlifting": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:03.673232+00:00",
+      "providers_completed": 1
+    },
+    "dereplearningdepthrepresentationsforendtoendnavigationinclutteredenvironments": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:06.381910+00:00",
+      "providers_completed": 1
+    },
+    "derivationofthebornruleandoperationalquantumformalismintheaccessibilityframeworkthroughboundaryreduction": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:08.841821+00:00",
+      "providers_completed": 1
+    },
+    "derivingacomprehensivedatasetofopticalconstantsformetalhalideperovskites": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:11.302161+00:00",
+      "providers_completed": 1
+    },
+    "dermaeimprovingskinlesionclassificationthroughconditionedlatentdiffusionandmaedistillation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:13.741387+00:00",
+      "providers_completed": 1
+    },
+    "dermkgaconceptcentricknowledgegraphforinterpretableskindiseasediagnosisfromdermatologicalmorphology": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:17.502125+00:00",
+      "providers_completed": 1
+    },
+    "dermogptopenweightsandopendataformorphologygroundeddermatologicalreasoningmllms": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:20.057683+00:00",
+      "providers_completed": 1
+    },
+    "descentguidedpolicygradientforscalablecooperativemultiagentlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:22.714414+00:00",
+      "providers_completed": 1
+    },
+    "designandempiricalstudyofalargelanguagemodelbasedmultiagentinvestmentsystemforchinesepublicreits": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:25.148073+00:00",
+      "providers_completed": 1
+    },
+    "designandovertheairevaluationofadigitaltwindrivensitespecificneuralreceiverfor5gnronnvidiadgxspark": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:27.667060+00:00",
+      "providers_completed": 1
+    },
+    "designbasedcausalinferenceforroccurves": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:30.400719+00:00",
+      "providers_completed": 1
+    },
+    "designbasedtheoryforcausalinferencefromadaptiveexperiments": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:33.245113+00:00",
+      "providers_completed": 1
+    },
+    "designerrsievolvingproceduralmemoryfromusertrafficforgraphicdesignagent": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:35.679809+00:00",
+      "providers_completed": 1
+    },
+    "designingactivetethernetsystemsforspacedebriscapturewithgraphlearningaidedmixedcombinatorialoptimization": {
+      "state": "matched",
+      "utc": "2026-12-14T06:36:38.166151+00:00",
+      "providers_completed": 1
+    },
+    "designingadaptiveaffectivechatbotsforonlinelearningtradeoffsbetweenusercontrolautomationandtransparency": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:40.843717+00:00",
+      "providers_completed": 1
+    },
+    "designingadaptivedigitalnudgingsystemswithllmdrivenreasoning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:43.586978+00:00",
+      "providers_completed": 1
+    },
+    "designinganadaptiverobustandevolutionarygameframeworkforminimumshipmentquotasincapacityconstrainedfreightmarkets": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:46.554969+00:00",
+      "providers_completed": 1
+    },
+    "designinganauditablellmsupportedworkflowforqualitativethematicanalysis": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:49.193061+00:00",
+      "providers_completed": 1
+    },
+    "designinghumangenaiinteractionforcmoocdiscussionfacilitationeffectsofacollaborativeaiintheloopworkflowonsocialandcognitivepresence": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:51.996888+00:00",
+      "providers_completed": 1
+    },
+    "designingindependentvariationaguidediterationmethodologyforpriceexperimentsinshortcorrelatedpanels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:54.722718+00:00",
+      "providers_completed": 1
+    },
+    "designinginformationinaforestalgorithmicaspects": {
+      "state": "retry",
+      "utc": "2026-12-14T06:36:58.237469+00:00",
+      "providers_completed": 1
+    },
+    "designingrnaswithlanguagemodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:37:01.133977+00:00",
+      "providers_completed": 1
+    },
+    "designingsolutionstogeophysicalinverseproblemsbychangingvariables": {
+      "state": "retry",
+      "utc": "2026-12-14T06:37:04.411229+00:00",
+      "providers_completed": 1
+    },
+    "designingsustainablefederatedlearningasaserviceusingneuralarchitecturesearch": {
+      "state": "retry",
+      "utc": "2026-12-14T06:37:07.938047+00:00",
+      "providers_completed": 1
+    },
+    "designoptimizationoftendondrivenrobotsconsideringtendonwrappingandshortcut": {
+      "state": "matched",
+      "utc": "2026-12-14T06:37:10.725628+00:00",
+      "providers_completed": 1
+    },
+    "designspaceexplorationofreinforcementlearningconfigurationsforpostlegalizationplacement": {
+      "state": "retry",
+      "utc": "2026-12-14T06:37:13.669824+00:00",
+      "providers_completed": 1
+    },
+    "designtimeoptimizationofdeepneuralnetworksforintermittentlearningonmicrocontrollers": {
+      "state": "retry",
+      "utc": "2026-12-14T06:37:16.469313+00:00",
+      "providers_completed": 1
+    },
+    "detailanywherefashiondetailgenerationviacrossmodalfeaturealignmentdistillation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:37:18.969873+00:00",
+      "providers_completed": 1
+    },
+    "detectandactautomateddynamicoptimizerthroughmetablackboxoptimization": {
+      "state": "matched",
+      "utc": "2026-12-14T06:37:22.415188+00:00",
+      "providers_completed": 1
+    },
+    "detectinanysceneanagenticframeworkforobjectdetectionwithexperienceawarereasoning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:37:25.105556+00:00",
+      "providers_completed": 1
+    },
+    "detectingandmitigatingbackdoorattacksinotaflsystemsatwostagerobustaggregationscheme": {
+      "state": "retry",
+      "utc": "2026-12-14T06:37:27.624018+00:00",
+      "providers_completed": 1
+    },
+    "detectingandmitigatingshapeinducedbiasinscatteringbasedmicroplasticcharacterization": {
+      "state": "retry",
+      "utc": "2026-12-14T06:37:32.190033+00:00",
+      "providers_completed": 1
+    },
+    "detectingatypicalclientsinfederatedlearningviarepresentationleveldivergence": {
+      "state": "matched",
+      "utc": "2026-12-14T06:37:34.524804+00:00",
+      "providers_completed": 1
+    },
+    "detectingbrickkilninfrastructureatscalegraphfoundationandremotesensingmodelsforsatelliteimagerydata": {
+      "state": "retry",
+      "utc": "2026-12-14T06:37:36.922556+00:00",
+      "providers_completed": 1
+    },
+    "detectingdiffusiongeneratedimagesviadynamicassemblyforests": {
+      "state": "retry",
+      "utc": "2026-12-14T06:37:39.389850+00:00",
+      "providers_completed": 1
+    },
+    "detectingexplanatoryinsufficiencyinlearnedrepresentationsaframeworkforrepresentationalvigilance": {
+      "state": "retry",
+      "utc": "2026-12-14T06:37:41.786445+00:00",
+      "providers_completed": 1
+    },
+    "detectingfakereviewergroupsindynamicnetworksanadaptivegraphlearningmethod": {
+      "state": "matched",
+      "utc": "2026-12-14T06:37:44.757297+00:00",
+      "providers_completed": 1
+    },
+    "detectingfalsedatainjectionandunstableoperationinsmartgridviasystemawaregraphboundarylearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:37:47.043299+00:00",
+      "providers_completed": 1
+    },
+    "detectinghallucinationinllmstracingthetopologicalsignaturesofimpairedcontextsharing": {
+      "state": "retry",
+      "utc": "2026-12-14T06:37:50.557940+00:00",
+      "providers_completed": 1
+    },
+    "detectinghallucinationsforlargelanguagemodelbasedknowledgegraphreasoning": {
+      "state": "matched",
+      "utc": "2026-12-14T06:37:53.361784+00:00",
+      "providers_completed": 1
+    },
+    "detectinghallucinationsinlargelanguagemodelsviainternalattentiondivergencesignals": {
+      "state": "retry",
+      "utc": "2026-12-14T06:37:55.871540+00:00",
+      "providers_completed": 1
+    },
+    "detectinghallucinationsinspeechllmsatinferencetimeusingattentionmaps": {
+      "state": "matched",
+      "utc": "2026-12-14T06:37:58.962053+00:00",
+      "providers_completed": 1
+    },
+    "detectinghighpotentialsmeswithheterogeneousgraphneuralnetworks": {
+      "state": "matched",
+      "utc": "2026-12-14T06:38:02.265517+00:00",
+      "providers_completed": 1
+    },
+    "detectinginformationchannelsincongressionaltradingviatemporalgraphlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:38:05.119956+00:00",
+      "providers_completed": 1
+    },
+    "detectingmiscitationonthescholarlywebthroughllmaugmentedtextrichgraphlearning": {
+      "state": "matched",
+      "utc": "2026-12-14T06:38:07.416566+00:00",
+      "providers_completed": 1
+    },
+    "detectingrlvrtrainingdataviastructuralconvergenceofreasoning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:38:10.175966+00:00",
+      "providers_completed": 1
+    },
+    "detectingstructuralchangesinhighdimensionalmultivariateregressionmodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:38:13.342371+00:00",
+      "providers_completed": 1
+    },
+    "detectingthemachineacomprehensivebenchmarkofaigeneratedtextdetectorsacrossarchitecturesdomainsandadversarialconditions": {
+      "state": "retry",
+      "utc": "2026-12-14T06:38:16.075672+00:00",
+      "providers_completed": 1
+    },
+    "detectingunknownobjectsviaenergybasedseparationforopenworldobjectdetection": {
+      "state": "retry",
+      "utc": "2026-12-14T06:38:18.880572+00:00",
+      "providers_completed": 1
+    },
+    "detectionandclassificationofprecancerouscellsinpapsmearsanensemblestrategyfortherivacervicalcytologychallenge": {
+      "state": "retry",
+      "utc": "2026-12-14T06:38:21.266989+00:00",
+      "providers_completed": 1
+    },
+    "detectionefficientwatermarkingforvisionlanguageagentsviariskconstrainedstrengthallocation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:38:23.852785+00:00",
+      "providers_completed": 1
+    },
+    "detectionofautonomousshuttlesinurbantrafficimagesusingadaptiveresidualcontext": {
+      "state": "retry",
+      "utc": "2026-12-14T06:38:26.792412+00:00",
+      "providers_completed": 1
+    },
+    "detectrlxtowardsreliablemultilingualandrealworldllmgeneratedtextdetection": {
+      "state": "matched",
+      "utc": "2026-12-14T06:38:29.706163+00:00",
+      "providers_completed": 1
+    },
+    "determinantalpointprocesssamplingforbioacousticactivelearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:38:32.379379+00:00",
+      "providers_completed": 1
+    },
+    "determinationofnuclearpdfsusingmarkovchainmontecarlomethods": {
+      "state": "matched",
+      "utc": "2026-12-14T06:38:36.460797+00:00",
+      "providers_completed": 1
+    },
+    "determiningatomicstructurefromspectroscopyviaanactivelearningframework": {
+      "state": "retry",
+      "utc": "2026-12-14T06:38:39.071675+00:00",
+      "providers_completed": 1
+    },
+    "deterministicandprobabilisticneuralsurrogatesofglobalhybridvlasovsimulations": {
+      "state": "matched",
+      "utc": "2026-12-14T06:38:41.660963+00:00",
+      "providers_completed": 1
+    },
+    "deterministicstatespacegovernanceofllmsviamultiobjectiveoptimizationenvelopesandjacobiansteering": {
+      "state": "retry",
+      "utc": "2026-12-14T06:38:44.057732+00:00",
+      "providers_completed": 1
+    },
+    "detoxfeddetectingtoxicconversationsinthefediversewithfederatedgraphneuralnetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T06:38:46.660711+00:00",
+      "providers_completed": 1
+    },
+    "developingafoundationmodelforhighresolutionremotesensingdataofthenetherlands": {
+      "state": "retry",
+      "utc": "2026-12-14T06:38:49.288146+00:00",
+      "providers_completed": 1
+    },
+    "developingastrongpretrainedbasemodelforplantleafdiseaseclassification": {
+      "state": "retry",
+      "utc": "2026-12-14T06:38:52.016423+00:00",
+      "providers_completed": 1
+    },
+    "developmentanddesignofflkitastructuredonboardingtoolkitforfederatedlearninginhealthandlifesciences": {
+      "state": "retry",
+      "utc": "2026-12-14T06:38:54.470480+00:00",
+      "providers_completed": 1
+    },
+    "developmentandmulticenterevaluationofdomainadaptedspeechrecognitionforhumanaiteaminginrealworldgastrointestinalendoscopy": {
+      "state": "retry",
+      "utc": "2026-12-14T06:38:57.606366+00:00",
+      "providers_completed": 1
+    },
+    "developmentandvalidationofafacultyartificialintelligenceliteracyandcompetencyfalconaiscaleforhighereducation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:39:00.637996+00:00",
+      "providers_completed": 1
+    },
+    "developmentofadeepreinforcementlearningapproachfortransitionstatesearchinmolecularsystemsatransferablemodelacrossstructuralanddimensionalvariations": {
+      "state": "retry",
+      "utc": "2026-12-14T06:39:04.280909+00:00",
+      "providers_completed": 1
+    },
+    "developmentofaneffectivefederatedlearningbaseddefensesystemagainstphishingattacksonmobileplatforms": {
+      "state": "retry",
+      "utc": "2026-12-14T06:39:07.155085+00:00",
+      "providers_completed": 1
+    },
+    "deviceassociationandresourceallocationforhierarchicalsplitfederatedlearninginspaceairgroundintegratednetwork": {
+      "state": "retry",
+      "utc": "2026-12-14T06:39:14.699801+00:00",
+      "providers_completed": 1
+    },
+    "deviceinducedmobilityheterogeneityanditsimpactonfederatednextlocationprediction": {
+      "state": "retry",
+      "utc": "2026-12-14T06:39:17.573170+00:00",
+      "providers_completed": 1
+    },
+    "deviceinvarianceusingdomainadaptationonacousticsceneclassification": {
+      "state": "matched",
+      "utc": "2026-12-14T06:39:21.529409+00:00",
+      "providers_completed": 1
+    },
+    "devilisinnarrowpolicyunleashingexplorationindrivingvlamodels": {
+      "state": "matched",
+      "utc": "2026-12-14T06:39:25.659115+00:00",
+      "providers_completed": 1
+    },
+    "devotgtemporalgraphneuralnetworksformodelingcelegansdevelopmentalconnectomics": {
+      "state": "retry",
+      "utc": "2026-12-14T06:39:29.665461+00:00",
+      "providers_completed": 1
+    },
+    "dexdigitlevelearlyexitforenergyefficientmsdfneuralnetworkinference": {
+      "state": "retry",
+      "utc": "2026-12-14T06:39:33.155074+00:00",
+      "providers_completed": 1
+    },
+    "dexformer20towardsacrossembodimentfoundationpolicyfordexterousgrasping": {
+      "state": "retry",
+      "utc": "2026-12-14T06:39:36.104848+00:00",
+      "providers_completed": 1
+    },
+    "dexjocoxbenchmarkingactionrepresentationsformultihanddexterousmanipulation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:39:38.894491+00:00",
+      "providers_completed": 1
+    },
+    "dexopddualextrapolationonpolicydistillationfordiffusionmodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:39:42.724758+00:00",
+      "providers_completed": 1
+    },
+    "dexposurefmatimeseriesgraphfoundationmodelforcreditexposuresandstabilityondecentralizedfinancialnetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T06:39:45.957962+00:00",
+      "providers_completed": 1
+    },
+    "dexscaleadisaggregatedliveeditableframeworkforcontinualrobotlearningatscale": {
+      "state": "retry",
+      "utc": "2026-12-14T06:39:49.623120+00:00",
+      "providers_completed": 1
+    },
+    "dexterousrobotichandsinthefoundationmodeleraafullstacksurveyofhardwaredatacrossembodimenttransferlearningandevaluation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:39:52.708468+00:00",
+      "providers_completed": 1
+    },
+    "dexvitaccollectinghumanvisuotactilekinematicdemonstrationsforcontactrichdexterousmanipulation": {
+      "state": "matched",
+      "utc": "2026-12-14T06:39:55.594151+00:00",
+      "providers_completed": 1
+    },
+    "dexworldmodelcausallatentworldmodelingtowardsautomatedlearningofembodiedtasks": {
+      "state": "retry",
+      "utc": "2026-12-14T06:39:59.032888+00:00",
+      "providers_completed": 1
+    },
+    "dfposcalingvaluemodelingviadistributionalflowtowardsrobustandgeneralizablellmposttraining": {
+      "state": "retry",
+      "utc": "2026-12-14T06:40:04.483652+00:00",
+      "providers_completed": 1
+    },
+    "dfrostdecentralizedfederatedprompttuningviaoptimaltransportfornoniidandimbalanceddata": {
+      "state": "retry",
+      "utc": "2026-12-14T06:40:07.412465+00:00",
+      "providers_completed": 1
+    },
+    "dgcolearnanefficientcollaborativelearningframeworkfordynamicgraphs": {
+      "state": "retry",
+      "utc": "2026-12-14T06:40:10.308882+00:00",
+      "providers_completed": 1
+    },
+    "dgcpathdistributionawaregenerativecontrastiveframeworkforselfsupervisedpathrepresentationlearningextendedversion": {
+      "state": "retry",
+      "utc": "2026-12-14T06:40:14.407012+00:00",
+      "providers_completed": 1
+    },
+    "dgfedreuseproxygradientgatedcachedupdatereusewithmatchedsparseuplinkaccounting": {
+      "state": "retry",
+      "utc": "2026-12-14T06:40:17.846807+00:00",
+      "providers_completed": 1
+    },
+    "dgpexplainergeneratingprototypesequenceexplanationsfordynamicgraphneuralnetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T06:40:21.197097+00:00",
+      "providers_completed": 1
+    },
+    "dgporlsteeredgraphdiffusionforneuralarchitecturegeneration": {
+      "state": "matched",
+      "utc": "2026-12-14T06:40:24.358708+00:00",
+      "providers_completed": 1
+    },
+    "dgrnetdisagreementguidedrefinementforuncertaintyawarebraintumorsegmentation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:40:27.144103+00:00",
+      "providers_completed": 1
+    },
+    "dgtmapdirectionalglobaltraversabilitymappingutilizingmultitasklearningforheterogeneousvehicles": {
+      "state": "retry",
+      "utc": "2026-12-14T06:40:30.149387+00:00",
+      "providers_completed": 1
+    },
+    "dheamecdanembodiedintelligencepowereddrlalgorithmforauvtrackinginunderwaterenvironmentswithhighdimensionalfeatures": {
+      "state": "retry",
+      "utc": "2026-12-14T06:40:33.013803+00:00",
+      "providers_completed": 1
+    },
+    "diaclipauniversalrepresentationlearningframeworkforzeroshotdiaproteomics": {
+      "state": "retry",
+      "utc": "2026-12-14T06:40:35.876697+00:00",
+      "providers_completed": 1
+    },
+    "diagnosingclassificationuncertaintyofhyperspectrallandcovermapswithconformalpredictionandspectralunmixing": {
+      "state": "retry",
+      "utc": "2026-12-14T06:40:39.032436+00:00",
+      "providers_completed": 1
+    },
+    "diagnosingepistemicuncertaintyinneuraloperatorseffectsofinitializationdiscretizationandfunctionsampling": {
+      "state": "retry",
+      "utc": "2026-12-14T06:40:41.882007+00:00",
+      "providers_completed": 1
+    },
+    "diagnosinggnnfailuremodeswithlayerwiseprobeentropy": {
+      "state": "retry",
+      "utc": "2026-12-14T06:40:44.228123+00:00",
+      "providers_completed": 1
+    },
+    "diagnosingllmjudgereliabilityconformalpredictionsetsandtransitivityviolations": {
+      "state": "retry",
+      "utc": "2026-12-14T06:40:47.755428+00:00",
+      "providers_completed": 1
+    },
+    "diagnosisconditionedspatialgatinganddecoderlevelsupervisedcontrastivelearningforradiologyreportgeneration": {
+      "state": "retry",
+      "utc": "2026-12-14T06:40:51.074951+00:00",
+      "providers_completed": 1
+    },
+    "dialeracaseforimprovingrareclassaccuracyinretrainingfreeedgevideoanalytics": {
+      "state": "retry",
+      "utc": "2026-12-14T06:40:54.650432+00:00",
+      "providers_completed": 1
+    },
+    "diallmaninvestigationintotherobustnessgenerationgapinenglishdialectadaptation": {
+      "state": "matched",
+      "utc": "2026-12-14T06:40:57.460512+00:00",
+      "providers_completed": 1
+    },
+    "dialoguemodeloptimizationviaagentgameandadaptivetreebasedgrpo": {
+      "state": "retry",
+      "utc": "2026-12-14T06:41:00.688913+00:00",
+      "providers_completed": 1
+    },
+    "dialoguesidonrecoveringfullduplexdialoguetracksfrominthewilddialogueaudio": {
+      "state": "matched",
+      "utc": "2026-12-14T06:41:05.658542+00:00",
+      "providers_completed": 1
+    },
+    "dialoguetelemetryturnlevelinstrumentationforautonomousinformationgathering": {
+      "state": "retry",
+      "utc": "2026-12-14T06:41:10.242340+00:00",
+      "providers_completed": 1
+    },
+    "diamondtransportsinquadraticformanddistortedoptimaltransport": {
+      "state": "retry",
+      "utc": "2026-12-14T06:41:14.390731+00:00",
+      "providers_completed": 1
+    },
+    "diarizenexplainedatutorialfortheopensourcestateoftheartspeakerdiarizationpipeline": {
+      "state": "retry",
+      "utc": "2026-12-14T06:41:17.977556+00:00",
+      "providers_completed": 1
+    },
+    "diarymatchingandthespatialdistributionofsynthetictraveldemandbehaviouralrepresentationlearningwithineqasim": {
+      "state": "retry",
+      "utc": "2026-12-14T06:41:21.705572+00:00",
+      "providers_completed": 1
+    },
+    "diascriberaspeechllmforjointdiarizationandtranscriptioninmultispeakerscenarios": {
+      "state": "retry",
+      "utc": "2026-12-14T06:41:25.235885+00:00",
+      "providers_completed": 1
+    },
+    "diaurecdualintentspacerepresentationoptimizationforrecommendation": {
+      "state": "matched",
+      "utc": "2026-12-14T06:41:30.381450+00:00",
+      "providers_completed": 1
+    },
+    "dibodpreservingtheinvariantcoreforrobustheterogeneousgraphadaptationviadecoupledinformationbottleneckandonlinedistillation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:41:33.745010+00:00",
+      "providers_completed": 1
+    },
+    "dicaldisagreementinformedconfidencecalibrationforposttrainedllms": {
+      "state": "retry",
+      "utc": "2026-12-14T06:41:37.301948+00:00",
+      "providers_completed": 1
+    },
+    "dicediffusionlargelanguagemodelsexcelatgeneratingcudakernels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:41:39.962419+00:00",
+      "providers_completed": 1
+    },
+    "dictdatainjectionandcontrastivetrajectoryrefinementforconditionalimagegenerationwithdiffusionmodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:41:42.924120+00:00",
+      "providers_completed": 1
+    },
+    "dietlearningtodistilldatasetcontinuallyforrecommendersystems": {
+      "state": "retry",
+      "utc": "2026-12-14T06:41:45.901439+00:00",
+      "providers_completed": 1
+    },
+    "dietyourllmdimensionwiseglobalpruningofllmsviamergingtaskspecificimportancescore": {
+      "state": "retry",
+      "utc": "2026-12-14T06:41:49.434779+00:00",
+      "providers_completed": 1
+    },
+    "diffcoldadiffusionbasedgenerativemodelforcoldstartitemrecommendation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:41:52.766940+00:00",
+      "providers_completed": 1
+    },
+    "diffcvediffusionbasedcompressedvideoenhancement": {
+      "state": "retry",
+      "utc": "2026-12-14T06:41:55.380363+00:00",
+      "providers_completed": 1
+    },
+    "diffeomorphicmarkovchainmontecarlofastmixingforheavytaileddistributions": {
+      "state": "retry",
+      "utc": "2026-12-14T06:41:58.154664+00:00",
+      "providers_completed": 1
+    },
+    "differencebasedhighdimensionallongruncovariancematrixestimationformeanshifttimeseries": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:01.555412+00:00",
+      "providers_completed": 1
+    },
+    "differenceindifferencesusingdoublenegativecontrolsandgraphneuralnetworksforunmeasurednetworkconfounding": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:04.640063+00:00",
+      "providers_completed": 1
+    },
+    "differenceofconvexregularizationforgraphlearningbydifferentiableprogramming": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:07.792794+00:00",
+      "providers_completed": 1
+    },
+    "differentcorruptionsdifferentsignalsuncertaintyandlossinfederateddataquality": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:10.351787+00:00",
+      "providers_completed": 1
+    },
+    "differentiabilityandconvexityofthesolutionmapsforfullynonlinearparabolichjbequations": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:13.139173+00:00",
+      "providers_completed": 1
+    },
+    "differentiablecausaldiscoveryforsingularlinearmodelsunderconfounding": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:16.137299+00:00",
+      "providers_completed": 1
+    },
+    "differentiablegraphneuralnetworksimulatorforthebackanalysisofpostliquefactionresidualstrengthfromflowfailurerunout": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:18.802118+00:00",
+      "providers_completed": 1
+    },
+    "differentiablekoopmanoperatorforcontrastivelearningondynamicgraphs": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:21.929386+00:00",
+      "providers_completed": 1
+    },
+    "differentiablemaximumlikelihoodnoiseestimationforquantumerrorcorrection": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:30.168210+00:00",
+      "providers_completed": 1
+    },
+    "differentiableoptimizationlayeredsafetycriticalcontrolforriskawarenavigationviaconformalprediction": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:32.904210+00:00",
+      "providers_completed": 1
+    },
+    "differentiablesystematicresamplingforvariationalsequentialmontecarlo": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:36.022765+00:00",
+      "providers_completed": 1
+    },
+    "differentiabletripartitemodularityforclusteringheterogeneousgraphs": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:40.386499+00:00",
+      "providers_completed": 1
+    },
+    "differentiablevectorquantizationforratedistortionoptimizationofgenerativeimagecompression": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:43.029643+00:00",
+      "providers_completed": 1
+    },
+    "differentiallearningforrobustpredictionofthermalstabilitywithapplicationtoenergeticmaterials": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:45.912131+00:00",
+      "providers_completed": 1
+    },
+    "differentiallyprivateconformalprediction": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:48.273372+00:00",
+      "providers_completed": 1
+    },
+    "differentiallyprivatefederatedclassincrementallearningforeegmentalstateclassification": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:50.540998+00:00",
+      "providers_completed": 1
+    },
+    "differentiallyprivateinferenceforlongitudinallinearregression": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:53.315990+00:00",
+      "providers_completed": 1
+    },
+    "differentiallyprivatemodelmerging": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:55.521352+00:00",
+      "providers_completed": 1
+    },
+    "differentiallyprivatemotifpreservingmultimodalhashing": {
+      "state": "retry",
+      "utc": "2026-12-14T06:42:57.586112+00:00",
+      "providers_completed": 1
+    },
+    "differentiallyprivateoneshotfederatedinferenceforlinearmixedmodelsvialosslesslikelihoodreconstruction": {
+      "state": "retry",
+      "utc": "2026-12-14T06:43:00.010460+00:00",
+      "providers_completed": 1
+    },
+    "differentialmentaldisorderdetectionwithpsychologyinspiredmultimodalstimuli": {
+      "state": "matched",
+      "utc": "2026-12-14T06:43:03.211064+00:00",
+      "providers_completed": 1
+    },
+    "differentialprivacyfortransformerembeddingsoftextwithnonparametricvariationalinformationbottleneck": {
+      "state": "retry",
+      "utc": "2026-12-14T06:43:06.067028+00:00",
+      "providers_completed": 1
+    },
+    "differentialprivacyinfeaturereconstructionaidedfederatedlearningforagentssemanticcommunicationmodelupdate": {
+      "state": "retry",
+      "utc": "2026-12-14T06:43:08.402643+00:00",
+      "providers_completed": 1
+    },
+    "differentialprivacyintwolayernetworkshowdpsgdharmsfairnessandrobustness": {
+      "state": "retry",
+      "utc": "2026-12-14T06:43:11.034232+00:00",
+      "providers_completed": 1
+    },
+    "differentialvotinglossfunctionsforaxiomaticallydiverseaggregationofheterogeneouspreferences": {
+      "state": "retry",
+      "utc": "2026-12-14T06:43:13.433498+00:00",
+      "providers_completed": 1
+    },
+    "differentiatedpickuppointofferingforemissionreductioninlastmiledelivery": {
+      "state": "retry",
+      "utc": "2026-12-14T06:43:15.987665+00:00",
+      "providers_completed": 1
+    },
+    "differentiatingbisimulationmetricsaframeworkforparametricmarkovchainfittingviabicausaloptimaltransport": {
+      "state": "retry",
+      "utc": "2026-12-14T06:43:19.958388+00:00",
+      "providers_completed": 1
+    },
+    "differentstatisticalperspectivesforunderstandinggeneralisationingraphneuralnetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T06:43:22.410135+00:00",
+      "providers_completed": 1
+    },
+    "diffesstagewisestructuraldiffusionpruningviaevolutionarysearch": {
+      "state": "retry",
+      "utc": "2026-12-14T06:43:25.165145+00:00",
+      "providers_completed": 1
+    },
+    "diffgraphanautomatedagentdrivenmodelmergingframeworkforinthewildtexttoimagegeneration": {
+      "state": "retry",
+      "utc": "2026-12-14T06:43:28.046040+00:00",
+      "providers_completed": 1
+    },
+    "diffhlsdifferentiallearningforhighlevelsynthesisqorpredictionwithgnnsandllmcodeembeddings": {
+      "state": "matched",
+      "utc": "2026-12-14T06:43:30.735890+00:00",
+      "providers_completed": 1
+    },
+    "diffinfinfluenceguideddiffusionforsupervisionalignmentinfacialattributelearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:43:33.373009+00:00",
+      "providers_completed": 1
+    },
+    "diffkddcispredictingupgradeofductalcarcinomainsituwithdiffusionaugmentationandknowledgedistillation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:43:36.335669+00:00",
+      "providers_completed": 1
+    },
+    "diffkddiffusionbasedknowledgedistillationforcollaborativeperceptionundercorruptions": {
+      "state": "matched",
+      "utc": "2026-12-14T06:43:39.221209+00:00",
+      "providers_completed": 1
+    },
+    "diffplacestreetviewgenerationviaplacecontrollablediffusionmodelenhancingplacerecognition": {
+      "state": "matched",
+      "utc": "2026-12-14T06:43:42.878385+00:00",
+      "providers_completed": 1
+    },
+    "diffptsrethinkingdiffusionelboforprobabilistictimeseriesforecasting": {
+      "state": "retry",
+      "utc": "2026-12-14T06:43:45.565096+00:00",
+      "providers_completed": 1
+    },
+    "diffsafemergemitigatingbackdoorinheritanceindiffusionmodelmerging": {
+      "state": "retry",
+      "utc": "2026-12-14T06:43:48.634369+00:00",
+      "providers_completed": 1
+    },
+    "diffureasonbridginglatentreasoningandgenerativerefinementforsequentialrecommendation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:43:52.563812+00:00",
+      "providers_completed": 1
+    },
+    "diffusamdiffusionbasedpromptfreesam2forfewshotandsourcefreemedicalimagesegmentation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:43:55.666987+00:00",
+      "providers_completed": 1
+    },
+    "diffusedsplitfedlatentdiffusionbasedobfuscationforreconstructionresilientsplitfederatedmedicalimagesegmentation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:43:58.601479+00:00",
+      "providers_completed": 1
+    },
+    "diffusionapproximationstoschrödingerbridgesandtheconvergenceofentropicpotentials": {
+      "state": "retry",
+      "utc": "2026-12-14T06:44:03.051101+00:00",
+      "providers_completed": 1
+    },
+    "diffusionbasedmakeuptransferwithfacialregionawaremakeupfeatures": {
+      "state": "retry",
+      "utc": "2026-12-14T06:44:06.830277+00:00",
+      "providers_completed": 1
+    },
+    "diffusionbasedsrgbrealnoisegenerationviapromptdrivennoiserepresentationlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:44:09.720418+00:00",
+      "providers_completed": 1
+    },
+    "diffusionbasedstochasticoperatornetworksforuncertaintyquantificationinstochasticpartialdifferentialequations": {
+      "state": "retry",
+      "utc": "2026-12-14T06:44:13.320590+00:00",
+      "providers_completed": 1
+    },
+    "diffusionbasedunpaireddatalearningforinverseproblems": {
+      "state": "retry",
+      "utc": "2026-12-14T06:44:16.496729+00:00",
+      "providers_completed": 1
+    },
+    "diffusionenabledoptimaltransportdistancesforgraphmatching": {
+      "state": "retry",
+      "utc": "2026-12-14T06:44:20.104093+00:00",
+      "providers_completed": 1
+    },
+    "diffusionguidedsemanticconsistencyformultimodalheterogeneity": {
+      "state": "matched",
+      "utc": "2026-12-14T06:44:22.888481+00:00",
+      "providers_completed": 1
+    },
+    "diffusioninducedspatialattentionoverlappingcommunitydetection": {
+      "state": "retry",
+      "utc": "2026-12-14T06:44:25.661205+00:00",
+      "providers_completed": 1
+    },
+    "diffusionmodelasageneralistsegmentationlearner": {
+      "state": "retry",
+      "utc": "2026-12-14T06:44:28.398204+00:00",
+      "providers_completed": 1
+    },
+    "diffusionmodelbasedreinforcementlearningforversionageofinformationschedulingaverageandtailrisksensitivecontrol": {
+      "state": "retry",
+      "utc": "2026-12-14T06:44:31.438083+00:00",
+      "providers_completed": 1
+    },
+    "diffusionmodulationviaenvironmentmechanismmodelingforplanning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:44:35.290281+00:00",
+      "providers_completed": 1
+    },
+    "diffusionopdaunifiedperspectiveofonpolicydistillationindiffusionmodels": {
+      "state": "matched",
+      "utc": "2026-12-14T06:44:38.600420+00:00",
+      "providers_completed": 1
+    },
+    "diffusionpolicythroughconditionalproximalpolicyoptimization": {
+      "state": "retry",
+      "utc": "2026-12-14T06:44:41.709311+00:00",
+      "providers_completed": 1
+    },
+    "diffusionpretraineddenseandcontextualembeddings": {
+      "state": "matched",
+      "utc": "2026-12-14T06:44:45.190103+00:00",
+      "providers_completed": 1
+    },
+    "diffusionprintlearninggenerativefingerprintsfordiffusionbasedinpaintinglocalization": {
+      "state": "retry",
+      "utc": "2026-12-14T06:44:47.795314+00:00",
+      "providers_completed": 1
+    },
+    "diffusionqcartifactdetectioninhistopathologyviadiffusionmodel": {
+      "state": "retry",
+      "utc": "2026-12-14T06:44:51.561069+00:00",
+      "providers_completed": 1
+    },
+    "diffusionreconstructiontowardsgeneralizableaudiodeepfakedetection": {
+      "state": "matched",
+      "utc": "2026-12-14T06:44:54.504776+00:00",
+      "providers_completed": 1
+    },
+    "diffusionrepresentationlearningforsemisupervisednonparametricestimationandinference": {
+      "state": "retry",
+      "utc": "2026-12-14T06:44:58.328328+00:00",
+      "providers_completed": 1
+    },
+    "diffusionrolloutuncertaintyawarerolloutplanninginlonghorizonpdesolving": {
+      "state": "retry",
+      "utc": "2026-12-14T06:45:01.084993+00:00",
+      "providers_completed": 1
+    },
+    "difvmavectorizedgraphbasedfinitevolumesolverfordifferentiablecfdonunstructuredmeshes": {
+      "state": "matched",
+      "utc": "2026-12-14T06:45:04.978168+00:00",
+      "providers_completed": 1
+    },
+    "digitalfastanaidrivenmultimodalframeworkforrapidandearlystrokescreening": {
+      "state": "matched",
+      "utc": "2026-12-14T06:45:07.819461+00:00",
+      "providers_completed": 1
+    },
+    "digitalimageforgerydetectionusingtransferlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:45:11.464982+00:00",
+      "providers_completed": 1
+    },
+    "digitalprivacyiniotexploringchallengesapproachesandopenissues": {
+      "state": "retry",
+      "utc": "2026-12-14T06:45:15.909455+00:00",
+      "providers_completed": 1
+    },
+    "digitalredqueenadversarialprogramevolutionincorewarwithllms": {
+      "state": "matched",
+      "utc": "2026-12-14T06:45:19.273990+00:00",
+      "providers_completed": 1
+    },
+    "digitaltwinbasedbeamformingforinterferencemitigationinafrelaymimosystems": {
+      "state": "retry",
+      "utc": "2026-12-14T06:45:21.938720+00:00",
+      "providers_completed": 1
+    },
+    "digitaltwinconditionedrssfingerprintlocalizationincellfreemillimeterwavenetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T06:45:24.546895+00:00",
+      "providers_completed": 1
+    },
+    "digitaltwindrivenadaptivesimtorealalignmentviareinforcementlearningforvibrationbasedbearinghealthmonitoringunderdatascarcity": {
+      "state": "retry",
+      "utc": "2026-12-14T06:45:27.774700+00:00",
+      "providers_completed": 1
+    },
+    "digitaltwinempowereddeepreinforcementlearningforsitespecificradioresourcemanagementinnextgwirelessaerialcorridor": {
+      "state": "retry",
+      "utc": "2026-12-14T06:45:30.218185+00:00",
+      "providers_completed": 1
+    },
+    "digitaltwinenabledmobilityawarecooperativecachinginvehicularedgecomputing": {
+      "state": "matched",
+      "utc": "2026-12-14T06:45:33.359165+00:00",
+      "providers_completed": 1
+    },
+    "digitaltwinenhancedchanneltwinforainativecsiinferencegeneralizabilityandscalability": {
+      "state": "retry",
+      "utc": "2026-12-14T06:45:36.218964+00:00",
+      "providers_completed": 1
+    },
+    "dilediscriminationawarelatentspacelearningforuniversalmultimodalembeddings": {
+      "state": "retry",
+      "utc": "2026-12-14T06:45:39.117868+00:00",
+      "providers_completed": 1
+    },
+    "dimensionalityreductionforrobustfederatedlearningatheoreticalanalysisandconvergenceguarantee": {
+      "state": "retry",
+      "utc": "2026-12-14T06:45:42.379661+00:00",
+      "providers_completed": 1
+    },
+    "dimensionfreesinkhornforoptimaltransportbypassingextremalcosts": {
+      "state": "retry",
+      "utc": "2026-12-14T06:45:44.643514+00:00",
+      "providers_completed": 1
+    },
+    "dimensionlesscontrolsofplasticityunderalternatingtasksfromevolutionarybiologytocontinuallearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:45:47.998858+00:00",
+      "providers_completed": 1
+    },
+    "dimensionoptimaldynamicregretinexpconcaveonlinelearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:45:50.965997+00:00",
+      "providers_completed": 1
+    },
+    "dimensionspecificimbalanceandanadaptivehybridlabelstrategyformultitaskaffectivestaterecognitioninclassroomvideo": {
+      "state": "retry",
+      "utc": "2026-12-14T06:45:53.829006+00:00",
+      "providers_completed": 1
+    },
+    "dimflowbidirectionalgridexpertlearningfordynamicgaussianreconstruction": {
+      "state": "retry",
+      "utc": "2026-12-14T06:45:56.639759+00:00",
+      "providers_completed": 1
+    },
+    "dimldifferentiableinversemechanismlearningfrombehaviorsofmultiagentlearningtrajectories": {
+      "state": "retry",
+      "utc": "2026-12-14T06:45:59.509251+00:00",
+      "providers_completed": 1
+    },
+    "dinomed3dbridgingdimensionanddomaingapsinvolumetricsegmentationviaprogressiveadaptation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:46:02.723748+00:00",
+      "providers_completed": 1
+    },
+    "dinomixdistillingfoundationalknowledgewithcrossdomaincutmixforsemisupervisedclassimbalancedmedicalimagesegmentation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:46:05.864988+00:00",
+      "providers_completed": 1
+    },
+    "dinospecefficientmultimodalalignmentofvisionandspectralfoundationmodelsforastronomy": {
+      "state": "retry",
+      "utc": "2026-12-14T06:46:09.217714+00:00",
+      "providers_completed": 1
+    },
+    "dinov3meetsyolo26forweeddetectioninvegetablecrops": {
+      "state": "retry",
+      "utc": "2026-12-14T06:46:12.752433+00:00",
+      "providers_completed": 1
+    },
+    "dinov3segopenvocabularysemanticsegmentationwithdinov3": {
+      "state": "retry",
+      "utc": "2026-12-14T06:46:16.399574+00:00",
+      "providers_completed": 1
+    },
+    "dinov3visualrepresentationsforblueberryperceptiontowardroboticharvesting": {
+      "state": "retry",
+      "utc": "2026-12-14T06:46:20.739639+00:00",
+      "providers_completed": 1
+    },
+    "dinovolearningwheretofocusforenhancedstateestimation": {
+      "state": "matched",
+      "utc": "2026-12-14T06:46:25.068595+00:00",
+      "providers_completed": 1
+    },
+    "dionfragmentationbasedinvarianceforselfsupervisedlearningoftandemmassspectra": {
+      "state": "retry",
+      "utc": "2026-12-14T06:46:28.067760+00:00",
+      "providers_completed": 1
+    },
+    "dipactdistributionalpreferencealignmentapproachtocontinualquantummaterialcharacterization": {
+      "state": "retry",
+      "utc": "2026-12-14T06:46:31.380832+00:00",
+      "providers_completed": 1
+    },
+    "dipadistilledpreconditionedalgorithmsforsolvingimaginginverseproblems": {
+      "state": "retry",
+      "utc": "2026-12-14T06:46:34.010247+00:00",
+      "providers_completed": 1
+    },
+    "diphinediffusionbasedφidneuralestimator": {
+      "state": "retry",
+      "utc": "2026-12-14T06:46:37.110082+00:00",
+      "providers_completed": 1
+    },
+    "dircrdualinferencerulecontrastivereasoningforsolvingravens": {
+      "state": "matched",
+      "utc": "2026-12-14T06:46:40.900375+00:00",
+      "providers_completed": 1
+    },
+    "directdiscrepancyreplaydistributiondiscrepancycondensationandmanifoldconsistentreplayforcontinualfaceforgerydetection": {
+      "state": "matched",
+      "utc": "2026-12-14T06:46:44.101671+00:00",
+      "providers_completed": 1
+    },
+    "directdisentangledregularizationofcontrastivetrajectoriesforphysicsrefinedvideogeneration": {
+      "state": "retry",
+      "utc": "2026-12-14T06:46:47.365361+00:00",
+      "providers_completed": 1
+    },
+    "directedinformationestimationoptimizationandapplicationsincommunicationsandcausality": {
+      "state": "retry",
+      "utc": "2026-12-14T06:46:50.647517+00:00",
+      "providers_completed": 1
+    },
+    "directionalanchoredknowledgedistillationdecouplinginputdifficultyfromtargetreliability": {
+      "state": "retry",
+      "utc": "2026-12-14T06:46:53.141930+00:00",
+      "providers_completed": 1
+    },
+    "directionalconformaluncertaintyquantificationfromlearnedmodeldiscrepancy": {
+      "state": "retry",
+      "utc": "2026-12-14T06:46:55.705278+00:00",
+      "providers_completed": 1
+    },
+    "directionaldualheadsupervisionforrealtimesourcefreepolypsegmentation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:46:58.724293+00:00",
+      "providers_completed": 1
+    },
+    "directionalroutingintransformers": {
+      "state": "retry",
+      "utc": "2026-12-14T06:47:01.789165+00:00",
+      "providers_completed": 1
+    },
+    "directionawareofflinetoonlinelearninginlinearcontextualbandits": {
+      "state": "retry",
+      "utc": "2026-12-14T06:47:04.523942+00:00",
+      "providers_completed": 1
+    },
+    "directlymaximizingonpolicyexpectedacceptedlengthforspeculativedecoding": {
+      "state": "retry",
+      "utc": "2026-12-14T06:47:07.494129+00:00",
+      "providers_completed": 1
+    },
+    "directmessageapproximationdmaaconsistencybasedframeworkfortractableapproximateinferenceonfactorgraphs": {
+      "state": "retry",
+      "utc": "2026-12-14T06:47:11.551302+00:00",
+      "providers_completed": 1
+    },
+    "directregressionandgeometricrecoveryforeventbasedspacecraftposeestimation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:47:15.016165+00:00",
+      "providers_completed": 1
+    },
+    "directsearchmethodsforonlinenonconvexoptimizationunderinexactbanditfeedback": {
+      "state": "retry",
+      "utc": "2026-12-14T06:47:18.785577+00:00",
+      "providers_completed": 1
+    },
+    "directsoftpolicysamplingvialangevindynamics": {
+      "state": "retry",
+      "utc": "2026-12-14T06:47:21.412541+00:00",
+      "providers_completed": 1
+    },
+    "dirichletscalemixturepriorsforbayesianneuralnetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T06:47:24.306199+00:00",
+      "providers_completed": 1
+    },
+    "dirmambastructureguideddirectionalmambawithuncertaintycuesforallinoneimagerestoration": {
+      "state": "retry",
+      "utc": "2026-12-14T06:47:27.544331+00:00",
+      "providers_completed": 1
+    },
+    "dis2disentanglementmeetsdistillationwithclasswiseattentionforrobustremotesensingsegmentationundermissingmodalities": {
+      "state": "retry",
+      "utc": "2026-12-14T06:47:30.688010+00:00",
+      "providers_completed": 1
+    },
+    "disaggdistributedaggregatorsforefficientsecureaggregationinfederatedlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:47:34.228966+00:00",
+      "providers_completed": 1
+    },
+    "disaggkdefficientknowledgedistillationthroughteacherstudentdisaggregationandafusedloss": {
+      "state": "retry",
+      "utc": "2026-12-14T06:47:38.140699+00:00",
+      "providers_completed": 1
+    },
+    "disasterquestionansweringwithloraefficiencyandaccurateendposition": {
+      "state": "retry",
+      "utc": "2026-12-14T06:47:42.108951+00:00",
+      "providers_completed": 1
+    },
+    "disastervlgvisionlanguagegroundingandevidencebasedreasoningfordisastersceneunderstanding": {
+      "state": "retry",
+      "utc": "2026-12-14T06:47:46.464484+00:00",
+      "providers_completed": 1
+    },
+    "disccentriccontrastivelearningforlumbarspineseveritygrading": {
+      "state": "retry",
+      "utc": "2026-12-14T06:47:50.389650+00:00",
+      "providers_completed": 1
+    },
+    "discdomainintegratedsimilaritycostfortimeseriesdataset": {
+      "state": "retry",
+      "utc": "2026-12-14T06:47:54.144333+00:00",
+      "providers_completed": 1
+    },
+    "discincentivedesignforgreenrobustandfairclientselfparticipationinotafederatedlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:47:57.501312+00:00",
+      "providers_completed": 1
+    },
+    "discoflocsemanticfreefloorplanlocalizationviase2awarecontrastivedisambiguation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:48:00.545594+00:00",
+      "providers_completed": 1
+    },
+    "discontinuitiesinoptimaltransportbetweennonconvexdomains": {
+      "state": "retry",
+      "utc": "2026-12-14T06:48:05.871369+00:00",
+      "providers_completed": 1
+    },
+    "discountyourselfselfinclusivefreshnessweightedgossipfordecentralisedlearningunderclientoutages": {
+      "state": "retry",
+      "utc": "2026-12-14T06:48:09.906292+00:00",
+      "providers_completed": 1
+    },
+    "discoverasolverfordistributionalcounterfactualexplanations": {
+      "state": "retry",
+      "utc": "2026-12-14T06:48:13.186035+00:00",
+      "providers_completed": 1
+    },
+    "discoveringandpreservingcategorycorrelationknowledgeviaadaptivereciprocalknowledgedistillation": {
+      "state": "matched",
+      "utc": "2026-12-14T06:48:16.583447+00:00",
+      "providers_completed": 1
+    },
+    "discoveringcollaborationfromnoveltyrandomnetworkdistillationforclusteredfederatedlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:48:20.094561+00:00",
+      "providers_completed": 1
+    },
+    "discoveringdatamanifoldgeometrythroughgeometricproperties": {
+      "state": "retry",
+      "utc": "2026-12-14T06:48:24.060819+00:00",
+      "providers_completed": 1
+    },
+    "discoveringdualoriginslowwindfromsolarorbiterwithselfsupervisedcontrastivelearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:48:28.001067+00:00",
+      "providers_completed": 1
+    },
+    "discoveringentityconditionedlagheterogeneityalaggatedneuralauditframeworkforpaneltimeseries": {
+      "state": "retry",
+      "utc": "2026-12-14T06:48:30.792362+00:00",
+      "providers_completed": 1
+    },
+    "discoveringmechanisticmodelsofneuralactivitysystemidentificationinaninsilicozebrafish": {
+      "state": "retry",
+      "utc": "2026-12-14T06:48:34.502575+00:00",
+      "providers_completed": 1
+    },
+    "discoveringmultiagentlearningalgorithmswithlargelanguagemodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:48:38.076170+00:00",
+      "providers_completed": 1
+    },
+    "discoveringnewphotovoltaicsusingoptimaltransporttheory": {
+      "state": "matched",
+      "utc": "2026-12-14T06:48:41.758849+00:00",
+      "providers_completed": 1
+    },
+    "discoveringprogrammaticpoliciesfromreinforcementlearningbasedtrafficsignalcontrollers": {
+      "state": "retry",
+      "utc": "2026-12-14T06:48:45.551167+00:00",
+      "providers_completed": 1
+    },
+    "discoveringreactionmechanismswithtransitionpathsamplingbasedactivelearningofmachinelearnedpotentials": {
+      "state": "matched",
+      "utc": "2026-12-14T06:48:49.923466+00:00",
+      "providers_completed": 1
+    },
+    "discoveringsparsecounterfactualfactorsvialatentadjustmentforsurveybasedcommunityintervention": {
+      "state": "retry",
+      "utc": "2026-12-14T06:48:55.535824+00:00",
+      "providers_completed": 1
+    },
+    "discoveryandreinforcementoftoolintegratedreasoningchainsviarollouttrees": {
+      "state": "matched",
+      "utc": "2026-12-14T06:48:59.552233+00:00",
+      "providers_completed": 1
+    },
+    "discoverybydreamingcrossdomainrecombinationinartificialmemory": {
+      "state": "retry",
+      "utc": "2026-12-14T06:49:04.999114+00:00",
+      "providers_completed": 1
+    },
+    "discoveryofnovelmagneticymnbcompoundsviaadvancedmachinelearningguidedframework": {
+      "state": "matched",
+      "utc": "2026-12-14T06:49:08.965668+00:00",
+      "providers_completed": 1
+    },
+    "discoveryoftrailingspiraldustalignmentinthedustpolarizationofhltauatλ21mm": {
+      "state": "retry",
+      "utc": "2026-12-14T06:49:13.150890+00:00",
+      "providers_completed": 1
+    },
+    "discrepancyminimizationimprovescrosshospitalrobustnessindigitalpathology": {
+      "state": "retry",
+      "utc": "2026-12-14T06:49:18.153536+00:00",
+      "providers_completed": 1
+    },
+    "discreteannotationcontinuouspreferencerethinkingsupervisionforaccurateandgeneralizableaestheticimagecropping": {
+      "state": "retry",
+      "utc": "2026-12-14T06:49:21.564526+00:00",
+      "providers_completed": 1
+    },
+    "discretebridgesformutualinformationestimation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:49:24.910269+00:00",
+      "providers_completed": 1
+    },
+    "discretecausalrepresentationlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:49:28.486504+00:00",
+      "providers_completed": 1
+    },
+    "discretecausalrepresentationsfromheterogeneousdomainsabayesianapproachwithsocialsurveyapplications": {
+      "state": "retry",
+      "utc": "2026-12-14T06:49:32.461164+00:00",
+      "providers_completed": 1
+    },
+    "discreteeinsteinmetricsonunicyclicgraphs": {
+      "state": "retry",
+      "utc": "2026-12-14T06:49:35.976689+00:00",
+      "providers_completed": 1
+    },
+    "discretemodelbaseddiffusionforcombinatorialoptimizationinmultirobottaskallocation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:49:39.091132+00:00",
+      "providers_completed": 1
+    },
+    "discretepreferencelearningforpersonalizedmultimodalgeneration": {
+      "state": "matched",
+      "utc": "2026-12-14T06:49:41.960555+00:00",
+      "providers_completed": 1
+    },
+    "discreteprototypicalmemoriesforfederatedtimeseriesfoundationmodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:49:44.915669+00:00",
+      "providers_completed": 1
+    },
+    "discretizationawarefinetuningforquantummachinelearningwithchemicalfoundationmodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:49:48.442368+00:00",
+      "providers_completed": 1
+    },
+    "discriminativegenerativesynergyforocclusionrobust3dhumanmeshrecovery": {
+      "state": "retry",
+      "utc": "2026-12-14T06:49:51.272332+00:00",
+      "providers_completed": 1
+    },
+    "discriminativeperceptionviaanchoreddescriptionforreasoningsegmentation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:49:54.563699+00:00",
+      "providers_completed": 1
+    },
+    "discriminativerepresentationlearningforclinicalprediction": {
+      "state": "retry",
+      "utc": "2026-12-14T06:49:57.534008+00:00",
+      "providers_completed": 1
+    },
+    "discriminatorfreeadversarialdomainadaptationforrobustspeechclassification": {
+      "state": "retry",
+      "utc": "2026-12-14T06:50:03.052185+00:00",
+      "providers_completed": 1
+    },
+    "discriminatorguidedadaptivediffusionforsourcefreetesttimeadaptationunderimagecorruptions": {
+      "state": "retry",
+      "utc": "2026-12-14T06:50:06.125344+00:00",
+      "providers_completed": 1
+    },
+    "discttconsensusguidedselfcurriculumforefficienttesttimeadaptationinreasoning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:50:10.155215+00:00",
+      "providers_completed": 1
+    },
+    "disentangledcontrastivelearningforzeroshotmultilingualdenseretrieval": {
+      "state": "retry",
+      "utc": "2026-12-14T06:50:13.186189+00:00",
+      "providers_completed": 1
+    },
+    "disentangleddeeppriorsforbayesianinverseproblems": {
+      "state": "retry",
+      "utc": "2026-12-14T06:50:17.995067+00:00",
+      "providers_completed": 1
+    },
+    "disentangleddualbranchgraphlearningforconversationalemotionrecognition": {
+      "state": "retry",
+      "utc": "2026-12-14T06:50:22.211042+00:00",
+      "providers_completed": 1
+    },
+    "disentangledgraphpromptingforoutofdistributiondetection": {
+      "state": "matched",
+      "utc": "2026-12-14T06:50:27.100113+00:00",
+      "providers_completed": 1
+    },
+    "disentangledlearningimprovesimplicitneuralrepresentationsformedicalreconstruction": {
+      "state": "retry",
+      "utc": "2026-12-14T06:50:30.517886+00:00",
+      "providers_completed": 1
+    },
+    "disentangledmodespecificrepresentationsfortensortimeseriesviacontrastivelearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:50:33.769489+00:00",
+      "providers_completed": 1
+    },
+    "disentangledrepresentationlearningviaflowmatching": {
+      "state": "retry",
+      "utc": "2026-12-14T06:50:37.411452+00:00",
+      "providers_completed": 1
+    },
+    "disentangledsparserepresentationsforconceptseparateddiffusionunlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:50:40.436392+00:00",
+      "providers_completed": 1
+    },
+    "disentanglementbeyondgenerativemodelswithriemannianica": {
+      "state": "retry",
+      "utc": "2026-12-14T06:50:43.882752+00:00",
+      "providers_completed": 1
+    },
+    "disentanglementbymeansofactioninducedrepresentations": {
+      "state": "retry",
+      "utc": "2026-12-14T06:50:47.421243+00:00",
+      "providers_completed": 1
+    },
+    "disentanglementwithholographicreducedrepresentations": {
+      "state": "retry",
+      "utc": "2026-12-14T06:50:52.563735+00:00",
+      "providers_completed": 1
+    },
+    "disentangleobjectandnonobjectinfraredfeaturesvialanguageguidance": {
+      "state": "retry",
+      "utc": "2026-12-14T06:50:56.096008+00:00",
+      "providers_completed": 1
+    },
+    "disentanglethenrefinellmguideddecouplingandstructureawarerefinementforgraphcontrastivelearning": {
+      "state": "matched",
+      "utc": "2026-12-14T06:50:59.165225+00:00",
+      "providers_completed": 1
+    },
+    "disentanglingcomputationinmultitaskneuralnetworkswiththegreensoperator": {
+      "state": "retry",
+      "utc": "2026-12-14T06:51:02.962266+00:00",
+      "providers_completed": 1
+    },
+    "disentanglingdamagefromoperationalvariabilityalabelfreeselfsupervisedrepresentationlearningframeworkforoutputonlystructuraldamageidentification": {
+      "state": "matched",
+      "utc": "2026-12-14T06:51:05.591650+00:00",
+      "providers_completed": 1
+    },
+    "disentanglinghardnessfromnoiseanuncertaintydrivenmodelagnosticframeworkforlongtailedremotesensingclassification": {
+      "state": "matched",
+      "utc": "2026-12-14T06:51:08.840234+00:00",
+      "providers_completed": 1
+    },
+    "disentanglinghistoryandpropagationdependenciesincrosssubjectkneecontactstresspredictionusingasharedmeshgraphnetbackbone": {
+      "state": "matched",
+      "utc": "2026-12-14T06:51:12.603438+00:00",
+      "providers_completed": 1
+    },
+    "disentanglinghomophilyandrarityexplainingfailureingraphneuralnetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T06:51:15.709341+00:00",
+      "providers_completed": 1
+    },
+    "disentanglingmarginalcapacityfromgeometryinoptimaltransportlabeltransfer": {
+      "state": "retry",
+      "utc": "2026-12-14T06:51:19.449593+00:00",
+      "providers_completed": 1
+    },
+    "disentanglingmixedneutronfieldsmultisourceidentificationfromfewdetectedevents": {
+      "state": "retry",
+      "utc": "2026-12-14T06:51:22.330431+00:00",
+      "providers_completed": 1
+    },
+    "disentanglingmodelandhumandatauncertaintyinapparentfacialageestimation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:51:26.032070+00:00",
+      "providers_completed": 1
+    },
+    "disentanglingmultispecificantibodyfunctionwithgraphneuralnetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T06:51:29.336828+00:00",
+      "providers_completed": 1
+    },
+    "disentanglingperceptionandreasoningforimprovingdataefficiencyinlearningclothmanipulationwithoutdemonstrations": {
+      "state": "retry",
+      "utc": "2026-12-14T06:51:31.949975+00:00",
+      "providers_completed": 1
+    },
+    "disentanglingperceptionandreasoninginmultimodalllmsviarewarddesign": {
+      "state": "matched",
+      "utc": "2026-12-14T06:51:35.396814+00:00",
+      "providers_completed": 1
+    },
+    "disentanglingregionalimpactsofjointteleconnectionsusingcausalrepresentationlearning": {
+      "state": "matched",
+      "utc": "2026-12-14T06:51:38.725117+00:00",
+      "providers_completed": 1
+    },
+    "disentanglingsharedandtaskspecificrepresentationsfrommultimodalclinicaldata": {
+      "state": "retry",
+      "utc": "2026-12-14T06:51:42.396496+00:00",
+      "providers_completed": 1
+    },
+    "diskwindfeedbackfromhighmassprotostarsvapplicationofmultimodalmachinelearningtocharacterizeoutflowproperties": {
+      "state": "matched",
+      "utc": "2026-12-14T06:51:45.611442+00:00",
+      "providers_completed": 1
+    },
+    "disordereddynamicsinhighdimensionsconnectionstorandommatricesandmachinelearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:51:49.048870+00:00",
+      "providers_completed": 1
+    },
+    "dispersiveestimationofthelohadroniccontributiontothemuong2fittingincompatibleeedata": {
+      "state": "retry",
+      "utc": "2026-12-14T06:51:51.946203+00:00",
+      "providers_completed": 1
+    },
+    "displacementconvexityinelectromagneticoptimaltransportonlorentzianmanifolds": {
+      "state": "retry",
+      "utc": "2026-12-14T06:51:54.430422+00:00",
+      "providers_completed": 1
+    },
+    "displacementpreservingrelationaldistillationforrobustmedicalsegmentation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:51:57.479741+00:00",
+      "providers_completed": 1
+    },
+    "dispoenhancingtrainingefficiencyandstabilityinreinforcementlearningforlargelanguagemodelmathematicalreasoning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:52:02.756840+00:00",
+      "providers_completed": 1
+    },
+    "disrfmpolarriemannianflowmatchingforstructurepreservinggraphdomainadaptation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:52:06.590869+00:00",
+      "providers_completed": 1
+    },
+    "dissectingflavortaggingwithgraphneuralnetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T06:52:09.510572+00:00",
+      "providers_completed": 1
+    },
+    "dissectingincontextcontinuallearningunderpassiveandactivenonstationarity": {
+      "state": "retry",
+      "utc": "2026-12-14T06:52:13.032336+00:00",
+      "providers_completed": 1
+    },
+    "dissectingsensitivitytotraininglanguageinselfsupervisedspeechlearningusingneuralaudiocodectokens": {
+      "state": "matched",
+      "utc": "2026-12-14T06:52:16.139829+00:00",
+      "providers_completed": 1
+    },
+    "dissectingtrainingfreeuncertaintyestimationinmultimodallargelanguagemodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:52:20.370012+00:00",
+      "providers_completed": 1
+    },
+    "dissipativelearningaframeworkforviableadaptivesystems": {
+      "state": "retry",
+      "utc": "2026-12-14T06:52:23.200211+00:00",
+      "providers_completed": 1
+    },
+    "dissipativequantummultiplicativeweightswithsamplingfeedbackaclassicallyhardprimitiverealizedviaengineeredopensystemdynamics": {
+      "state": "retry",
+      "utc": "2026-12-14T06:52:27.132514+00:00",
+      "providers_completed": 1
+    },
+    "dissrdisentanglingspeechrepresentationfordegradationpriorguidedcrossdomainspeechrestoration": {
+      "state": "matched",
+      "utc": "2026-12-14T06:52:30.720235+00:00",
+      "providers_completed": 1
+    },
+    "distaldistillationandselfsupervisedpretrainingforstructureagnosticmaterialspropertyprediction": {
+      "state": "retry",
+      "utc": "2026-12-14T06:52:34.058207+00:00",
+      "providers_completed": 1
+    },
+    "distanceawarejointspatiotemporalgraphcontrastivelearningformajordepressivedisorderdiagnosis": {
+      "state": "retry",
+      "utc": "2026-12-14T06:52:37.828307+00:00",
+      "providers_completed": 1
+    },
+    "distancegeneralizationintransformerswhybotherwithpositionalencoding": {
+      "state": "retry",
+      "utc": "2026-12-14T06:52:41.634276+00:00",
+      "providers_completed": 1
+    },
+    "distancelearningfromprojectivemeasurementsasaninformationgeometricprobeofmanybodyphysics": {
+      "state": "retry",
+      "utc": "2026-12-14T06:52:44.860426+00:00",
+      "providers_completed": 1
+    },
+    "distancematrixwassersteinstatisticsforscalablegromovwassersteinlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:52:48.522332+00:00",
+      "providers_completed": 1
+    },
+    "distancepreservingembeddingsininhomogeneousrandomgraphs": {
+      "state": "retry",
+      "utc": "2026-12-14T06:52:51.835515+00:00",
+      "providers_completed": 1
+    },
+    "distealevaluatingunauthoriseddistillationanditsdefences": {
+      "state": "retry",
+      "utc": "2026-12-14T06:52:55.185171+00:00",
+      "providers_completed": 1
+    },
+    "distflenhancingsecurityforteebasedaggregationinfederatedlearning": {
+      "state": "matched",
+      "utc": "2026-12-14T06:52:58.463932+00:00",
+      "providers_completed": 1
+    },
+    "distillaligncoordinatingmodecoveringandmodeseekinginautoregressivevideodistillation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:53:01.918748+00:00",
+      "providers_completed": 1
+    },
+    "distillandaligndecompositionforenhancedclaimverification": {
+      "state": "matched",
+      "utc": "2026-12-14T06:53:05.350638+00:00",
+      "providers_completed": 1
+    },
+    "distillationbasedlayerdroppingdldeffectiveendtoendframeworkfordynamicspeechnetworks": {
+      "state": "matched",
+      "utc": "2026-12-14T06:53:09.004229+00:00",
+      "providers_completed": 1
+    },
+    "distillationofanormalisingflowintoacompactsymbolicexpressionforrealtimeanomalydetectionatthelhclevel1trigger": {
+      "state": "retry",
+      "utc": "2026-12-14T06:53:12.433248+00:00",
+      "providers_completed": 1
+    },
+    "distillationoffoundationmodelsfortimedependentpdes": {
+      "state": "retry",
+      "utc": "2026-12-14T06:53:15.652016+00:00",
+      "providers_completed": 1
+    },
+    "distillationoftabularfoundationmodelsintoefficientpredictors": {
+      "state": "retry",
+      "utc": "2026-12-14T06:53:19.422531+00:00",
+      "providers_completed": 1
+    },
+    "distillationtrapsandguardsacalibrationknobforllmdistillability": {
+      "state": "matched",
+      "utc": "2026-12-14T06:53:22.462952+00:00",
+      "providers_completed": 1
+    },
+    "distillationwitherrorssparseunbiasedbackpropagationforknowledgedistillation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:53:25.326950+00:00",
+      "providers_completed": 1
+    },
+    "distillbeliefclosedloopinversesourcelocalizationandcharacterizationinphysicalfields": {
+      "state": "retry",
+      "utc": "2026-12-14T06:53:28.457265+00:00",
+      "providers_completed": 1
+    },
+    "distilldiffusesegmentunsupervised3dsemanticsegmentationforautonomousdrivingbasedonmultileveldistillationandgraphdiffusion": {
+      "state": "retry",
+      "utc": "2026-12-14T06:53:31.602859+00:00",
+      "providers_completed": 1
+    },
+    "distilledgemmabalancedefficiencyaccuracyforpersonplacerelationextractionfrommultilingualhistoricalarticles": {
+      "state": "retry",
+      "utc": "2026-12-14T06:53:34.683504+00:00",
+      "providers_completed": 1
+    },
+    "distilledrapidembeddingtransferdretparameterefficientbiomedicaldomainadaptationviaprioritybasedembeddingtransfer": {
+      "state": "retry",
+      "utc": "2026-12-14T06:53:37.703715+00:00",
+      "providers_completed": 1
+    },
+    "distilledroadsgeneralisableroadnetworkextractionacrosssensorsresolutionsandregion": {
+      "state": "retry",
+      "utc": "2026-12-14T06:53:40.167744+00:00",
+      "providers_completed": 1
+    },
+    "distillerknowledgedistillationinentityresolutionwithlargelanguagemodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:53:43.682363+00:00",
+      "providers_completed": 1
+    },
+    "distillguardevaluatingdefensesagainstllmknowledgedistillation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:53:46.415624+00:00",
+      "providers_completed": 1
+    },
+    "distillguardmaliciousnpmpackagedetectionandapiattackchainanalysisviastaticgraphandllmdistillation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:53:48.883252+00:00",
+      "providers_completed": 1
+    },
+    "distilling3dspatialreasoningintoalightweightvisionlanguagemodelwithcot": {
+      "state": "retry",
+      "utc": "2026-12-14T06:53:51.677835+00:00",
+      "providers_completed": 1
+    },
+    "distillingdeepreinforcementlearningintointerpretablefuzzyrulesanexplainableaiframework": {
+      "state": "matched",
+      "utc": "2026-12-14T06:53:54.408482+00:00",
+      "providers_completed": 1
+    },
+    "distillingdirectionalverification": {
+      "state": "retry",
+      "utc": "2026-12-14T06:53:56.967558+00:00",
+      "providers_completed": 1
+    },
+    "distillingfirstprinciplesaccuracyintocompactmachinelearningpotentialsforcondensedphasechemistry": {
+      "state": "matched",
+      "utc": "2026-12-14T06:53:59.871223+00:00",
+      "providers_completed": 1
+    },
+    "distillinggenomicmodelsforefficientmrnarepresentationlearningviaembeddingmatching": {
+      "state": "retry",
+      "utc": "2026-12-14T06:54:03.980911+00:00",
+      "providers_completed": 1
+    },
+    "distillinggeometricknowledgeintotextualrepresentationsviamodalitytransformationforefficientcatalyticconfigurationidentification": {
+      "state": "retry",
+      "utc": "2026-12-14T06:54:07.053100+00:00",
+      "providers_completed": 1
+    },
+    "distillingimageprototypesforguidedtesttimeadaptation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:54:11.356699+00:00",
+      "providers_completed": 1
+    },
+    "distillinglargescalemachinelearninginteratomicpotentialstopredictlongtimescaleelectrolytetransportproperties": {
+      "state": "retry",
+      "utc": "2026-12-14T06:54:14.613949+00:00",
+      "providers_completed": 1
+    },
+    "distillinglatentmanifoldsresolutionextrapolationbyvariationalautoencoders": {
+      "state": "retry",
+      "utc": "2026-12-14T06:54:18.134906+00:00",
+      "providers_completed": 1
+    },
+    "distillinglexicalproductassociationsintodeeptransformersanextrememultilabelapproachfornaturallanguageecommercesearch": {
+      "state": "retry",
+      "utc": "2026-12-14T06:54:21.789311+00:00",
+      "providers_completed": 1
+    },
+    "distillinglightweightdomainexpertsfromlargemlmodelsbyidentifyingrelevantsubspaces": {
+      "state": "retry",
+      "utc": "2026-12-14T06:54:24.816434+00:00",
+      "providers_completed": 1
+    },
+    "distillingmodelinherentreasoningcircuitforlargelanguagemodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:54:28.772839+00:00",
+      "providers_completed": 1
+    },
+    "distillingsafetyfiltersforfilterfreemultiagentrl": {
+      "state": "retry",
+      "utc": "2026-12-14T06:54:32.085201+00:00",
+      "providers_completed": 1
+    },
+    "distillingtabularfoundationmodelsforstructuredhealthdata": {
+      "state": "retry",
+      "utc": "2026-12-14T06:54:35.047364+00:00",
+      "providers_completed": 1
+    },
+    "distillingtemporalcoherenceinto2dnetworksfortransrectalultrasoundprostatevideosegmentation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:54:38.091175+00:00",
+      "providers_completed": 1
+    },
+    "distillingtextlmsintospeechtospeechlmsbymatchinginternaltextpredictions": {
+      "state": "retry",
+      "utc": "2026-12-14T06:54:41.319362+00:00",
+      "providers_completed": 1
+    },
+    "distillingtheknowledgewithquantumneuralnetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T06:54:44.488814+00:00",
+      "providers_completed": 1
+    },
+    "distillingtimeseriesfoundationmodelsforefficientforecasting": {
+      "state": "matched",
+      "utc": "2026-12-14T06:54:47.044487+00:00",
+      "providers_completed": 1
+    },
+    "distillingtokentrainedmodelsintobytelevelmodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:54:50.340877+00:00",
+      "providers_completed": 1
+    },
+    "distillinguniversalmachinelearningpotentialsformoirélatticesacrossonemillionatoms": {
+      "state": "retry",
+      "utc": "2026-12-14T06:54:53.758400+00:00",
+      "providers_completed": 1
+    },
+    "distillingvisionlanguagemodelsforondevicefireunderstanding": {
+      "state": "retry",
+      "utc": "2026-12-14T06:54:57.207342+00:00",
+      "providers_completed": 1
+    },
+    "distillingvisiontransformersfordistortionrobustrepresentationlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:55:00.290765+00:00",
+      "providers_completed": 1
+    },
+    "distillingvisualreasoningintotextspace": {
+      "state": "retry",
+      "utc": "2026-12-14T06:55:05.249348+00:00",
+      "providers_completed": 1
+    },
+    "distillingwhatmattersconfidenceawareselectivedistillationforlargelanguagemodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:55:08.478991+00:00",
+      "providers_completed": 1
+    },
+    "distillingworldactionmodelsforefficientbimanualmanipulationviaanchoredpathmatching": {
+      "state": "retry",
+      "utc": "2026-12-14T06:55:12.021823+00:00",
+      "providers_completed": 1
+    },
+    "distilllenssymmetricknowledgedistillationthroughlogitlens": {
+      "state": "retry",
+      "utc": "2026-12-14T06:55:15.246791+00:00",
+      "providers_completed": 1
+    },
+    "distillonadietefficientknowledgedistillationvialearnabledatapruning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:55:18.329023+00:00",
+      "providers_completed": 1
+    },
+    "distilmoslayerwiseselfdistillationforselfsupervisedlearningmodelbasedmosprediction": {
+      "state": "matched",
+      "utc": "2026-12-14T06:55:21.660440+00:00",
+      "providers_completed": 1
+    },
+    "distorteddistributionalpolicyevaluationforofflinereinforcementlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:55:24.226143+00:00",
+      "providers_completed": 1
+    },
+    "distractorrobustreinforcementlearningviavariationalbisimulation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:55:27.129431+00:00",
+      "providers_completed": 1
+    },
+    "distributedconstraintoptimizationviaonlinelearninganditerativepricingwithapplicationtolargescalesatellitescheduling": {
+      "state": "retry",
+      "utc": "2026-12-14T06:55:30.925703+00:00",
+      "providers_completed": 1
+    },
+    "distributeddeepvariationalapproachforprivacypreservingdatarelease": {
+      "state": "retry",
+      "utc": "2026-12-14T06:55:34.002374+00:00",
+      "providers_completed": 1
+    },
+    "distributeddynamicinvariantcausalpredictioninenvironmentaltimeseries": {
+      "state": "retry",
+      "utc": "2026-12-14T06:55:36.824084+00:00",
+      "providers_completed": 1
+    },
+    "distributededgelearningunderimperfectdatasensing": {
+      "state": "retry",
+      "utc": "2026-12-14T06:55:39.964389+00:00",
+      "providers_completed": 1
+    },
+    "distributedfederatedlearningbyalternatingperiodsoftraining": {
+      "state": "retry",
+      "utc": "2026-12-14T06:55:43.164758+00:00",
+      "providers_completed": 1
+    },
+    "distributedhierarchicaltemporalmemorywithsharedassociativememoryforcrossentitypreemptivewarning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:55:46.140767+00:00",
+      "providers_completed": 1
+    },
+    "distributedinteractiveconformalpredictionformultiagentsystems": {
+      "state": "retry",
+      "utc": "2026-12-14T06:55:49.152011+00:00",
+      "providers_completed": 1
+    },
+    "distributedjepaaselfsupervisedframeworkforenergyforecasting": {
+      "state": "retry",
+      "utc": "2026-12-14T06:55:52.021290+00:00",
+      "providers_completed": 1
+    },
+    "distributedlearningasaservicethedevelopersperspective": {
+      "state": "retry",
+      "utc": "2026-12-14T06:55:54.646906+00:00",
+      "providers_completed": 1
+    },
+    "distributedlearningwithselectivestatespacemodelsarchitectureawareconvergenceanalysis": {
+      "state": "retry",
+      "utc": "2026-12-14T06:55:57.525641+00:00",
+      "providers_completed": 1
+    },
+    "distributedllmpretrainingduringrenewablecurtailmentwindowsafeasibilitystudy": {
+      "state": "retry",
+      "utc": "2026-12-14T06:56:00.838850+00:00",
+      "providers_completed": 1
+    },
+    "distributedmodelfreeturbinerepositioningforwakeoverlapminimizationinfloatingoffshorewindfarms": {
+      "state": "retry",
+      "utc": "2026-12-14T06:56:04.334444+00:00",
+      "providers_completed": 1
+    },
+    "distributedonlineconvexoptimizationwithnonseparablecostsandconstraints": {
+      "state": "matched",
+      "utc": "2026-12-14T06:56:07.737306+00:00",
+      "providers_completed": 1
+    },
+    "distributedonlinelearningfortimecriticalcommunicationin6gindustrialsubnetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T06:56:11.397041+00:00",
+      "providers_completed": 1
+    },
+    "distributedonlinelearningwithgrowingdimensionsforstochasticlargeregression": {
+      "state": "retry",
+      "utc": "2026-12-14T06:56:14.919449+00:00",
+      "providers_completed": 1
+    },
+    "distributedstochasticapproximationalgorithmsandheavytailedageofinformation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:56:19.632380+00:00",
+      "providers_completed": 1
+    },
+    "distributedsubliminallearningreplacingmodelupdateswithrandomcarrieroutputs": {
+      "state": "retry",
+      "utc": "2026-12-14T06:56:23.575270+00:00",
+      "providers_completed": 1
+    },
+    "distributionalalignmentasacriterionfordesigningtaskvectorsinincontextlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:56:27.400925+00:00",
+      "providers_completed": 1
+    },
+    "distributionalalignmentofllmsanditsgeneralizationproperties": {
+      "state": "retry",
+      "utc": "2026-12-14T06:56:32.024208+00:00",
+      "providers_completed": 1
+    },
+    "distributionalclaritythehiddendriverofrlfriendlinessinlargelanguagemodels": {
+      "state": "matched",
+      "utc": "2026-12-14T06:56:35.472932+00:00",
+      "providers_completed": 1
+    },
+    "distributionalconformalpredictionformarkovprocesses": {
+      "state": "retry",
+      "utc": "2026-12-14T06:56:38.855367+00:00",
+      "providers_completed": 1
+    },
+    "distributionalconvergenceofempiricalentropicoptimaltransportandstatisticalapplications": {
+      "state": "retry",
+      "utc": "2026-12-14T06:56:42.600979+00:00",
+      "providers_completed": 1
+    },
+    "distributionaldeeplearningforsuperresolutionof4dflowmriunderdomainshift": {
+      "state": "retry",
+      "utc": "2026-12-14T06:56:45.956569+00:00",
+      "providers_completed": 1
+    },
+    "distributionaldeterminantalpointprocessforrepulsiveclusteringofdistributions": {
+      "state": "retry",
+      "utc": "2026-12-14T06:56:49.362710+00:00",
+      "providers_completed": 1
+    },
+    "distributionalignedmestimation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:56:52.154012+00:00",
+      "providers_completed": 1
+    },
+    "distributionalignedsequencedistillationforsuperiorlongcotreasoning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:56:56.438433+00:00",
+      "providers_completed": 1
+    },
+    "distributionalignmentbridgeforuncertaintyawaretexttovideoretrieval": {
+      "state": "retry",
+      "utc": "2026-12-14T06:56:59.519405+00:00",
+      "providers_completed": 1
+    },
+    "distributionallyrobustbestrqforspeechrepresentationlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:57:03.386299+00:00",
+      "providers_completed": 1
+    },
+    "distributionallyrobustcontrolviasteinvariationalinferenceforcontactrichmanipulation": {
+      "state": "matched",
+      "utc": "2026-12-14T06:57:07.843414+00:00",
+      "providers_completed": 1
+    },
+    "distributionallyrobustcooperativemultiagentreinforcementlearningviarobustvaluefactorization": {
+      "state": "retry",
+      "utc": "2026-12-14T06:57:11.976918+00:00",
+      "providers_completed": 1
+    },
+    "distributionallyrobustfederatedlearningwithmultisourcedata": {
+      "state": "retry",
+      "utc": "2026-12-14T06:57:15.431635+00:00",
+      "providers_completed": 1
+    },
+    "distributionallyrobustlistwisepreferenceoptimization": {
+      "state": "retry",
+      "utc": "2026-12-14T06:57:18.910809+00:00",
+      "providers_completed": 1
+    },
+    "distributionallyrobustoptimizationoverincomparablespaces": {
+      "state": "retry",
+      "utc": "2026-12-14T06:57:22.487179+00:00",
+      "providers_completed": 1
+    },
+    "distributionallyrobustquantumkernellearningunderfiniteshotmeasurements": {
+      "state": "retry",
+      "utc": "2026-12-14T06:57:25.430730+00:00",
+      "providers_completed": 1
+    },
+    "distributionallyrobustrecoveryofomittedfactorsfromforecastresidualswithapplicationtointerestrateriskmanagement": {
+      "state": "retry",
+      "utc": "2026-12-14T06:57:28.183557+00:00",
+      "providers_completed": 1
+    },
+    "distributionallyrobusttransferlearningwithstructurallymissingcovariateswithapplicationtocrossnationalcardiacarrestprediction": {
+      "state": "retry",
+      "utc": "2026-12-14T06:57:30.993363+00:00",
+      "providers_completed": 1
+    },
+    "distributionallyverifiablerewardsforhumanbehaviorsimulation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:57:34.446108+00:00",
+      "providers_completed": 1
+    },
+    "distributionalprocessrewardmodelscalibratedpredictionoffuturerewardsviaconditionaloptimaltransport": {
+      "state": "retry",
+      "utc": "2026-12-14T06:57:38.370461+00:00",
+      "providers_completed": 1
+    },
+    "distributionalreinforcementlearningforconditionbasedmaintenanceofmultipumpequipment": {
+      "state": "retry",
+      "utc": "2026-12-14T06:57:41.418812+00:00",
+      "providers_completed": 1
+    },
+    "distributionalreinforcementlearningwithdiffusionbridgecritics": {
+      "state": "retry",
+      "utc": "2026-12-14T06:57:44.599788+00:00",
+      "providers_completed": 1
+    },
+    "distributionalrewardcalibrationandbudgetneutralcreditassignmentformultimodalrlvr": {
+      "state": "retry",
+      "utc": "2026-12-14T06:57:48.162377+00:00",
+      "providers_completed": 1
+    },
+    "distributionalstabilityoftangentlinearizedgaussianinferenceonsmoothmanifolds": {
+      "state": "matched",
+      "utc": "2026-12-14T06:57:51.205179+00:00",
+      "providers_completed": 1
+    },
+    "distributionawareconformalpredictionaframeworkforgeneratingefficientpredictionintervalsfortimeseries": {
+      "state": "retry",
+      "utc": "2026-12-14T06:57:56.063013+00:00",
+      "providers_completed": 1
+    },
+    "distributionawarerewardestimationfortesttimereinforcementlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:57:58.985924+00:00",
+      "providers_completed": 1
+    },
+    "distributioncentricpolicyoptimizationdominatesexplorationexploitationtradeoff": {
+      "state": "retry",
+      "utc": "2026-12-14T06:58:03.021477+00:00",
+      "providers_completed": 1
+    },
+    "distributionfreeconformalpredictionforsteelfatiguestrengthmarginalvalidityisnotenough": {
+      "state": "retry",
+      "utc": "2026-12-14T06:58:06.497668+00:00",
+      "providers_completed": 1
+    },
+    "distributionfreeprobabilisticenvironmentalcontrolbarrierfunctionswithapplicationtoadaptivecruisecontrol": {
+      "state": "retry",
+      "utc": "2026-12-14T06:58:09.679454+00:00",
+      "providers_completed": 1
+    },
+    "distributionfreerobustpredictthenoptimizeinfunctionspaces": {
+      "state": "retry",
+      "utc": "2026-12-14T06:58:12.939115+00:00",
+      "providers_completed": 1
+    },
+    "distributionfreesequentialpredictionwithabstentions": {
+      "state": "retry",
+      "utc": "2026-12-14T06:58:16.398437+00:00",
+      "providers_completed": 1
+    },
+    "distributionfreeuncertaintyquantificationforcontinuousaiagentevaluation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:58:20.080812+00:00",
+      "providers_completed": 1
+    },
+    "distributionfreeuncertaintyquantificationforweatherforecastingconformalpredictionunderspatiotemporaldependence": {
+      "state": "retry",
+      "utc": "2026-12-14T06:58:22.874203+00:00",
+      "providers_completed": 1
+    },
+    "distributioninformedefficientconformalpredictionforfullranking": {
+      "state": "retry",
+      "utc": "2026-12-14T06:58:26.439520+00:00",
+      "providers_completed": 1
+    },
+    "distributionsteeringviaslicedoptimaltransportcontrol": {
+      "state": "retry",
+      "utc": "2026-12-14T06:58:30.036315+00:00",
+      "providers_completed": 1
+    },
+    "divergencebasedadaptiveaggregationforbyzantinerobustfederatedlearning": {
+      "state": "matched",
+      "utc": "2026-12-14T06:58:33.301005+00:00",
+      "providers_completed": 1
+    },
+    "diversedittowardsdiverserepresentationlearningindiffusiontransformers": {
+      "state": "retry",
+      "utc": "2026-12-14T06:58:36.182815+00:00",
+      "providers_completed": 1
+    },
+    "diverseimagepriorsforblackboxdatafreeknowledgedistillation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:58:38.889463+00:00",
+      "providers_completed": 1
+    },
+    "diversestyletransferformultipleartists": {
+      "state": "retry",
+      "utc": "2026-12-14T06:58:42.118996+00:00",
+      "providers_completed": 1
+    },
+    "diverseviaboundedagreementgeometricregularizationformultimodalfusion": {
+      "state": "retry",
+      "utc": "2026-12-14T06:58:44.793328+00:00",
+      "providers_completed": 1
+    },
+    "diversitycurvesforgraphrepresentationlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:58:48.250749+00:00",
+      "providers_completed": 1
+    },
+    "divideandconquermixtureofbottleneckexpertsininformativeordinalspaceforvideobasedmultimodalsentimentanalysis": {
+      "state": "retry",
+      "utc": "2026-12-14T06:58:51.349156+00:00",
+      "providers_completed": 1
+    },
+    "divideandconquerstaticdynamiccollaborationforfewshotclassincrementallearning": {
+      "state": "matched",
+      "utc": "2026-12-14T06:58:54.043707+00:00",
+      "providers_completed": 1
+    },
+    "divideandrefineenhancingmultimodalrepresentationandexplainabilityforemotionrecognitioninconversation": {
+      "state": "matched",
+      "utc": "2026-12-14T06:58:57.188258+00:00",
+      "providers_completed": 1
+    },
+    "dividepromptrefineatrainingfreestructureawareframeworkforbiomedicalabstractgeneration": {
+      "state": "matched",
+      "utc": "2026-12-14T06:58:59.671084+00:00",
+      "providers_completed": 1
+    },
+    "divinecoordinatingmultimodaldisentangledrepresentationsfororofacialneurologicaldisorderassessment": {
+      "state": "matched",
+      "utc": "2026-12-14T06:59:03.528824+00:00",
+      "providers_completed": 1
+    },
+    "divmoefinegrainedmoeupcyclingviacrossdomainexpertcomposition": {
+      "state": "retry",
+      "utc": "2026-12-14T06:59:06.505001+00:00",
+      "providers_completed": 1
+    },
+    "diwalidiffusionpolicylearninginworldmodelsvialatentactioninferencefromhumanandrobotplay": {
+      "state": "retry",
+      "utc": "2026-12-14T06:59:09.586142+00:00",
+      "providers_completed": 1
+    },
+    "dkdkanalightweightknowledgedistilledkanintrusiondetectionframeworkbasedonmlpandkan": {
+      "state": "retry",
+      "utc": "2026-12-14T06:59:13.226708+00:00",
+      "providers_completed": 1
+    },
+    "dkldecoupledknowledgelearningforinstructiontunedlanguagemodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:59:15.812977+00:00",
+      "providers_completed": 1
+    },
+    "dknownjevfinetuningandevaluationofajevstylemodelfortasksinvolvingnormativeknowledge": {
+      "state": "retry",
+      "utc": "2026-12-14T06:59:19.371795+00:00",
+      "providers_completed": 1
+    },
+    "dlbdistributedloadbalancingatscaleforgenerativeaiinference": {
+      "state": "retry",
+      "utc": "2026-12-14T06:59:23.057043+00:00",
+      "providers_completed": 1
+    },
+    "dlerduallogitexperiencereplayforonlinecontinuallearning": {
+      "state": "retry",
+      "utc": "2026-12-14T06:59:26.509100+00:00",
+      "providers_completed": 1
+    },
+    "dlinkdistillinglayerwiseanddominantknowledgefromeegfoundationmodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:59:31.329497+00:00",
+      "providers_completed": 1
+    },
+    "dllmjepajointembeddingpredictivearchitecturesformaskeddiffusionlanguagemodels": {
+      "state": "retry",
+      "utc": "2026-12-14T06:59:37.377507+00:00",
+      "providers_completed": 1
+    },
+    "dlooploopedspeculativedecoding": {
+      "state": "retry",
+      "utc": "2026-12-14T06:59:40.925184+00:00",
+      "providers_completed": 1
+    },
+    "dlwmduallatentworldmodelsenableholisticgaussiancentricpretraininginautonomousdriving": {
+      "state": "retry",
+      "utc": "2026-12-14T06:59:44.260216+00:00",
+      "providers_completed": 1
+    },
+    "dmdaugmentedunpairedneuralschrödingerbridgeforultralowfieldmrienhancement": {
+      "state": "retry",
+      "utc": "2026-12-14T06:59:48.865375+00:00",
+      "providers_completed": 1
+    },
+    "dmdscadynamicmargindeepsimplexclassifierforopensetrecognitiononmedicalimagedatasets": {
+      "state": "retry",
+      "utc": "2026-12-14T06:59:51.869250+00:00",
+      "providers_completed": 1
+    },
+    "dmesrdualviewmllmbasedenhancingframeworkformultimodalsequentialrecommendation": {
+      "state": "retry",
+      "utc": "2026-12-14T06:59:54.953947+00:00",
+      "providers_completed": 1
+    },
+    "dmflowdisorderedmaterialsgenerationbyflowmatching": {
+      "state": "matched",
+      "utc": "2026-12-14T06:59:58.638905+00:00",
+      "providers_completed": 1
+    },
+    "dmgdtrainfreedatasetdistillationwithsemanticdistributionmatchingindiffusionmodels": {
+      "state": "retry",
+      "utc": "2026-12-14T07:00:01.829190+00:00",
+      "providers_completed": 1
+    },
+    "dmmrldisentangledmultimodalrepresentationlearningviavariationalautoencodersformolecularpropertyprediction": {
+      "state": "retry",
+      "utc": "2026-12-14T07:00:06.565475+00:00",
+      "providers_completed": 1
+    },
+    "dmtdemographicconditioningmorphologyenhancedtransformerforcufflessbloodpressureestimationfromppgsignals": {
+      "state": "retry",
+      "utc": "2026-12-14T07:00:10.910072+00:00",
+      "providers_completed": 1
+    },
+    "dmtpabetterfirsttokenforblockdraftingviamtp": {
+      "state": "retry",
+      "utc": "2026-12-14T07:00:15.312968+00:00",
+      "providers_completed": 1
+    },
+    "dnfduallayernestedfingerprintingforlargelanguagemodelintellectualpropertyprotection": {
+      "state": "matched",
+      "utc": "2026-12-14T07:00:19.439789+00:00",
+      "providers_completed": 1
+    },
+    "dnnassisteddeterministicpolicylearningforadaptiveirsnomaowcnetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T07:00:22.177546+00:00",
+      "providers_completed": 1
+    },
+    "dnnenabledmultiuserbeamformingforthroughputmaximizationunderadjustablefairness": {
+      "state": "retry",
+      "utc": "2026-12-14T07:00:25.333515+00:00",
+      "providers_completed": 1
+    },
+    "dnsmoscimprovingendtoendspeechqualitymodelsviacontrastivelearning": {
+      "state": "matched",
+      "utc": "2026-12-14T07:00:29.117795+00:00",
+      "providers_completed": 1
+    },
+    "doagentoptimizerscompoundacontinuallearningevaluationonterminalbench20": {
+      "state": "retry",
+      "utc": "2026-12-14T07:00:32.419731+00:00",
+      "providers_completed": 1
+    },
+    "doagentsneedtosleep": {
+      "state": "retry",
+      "utc": "2026-12-14T07:00:35.850002+00:00",
+      "providers_completed": 1
+    },
+    "doartificialneuralnetworksneeddendriticnanotubestworeasonsforshrinkingimportanceestimatesincontinuallearning": {
+      "state": "retry",
+      "utc": "2026-12-14T07:00:39.935817+00:00",
+      "providers_completed": 1
+    },
+    "doastheromansdolearninguniversalbehaviorsfromheterogeneousagents": {
+      "state": "retry",
+      "utc": "2026-12-14T07:00:44.689028+00:00",
+      "providers_completed": 1
+    },
+    "dobettervolatilityforecastsleadtobetterportfoliosevidencefromgraphneuralnetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T07:00:48.620345+00:00",
+      "providers_completed": 1
+    },
+    "docantoneseadaptedlanguagemodelsbetterpredictcantonesereadingacrossmodeleyetrackingevaluation": {
+      "state": "retry",
+      "utc": "2026-12-14T07:00:52.126589+00:00",
+      "providers_completed": 1
+    },
+    "docforgebenchacomprehensive0shotbenchmarkfordocumentforgerydetectionandanalysis": {
+      "state": "retry",
+      "utc": "2026-12-14T07:00:54.946017+00:00",
+      "providers_completed": 1
+    },
+    "docompactsslbackbonesmatterforaudiodeepfakedetectionacontrolledstudywithraptor": {
+      "state": "retry",
+      "utc": "2026-12-14T07:00:58.586245+00:00",
+      "providers_completed": 1
+    },
+    "docounterfactuallyfairimageclassifierssatisfygroupfairnessatheoreticalandempiricalstudy": {
+      "state": "matched",
+      "utc": "2026-12-14T07:01:02.873030+00:00",
+      "providers_completed": 1
+    },
+    "docpcdocumentlevelvisualretrievalviarepresentativepagecomposition": {
+      "state": "retry",
+      "utc": "2026-12-14T07:01:06.230169+00:00",
+      "providers_completed": 1
+    },
+    "docs2synthasyntheticdatatrainedretrieverframeworkforscannedvisuallyrichdocumentsunderstanding": {
+      "state": "retry",
+      "utc": "2026-12-14T07:01:10.147168+00:00",
+      "providers_completed": 1
+    },
+    "docseekerstructuredvisualreasoningwithevidencegroundingforlongdocumentunderstanding": {
+      "state": "retry",
+      "utc": "2026-12-14T07:01:14.002130+00:00",
+      "providers_completed": 1
+    },
+    "documentreconstructionunlocksscalablelongcontextrlvr": {
+      "state": "retry",
+      "utc": "2026-12-14T07:01:16.966024+00:00",
+      "providers_completed": 1
+    },
+    "dodeepensemblesactuallycaptureuncertaintyingraphneuralnetworks": {
+      "state": "retry",
+      "utc": "2026-12-14T07:01:20.465230+00:00",
+      "providers_completed": 1
+    },
+    "dodrdeterministicoperatordrivenreasoninginlatentspace": {
+      "state": "retry",
+      "utc": "2026-12-14T07:01:23.346120+00:00",
+      "providers_completed": 1
+    },
+    "doeconophysicsinspiredinputsimproveneuralcovarianceforecastingaleakagefreewalkforwardstudyofintradaydjiadata": {
+      "state": "retry",
+      "utc": "2026-12-14T07:01:27.904132+00:00",
+      "providers_completed": 1
+    },
+    "doesagreementwithclonalfatemeasureinferredcelldynamics": {
+      "state": "retry",
+      "utc": "2026-12-14T07:01:33.207262+00:00",
+      "providers_completed": 1
+    },
+    "doesasharedtemperatureimplyasharedangularscaleinprobabilisticcontrastivelearning": {
+      "state": "retry",
+      "utc": "2026-12-14T07:01:36.229458+00:00",
+      "providers_completed": 1
+    },
+    "doescompressionimplygeneralizationaminimumdescriptionlengthperspective": {
+      "state": "retry",
+      "utc": "2026-12-14T07:01:38.980525+00:00",
+      "providers_completed": 1
+    },
+    "doescompressionpreserveuncertaintyaunifiedbenchmarkforquantizedandsparsellmsviaconformalprediction": {
+      "state": "retry",
+      "utc": "2026-12-14T07:01:42.735986+00:00",
+      "providers_completed": 1
+    },
+    "doescontinualimitationlearningremaingroundedalanguageperturbedbenchmarkforrobotictaskretention": {
+      "state": "retry",
+      "utc": "2026-12-14T07:01:45.971156+00:00",
+      "providers_completed": 1
+    },
+    "doescontinuedpretrainingonalearnercorpusimproveautomatedessayscoringonenglishproficiencytestsevidencefromefcamdat": {
+      "state": "matched",
+      "utc": "2026-12-14T07:01:50.333214+00:00",
+      "providers_completed": 1
+    },
+    "doesfaithfulnessguidedalignmenthurtaccuracyunlockingaccurateandfaithfulpostretrievalreasoning": {
+      "state": "matched",
+      "utc": "2026-12-14T07:01:53.290872+00:00",
+      "providers_completed": 1
+    },
+    "doesfederatedtrainingdegradeexplainabilityacomparativeanalysisofgradcamfaithfulnessincentralizedvsfederateddeepfakedetection": {
+      "state": "retry",
+      "utc": "2026-12-14T07:01:56.798839+00:00",
+      "providers_completed": 1
+    },
+    "doesfinancialspeechneedcontinuallearningregularizationastudyofewcandminikfaconearningscallasr": {
+      "state": "retry",
+      "utc": "2026-12-14T07:01:59.945754+00:00",
+      "providers_completed": 1
+    },
+    "doesfinersupervisionhelpglobalfacewiseandmultitaskgraphlearningforcadbaseddrawabilityprediction": {
+      "state": "retry",
+      "utc": "2026-12-14T07:02:04.777144+00:00",
+      "providers_completed": 1
+    },
+    "doesfinetuningbyreinforcementlearningimprovegeneralizationinbinaryspeechdeepfakedetection": {
+      "state": "matched",
+      "utc": "2026-12-14T07:02:08.767972+00:00",
+      "providers_completed": 1
+    },
+    "doesgradientconflictpredicttheunderstandinggenerationtradeoffacontrolledauditofconflictmetricvalidityinunifiedmultimodalmodels": {
+      "state": "retry",
+      "utc": "2026-12-14T07:02:12.421234+00:00",
+      "providers_completed": 1
+    },
+    "doesgraphcompressionpreservesignalpropagation": {
+      "state": "matched",
+      "utc": "2026-12-14T07:02:15.970639+00:00",
+      "providers_completed": 1
+    },
+    "doesgraphstructureearnitsplaceinmicroservicerootcauseanalysisacontrolledstudyonrcaevalandwhatthebenchmarkwasreallymeasuring": {
+      "state": "retry",
+      "utc": "2026-12-14T07:02:18.984404+00:00",
+      "providers_completed": 1
+    },
+    "doeslearningorderexplainforgettingtheliebracketasanearlywarningsignalforcatastrophicforgettingwithoutolddata": {
+      "state": "retry",
+      "utc": "2026-12-14T07:02:22.034022+00:00",
+      "providers_completed": 1
+    },
+    "doesmarginalcoverageguaranteeclassconditionalsafetyforzeroshotvlmsundershift": {
+      "state": "retry",
+      "utc": "2026-12-14T07:02:25.531394+00:00",
+      "providers_completed": 1
+    },
+    "doesmuonneedfinegrainedspectralshaping": {
+      "state": "retry",
+      "utc": "2026-12-14T07:02:29.105555+00:00",
+      "providers_completed": 1
+    },
+    "doesrepresentationmatchingmakerefusalhardertoablateacontrolledstudyofiteratedlinearattacks": {
+      "state": "retry",
+      "utc": "2026-12-14T07:02:32.473170+00:00",
+      "providers_completed": 1
+    },
+    "doesrobustvioneedmorelearninggeometryverifiedvisualmeasurementsunderdistributionshift": {
+      "state": "retry",
+      "utc": "2026-12-14T07:02:37.607093+00:00",
+      "providers_completed": 1
+    },
+    "doesslightlymeansomewhatmeasuringvagueintensitywordsinllmnumericactions": {
+      "state": "retry",
+      "utc": "2026-12-14T07:02:41.006666+00:00",
+      "providers_completed": 1
+    },
+    "doesthetrustboundaryholdovertimealonghorizonbenchmarkforreceiverdirectedfederatedlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T07:02:46.161428+00:00",
+      "providers_completed": 1
+    },
+    "doesvisionlanguagepretraininggranularitymatteracontrolledevaluationofvisionlanguageobjectivesacrosschestxrayinterpretationtasks": {
+      "state": "retry",
+      "utc": "2026-12-14T07:02:49.697278+00:00",
+      "providers_completed": 1
+    },
+    "doexplanationsgeneralizeacrosslargereasoningmodels": {
+      "state": "retry",
+      "utc": "2026-12-14T07:02:55.034798+00:00",
+      "providers_completed": 1
+    },
+    "dofeatureattributionsneedgenerativeflowsatheoreticalandempiricalrealitycheck": {
+      "state": "retry",
+      "utc": "2026-12-14T07:02:58.367313+00:00",
+      "providers_completed": 1
+    },
+    "dogmaacentraldogmaguidedfoundationmodelformultiomicsalignmentandmultitasklearninginoncology": {
+      "state": "retry",
+      "utc": "2026-12-14T07:03:03.471358+00:00",
+      "providers_completed": 1
+    },
+    "dohallucinationneuronsgeneralizeevidencefromcrossdomaintransferinllms": {
+      "state": "retry",
+      "utc": "2026-12-14T07:03:09.311900+00:00",
+      "providers_completed": 1
+    },
+    "doingwellwithlessonsamplingtechniquesforempiricalpairwiselossestimationminimization": {
+      "state": "retry",
+      "utc": "2026-12-14T07:03:12.980328+00:00",
+      "providers_completed": 1
+    },
+    "doitforherfirstordertemporallogicrewardspecificationinreinforcementlearningextendedversion": {
+      "state": "retry",
+      "utc": "2026-12-14T07:03:16.885026+00:00",
+      "providers_completed": 1
+    },
+    "dolalatentactionrepresentationlearningfromdeltaobservations": {
+      "state": "retry",
+      "utc": "2026-12-14T07:03:20.683372+00:00",
+      "providers_completed": 1
+    },
+    "dolargelanguagemodelsreflectdemographicpluralisminsafety": {
+      "state": "matched",
+      "utc": "2026-12-14T07:03:25.036147+00:00",
+      "providers_completed": 1
+    },
+    "dolargermodelsreallywinindrugdiscoveryabenchmarkassessmentofmodelscalinginaidrivenmolecularpropertyandactivityprediction": {
+      "state": "retry",
+      "utc": "2026-12-14T07:03:28.436333+00:00",
+      "providers_completed": 1
+    },
+    "dollmderivedgraphpriorsimprovemultiagentcoordination": {
+      "state": "matched",
+      "utc": "2026-12-14T07:03:31.926402+00:00",
+      "providers_completed": 1
+    },
+    "dollmrecommendersknowwhentheyrehallucinatingauditingconfidencecalibrationincatalogfaithfulness": {
+      "state": "matched",
+      "utc": "2026-12-14T07:03:36.194088+00:00",
+      "providers_completed": 1
+    },
+    "dollmsknowwhattheyhaveseen": {
+      "state": "retry",
+      "utc": "2026-12-14T07:03:39.310325+00:00",
+      "providers_completed": 1
+    },
+    "dollmsneedinherentreasoningbeforereinforcementlearningastudyinkoreanselfcorrection": {
+      "state": "matched",
+      "utc": "2026-12-14T07:03:43.706895+00:00",
+      "providers_completed": 1
+    },
+    "dolph2vecselfsupervisedrepresentationsofdolphinvocalizations": {
+      "state": "retry",
+      "utc": "2026-12-14T07:03:47.194125+00:00",
+      "providers_completed": 1
+    },
+    "domagentleveragingknowledgegraphsandcasebasedreasoningfordomainspecificcodegeneration": {
+      "state": "retry",
+      "utc": "2026-12-14T07:03:50.134184+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptablereinforcementlearningforcodegenerationwithdenserewards": {
+      "state": "retry",
+      "utc": "2026-12-14T07:03:53.692666+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptationagainstbackgroundsculptinginanomalydetectionatthelhc": {
+      "state": "retry",
+      "utc": "2026-12-14T07:03:57.061731+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptationandreasoningframeworksinlanguagemodelsacontrolledexperimentwithhistoricalcosmology": {
+      "state": "retry",
+      "utc": "2026-12-14T07:04:00.069140+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptationofavideofoundationmodelforheartfailurediagnosisfromechocardiography": {
+      "state": "retry",
+      "utc": "2026-12-14T07:04:04.273073+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptationofcarotidultrasoundimagesusinggenerativeadversarialnetwork": {
+      "state": "retry",
+      "utc": "2026-12-14T07:04:07.594481+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptationoflargelanguagemodelsforpolymercompositeadditivemanufacturingusingretrievalaugmentedgenerationandfinetuning": {
+      "state": "retry",
+      "utc": "2026-12-14T07:04:10.805336+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptationofmismatchedproximaldenoiserforplugandplayimagereconstruction": {
+      "state": "retry",
+      "utc": "2026-12-14T07:04:14.053403+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptationofrussianmodernbertforlonglegaldocuments": {
+      "state": "retry",
+      "utc": "2026-12-14T07:04:17.882054+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptationofsam21forbuildingcomponentsegmentationinimagebased3dreconstruction": {
+      "state": "retry",
+      "utc": "2026-12-14T07:04:21.058953+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptationofthepyannotediarizationpipelineforconversationalindonesianaudio": {
+      "state": "retry",
+      "utc": "2026-12-14T07:04:25.034068+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptationunderwirelessnetworkconstraintswhendoesitbecomegreen": {
+      "state": "retry",
+      "utc": "2026-12-14T07:04:29.219468+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptationwithadaptiveimaginationforvisualreinforcementlearningunderlimitedtargetdata": {
+      "state": "retry",
+      "utc": "2026-12-14T07:04:33.260237+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptationwithtargetinformationviadoublyanchoreddistributionallyrobustoptimization": {
+      "state": "retry",
+      "utc": "2026-12-14T07:04:36.464314+00:00",
+      "providers_completed": 1
+    },
+    "domainadapteddeepopticalflowformultiphasevelocimetryinunsteadycloudcavitation": {
+      "state": "retry",
+      "utc": "2026-12-14T07:04:39.696696+00:00",
+      "providers_completed": 1
+    },
+    "domainadapteddiffusionmodelsforconditionalindependencetesting": {
+      "state": "retry",
+      "utc": "2026-12-14T07:04:44.097814+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptedfinetuningofecgfoundationmodelsformultilabelstructuralheartdiseasescreening": {
+      "state": "retry",
+      "utc": "2026-12-14T07:04:48.653526+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptedlargelanguagemodelsforadditivemanufacturing": {
+      "state": "retry",
+      "utc": "2026-12-14T07:04:51.423062+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptedlatentdiffusionmodelsforcttopetimagetranslation": {
+      "state": "retry",
+      "utc": "2026-12-14T07:04:54.986231+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptedmolecularlanguagemodelsforefficientsearchofmakeondemandlibraries": {
+      "state": "retry",
+      "utc": "2026-12-14T07:04:58.319003+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptedpowercurveforcrossfarmapplications": {
+      "state": "matched",
+      "utc": "2026-12-14T07:05:02.646367+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptedretrievalforincontextannotationofpedagogicaldialogueacts": {
+      "state": "retry",
+      "utc": "2026-12-14T07:05:06.006176+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptedsmalllanguagemodelsforreliableclinicaltriage": {
+      "state": "retry",
+      "utc": "2026-12-14T07:05:08.826882+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptedsmalllanguagemodelswithhybridpostprocessingachievingcostefficientlowlatencymultilabelstructuredpredictionvialorafinetuningonscarcedata": {
+      "state": "retry",
+      "utc": "2026-12-14T07:05:12.666222+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptedstablediffusionformaskguidedresidentiallandscapeinpaintingasmalldatacasestudy": {
+      "state": "retry",
+      "utc": "2026-12-14T07:05:16.686191+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptiveandscalabledenseretrievalforcontentbasedrecommendation": {
+      "state": "retry",
+      "utc": "2026-12-14T07:05:20.711298+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptivearrhythmiaclassificationusingahybridtransformeronwearableheartsignals": {
+      "state": "retry",
+      "utc": "2026-12-14T07:05:24.179788+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptiveasrfortelephonyaiagentsfinetuningcanaryflashmodelsforenterprisecontactcenterapplications": {
+      "state": "retry",
+      "utc": "2026-12-14T07:05:27.108574+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptiveclimatedownscalingundertemporaldistributionshift": {
+      "state": "retry",
+      "utc": "2026-12-14T07:05:30.768820+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptivecommunicationrateoptimizationforsimtorealhumanoidrobotwirelessxrteleoperation": {
+      "state": "retry",
+      "utc": "2026-12-14T07:05:33.816154+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptivedataassimilationforglobalaiweatherforecasting": {
+      "state": "retry",
+      "utc": "2026-12-14T07:05:37.684101+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptivedeepjointsourcechannelcodingforimageclassification": {
+      "state": "retry",
+      "utc": "2026-12-14T07:05:42.089829+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptivedenseretrievalforbrazilianlegalsearch": {
+      "state": "retry",
+      "utc": "2026-12-14T07:05:46.194822+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptivedualgatingmixtureofexpertsforgeneralizablespeechdeepfakedetection": {
+      "state": "matched",
+      "utc": "2026-12-14T07:05:49.494041+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptivegraphneuralnetworksforneutrinoexperiments": {
+      "state": "retry",
+      "utc": "2026-12-14T07:05:53.898981+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptivehealthindicatorlearningwithdegradationstagesynchronizedsamplingandcrossdomainautoencoder": {
+      "state": "retry",
+      "utc": "2026-12-14T07:05:58.125986+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptivemodelmergingacrossdisconnectedmodes": {
+      "state": "matched",
+      "utc": "2026-12-14T07:06:03.023874+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptiveobjectdetectionviadualstreambilevelcycleoptimization": {
+      "state": "retry",
+      "utc": "2026-12-14T07:06:06.374958+00:00",
+      "providers_completed": 1
+    },
+    "domainadaptivepretrainingenhanceswatertreatmentsemanticrepresentationforlargescalestructuredliteraturemining": {
+      "state": "retry",
+      "utc": "2026-12-14T07:06:11.384937+00:00",
+      "providers_completed": 1
+    },
+    "domainawareconformalpredictionfortrustworthyspacecraftposeestimationundersimtorealshift": {
+      "state": "retry",
+      "utc": "2026-12-14T07:06:14.993478+00:00",
+      "providers_completed": 1
+    },
+    "domainawarehierarchicalcontrastivelearningforsemisupervisedgeneralizationfaultdiagnosis": {
+      "state": "retry",
+      "utc": "2026-12-14T07:06:18.373631+00:00",
+      "providers_completed": 1
+    },
+    "domainawarehierarchicalfederatedlearningforuavswarmsacrossheterogeneousenvironments": {
+      "state": "retry",
+      "utc": "2026-12-14T07:06:21.362143+00:00",
+      "providers_completed": 1
+    },
+    "domainawarepruningsparsityanddomaingeneralizationviaregularizedprobabilisticmasking": {
+      "state": "retry",
+      "utc": "2026-12-14T07:06:25.624355+00:00",
+      "providers_completed": 1
+    },
+    "domainelastictransformbayesianfunctionregistrationforhighdimensionalscientificdata": {
+      "state": "matched",
+      "utc": "2026-12-14T07:06:28.822033+00:00",
+      "providers_completed": 1
+    },
+    "domainfinetuningvsretrievalaugmentedgenerationformedicalmultiplechoicequestionansweringacontrolledcomparisonatthe4bparameterscale": {
+      "state": "retry",
+      "utc": "2026-12-14T07:06:32.305544+00:00",
+      "providers_completed": 1
+    },
+    "domaingeneralizableadaptationof3dvisionlanguagemodelsviaregularizedfinetuning": {
+      "state": "retry",
+      "utc": "2026-12-14T07:06:35.779299+00:00",
+      "providers_completed": 1
+    },
+    "domaingeneralizablesemanticcommunicationswithpilotassistedadaptationoverwirelesschannels": {
+      "state": "retry",
+      "utc": "2026-12-14T07:06:38.624243+00:00",
+      "providers_completed": 1
+    },
+    "domaingeneralizationandsyntheticdatainobjectdetectiontheenablertheprobeandthegap": {
+      "state": "matched",
+      "utc": "2026-12-14T07:06:42.076623+00:00",
+      "providers_completed": 1
+    },
+    "domaingeneralizationforsmartphonebasedhumanactivityrecognitionasystematicanalysisofcomponentsandinteractions": {
+      "state": "retry",
+      "utc": "2026-12-14T07:06:45.639286+00:00",
+      "providers_completed": 1
+    },
+    "domaingeneralizationforstyledebiasedobjectdetectionvialabelconsistenttrainingacrossmultiplestyles": {
+      "state": "retry",
+      "utc": "2026-12-14T07:06:48.867903+00:00",
+      "providers_completed": 1
+    },
+    "domaingeneralizationundersamplingpatternshiftsinirregulartimeseries": {
+      "state": "retry",
+      "utc": "2026-12-14T07:06:52.149835+00:00",
+      "providers_completed": 1
+    },
+    "domaingeneralizationviatextanchoredinformationbottleneck": {
+      "state": "retry",
+      "utc": "2026-12-14T07:06:55.935448+00:00",
+      "providers_completed": 1
+    },
+    "domaingeneralizationwithquantumenhancementformedicalimageclassificationalightweightapproachforcrosscenterdeployment": {
+      "state": "retry",
+      "utc": "2026-12-14T07:06:59.320916+00:00",
+      "providers_completed": 1
+    },
+    "domaingeneralizedadaptivesemanticcommunicationforcollaborativeperception": {
+      "state": "matched",
+      "utc": "2026-12-14T07:07:04.104766+00:00",
+      "providers_completed": 1
+    },
+    "domainincrementallearningformultichannelreplayspeechdetection": {
+      "state": "retry",
+      "utc": "2026-12-14T07:07:07.462855+00:00",
+      "providers_completed": 1
+    },
+    "domainincrementallearningforpandemicresilientchestxrayanalysis": {
+      "state": "retry",
+      "utc": "2026-12-14T07:07:10.715469+00:00",
+      "providers_completed": 1
+    },
+    "domainincrementalremotesensingchangedetectionviadifferenceguidedadaptationandfrequencydecoupleddistillation": {
+      "state": "retry",
+      "utc": "2026-12-14T07:07:13.731885+00:00",
+      "providers_completed": 1
+    },
+    "domaininformedmultiviewselfsupervisionforastronomicallightcurverepresentationlearningwithjepa": {
+      "state": "retry",
+      "utc": "2026-12-14T07:07:16.964322+00:00",
+      "providers_completed": 1
+    },
+    "domaininvariantmixeddomainsemisupervisedmedicalimagesegmentationwithclusteredmaximummeandiscrepancyalignment": {
+      "state": "matched",
+      "utc": "2026-12-14T07:07:19.738738+00:00",
+      "providers_completed": 1
+    },
+    "domaininvariantpromptlearningforvisionlanguagemodels": {
+      "state": "retry",
+      "utc": "2026-12-14T07:07:23.043372+00:00",
+      "providers_completed": 1
+    },
+    "domainmixturedesignvialoglikelihooddifferencesforaligninglanguagemodelswithatargetmodel": {
+      "state": "matched",
+      "utc": "2026-12-14T07:07:26.009472+00:00",
+      "providers_completed": 1
+    },
+    "domainshiftawareneuralnetworksforunbalancecharacterizationinrotatingsystems": {
+      "state": "retry",
+      "utc": "2026-12-14T07:07:29.165918+00:00",
+      "providers_completed": 1
+    },
+    "domainskewedfederatedlearningwithfeaturedecouplingandcalibration": {
+      "state": "retry",
+      "utc": "2026-12-14T07:07:32.313324+00:00",
+      "providers_completed": 1
+    },
+    "domainspecificdatasynthesisforllmsviaminimalsufficientrepresentationlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T07:07:35.893980+00:00",
+      "providers_completed": 1
+    },
+    "domainspecificjargoninlargelanguagemodelsacomparativeanalysisbetweengeneralpurposeandspecialistmodels": {
+      "state": "matched",
+      "utc": "2026-12-14T07:07:39.374205+00:00",
+      "providers_completed": 1
+    },
+    "domainspecificselfsupervisedlearningforcuneiformsignrepresentation": {
+      "state": "retry",
+      "utc": "2026-12-14T07:07:43.373812+00:00",
+      "providers_completed": 1
+    },
+    "domainspecificselfsupervisedrepresentationlearningforretinalfundusclassification": {
+      "state": "retry",
+      "utc": "2026-12-14T07:07:46.946013+00:00",
+      "providers_completed": 1
+    },
+    "domainspecificspecializationinlowresourcesettingstheefficacyofofflineresponsebasedknowledgedistillationinlargelanguagemodels": {
+      "state": "retry",
+      "utc": "2026-12-14T07:07:50.014585+00:00",
+      "providers_completed": 1
+    },
+    "domaintuneddiffusionsuperresolutionfor4kfacialassetmaps": {
+      "state": "matched",
+      "utc": "2026-12-14T07:07:52.997968+00:00",
+      "providers_completed": 1
+    },
+    "domllmsreallyseeitreinforcingvisualattentioninmultimodalllms": {
+      "state": "matched",
+      "utc": "2026-12-14T07:07:56.018419+00:00",
+      "providers_completed": 1
+    },
+    "domusfmafoundationmodelforeventbasedbehavioralmonitoringinsmarthomes": {
+      "state": "retry",
+      "utc": "2026-12-14T07:07:59.449927+00:00",
+      "providers_completed": 1
+    },
+    "doneuralnetworksloseplasticityinagraduallychangingworld": {
+      "state": "retry",
+      "utc": "2026-12-14T07:08:03.340107+00:00",
+      "providers_completed": 1
+    },
+    "dontforgetdecomposingthetrainingdynamicsofmemorizationinlanguagemodels": {
+      "state": "retry",
+      "utc": "2026-12-14T07:08:06.431583+00:00",
+      "providers_completed": 1
+    },
+    "dontforgetthecriticvaluebaseddatarehearsalformulticycliccontinualreinforcementlearning": {
+      "state": "retry",
+      "utc": "2026-12-14T07:08:09.894038+00:00",
+      "providers_completed": 1
+    },
+    "dontfreezedontcrashextendingthesafeoperatingrangeofneuralnavigationindensecrowds": {
+      "state": "retry",
+      "utc": "2026-12-14T07:08:12.904563+00:00",
+      "providers_completed": 1
+    },
+    "dontgobreakingmyllmtheimpactofpruningattentionlayersonexplanationfaithfulnessandconfidencecalibration": {
+      "state": "retry",
+      "utc": "2026-12-14T07:08:16.083857+00:00",
+      "providers_completed": 1
+    },
+    "donthandcraftlearngeneralizablemonitorfunctionsforadaptivemeshmovementviavariationalinformationbottleneck": {
+      "state": "retry",
+      "utc": "2026-12-14T07:08:19.606943+00:00",
+      "providers_completed": 1
+    },
+    "dontlookbackinangermagicnetforstreamingcontinuallearningwithtemporaldependence": {
+      "state": "matched",
+      "utc": "2026-12-14T07:08:22.542638+00:00",
+      "providers_completed": 1
+    },
+    "dontmisstheforestforthetreeszeroshotskeletonactionrecognitionwithhyperbolichierarchicalsemanticprototypes": {
+      "state": "retry",
+      "utc": "2026-12-14T07:08:25.246064+00:00",
+      "providers_completed": 1
+    },
+    "dontretrainjustreuserecoveringdualtargetmoleculesfromsingletargetdiffusionmodels": {
+      "state": "retry",
+      "utc": "2026-12-14T07:08:29.668083+00:00",
+      "providers_completed": 1
+    },
+    "dontsendwhatyoudontneedquestionguidedtokenpruningasaprivacydefenseforvisionlanguagemodels": {
+      "state": "retry",
+      "utc": "2026-12-14T07:08:34.280965+00:00",
+      "providers_completed": 1
+    },
+    "donttrustusaprivacybydesignandroidmalwaredetectionpipeline": {
+      "state": "retry",
+      "utc": "2026-12-14T07:08:38.149010+00:00",
+      "providers_completed": 1
+    },
+    "doopenvocabularydetectorstransfertoaerialimageryacomparativeevaluation": {
+      "state": "retry",
+      "utc": "2026-12-14T07:08:41.728770+00:00",
+      "providers_completed": 1
+    },
+    "dopplerglrtnetforradaroffgriddetection": {
+      "state": "retry",
+      "utc": "2026-12-14T07:08:45.291155+00:00",
+      "providers_completed": 1
+    },
+    "dopretrainedbackbonestransfertophysicalsensorsasystematicstudyofmultimodalinitializationacrossthesensorstack": {
+      "state": "retry",
+      "utc": "2026-12-14T07:08:48.684129+00:00",
+      "providers_completed": 1
+    },
+    "doproactiveagentsneedanllmtodecidewhentoact": {
+      "state": "retry",
+      "utc": "2026-12-14T07:08:52.434128+00:00",
+      "providers_completed": 1
+    },
+    "doptimalityguidedreinforcementlearningforefficientopenloopcalibrationofa3dofanklerehabilitationrobot": {
+      "state": "retry",
+      "utc": "2026-12-14T07:08:55.851228+00:00",
+      "providers_completed": 1
+    },
+    "doraanddavelearningtosynthesizeverifiedbroadcastalgorithms": {
+      "state": "retry",
+      "utc": "2026-12-14T07:08:59.797698+00:00",
+      "providers_completed": 1
+    },
+    "dorcadialoguecentricoptimizationforrobustaudiovisualcaptioning": {
+      "state": "retry",
+      "utc": "2026-12-14T07:09:03.789345+00:00",
+      "providers_completed": 1
+    },
+    "doreasoningmodelsenhanceembeddingmodels": {
+      "state": "retry",
+      "utc": "2026-12-14T07:09:07.468224+00:00",
+      "providers_completed": 1
+    },
+    "dorecipeshavepersonascharacterizingandgeneratingcreatorstyleinattributedproceduralgraphs": {
+      "state": "retry",
+      "utc": "2026-12-14T07:09:13.759333+00:00",
+      "providers_completed": 1
+    },
+    "doselfevolvingagentsforgetcapabilitydegradationandpreservationinlifelongllmagentadaptation": {
+      "state": "retry",
+      "utc": "2026-12-14T07:09:17.540320+00:00",
+      "providers_completed": 1
+    },
+    "dosparseautoencoderscaptureconceptmanifolds": {
+      "state": "retry",
+      "utc": "2026-12-14T07:09:20.794756+00:00",
+      "providers_completed": 1
+    },
+    "dostudentllmsinheritoodrobustnessinvarianceweighteddistillationforreliableknowledgetransfer": {
+      "state": "retry",
+      "utc": "2026-12-14T07:09:25.572239+00:00",
+      "providers_completed": 1
+    },
+    "doublecalibrationtowardsreliablellmsviacalibratingknowledgeandreasoningconfidence": {
+      "state": "matched",
+      "utc": "2026-12-14T07:09:29.598450+00:00",
+      "providers_completed": 1
+    },
+    "doublecouplingarchitectureandtrainingmethodforoptimizationproblemsofdifferentialalgebraicequationswithparameters": {
+      "state": "retry",
+      "utc": "2026-12-14T07:09:33.292040+00:00",
+      "providers_completed": 1
+    },
+    "doublefairnesspolicylearningintegratingactionfairnessandoutcomefairnessindecisionmaking": {
+      "state": "retry",
+      "utc": "2026-12-14T07:09:37.305264+00:00",
+      "providers_completed": 1
+    },
+    "doublyrobustestimationandinferenceforlongitudinalwinprobabilitieswithordinaloutcomesinobservationalstudies": {
+      "state": "retry",
+      "utc": "2026-12-14T07:09:40.188754+00:00",
+      "providers_completed": 1
+    },
+    "doublyrobusttargetinferenceforgeneralizedlinearregressionwithcompletelymissingcovariates": {
+      "state": "retry",
+      "utc": "2026-12-14T07:09:44.091491+00:00",
+      "providers_completed": 1
+    },
+    "douncertaintysignalshelpasystematicstudyofuncertaintyawaredecodingwithrollbackmechanisms": {
+      "state": "retry",
+      "utc": "2026-12-14T07:09:48.395782+00:00",
+      "providers_completed": 1
+    },
+    "dovisioncilmethodstransfertoproteinadiagnosticbenchmarkoffrozenproteinencoders": {
+      "state": "retry",
+      "utc": "2026-12-14T07:09:52.025056+00:00",
+      "providers_completed": 1
+    },
+    "dovisionlanguagemodelsseedwarfgalaxiesthewaywedo": {
+      "state": "retry",
+      "utc": "2026-12-14T07:09:55.679768+00:00",
+      "providers_completed": 1
+    },
+    "dovisiontransformersneedalltoallattentionglobalcommunicationthroughelasticlearnedcores": {
+      "state": "retry",
+      "utc": "2026-12-14T07:09:58.553783+00:00",
+      "providers_completed": 1
+    },
+    "dovlmsalignbetterwithhumansthanllmsdoduringnaturalreading": {
+      "state": "retry",
+      "utc": "2026-12-14T07:10:05.567009+00:00",
+      "providers_completed": 1
+    },
+    "dovlmsneedtokeeplookingatlongvideoswriteitdownthenlookaway": {
+      "state": "retry",
+      "utc": "2026-12-14T07:10:09.903085+00:00",
+      "providers_completed": 1
     }
   },
   "batches": [
@@ -71812,6 +76037,19 @@
         "DBLP"
       ],
       "eligible_title_groups": 38448
+    },
+    {
+      "utc": "2026-12-14T07:10:09.906628+00:00",
+      "counts": {
+        "titles_attempted": 845,
+        "Crossref_requests": 845,
+        "retry": 706,
+        "matched": 139
+      },
+      "disabled_providers": [
+        "DBLP"
+      ],
+      "eligible_title_groups": 38268
     }
   ],
   "provider_cooldown_until": {

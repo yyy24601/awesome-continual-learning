@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Label Propagation with Augmented Anchors: A Simple Semi-Supervised Learning baseline for Unsupervised Domain Adaptation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2763_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Multitask Learning Strengthens Adversarial Robustness](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3047_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Online Meta-Learning for Multi-Source and Semi-Supervised Domain Adaptation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2561_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Pixel-Level Cycle Association: A New Perspective for Domain Adaptive Semantic Segmentation](https://proceedings.neurips.cc/paper_files/paper/2020/hash/243be2818a23c980ad664f30f48e5d19-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Rethinking the Value of Labels for Improving Class-Imbalanced Learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/e025b6279c1b88d3ec0eca6fcb6e6280-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Self-training Avoids Using Spurious Features Under Domain Shift](https://proceedings.neurips.cc/paper_files/paper/2020/hash/f1298750ed09618717f9c10ea8d1d3b0-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -23,6 +26,8 @@
 | [Cross-domain Few-shot Object Detection with Multi-modal Textual Enrichment](https://doi.org/10.1007/s11263-026-02839-7) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CVKD-UDA: Cross-View Knowledge Distillation for 3D Unsupervised Domain Adaptive Segmentation](https://doi.org/10.1109/tmm.2026.3719160) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DADiff: Diffusion-Driven Cross-Domain Policy Adaptation for Reinforcement Learning](https://doi.org/10.1109/iros61738.2026.11777568) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Decoupled and Divergence-Conditioned Prompt for Multi-domain Dynamic Graph Foundation Models](https://doi.org/10.1109/tpami.2026.3751712) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Domain-Adaptive Dual-Gating Mixture of Experts for Generalizable Speech Deepfake Detection](https://doi.org/10.21437/interspeech.2026-1778) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MambAdapter: Lightweight Mamba-Based Adapters for Parameter-Efficient Transfer Learning in Speech and Audio](https://doi.org/10.21437/interspeech.2026-1522) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Source-Free Domain Adaptation with Vision-Language Prior](https://doi.org/10.1007/s11263-026-03023-7) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unknown-aware Dual-temperature Open-set Contrastive Graph Domain Adaptation](https://doi.org/10.1109/tpami.2026.3759479) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -55,6 +60,9 @@
 | [CLIP the divergence: Language-guided unsupervised domain adaptation](https://doi.org/10.1016/j.patcog.2026.114337) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Conditional cross-domain prompt optimization for domain adaptation](https://doi.org/10.1016/j.patcog.2025.112100) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Credibility-metric-driven universal multi-source-free domain adaptation for rotating machinery fault diagnosis](https://doi.org/10.1016/j.aei.2026.105580) | 2026 | Advanced Engineering Informatics | B | — | Metadata verified | metadata_api |
+| [DisSR: Disentangling Speech Representation for Degradation-Prior Guided Cross-Domain Speech Restoration](https://doi.org/10.1109/icassp55912.2026.11462830) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Domain-Adaptive Model Merging across Disconnected Modes](https://doi.org/10.1109/icassp55912.2026.11464725) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Domain-invariant Mixed-domain Semi-supervised Medical Image Segmentation with Clustered Maximum Mean Discrepancy Alignment](https://doi.org/10.1109/icassp55912.2026.11464345) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FACE: Few-shot Adapter with Cross-view Fusion for Cross-subject EEG Emotion Recognition](https://doi.org/10.1109/taffc.2026.3754079) | 2026 | IEEE Transactions on Affective Computing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Inconsistency to Unity: Benchmarking Deep Learning-Based Unsupervised Domain Adaptation for RUL](https://doi.org/10.1109/tase.2025.3528469) | 2026 | IEEE Transactions on Automation Science and Engineering | B | — | Metadata verified | metadata_api |
 | [GALA: A GlobAl-LocAl cluster approach for Multi-Source Active Domain Adaptation](https://doi.org/10.1016/j.patcog.2026.114299) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
@@ -116,6 +124,7 @@
 | [SceneAdapt: Scene-based domain adaptation for semantic segmentation using adversarial learning](https://doi.org/10.1016/j.patrec.2020.06.002) | 2020 | Pattern Recognition Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Visual Domain Adaptation: A Survey](https://doi.org/10.1016/j.neucom.2018.05.083) | 2018 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CEM-TUDASR: Computationally efficient multi-modality transformer based unsupervised domain adaptive super-resolution approach](https://doi.org/10.1016/j.bspc.2026.111315) | 2027 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Domain-Adapted Power Curve for Cross-Farm Applications](https://doi.org/10.1016/j.renene.2026.126796) | 2027 | Renewable Energy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [1GC-7RC: One Graphic Card -- Seven Research Challenges! How Good Are AI Agents at Doing Your Job?](https://arxiv.org/abs/2605.17046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D-BBDA: Backpropagation-Free Black-Box Domain Adaptation for Robust 3D Point Cloud Recognition](https://arxiv.org/abs/2611.03588) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D Cell Morphology--Clinical Text Contrastive Learning with Voxel Swin Transformer and Finding Encoder Domain-Adaptation](https://arxiv.org/abs/2611.18686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [A Realizability-Based Kinetic-Fluid Domain Decomposition Method for Single-Temperature Gas Mixtures](https://arxiv.org/abs/2611.18068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are LLMs Ready for Conflict Monitoring? Empirical Evidence from West Africa](https://arxiv.org/abs/2605.04177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are Pretrained Image Matchers Good Enough for SAR-Optical Satellite Registration?](https://arxiv.org/abs/2604.10217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Researcher&#x27;s Guide to Empirical Risk Minimization](https://arxiv.org/abs/2602.21501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Robust Unsupervised Domain Adaptation Framework for Medical Image Classification Using RKHS-MMD](https://arxiv.org/abs/2605.03787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Arti-JEPA: Adapting Video World Model to Real-Time MRI of the Vocal Tract for Speech-Production Analysis](https://arxiv.org/abs/2609.09757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AscendKernelGen: A Systematic Study of LLM-Based Kernel Generation for Neural Processing Units](https://arxiv.org/abs/2601.07160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ASDA: Automated Skill Distillation and Adaptation for Financial Reasoning](https://arxiv.org/abs/2603.16112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Source-Free Approach for Domain Adaptation via Multiview Image Transformation and Latent Space Consistency](https://arxiv.org/abs/2601.20284) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Assessing Data Leakage Risk in Fine-Tuned LLMs via Membership Inference Attacks](https://arxiv.org/abs/2612.02536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Assessing Language Models for Scientific Applications: Inertial Confinement Fusion as a Use Case](https://arxiv.org/abs/2610.38024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Step Towards Robust Unsupervised Domain Adaptation via Fine-Tuning and Reinforcement Learning](https://doi.org/10.3233/faia251076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An Intelligent Machine Learning Driven Framework for Personalized Seller Recommendation using User Behavioral Patterns in E-Commerce](https://doi.org/10.14445/22315381/ijett-v74i11p111) | 2026 | International Journal of Engineering Trends and Technology | — | — | Metadata verified | metadata_api |
+| [An interpretable closed form for entanglement entropy from bitstrings, guided by a graph neural network](https://arxiv.org/abs/2606.22713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An LLM-Guided Query-Aware Inference System for GNN Models on Large Knowledge Graphs](https://doi.org/10.1109/icde65706.2026.00128) | 2026 | IEEE 42nd International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Non Linear Spectral Graph Neural Network Simulator for More Stable and Accurate Rollouts](https://arxiv.org/abs/2601.05860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Novel Graph Fraud Detector via Grouped Attribute Completion and Confidence-Aware Contrastive Learning](https://doi.org/10.1109/smc63593.2026.11788971) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Any-Dimensional Learning by Sampling](https://arxiv.org/abs/2607.07680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AoI-Driven Queue Management and Power Control in V2V Networks: A GNN-Enhanced MARL Approach](https://doi.org/10.23919/jcc.fa.2025-0364.202604) | 2026 | China Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Perspective on Open Challenges in Deformable Object Manipulation](https://arxiv.org/abs/2602.22998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A phenotype-driven and evidence-governed framework for knowledge graph enrichment and hypotheses discovery in population data](https://arxiv.org/abs/2604.16982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Physics-Conditioned Neural Operator for Generalization of Atrioventricular Valve Mechanics across Pressure and Tissue Properties](https://arxiv.org/abs/2609.23826) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Physics-Inspired Classical Digital Twin of Cortical Dynamics: A Band-Stratified Metriplectic Port-Hamiltonian Neural Network Learned from Brain-Computer-Interface EEG](https://arxiv.org/abs/2607.10439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Polynomial Architecture-Attribution Co-Design Framework for Exact Aumann-Shapley Attribution in GNNs](https://arxiv.org/abs/2607.21094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Power Electronic Converter Control Framework Based on Graph Neural Networks -- An Early Proof-of-Concept](https://arxiv.org/abs/2601.06686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Causal--Structural Dynamic Graph Learning for Online Transient Stability Trajectory Prediction in Power Systems](https://doi.org/10.1109/smartgridcomm69338.2026.11801330) | 2026 | IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CCMamba: Topologically-Informed Selective State-Space Networks on Combinatorial Complexes for Higher-Order Graph Learning](https://arxiv.org/abs/2601.20518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cellular-Communication-Level Interpretability for Pathology Foundation Models via Graph Distillation on Microenvironment](https://arxiv.org/abs/2609.26073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders](https://arxiv.org/abs/2612.11630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CFL-aware edge design for graph neural solvers of hyperbolic transport](https://arxiv.org/abs/2610.33769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CFRecs: Counterfactual Recommendations on Real Estate User Listing Interaction Graphs](https://arxiv.org/abs/2602.05861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CGRL: Causal-Guided Representation Learning for Node-Level Out-of-Distribution Generalization](https://arxiv.org/abs/2603.24304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Chameleon: Style-Content Disentangled Framework for Cross-Domain Object Compositing](https://arxiv.org/abs/2606.01079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ChaosNetBench: Benchmarking Spatio-Temporal Graph Neural Networks on Chaotic Lattice Dynamics](https://arxiv.org/abs/2605.09676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Characterising cardiac tissue properties with graph neural networks](https://arxiv.org/abs/2608.15843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Characterization and upgrade of a quantum graph neural network for charged particle tracking](https://arxiv.org/abs/2603.08667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Characterizing Long-Range Dependencies in Knee Joint Contact Mechanics: A Comparison of Topology Diffusion, Global Routing, and Hybrid Graph Neural Networks](https://arxiv.org/abs/2603.21020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Charge density-supervised real-space representations for atomistic energy prediction](https://arxiv.org/abs/2610.36779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Convolutionally Low-Rank Models with Modified Quantile Regression for Interval Time Series Forecasting](https://arxiv.org/abs/2604.15791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convolution Smoothed Quantile Regression for XGBoost](https://arxiv.org/abs/2608.15290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cooperative contextual MARL for adaptive context selection and uncertainty calibration in station-level EV load forecasting](https://doi.org/10.1016/j.apenergy.2026.129512) | 2026 | Applied Energy | — | — | Metadata verified | metadata_api |
 | [Co-optimization for Adaptive Conformal Prediction](https://arxiv.org/abs/2603.01719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coordinate Singularities Break Conformal Coverage for Gaze and Head Pose](https://arxiv.org/abs/2607.02565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -44,7 +46,6 @@
 | [Decision-Level Fusion for Robust Wearable Affect Recognition](https://arxiv.org/abs/2605.14878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration](https://arxiv.org/abs/2611.32993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decision-Oriented Uncertainty Quantification for Risk Control in Earth System Spatiotemporal Foundation Models](https://arxiv.org/abs/2609.14821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DECODE: Dual-Enhanced Conditioned Diffusion for EEG Forecasting](https://arxiv.org/abs/2603.16885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoding Phenotypes: A Framework for Fusing Genomic Language Models and Neuroimaging](https://arxiv.org/abs/2608.08926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoding the Micromagnetic Hamiltonian from Magnetic Fingerprints](https://arxiv.org/abs/2607.27430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Evidential Regression for Sparse Forest Height Estimation from Multimodal Satellite Imagery](https://arxiv.org/abs/2608.06406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -65,8 +66,8 @@
 | [Detection-Efficient Watermarking for Vision--Language Agents via Risk-Constrained Strength Allocation](https://arxiv.org/abs/2611.21488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Determinantal point process sampling for bioacoustic active learning](https://arxiv.org/abs/2607.06063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Determination of fundamental properties of nitrogen from first principles. I. Atomic polarizabilities and long-range dispersion coefficients](https://doi.org/10.1063/5.0353668) | 2026 | The Journal of Chemical Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Determination of Nuclear PDFs using Markov Chain Monte Carlo Methods](https://arxiv.org/abs/2603.13150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deterministic and probabilistic neural surrogates of global hybrid-Vlasov simulations](https://arxiv.org/abs/2601.12614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Determination of Nuclear PDFs using Markov Chain Monte Carlo Methods](https://doi.org/10.1103/6bpd-yrm4) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Deterministic and probabilistic neural surrogates of global hybrid-Vlasov simulations](https://doi.org/10.1088/2632-2153/aead48) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DGRNet: Disagreement-Guided Refinement for Uncertainty-Aware Brain Tumor Segmentation](https://arxiv.org/abs/2603.21086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diagnosing Classification Uncertainty of Hyperspectral Land-Cover Maps with Conformal Prediction and Spectral Unmixing](https://arxiv.org/abs/2612.06068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diagnosing Conformal Prediction Failures Under Distribution Shift: A COVID-19 Case Study](https://arxiv.org/abs/2601.00908) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -83,16 +84,16 @@
 | [Dirichlet-Based Monte Carlo Dropout for Uncertainty Estimation in Neural Networks](https://arxiv.org/abs/2605.23635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DISCERN.IA: Educational Artificial Intelligence for Functional Literacy and the Development of Human Discernment: Foundations, Pedagogical Architecture, and Validation Protocol](https://doi.org/10.6084/m9.figshare.35219917) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
 | [Discovering Entity-Conditioned Lag Heterogeneity: A Lag-Gated Neural Audit Framework for Panel Time Series](https://arxiv.org/abs/2605.21542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discovering Reaction Mechanisms with Transition Path Sampling-Based Active Learning of Machine-Learned Potentials](https://arxiv.org/abs/2605.03737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discovering Reaction Mechanisms with Transition Path Sampling-Based Active Learning of Machine-Learned Potentials](https://doi.org/10.1021/acs.jctc.6c01618) | 2026 | Journal of Chemical Theory and Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Discovery of Trailing Spiral Dust Alignment in the Dust Polarization of HL Tau at $λ= 2.1$ mm](https://arxiv.org/abs/2611.34613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiSCTT: Consensus-Guided Self-Curriculum for Efficient Test-Time Adaptation in Reasoning](https://arxiv.org/abs/2603.05357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangled Deep Priors for Bayesian Inverse Problems](https://arxiv.org/abs/2604.02304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling Aleatoric and Epistemic Uncertainty in Physics-Informed Neural Networks. Application to Insulation Material Degradation Prognostics](https://doi.org/10.1002/aisy.202501502) | 2026 | Advanced Intelligent Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Disentangling Hardness from Noise: An Uncertainty-Driven Model-Agnostic Framework for Long-Tailed Remote Sensing Classification](https://arxiv.org/abs/2601.00278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentangling History and Propagation Dependencies in Cross-Subject Knee Contact Stress Prediction Using a Shared MeshGraphNet Backbone](https://arxiv.org/abs/2601.08318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disentangling Hardness from Noise: An Uncertainty-Driven Model-Agnostic Framework for Long-Tailed Remote Sensing Classification](https://doi.org/10.1109/icme66108.2026.11790616) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Disentangling History and Propagation Dependencies in Cross-Subject Knee Contact Stress Prediction Using a Shared MeshGraphNet Backbone](https://doi.org/10.1088/1873-4030/ae9b0d) | 2026 | Medical Engineering &amp;amp; Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Disentangling mixed neutron fields: multi-source identification from few detected events](https://arxiv.org/abs/2607.21543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling Model and Human Data Uncertainty in Apparent Facial Age Estimation](https://arxiv.org/abs/2607.16378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disk Wind Feedback from High-mass Protostars. V. Application of Multi-Modal Machine Learning to Characterize Outflow Properties](https://arxiv.org/abs/2601.21100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Disk Wind Feedback from High-mass Protostars. V. Application of Multi-Modal Machine Learning to Characterize Outflow Properties](https://doi.org/10.3847/1538-4357/ae50fa) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dispersive estimation of the LO hadronic contribution to the muon ${g-2}$: fitting incompatible ${e^+e^-}$ data](https://arxiv.org/abs/2607.06352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dissecting Training-Free Uncertainty Estimation in Multimodal Large Language Models](https://arxiv.org/abs/2609.22206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distill-Belief: Closed-Loop Inverse Source Localization and Characterization in Physical Fields](https://arxiv.org/abs/2604.26095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -100,7 +101,7 @@
 | [Distributed Interactive Conformal Prediction for Multi-Agent Systems](https://arxiv.org/abs/2611.29037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributional Conformal Prediction for Markov Processes](https://arxiv.org/abs/2605.24848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributional Process Reward Models: Calibrated Prediction of Future Rewards via Conditional Optimal Transport](https://arxiv.org/abs/2605.06785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributional Stability of Tangent-Linearized Gaussian Inference on Smooth Manifolds](https://arxiv.org/abs/2602.19179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributional Stability of Tangent-Linearized Gaussian Inference on Smooth Manifolds](https://doi.org/10.1109/lra.2026.3692358) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distribution-Aware Conformal Prediction: A Framework for generating efficient prediction intervals for time series](https://arxiv.org/abs/2605.26569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distribution-Free Conformal Prediction for Steel Fatigue Strength: Marginal Validity Is Not Enough](https://arxiv.org/abs/2608.07589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distribution-Free Probabilistic Environmental Control Barrier Functions with Application to Adaptive Cruise Control](https://arxiv.org/abs/2611.20689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -113,10 +114,9 @@
 | [Does Compression Preserve Uncertainty? A Unified Benchmark for Quantized and Sparse LLMs via Conformal Prediction](https://arxiv.org/abs/2606.01850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does Marginal Coverage Guarantee Class-Conditional Safety for Zero-Shot VLMs Under Shift?](https://arxiv.org/abs/2608.19376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Does Robust VIO Need More Learning? Geometry-Verified Visual Measurements under Distribution Shift](https://arxiv.org/abs/2607.17956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do LLM Recommenders Know When They&#x27;re Hallucinating? Auditing Confidence Calibration in Catalog Faithfulness](https://arxiv.org/abs/2608.10008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Do LLM Recommenders Know When They&#x27;re Hallucinating? Auditing Confidence Calibration in Catalog Faithfulness](https://doi.org/10.1145/3799682.3839848) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Domain-Aware Conformal Prediction for Trustworthy Spacecraft Pose Estimation under Sim-to-Real Shift](https://arxiv.org/abs/2611.26065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Don&#x27;t Go Breaking My LLM: The Impact of Pruning Attention Layers on Explanation Faithfulness and Confidence Calibration](https://arxiv.org/abs/2606.24970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Double-Calibration: Towards Reliable LLMs via Calibrating Knowledge and Reasoning Confidence](https://arxiv.org/abs/2601.11956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Uncertainty Signals Help? A Systematic Study of Uncertainty-Aware Decoding with Rollback Mechanisms](https://arxiv.org/abs/2608.14653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Do Vision-Language Models See Dwarf Galaxies the Way We Do?](https://arxiv.org/abs/2606.07779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Draining Fictitious Knots: Restoring Distance-Awareness Guarantees for High-Dimensional Spline Networks](https://arxiv.org/abs/2609.15274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

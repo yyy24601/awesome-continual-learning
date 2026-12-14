@@ -4,6 +4,23 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [APEX: A Decoupled Memory-based Explorer for Asynchronous Aerial Object Goal Navigation](https://arxiv.org/abs/2602.00551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [APG-Planner: Learning Vision-Based High-Speed Trajectory Planning via Analytic Policy Gradient](https://arxiv.org/abs/2611.15296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A physics-constrained deep reinforcement learning method for autonomous mission planning of Titan deep space probes](https://arxiv.org/abs/2611.15389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Application Research of Adaptive Reinforcement Learning Algorithm in Network Security Communication Optimization of Flood Disaster Warning System](https://doi.org/10.1142/s0218539326500579) | 2026 | International Journal of Reliability Quality and Safety Engineering | — | — | Metadata verified | metadata_api |
+| [A Q-Learning Approach for Dynamic Resource Management in Three-Tier Vehicular Fog Computing](https://arxiv.org/abs/2602.14390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ARCHER: From Rationale Imitation to Executable Reasoning in Small Language Models](https://arxiv.org/abs/2611.18494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Reference Architecture of Reinforcement Learning Frameworks](https://doi.org/10.1109/icsa66085.2026.00016) | 2026 | IEEE 23rd International Conference on Software Architecture (ICSA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Reinforcement Learning Approach to Space-Filling Input Design for Nonlinear System Identification](https://arxiv.org/abs/2611.18229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Reinforcement Learning-Based Model for Mapping and Goal-Directed Navigation Using Multiscale Place Fields](https://arxiv.org/abs/2601.03520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Reinforcement Learning-based Transmission Expansion Framework Considering Strategic Bidding in Electricity Markets](https://doi.org/10.1109/pesgm58988.2026.11693158) | 2026 | IEEE Power &amp;amp; Energy Society General Meeting (PESGM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Reinforcement Learning Based Universal Sequence Design for Polar Codes](https://arxiv.org/abs/2601.20118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Reinforcement Learning Method to Navigate SMEFT Operator Space](https://arxiv.org/abs/2611.21439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Relative-Budget Theory for Reinforcement Learning with Verifiable Rewards in Large Language Model Reasoning](https://arxiv.org/abs/2602.01523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Are More Tokens Rational? Inference-Time Scaling in Language Models as Adaptive Resource Rationality](https://arxiv.org/abs/2602.10329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Review of Online Diffusion Policy RL Algorithms for Scalable Robotic Control](https://arxiv.org/abs/2601.06133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ARISE: Adaptive Reinforcement Integrated with Swarm Exploration](https://arxiv.org/abs/2601.00693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ART for Diffusion Sampling: A Reinforcement Learning Approach to Timestep Scheduling](https://arxiv.org/abs/2601.18681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artificial Intelligence Driven Channel Coding and Resource Optimization for Wireless Networks: A Systematic Survey](https://doi.org/10.1016/j.cosrev.2026.101004) | 2026 | Computer Science Review | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Artificial Intelligence from Mathematical Foundations to Intelligent Systems: A Textbook of Principles, Algorithms and Practice for Engineering Learners](https://doi.org/10.59646/915) | 2026 | Unknown | — | — | Metadata verified | — |
 | [AR-WAM: efficient streaming world-action modeling for autonomous driving](https://arxiv.org/abs/2611.21851) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,20 +204,3 @@
 | [Combinatorial Optimization Augmented Machine Learning](https://arxiv.org/abs/2601.10583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Combining Constrained Sampling and Reinforcement Learning for Manipulation](https://arxiv.org/abs/2602.08557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comfort as a Constraint or as a Cost in Reinforcement Learning and Model Predictive Building Control](https://arxiv.org/abs/2611.20889) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CommDreamer: Radio-Geometric World Models for Mapless Cellular-Connected UAV Trajectory Planning](https://arxiv.org/abs/2611.24244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Free Collective Navigation for a Swarm of UAVs via LiDAR-Based Deep Reinforcement Learning](https://arxiv.org/abs/2601.13657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication Methods in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2601.12886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communications-Incentivized Collaborative Reasoning in NetGPT through Agentic Reinforcement Learning](https://arxiv.org/abs/2602.00766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communicative On-Policy Distillation: Distilling Black-Box Teacher Capabilities through Communication for Long-Horizon Tasks](https://arxiv.org/abs/2611.23673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [compar:IA: The French Government&#x27;s LLM arena to collect French-language human prompts and preference data](https://arxiv.org/abs/2602.06669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Comparing Explanations is Not Enough, Explain the Change: New Standards are Needed to Explain Behavioral Shifts in Large Language Models](https://arxiv.org/abs/2602.02304) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Comparison of symbolic regression algorithms in Star/galaxy/quasar separation](https://doi.org/10.1016/j.ascom.2026.101156) | 2026 | Astronomy and Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Competent Autonomous Driving Through Fine Tuning Vision Language Action Models with Symbolic Traffic Rules](https://arxiv.org/abs/2611.20648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Competitive Multi-Operator Reinforcement Learning for Joint Pricing and Fleet Rebalancing in AMoD Systems](https://arxiv.org/abs/2603.05000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Complex Aircraft Maneuvering using Reinforcement-Learning-Augmented Sliding Mode-Based Control](https://arxiv.org/abs/2601.13037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Component Centric Placement Using Deep Reinforcement Learning](https://doi.org/10.1109/aicas69579.2026.11761687) | 2026 | IEEE 8th International Conference on Artificial Intelligence Circuits and Systems (AICAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Composable Model-Free RL for Navigation with Input-Affine Systems](https://arxiv.org/abs/2602.12492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Composition-RL: Compose Your Verifiable Prompts for Reinforcement Learning of Large Language Models](https://arxiv.org/abs/2602.12036) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Computer-Using World Model](https://arxiv.org/abs/2602.17365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conditional Sequence Modeling for Safe Reinforcement Learning](https://doi.org/10.3390/math14061015) | 2026 | Mathematics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Cone-Constrained Safe Policy Learning With Finite-Step Improvement Guarantees](https://arxiv.org/abs/2611.25426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Federated Learning Based on Knowledge Distillation](https://doi.org/10.24963/ijcai.2022/303) | 2022 | IJCAI | B | A&#42; | Metadata verified | metadata_api |
+| [Continual Few-shot Relation Learning via Embedding Space Regularization and Data Augmentation](https://arxiv.org/abs/2203.02135) | 2022 | ACL | A | A&#42; | Metadata verified | curated_label |
+| [Continual learning: a feature extraction formalization, an efficient algorithm, and fundamental obstructions](https://proceedings.neurips.cc/paper_files/paper/2022/hash/b63a24a1832bd14fa945c71f535c0095-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual Learning for Visual Search with Backward Consistent Feature Embedding](https://openaccess.thecvf.com/content/CVPR2022/html/Wan_Continual_Learning_for_Visual_Search_With_Backward_Consistent_Feature_Embedding_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Continual Learning In Environments With Polynomial Mixing Times](https://proceedings.neurips.cc/paper_files/paper/2022/hash/89c61fce5a8b73871d1c4073f486b134-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual learning through retrieval and imagination](https://doi.org/10.1609/aaai.v36i8.20837) | 2022 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [Continual Learning with Guarantees via Weight Interval Constraints](https://proceedings.mlr.press/v162/wolczyk22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Normalization: Rethinking Batch Normalization for Online Continual Learning](https://arxiv.org/abs/2203.16102) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
@@ -199,8 +204,3 @@
 | [Lifelong Person Re-Identification via Adaptive Knowledge Accumulation](https://openaccess.thecvf.com/content/CVPR2021/html/Pu_Lifelong_Person_Re-Identification_via_Adaptive_Knowledge_Accumulation_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Memory replay with data compression for continual learning](https://arxiv.org/abs/2202.06592) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Model zoo: A growing brain that learns continually](https://arxiv.org/abs/2106.03027) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Natural continual learning: success is a journey, not (just) a destination](https://proceedings.neurips.cc/paper_files/paper/2021/hash/ec5aa0b7846082a2415f0902f0da88f2-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Neural Architecture Search of Deep Priors: Towards Continual Learning Without Catastrophic Interference](https://arxiv.org/abs/2104.06788) | 2021 | CVPR | A | A&#42; | Metadata verified | curated_label |
-| [On learning the geodesic path for incremental learning](https://openaccess.thecvf.com/content/CVPR2021/html/Simon_On_Learning_the_Geodesic_Path_for_Incremental_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Online class-incremental continual learning with adversarial shapley value](https://arxiv.org/abs/2009.00093) | 2021 | AAAI | A | A&#42; | Metadata verified | curated_label |
-| [Online Continual Learning with Natural Distribution Shifts: An Empirical Study with Visual Data](https://openaccess.thecvf.com/content/ICCV2021/html/Cai_Online_Continual_Learning_With_Natural_Distribution_Shifts_An_Empirical_Study_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
