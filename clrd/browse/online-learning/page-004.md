@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Learning Hierarchical Skill Policies with Offline Quality-Diversity Reinforcement Learning](https://arxiv.org/abs/2608.19684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning inadequacy of Bayesian neural operators for PDE-constrained inference and design](https://arxiv.org/abs/2611.19115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Programming in Informal Spaces: Using Emotion as a Lens to Understand Novice Struggles on r/learnprogramming](https://doi.org/10.1145/3786580.3786946) | 2026 | Proceedings of the IEEE/ACM 48th International Conference on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Safely Without Knowing the World:COMPASS-Hedge](https://arxiv.org/abs/2603.22348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Peng&#x27;s Q($λ$) for Conservative Value Estimation in Offline Reinforcement Learning](https://arxiv.org/abs/2605.14779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Peran Guru PAK dalam Penggunaan Media Google Meet pada Pembelajaran Online di SD Negeri Osiloa Tarus Kabupaten Kupang](https://doi.org/10.55967/manthano.v1i2.16) | 2026 | Manthano: Jurnal Pendidikan Kristen | — | — | Metadata verified | metadata_api |
 | [Periodic Event-Triggered Explicit Reference Governor for Constrained Attitude Control on SO(3)](https://arxiv.org/abs/2604.04041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Permanent and Transient Representations for Continual Reinforcement Learning](https://arxiv.org/abs/2611.07327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

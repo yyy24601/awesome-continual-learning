@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A dual mixture-of-experts framework for multi-view K-means clustering with view balance and regional sparsity](https://doi.org/10.1016/j.inffus.2025.103449) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
+| [Advanced LLM-Enhanced Intent-Based 5G Network Management using Dynamic Semantic Routes](https://arxiv.org/abs/2608.22644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Advancing multi-site emission control: A physics-informed transfer learning framework with mixture of experts for carbon-pollutant synergy](https://arxiv.org/abs/2604.26571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Dynamical Mechanism for Irreversibility in Cyclically Driven Amorphous Solids](https://arxiv.org/abs/2608.11073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A dynamic mixture-of-experts framework for predicting tensile strength retention of FRP composites at elevated temperatures](https://doi.org/10.1016/j.matdes.2026.117337) | 2026 | Materials &amp;amp; Design | — | — | Metadata verified | metadata_api |
+| [AE-LLM: Adaptive Efficiency Optimization for Large Language Models](https://arxiv.org/abs/2603.20492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Fast, Programmable GPU-to-CPU Invocation Layer for GPU-Initiated Communication](https://arxiv.org/abs/2611.23848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AFD-Ledger: Deployment Provisioning for Attention--FFN Disaggregation](https://arxiv.org/abs/2608.04502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Few Good Clauses: Comparing LLMs vs Domain-Trained Small Language Models on Structured Contract Extraction](https://arxiv.org/abs/2605.05532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Characterization of Request and Token Energy Costs for LLM Inference Workloads on GPU Platforms](https://doi.org/10.1109/iiswc71020.2026.00027) | 2026 | IEEE International Symposium on Workload Characterization (IISWC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Characterizing Job Power Elasticity for Power-Flexible AI Training](https://arxiv.org/abs/2609.11542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Characterizing LLM Kernel Access and Memory Interaction in Multi-Partition NUMA GPUs](https://arxiv.org/abs/2607.28824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Checking that a peer-to-peer inference node serves the model it claims: honest noise, substitutions and forgery on llama.cpp](https://doi.org/10.5281/zenodo.25084302) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Chimaera: A Mixture-of-Graph-Experts Architecture for Cross-Task and Cross-Dataset Graph Learning](https://arxiv.org/abs/2609.08709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Chimera: A Configurable LLM Decode Accelerator Architecture with Compute-Memory-Floorplan Co-Design for HBM-Equipped Multi-Die FPGAs](https://arxiv.org/abs/2611.21677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Chimera: Designing and Chinchilla-Scaling Hybrid Visual Diffusion Transformers](https://arxiv.org/abs/2607.28611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CIERA: Cross-Iteration Exponent Reuse for Lossless Allgather in Sharded MoE Training](https://arxiv.org/abs/2609.04609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Circuit Tracing in Autoregressive Protein Language Models](https://arxiv.org/abs/2606.16044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

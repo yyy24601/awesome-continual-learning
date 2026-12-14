@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [COOLer: Class-Incremental Learning for Appearance-Based Multiple Object Tracking](https://arxiv.org/abs/2310.03006) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [COPR: Continual Learning Human Preference through Optimal Policy Regularization](https://arxiv.org/abs/2310.15694) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [CoRe Optimizer: An All-in-One Solution for Machine Learning](https://arxiv.org/abs/2307.15663) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CoSDA: Continual Source-Free Domain Adaptation](https://arxiv.org/abs/2304.06627) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Cost-effective On-device Continual Learning over Memory Hierarchy with Miro](https://arxiv.org/abs/2308.06053) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -202,5 +204,3 @@
 | [Incremental Few-Shot Object Detection via Simple Fine-Tuning Approach](https://arxiv.org/abs/2302.09779) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Generalized Category Discovery](https://arxiv.org/abs/2304.14310) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incremental Learning for Heterogeneous Structure Segmentation in Brain Tumor MRI](https://arxiv.org/abs/2305.19404) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Incremental Learning of Acoustic Scenes and Sound Events](https://arxiv.org/abs/2302.14815) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Incremental Learning of Humanoid Robot Behavior from Natural Interaction and Large Language Models](https://arxiv.org/abs/2309.04316) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

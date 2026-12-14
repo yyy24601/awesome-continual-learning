@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SLiCK: Exploiting Subsequences for Length-Constrained Keyword Spotting](https://arxiv.org/abs/2409.09067) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SLM as Guardian: Pioneering AI Safety with Small Language Models](https://doi.org/10.18653/v1/2024.emnlp-industry.99) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPACE-IDEAS: A Dataset for Salient Information Detection in Space Innovation](https://arxiv.org/abs/2403.16941) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatiotemporal Predictive Pre-training for Robotic Motor Control](https://arxiv.org/abs/2403.05304) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Speaker- and Text-Independent Estimation of Articulatory Movements and Phoneme Alignments from Speech](https://arxiv.org/abs/2407.03132) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -136,12 +138,10 @@
 | [Inverse-Dirichlet Weighting Enables Reliable Training of Physics Informed Neural Networks](https://arxiv.org/abs/2107.00940) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MultiTask-CenterNet (MCN): Efficient and Diverse Multitask Learning using an Anchor Free Approach](https://arxiv.org/abs/2108.05060) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prefix-Tuning: Optimizing Continuous Prompts for Generation](https://arxiv.org/abs/2101.00190) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reasonable Effectiveness of Random Weighting: A Litmus Test for Multi-Task Learning](https://arxiv.org/abs/2111.10603) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Rethinking Hard-Parameter Sharing in Multi-Domain Learning](https://arxiv.org/abs/2107.11359) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RotoGrad: Gradient Homogenization in Multitask Learning](https://arxiv.org/abs/2103.02631) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [See Yourself in Others: Attending Multiple Tasks for Own Failure Detection](https://arxiv.org/abs/2110.02549) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Power of Scale for Parameter-Efficient Prompt Tuning](https://arxiv.org/abs/2104.08691) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards a Unified View of Parameter-Efficient Transfer Learning](https://arxiv.org/abs/2110.04366) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [AdapterHub: A Framework for Adapting Transformers](https://arxiv.org/abs/2007.07779) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Universal Representation Transformer Layer for Few-Shot Image Classification](https://arxiv.org/abs/2006.11702) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

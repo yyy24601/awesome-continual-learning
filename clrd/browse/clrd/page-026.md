@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LoKI: Low-damage Knowledge Implanting of Large Language Models](https://arxiv.org/abs/2505.22120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LoLA: Low-Rank Linear Attention With Sparse Caching](https://arxiv.org/abs/2505.23666) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [⭐ LongReD: Mitigating Short-Text Degradation of Long-Context Large Language Models via Restoration Distillation](https://arxiv.org/abs/2502.07365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LoRA-Based Continual Learning with Constraints on Critical Parameter Changes](https://arxiv.org/abs/2504.13407) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Orthogonal Low-rank Adaptation in Lie Groups for Continual Learning of Large Language Models](https://arxiv.org/abs/2509.06100) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Orthogonal Projection Subspace to Aggregate Online Prior-knowledge for Continual Test-time Adaptation](https://arxiv.org/abs/2506.19022) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Outgrowing the Curse of Multilinguality: Scaling Strategies for Efficient Language Adaptation](https://arxiv.org/abs/2512.10772) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Outlook Towards Deployable Continual Learning for Particle Accelerators](https://arxiv.org/abs/2504.03793) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

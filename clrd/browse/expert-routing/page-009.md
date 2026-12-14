@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [REMIND: Rethinking Medical High-Modality Learning under Missingness--A Long-Tailed Distribution Perspective](https://arxiv.org/abs/2603.00046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReMoE: An Interpretable Mixture-of-Experts Framework for Human Mobility Recovery Forecasting Across Disasters](https://arxiv.org/abs/2611.22133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReMoE: Report-Guided Mixture-of-Experts for Multimodal OCT/OCTA Anomaly Detection](https://arxiv.org/abs/2607.29039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RePCM: Region-Specific and Phenotype-Adaptive Bi-Ventricular Cardiac Motion Synthesis](https://arxiv.org/abs/2605.21237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ReportMedSAM: Guiding Segmentation Through Radiology Reports](https://arxiv.org/abs/2607.14116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representation Gearboxes: Cross-Architecture MoE Routing Shafts, Circuit-Aware VRAM Pinning, Upgrade Porting, and Automatic Transmission Across Model Families](https://doi.org/10.5281/zenodo.25070645) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Representation over Routing: Diagnosing Temporal Routing Pathologies in Multi-Timescale PPO](https://arxiv.org/abs/2604.13517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reproducible Evaluation of MoE Expert Caching: Replay Semantics, Workload Contamination, and Operating Regimes](https://arxiv.org/abs/2608.07911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RepSelect: Robust LLM Unlearning via Representation Selectivity](https://arxiv.org/abs/2606.17168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Stable FP4 Training via Transposition-Invariant Block Quantization](https://arxiv.org/abs/2607.24953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stable Routing for Mixture-of-Experts in Class-Incremental Learning](https://arxiv.org/abs/2605.17571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StableVG: Maintaining Language-Target Correspondence for Robust Remote Sensing Visual Grounding](https://arxiv.org/abs/2612.05066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stale but Stable: Staleness-Adaptive Trust Regions for Stabilizing Asynchronous Reinforcement Learning](https://arxiv.org/abs/2607.18722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [StanceMoE: Mixture-of-Experts Architecture for Stance Detection](https://arxiv.org/abs/2604.00878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STAR: A Spatial-Topology Aware Routing Framework for Generalizable 3D Scene Understanding](https://arxiv.org/abs/2608.11699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STD-MoE: Structured time-series decomposition with sparse mixture-of-experts for photovoltaic power uncertainty forecasting](https://doi.org/10.1016/j.apenergy.2026.128543) | 2026 | Applied Energy | — | — | Metadata verified | metadata_api |
-| [STEAM: A Spatio-TEmporal Alignment Mixture-of-Experts Model with Hierarchical Pre-training for EEG Decoding](https://arxiv.org/abs/2608.02070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Step 3.5 Flash: Open Frontier-Level Intelligence with 11B Active Parameters](https://arxiv.org/abs/2602.10604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

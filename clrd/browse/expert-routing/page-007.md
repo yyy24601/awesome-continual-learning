@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LUMA: Benchmarking Segmentation via a Lightweight Universal Mask Adapter](https://arxiv.org/abs/2607.00687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LUMINA-26: Low-Light Understanding for Modeling and Interpreting Night-time Actions](https://arxiv.org/abs/2606.23118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LWM-Spectro: A Foundation Model for Wireless Baseband Signal Spectrograms](https://doi.org/10.1109/icc59461.2026.11587404) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [M2IR: Proactive All-in-One Image Restoration via Mamba-style Modulation and Mixture-of-Experts](https://arxiv.org/abs/2603.14816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [M3D-BFS: a Multi-stage Dynamic Fusion Strategy for Sample-Adaptive Multi-Modal Brain Network Analysis](https://arxiv.org/abs/2604.01667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [M3-Former: Multimodal Transformer with Mixture-of-Experts for Long-Term Vessel Trajectory Prediction](https://arxiv.org/abs/2609.10559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [M$^4$-SAM: Multi-Modal Mixture-of-Experts with Memory-Augmented SAM for RGB-D Video Salient Object Detection](https://arxiv.org/abs/2605.11760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning Based Broadband Path Loss Modeling for Terahertz Band Aerial Networks](https://arxiv.org/abs/2612.16434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Machine Learning Interatomic Potentials: Advancing Open-Source Software for Efficient and Scalable Molecular Simulation](https://arxiv.org/abs/2605.22698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Multi-Scale Fruit Capsules: Dilated Convolutions and Dynamic Routing for In-the-Wild Explainable Fruit Recognition](https://arxiv.org/abs/2608.21454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-scale Mixture of World Models for Embodied Agents in Evolving Environments](https://arxiv.org/abs/2607.00457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Stage VLM Pipeline for Zero-Shot Traffic Accident Understanding](https://arxiv.org/abs/2605.29325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Turn Distributed Inference with Mixture of Experts for 6G Edge--Cloud Networks](https://arxiv.org/abs/2607.02522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-type context-aware conversational recommender systems via mixture-of-experts](https://doi.org/10.1016/j.inffus.2025.103638) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
-| [Muon-LoGo: Local Orthogonalization with On-Demand Global Corrections](https://arxiv.org/abs/2611.39929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Muown Implicitly Performs Angular Step-size Decay](https://arxiv.org/abs/2606.23637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MusicSTAR: Structure-Aware Temporal Attention Routing for Song Generation from a Single Long Caption](https://arxiv.org/abs/2611.37719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MuteBench: Modality Unavailability Tolerance Evaluation for Incomplete Multimodal Fusion](https://arxiv.org/abs/2605.15235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

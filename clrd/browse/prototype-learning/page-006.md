@@ -4,44 +4,46 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Aerial Scene Understanding in The Wild: Multi-Scene Recognition via Prototype-based Memory Networks](https://doi.org/10.1016/j.isprsjprs.2021.04.006) | 2021 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Location-Sensitive Local Prototype Network for Few-Shot Medical Image Segmentation](https://doi.org/10.1109/isbi48211.2021.9434008) | 2021 | IEEE 18th International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Attentive Prototypes for Source-free Unsupervised Domain Adaptive 3D Object Detection](https://arxiv.org/abs/2111.15656) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bioacoustic Event Detection with prototypical networks and data augmentation](https://arxiv.org/abs/2112.09006) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridging Few-Shot Learning and Adaptation: New Challenges of Support-Query Shift](https://arxiv.org/abs/2105.11804) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Case-based off-policy policy evaluation using prototype learning](https://arxiv.org/abs/2111.11113) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Classifier Crafting: Turn Your ConvNet into a Zero-Shot Learner!](https://arxiv.org/abs/2103.11112) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Prototype Learning with Augmented Embeddings for Few-Shot Learning](https://arxiv.org/abs/2101.09499) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CPNet: Cycle Prototype Network for Weakly-supervised 3D Renal Compartments Segmentation on CT Images](https://arxiv.org/abs/2108.06669) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Repulsive Prototypes for Adversarial Robustness](https://arxiv.org/abs/2105.12427) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting Anomalies in Semantic Segmentation with Prototypes](https://arxiv.org/abs/2106.00472) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distance-wise Prototypical Graph Neural Network in Node Imbalance Classification](https://arxiv.org/abs/2110.12035) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual Prototypical Contrastive Learning for Few-shot Semantic Segmentation](https://arxiv.org/abs/2111.04982) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Expanding Semantic Knowledge for Zero-shot Graph Embedding](https://arxiv.org/abs/2103.12491) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainability-aided Domain Generalization for Image Classification](https://arxiv.org/abs/2104.01742) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explaining Representation by Mutual Information](https://arxiv.org/abs/2103.15114) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Feature Representation Learning for Semi-supervised Medical Image Segmentation](https://doi.org/10.1109/tnnls.2023.3296652) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Feature and Label Embedding Spaces Matter in Addressing Image Classifier Bias](https://arxiv.org/abs/2110.14336) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Reconnaissance: Efficient, Distributed, Class-Incremental Learning](https://arxiv.org/abs/2109.00150) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedProto: Federated Prototype Learning across Heterogeneous Clients](https://arxiv.org/abs/2105.00243) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Emotion Recognition in Conversation with Sequential Prototypical Networks](https://arxiv.org/abs/2109.09366) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-Shot Lifelong Learning](https://arxiv.org/abs/2103.00991) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot NLU with Vector Projection Distance and Abstract Triangular CRF](https://doi.org/10.1007/978-3-030-88480-2_40) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Free Lunch for Few-shot Learning: Distribution Calibration](https://arxiv.org/abs/2101.06395) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Few-shot Class-incremental Learning](https://arxiv.org/abs/2112.12819) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Lovász Embeddings for Proposal-free Panoptic Segmentation](https://arxiv.org/abs/2106.04555) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Prototype Networks for Continual Graph Representation Learning](https://arxiv.org/abs/2111.15422) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Representation based Query-Specific Prototypical Network for Few-Shot Image Classification](https://arxiv.org/abs/2103.11384) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improved Meta-Learning Training for Speaker Verification](https://arxiv.org/abs/2103.15421) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Few-shot Learning with Weakly-supervised Object Localization](https://arxiv.org/abs/2105.11715) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inconsistent Few-Shot Relation Classification via Cross-Attentional Prototype Networks with Contrastive Learning](https://arxiv.org/abs/2110.08254) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Influential Prototypical Networks for Few Shot Learning: A Dermatological Case Study](https://arxiv.org/abs/2111.00698) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interactively Providing Explanations for Transformer Language Models](https://arxiv.org/abs/2110.02058) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Introducing the structural bases of typicality effects in deep learning](https://doi.org/10.1016/j.imavis.2021.104249) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning from Miscellaneous Other-Class Words for Few-shot Named Entity Recognition](https://arxiv.org/abs/2106.15167) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Gradual Argumentation Frameworks using Genetic Algorithms](https://arxiv.org/abs/2106.13585) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Hierarchical Structures for Few-Shot Musical Instrument Recognition](https://arxiv.org/abs/2107.07029) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Memorisation versus Generalisation in Pre-trained Language Models](https://arxiv.org/abs/2105.00828) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Meta-learning on Spectral Images of Electroencephalogram of Schizophenics](https://arxiv.org/abs/2101.12208) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modular Adaptation for Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2104.00619) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MOLEMAN: Mention-Only Linking of Entities with a Mention Annotation Network](https://arxiv.org/abs/2106.07352) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Label Few-Shot Learning for Aspect Category Detection](https://arxiv.org/abs/2105.14174) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Stage Prototype Learning for Interpretable Time Series Classification](https://arxiv.org/abs/2106.09636) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Collapse Under MSE Loss: Proximity to and Dynamics on the Central Path](https://arxiv.org/abs/2106.02073) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Normal Learning in Videos with Attention Prototype Network](https://arxiv.org/abs/2108.11055) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Representation to Rule Them All: Identifying Out-of-Support Examples in Few-shot Learning with Generic Representations](https://arxiv.org/abs/2106.01423) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Continual Learning in Image Classification: An Empirical Survey](https://arxiv.org/abs/2101.10423) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Unsupervised Learning of Visual Representations and Categories](https://arxiv.org/abs/2109.05675) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenABC-D: A Large-Scale Dataset For Machine Learning Guided Integrated Circuit Synthesis](https://arxiv.org/abs/2110.11292) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prompt-based Zero-shot Relation Extraction with Semantic Knowledge Augmentation](https://arxiv.org/abs/2112.04539) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtAugment: Unsupervised diverse short-texts paraphrasing for intent detection meta-learning](https://arxiv.org/abs/2105.12995) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProtGNN: Towards Self-Explaining Graph Neural Networks](https://arxiv.org/abs/2112.00911) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ProtoDA: Efficient Transfer Learning for Few-Shot Intent Classification](https://arxiv.org/abs/2101.11753) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototype Learning for Interpretable Respiratory Sound Analysis](https://arxiv.org/abs/2110.03536) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prototypical Classifier for Robust Class-Imbalanced Learning](https://arxiv.org/abs/2110.11553) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Segmenting Transparent Object in the Wild with Transformer](https://arxiv.org/abs/2101.08461) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Semantically Meaningful Class Prototype Learning for One-Shot Image Semantic Segmentation](https://arxiv.org/abs/2102.10935) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -51,14 +53,12 @@
 | [Simultaneous Perturbation Method for Multi-Task Weight Optimization in One-Shot Meta-Learning](https://arxiv.org/abs/2110.13188) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Source-Free Domain Adaptive Fundus Image Segmentation with Denoised Pseudo-Labeling](https://arxiv.org/abs/2109.09735) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structure-Aware Feature Generation for Zero-Shot Learning](https://arxiv.org/abs/2108.07032) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Subtype-aware Unsupervised Domain Adaptation for Medical Diagnosis](https://arxiv.org/abs/2101.00318) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Supervised Contrastive Replay: Revisiting the Nearest Class Mean Classifier in Online Class-Incremental Continual Learning](https://arxiv.org/abs/2103.13885) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [This Looks Like That... Does it? Shortcomings of Latent Space Prototype Interpretability in Deep Networks](https://arxiv.org/abs/2105.02968) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TNT: Text-Conditioned Network with Transductive Inference for Few-Shot Video Classification](https://arxiv.org/abs/2106.11173) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Robust Cross-domain Image Understanding with Unsupervised Noise Removal](https://doi.org/10.1145/3474085.3475175) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Robust Cross-domain Image Understanding with Unsupervised Noise Removal](https://doi.org/10.1145/3474085.3475175) | 2021 | Proceedings of the 29th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Trainable Class Prototypes for Few-Shot Learning](https://arxiv.org/abs/2106.10846) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Zero-shot Learning with Deep Neural Networks for Object Recognition](https://arxiv.org/abs/2102.03137) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero-shot Node Classification with Decomposed Graph Prototype Network](https://doi.org/10.1145/3447548.3467230) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero-shot Node Classification with Decomposed Graph Prototype Network](https://doi.org/10.1145/3447548.3467230) | 2021 | Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery &amp;amp; Data Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distributed Evolution Strategies Using TPUs for Meta-Learning](https://doi.org/10.1109/ssci47803.2020.9308334) | 2020 | IEEE Symposium Series on Computational Intelligence (SSCI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Prevalence of Neural Collapse during the Terminal Phase of Deep Learning Training](https://doi.org/10.1073/pnas.2015509117) | 2020 | Proceedings of the National Academy of Sciences | — | — | Metadata verified | metadata_api |
 | [A Closer Look at Few-shot Classification](https://arxiv.org/abs/1904.04232) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

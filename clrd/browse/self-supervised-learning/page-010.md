@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SCHK-HTC: Sibling Contrastive Learning with Hierarchical Knowledge-Aware Prompt Tuning for Hierarchical Text Classification](https://arxiv.org/abs/2604.15998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SciFlow: Semantic Cross Interference for Self-Supervised Optical Flow Domain Generalization](https://arxiv.org/abs/2606.29004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [scKDGM: KAN-guided Dynamic Graph Masked Learning for Single-Cell RNA-seq Clustering](https://arxiv.org/abs/2606.28459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SeaVIS: Sound-Enhanced Association for Online Audio-Visual Instance Segmentation](https://doi.org/10.1007/s11633-026-1645-x) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Systematic Morphometric Brain Autoencoding for Representation Learning in Neurodegenerative Diseases](https://arxiv.org/abs/2610.37074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Systematic review of self-supervised foundation models for brain network representation using electroencephalography](https://arxiv.org/abs/2602.03269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [T5-CSBoost: Adversarial Perturbation Resistant LLM Fingerprinting](https://arxiv.org/abs/2607.14113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TabEmbed: Benchmarking and Learning Generalist Embeddings for Tabular Understanding](https://arxiv.org/abs/2605.04962) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

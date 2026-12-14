@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ViSMoE: Visual-Aware Sparse Mixture-of-Experts for Embodied Referring Expression Grounding](https://arxiv.org/abs/2608.21878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Visual Information Extraction from Documents via Classification-Guided Large Vision-Language Models](https://doi.org/10.1038/s41598-026-49319-z) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [VLA-GSE: Boosting Parameter-Efficient Fine-Tuning in VLA with Generalized and Specialized Experts](https://arxiv.org/abs/2605.06175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [VLT: A Vision-Language-Time Series Multimodal Foundation Model for Industrial Intelligence](https://arxiv.org/abs/2607.14510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Volador 1.0: A Data-Driven Air-Sea Full-Coupling Regional Forecast Model with Submesoscale-Permitting Based on MOE-Swin-Transformer Framework](https://arxiv.org/abs/2605.24032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Vortex-D / Eolo: Hybrid-State Parallel Tree-Diffusion Drafting for Linear-Recurrent and Attention MoE Models](https://doi.org/10.5281/zenodo.25072632) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [WaterMoE: Expert-Routing-based Watermarking for High Fidelity and Efficiency](https://arxiv.org/abs/2607.13099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WaveletLoRA: Frequency-Aware Content-Style Decomposition for Personalized Image Generation](https://arxiv.org/abs/2611.15617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WaveMoE: A Wavelet-Enhanced Mixture-of-Experts Foundation Model for Time Series Forecasting](https://arxiv.org/abs/2604.10544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -86,20 +92,14 @@
 | [Residual Mixture of Experts](https://arxiv.org/abs/2204.09636) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparsely Activated Mixture-of-Experts are Robust Multi-Task Learners](https://arxiv.org/abs/2204.07689) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Mixers: Combining MoE and Mixing to build a more efficient BERT](https://arxiv.org/abs/2205.12399) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [StableMoE: Stable Routing Strategy for Mixture of Experts](https://arxiv.org/abs/2204.08396) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ST-ExpertNet: A Deep Expert Framework for Traffic Prediction](https://arxiv.org/abs/2205.07851) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ST-MoE: Designing Stable and Transferable Sparse Expert Models](https://arxiv.org/abs/2202.08906) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Task-Specific Expert Pruning for Sparse Mixture-of-Experts](https://arxiv.org/abs/2206.00277) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building a great multi-lingual teacher with sparsely-gated mixture of experts for speech recognition](https://arxiv.org/abs/2112.05820) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-token Modeling with Conditional Computation](https://arxiv.org/abs/2109.02008) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Large Scale Language Modeling with Mixtures of Experts](https://arxiv.org/abs/2112.10684) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FastMoE: A Fast Mixture-of-Expert Training System](https://arxiv.org/abs/2103.13262) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Go Wider Instead of Deeper](https://arxiv.org/abs/2107.11817) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [M6-10T: A Sharing-Delinking Paradigm for Efficient Multi-Trillion Parameter Pretraining](https://arxiv.org/abs/2110.03888) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [M6-T: Exploring Sparse Expert Models and Beyond](https://arxiv.org/abs/2105.15082) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse MoEs meet Efficient Ensembles](https://arxiv.org/abs/2110.03360) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SpeechMoE2: Mixture-of-Experts Model with Improved Routing](https://arxiv.org/abs/2111.11831) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SpeechMoE: Scaling to Large Acoustic Models with Dynamic Routing Mixture of Experts](https://arxiv.org/abs/2105.03036) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity](https://arxiv.org/abs/2101.03961) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Taming Sparsely Activated Transformer with Stochastic Experts](https://arxiv.org/abs/2110.04260) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](https://arxiv.org/abs/1701.06538) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

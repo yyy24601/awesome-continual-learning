@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MuQ: Self-Supervised Music Representation Learning with Mel Residual Vector Quantization](https://arxiv.org/abs/2501.01108) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NanoHTNet: Nano Human Topology Network for Efficient 3D Human Pose Estimation](https://doi.org/10.1109/tip.2025.3608662.) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [neuro2voc: Decoding Vocalizations from Neural Activity](https://arxiv.org/abs/2502.07800) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Noise-Robust Target-Speaker Voice Activity Detection Through Self-Supervised Pretraining](https://arxiv.org/abs/2501.03184) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -147,7 +148,6 @@
 | [Contrastive learning, multi-view redundancy, and linear models](https://arxiv.org/abs/2008.10150) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Learning of Medical Visual Representations from Paired Images and Text](https://arxiv.org/abs/2010.00747) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Representation Learning: A Framework and Review](https://doi.org/10.1109/access.2020.3031549) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeCLUTR: Deep Contrastive Learning for Unsupervised Textual Representations](https://arxiv.org/abs/2006.03659) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Graph Contrastive Representation Learning](https://arxiv.org/abs/2006.04131) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Robust Clustering by Contrastive Learning](https://arxiv.org/abs/2008.03030) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangled Speech Embeddings using Cross-modal Self-supervision](https://arxiv.org/abs/2002.08742) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

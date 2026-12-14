@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Self-Controlled Dynamic Expansion Model for Continual Learning](https://arxiv.org/abs/2504.10561) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Self-Evolving LLMs via Continual Instruction Tuning](https://arxiv.org/abs/2509.18133) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Self-Organising Memristive Networks as Physical Learning Systems](https://arxiv.org/abs/2509.00747) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Self-Organizing Language](https://arxiv.org/abs/2506.23293) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Unforgotten Safety: Preserving Safety Alignment of Large Language Models with Continual Learning](https://arxiv.org/abs/2512.10150) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [UNICON: UNIfied CONtinual Learning for Medical Foundational Models](https://arxiv.org/abs/2508.14024) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [UniDiff: Parameter-Efficient Adaptation of Diffusion Models for Land Cover Classification with Multi-Modal Remotely Sensed Imagery and Sparse Annotations](https://arxiv.org/abs/2512.00261) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Unified Class and Domain Incremental Learning with Mixture of Experts for Indoor Localization](https://arxiv.org/abs/2511.17829) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

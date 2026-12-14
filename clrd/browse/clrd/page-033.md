@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Reinforcement Learning for an Efficient and Effective Malware Investigation during Cyber Incident Response](https://arxiv.org/abs/2408.01999) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Relay Decoding: Concatenating Large Language Models for Machine Translation](https://arxiv.org/abs/2405.02933) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ReLU-KAN: New Kolmogorov-Arnold Networks that Only Need Matrix Addition, Dot Multiplication, and ReLU](https://arxiv.org/abs/2406.02075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Remembering Transformer for Continual Learning](https://arxiv.org/abs/2404.07518) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Replay Consolidation with Label Propagation for Continual Object Detection](https://arxiv.org/abs/2409.05650) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -202,5 +204,3 @@
 | [AdaER: An Adaptive Experience Replay Approach for Continual Lifelong Learning](https://doi.org/10.1016/j.neucom.2023.127204) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AdapterEM: Pre-trained Language Model Adaptation for Generalized Entity Matching using Adapter-tuning](https://doi.org/10.1145/3589462.3589498) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adapter Learning in Pretrained Feature Extractor for Continual Learning of Diseases](https://arxiv.org/abs/2304.09042) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ADAPTER-RL: Adaptation of Any Agent using Reinforcement Learning](https://arxiv.org/abs/2311.11537) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adapting Double Q-Learning for Continuous Reinforcement Learning](https://arxiv.org/abs/2309.14471) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

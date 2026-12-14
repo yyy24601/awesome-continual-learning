@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Improving Content Recommendation: Knowledge Graph-Based Semantic Contrastive Learning for Diversity and Cold-Start Users](https://arxiv.org/abs/2403.18667) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Vessel Segmentation with Multi-Task Learning and Auxiliary Data Available Only During Model Training](https://doi.org/10.1016/j.compmedimag.2024.102369) | 2024 | Computerized Medical Imaging and Graphics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Inferring redshift and galaxy properties via a multi-task neural net with probabilistic outputs: An application to simulated MOONS spectra](https://doi.org/10.1051/0004-6361/202452799) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instruction Pre-Training: Language Models are Supervised Multitask Learners](https://arxiv.org/abs/2406.14491) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating knowledge bases to improve coreference and bridging resolution for the chemical domain](https://arxiv.org/abs/2404.10696) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [SEvenLLM: Benchmarking, Eliciting, and Enhancing Abilities of Large Language Models in Cyber Threat Intelligence](https://arxiv.org/abs/2405.03446) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SGW-based Multi-Task Learning in Vision Tasks](https://arxiv.org/abs/2410.03778) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sifting through the Chaff: On Utilizing Execution Feedback for Ranking the Generated Code Candidates](https://arxiv.org/abs/2408.13976) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SLiCK: Exploiting Subsequences for Length-Constrained Keyword Spotting](https://arxiv.org/abs/2409.09067) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SLM as Guardian: Pioneering AI Safety with Small Language Models](https://doi.org/10.18653/v1/2024.emnlp-industry.99) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

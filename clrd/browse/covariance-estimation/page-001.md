@@ -51,7 +51,7 @@
 | [ACE-Merging: Data-Free Model Merging with Adaptive Covariance Estimation](https://arxiv.org/abs/2603.02945) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active Pilot Sampling for Multi-fidelity Estimation in Stochastic Optimization](https://arxiv.org/abs/2610.27563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Beamforming Using One-Bit Data Samples for Covariance Estimation](https://arxiv.org/abs/2611.31169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Learned State Estimation based on KalmanNet](https://arxiv.org/abs/2604.02441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Learned State Estimation based on KalmanNet](https://doi.org/10.23919/fusion67272.2026.11726531) | 2026 | 29th International Conference on Information Fusion (FUSION) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Long-Run Variance Thresholding for Sparse Covariance Estimation in High-Dimensional Time Series](https://arxiv.org/abs/2605.14491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive MPPI with Online Disturbance Covariance Estimation: Provable Stability Tightening via Spatial Smoothing](https://arxiv.org/abs/2607.08942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Penalized Doubly Robust Regression for Longitudinal Data](https://arxiv.org/abs/2602.21711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

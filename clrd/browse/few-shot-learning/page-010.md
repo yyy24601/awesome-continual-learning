@@ -4,19 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [PTR: Prompt Tuning with Rules for Text Classification](https://arxiv.org/abs/2105.11259) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Power of Scale for Parameter-Efficient Prompt Tuning](https://arxiv.org/abs/2104.08691) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Want To Reduce Labeling Cost? GPT-3 Can Help](https://arxiv.org/abs/2108.13487) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GPT Understands, Too](https://arxiv.org/abs/2103.10385) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-DETR: Image-Level Few-Shot Object Detection with Inter-Class Correlation Exploitation](https://arxiv.org/abs/2103.11731) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Learning with Fewer Tasks through Task Interpolation](https://arxiv.org/abs/2106.02695) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NDPNet: A novel non-linear data projection network for few-shot fine-grained image classification](https://arxiv.org/abs/2106.06988) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Data Augmentation via Example Extrapolation](https://arxiv.org/abs/2102.01335) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Object-aware Long-short-range Spatial Alignment for Few-Shot Fine-Grained Image Classification](https://doi.org/10.1145/3474085.3475532) | 2021 | Proceedings of the 29th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Zero-Shot Controlled Generation with Encoder-Decoder Transformers](https://arxiv.org/abs/2106.06411) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Closer Look at Few-Shot Crosslingual Transfer: The Choice of Shots Matters](https://arxiv.org/abs/2012.15682) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey on Machine Learning from Few Samples](https://arxiv.org/abs/2009.02653) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-Shot Event Detection with Prototypical Amortized Conditional Random Field](https://arxiv.org/abs/2012.02353) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Text Generation with Pattern-Exploiting Training](https://arxiv.org/abs/2012.11926) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimized Generic Feature Learning for Few-shot Classification across Domains](https://arxiv.org/abs/2001.07926) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Closer Look at Few-shot Classification](https://arxiv.org/abs/1904.04232) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Cross-Modal Few-Shot Learning](https://arxiv.org/abs/1902.07104) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Meta-Dataset: A Dataset of Datasets for Learning to Learn from Few Examples](https://arxiv.org/abs/1903.03096) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Shaping Visual Representations with Language for Few-shot Classification](https://arxiv.org/abs/1911.02683) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Few-Shot Visual Learning without Forgetting](https://arxiv.org/abs/1804.09458) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Low-Shot Learning from Imaginary Data](https://arxiv.org/abs/1801.05401) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [TADAM: Task dependent adaptive metric for improved few-shot learning](https://arxiv.org/abs/1805.10123) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Make Continual Learning Stronger via C-Flat](https://proceedings.neurips.cc/paper_files/paper/2024/hash/0e705ac30e573d1526f81a0fd071a151-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [MATES: Model-Aware Data Selection for Efficient Pretraining with Data Influence Models](https://proceedings.neurips.cc/paper_files/paper/2024/hash/c4bec0d2fd217e6c2c3eafeced432582-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [MIND: Multi-Task Incremental Network Distillation](https://arxiv.org/abs/2312.02916) | 2024 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [Mind the Interference: Retaining Pre-trained Knowledge in Parameter Efficient Continual Learning of Vision-Language Models](https://arxiv.org/abs/2407.05342) | 2024 | ECCV | B | A&#42; | Conflict | curated_label |
@@ -203,4 +204,3 @@
 | [Coordinated Replay Sample Selection for Continual Federated Learning](https://doi.org/10.18653/v1/2023.emnlp-industry.32) | 2023 | EMNLP | B | A&#42; | Metadata verified | metadata_api |
 | [CUCL: Codebook for Unsupervised Continual Learning](https://doi.org/10.1145/3581783.3611713) | 2023 | ACM MM | A | A&#42; | Metadata verified | curated_label |
 | [DataDAM: Efficient Dataset Distillation with Attention Matching](https://openaccess.thecvf.com/content/ICCV2023/html/Sajedi_DataDAM_Efficient_Dataset_Distillation_with_Attention_Matching_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Data Selection for Language Models via Importance Resampling](https://proceedings.neurips.cc/paper_files/paper/2023/hash/6b9aa8f418bde2840d5f4ab7a02f663b-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

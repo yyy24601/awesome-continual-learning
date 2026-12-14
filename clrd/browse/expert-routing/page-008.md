@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Turn Distributed Inference with Mixture of Experts for 6G Edge--Cloud Networks](https://arxiv.org/abs/2607.02522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-type context-aware conversational recommender systems via mixture-of-experts](https://doi.org/10.1016/j.inffus.2025.103638) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
+| [Muon-LoGo: Local Orthogonalization with On-Demand Global Corrections](https://arxiv.org/abs/2611.39929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Muown Implicitly Performs Angular Step-size Decay](https://arxiv.org/abs/2606.23637) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MusicSTAR: Structure-Aware Temporal Attention Routing for Song Generation from a Single Long Caption](https://arxiv.org/abs/2611.37719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MuteBench: Modality Unavailability Tolerance Evaluation for Incomplete Multimodal Fusion](https://arxiv.org/abs/2605.15235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference](https://arxiv.org/abs/2612.13878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NASiC: 3D NAND-based CAM-Selected Multibit CIM Architecture for Efficient On-Device Mixture-of-Experts LLM Inference](https://doi.org/10.1145/3770743.3804128) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [NCCL EP: Towards a Unified Expert Parallel Communication API for NCCL](https://arxiv.org/abs/2603.13606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Release Sooner, Expose Less: Offloading MoE Dispatch in NCCL-EP under Dual-Batch Overlap](https://arxiv.org/abs/2611.12362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reliability Under Randomness: An Empirical Analysis of Sparse and Dense Language Models Across Decoding Temperatures](https://arxiv.org/abs/2601.00942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReLibra: Routing-Replay-Guided Load Balancing for MoE Training in Reinforcement Learning](https://arxiv.org/abs/2605.08639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [REMIND: Rethinking Medical High-Modality Learning under Missingness--A Long-Tailed Distribution Perspective](https://arxiv.org/abs/2603.00046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReMoE: An Interpretable Mixture-of-Experts Framework for Human Mobility Recovery Forecasting Across Disasters](https://arxiv.org/abs/2611.22133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReMoE: Report-Guided Mixture-of-Experts for Multimodal OCT/OCTA Anomaly Detection](https://arxiv.org/abs/2607.29039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RePCM: Region-Specific and Phenotype-Adaptive Bi-Ventricular Cardiac Motion Synthesis](https://arxiv.org/abs/2605.21237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ReportMedSAM: Guiding Segmentation Through Radiology Reports](https://arxiv.org/abs/2607.14116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representation Gearboxes: Cross-Architecture MoE Routing Shafts, Circuit-Aware VRAM Pinning, Upgrade Porting, and Automatic Transmission Across Model Families](https://doi.org/10.5281/zenodo.25070645) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

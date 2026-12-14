@@ -7,7 +7,7 @@
 | [Adaptive Multi-kernel Correntropy Kalman Filter: A Variational Bayesian Approach](https://arxiv.org/abs/2611.32679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive regularization parameter selection for high-dimensional inverse problems: A Bayesian approach with Tucker low-rank constraints](https://arxiv.org/abs/2603.16066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Uncertainty-Aware Modeling and Stochastic Radial Basis Function Predictive Control for Personalized Fluid Resuscitation](https://arxiv.org/abs/2609.21821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A deep learning approach to member identification and mass estimation in galaxy clusters](https://arxiv.org/abs/2610.39546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A deep learning approach to member identification and mass estimation in galaxy clusters](https://doi.org/10.1051/0004-6361/202662195) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Differentiable Bayesian Relaxation for Latent Partial-Order Inference](https://arxiv.org/abs/2605.06976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advancing Optimal Subset Oracle via Learning Relaxation of Neural Set Functions](https://arxiv.org/abs/2607.11555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A fast Bayesian surrogate for the photon flux in ultra-peripheral collisions](https://arxiv.org/abs/2602.10692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

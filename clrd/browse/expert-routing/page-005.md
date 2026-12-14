@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Difficulty-Aware Dynamic Routing for Diffusion-Based Real-World Image Super-Resolution](https://arxiv.org/abs/2607.15711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Handwriting-Based Alzheimer,s Disease Diagnosis Using a Low-Rank Mixture of Experts Deep Learning Framework](https://arxiv.org/abs/2605.04079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Mixture-of-Experts LLM Inference with Apple Silicon NPUs](https://arxiv.org/abs/2604.18788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Pre-Training with Token Superposition](https://arxiv.org/abs/2605.06546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient, VRAM-Constrained xLM Inference on Clients](https://arxiv.org/abs/2604.26334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Elastic VRAM for Long-Context Mixture-of-Experts Inference on an 8 GB Consumer GPU](https://doi.org/10.5281/zenodo.25074327) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Elbow-Based MoE Routing: A Training-Free Inference Time Plugin for Expert Selection](https://arxiv.org/abs/2608.04401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ELDR: Expert-Locality-Aware Decode Routing for PD-Disaggregated MoE Serving](https://doi.org/10.1145/3828523.3857077) | 2026 | Proceedings of the  ACM SIGOPS Annual Technical Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Eliminating Hidden Serialization in Multi-Node Megakernel Communication](https://arxiv.org/abs/2605.00686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [GSQ: Highly-Accurate Low-Precision Scalar Quantization for LLMs via Gumbel-Softmax Sampling](https://arxiv.org/abs/2604.18556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GST-VLA: Structured Gaussian Spatial Tokens for 3D Depth-Aware Vision-Language-Action Models](https://arxiv.org/abs/2603.09079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Guided Sparse Mixture-of-Experts for Multi-View Clustering in Hyperspherical Prototype Space](https://doi.org/10.1145/3767308.3836454) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | metadata_api |
-| [GuidedVTLA: Where Proactive Tactile Guidance Meets Reactive Tactile Refinement](https://arxiv.org/abs/2612.05631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gut microbial β-glucuronidase composition modifies predicted SN-38 reactivation and benefit from GUS inhibition: Data and computational code](https://doi.org/10.5281/zenodo.25040898) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Half the Experts, All the Code: One-Shot Domain Pruning of Mixture-of-Experts LLMs for Coding](https://arxiv.org/abs/2607.16721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers](https://arxiv.org/abs/2606.06493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Harmfulness Remains Linearly Decodable While Refusal Behavior Degrades under Benign Fine-Tuning](https://arxiv.org/abs/2611.38620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HarMoE: Multi-Source Chest Radiograph Pretraining with Dataset-Disentangled Experts](https://doi.org/10.1145/3767308.3835205) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

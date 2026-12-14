@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PromptRL: Prompt Matters in RL for Flow-Based Image Generation](https://proceedings.mlr.press/v306/wang26kl.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Provably Convergent Actor-Critic for MARL through Risk-aversion](https://proceedings.mlr.press/v306/zhang26ei.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Pushing Forward Pareto Frontiers of Proactive Agents with Behavioral Agentic Optimization](https://proceedings.mlr.press/v306/yao26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [PyVision-RL: Forging Open Agentic Vision Models via RL](https://proceedings.mlr.press/v306/zhao26ab.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Q-learning with Adjoint Matching](https://proceedings.iclr.cc/paper_files/paper/2026/hash/0f85efb1e7545dc35a1b5e4d45aaf3c2-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [QUATRO: Query-Adaptive Trust Region Policy Optimization for LLM Fine-tuning](https://proceedings.mlr.press/v306/lee26au.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -156,6 +159,7 @@
 | [Action-Conditional Video Prediction using Deep Networks in Atari Games](https://proceedings.neurips.cc/paper_files/paper/2015/hash/6ba3af5d7b2790e73f0de32e5c8c1798-Abstract.html) | 2015 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [AION: Aerial Indoor Object-Goal Navigation Using Dual-Policy Reinforcement Learning](https://doi.org/10.1109/iros61738.2026.11776698) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Equilibrium between Feasible Zone and Uncertain Model in Safe Exploration](https://doi.org/10.1109/tpami.2026.3669907) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Advanced Scheduling Strategies for Distributed Quantum Computing Jobs](https://doi.org/10.1016/j.comnet.2026.112622) | 2026 | Computer Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DexRepNet++: Learning Dexterous Robotic Manipulation with Geometric and Spatial Hand-Object Representations](https://doi.org/10.1109/tro.2026.3651669) | 2026 | IEEE Transactions on Robotics | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving Policy Exploitation in Online Reinforcement Learning with Instant Retrospect Action](https://doi.org/10.1016/j.neunet.2026.108667) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning the Value Systems of Agents with Preference-based and Inverse Reinforcement Learning](https://doi.org/10.1007/s10458-026-09732-0) | 2026 | Autonomous Agents and Multi-Agent Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -187,7 +191,7 @@
 | [ACE-Step 1.5: Pushing the Boundaries of Open-Source Music Generation](https://arxiv.org/abs/2602.00744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AC-MASAC: An Attentive Curriculum Learning Framework for Heterogeneous UAV Swarm Coordination](https://arxiv.org/abs/2602.11735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cognitive Framework for Autonomous Agents: Toward Human-Inspired Design](https://arxiv.org/abs/2601.16648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Collaborative Safety Shield for Safe and Efficient CAV Lane Changes in Congested On-Ramp Merging](https://arxiv.org/abs/2602.10007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Collaborative Safety Shield for Safe and Efficient CAV Lane Changes in Congested On-Ramp Merging](https://doi.org/10.1109/iv66570.2026.11623996) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Comparison of Heuristic, Human-Sensitive, and Self-Play DRL Policies in Human-Agent Teaming](https://arxiv.org/abs/2611.23747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Controlled Study of Double DQN and Dueling DQN Under Cross-Environment Transfer](https://arxiv.org/abs/2602.09810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Acquiring Human-Like Data-Efficient Mechanics Prediction from Deep Reinforcement Learning](https://doi.org/10.1016/j.jmps.2026.106897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Actor-Predictor Architecture for Reinforcement Learning with Formal Specification Objectives](https://arxiv.org/abs/2611.26313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Curriculum-Based Deep Reinforcement Learning Framework for the Electric Vehicle Routing Problem](https://arxiv.org/abs/2601.15038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaFuse: Adaptive Multimodal Fusion for Lung Cancer Risk Prediction via Reinforcement Learning](https://arxiv.org/abs/2602.00347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adapting Actively on the Fly: Relevance-Guided Online Meta-Learning with Latent Concepts for Geospatial Discovery](https://arxiv.org/abs/2602.17605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adapting Reinforcement Learning for Path Planning in Constrained Parking Scenarios](https://arxiv.org/abs/2601.22545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adapting the Behavior of Reinforcement Learning Agents to Changing Action Spaces and Reward Functions](https://doi.org/10.1109/acsos-c66519.2025.00045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Ability Decomposing for Unlocking Large Reasoning Model Effective Reinforcement Learning](https://arxiv.org/abs/2602.00759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

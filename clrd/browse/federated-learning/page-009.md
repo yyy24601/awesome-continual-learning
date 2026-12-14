@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RefProtoFL: Communication-Efficient Federated Learning via External-Referenced Prototype Alignment](https://arxiv.org/abs/2601.14746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RegionFed: Federated Learning for Personalized Query Understanding in Heterogeneous Retail Environments](https://arxiv.org/abs/2609.05403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reinforcement Learning for Scalable and Trustworthy Intelligent Systems](https://arxiv.org/abs/2605.08378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Relative-Error Composite Federated Optimization with One Server-Side Proximal Step per Round](https://arxiv.org/abs/2611.04448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reliable Federated TinyML Deployment for IoT Security](https://arxiv.org/abs/2609.27202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Theoretical Foundations of Communication-Efficient, Robust, and Practical Distributed and Federated Optimization](https://arxiv.org/abs/2608.06563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Orphan Model Problem: A Critical Review of Bioethical and Epistemic Issues of Medical Deep Learning Model Implementation](https://doi.org/10.3390/bioengineering13121535) | 2026 | Bioengineering | — | — | Metadata verified | metadata_api |
 | [The Role of Artificial Intelligence in the SKA Era](https://arxiv.org/abs/2606.28493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Three Birds, One Stone: Solving the Communication-Memory-Privacy Trilemma in LLM Fine-tuning Over Wireless Networks with Zeroth-Order Optimization](https://arxiv.org/abs/2604.12401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TIGER: Inverting Transformer Gradients via Embedding-Subspace Distance Optimization](https://arxiv.org/abs/2606.18312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

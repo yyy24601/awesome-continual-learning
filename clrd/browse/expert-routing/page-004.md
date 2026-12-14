@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Checking that a peer-to-peer inference node serves the model it claims: honest noise, substitutions and forgery on llama.cpp](https://doi.org/10.5281/zenodo.25084302) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Chimaera: A Mixture-of-Graph-Experts Architecture for Cross-Task and Cross-Dataset Graph Learning](https://arxiv.org/abs/2609.08709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Chimera: A Configurable LLM Decode Accelerator Architecture with Compute-Memory-Floorplan Co-Design for HBM-Equipped Multi-Die FPGAs](https://arxiv.org/abs/2611.21677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Chimera: Designing and Chinchilla-Scaling Hybrid Visual Diffusion Transformers](https://arxiv.org/abs/2607.28611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CIERA: Cross-Iteration Exponent Reuse for Lossless Allgather in Sharded MoE Training](https://arxiv.org/abs/2609.04609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Circuit Tracing in Autoregressive Protein Language Models](https://arxiv.org/abs/2606.16044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CL-Anomaly: Layer-Adaptive Mixture-of-Experts with Multimodal Large Language Model for Continual Learning in Anomaly Detection](https://arxiv.org/abs/2607.02930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLARA: Clip-Level Multimodal Alignment with VLM-Derived Rationales for Hateful Video Detection](https://doi.org/10.1145/3767308.3836438) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Class-Aware Dynamic Routing for Triple-Decoder Fusion in Remote Sensing Semantic Segmentation](https://doi.org/10.3390/rs18244269) | 2026 | Remote Sensing | — | — | Metadata verified | metadata_api |
@@ -198,9 +204,3 @@
 | [EFaaS: A Quantum-Classical Serverless Entangled Scheduler for Hybrid Variational Algorithms](https://arxiv.org/abs/2605.27540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Effective-Weight AdamW for Shared-Input LatentMoE](https://arxiv.org/abs/2612.08963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient and Adaptable Detection of Malicious LLM Prompts via Bootstrap Aggregation](https://arxiv.org/abs/2602.08062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Difficulty-Aware Dynamic Routing for Diffusion-Based Real-World Image Super-Resolution](https://arxiv.org/abs/2607.15711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Handwriting-Based Alzheimer,s Disease Diagnosis Using a Low-Rank Mixture of Experts Deep Learning Framework](https://arxiv.org/abs/2605.04079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Mixture-of-Experts LLM Inference with Apple Silicon NPUs](https://arxiv.org/abs/2604.18788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Pre-Training with Token Superposition](https://arxiv.org/abs/2605.06546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient, VRAM-Constrained xLM Inference on Clients](https://arxiv.org/abs/2604.26334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Elastic VRAM for Long-Context Mixture-of-Experts Inference on an 8 GB Consumer GPU](https://doi.org/10.5281/zenodo.25074327) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

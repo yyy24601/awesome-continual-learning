@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A State Alignment-Centric Approach to Federated System Identification: The FedAlign Framework](https://doi.org/10.1016/j.asoc.2025.113800) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A study on performance limitations in Federated Learning](https://arxiv.org/abs/2501.03477) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Learning-Based Intrusion Detection Systems for In-Vehicle Network](https://arxiv.org/abs/2505.11551) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Model Extraction Attacks and Defenses in Distributed Computing Environments](https://arxiv.org/abs/2502.16065) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A survey on Clustered Federated Learning: Taxonomy, Analysis and Applications](https://arxiv.org/abs/2501.17512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [FedDA-TSformer: Federated Domain Adaptation with Vision TimeSformer for Left Ventricle Segmentation on Gated Myocardial Perfusion SPECT Image](https://arxiv.org/abs/2502.16709) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedDiverse: Tackling Data Heterogeneity in Federated Learning with Diversity-Driven Client Selection](https://arxiv.org/abs/2504.11216) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedDuA: Doubly Adaptive Federated Learning](https://arxiv.org/abs/2505.11126) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedDyMem: Efficient Federated Learning with Dynamic Memory and Memory-Reduce for Unsupervised Image Anomaly Detection](https://arxiv.org/abs/2502.21012) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedEAT: A Robustness Optimization Framework for Federated LLMs](https://arxiv.org/abs/2502.11863) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

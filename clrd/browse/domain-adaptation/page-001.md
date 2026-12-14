@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Cyclic Adaptation-Generalization Framework with Uncertainty-Guided Self-Paced Learning for Long-Term Brain-Machine Interfaces](https://doi.org/10.1109/icra57385.2026.11695771) | 2026 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ADAPT: Benchmarking Commonsense Planning under Unspecified Affordance Constraints](https://doi.org/10.18653/v1/2026.acl-long.1109) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adapt Data to Model: Adaptive Transformation Optimization for Domain-shared Time Series Foundation Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/48c5226582f41254026748c7e35d4ac2-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [ADEPT: Continual Pretraining via Adaptive Expansion and Dynamic Decoupled Tuning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/f72599679c20c6e59878c075706132f1-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Alfa: Attentive Low-Rank Filter Adaptation for Structure-Aware Cross-Domain Personalized Gaze Estimation](https://doi.org/10.1609/aaai.v40i21.38802) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Transferable Calibration with Lower Bias and Variance in Domain Adaptation](https://proceedings.neurips.cc/paper_files/paper/2020/hash/df12ecd077efc8c23881028604dbb8cc-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Unsupervised Domain Adaptation for Semantic Segmentation of NIR Images through Generative Latent Search](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/6124_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Bridging Theory and Algorithm for Domain Adaptation](https://proceedings.mlr.press/v97/zhang19i.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Category Anchor-Guided Unsupervised Domain Adaptation for Semantic Segmentation](https://proceedings.neurips.cc/paper_files/paper/2019/hash/6da9003b743b65f4c0ccd295cc484e57-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Domain Agnostic Learning with Disentangled Representations](https://proceedings.mlr.press/v97/peng19b.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

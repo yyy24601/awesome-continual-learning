@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Universal Decision Learners](https://arxiv.org/abs/2605.30694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities](https://arxiv.org/abs/2612.12438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Update the Unseen Only: Minimizing AoI for Collaborative Perception through Online Learning](https://arxiv.org/abs/2607.20967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Verify to Amplify: Improving Reasoning via Learned Chain-of-Thought Verification](https://arxiv.org/abs/2603.03538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -54,6 +53,7 @@
 | [Adaptivity and Universality: Problem-dependent Universal Regret for Online Convex Optimization](https://arxiv.org/abs/2511.19937) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaSlicing: Adaptive Online Network Slicing under Continual Network Dynamics in Open Radio Access Networks](https://arxiv.org/abs/2501.06943) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Federated Fine-Tuning Paradigm of Foundation Models in Heterogenous Wireless Networks](https://arxiv.org/abs/2509.19306) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A feedback control optimizer for online and hardware-aware training of Spiking Neural Networks](https://doi.org/10.1109/nice65350.2025.11065428) | 2025 | Neuro Inspired Computational Elements (NICE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A framework for realisable data-driven active flow control using model predictive control applied to a simplified truck wake](https://doi.org/10.1016/j.engappai.2026.115580) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Fundamental Convergence Rate Bound for Gradient Based Online Optimization Algorithms with Exact Tracking](https://arxiv.org/abs/2508.21335) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Gapped Scale-Sensitive Dimension and Lower Bounds for Offset Rademacher Complexity](https://arxiv.org/abs/2509.20618) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Permanent and Transient Representations for Continual Reinforcement Learning](https://arxiv.org/abs/2611.07327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalizing Large Language Model Agents with Small Policy Models](https://arxiv.org/abs/2608.00215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PhysMani: Physics-principled 3D World Model for Dynamic Object Manipulation](https://arxiv.org/abs/2607.01938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PILOT: Policy-Informed Learned Optimization for Adaptive Deep Network Training](https://arxiv.org/abs/2605.24570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [TwinBridge: Digital Twin-Driven Policy and Reward Transfer for Real-World Reinforcement Learning in Laboratory Robotics](https://arxiv.org/abs/2611.06442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TwinLoop: Simulation-in-the-Loop Digital Twins for Online Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2604.06610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UniFlow-RS: Unified Generative Prediction for Heterogeneous Remote-Sensing Tasks](https://arxiv.org/abs/2611.14281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Universal Decision Learners](https://arxiv.org/abs/2605.30694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

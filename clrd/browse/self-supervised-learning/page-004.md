@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Checking Fact with Better Retrieval: Dynamic Contrastive Learning for Evidence Retrieval](https://arxiv.org/abs/2605.27449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cheeger--Hodge Contrastive Learning for Structurally Robust Graph Representation Learning](https://arxiv.org/abs/2604.26301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChemCLIP: Bridging Organic and Inorganic Anticancer Compounds Through Contrastive Learning](https://arxiv.org/abs/2603.28575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChemoMAE: Self-Supervised Spectral Representation Learning Reveals Chemical Heterogeneity in Historical Wood](https://arxiv.org/abs/2611.34581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Degradation-Aligned Self-Supervised Learning for State of Health Estimation of Lithium-Ion Batteries under Label Sparsity](https://doi.org/10.1016/j.egyai.2026.100884) | 2026 | Energy and AI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DELBERT-2: Pretrained Fingerprint Language Models for DEL Protein Binder Prediction](https://arxiv.org/abs/2611.00281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Delta2Gamma: Band-Wise Adaptive Contrastive Learning of EEG for Alzheimer&#x27;s Disease Detection](https://arxiv.org/abs/2608.17231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DenseTwins: Dense Modality Decoupling for Multimodal Self-Supervision](https://arxiv.org/abs/2611.04710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

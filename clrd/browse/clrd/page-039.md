@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual Learning with Neuron Activation Importance](https://arxiv.org/abs/2107.12657) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Continual Novelty Detection](https://arxiv.org/abs/2106.12964) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continual Speaker Adaptation for Text-to-Speech Synthesis](https://arxiv.org/abs/2103.14512) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continuous Learning and Adaptation with Membrane Potential and Activation Threshold Homeostasis](https://arxiv.org/abs/2104.10851) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Continuous Learning in Neural Machine Translation using Bilingual Dictionaries](https://arxiv.org/abs/2102.06558) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -78,7 +80,6 @@
 | [Half-Real Half-Fake Distillation for Class-Incremental Semantic Segmentation](https://arxiv.org/abs/2104.00875) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [HAWK: Rapid Android Malware Detection through Heterogeneous Graph Attention Networks](https://arxiv.org/abs/2108.07548) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [HCV: Hierarchy-Consistency Verification for Incremental Implicitly-Refined Classification](https://arxiv.org/abs/2110.11148) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Hierarchical Prototype Networks for Continual Graph Representation Learning](https://arxiv.org/abs/2111.15422) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [How Does Adversarial Fine-Tuning Benefit BERT?](https://arxiv.org/abs/2108.13602) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [How do I update my model? On the resilience of Predictive Process Monitoring models to change](https://arxiv.org/abs/2109.03501) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [How do Quadratic Regularizers Prevent Catastrophic Forgetting: The Role of Interpolation](https://arxiv.org/abs/2102.02805) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Parameterised-Response Zero-Intelligence Traders](https://arxiv.org/abs/2103.11341) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Personalizing Pre-trained Models](https://arxiv.org/abs/2106.01499) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PHiLIP on the HiL: Automated Multi-platform OS Testing with External Reference Devices](https://arxiv.org/abs/2107.07255) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Post-Selections in AI and How to Avoid Them](https://arxiv.org/abs/2106.13233) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

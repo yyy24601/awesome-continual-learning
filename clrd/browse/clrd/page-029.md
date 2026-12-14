@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unified Class and Domain Incremental Learning with Mixture of Experts for Indoor Localization](https://arxiv.org/abs/2511.17829) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Unified Molecule Pre-training with Flexible 2D and 3D Modalities: Single and Paired Modality Integration](https://arxiv.org/abs/2510.07035) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Unifying Locality of KANs and Feature Drift Compensation Projection for Data-free Replay based Continual Face Forgery Detection](https://arxiv.org/abs/2508.03189) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [UniPrompt-CL: Efficient Single-Inference Continual Learning for Medical Image Classification](https://arxiv.org/abs/2508.10954) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -115,6 +116,7 @@
 | [Adaptive Variational Continual Learning via Task-Heuristic Modelling](https://arxiv.org/abs/2408.16517) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Addressing Imbalance for Class Incremental Learning in Medical Image Classification](https://arxiv.org/abs/2407.13768) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Digital Twin Framework for Reinforcement Learning with Real-Time Self-Improvement via Human Assistive Teleoperation](https://arxiv.org/abs/2406.00732) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Domain Incremental Continual Learning Benchmark for ICU Time Series Model Transportability](https://doi.org/10.1109/bhi62660.2024.10913656) | 2024 | IEEE EMBS International Conference on Biomedical and Health Informatics (BHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Advancing Continual Learning for Robust Deepfake Audio Classification](https://doi.org/10.1109/tencon61640.2024.10902761) | 2024 | TENCON  -  IEEE Region 10 Conference (TENCON) | — | — | Metadata verified | metadata_api |
 | [Advancing Explainable Autonomous Vehicle Systems: A Comprehensive Review and Research Roadmap](https://arxiv.org/abs/2404.00019) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Dynamic Systems Approach to Modelling Human-Machine Rhythm Interaction](https://doi.org/10.1109/tcyb.2025.3547216) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
@@ -202,5 +204,3 @@
 | [Beyond Traditional Single Object Tracking: A Survey](https://arxiv.org/abs/2405.10439) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond Unimodal Learning: The Importance of Integrating Multiple Modalities for Lifelong Learning](https://arxiv.org/abs/2405.02766) | 2024 | CoLLAs | — | — | Metadata verified | curated_label |
 | [Bias correction of wind power forecasts with SCADA data and continuous learning](https://arxiv.org/abs/2402.13916) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Bias Mitigating Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2402.00481) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [BiasPruner: Debiased Continual Learning for Medical Image Classification](https://arxiv.org/abs/2407.08609) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

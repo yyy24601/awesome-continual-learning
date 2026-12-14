@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Incremental Learning of Acoustic Scenes and Sound Events](https://arxiv.org/abs/2302.14815) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Learning of Humanoid Robot Behavior from Natural Interaction and Large Language Models](https://arxiv.org/abs/2309.04316) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Learning on Food Instance Segmentation](https://arxiv.org/abs/2306.15910) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Object Detection with CLIP](https://arxiv.org/abs/2310.08815) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Outlier Detection Modelling Using Streaming Analytics in Finance &amp; Health Care](https://arxiv.org/abs/2305.09907) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -202,5 +204,3 @@
 | [PMC-LLaMA: Towards Building Open-source Language Models for Medicine](https://arxiv.org/abs/2304.14454) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PointCLIMB: An Exemplar-Free Point Cloud Class Incremental Benchmark](https://arxiv.org/abs/2304.06775) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PolyTask: Learning Unified Policies through Behavior Distillation](https://arxiv.org/abs/2310.08573) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [POP: Prompt Of Prompts for Continual Learning](https://arxiv.org/abs/2306.08200) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Practical Insights on Incremental Learning of New Human Physical Activity on the Edge](https://arxiv.org/abs/2308.11691) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

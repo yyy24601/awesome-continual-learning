@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Post-Selections in AI and How to Avoid Them](https://arxiv.org/abs/2106.13233) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Predicting Stress in Remote Learning via Advanced Deep Learning Technologies](https://arxiv.org/abs/2109.11076) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Preserving Earlier Knowledge in Continual Learning with the Help of All Previous Feature Extractors](https://arxiv.org/abs/2104.13614) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Preventing Catastrophic Forgetting and Distribution Mismatch in Knowledge Distillation via Synthetic Data](https://arxiv.org/abs/2108.05698) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -78,7 +79,6 @@
 | [TAG: Task-based Accumulated Gradients for Lifelong learning](https://arxiv.org/abs/2105.05155) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Target Layer Regularization for Continual Learning Using Cramer-Wold Generator](https://arxiv.org/abs/2111.07928) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Task-agnostic Continual Learning with Hybrid Probabilistic Models](https://arxiv.org/abs/2106.12772) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [TaskDrop: A Competitive Baseline for Continual Learning of Sentiment Classification](https://arxiv.org/abs/2112.02995) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Task-Invariant Learning of Continuous Joint Kinematics during Steady-State and Transient Ambulation Using Ultrasound Sensing](https://arxiv.org/abs/2104.00774) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Task-Oriented Dialogue System as Natural Language Generation](https://arxiv.org/abs/2108.13679) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Task-Specific Normalization for Continual Learning of Blind Image Quality Models](https://arxiv.org/abs/2107.13429) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

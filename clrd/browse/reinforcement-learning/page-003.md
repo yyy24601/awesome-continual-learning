@@ -4,13 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adapting Actively on the Fly: Relevance-Guided Online Meta-Learning with Latent Concepts for Geospatial Discovery](https://arxiv.org/abs/2602.17605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adapting Reinforcement Learning for Path Planning in Constrained Parking Scenarios](https://arxiv.org/abs/2601.22545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adapting the Behavior of Reinforcement Learning Agents to Changing Action Spaces and Reward Functions](https://doi.org/10.1109/acsos-c66519.2025.00045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Ability Decomposing for Unlocking Large Reasoning Model Effective Reinforcement Learning](https://arxiv.org/abs/2602.00759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive combustion optimization control for high-altitude industrial boilers integrating LMM and transfer reinforcement learning](https://doi.org/10.1049/icp.2026.3046) | 2026 | IET Conference Proceedings | — | — | Metadata verified | metadata_api |
 | [Adaptive Control in Autonomous Driving via Real-Time Recurrent RL](https://arxiv.org/abs/2602.02236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Correlation-Weighted Intrinsic Rewards for Reinforcement Learning](https://arxiv.org/abs/2602.24081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Entropy-Sparing for Efficient Reasoning](https://arxiv.org/abs/2611.11901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Hamiltonian Identification via Quantum Reinforcement Learning under Non-Stationary Dynamics](https://arxiv.org/abs/2611.26241) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Information Control for Search-Augmented LLM Reasoning](https://arxiv.org/abs/2602.01672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Linear Path Model-Based Diffusion](https://arxiv.org/abs/2602.02831) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Line Switching for Cascade Mitigation in Power Systems via Graph Reinforcement Learning](https://arxiv.org/abs/2611.23423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Memory for Online Reinforcement Learning under Sparse Model Changes](https://arxiv.org/abs/2611.21879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Milestone Reward for GUI Agents](https://arxiv.org/abs/2602.11524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -22,16 +24,14 @@
 | [Adaptive Quantum-Safe Cryptography for 6G Vehicular Networks via Context-Aware Optimization](https://doi.org/10.14722/futureg.2026.240099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Reinforcement Learning for Energy-Neutral Sleep Scheduling in Harvesting Sensor Networks](https://doi.org/10.36548/jsws.2026.4.007) | 2026 | IRO Journal on Sustainable Wireless Systems | — | — | Metadata verified | metadata_api |
 | [Adaptive Scaffolding for Cognitive Engagement in an Intelligent Tutoring System](https://arxiv.org/abs/2602.07308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Scheduling: A Reinforcement Learning Whittle Index Approach for Wireless Sensor Networks](https://arxiv.org/abs/2601.01179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Scheduling: A Reinforcement Learning Whittle Index Approach for Wireless Sensor Networks](https://doi.org/10.1109/access.2026.3673220) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Uncertainty-Aware Tree Search for Robust Reasoning](https://arxiv.org/abs/2602.06493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Value Decomposition: Coordinating a Varying Number of Agents in Urban Systems](https://arxiv.org/abs/2602.13309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaptManip: Learning Adaptive Whole-Body Object Lifting and Delivery with Online Recurrent State Estimation](https://arxiv.org/abs/2602.14363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Addressing Exogenous Variability in Cooperative Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2611.22067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdNanny: One Reasoning LLM for All Offline Ads Recommendation Tasks](https://arxiv.org/abs/2602.01563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ADORA: Training Reasoning Models with Dynamic Advantage Estimation on Reinforcement Learning](https://arxiv.org/abs/2602.10019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A DQN-based model for intelligent network selection in heterogeneous wireless systems](https://arxiv.org/abs/2601.04978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advanced Manufacturing with Renewable and Bio-based Materials: AI/ML workflows and Process Optimization](https://arxiv.org/abs/2601.10382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Advanced Scheduling Strategies for Distributed Quantum Computing Jobs](https://doi.org/10.1016/j.comnet.2026.112622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advances and Frontiers of LLM-based Issue Resolution in Software Engineering: A Comprehensive Survey](https://arxiv.org/abs/2601.11655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advances in GRPO for Generation Models: A Survey](https://arxiv.org/abs/2603.06623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advancing General-Purpose Reasoning Models with Modular Gradient Surgery](https://arxiv.org/abs/2602.02301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -44,7 +44,7 @@
 | [AEGPO: Adaptive Entropy-Guided Policy Optimization for Diffusion Models](https://arxiv.org/abs/2602.06825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aesthetic Camera Viewpoint Suggestion with 3D Aesthetic Field](https://arxiv.org/abs/2602.20363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AffordanceGrasp-R1:Leveraging Reasoning-Based Affordance Segmentation with Reinforcement Learning for Robotic Grasping](https://arxiv.org/abs/2602.03547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A first realization of reinforcement learning-based closed-loop EEG-TMS](https://arxiv.org/abs/2602.06907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A first realization of reinforcement learning-based closed-loop EEG-TMS](https://doi.org/10.1016/j.neuroimage.2026.122176) | 2026 | NeuroImage | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [After Talking with 1,000 Personas: Learning Preference-Aligned Proactive Assistants From Large-Scale Persona Interactions](https://arxiv.org/abs/2602.04000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Future Capabilities Agent for Tactical Air Traffic Control](https://doi.org/10.2514/6.2026-1203) | 2026 | AIAA SCITECH  Forum | — | — | Metadata verified | metadata_api |
 | [Agency and Architectural Limits: Why Optimization-Based Systems Cannot Be Norm-Responsive](https://arxiv.org/abs/2602.23239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

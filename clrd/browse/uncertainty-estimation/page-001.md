@@ -5,6 +5,7 @@
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
 | [A$_3$B$_2$: Adaptive Asymmetric Adapter for Alleviating Branch Bias in Vision-Language Image Classification with Few-Shot Learning](https://doi.org/10.24963/ijcai.2026/238) | 2026 | IJCAI | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ABSOL: Aggregated Bayesian Subsampling Orchestrated with LLMs](https://doi.org/10.18653/2026.findings-emnlp.2241) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ActiveUltraFeedback: Efficient Preference Data Generation using Active Learning](https://proceedings.mlr.press/v306/melikidze26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Adaptive Conformal Anomaly Detection with Time Series Foundation Models for Signal Monitoring](https://proceedings.iclr.cc/paper_files/paper/2026/hash/f54c9fc57aa6e1c72400cc127917fcf8-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Adaptive Debiasing Tsallis Entropy for Test-Time Adaptation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/50729453d56ecf6a8b7be78998776472-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -91,8 +92,11 @@
 | [WIMLE: Uncertainty-Aware World Models with IMLE for Sample-Efficient Continuous Control](https://proceedings.iclr.cc/paper_files/paper/2026/hash/6179c61e70d961ddfd441ac329278c9d-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [CONTRA: Conformal Prediction Region via Normalizing Flow Transformation](https://proceedings.iclr.cc/paper_files/paper/2025/hash/e55d081280e79e714debf2902e18eb69-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [On Calibration of Modern Neural Networks](https://proceedings.mlr.press/v70/guo17a.html) | 2017 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [ActiveAugment: Online Active Learning for Augmentation Selection in Deep Learning](https://doi.org/10.5244/c.40.307) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Trustworthy Explainable Artificial Intelligence for Clinical Decision Support Systems: A Systematic Review of Methods, Validation, and Deployment Readiness](https://doi.org/10.3390/ai7120528) | 2026 | AI | A | Australasian B | Metadata verified | metadata_api |
 | [Dimensional Balance Improves Large Scale Spatiotemporal Prediction Performance](https://doi.org/10.1016/j.neunet.2026.109434) | 2027 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Active In-Context Learning for Tabular Foundation Models](https://doi.org/10.1109/ijcnn69854.2026.11729309) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Conditional Contrast-Agnostic Deformable Image Registration with Uncertainty Estimation](https://doi.org/10.1109/tmi.2026.3652830) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Calibrated Mondrian conformal prediction for uncertainty quantification in spatial modeling](https://doi.org/10.1016/j.patcog.2026.114113) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Conformalized confidence calibration for multi-view 3D reconstruction](https://doi.org/10.1016/j.patcog.2026.114249) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Information-Based Calibration of Uncertainty Quantification in Product-of-Experts Gaussian Process Models](https://doi.org/10.1613/jair.1.20374) | 2026 | Journal of Artificial Intelligence Research | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -109,8 +113,7 @@
 | [A Bayesian Mechanistic Model of Spatiotemporal Dynamics in Invasive Tree Species](https://arxiv.org/abs/2611.28432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Bayesian Perspective on the Role of Epistemic Uncertainty for Delayed Generalization in In-Context Learning](https://arxiv.org/abs/2604.12434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Black-Box Reduction from Regret to Multi-Level Coverage](https://arxiv.org/abs/2611.12059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ABSOL: Aggregated Bayesian Subsampling Orchestrated with LLMs](https://arxiv.org/abs/2609.15007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Abstention-Aware Personalized Object Rearrangement via Uncertainty-Guided LLM Assistance](https://arxiv.org/abs/2606.17309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Abstention-Aware Personalized Object Rearrangement via Uncertainty-Guided LLM Assistance](https://doi.org/10.1109/ro-man72286.2026.11714618) | 2026 | IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accelerated Discovery of Materials with Extreme Work Functions through Uncertainty-Aware Multi-Fidelity Screening](https://arxiv.org/abs/2608.11062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating battery research with an interoperable interface between FINALES and Kadi4Mat](https://arxiv.org/abs/2605.00909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating Bayesian inverse design in computational fluid dynamics using neural operators](https://doi.org/10.1007/s44379-026-00062-2) | 2026 | Machine Learning for Computational Science and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -127,19 +130,16 @@
 | [A Cost-Neutral Bias--Variance Score for Certified Video Restoration](https://arxiv.org/abs/2612.08891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A critical review of neural network methods for aero-engine performance prediction](https://doi.org/10.1017/aer.2026.10289) | 2026 | The Aeronautical Journal | — | — | Metadata verified | metadata_api |
 | [Activation-Space Uncertainty Quantification for Pretrained Networks](https://arxiv.org/abs/2602.14934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ActiveAugment: Online Active Learning for Augmentation Selection in Deep Learning](https://arxiv.org/abs/2608.28923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Active Calibration of Reachable Sets Using Approximate Pick-to-Learn](https://doi.org/10.1109/lcsys.2026.3710205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Active In-Context Learning for Tabular Foundation Models](https://arxiv.org/abs/2603.27385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Active Calibration of Reachable Sets Using Approximate Pick-to-Learn](https://doi.org/10.1109/lcsys.2026.3710205) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Active Inference for Micro-Gesture Recognition: EFE-Guided Temporal Sampling and Adaptive Learning](https://arxiv.org/abs/2603.07559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active Learning for Molecular Discovery: A Retrospective Test toward TMC-1](https://arxiv.org/abs/2611.16741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Active learning for photonic crystals](https://arxiv.org/abs/2601.16287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Active learning for photonic crystals](https://doi.org/10.1364/oe.589388) | 2026 | Optics Express | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Active Perception for Radio Map Reconstruction in Uncharted 3D Air-Ground Environments](https://arxiv.org/abs/2606.12844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Act, Think or Abstain: Complexity-Aware Adaptive Inference for Vision-Language-Action Models](https://arxiv.org/abs/2603.05147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ACT, WAIT, or EXPERIMENT: A Causal Governance Framework for Retail Price Optimization Under Abstentions](https://arxiv.org/abs/2609.10615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cubing Strategy for Identifying Stable Hyperparameter Regions for Uncertainty Quantification in Spatial Deep Learning](https://arxiv.org/abs/2605.16570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Action Horizon Selection via Flow-Field Uncertainty](https://arxiv.org/abs/2611.24178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Artificial Time-Delay Control with Barrier Lyapunov Constraints for Euler-Lagrange Robots](https://arxiv.org/abs/2605.31405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Conditional Contrast-Agnostic Deformable Image Registration with Uncertainty Estimation](https://arxiv.org/abs/2601.05981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Confidence-weighted Expansion for Trustworthy Multi-Omics Multimodal Fusion](https://arxiv.org/abs/2607.20742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Conformal Inference Under Delayed Feedback: Coverage Guarantees and a Delay-to-Memory Diagnostic](https://arxiv.org/abs/2609.07251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Conformal Prediction for Improving Factuality of Generations by Large Language Models](https://arxiv.org/abs/2604.13991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -154,7 +154,7 @@
 | [Adaptive Multi-Scale Forecasting and Gate-Localized Conformal Prediction for Multivariate Nonstationary Time Series](https://arxiv.org/abs/2607.23165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Rollout Truncation Based on Epistemic Uncertainty for Efficient Offline World Model Training](https://arxiv.org/abs/2609.21482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Sampling for Automated Post-Disaster Rapid Damage Assessment via Level-Set Cost-Aware Bayesian Optimization](https://arxiv.org/abs/2608.02868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Sampling for Spatiotemporal Anomaly Monitoring in Wireless Sensor Networks](https://arxiv.org/abs/2607.15235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Sampling for Spatiotemporal Anomaly Monitoring in Wireless Sensor Networks](https://doi.org/10.1109/issc70693.2026.11792288) | 2026 | 36th Irish Signals and Systems Conference (ISSC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Stopping for Multi-Turn LLM Reasoning](https://arxiv.org/abs/2604.01413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaptNC: Adaptive Nonconformity Scores for Conformal Prediction under Distribution Shift](https://arxiv.org/abs/2602.01629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaptNTK: Adaptive Uncertainty Quantification and Active Learning for Neural Network Potentials](https://arxiv.org/abs/2609.00488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

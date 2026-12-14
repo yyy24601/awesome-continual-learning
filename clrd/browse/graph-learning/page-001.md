@@ -4,8 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AbstainGNN: Teaching Graph Neural Networks to Abstain for Graph Classification](https://doi.org/10.1145/3770855.3817804) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Accelerating Storage-Based Training for Graph Neural Networks](https://doi.org/10.1145/3770854.3780309) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Recurrent Message Passing for Test Time Computing on Graphs](https://proceedings.mlr.press/v306/sun26e.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Advancing Graph Few-Shot Learning via In-Context Learning](https://doi.org/10.1145/3770855.3817797) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [AGDN: Learning to Solve Traveling Salesman Problem with Anisotropic Graph Diffusion Network](https://doi.org/10.1145/3770855.3817789) | 2026 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A General Neural Backbone for Mixed-Integer Linear Optimization via Dual Attention](https://proceedings.mlr.press/v306/huang26bl.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A Graphop Analysis of Graph Neural Networks on Sparse Graphs: Generalization and Universal Approximation](https://proceedings.mlr.press/v306/amran26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [ATEX-CF: Attack-Informed Counterfactual Explanations for Graph Neural Networks](https://proceedings.iclr.cc/paper_files/paper/2026/hash/bfa008dc8caca6ebf5a047004c1c9758-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -119,6 +122,7 @@
 | [Spectral Invariant Learning for Dynamic Graphs under Distribution Shifts](https://proceedings.neurips.cc/paper_files/paper/2023/hash/154b90fcc9ba3dee96779c05c3108908-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Towards Better Dynamic Graph Learning: New Architecture and Unified Library](https://proceedings.neurips.cc/paper_files/paper/2023/hash/d611019afba70d547bd595e8a4158f55-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [3D Infomax improves GNNs for Molecular Property Prediction](https://proceedings.mlr.press/v162/stark22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [CODE: Contrastive Pre-training with Adversarial Fine-tuning for Zero-shot Expert Linking](https://doi.org/10.1609/aaai.v36i11.21441) | 2022 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EquiBind: Geometric Deep Learning for Drug Binding Structure Prediction](https://proceedings.mlr.press/v162/stark22b.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [G-Mixup: Graph Data Augmentation for Graph Classification](https://proceedings.mlr.press/v162/han22c.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Lifelong Graph Learning](https://openaccess.thecvf.com/content/CVPR2022/html/Wang_Lifelong_Graph_Learning_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -198,9 +202,5 @@
 | [Relation-aware heterogeneous graph learning for robust cell-type annotation transfer with scHetGTL](https://doi.org/10.1093/bioinformatics/btag911) | 2026 | Bioinformatics | A | — | Metadata verified | metadata_api |
 | [CCGL: Contrastive Cascade Graph Learning](https://doi.org/10.1109/tkde.2022.3151829) | 2022 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Modeling polypharmacy side effects with graph convolutional networks](https://doi.org/10.1093/bioinformatics/bty294) | 2018 | Bioinformatics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Addressing Spatial Indistinguishability in Spatiotemporal Prediction via Optimal Transport-Guided Masking](https://doi.org/10.1016/j.patcog.2026.115059) | 2027 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Graph-Based Fraud Detection with Dual-Path Graph Filtering](https://doi.org/10.1016/j.neunet.2026.109432) | 2027 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Modality as Heterogeneity: Node Splitting and Graph Rewiring for Multimodal Graph Learning](https://doi.org/10.1016/j.neunet.2026.109557) | 2027 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Graph-Based Transfer Learning Approach for Short-Term Bus Passenger Flow Prediction](https://doi.org/10.1109/tits.2026.3675470) | 2026 | IEEE Transactions on Intelligent Transportation Systems | B | — | Metadata verified | metadata_api |
-| [Biosemantic graph transfer learning for cross-patient cell type annotation and cell–cell interaction analysis in tumor single-cell RNA sequencing](https://doi.org/10.1093/bib/bbag587) | 2026 | Briefings in Bioinformatics | B | — | Metadata verified | metadata_api |
-| [Cluster-based domain adaptation: toward fine-grained similarity-aware graph transfer learning](https://doi.org/10.1007/s10115-026-02869-0) | 2026 | Knowledge and Information Systems | B | — | Metadata verified | metadata_api |
-| [DMLG: Dynamic multi-scale logarithmic graph learning for continuous sign language recognition](https://doi.org/10.1016/j.patcog.2026.115450) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |

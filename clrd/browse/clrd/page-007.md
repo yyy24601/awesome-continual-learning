@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Grow and Merge: A Unified Framework for Continuous Categories Discovery](https://proceedings.neurips.cc/paper_files/paper/2022/hash/afe37ac3ce109cd33a23a6b3ed0cfc21-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Improving Task-free Continual Learning by Distributionally Robust Memory Evolution](https://proceedings.mlr.press/v162/wang22v.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Incremental Few-Shot Semantic Segmentation via Embedding Adaptive-Update and Hyper-class Representation](https://doi.org/10.1145/3503161.3548218) | 2022 | ACM MM | A | A&#42; | Metadata verified | curated_label |
 | [Incremental Learning in Semantic Segmentation from Image Labels](https://openaccess.thecvf.com/content/CVPR2022/html/Cermelli_Incremental_Learning_in_Semantic_Segmentation_From_Image_Labels_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -146,7 +147,7 @@
 | [Few-Shot and Continual Learning with Attentive Independent Mechanisms](https://openaccess.thecvf.com/content/ICCV2021/html/Lee_Few-Shot_and_Continual_Learning_With_Attentive_Independent_Mechanisms_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Few-Shot Class-Incremental Learning via Relation Knowledge Distillation](https://doi.org/10.1609/aaai.v35i2.16213) | 2021 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [Few-Shot Incremental Learning with Continually Evolved Classifiers](https://openaccess.thecvf.com/content/CVPR2021/html/Zhang_Few-Shot_Incremental_Learning_With_Continually_Evolved_Classifiers_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Few-Shot Lifelong Learning](https://arxiv.org/abs/2103.00991) | 2021 | AAAI | A | A&#42; | Metadata verified | curated_label |
+| [Few-Shot Lifelong Learning](https://doi.org/10.1609/aaai.v35i3.16334) | 2021 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Flattening sharpness for dynamic gradient projection memory benefits continual learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/9b16759a62899465ab21e2e79d2ef75c-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Formalizing the Generalization-Forgetting Trade-off in Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/901797aebf0b23ecbab534d61ad33bb1-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Generalized and Incremental Few-Shot Learning by Explicit Learning and Calibration without Forgetting](https://openaccess.thecvf.com/content/ICCV2021/html/Kukleva_Generalized_and_Incremental_Few-Shot_Learning_by_Explicit_Learning_and_Calibration_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Towards Open World Object Detection](https://openaccess.thecvf.com/content/CVPR2021/html/Joseph_Towards_Open_World_Object_Detection_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [TrafficStream: A Streaming Traffic Flow Forecasting Framework Based on Graph Neural Networks and Continual Learning](https://arxiv.org/abs/2106.06273) | 2021 | IJCAI | B | A&#42; | Metadata verified | curated_label |
 | [Training networks in null space of feature covariance for continual learning](https://openaccess.thecvf.com/content/CVPR2021/html/Wang_Training_Networks_in_Null_Space_of_Feature_Covariance_for_Continual_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Trgp: Trust region gradient projection for continual learning](https://arxiv.org/abs/2202.02931) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |

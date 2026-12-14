@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Graph Neural Network Model for Real-Time Gesture Recognition Based on sEMG Signals](https://doi.org/10.1109/embc53108.2024.10781990) | 2024 | 46th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC) | — | — | Metadata verified | metadata_api |
 | [Dynamic Graph Information Bottleneck](https://arxiv.org/abs/2402.06716) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Graph Transformer with Correlated Spatial-Temporal Positional Encoding](https://arxiv.org/abs/2407.16959) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphPI: Efficient Protein Inference with Graph Neural Networks](https://doi.org/10.1021/acs.jproteome.3c00845) | 2024 | Journal of Proteome Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -78,11 +79,10 @@
 | [Temporal Knowledge Graph Reasoning Based on Evolutional Representation Learning](https://arxiv.org/abs/2104.10353) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TIE: A Framework for Embedding-based Incremental Temporal Knowledge Graph Completion](https://arxiv.org/abs/2104.08419) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Robust Graph Contrastive Learning](https://arxiv.org/abs/2102.13085) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero-shot Node Classification with Decomposed Graph Prototype Network](https://doi.org/10.1145/3447548.3467230) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero-shot Node Classification with Decomposed Graph Prototype Network](https://doi.org/10.1145/3447548.3467230) | 2021 | Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery &amp;amp; Data Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Alleviating the Inconsistency Problem of Applying Graph Neural Network to Fraud Detection](https://doi.org/10.1145/3397271.3401253) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AM-GCN: Adaptive Multi-channel Graph Convolutional Networks](https://doi.org/10.1145/3394486.3403177) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAGNN: Cluster-Aware Graph Neural Networks for Unsupervised Graph Representation Learning](https://arxiv.org/abs/2009.01674) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CODE: Contrastive Pre-training with Adversarial Fine-tuning for Zero-shot Expert Linking](https://arxiv.org/abs/2012.11336) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Connecting the Dots: Multivariate Time Series Forecasting with Graph Neural Networks](https://arxiv.org/abs/2005.11650) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive and Generative Graph Convolutional Networks for Graph-based Semi-Supervised Learning](https://arxiv.org/abs/2009.07111) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Self-supervised Learning for Graph Classification](https://arxiv.org/abs/2009.05923) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

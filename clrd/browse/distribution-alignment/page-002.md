@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Cognitive Distribution and Behavior-Consistent Framework for Black-Box Attacks on Recommender Systems](https://arxiv.org/abs/2602.10633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Collaborative Multi-Modality Interaction for VLA-based End-to-End Autonomous Driving](https://arxiv.org/abs/2608.20890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A combinatorial Approach to $α$-Ricci and Lin-Lu-Yau Ricci curvatures on Graphs](https://arxiv.org/abs/2606.24261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Comparative Analysis of CT Degradation for LDCT Nodule Classification using Radiomics](https://arxiv.org/abs/2605.12164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Controllability Gramain Shaping with LMI Constraints under Bures--Wasserstein Distance](https://arxiv.org/abs/2608.19754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -14,13 +16,11 @@
 | [Adapted Optimal Transport between Filtered Gaussian Processes](https://arxiv.org/abs/2604.22159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapted Wasserstein Barycenters of Gaussian Processes](https://arxiv.org/abs/2604.22453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adapted Wasserstein Distance for Credit Risk: Rating Information and Model-Transfer Hedging](https://arxiv.org/abs/2611.18677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Addressing Spatial Indistinguishability in Spatiotemporal Prediction via Optimal Transport-Guided Masking](https://arxiv.org/abs/2609.35021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A dictionary learning framework for graphs via filters and optimal transport](https://arxiv.org/abs/2609.05919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A discrete Benamou-Brenier formulation of Optimal Transport on graphs](https://arxiv.org/abs/2601.04193) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A discrete Benamou-Brenier formulation of Optimal Transport on graphs](https://doi.org/10.1109/isit62367.2026.11653843) | 2026 | IEEE International Symposium on Information Theory (ISIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Discrete Cumulative Distribution Transform via Optimal Transport](https://arxiv.org/abs/2606.12131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Discrete Radon Transform Based on the Area of Cube-Plane Intersection](https://arxiv.org/abs/2603.13503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Distributed Accelerated Preconditioned ADMM for Solving Quadratically Regularized Optimal Transport on Bipartite Graphs](https://arxiv.org/abs/2610.09512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Distribution Matching Approach to Neural Piano Transcription with Optimal Transport](https://arxiv.org/abs/2605.17405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Admissibility Alignment](https://arxiv.org/abs/2601.01816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advances in Neural Optimal Transport](https://arxiv.org/abs/2612.12713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdvDyn: An Emissivity-based Physical Adversarial Patch for Dynamic Infrared Attack](https://arxiv.org/abs/2610.22434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

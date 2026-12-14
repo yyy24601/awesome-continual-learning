@@ -12,6 +12,7 @@
 | [ADEPT: Continual Pretraining via Adaptive Expansion and Dynamic Decoupled Tuning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/f72599679c20c6e59878c075706132f1-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Advancing Analytic Class-Incremental Learning through Vision-Language Calibration](https://proceedings.mlr.press/v306/zhao26ca.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A Faster Path to Continual Learning](https://arxiv.org/abs/2604.11064) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
+| [AFCS: Atomic-Fact-Conditioned Synthesis for Factual Knowledge Pretraining](https://doi.org/10.18653/2026.findings-emnlp.911) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [All-day Multi-scenes Lifelong Vision-and-Language Navigation with Tucker Adaptation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/f37347375d8b54e3203e5d24aeb6c58c-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [ANTIC: Adaptive Neural Temporal In-situ Compressor](https://proceedings.mlr.press/v306/cranganore26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A Parametric Memory Head for Continual Generative Retrieval](https://doi.org/10.1145/3805712.3809725) | 2026 | SIGIR | A | A&#42; | Conflict | metadata_api |
@@ -203,4 +204,3 @@
 | [Temporal Imbalance of Positive and Negative Supervision in Class-Incremental Learning](https://arxiv.org/abs/2603.02280) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [TerraBind: Fast and Accurate Binding Affinity Prediction through Coarse Structural Representations](https://proceedings.mlr.press/v306/rossi26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Test-Time Mixture of World Models for Embodied Agents in Dynamic Environments](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5c6bcabf220f35df0b90f3d1d0ac1ad0-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [The Blind Spot of Adaptation: Quantifying and Mitigating Forgetting in Fine-tuned Driving Models](https://arxiv.org/abs/2604.04857) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |

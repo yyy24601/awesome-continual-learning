@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Trgp: Trust region gradient projection for continual learning](https://arxiv.org/abs/2202.02931) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Unsupervised Model Adaptation for Continual Semantic Segmentation](https://arxiv.org/abs/2009.12518) | 2021 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [Using hindsight to anchor past knowledge in continual learning](https://arxiv.org/abs/2002.08165) | 2021 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [Video Transformer for Deepfake Detection with Incremental Learning](https://arxiv.org/abs/2108.05307) | 2021 | ACM MM | A | A&#42; | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [A Simple Unified Framework for Detecting Out-of-Distribution Samples and Adversarial Attacks](https://proceedings.neurips.cc/paper_files/paper/2018/hash/abdeb6f575ac5c6676b747bca8d09cc2-Abstract.html) | 2018 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Continual Reinforcement Learning with Complex Synapses](https://proceedings.mlr.press/v80/kaplanis18a.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Differentiable Plasticity: Training Plastic Neural Networks with Backpropagation](https://proceedings.mlr.press/v80/miconi18a.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Distractor-aware Siamese Networks for Visual Object Tracking](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Zheng_Zhu_Distractor-aware_Siamese_Networks_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |

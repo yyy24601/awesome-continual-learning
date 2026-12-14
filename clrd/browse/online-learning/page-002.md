@@ -37,6 +37,7 @@
 | [A Complete Recipe for Stochastic Gradient MCMC](https://proceedings.neurips.cc/paper_files/paper/2015/hash/9a4400501febb2a95e79248486a5f6d3-Abstract.html) | 2015 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Adaptive Regularization of Weight Vectors](https://papers.nips.cc/paper/3848-adaptive-regularization-of-weight-vectors.pdf) | Unknown | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
 | [The Relaxed Online Maximum Margin Algorithm](https://papers.nips.cc/paper/1727-the-relaxed-online-maximum-margin-algorithm.pdf) | Unknown | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
+| [Adversarial Imitation Learning with General Function Approximation: Theoretical Analysis and Practical Algorithms](https://doi.org/10.1109/tpami.2026.3657578) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multimodal Online Federated Learning with Modality Missing in Internet of Things](https://doi.org/10.1109/tmc.2025.3608269) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AFANet: Adaptive Frequency-Aware Network for Weakly-Supervised Few-Shot Semantic Segmentation](https://doi.org/10.1109/tmm.2025.3535348) | 2025 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Online Optimization-Based Trajectory Planning Approach for Cooperative Landing Tasks](https://doi.org/10.1109/iros60139.2025.11245920) | 2025 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -54,7 +55,7 @@
 | [A Benchmark Suite for Online Learning of Non-Stationary User Preferences in Recommender Systems](https://arxiv.org/abs/2612.10421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Black-Box Reduction from Regret to Multi-Level Coverage](https://arxiv.org/abs/2611.12059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating structural optimization via EIFEM: a ROM-based preconditioner](https://arxiv.org/abs/2609.20053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Closed-Form CLF-CBF Controller for Whole-Body Continuum Soft Robot Collision Avoidance](https://arxiv.org/abs/2603.19424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Closed-Form CLF-CBF Controller for Whole-Body Continuum Soft Robot Collision Avoidance](https://doi.org/10.1109/robosoft67810.2026.11522868) | 2026 | IEEE 9th International Conference on Soft Robotics (RoboSoft) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A community-based online machine learning platform for predicting rapid decline in kidney function: a nationwide cohort study](https://doi.org/10.1038/s41598-026-65991-7) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [A Comparative Study of Bayesian Contextual Bandits for Real-Time Warehouse Sorter Optimization](https://doi.org/10.1109/icma69663.2026.11647405) | 2026 | IEEE International Conference on Mechatronics and Automation (ICMA) | — | — | Metadata verified | metadata_api |
 | [A Critical Discourse Analysis of Gender Representation in Software Engineering Education Videos on YouTube](https://arxiv.org/abs/2606.18423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -79,10 +80,8 @@
 | [A Decade of Real World English](https://doi.org/10.4324/9781003796626-14) | 2026 | Weaving Local-Global Connections in Education | — | — | Metadata verified | metadata_api |
 | [A Diffusion-Model Subpopulation Digital Twin for Mobile Health Deployment: A Case Study on the HeartSteps Intervention](https://arxiv.org/abs/2607.21403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A domain decomposition online-learning-enhanced nonlinear elimination preconditioner](https://arxiv.org/abs/2607.17723) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adversarial Imitation Learning with General Function Approximation: Theoretical Analysis and Practical Algorithms](https://arxiv.org/abs/2605.01778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarially Batched Online Learning](https://arxiv.org/abs/2611.17500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Dynamical Theory of LoRA in Continual Learning](https://arxiv.org/abs/2609.39367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A feedback control optimizer for online and hardware-aware training of Spiking Neural Networks](https://doi.org/10.1109/nice65350.2025.11065428) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A First-Order Gradient Approach for the Connectivity Optimization of Markov Chains](https://doi.org/10.1109/tac.2025.3601492) | 2026 | IEEE Transactions on Automatic Control | — | — | Metadata verified | metadata_api |
 | [A forward-only scheme for online learning of proposal distributions in particle filters](https://arxiv.org/abs/2601.16089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Further Efficient Algorithm with Best-of-Both-Worlds Guarantees for $m$-Set Semi-Bandit Problem](https://arxiv.org/abs/2603.11764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Cost-Sensitive Online Window Size Selection for Portfolio Management](https://arxiv.org/abs/2609.29887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cost Trade-offs in Matrix Inversion Updates for Streaming Outlier Detection](https://doi.org/10.1016/j.array.2026.100737) | 2026 | Array | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Covariance-Guided Resource Adaptive Learning for Efficient Edge Inference](https://arxiv.org/abs/2603.14577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Band Movable-Antenna Communications under Frequency-Dependent Multipath](https://arxiv.org/abs/2610.33535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

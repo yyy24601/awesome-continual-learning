@@ -6,6 +6,7 @@
 |---|---:|---|---|---|---|---|
 | [Accurate, private, secure, federated U-statistics with higher degree](https://proceedings.mlr.press/v306/sinh26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Adaptive Personalized Federated Learning via Multi-task Averaging of Kernel Mean Embeddings](https://proceedings.mlr.press/v306/fermanian26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [AdFL: In-Browser Federated Learning for Online Advertisement](https://doi.org/10.1609/icwsm.v20i1.42624) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bayesian Network Structural Consensus via Greedy Min-Cut Analysis](https://doi.org/10.1609/aaai.v40i43.41000) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BESplit: Bias-Compensated Split Federated Learning with Evidential Aggregation](https://proceedings.mlr.press/v306/xie26s.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Breaking the Structural Identity: Personalized Federated LoRA Fine-tuning under Rank Heterogeneity](https://doi.org/10.18653/2026.findings-emnlp.608) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -175,6 +176,7 @@
 | [STDLens: Model Hijacking-Resilient Federated Learning for Object Detection](https://openaccess.thecvf.com/content/CVPR2023/html/Chow_STDLens_Model_Hijacking-Resilient_Federated_Learning_for_Object_Detection_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Surrogate Model Extension (SME): A Fast and Accurate Weight Update Attack on Federated Learning](https://proceedings.mlr.press/v202/zhu23m.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [TabLeak: Tabular Data Leakage in Federated Learning](https://proceedings.mlr.press/v202/vero23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Tackling Data Heterogeneity in Federated Learning with Class Prototypes](https://doi.org/10.1609/aaai.v37i6.25891) | 2023 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The Blessing of Heterogeneity in Federated Q-Learning: Linear Speedup and Beyond](https://proceedings.mlr.press/v202/woo23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [The Flan Collection: Designing Data and Methods for Effective Instruction Tuning](https://proceedings.mlr.press/v202/longpre23a.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [The Resource Problem of Using Linear Layer Leakage Attack in Federated Learning](https://openaccess.thecvf.com/content/CVPR2023/html/Zhao_The_Resource_Problem_of_Using_Linear_Layer_Leakage_Attack_in_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [FedNest: Federated Bilevel, Minimax, and Compositional Optimization](https://proceedings.mlr.press/v162/tarzanagh22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [FedNew: A Communication-Efficient and Privacy-Preserving Newton-Type Method for Federated Learning](https://proceedings.mlr.press/v162/elgabli22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [FedNL: Making Newton-Type Methods Applicable to Federated Learning](https://proceedings.mlr.press/v162/safaryan22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [FedScale: Benchmarking Model and System Performance of Federated Learning at Scale](https://proceedings.mlr.press/v162/lai22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [FedVLN: Privacy-preserving Federated Vision-and-Language Navigation](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/6298_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |

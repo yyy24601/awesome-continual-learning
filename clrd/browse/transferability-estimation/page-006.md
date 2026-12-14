@@ -4,18 +4,18 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Sequential Transfer Machine Learning in Networks: Measuring the Impact of Data and Neural Net Similarity on Transferability](https://arxiv.org/abs/2003.13070) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neuromodulated Neural Architectures with Local Error Signals for Memory-Constrained Online Continual Learning](https://arxiv.org/abs/2007.08159) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OpenGAN: Open Set Generative Adversarial Networks](https://arxiv.org/abs/2003.08074) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Random pattern and frequency generation using a photonic reservoir computer with output feedback](https://doi.org/10.1007/s11063-017-9628-0) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ranking and rejecting of pre-trained deep neural networks in transfer learning based on separation index](https://arxiv.org/abs/2012.13717) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Regional Image Perturbation Reduces $L_p$ Norms of Adversarial Examples While Maintaining Model-to-model Transferability](https://arxiv.org/abs/2007.03198) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SimEx: Express Prediction of Inter-dataset Similarity by a Fleet of Autoencoders](https://arxiv.org/abs/2001.04893) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Small Signal Analysis of SQUID Direct Readout Schemes](https://doi.org/10.1016/j.physc.2019.1353590) | 2020 | Physica C: Superconductivity and its Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Task-similarity Aware Meta-learning through Nonparametric Kernel Regression](https://arxiv.org/abs/2006.07212) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The curious case of developmental BERTology: On sparsity, transfer learning, generalization and the brain](https://arxiv.org/abs/2007.03774) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Three-dimensional convolutional neural network (3D-CNN) for heterogeneous material homogenization](https://arxiv.org/abs/2002.07600) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Three-dimensional convolutional neural network (3D-CNN) for heterogeneous material homogenization](https://doi.org/10.1016/j.commatsci.2020.109850) | 2020 | Computational Materials Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transferable Universal Adversarial Perturbations Using Generative Models](https://arxiv.org/abs/2010.14919) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transferring and Regularizing Prediction for Semantic Segmentation](https://arxiv.org/abs/2006.06570) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transformers as Soft Reasoners over Language](https://arxiv.org/abs/2002.05867) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Understanding the Automated Parameter Optimization on Transfer Learning for CPDP: An Empirical Study](https://arxiv.org/abs/2002.03148) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unsupervised Paraphrasing with Pretrained Language Models](https://arxiv.org/abs/2010.12885) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Warm Starting CMA-ES for Hyperparameter Optimization](https://arxiv.org/abs/2012.06932) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [What does it mean to be language-agnostic? Probing multilingual sentence encoders for typological properties](https://arxiv.org/abs/2009.12862) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Word2Vec: Optimal Hyper-Parameters and Their Impact on NLP Downstream Tasks](https://arxiv.org/abs/2003.11645) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Similarity Analysis for Efficient Task Taxonomy &amp; Transfer Learning](https://arxiv.org/abs/1904.11740) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

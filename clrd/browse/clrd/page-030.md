@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bias Mitigating Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2402.00481) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [BiasPruner: Debiased Continual Learning for Medical Image Classification](https://arxiv.org/abs/2407.08609) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Bilingual Adaptation of Monolingual Foundation Models](https://arxiv.org/abs/2407.12869) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [BioMamba: Domain-Adaptive Biomedical Language Models](https://arxiv.org/abs/2408.02600) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [BLADE: Enhancing Black-box Large Language Models with Small Domain-Specific Models](https://arxiv.org/abs/2403.18365) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [E-CGL: An Efficient Continual Graph Learner](https://arxiv.org/abs/2408.09350) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [eCIL-MU: Embedding based Class Incremental Learning and Machine Unlearning](https://arxiv.org/abs/2401.02457) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [EdgeSync: Faster Edge-model Updating via Adaptive Continuous Learning for Video Data Drift](https://arxiv.org/abs/2406.03001) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Effective Prompt Pool Learning for Continual Category Discovery](https://arxiv.org/abs/2407.19001) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [Efficient Continual Pre-training by Mitigating the Stability Gap](https://arxiv.org/abs/2406.14833) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

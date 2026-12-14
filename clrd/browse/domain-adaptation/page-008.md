@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Unsupervised Domain Adaptation for Sim-to-Real Object Pose Estimation with Contrastive Alignment and Pseudo-Label Refinement](https://arxiv.org/abs/2606.21287) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Domain Adaptation for Symbol Spotting in Historical Encrypted Manuscripts](https://arxiv.org/abs/2609.07159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Domain Adaptation with SAM-RefiSeR for Enhanced Brain Tumor Segmentation](https://arxiv.org/abs/2601.06882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Domain Adaptation With Source Data for Estimating Occupancy and Recognizing Activities in Smart Buildings](https://doi.org/10.1109/tai.2025.3569517) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | metadata_api |
@@ -82,6 +81,7 @@
 | [A Contrastive Learning-Guided Confident Meta-learning for Zero Shot Anomaly Detection](https://arxiv.org/abs/2508.17827) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Acquisition of interpretable domain information during brain MR image harmonization for content-based image retrieval](https://arxiv.org/abs/2510.14535) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cross-Domain Few-Shot Learning Method Based on Domain Knowledge Mapping](https://arxiv.org/abs/2504.06608) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A cross-process welding penetration status prediction algorithm based on unsupervised domain adaptation in laser and TIG welding](https://doi.org/10.1016/j.jmapro.2025.10.101) | 2025 | Journal of Manufacturing Processes | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Active Domain Adaptation for mmWave-based HAR via Renyi Entropy-based Uncertainty Estimation](https://arxiv.org/abs/2511.04219) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active Learning Methods for Efficient Data Utilization and Model Performance Enhancement](https://arxiv.org/abs/2504.16136) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active transfer learning for structural health monitoring](https://doi.org/10.1016/j.ymssp.2025.113260) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
