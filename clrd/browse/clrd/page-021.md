@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Unified Gradient Projection: Language-Balanced Continual Learning for Multilingual Low-Resource ASR](https://arxiv.org/abs/2607.11163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [UniMem: Complementary Episodic-to-Parametric Memory for Boundary-Agnostic Task Streams](https://arxiv.org/abs/2607.26017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Unipolar Neuron Networks Trained by Recirculation for Reward-Based Continual Learning](https://arxiv.org/abs/2611.14153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [UniSkill: Learning Actor-Aligned Skill Proposals for an Evolving Policy](https://arxiv.org/abs/2610.10164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [UNIT: Unleash Large Language Models Potential for Graph Continual Learning](https://arxiv.org/abs/2607.10159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +202,5 @@
 | [A Large-scale Benchmark on Geological Fault Delineation Models: Domain Shift, Training Dynamics, Generalizability, Evaluation and Inferential Behavior](https://arxiv.org/abs/2505.08585) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ALAS: Autonomous Learning Agent for Self-Updating Language Models](https://arxiv.org/abs/2508.15805) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Alchemist: Towards the Design of Efficient Online Continual Learning System](https://arxiv.org/abs/2503.01066) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [AL-GNN: Privacy-Preserving and Replay-Free Continual Graph Learning via Analytic Learning](https://arxiv.org/abs/2512.18295) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Lightweight Framework for Trigger-Guided LoRA-Based Self-Adaptation in LLMs](https://arxiv.org/abs/2509.05385) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

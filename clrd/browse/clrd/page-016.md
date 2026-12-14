@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [InduceKV: Fixed-Footprint Continual Adaptation of Multimodal LLMs via Inducing KV Memories](https://arxiv.org/abs/2607.02010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [IndustryForge-27B: A Domain-Enhanced Multimodal Foundation Model for Industrial CAD](https://arxiv.org/abs/2607.28050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Inference-Time Prior Adaptation for Imbalanced Data Streams under Concept Drift](https://arxiv.org/abs/2610.33126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [InfiMed2: Medical MLLMs from Heterogeneous Evidence and Stability-Aware Explanatory Supervision](https://arxiv.org/abs/2609.34798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [InfoDense: Density-Aware Regional Decisive Replay for Memory-Efficient Incremental Face Forgery Detection](https://arxiv.org/abs/2607.16873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +202,5 @@
 | [Maximizing Capacity Utilization of LoRA Adapters for Mitigating the Learning-Forgetting Trade-off](https://arxiv.org/abs/2611.17191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Max-Window Scale Estimation for Near-Lossless HiF8 W8A8 Quantization-Aware Training](https://arxiv.org/abs/2605.26189) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MCLC-NET: Multimodal Continual Learning for Leaf Counting](https://arxiv.org/abs/2609.18129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Measure Learning at Steady State: A BIRD-SQL Formula 1 Case Study](https://arxiv.org/abs/2609.31640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Measuring the Value of World-Model Updates: A Counterfactual Utility Protocol for Continual Adaptation](https://arxiv.org/abs/2609.10954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

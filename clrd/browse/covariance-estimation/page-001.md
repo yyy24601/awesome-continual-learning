@@ -111,7 +111,7 @@
 | [Construction of Optimization Models and Empirical Testing for Multi-Asset Allocation in Quantitative Portfolio Management](https://doi.org/10.70267/fer.v3n6.4256) | 2026 | Financial Economics Research | — | — | Metadata verified | metadata_api |
 | [Control-Ready Uncertainty for Trajectory Diffusion](https://arxiv.org/abs/2610.12431) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convex Reparameterization and Self-Concordant Algorithms for Multivariate Regression with Covariance Estimation](https://arxiv.org/abs/2608.18441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cosmological Constraints from Bias-Robust Wavelet Scattering Statistics for Stage-IV Galaxy Surveys](https://arxiv.org/abs/2605.27087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cosmological Constraints from Bias-Robust Wavelet Scattering Statistics for Stage-IV Galaxy Surveys](https://doi.org/10.1103/zt47-1fm8) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Covariance-adapting algorithm for semi-bandits with application to sparse rewards](https://arxiv.org/abs/2604.13738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance estimation for derivatives of functional data using an additive penalty in P-splines](https://arxiv.org/abs/2602.20029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Covariance shrinkage for cosmological inference with Sellentin-Heavens-type likelihoods](https://arxiv.org/abs/2606.18446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

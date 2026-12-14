@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On the Adversarial Vulnerabilities of Transfer Learning in Remote Sensing](https://doi.org/10.1109/tgrs.2025.3614488) | 2025 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Bidirectional Brain Image Translation using Transfer Learning from Generic Pre-trained Models](https://doi.org/10.1016/j.cviu.2024.104100) | 2024 | Computer Vision and Image Understanding | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adversarial Teacher-Student Learning for Unsupervised Domain Adaptation](https://doi.org/10.1109/icassp.2018.8461682) | 2018 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Convolutional Neural Networks for Medical Image Analysis: Full Training or Fine Tuning?](https://doi.org/10.1109/tmi.2016.2535302) | 2016 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Beyond Humans: Multispecies Animal Face Recognition Using Transfer Learning](https://doi.org/10.1016/j.imavis.2026.106279) | 2027 | Image and Vision Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Data Efficiency Study of Synthetic Fog for Object Detection Using the Clear2Fog Pipeline](https://doi.org/10.1016/j.neucom.2026.134798) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [Adopting State-of-the-Art Pretrained Audio Representations for Music Recommender Systems](https://doi.org/10.1145/3808222) | 2026 | ACM Transactions on Recommender Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Priority-Aware Dual-Channel Feature Fusion Method for Urban Rail Service Traffic Classification](https://doi.org/10.1007/s10489-026-07560-z) | 2026 | Applied Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [Bridging Data Gaps in Structural Fragility Modeling through Transfer Learning: Methodology and Case Studies](https://arxiv.org/abs/2606.18567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Structured Knowledge and Data: A Unified Framework with Finance Applications](https://arxiv.org/abs/2604.00987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Textual Profiles and Latent User Embeddings for Personalization](https://arxiv.org/abs/2605.06981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging the Synthetic-to-Real Gap for Few-Shot Cryo-ET Classification](https://arxiv.org/abs/2609.14097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BruNet: A Cross-Domain Transfer Framework for Bruise Segmentation](https://arxiv.org/abs/2609.11463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Budgeted Subset Selection with a Transferable Learned Value Model](https://arxiv.org/abs/2611.27751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Budget-Xfer: Budget-Constrained Source Language Selection for Cross-Lingual Transfer to African Languages](https://arxiv.org/abs/2603.27651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building2Building: A Large Scale Benchmark for Generalizable Real-World Reinforcement Learning](https://arxiv.org/abs/2607.16534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

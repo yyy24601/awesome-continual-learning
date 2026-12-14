@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Augmentation-Free Graph Contrastive Learning of Invariant-Discriminative Representations](https://doi.org/10.1109/tnnls.2023.3248871) | 2024 | TNNLS | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multimodal Information Bottleneck for Deep Reinforcement Learning with Multiple Sensors](https://doi.org/10.1016/j.neunet.2024.106347) | 2024 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Accelerated Intravascular Ultrasound Imaging using Deep Reinforcement Learning](https://doi.org/10.1109/icassp43922.2022.9746591) | 2022 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Compressed Hierarchical Representations for Multi-Task Learning and Task Clustering](https://doi.org/10.1109/ijcnn55064.2022.9892342) | 2022 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HRel: Filter Pruning based on High Relevance between Activation Maps and Class Labels](https://doi.org/10.1016/j.neunet.2021.12.017) | 2022 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -70,12 +72,10 @@
 | [Comparing Latent Concept Formation in State Space Models and Transformers via Sparse Autoencoders](https://arxiv.org/abs/2609.24440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Complexity and Entropy Trade-offs in Deep Neural Network Representations](https://doi.org/10.5281/zenodo.22698615) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Consommé: Conditioned Token Merging for Split Inference](https://arxiv.org/abs/2610.32794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constrained Hebbian Learning Supports Efficient Representational Allocation under Structural Constraints](https://arxiv.org/abs/2607.16027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Constrained Hebbian Learning Supports Efficient Representational Allocation under Structural Constraints](https://doi.org/10.3389/fncom.2026.1825378) | 2026 | Frontiers in Computational Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Continuity of Invariants: The Stability Deficit Principle and Emergence in Complex Systems](https://doi.org/10.5281/zenodo.24851417) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Controllable Singing Style Conversion with Boundary-Aware Information Bottleneck](https://arxiv.org/abs/2604.05526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cosine Misleads: Auxiliary Losses Reshape Vision Language Models, Not Their Latents](https://arxiv.org/abs/2606.05753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coupled Diffusion-Encoder Models for Reconstruction of Flow Fields](https://arxiv.org/abs/2601.07946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CRAFT: Adapting VLA Models to Contact-rich Manipulation via Force-aware Curriculum Fine-tuning](https://arxiv.org/abs/2602.12532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Modal Memory Compression for Efficient Multi-Agent Debate](https://arxiv.org/abs/2602.00454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Session Threats in AI Agents: Benchmark, Evaluation, and Algorithms](https://arxiv.org/abs/2604.21131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cycle-Consistent Search: Question Reconstructability as a Proxy Reward for Search Agent Training](https://arxiv.org/abs/2604.12967) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

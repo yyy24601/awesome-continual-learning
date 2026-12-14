@@ -4,11 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DAIT: Distillation from Vision-Language Models to Lightweight Classifiers with Adaptive Intermediate Teacher Transfer](https://arxiv.org/abs/2603.15166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DALM: A Domain-Algebraic Language Model via Three-Phase Structured Generation](https://arxiv.org/abs/2604.15593) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DARK: Diagonal-Anchored Repulsive Knowledge Distillation for Vision-Language Models under Extreme Compression](https://arxiv.org/abs/2603.05421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven Video Codec with Implicit Neural Representations](https://arxiv.org/abs/2607.15298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAVSS: Distilled Audio-Visual State Space Models](https://arxiv.org/abs/2608.19523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Debias-SparseGPT: Bias-Aware Pruning for Large Language Models](https://arxiv.org/abs/2609.02496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DecepGPT: Schema-Driven Deception Detection with Multicultural Datasets and Robust Multimodal Learning](https://arxiv.org/abs/2603.23916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoder-based Sense Knowledge Distillation](https://arxiv.org/abs/2602.22351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoder-Free Distillation for Quantized Image Restoration](https://arxiv.org/abs/2603.09624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Differentially Private Federated Proximal Optimization Framework for Customer Churn Prediction in Heterogeneous Federated Telecom Networks](https://arxiv.org/abs/2609.12470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ADP-FL-MedSeg: Adaptive Differential Privacy for Federated Medical Segmentation Across Diverse Modalities](https://doi.org/10.1117/12.3075111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Drift Stable Quantum Federated Learning for Intelligent Services](https://arxiv.org/abs/2607.21647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AEGIS: Attention-Embedding Gradient Isolation Shield - Triple-Channel Gradient Masking for Privacy-Preserving Federated LLM Fine-Tuning](https://arxiv.org/abs/2608.19534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aegis: Generative Gradient Masking for Privacy-Preserving Medical Federated Learning](https://arxiv.org/abs/2609.38339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A False Sense of Security: How FLAME Collapses into a Biased Update-Norm Filter](https://arxiv.org/abs/2612.12487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Federated Artificial Intelligence Framework for Optimizing Pancreatic Cancer Treatment - Strategy Update](https://arxiv.org/abs/2609.24718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Federated Learning-Based Adaptive Zero-Trust Archi-tecture for Next-Generation Enterprise Networks](https://doi.org/10.5281/zenodo.25044964) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [A Federated Learning Framework for Privacy-Preserving Oral Cancer Screening on Smartphones](https://arxiv.org/abs/2608.19462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A federated learning framework with knowledge graph and temporal transformer for early sepsis prediction in multi-center ICUs](https://doi.org/10.1117/12.3112012) | 2026 | Second International Conference on Biomedical Engineering and Medical Devices (ICBEMD ) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Federated, Segmentation-First Pipeline for Predicting Response to Neoadjuvant Chemotherapy in Breast Cancer Across Spanish Hospitals](https://arxiv.org/abs/2612.04033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Coherence-Aware Over-the-Air Distributed Learning under Heterogeneous Link Impairments](https://doi.org/10.1109/jsait.2026.3672794) | 2026 | IEEE Journal on Selected Areas in Information Theory | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CollabBank: Compact Collaborative Memory for Accurate Federated Recommendation](https://arxiv.org/abs/2611.40811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Collaborative Synthetic Data for Privacy-Preserving Financial Fraud Detection Across Organizational Silos](https://arxiv.org/abs/2609.33754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Collaborative Synthetic Data Generation for Knowledge Transfer in Federated Learning](https://arxiv.org/abs/2607.07565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Collaborative System Failure Prognostics via Federated Longitudinal-Survival Modeling](https://doi.org/10.1002/qre.70542) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
-| [Collate: Collaborative Neural Network Learning for Latency-Critical Edge Systems](https://doi.org/10.1109/iccd56317.2022.00097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Collective Grid: Privacy-Preserved Multi-Operator Energy Sharing Optimization via Federated Energy Prediction](https://arxiv.org/abs/2603.14606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Color Matters: Trigger Color Affects Success in Federated Backdoor Attacks](https://arxiv.org/abs/2606.25858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoM$^3$eT: A foundation model for medical image analysis through federated, multidimensional context integration](https://arxiv.org/abs/2608.16268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Combining Homomorphic Encryption and Differential Privacy in Federated Learning for Model Inspection and Availability](https://arxiv.org/abs/2610.01650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Commons-Governed Artificial Intelligence: A Taxonomy of Collective Governance](https://arxiv.org/abs/2606.15466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

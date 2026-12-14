@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [BioClinical ModernBERT: A State-of-the-Art Long-Context Encoder for Biomedical and Clinical NLP](https://arxiv.org/abs/2506.10896) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Biomed-DPT: Dual Modality Prompt Tuning for Biomedical Vision-Language Models](https://arxiv.org/abs/2505.05189) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Black-Box Time-Series Domain Adaptation via Cross-Prompt Foundation Models](https://arxiv.org/abs/2510.00487) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BlendCLIP: Bridging Synthetic and Real Domains for Zero-Shot 3D Object Classification with Multimodal Pretraining](https://arxiv.org/abs/2510.18244) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -90,6 +89,7 @@
 | [CropCraft: Procedural Agricultural World Generation and Synthetic Data for Crop-Weed Semantic Segmentation](https://arxiv.org/abs/2511.02417) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Attribute Alignment with CLIP: A Rehearsal-Free Approach for Class-Incremental Unsupervised Domain Adaptation](https://arxiv.org/abs/2509.11264) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Conditional Diffusion Models for Time Series Imputation](https://arxiv.org/abs/2506.12412) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Domain Data Selection and Augmentation for Automatic Compliance Detection](https://doi.org/10.1109/bigdata66926.2025.11401435) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Domain Few-Shot Segmentation via Ordinary Differential Equations over Time Intervals](https://arxiv.org/abs/2509.01299) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-domain Hyperspectral Image Classification based on Bi-directional Domain Adaptation](https://doi.org/10.1109/tcsvt.2025.3586282) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Multi-Person Human Activity Recognition via Near-Field Wi-Fi Sensing](https://arxiv.org/abs/2510.17816) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

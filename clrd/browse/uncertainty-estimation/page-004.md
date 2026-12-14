@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cooperative contextual MARL for adaptive context selection and uncertainty calibration in station-level EV load forecasting](https://doi.org/10.1016/j.apenergy.2026.129512) | 2026 | Applied Energy | — | — | Metadata verified | metadata_api |
 | [Co-optimization for Adaptive Conformal Prediction](https://arxiv.org/abs/2603.01719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coordinate Singularities Break Conformal Coverage for Gaze and Head Pose](https://arxiv.org/abs/2607.02565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoRE: Consensus Rewards via Equilibrium for Test-Time Reinforcement Learning](https://arxiv.org/abs/2608.09324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -26,7 +27,6 @@
 | [CRUISE: Vision-Language Model-Guided Uncertainty-Aware Cross-Modal Sensor Fusion for Robust Autonomous Driving](https://arxiv.org/abs/2608.09202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving](https://arxiv.org/abs/2612.07204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CS-WCP: Robust Conformal Sets for LLM-Judge Traffic Shifts with Uncertain Group Proportions](https://arxiv.org/abs/2609.27955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CURA: Clinical Uncertainty Risk Alignment for Language Model-Based Risk Prediction](https://arxiv.org/abs/2604.14651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CutisAI: Deep Learning Framework for Automated Dermatology and Cancer Screening](https://arxiv.org/abs/2601.02562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cycle-Consistent and Uncertainty-Aware Neural Surrogates for Tokamak Edge Plasmas](https://arxiv.org/abs/2607.21407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DANCE: Doubly Adaptive Neighborhood Conformal Estimation](https://arxiv.org/abs/2602.20652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -35,7 +35,7 @@
 | [Data-driven characterization of spatiotemporal chaos using ensemble reservoir computing](https://arxiv.org/abs/2604.12809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Driven Priors for Uncertainty-Aware Risk Prediction of Clinical Deterioration using Multimodal Data](https://arxiv.org/abs/2603.08459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven stochastic reduced-order modeling of parametrized dynamical systems](https://arxiv.org/abs/2601.10690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-Driven Stochastic VRP: Integration of Forecast Duration into Optimization for Utility Workforce Management](https://arxiv.org/abs/2601.07514) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Data-Driven Stochastic VRP: Integration of Forecast Duration into Optimization for Utility Workforce Management](https://doi.org/10.1016/j.ejco.2026.100132) | 2026 | EURO Journal on Computational Optimization | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DeALR: Decoupled Audio-Latent Optimization with Acoustic Backtracking for Test-Time Reasoning](https://arxiv.org/abs/2611.15439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Debiased Machine Learning for Conformal Prediction of Counterfactual Outcomes Under Runtime Confounding](https://arxiv.org/abs/2604.03772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decision-Aligned Evaluation of Uncertainty Quantification](https://arxiv.org/abs/2606.26990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

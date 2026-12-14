@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Modular Agentic Framework for Synthetically Constrained Multi-Objective Hit-to-Lead Optimization](https://arxiv.org/abs/2608.11483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Modular, Microservices-Based Digital Twin Architecture for Positive Energy Districts: Integrating Cadastral Data, Energy Simulations, and Unreal Engine 3D Visualization](https://doi.org/10.3390/land15122422) | 2026 | Land | — | — | Metadata verified | metadata_api |
 | [A Multi-Agent System for Motor Design Optimization via an FEA-AI Hybrid Approach](https://arxiv.org/abs/2606.09037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multi-Objective Optimization Approach for Sustainable AI-Driven Entrepreneurship in Resilient Economies](https://arxiv.org/abs/2603.08692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -105,7 +106,7 @@
 | [Constraint-Aware Generative Re-ranking for Multi-Objective Optimization in Advertising Feeds](https://arxiv.org/abs/2603.04227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Context-Aware Disentanglement for Cross-Domain Sequential Recommendation: A Causal View](https://arxiv.org/abs/2604.07992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contextual Multi-Objective Optimization: Rethinking Objectives in Frontier AI Systems](https://arxiv.org/abs/2605.03900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Continuous Autonomous Refactoring: A Research Roadmap for AI-Driven Code Quality Maintenance](https://arxiv.org/abs/2609.01236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Continuous Autonomous Refactoring: A Research Roadmap for AI-Driven Code Quality Maintenance](https://doi.org/10.1109/icsme67971.2026.00079) | 2026 | IEEE International Conference on Software Maintenance and Evolution (ICSME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Continuous-Discrete Dual-Domain Co-Design for Optimized Digital Control of Power Converters](https://arxiv.org/abs/2611.05910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrastive Influence Score for Improving Midtraining on Multimodal Understanding](https://arxiv.org/abs/2612.11048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convergence of high-index saddle dynamics for degenerate saddle points on critical manifolds](https://arxiv.org/abs/2602.01883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -114,7 +115,7 @@
 | [Cost-Aware Uplink MPQUIC Scheduling via Multi-Objective Bayesian Optimization](https://arxiv.org/abs/2607.18444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Counterfactual Reasoning for Robust Visual Question Answering](https://doi.org/10.1016/j.procs.2026.09.191) | 2026 | Procedia Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CRT-HMAR: Causal Requirement Tracing-Guided Hierarchical Multi-Agent Regulation for Open-Task-Aware Infrared-Visible Image Fusion](https://arxiv.org/abs/2610.09330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CURE:Circuit-Aware Unlearning for LLM-based Recommendation](https://arxiv.org/abs/2604.04982) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CURE:Circuit-Aware Unlearning for LLM-based Recommendation](https://doi.org/10.1145/3799682.3840564) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Current Status and Future Prospects of Flexible Sensing Materials](https://doi.org/10.54097/cs6rt644) | 2026 | Highlights in Science Engineering and Technology | — | — | Metadata verified | metadata_api |
 | [Curvature-Equilibrated Policy Optimization for Deep Reinforcement Learning](https://arxiv.org/abs/2611.31680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CV-QAOA: Efficient Low-Depth Quantum Optimization of Continuous Variables](https://arxiv.org/abs/2610.06815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -124,7 +125,6 @@
 | [Data-Driven Design Optimization of Streaming-Potential-Mediated Electrokinetic Transport of Viscoelastic Fluids in Microchannels](https://arxiv.org/abs/2608.29939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-driven multi-objective optimization for alloy recycling using factorization machines and quantum annealing](https://arxiv.org/abs/2607.03208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DAVE: A Decoupled Audio-Visual Enhancement Framework for Real-World Speech Separation](https://arxiv.org/abs/2608.09288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DDQN-MLP: An Explainable and Adversarially Robust DRL-Guided Adaptive Learning Framework for Ransomware Detection](https://arxiv.org/abs/2609.20314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralized collaborative continual learning: A multi-objective minimization-based technique](https://arxiv.org/abs/2610.10882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decision Variable Analysis-Guided Differentiated Fuzzy Search for Large-Scale Multi-Objective Optimization](https://arxiv.org/abs/2607.16723) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deconstructing Multi-Task Active Learning: The Paradox of Gradient Conflict and Orthogonal Decomposition](https://arxiv.org/abs/2610.23623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

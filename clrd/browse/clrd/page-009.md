@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Policy Consolidation for Continual Reinforcement Learning](https://proceedings.mlr.press/v97/kaplanis19a.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Practical Deep Learning with Bayesian Principles](https://proceedings.neurips.cc/paper_files/paper/2019/hash/b53477c2821c1bf0da5d40e57b870d35-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Progressive Augmentation of GANs](https://proceedings.neurips.cc/paper_files/paper/2019/hash/2e2c080d5490760af59d0baf5acbb84e-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Psycholinguistics meets Continual Learning: Measuring Catastrophic Forgetting in Visual Question Answering](https://arxiv.org/abs/1906.04229) | 2019 | ACL | A | A&#42; | Metadata verified | curated_label |
+| [Rates of Convergence for Sparse Variational Gaussian Process Regression](https://proceedings.mlr.press/v97/burt19a.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Reconciling meta-learning and continual learning with online mixtures of tasks](https://proceedings.neurips.cc/paper_files/paper/2019/hash/7a9a322cbe0d06a98667fdc5160dc6f8-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Reconciling $λ$-Returns with Experience Replay](https://proceedings.neurips.cc/paper_files/paper/2019/hash/9f396fe44e7c05c16873b05ec425cbad-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Scalable recollections for continual lifelong learning](https://arxiv.org/abs/1711.06761) | 2019 | AAAI | A | A&#42; | Metadata verified | curated_label |
+| [Self-supervised GAN: Analysis and Improvement with Multi-class Minimax Game](https://proceedings.neurips.cc/paper_files/paper/2019/hash/d04cb95ba2bea9fd2f0daa8945d70f11-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Superposition of Many Models into One](https://proceedings.neurips.cc/paper_files/paper/2019/hash/4c7a167bb329bd92580a99ce422d6fa6-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Task-Free Continual Learning](https://arxiv.org/abs/1812.03596) | 2019 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Uncertainty-based continual learning with adaptive regularization](https://proceedings.neurips.cc/paper_files/paper/2019/hash/2c3ddf4bf13852db711dd1901fb517fa-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Visualizing the PHATE of Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2019/hash/b4d168b48157c623fbd095b4a565b5bb-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Adaptive Deep Models for Incremental Learning: Considering Capacity Scalability and Sustainability](http://www.lamda.nju.edu.cn/yangy/KDD19.pdf) | 2019 | KDD | — | A&#42; | Candidate | curated_label |
@@ -164,7 +175,9 @@
 | [A Stationary (and Therefore Compatible) Representation is All You Need](https://doi.org/10.1109/tpami.2026.3692279) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CLARE: Scalable Class-Incremental Continual Learning via a Sparsity-Based Framework](https://doi.org/10.5244/c.40.87) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [&#91;CLS&#93; and &#91;EOS&#93; Tokens are not Enough for CLIP-based Class-Incremental Learning](https://doi.org/10.1109/tmm.2026.3755578) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Continual Adaptation for Pacific Indigenous Speech Recognition](https://doi.org/10.21437/interspeech.2026-2215) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CORAL: Scalable Multi-Task Robot Learning via LoRA Experts](https://doi.org/10.1109/iros61738.2026.11777565) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Cross-Sample Relational Fusion: Unifying Domain Generalization and Class-Incremental Learning](https://doi.org/10.1109/tmm.2026.3719832) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Data-Free Class-Incremental Gesture Recognition with Prototype-Guided Pseudo Feature Replay](https://doi.org/10.1109/tip.2026.3671627) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generalizable and Adaptive Continual Learning Framework for AI-generated Image Detection](https://doi.org/10.1109/tmm.2026.3651067) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Incremental Learning of Vision-Language Models via Task Subspace Projection and Dynamic LoRA](https://doi.org/10.1007/s11263-026-03079-5) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -191,16 +204,3 @@
 | [Sparse-FCL: Sparse Federated Continual Learning for Evolving Mobile Edge Computing Environments](https://doi.org/10.1109/tsc.2025.3583174) | 2025 | IEEE Transactions on Services Computing | A | — | Metadata verified | metadata_api |
 | [Unsupervised Video Continual Learning via Non-Parametric Deep Embedded Clustering](https://arxiv.org/abs/2508.21773) | 2025 | BMVC | C | A | Metadata verified | curated_label |
 | [Weight Factorization and Centralization for Continual Learning in Speech Recognition](https://doi.org/10.21437/interspeech.2025-1701) | 2025 | INTERSPEECH | B | A | Metadata verified | curated_label |
-| [Continual Unsupervised Generative Modeling](https://ieeexplore.ieee.org/document/10977656) | 2025 | TPAMI | A | — | Candidate | curated_label |
-| [(ECML-PKDD) ChordPrompt: Orchestrating Cross-Modal Prompt Synergy for Multi-Domain Incremental Learning in CLIP](https://arxiv.org/abs/2506.19608) | 2025 | ECML PKDD | B | A | Conflict | curated_label |
-| [Mutual-pairing Data Augmentation for Fewshot Continual Relation Extraction](https://aclanthology.org/2025.naacl-long.205.pdf) | 2025 | NAACL | B | A | Candidate | curated_label |
-| [On the Robustness of Generative Retrieval Models: An Out-of-Distribution Perspective](https://link.springer.com/chapter/10.1007/978-3-031-88711-6_26) | 2025 | ECIR | C | A | Candidate | curated_label |
-| [Personalized Re-identification through Unsupervised Continual Learning and Parallel Training](https://ieeexplore.ieee.org/document/11246179) | 2025 | IROS | C | A | Candidate | curated_label |
-| [SLIM: Let LLM Learn More and Forget Less with Soft LoRA and Identity Mixture](https://aclanthology.org/2025.naacl-long.246.pdf) | 2025 | NAACL | B | A | Candidate | curated_label |
-| [(TMM) Visual Class Incremental Learning with Textual Priors Guidance based on an Adapted Vision-Language Model](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10897910) | 2025 | TMM | A | — | Candidate | curated_label |
-| [A Comprehensive Survey of Continual Learning: Theory, Method and Application](https://arxiv.org/abs/2302.00487) | 2024 | TPAMI | A | — | Metadata verified | curated_label |
-| [Adapt Your Teacher: Improving Knowledge Distillation for Exemplar-free Continual Learning](https://arxiv.org/abs/2308.09544) | 2024 | WACV | — | A | Metadata verified | curated_label |
-| [A Framework for Elastic Adaptation of User Multiple Intents in Sequential Recommendation](https://doi.org/10.1109/tkde.2024.3354796) | 2024 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | metadata_api |
-| [Age-Aware Data Selection and Aggregator Placement for Timely Federated Continual Learning in Mobile Edge Computing](https://doi.org/10.1109/tc.2023.3333213) | 2024 | IEEE Transactions on Computers | A | — | Metadata verified | metadata_api |
-| [A Parameter-efficient Language Extension Framework for Multilingual ASR](https://doi.org/10.21437/interspeech.2024-1745) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
-| [A Survey on Continual Semantic Segmentation: Theory, Challenge, Method and Application](https://doi.org/10.1109/tpami.2024.3446949) | 2024 | TPAMI | A | — | Metadata verified | metadata_api |

@@ -8,23 +8,23 @@ Browse paper titles, years, venue labels, provisional CCF/ICORE ranks and source
 
 | Topic | Records | Ranked | Formal venue unconfirmed* |
 |---|---:|---:|---:|
-| [Continual Learning](clrd/README.md) | 8,994 | 2,120 | 6,485 |
+| [Continual Learning](clrd/README.md) | 8,994 | 2,135 | 6,460 |
 
 ## RRL
 
 | Topic | Records | Ranked | Formal venue unconfirmed* |
 |---|---:|---:|---:|
-| [Multi Task Learning](multi-task-learning/README.md) | 1,885 | 257 | 1,536 |
+| [Multi Task Learning](multi-task-learning/README.md) | 1,885 | 259 | 1,533 |
 | [Few Shot Learning](few-shot-learning/README.md) | 1,851 | 531 | 988 |
-| [Transfer Learning](transfer-learning/README.md) | 2,282 | 218 | 1,845 |
+| [Transfer Learning](transfer-learning/README.md) | 2,282 | 223 | 1,831 |
 | [Meta Learning](meta-learning/README.md) | 1,980 | 477 | 1,179 |
-| [Domain Adaptation](domain-adaptation/README.md) | 2,871 | 306 | 2,400 |
-| [Federated Learning](federated-learning/README.md) | 3,665 | 367 | 3,065 |
+| [Domain Adaptation](domain-adaptation/README.md) | 2,871 | 311 | 2,388 |
+| [Federated Learning](federated-learning/README.md) | 3,665 | 375 | 3,054 |
 | [Online Learning](online-learning/README.md) | 2,143 | 250 | 1,754 |
-| [Self Supervised Learning](self-supervised-learning/README.md) | 2,696 | 339 | 2,235 |
-| [Reinforcement Learning](reinforcement-learning/README.md) | 2,804 | 413 | 2,182 |
-| [Graph Learning](graph-learning/README.md) | 2,809 | 251 | 2,356 |
-| [Domain Generalization](domain-generalization/README.md) | 1,862 | 242 | 1,538 |
+| [Self Supervised Learning](self-supervised-learning/README.md) | 2,696 | 356 | 2,209 |
+| [Reinforcement Learning](reinforcement-learning/README.md) | 2,804 | 437 | 2,150 |
+| [Graph Learning](graph-learning/README.md) | 2,809 | 256 | 2,340 |
+| [Domain Generalization](domain-generalization/README.md) | 1,862 | 250 | 1,526 |
 
 ## Mechanism
 
@@ -35,15 +35,15 @@ Browse paper titles, years, venue labels, provisional CCF/ICORE ranks and source
 | [Metric Learning](metric-learning/README.md) | 425 | 154 | 189 |
 | [Prototype Learning](prototype-learning/README.md) | 1,058 | 366 | 553 |
 | [Expert Routing](expert-routing/README.md) | 2,118 | 356 | 1,504 |
-| [Model Compression](model-compression/README.md) | 1,623 | 142 | 1,371 |
-| [Uncertainty Estimation](uncertainty-estimation/README.md) | 1,914 | 124 | 1,647 |
+| [Model Compression](model-compression/README.md) | 1,623 | 148 | 1,362 |
+| [Uncertainty Estimation](uncertainty-estimation/README.md) | 1,914 | 133 | 1,625 |
 | [Representation Similarity](representation-similarity/README.md) | 1,127 | 265 | 639 |
-| [Gradient Conflict](gradient-conflict/README.md) | 1,575 | 163 | 1,268 |
-| [Distribution Alignment](distribution-alignment/README.md) | 2,077 | 195 | 1,786 |
-| [Covariance Estimation](covariance-estimation/README.md) | 791 | 42 | 678 |
-| [Model Merging](model-merging/README.md) | 1,244 | 221 | 998 |
+| [Gradient Conflict](gradient-conflict/README.md) | 1,575 | 164 | 1,265 |
+| [Distribution Alignment](distribution-alignment/README.md) | 2,077 | 201 | 1,777 |
+| [Covariance Estimation](covariance-estimation/README.md) | 791 | 42 | 677 |
+| [Model Merging](model-merging/README.md) | 1,244 | 223 | 996 |
 | [Bayesian Learning](bayesian-learning/README.md) | 1,360 | 186 | 1,067 |
-| [Information Theory](information-theory/README.md) | 1,306 | 216 | 1,012 |
-| [Representation Learning](representation-learning/README.md) | 1,997 | 211 | 1,651 |
+| [Information Theory](information-theory/README.md) | 1,306 | 218 | 1,009 |
+| [Representation Learning](representation-learning/README.md) | 1,997 | 217 | 1,640 |
 
 *Includes unknown, arXiv-only and disputed labels. Other venue labels may still be unverified. Year uses confirmed publication year when available, otherwise the original record year; the venue-evidence column distinguishes official proceedings from provisional labels. See source metadata for evidence. CCF and ICORE ranks are 2026 third-party transcription matches, not independently verified official ranks.

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Commutative topological algebras on translation-invariant reproducing kernel Hilbert spaces](https://doi.org/10.1007/s11785-026-02063-8) | 2026 | Complex Analysis and Operator Theory | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Compositional Semantic Communication for Physical AI: Category Theory Meets Game Theory](https://arxiv.org/abs/2607.18115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compositional Zero-Shot Recognition based on Tangent Space Disentanglement for Composite Modulation Signals](https://arxiv.org/abs/2607.13463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compression Precedes, Content Decides: Emergent Misalignment in Reward Models](https://arxiv.org/abs/2610.22805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Computational Analysis of Speech Clarity Predicts Audience Engagement in TED Talks](https://doi.org/10.1016/j.chbr.2026.101191) | 2026 | Computers in Human Behavior Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Computer Science Achievement and Writing Skills Predict Vibe Coding Proficiency](https://doi.org/10.1145/3772318.3791666) | 2026 | Proceedings of the  CHI Conference on Human Factors in Computing Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Conditional Diffusion Guided Knowledge Transfer for Multi-Domain Knowledge Graph Completion](https://doi.org/10.1145/3774904.3792252) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Conflict-Aware Meta-Learning for Generalizable Speech Deepfake Detection](https://arxiv.org/abs/2611.08758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Conformal Recovery-Deadline Certificates for Runtime Assurance of Adapting Controllers](https://arxiv.org/abs/2606.25371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Connect the Dots: Training LLMs for Long-Lifecycle Agents with Cross-Domain Generalization Via Reinforcement Learning](https://arxiv.org/abs/2606.20002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constella:Learning What Goes Where through Configurational Binding in Vision-Language Models](https://arxiv.org/abs/2611.36163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -14,24 +22,19 @@
 | [CoRe-DA: Contrastive Regression for Unsupervised Domain Adaptation in Surgical Skill Assessment](https://arxiv.org/abs/2603.29666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CorteXforge: Scenario-Based RF Dataset Generation on Real Testbeds](https://arxiv.org/abs/2610.26999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coupled Cluster con MōLe: Molecular Orbital Learning for Neural Wavefunctions](https://arxiv.org/abs/2602.20232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CPR for LLMs: Critical-Point Routing against Catastrophic Forgetting in Domain Adaptation](https://arxiv.org/abs/2608.30158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CREDENCE: Claim Reduction for Decomposition &amp; Enhanced Credibility -- Semantic Metrics and Convergence Analysis](https://arxiv.org/abs/2606.19819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRISP: Compositional Relations as Invariant Structural Priors for Domain Generalization](https://arxiv.org/abs/2605.06043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Criteria-first, semantics-later: reproducible structure discovery in image-based sciences](https://arxiv.org/abs/2602.15712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Generalization Failure in Lightweight Intrusion Detection Models for IIoT Networks](https://arxiv.org/abs/2607.00553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Domain Generalization in Machine Unlearning via Label-Conditioned Energy Magnitude Regularization](https://arxiv.org/abs/2608.17942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Domain Generalization in Optical Networks via Joint Contrastive and Classification Learning](https://arxiv.org/abs/2607.20666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Domain Generalization in Optical Networks via Joint Contrastive and Classification Learning](https://doi.org/10.23919/ondm68511.2026.11618821) | 2026 | International Conference on Optical Network Design and Modelling (ONDM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Domain Generalization Limits of Vision Foundation Models in Facial Deepfake Detection](https://arxiv.org/abs/2605.24965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Domain Molecular Relational Learning: Leveraging Chemical Structure-Activity Analysis](https://arxiv.org/abs/2605.16799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Domain, Multi-Task Data-to-Text Generation without In-Domain Training Data](https://arxiv.org/abs/2608.23391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossEarth-SAR: A SAR-Centric and Billion-Scale Geospatial Foundation Model for Domain Generalizable Semantic Segmentation](https://arxiv.org/abs/2603.12008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossFlowDG: Bridging the Modality Gap with Cross-modal Flow Matching for Domain Generalization](https://arxiv.org/abs/2604.16892) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossHallu: Do Hallucination Signals Generalize Across Languages and Domains in Large Language Model&#x27;s Internals?](https://arxiv.org/abs/2607.04029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossHGL: A Text-Free Foundation Model for Cross-Domain Heterogeneous Graph Learning](https://arxiv.org/abs/2603.27685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Modal-Domain Generalization Through Semantically Aligned Discrete Representations](https://arxiv.org/abs/2605.12145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossPan: A Comprehensive Benchmark for Cross-Sequence Pancreas MRI Segmentation and Generalization](https://arxiv.org/abs/2604.18797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Question Reliable Reinforcement Learning](https://arxiv.org/abs/2611.25292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Sample Relational Fusion: Unifying Domain Generalization and Class-Incremental Learning](https://arxiv.org/abs/2605.08839) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Scenario Industrial Defect Detection via Domain-Robust Training and Metric-Aligned Selection](https://arxiv.org/abs/2610.19540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossTrace: A Cross-Domain Dataset of Grounded Scientific Reasoning Traces for Hypothesis Generation](https://arxiv.org/abs/2603.28924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-view Domain Generalization via Geometric Consistency for LiDAR Semantic Segmentation](https://arxiv.org/abs/2602.14525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -39,13 +42,10 @@
 | [CSWAM: Better Causal Semantic Representations for Out-of-Distribution Generalization in World Action Models](https://arxiv.org/abs/2609.18462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CT-Conditioned Diffusion Prior with Physics-Constrained Sampling for PET Super-Resolution](https://arxiv.org/abs/2603.13901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users](https://arxiv.org/abs/2612.04785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Curve Skeletonization in Continuous domain for Meshes and Point Clouds](https://doi.org/10.1109/wacv61042.2026.00493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cut to the Chase: Training-free Multimodal Summarization via Chain-of-Events](https://arxiv.org/abs/2603.06213) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DADiff: Diffusion-Driven Cross-Domain Policy Adaptation for Reinforcement Learning](https://arxiv.org/abs/2607.16090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DARE: Dual-Level Adversarial Learning with Domain-Aware Regularization for Whole Slide Image Classification](https://arxiv.org/abs/2611.30589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data and code for cross-domain generalization and decision reliability of AI-generated image detection in museum lacquerware images](https://doi.org/10.5281/zenodo.25004207) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Data Scaling Laws in Stereo Matching: From In-domain Fitting to Cross-domain Generalization](https://arxiv.org/abs/2610.38600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DDS-UDA: Dual-Domain Synergy for Unsupervised Domain Adaptation in Joint Segmentation of Optic Disc and Optic Cup](https://arxiv.org/abs/2603.13345) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralized Federated Learning over Heterogeneous and Asymmetric Networks: Efficiency, Generalization, and Convergence](https://doi.org/10.25394/pgs.35241367) | 2026 | Purdue | — | — | Metadata verified | metadata_api |
 | [Decoupling Wavelet Sub-bands for Single Source Domain Generalization in Fundus Image Segmentation](https://arxiv.org/abs/2603.28463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepFense: A Unified, Modular, and Extensible Framework for Robust Deepfake Audio Detection](https://arxiv.org/abs/2604.08450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Aging gracefully? Reliability profiling and temporal forensics of frozen and adapted text classifiers](https://doi.org/10.1016/j.array.2026.101561) | 2026 | Array | — | — | Metadata verified | metadata_api |
+| [A Graph Neural Network--Guided Genetic Algorithm for Physical Internet Supply Chain Optimization under Cost Uncertainty](https://doi.org/10.1109/sscet69323.2026.11735531) | 2026 | Southeast Symposium on Contemporary Engineering Topics (SSCET) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Agreement in Representation Space for Open-Ended Self-Consistency](https://arxiv.org/abs/2606.12003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Ground-Truth Framework for Uncertainty Disentanglement with Posterior Risk](https://arxiv.org/abs/2608.05995) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Hierarchical Statistical Framework for Evaluating Agent Reliability](https://arxiv.org/abs/2611.19614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A hybrid Graph-based Machine Learning Model for predicting Delivery Times in Supply Chain Logistics](https://arxiv.org/abs/2611.28467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Hybrid Intelligent Framework for Uncertainty-Aware Condition Monitoring of Industrial Systems](https://doi.org/10.1109/icphm69567.2026.11585335) | 2026 | IEEE International Conference on Prognostics and Health Management (ICPHM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Hybrid PEM-GP Framework for Uncertainty-Aware System Identification of Quadcopters](https://doi.org/10.1007/s12555-026-00123-5) | 2026 | International Journal of Control, Automation, and Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [AI-Aided ESPRIT for Joint DoA Estimation and Uncertainty Extraction](https://arxiv.org/abs/2609.17059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-assisted modeling and Bayesian inference of unpolarized quark transverse momentum distributions from Drell-Yan data](https://arxiv.org/abs/2604.14133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-Assisted Spectroscopy and Molecular Structure Elucidation: Recent Progress, Challenges, and Future Research Directions](https://doi.org/10.82471/afyv7-fds15) | 2026 | mVedra | — | — | Metadata verified | metadata_api |
 | [AI-Based Snake Species Identification System](https://doi.org/10.5281/zenodo.25012045) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -195,12 +204,3 @@
 | [Bridging Conformal Prediction and Scenario Optimization: Discarded Constraints and Modular Risk Allocation](https://arxiv.org/abs/2603.19396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Predictive Uncertainty and Safe Action: Sample-Conditioned Differentiable Planning for Autonomous Driving](https://arxiv.org/abs/2606.03296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BSN-VII: Photometric Light Curve Study of Three Cool, Large-Amplitude, Low Mass, W-Subtype Contact Binaries](https://doi.org/10.1088/1538-3873/ae98b4) | 2026 | Publications of the Astronomical Society of the Pacific | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [BVFLMSP : Bayesian Vertical Federated Learning for Multimodal Survival with Privacy](https://arxiv.org/abs/2604.02248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [C2RM-Seg: Causal Counterfactual Reasoning with Structural-Semantic Priors for Weakly Supervised Histopathological Tissue Segmentation](https://arxiv.org/abs/2606.25508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAAL: Confidence-Aware Active Learning for Heteroscedastic Atmospheric Regression](https://arxiv.org/abs/2602.11825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CADS: Conformal Adaptive Decision System for Cost-Efficient Image Classification](https://doi.org/10.1109/icip61757.2026.11629907) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CalibHAI: Uncertainty-Enhanced Human-AI Aggregation with Adaptive Calibration](https://arxiv.org/abs/2612.10274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Calibrated Adaptation: Bayesian Stiefel Manifold Priors for Reliable Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2602.17809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibrated Alzheimer&#x27;s Conversion Risk in Mild Cognitive Impairment: Persistent Homology of Clinical Trajectories with Conformal Guarantees](https://arxiv.org/abs/2607.17442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibrated Confidence Expression for Radiology Report Generation](https://arxiv.org/abs/2603.29492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibrated Conformal Prediction Intervals for Microphysical Process Rates](https://doi.org/10.1017/eds.2026.10051) | 2026 | Environmental Data Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
