@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BuilDyn: Excitation-Driven Data Generation for Building Thermal Dynamics Modeling and Control](https://doi.org/10.1145/3765611.3815432) | 2026 | Proceedings of the  ACM Sustainability Week | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [C2W-Tune: Cavity-to -Wall Transfer Learning for Thin Atrial Wall Segmentation in 3D LGE-MRI](https://arxiv.org/abs/2603.24992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CADENT: Gated Hybrid Distillation for Sample-Efficient Transfer in Reinforcement Learning](https://arxiv.org/abs/2602.02532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrated Transfer Learning for Survival Prediction and Treatment Inference](https://arxiv.org/abs/2610.21677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -12,14 +13,13 @@
 | [Can LLMs Write Correct TLA+ Specifications? Evaluating Natural-Language-to-TLA+ Generation](https://doi.org/10.5220/0015070400004088) | 2026 | Proceedings of the 21st International Conference on Software Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Canonical Regularisation of Wide Feature-Learning Neural Networks](https://arxiv.org/abs/2605.18180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Capacity and Redundancy Trade-offs in Multi-Task Learning](https://arxiv.org/abs/2607.16554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CapBench: A Multi-PDK Dataset for Machine-Learning-Based Post-Layout Capacitance Extraction](https://doi.org/10.1145/3770743.3804116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CapBench: A Multi-PDK Dataset for Machine-Learning-Based Post-Layout Capacitance Extraction](https://doi.org/10.1145/3770743.3804116) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CarbonBench: A Global Benchmark for Upscaling of Carbon Fluxes Using Zero-Shot Learning](https://doi.org/10.1145/3770855.3817566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cardiac Stability Theory: An Axiomatically Grounded Framework for Continuous Cardiac Health Monitoring via Smartphone Photoplethysmography](https://arxiv.org/abs/2604.23876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cascaded Transfer: Learning Many Tasks under Budget Constraints](https://arxiv.org/abs/2601.21513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAST: Channel-Aware Spatial Transfer Learning with Pseudo-Image Radar for Sign Language Recognition](https://arxiv.org/abs/2605.08663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Catl-GLM: A Constraint-Aware Transfer Learning Framework for Compositional Data under Generalized Linear Models with Applications to Microbiome Studies](https://doi.org/10.64898/2026.12.08.772259) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
 | [Causal Cellular Context Transfer Learning (C3TL): An Efficient Architecture for Prediction of Unseen Perturbation Effects](https://arxiv.org/abs/2603.13051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causality-inspired Federated Learning for Dynamic Spatio-Temporal Graphs](https://arxiv.org/abs/2603.29384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Multi-Task Demand Learning](https://arxiv.org/abs/2602.09969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Transfer in Medical Image Analysis](https://arxiv.org/abs/2603.24388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CBAM-Enhanced DenseNet121 for Multi-Class Chest X-Ray Classification with Grad-CAM Explainability](https://arxiv.org/abs/2604.12305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -32,13 +32,13 @@
 | [Classification Under Local Differential Privacy with Model Reversal and Model Averaging](https://arxiv.org/abs/2602.05797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closed-Form Linear-Probe Dataset Distillation for Pre-trained Vision Models](https://arxiv.org/abs/2605.07194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closing the Feedback Loop: From Experience Extraction to Insight Governance in Verbal Reinforcement Learning](https://arxiv.org/abs/2606.17591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLRNet: Targetless Extrinsic Calibration for Camera, Lidar and 4D Radar Using Deep Learning](https://arxiv.org/abs/2603.15767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLRNet: Targetless Extrinsic Calibration for Camera, Lidar and 4D Radar Using Deep Learning](https://doi.org/10.1109/tiv.2026.3750779) | 2026 | IEEE Transactions on Intelligent Vehicles | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Clustering-Enhanced Domain Adaptation for Cross-Domain Intrusion Detection in Industrial Control Systems](https://arxiv.org/abs/2604.12183) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CM-FTL: Federated Transfer Learning for Cross-Metric Trajectory Similarity Computation in Road Networks](https://arxiv.org/abs/2612.07453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CNN-Based Retinal OCT Classification: Research Gap Analysis and a From-Scratch Baseline, ED126-A](https://arxiv.org/abs/2611.02114) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Code-Mixed Sentiment and Stance Analysis of AI Discourse in India: A Structured Review and Transfer-Learning Framework](https://doi.org/10.2991/978-94-6239-905-1_14) | 2026 | Advances in Social Science, Education and Humanities Research/Advances in social science, education and humanities research | — | — | Metadata verified | metadata_api |
-| [Cold-Starting Podcast Ads and Promotions with Multi-Task Learning on Spotify](https://doi.org/10.1145/3773966.3779388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Collection: UAV-Based Wireless Multi-modal Measurements from AERPAW Autonomous Data Mule (AADM) Challenge in Digital Twin and Real-World Environments](https://arxiv.org/abs/2602.16163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cold-Starting Podcast Ads and Promotions with Multi-Task Learning on Spotify](https://doi.org/10.1145/3773966.3779388) | 2026 | Proceedings of the Nineteenth ACM International Conference on Web Search and Data Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Collection: UAV-Based Wireless Multi-modal Measurements from AERPAW Autonomous Data Mule (AADM) Challenge in Digital Twin and Real-World Environments](https://doi.org/10.1109/ieeedata.2026.3685296) | 2026 | IEEE Data Descriptions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Combining datasets with different ground truths using Low-Rank Adaptation to generalize image-based CNN models for photometric redshift prediction](https://arxiv.org/abs/2601.00146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Combining General and Domain-Specific Pretext Tasks for Brain MR Image Segmentation](https://arxiv.org/abs/2609.30708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Commissioning-stage data scarcity in HVAC systems: transfer learning for early-stage optimization](https://doi.org/10.1186/s42162-026-00717-7) | 2026 | Energy Informatics | — | — | Metadata verified | metadata_api |

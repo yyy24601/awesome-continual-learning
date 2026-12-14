@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [A State Alignment-Centric Approach to Federated System Identification: The FedAlign Framework](https://doi.org/10.1016/j.asoc.2025.113800) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A study on performance limitations in Federated Learning](https://arxiv.org/abs/2501.03477) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Learning-Based Intrusion Detection Systems for In-Vehicle Network](https://arxiv.org/abs/2505.11551) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Model Extraction Attacks and Defenses in Distributed Computing Environments](https://arxiv.org/abs/2502.16065) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A survey on Clustered Federated Learning: Taxonomy, Analysis and Applications](https://arxiv.org/abs/2501.17512) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -64,6 +62,7 @@
 | [Capture Global Feature Statistics for One-Shot Federated Learning](https://arxiv.org/abs/2503.06962) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CARE: Compatibility-Aware Incentive Mechanisms for Federated Learning with Budgeted Requesters](https://arxiv.org/abs/2504.15847) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Carpe Diem: Critical Learning Period-Aware Contract-Based Incentives for Federated Learning](https://arxiv.org/abs/2503.07869) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Catastrophic Forgetting Resilient One-Shot Incremental Federated Learning](https://doi.org/10.1109/bigdata66926.2025.11402107) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CENSOR: Defense Against Gradient Inversion via Orthogonal Subspace Bayesian Sampling](https://doi.org/10.14722/ndss.2025.230915) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chisme: Heterogeneity-Aware Gossip Learning](https://arxiv.org/abs/2505.09854) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Client-Centric Federated Adaptive Optimization](https://arxiv.org/abs/2501.09946) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [FedDA-TSformer: Federated Domain Adaptation with Vision TimeSformer for Left Ventricle Segmentation on Gated Myocardial Perfusion SPECT Image](https://arxiv.org/abs/2502.16709) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedDiverse: Tackling Data Heterogeneity in Federated Learning with Diversity-Driven Client Selection](https://arxiv.org/abs/2504.11216) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedDuA: Doubly Adaptive Federated Learning](https://arxiv.org/abs/2505.11126) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedDyMem: Efficient Federated Learning with Dynamic Memory and Memory-Reduce for Unsupervised Image Anomaly Detection](https://arxiv.org/abs/2502.21012) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

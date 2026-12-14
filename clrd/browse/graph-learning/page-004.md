@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ChemWind-GNN: A Physics-Informed Graph Neural Network for Joint PM2.5 and O3 Forecasting](https://arxiv.org/abs/2612.15849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chimaera: A Mixture-of-Graph-Experts Architecture for Cross-Task and Cross-Dataset Graph Learning](https://arxiv.org/abs/2609.08709) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Choosing models for network-wide freeway speed estimation and forecasting from sparse fixed sensors](https://arxiv.org/abs/2610.22630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ChronoSheaf: Joint Spatio-Temporal Spectral Filtering on Cellular Sheaves](https://arxiv.org/abs/2610.21958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -12,14 +13,13 @@
 | [CIGPose: Causal Intervention Graph Neural Network for Whole-Body Pose Estimation](https://arxiv.org/abs/2603.09418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CITED: A Decision Boundary-Aware Signature for GNNs Towards Model Extraction Defense](https://arxiv.org/abs/2602.20418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CIWI-CKT: Chaos-Informed Wave Interference Feature Fusion and Cross-City Knowledge Transfer for Traffic Flow Forecasting](https://arxiv.org/abs/2606.15642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clapeyron Neural Networks for Single-Species Vapor-Liquid Equilibria](https://arxiv.org/abs/2602.18313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clapeyron Neural Networks for Single-Species Vapor-Liquid Equilibria](https://doi.org/10.1016/j.compchemeng.2026.109678) | 2026 | Computers &amp;amp; Chemical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Classifying hadronic objects in ATLAS with ML/AI algorithms](https://arxiv.org/abs/2603.12306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Climate-Native Machine Learning for Annual Power Conversion Efficiency Forecasting of Organic Photovoltaic Donor Materials](https://arxiv.org/abs/2612.15493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closed-Form Node Classification with Exact Graph Unlearning](https://arxiv.org/abs/2605.25662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closed-Loop Decision-Focused Learning for User-Aware Cloud Orchestration under Uncertainty](https://arxiv.org/abs/2608.05735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clustering-Based Collective Anomaly Detection in IoT Systems: A Graph Neural Network Approach](https://arxiv.org/abs/2609.22166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clustering-Based Collective Anomaly Detection in IoT Systems: A Graph Neural Network Approach](https://doi.org/10.1109/access.2026.3760319) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Clustering Node Attributed Networks with Graph Neural Networks and Self Learning](https://arxiv.org/abs/2606.13444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CMGL: Confidence-guided Multi-omics Graph Learning for Cancer Subtype Classification](https://arxiv.org/abs/2604.24201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coarse-to-Fine Non-rigid Multi-modal Image Registration for Historical Panel Paintings based on Crack Structures](https://arxiv.org/abs/2601.16348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coden: Efficient Temporal Graph Neural Networks for Continuous Prediction](https://arxiv.org/abs/2602.12613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CO-EVOLVE: Bidirectional Co-Evolution of Graph Structure and Semantics for Heterophilous Learning](https://arxiv.org/abs/2603.19596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -36,7 +36,7 @@
 | [Communication-free Sampling and 4D Hybrid Parallelism for Scalable Mini-batch GNN Training](https://arxiv.org/abs/2604.02651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Community-aware self-supervised graph representation learning for community detection in attributed networks](https://doi.org/10.1007/s13278-026-01665-6) | 2026 | Social Network Analysis and Mining | — | — | Metadata verified | metadata_api |
 | [Community Concealment from Graph Neural Networks](https://arxiv.org/abs/2602.12250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Community-Level Modeling of Gyral Folding Patterns for Robust and Anatomically Informed Individualized Brain Mapping](https://arxiv.org/abs/2602.01482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Community-Level Modeling of Gyral Folding Patterns for Robust and Anatomically Informed Individualized Brain Mapping](https://doi.org/10.1016/j.neuroimage.2026.122037) | 2026 | NeuroImage | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Compact SO(3) Equivariant Atomistic Foundation Models via Structural Pruning](https://arxiv.org/abs/2605.08885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparative Evaluation of Modern Deep Learning Methodologies for Portfolio Optimization](https://arxiv.org/abs/2604.24486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoMPASS: Collaborative Molecular Property Prediction via Adaptive Small-Large Model Synergy](https://arxiv.org/abs/2608.30674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

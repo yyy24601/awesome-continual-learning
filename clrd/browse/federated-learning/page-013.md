@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [LLM-QFL: Distilling Large Language Model for Quantum Federated Learning](https://arxiv.org/abs/2505.18656) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLMs meet Federated Learning for Scalable and Secure IoT Management](https://arxiv.org/abs/2504.16032) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Data Quantity-Aware Weighted Averaging for Federated Learning with Dishonest Clients](https://arxiv.org/abs/2504.12577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoGoFair: Post-Processing for Local and Global Fairness in Federated Learning](https://arxiv.org/abs/2503.17231) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [The Athenian Academy: A Seven-Layer Architecture Model for Multi-Agent Systems](https://arxiv.org/abs/2504.12735) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Built-In Robustness of Decentralized Federated Averaging to Bad Data](https://arxiv.org/abs/2502.18097) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Cost of Local and Global Fairness in Federated Learning](https://arxiv.org/abs/2503.22762) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Gradient Puppeteer: Adversarial Domination in Gradient Leakage Attacks through Model Poisoning](https://arxiv.org/abs/2502.04106) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

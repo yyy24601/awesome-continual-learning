@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Sharp mediation analysis with recanting witnesses](https://arxiv.org/abs/2612.15458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Sharp $O(1/k)$ convergence rate for the Sinkhorn algorithm via a local analysis](https://arxiv.org/abs/2606.28973) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sharp Sobolev inequalities on minimal immersions via optimal transport](https://arxiv.org/abs/2610.13052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sharp Stability of Brenier Potentials and its Link to Poincaré Inequalities](https://doi.org/10.24350/cirm.v.20550003) | 2026 | Centre International de Rencontres Mathématiques | — | — | Metadata verified | metadata_api |
@@ -204,3 +203,4 @@
 | [The Orlicz-Gauss image problem for pseudo-cones and its associated spherical optimal transport](https://arxiv.org/abs/2601.08170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Power-Law of Topological Contraction and Emergent Shuttle Flow in a Slime molds Model of Self-Propelled Particles](https://arxiv.org/abs/2612.13733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The quasi-convex Rockafellar theorem](https://arxiv.org/abs/2610.20542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Thermodynamic Bounds from Otto--Villani Functional Inequalities](https://arxiv.org/abs/2606.14329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

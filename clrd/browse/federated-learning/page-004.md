@@ -4,19 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Commons-Governed Artificial Intelligence: A Taxonomy of Collective Governance](https://arxiv.org/abs/2606.15466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Agnostic Federated Learning via Faster Convergence and Compression](https://arxiv.org/abs/2609.36610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient and Privacy-Adaptable Mechanism -- a Federated Learning Scheme with Convergence Analysis](https://arxiv.org/abs/2601.10701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient and Robust Multi-Modal Federated Learning via Latent-Space Consensus](https://arxiv.org/abs/2603.19067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Communication-Efficient and Robust Multi-Modal Federated Learning via Latent-Space Consensus](https://doi.org/10.1109/lwc.2026.3676885) | 2026 | IEEE Wireless Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Communication-Efficient Clustered Federated Learning in Non-IID Wireless Networks](https://arxiv.org/abs/2610.38970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Distributionally Robust Federated Averaging with Multi-Source Data](https://arxiv.org/abs/2611.20060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Federated AUC Maximization with Cyclic Client Participation](https://arxiv.org/abs/2601.01649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Federated Domain Generalization in Edge Networks via Dynamic Prototype Regulation](https://arxiv.org/abs/2610.25810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Communication-Efficient Federated Learning by Exploiting Spatio-Temporal Correlations of Gradients](https://arxiv.org/abs/2601.10491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Federated Learning of Latent Patient Representations from Multi-Institutional EHRs](https://arxiv.org/abs/2611.27900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Gluon in Federated Learning](https://arxiv.org/abs/2604.10689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Personalized Federated Learning via Layer-Wise Multi-Threshold Random Sketching](https://doi.org/10.1016/j.inffus.2026.105054) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
-| [Communication-Efficient Quantum Federated Learning over Large-Scale Wireless Networks](https://arxiv.org/abs/2603.01222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Communication-Efficient Quantum Federated Learning over Large-Scale Wireless Networks](https://doi.org/10.1109/ton.2026.3670228) | 2026 | IEEE Transactions on Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Communication-Learning Co-Design for Pinching-Antenna-Assisted Federated Learning in Heterogeneous Wireless Networks](https://arxiv.org/abs/2611.13987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Comparative study of global pooling for pre-departure ship fuel consumption prediction: Advantages over per-ship and adaptation-based approaches](https://arxiv.org/abs/2611.03015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Complexity and Scale in AI-Assisted Workflow Management: A Federated Learning Case Study](https://arxiv.org/abs/2606.18425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [Energy-Aware Computing in the Year 2026](https://arxiv.org/abs/2605.24569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy-Efficient Federated Learning and Migration in Digital Twin Edge Networks](https://doi.org/10.1109/tccn.2025.3567096) | 2026 | IEEE Transactions on Cognitive Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Energy Efficient Federated Learning with Hyperdimensional Computing (HDC)](https://arxiv.org/abs/2602.22290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy Efficient Federated Learning with Hyperdimensional Computing over Wireless Communication Networks](https://arxiv.org/abs/2602.21949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy-Efficient Hierarchical Federated Anomaly Detection for the Internet of Underwater Things via Selective Cooperative Aggregation](https://arxiv.org/abs/2603.24648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

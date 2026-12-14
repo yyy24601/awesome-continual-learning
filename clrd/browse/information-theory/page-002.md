@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Accelerated Intravascular Ultrasound Imaging using Deep Reinforcement Learning](https://doi.org/10.1109/icassp43922.2022.9746591) | 2022 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Compressed Hierarchical Representations for Multi-Task Learning and Task Clustering](https://doi.org/10.1109/ijcnn55064.2022.9892342) | 2022 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HRel: Filter Pruning based on High Relevance between Activation Maps and Class Labels](https://doi.org/10.1016/j.neunet.2021.12.017) | 2022 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Low-complexity Voronoi shaping for the Gaussian channel](https://doi.org/10.1109/tcomm.2021.3130286) | 2022 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Aligned Information Bottleneck for Multimodal Social Sentiment Analysis](https://doi.org/10.1109/tcss.2026.3686434) | 2026 | IEEE Transactions on Computational Social Systems | C | — | Metadata verified | metadata_api |
 | [Conditional disentangled information bottleneck for multi-view molecular graph representation learning](https://doi.org/10.1016/j.eswa.2026.133312) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [Federated Domain‐Invariant Meta‐Hypernetworks for Zero‐Shot Cross‐Domain Spatiotemporal Forecasting](https://doi.org/10.1111/exsy.70526) | 2026 | Expert Systems | C | — | Metadata verified | metadata_api |
@@ -50,18 +54,14 @@
 | [Beyond the Attention Stability Boundary: Agentic Self-Synthesizing Reasoning Protocols](https://arxiv.org/abs/2604.24512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Manifold Hypothesis: Hybrid Spectral Parameterizations for Flow Matching](https://arxiv.org/abs/2609.32432) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Binary symmetric optimality in Dikshtein, Ordentlich and Shamai&#x27;s double-sided bottleneck](https://doi.org/10.5281/zenodo.24796020) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [BlindU: Blind Machine Unlearning without Revealing Erasing Data](https://arxiv.org/abs/2601.07214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bottleneck strata for bounds on probabilities of causation from combined experimental and observational data](https://arxiv.org/abs/2611.37116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BrainIB++: Leveraging Graph Neural Networks and Information Bottleneck for Functional Brain Biomarkers in Schizophrenia](https://doi.org/10.1016/j.bspc.2025.108803) | 2026 | Biomedical Signal Processing and Control | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bridge-Induced Centrality Bottlenecks and Their Mitigation via Universal Vertex Augmentation](https://doi.org/10.5281/zenodo.24967303) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Bridging What the Model Thinks and How It Speaks: Expressive Speech Generation via Self-Aware Intent-Realization Alignment](https://arxiv.org/abs/2604.11424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition](https://arxiv.org/abs/2612.06841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CASE-NET: Deep Spatio-Temporal Representation Learning via Causal Attention and Channel Recalibration for Multivariate Time Series Classification](https://arxiv.org/abs/2605.22043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causally-Aware Information Bottleneck for Domain Adaptation](https://arxiv.org/abs/2601.04361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Schrödinger Bridges: Constrained Optimal Transport on Structural Manifolds](https://arxiv.org/abs/2602.08535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Semantic Communications via Constructive Abstractions](https://arxiv.org/abs/2612.05427) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Causal Tracing of Audio-Text Fusion in Large Audio Language Models](https://arxiv.org/abs/2603.13768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Chain-of-Thought Compression Should Not Be Blind: V-Skip for Efficient Multimodal Reasoning via Dual-Path Anchoring](https://arxiv.org/abs/2601.13879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chow-Liu Ordering for Long-Context Reasoning in Chain-of-Agents](https://arxiv.org/abs/2603.09835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CleanCodec: Efficient and Robust Speech Tokenization via Perceptually Guided Encoding](https://arxiv.org/abs/2606.04418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Color Pass-Through via Camera-Display Coupling](https://arxiv.org/abs/2607.12746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -11,6 +11,8 @@
 | [Bayesian Network Structural Consensus via Greedy Min-Cut Analysis](https://doi.org/10.1609/aaai.v40i43.41000) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BESplit: Bias-Compensated Split Federated Learning with Evidential Aggregation](https://proceedings.mlr.press/v306/xie26s.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Breaking the Structural Identity: Personalized Federated LoRA Fine-tuning under Rank Heterogeneity](https://doi.org/10.18653/2026.findings-emnlp.608) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Can Quantum Federated Learning Withstand Circuit-Level Backdoors?](https://doi.org/10.24963/ijcai.2026/518) | 2026 | IJCAI | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Causality-inspired Federated Learning for Dynamic Spatio-Temporal Graphs](https://doi.org/10.1609/aaai.v40i28.39569) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Class-Grouped Normalized Momentum and Faster Hyperparameter Exploration to Tackle Class Imbalance in Federated Learning](https://proceedings.mlr.press/v306/park26g.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Collaborative Threshold Watermarking](https://proceedings.mlr.press/v306/bakr26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Co-LoRA: Collaborative Model Personalization on Heterogeneous Multi-Modal Clients](https://proceedings.iclr.cc/paper_files/paper/2026/hash/1baeb4973da3e78e523024030ea81cf5-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Federated Learning with Positive and Unlabeled Data](https://proceedings.mlr.press/v162/lin22b.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Federated Minimax Optimization: Improved Convergence Analyses and Algorithms](https://proceedings.mlr.press/v162/sharma22c.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Federated Self-supervised Learning for Video Understanding](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/7693_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [FedNest: Federated Bilevel, Minimax, and Compositional Optimization](https://proceedings.mlr.press/v162/tarzanagh22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [FedNew: A Communication-Efficient and Privacy-Preserving Newton-Type Method for Federated Learning](https://proceedings.mlr.press/v162/elgabli22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

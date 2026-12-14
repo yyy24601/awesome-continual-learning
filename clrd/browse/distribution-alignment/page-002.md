@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Bayesian Mirror Architecture for Emergent Consciousness: Circular Hierarchies, Self-Manifolds, and Hybrid Event-Self Binding](https://arxiv.org/abs/2610.08792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Biconvex Formulation for Stable Transport of Mixture Models with a Unique Solution](https://arxiv.org/abs/2606.02515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Bregman Proximal Point Method with Bound Identification for Linearly Constrained Optimal Transport](https://arxiv.org/abs/2612.15463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Brenier-Strassen Theorem on CAT(kappa) Spaces](https://arxiv.org/abs/2607.26671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Brief History of Fréchet Distances: From Curves and Probability Laws to FID](https://arxiv.org/abs/2604.21745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Absolute continuity of generalized Wasserstein barycenters of finitely many measures](https://arxiv.org/abs/2605.06518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Abstract Theory of Bogoliubov Linearizations with Application to Nonlinear Thermodynamic Formalism](https://arxiv.org/abs/2605.23576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerated Algorithm for Sparse Regularized Partial Optimal Transport](https://arxiv.org/abs/2609.40075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accelerating Sinkhorn for Entropy-Regularized Optimal Transport](https://arxiv.org/abs/2605.30267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Beyond Transport Cost: Routing Differences between Flow Matching and Optimal Transport](https://arxiv.org/abs/2610.05921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bid--Ask Martingale Optimal Transport](https://arxiv.org/abs/2603.24605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BindCLIP: One Balanced Coupling For Compositional Vision Language Scoring](https://arxiv.org/abs/2609.23717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BIT: Matching-based Bi-directional Interaction Transformation Network for Visible-Infrared Person Re-Identification](https://arxiv.org/abs/2603.14243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Block-Wise Differentiable Sinkhorn Attention: Tail-Refinement Gradients with a Gap-Aware Dustbin Bridge](https://arxiv.org/abs/2605.08123) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BMCR: Adaptive Backbone Module Composition via Reinforcement Learning for Remote Sensing Object Detection](https://arxiv.org/abs/2606.05586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bolbosh: Script-Aware Flow Matching for Kashmiri Text-to-Speech](https://arxiv.org/abs/2603.07513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BoneFusion: Optimal transport-guided cross-modal alignment for CT and point cloud segmentation of bone metastases](https://doi.org/10.1016/j.inffus.2026.104560) | 2026 | Information Fusion | — | — | Metadata verified | metadata_api |
-| [Boundary $ C^{2, γ} $ regularity for optimal transport potentials under the A3s MTW condition](https://arxiv.org/abs/2611.24027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

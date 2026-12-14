@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GAN Cocktail: mixing GANs without dataset access](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/5144_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time](https://proceedings.mlr.press/v162/wortsman22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Model fusion via optimal transport](https://proceedings.neurips.cc/paper_files/paper/2020/hash/fb2697869f56484404c8ceee2985b01d-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Optimizing mode connectivity via neuron alignment](https://proceedings.neurips.cc/paper_files/paper/2020/hash/aecad42329922dfc97eee948606e1f8e-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A Unified Continual Learning Framework with General Parameter-Efficient Tuning](https://openaccess.thecvf.com/content/ICCV2023/papers/Gao_A_Unified_Continual_Learning_Framework_with_General_Parameter-Efficient_Tuning_ICCV_2023_paper.pdf) | 2023 (hint) | ICCV | A | A&#42; | Candidate | publisher_url_hint |
 | [Dart: Diversify aggregate-repeat training improves generalization of neural networks](https://openaccess.thecvf.com/content/CVPR2023/papers/Jain_DART_Diversify-Aggregate-Repeat_Training_Improves_Generalization_of_Neural_Networks_CVPR_2023_paper.pdf) | 2023 (hint) | CVPR | A | A&#42; | Candidate | publisher_url_hint |
 | [Explaining landscape connectivity of low-cost solutions for multilayer nets](https://proceedings.neurips.cc/paper_files/paper/2019/file/46a4378f835dc8040c8057beb6a2da52-Paper.pdf) | 2019 (hint) | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |
@@ -68,9 +72,6 @@
 | [Bus-Conditioned Zero-Shot Trajectory Generation via Task Arithmetic](https://arxiv.org/abs/2602.13071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BYOL: Bring Your Own Language Into LLMs](https://arxiv.org/abs/2601.10804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CABS+: Efficient and Scalable Model Merging via Conflict-Aware Sparsification and Adaptive Weight Allocation](https://arxiv.org/abs/2608.12842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAMFT: Conflict-Aware Mergeable Fine-Tuning for Large Language Models](https://arxiv.org/abs/2609.22253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can Continual Pre-training Bridge the Performance Gap between General-purpose and Specialized Language Models in the Medical Domain?](https://arxiv.org/abs/2604.19394) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can Heterogeneous Language Models Be Fused?](https://arxiv.org/abs/2604.01674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Model Merging Improve Aggregation in DiLoCo?](https://arxiv.org/abs/2607.03011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can One Adapted Model Do It All? Fine-Tuning Strategy Selection for Customer Support LLMs](https://arxiv.org/abs/2609.27262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CASS: Contribution-Aware Structured Sparsity for Model Merging](https://arxiv.org/abs/2609.34184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -79,7 +80,6 @@
 | [CHASE: Channel-Aligned Structure Exploitation for Geometry-Aware Model Engineering](https://arxiv.org/abs/2610.09476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closed-Form Spectral Regularization for Multi-Task Model Merging](https://arxiv.org/abs/2606.07289) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLR-voyance: Reinforcing Open-Ended Reasoning for Inpatient Clinical Decision Support with Outcome-Aware Rubrics](https://arxiv.org/abs/2605.09584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoMerge: Conflict-Driven Preference Optimization for Multi-Task Model Merging](https://arxiv.org/abs/2609.02273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Personalized Adaptation via Federated-Local Model Merging](https://arxiv.org/abs/2602.18658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Complete-Event Miss Probabilities and Selective Duration Truncation in a Cyclic Observation-Window Model](https://doi.org/10.5281/zenodo.25063529) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Conflict-Free Replicated Data Types for Neural Network Model Merging: A Two-Layer Architecture Enabling CRDT-Compliant Model Merging Across 26 Strategies](https://arxiv.org/abs/2605.19373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

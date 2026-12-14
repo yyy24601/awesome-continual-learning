@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AutoSew: A Geometric Approach to Stitching Prediction with Graph Neural Networks](https://doi.org/10.1109/wacv61042.2026.00140) | 2026 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CMGL: Confidence-guided Multi-omics Graph Learning for Cancer Subtype Classification](https://doi.org/10.1093/bioinformatics/btag763) | 2026 | Bioinformatics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Efficient Prompt Learning for Traffic Forecasting](https://doi.org/10.1007/s00778-026-00983-7) | 2026 | The VLDB Journal | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GNN-DIP: Neural Corridor Selection for Decomposition-Based Motion Planning](https://doi.org/10.1109/iros61738.2026.11777225) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [IgPose: A Generative Data-Augmented Pipeline for Robust Immunoglobulin-Antigen Binding Prediction](https://doi.org/10.1093/bioinformatics/btag076) | 2026 | Bioinformatics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [KING: Embodiment-Aware Kinematic Graph Neural Network for Unified Motion Representation of Legged and Wheeled Robots](https://doi.org/10.1109/iros61738.2026.11776580) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Phonation Graph Learning with Self-Supervised Speech Embeddings for ALS Detection and Progression Prediction](https://doi.org/10.21437/interspeech.2026-844) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Relation-aware heterogeneous graph learning for robust cell-type annotation transfer with scHetGTL](https://doi.org/10.1093/bioinformatics/btag911) | 2026 | Bioinformatics | A | — | Metadata verified | metadata_api |
@@ -17,6 +22,7 @@
 | [AOG-Net: Adaptive Ocean Graph Learning and Bidirectional Mamba Network for Sea Surface Temperature Forecasting](https://doi.org/10.1109/tgrs.2026.3756018) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BAED: a New Paradigm for Few-shot Graph Learning with Explanation in the Loop](https://doi.org/10.1016/j.neunet.2026.108673) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Biosemantic graph transfer learning for cross-patient cell type annotation and cell–cell interaction analysis in tumor single-cell RNA sequencing](https://doi.org/10.1093/bib/bbag587) | 2026 | Briefings in Bioinformatics | B | — | Metadata verified | metadata_api |
+| [Bridging Graph Structure and Knowledge-Guided Editing for Interpretable Temporal Knowledge Graph Reasoning](https://doi.org/10.1016/j.neunet.2026.108811) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cluster-based domain adaptation: toward fine-grained similarity-aware graph transfer learning](https://doi.org/10.1007/s10115-026-02869-0) | 2026 | Knowledge and Information Systems | B | — | Metadata verified | metadata_api |
 | [DMLG: Dynamic multi-scale logarithmic graph learning for continuous sign language recognition](https://doi.org/10.1016/j.patcog.2026.115450) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Efficient Graph Neural Networks for Multicarrier Wideband Hybrid Beamforming Optimization](https://doi.org/10.1109/twc.2026.3732590) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -198,9 +204,3 @@
 | [Application of Deep Learning to Jet Charge Discrimination](https://doi.org/10.1088/1748-0221/21/07/p07051) | 2026 | Journal of Instrumentation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Applications of temporal graph learning for predicting the dynamics of biological systems](https://arxiv.org/abs/2605.28659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Approximating SPR Distance Between Phylogenetic Trees with Graph Neural Networks](https://arxiv.org/abs/2607.18311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Approximation Limits of Spectral Graph Neural Networks on Periodic Lattices](https://arxiv.org/abs/2610.22713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Practitioner&#x27;s Guide to Materials Theory and Computation in the Age of Big Data and Artificial Intelligence](https://arxiv.org/abs/2611.18797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [APT-MCL: An Adaptive APT Detection System Based on Multi-View Collaborative Provenance Graph Learning](https://arxiv.org/abs/2601.08328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A PyTorch Library for Hyperspectral Image Models: Technical Report](https://arxiv.org/abs/2609.39871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ArborNet: Volume- and skeleton-aware completion of tree quantitative structure models from incomplete point clouds using anchor-conditioned graph learning](https://arxiv.org/abs/2611.29148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ARCHITECTURAL, RELATIONAL, AND VALUE-BASED PARADIGMS IN MODERN DEEP LEARNING: PARAMETER-EFFICIENT ADAPTATION, REINFORCEMENT LEARNING, AND GRAPH NEURAL NETWORKS](https://doi.org/10.58532/nbennur3205c5) | 2026 | Iterative International Publishers eBooks | — | — | Metadata verified | metadata_api |

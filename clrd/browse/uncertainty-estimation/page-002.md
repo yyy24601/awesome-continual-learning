@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AI-assisted modeling and Bayesian inference of unpolarized quark transverse momentum distributions from Drell-Yan data](https://arxiv.org/abs/2604.14133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AI-Assisted Spectroscopy and Molecular Structure Elucidation: Recent Progress, Challenges, and Future Research Directions](https://doi.org/10.82471/afyv7-fds15) | 2026 | mVedra | — | — | Metadata verified | metadata_api |
+| [AI-Based Snake Species Identification System](https://doi.org/10.5281/zenodo.25012045) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [AI, Metacognition, and the Verification Bottleneck: A Three-Wave Longitudinal Study of Human Problem-Solving](https://doi.org/10.1109/haxd70072.2026.11621047) | 2026 | 2nd International Conference on Human-AI Interaction and Experience Design (HAXD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [AI Observability for Large Language Model Systems: A Multi-Layer Analysis of Monitoring Approaches from Confidence Calibration to Infrastructure Tracing](https://arxiv.org/abs/2604.26152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AI YOU Town: Make Friends and Money with Your Digital Twin](https://arxiv.org/abs/2607.10539) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Kernel Nonconformity Score for Multivariate Conformal Prediction](https://arxiv.org/abs/2604.21595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AK-MCS-C2 : Active Kriging Monte Carlo Simulation method with conformal certification for failure probability estimation](https://arxiv.org/abs/2606.20191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Komi-Yazva--Russian Parallel Corpus and Evaluation Protocol for Zero- and Few-Shot LLM Translation](https://arxiv.org/abs/2606.06420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Albireo: Adaptive, Energy-Efficient Inference Framework for Video Object Detection on the Edge](https://arxiv.org/abs/2609.29648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Leakage-Proof Benchmark and Conformal Selective Triage for Electrohysterogram-Based Preterm Birth Prediction](https://arxiv.org/abs/2608.17712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A level is not a rank: an empirical audit of quantile-to-index conversion in 10 released conformal-prediction libraries](https://arxiv.org/abs/2611.23329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -178,7 +187,6 @@
 | [BMDS-Net:Deployment-aware multi-modal brain tumor segmentation with adaptive fusion,decoder regularization,and Bayesian calibration](https://arxiv.org/abs/2601.17504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Body Habitus Dominates Solver Choice as a Source of Uncertainty in MRI Safety Assessment of Active Implantable Medical Devices](https://arxiv.org/abs/2607.02816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$\boldsymbol{B_c}$ Meson Spectroscopy from Bayesian MCMC: Probing Confinement and State Mixing](https://doi.org/10.1140/epjc/s10052-026-16315-6) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Boosting Image Quality Assessment Performance: Unsupervised Score Fusion by Deep Maximum a Posteriori Estimation](https://doi.org/10.1109/icassp48485.2024.10447233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bootstrap-Conditioned Action Selection with Tabular Foundation Models](https://arxiv.org/abs/2608.06559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boundary-Centric Clip-Budgeted Active Learning for Temporal Action Segmentation](https://arxiv.org/abs/2604.15173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Brain-PACE: A Deep Siamese MRI Framework for Modelling Longitudinal Brain Acceleration](https://arxiv.org/abs/2609.11378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -186,7 +194,7 @@
 | [Breaking the Prototype Bias Loop: Confidence-Aware Federated Contrastive Learning for Highly Imbalanced Clients](https://arxiv.org/abs/2603.03007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Conformal Prediction and Scenario Optimization: Discarded Constraints and Modular Risk Allocation](https://arxiv.org/abs/2603.19396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Predictive Uncertainty and Safe Action: Sample-Conditioned Differentiable Planning for Autonomous Driving](https://arxiv.org/abs/2606.03296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BSN-VII: Photometric Light Curve Study of Three Cool, Large-Amplitude, Low Mass, W-Subtype Contact Binaries](https://doi.org/10.1088/1538-3873/ae98b4) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BSN-VII: Photometric Light Curve Study of Three Cool, Large-Amplitude, Low Mass, W-Subtype Contact Binaries](https://doi.org/10.1088/1538-3873/ae98b4) | 2026 | Publications of the Astronomical Society of the Pacific | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BVFLMSP : Bayesian Vertical Federated Learning for Multimodal Survival with Privacy](https://arxiv.org/abs/2604.02248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [C2RM-Seg: Causal Counterfactual Reasoning with Structural-Semantic Priors for Weakly Supervised Histopathological Tissue Segmentation](https://arxiv.org/abs/2606.25508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAAL: Confidence-Aware Active Learning for Heteroscedastic Atmospheric Regression](https://arxiv.org/abs/2602.11825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Calibrated Alzheimer&#x27;s Conversion Risk in Mild Cognitive Impairment: Persistent Homology of Clinical Trajectories with Conformal Guarantees](https://arxiv.org/abs/2607.17442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrated Confidence Expression for Radiology Report Generation](https://arxiv.org/abs/2603.29492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Calibrated Conformal Prediction Intervals for Microphysical Process Rates](https://doi.org/10.1017/eds.2026.10051) | 2026 | Environmental Data Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Calibrated Hybrid CNN-Transformer for Retinal OCT Classification](https://arxiv.org/abs/2607.09809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibrated Predictive Distributions from Sample-Based Generators](https://arxiv.org/abs/2609.19035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibrated Trust, Not Sharper Prediction: An Empirical Test of Uncertainty Fusion](https://arxiv.org/abs/2608.14617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibrated Uncertainty for Trustworthy Clinical Gait Analysis Using Probabilistic Multiview Markerless Motion Capture](https://arxiv.org/abs/2601.22412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibrating Probabilistic Object Detectors with Annotator Disagreement](https://arxiv.org/abs/2605.24722) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibrating Scientific Foundation Models with Inference-Time Stochastic Attention](https://arxiv.org/abs/2604.19530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibrating the Evaluator: Does Probability Calibration Mitigate Preference Coupling in LLM Agent Feedback Loops?](https://arxiv.org/abs/2606.31371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibrating the Uncertainty of Self-Supervised Monocular Depth without Labels](https://arxiv.org/abs/2611.19188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

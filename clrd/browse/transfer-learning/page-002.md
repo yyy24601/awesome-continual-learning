@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Data Efficiency Study of Synthetic Fog for Object Detection Using the Clear2Fog Pipeline](https://doi.org/10.1016/j.neucom.2026.134798) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
+| [Adopting State-of-the-Art Pretrained Audio Representations for Music Recommender Systems](https://doi.org/10.1145/3808222) | 2026 | ACM Transactions on Recommender Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Priority-Aware Dual-Channel Feature Fusion Method for Urban Rail Service Traffic Classification](https://doi.org/10.1007/s10489-026-07560-z) | 2026 | Applied Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Assessing transfer admissibility from directional multi-view environmental support under leakage-safe, domain-aware inference](https://doi.org/10.1016/j.knosys.2026.117435) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
 | [A Transfer Learning-Driven Methodology for Efficient and Sustainable Indoor Localization Using VLC](https://doi.org/10.1109/jiot.2025.3633511) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Area Transfer Learning for VLC-based Indoor Localization with a Transfer Efficiency Score](https://doi.org/10.1109/jiot.2026.3697560) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -193,9 +196,7 @@
 | [Boundary-Aligned Contribution Routing for Robust Optical--SAR Object Detection](https://arxiv.org/abs/2608.15261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BrainFusionNet: a deep learning and XAI model to understand local, global, and sequential features of MRI images for improved brain tumour detection](https://doi.org/10.1186/s40708-026-00303-3) | 2026 | Brain Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Breaking the Information Silo: Semantic Personas for Cross-Domain Recommendation](https://arxiv.org/abs/2606.01783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging Behavior and Semantics for Time-aware Cross-Domain Sequential Recommendation](https://arxiv.org/abs/2605.02369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Data Gaps in Structural Fragility Modeling through Transfer Learning: Methodology and Case Studies](https://arxiv.org/abs/2606.18567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging Lexical Divergence: LLM-Assisted, Cost-Efficient, Zero-shot Scientific Entity Linking](https://arxiv.org/abs/2609.00228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Structured Knowledge and Data: A Unified Framework with Finance Applications](https://arxiv.org/abs/2604.00987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Textual Profiles and Latent User Embeddings for Personalization](https://arxiv.org/abs/2605.06981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Synthetic-to-Real Gap for Few-Shot Cryo-ET Classification](https://arxiv.org/abs/2609.14097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Budgeted Subset Selection with a Transferable Learned Value Model](https://arxiv.org/abs/2611.27751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Budget-Xfer: Budget-Constrained Source Language Selection for Cross-Lingual Transfer to African Languages](https://arxiv.org/abs/2603.27651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building2Building: A Large Scale Benchmark for Generalizable Real-World Reinforcement Learning](https://arxiv.org/abs/2607.16534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BuilDyn: Excitation-Driven Data Generation for Building Thermal Dynamics Modeling and Control](https://arxiv.org/abs/2605.29849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

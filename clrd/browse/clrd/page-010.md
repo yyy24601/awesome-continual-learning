@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Class-Incremental Learning: A Survey](https://doi.org/10.1109/tpami.2024.3429383) | 2024 | TPAMI | A | — | Conflict | curated_label |
+| [Continual Learning Optimizations for Auto-regressive Decoder of Multilingual ASR Systems](https://doi.org/10.21437/interspeech.2024-205) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Create Your World: Lifelong Text-to-Image Diffusion](https://arxiv.org/abs/2309.04430) | 2024 | TPAMI | A | — | Metadata verified | curated_label |
+| [Cross-FCL: Toward a Cross-Edge Federated Continual Learning Framework in Mobile Edge Computing Systems](https://doi.org/10.1109/tmc.2022.3223944) | 2024 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | metadata_api |
+| [Federated Class-Incremental Learning With Dynamic Feature Extractor Fusion](https://doi.org/10.1109/tmc.2024.3419096) | 2024 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | metadata_api |
+| [Few-Shot Class-Incremental Audio Classification Using Dynamically Expanded Classifier With Self-Attention Modified Prototypes](https://doi.org/10.1109/tmm.2023.3280011) | 2024 | IEEE Transactions on Multimedia | A | — | Metadata verified | metadata_api |
+| [Few-Shot Keyword-Incremental Learning with Total Calibration](https://doi.org/10.21437/interspeech.2024-1823) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Fully Few-shot Class-incremental Audio Classification Using Expandable Dual-embedding Extractor](https://doi.org/10.21437/interspeech.2024-1758) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
+| [Hierarchical Augmentation and Distillation for Class Incremental Audio-Visual Video Recognition](https://arxiv.org/abs/2401.06287) | 2024 | TPAMI | A | — | Metadata verified | curated_label |
 | [InsCL: A Data-efficient Continual Learning Paradigm for Fine-tuning Large Language Models with Instructions](https://doi.org/10.18653/v1/2024.naacl-long.37) | 2024 | NAACL | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Kaizen: Practical self-supervised continual learning with continual fine-tuning](https://arxiv.org/abs/2303.17235) | 2024 | WACV | — | A | Metadata verified | curated_label |
 | [Lifelong Learning MOS Prediction for Synthetic Speech Quality Evaluation](https://doi.org/10.21437/interspeech.2024-959) | 2024 | INTERSPEECH | B | A | Metadata verified | metadata_api |
@@ -122,6 +131,7 @@
 | [Analytic Incremental Learning for Sound Source Localization with Imbalance Rectification](https://doi.org/10.1109/icassp55912.2026.11461645) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
 | [A Stabilized Hybrid Active Noise Control Algorithm of GFANC and FxNLMS with Online Clustering](https://doi.org/10.1109/icassp55912.2026.11460979) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BBPE16: UTF-16-based byte-level byte-pair encoding for improved multilingual speech recognition](https://doi.org/10.1109/icassp55912.2026.11460641) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CASP: Few-Shot Class-Incremental Learning with CLS Token Attention Steering Prompts](https://doi.org/10.1016/j.patcog.2026.113306) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Combating Knowledge Diversity and Catastrophic Forgetting in UAV-Assisted Collaborative Vehicular Learning: A Game-Theoretic Approach](https://doi.org/10.1145/3820769) | 2026 | ACM Transactions on Autonomous and Adaptive Systems | B | — | Metadata verified | metadata_api |
 | [Complementary Subspace Low-Rank Adaptation of Vision-Language Models for Few-Shot Classification](https://doi.org/10.1109/icassp55912.2026.11461843) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Modal Knowledge Distillation for Speech Large Language Models](https://doi.org/10.1109/icassp55912.2026.11464272) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
@@ -194,13 +204,3 @@
 | [M-CTRL: A Continual Representation Learning Framework with Slowly Improving Past Pre-Trained Model](https://doi.org/10.1109/icassp49357.2023.10096793) | 2023 | ICASSP | B | — | Metadata verified | metadata_api |
 | [Quantifying Catastrophic Forgetting in Continual Federated Learning](https://doi.org/10.1109/icassp49357.2023.10097140) | 2023 | ICASSP | B | — | Metadata verified | metadata_api |
 | [Using Adapters to Overcome Catastrophic Forgetting in End-to-End Automatic Speech Recognition](https://doi.org/10.1109/icassp49357.2023.10095837) | 2023 | ICASSP | B | — | Metadata verified | metadata_api |
-| [Weight Averaging: A Simple Yet Effective Method to Overcome Catastrophic Forgetting in Automatic Speech Recognition](https://doi.org/10.1109/icassp49357.2023.10095147) | 2023 | ICASSP | B | — | Metadata verified | metadata_api |
-| [A wholistic view of continual learning with deep neural networks: Forgotten lessons and the bridge to active and open world learning](https://www.sciencedirect.com/science/article/pii/S089360802300014X) | 2023 | Neural Networks | B | — | Conflict | curated_label |
-| [CL2R: Compatible Lifelong Learning Representations](https://dl.acm.org/doi/pdf/10.1145/3564786) | 2023 | TOMM | B | — | Candidate | curated_label |
-| [An Adapter Based Pre-Training for Efficient and Scalable Self-Supervised Speech Representation Learning](https://doi.org/10.1109/icassp43922.2022.9747374) | 2022 | ICASSP | B | — | Conflict | metadata_api |
-| [Balanced softmax cross-entropy for incremental learning with and without memory](https://doi.org/10.1016/j.cviu.2022.103582) | 2022 | CVIU | B | — | Metadata verified | curated_label |
-| [Beyond Supervised Continual Learning: a Review](https://arxiv.org/abs/2208.14307) | 2022 | ESANN | — | B | Metadata verified | curated_label |
-| [Continual Learning Using Lattice-Free MMI for Speech Recognition](https://doi.org/10.1109/icassp43922.2022.9746260) | 2022 | ICASSP | B | — | Metadata verified | metadata_api |
-| [Continual Self-Training With Bootstrapped Remixing For Speech Enhancement](https://doi.org/10.1109/icassp43922.2022.9747463) | 2022 | ICASSP | B | — | Metadata verified | metadata_api |
-| [Dynamic Dialogue Policy for Continual Reinforcement Learning](https://arxiv.org/abs/2204.05928) | 2022 | COLING | B | B | Metadata verified | curated_label |
-| [Effects of Auxiliary Knowledge on Continual Learning](https://arxiv.org/abs/2206.02577) | 2022 | ICPR | C | B | Conflict | curated_label |

@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [The Gradient Puppeteer: Adversarial Domination in Gradient Leakage Attacks through Model Poisoning](https://arxiv.org/abs/2502.04106) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Impact Analysis of Delays in Asynchronous Federated Learning with Data Heterogeneity for Edge Intelligence](https://arxiv.org/abs/2503.04052) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The More is not the Merrier: Investigating the Effect of Client Size on Federated Learning](https://arxiv.org/abs/2504.08198) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Other Side of the Coin: Unveiling the Downsides of Model Aggregation in Federated Learning from a Layer-peeled Perspective](https://arxiv.org/abs/2502.03231) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -71,6 +70,7 @@
 | [Benchmarking Large Language Models on Answering and Explaining Challenging Medical Questions](https://arxiv.org/abs/2402.18060) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Biaxial strain effects in 2D diamond formation from graphene stacks](https://arxiv.org/abs/2405.06416) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causality and extremes](https://arxiv.org/abs/2403.05331) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Centralized vs Decentralized Federated Learning: A trade-off performance analysis](https://doi.org/10.1109/ficloud62933.2024.00019) | 2024 | 11th International Conference on Future Internet of Things and Cloud (FiCloud) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CFinBench: A Comprehensive Chinese Financial Benchmark for Large Language Models](https://arxiv.org/abs/2407.02301) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CHAMP: A Competition-level Dataset for Fine-Grained Analyses of LLMs&#x27; Mathematical Reasoning Capabilities](https://arxiv.org/abs/2401.06961) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CitaLaw: Enhancing LLM with Citations in Legal Domain](https://arxiv.org/abs/2412.14556) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

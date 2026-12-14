@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Modular, Microservices-Based Digital Twin Architecture for Positive Energy Districts: Integrating Cadastral Data, Energy Simulations, and Unreal Engine 3D Visualization](https://doi.org/10.3390/land15122422) | 2026 | Land | — | — | Metadata verified | metadata_api |
+| [A Multi-Agent System for Motor Design Optimization via an FEA-AI Hybrid Approach](https://arxiv.org/abs/2606.09037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Multi-Objective Optimization Approach for Sustainable AI-Driven Entrepreneurship in Resilient Economies](https://arxiv.org/abs/2603.08692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A multi-objective optimization framework for sustainable transitions](https://arxiv.org/abs/2605.16174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A multi-objective traveling salesman formulation for steel slab sequencing in hot rolling mills: A case study of Mobarekeh Steel Complex](https://doi.org/10.1080/19236026.2026.2759544) | 2026 | CIM Journal | — | — | Metadata verified | metadata_api |
 | [An Adaptive Algorithm for the Approximation of General Linear-Parametric Optimization Problems](https://arxiv.org/abs/2606.17552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Adaptive KKT-Based Indicator for Convergence Assessment in Multi-Objective Optimization](https://doi.org/10.22481/recic.v8i1.18743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -65,25 +69,21 @@
 | [Bi-level Heterogeneous Learning for Time Series Foundation Models: A Federated Learning Approach](https://arxiv.org/abs/2604.06727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Binary Optimization with Complex Constraints via Quantum Approximate Multi-Objective Optimization](https://arxiv.org/abs/2609.13790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BIRD-RL: Scaling Agentic Reinforcement Learning over Stateful Data-Centric Environments](https://arxiv.org/abs/2610.29426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Block-Bench: A Framework for Controllable and Transparent Discrete Optimization Benchmarking](https://doi.org/10.1145/3795095.3805071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Block-Bench: A Framework for Controllable and Transparent Discrete Optimization Benchmarking](https://doi.org/10.1145/3795095.3805071) | 2026 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BOCoDe: Engineering-Centered Benchmarking for Bayesian Optimization](https://arxiv.org/abs/2608.15073) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BONO-Bench: A Comprehensive Test Suite for Bi-objective Numerical Optimization with Traceable Pareto Sets](https://arxiv.org/abs/2601.16970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving](https://arxiv.org/abs/2611.36334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [BOxCrete: A Bayesian Optimization Open-Source AI Model for Concrete Strength Forecasting and Mix Optimization](https://arxiv.org/abs/2603.21525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Breaking Robustness Barriers in Cognitive Diagnosis: A One-Shot Neural Architecture Search Perspective](https://arxiv.org/abs/2601.04918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building Low-Altitude Communication Networks: A Digital Twin-Based Optimization Framework](https://arxiv.org/abs/2604.17781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Building Low-Altitude Communication Networks: A Digital Twin-Based Optimization Framework](https://doi.org/10.1109/mwc.2026.3734914) | 2026 | IEEE Wireless Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Calibrating Prediction Timeliness Through Multi-Objective Hyperparameter Optimization for Remaining Useful Life Prediction](https://arxiv.org/abs/2610.01530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CaliCausalRank: Calibrated Multi-Objective Ad Ranking with Robust Counterfactual Utility Optimization](https://arxiv.org/abs/2602.18786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CaliCausalRank: Calibrated Multi-Objective Ad Ranking with Robust Counterfactual Utility Optimization](https://doi.org/10.1145/3808707.3808867) | 2026 | Proceedings of the 2nd International Conference on Digital Management and Information Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Can Broad Biomedical Knowledge be Contextualized into Scenario-Grounded Propositions?](https://arxiv.org/abs/2605.27082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Causality Cure Confusion Caused By Correlation (in Software Analytics)?](https://arxiv.org/abs/2602.16091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAT-GS: Balanced Multimodal Learning via Calibrated Gating and Fusion Surgery](https://arxiv.org/abs/2608.24947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Intelligence for Constraint-Aware Intervention Design to Induce State Transitions](https://arxiv.org/abs/2605.29008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cautious Conflict-Free Inverse Gradient Methods](https://arxiv.org/abs/2610.31855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Centralized Copy-Paste: Enhanced Data Augmentation Strategy for Wildland Fire Semantic Segmentation](https://doi.org/10.2514/6.2026-1763) | 2026 | AIAA SCITECH  Forum | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CGL: Advancing Continual GUI Learning via Reinforcement Fine-Tuning](https://arxiv.org/abs/2603.02951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chebyshev Center-Based Direction Selection for Multi-Objective Optimization and Training PINNs](https://arxiv.org/abs/2605.09975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Classical Cepheids in the 4MOST era I: Methodology for 4MOST variable stars and NLTE abundance gradients in the Milky Way](https://arxiv.org/abs/2611.10132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Class-Specific Branch Attention for Mitigating Gradient Interference under Class Imbalance](https://arxiv.org/abs/2606.05740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CLEAR: Conflict-aware Learning via Evidence-guided Adaptive Routing for Unified Sparse-View 3D Gaussian Super-Resolution](https://arxiv.org/abs/2608.02206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse](https://arxiv.org/abs/2612.09233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ClipVR-MGDA: Optimal Stochastic Algorithm for Generalized-Smooth Multi-Objective Optimization](https://arxiv.org/abs/2612.12134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
