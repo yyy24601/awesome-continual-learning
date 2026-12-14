@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CLW-HFL: Task-Decomposed Hierarchical Federated Learning for Privacy-Preserving Network Intrusion Detection](https://arxiv.org/abs/2612.09677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CM-FTL: Federated Transfer Learning for Cross-Metric Trajectory Similarity Computation in Road Networks](https://arxiv.org/abs/2612.07453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CoASFL: Coupled Consistency Optimization for Asynchronous Split Federated Learning](https://arxiv.org/abs/2610.26992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoCo-Fed: A Unified Framework for Memory- and Communication-Efficient Federated Learning at the Wireless Edge](https://arxiv.org/abs/2601.00549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoCoFL: Continual Computing for Federated Learning over Intermittent Satellite-Ground Links](https://arxiv.org/abs/2609.05997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Code, derived data and frozen specifications: climate-aware multi-source corn yield prediction in Iowa and Kansas (2019-2025)](https://doi.org/10.5281/zenodo.25078446) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [Encryption-Compatible Clustered Federated Learning via Distributed Expectation-Maximization over Metadata](https://arxiv.org/abs/2607.28338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-End Secure Aggregation for Lightweight signSGD Federated Learning](https://arxiv.org/abs/2612.13095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-End Verifiable and Robust Federated Learning](https://arxiv.org/abs/2609.15521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy-Aware Computing in the Year 2026](https://arxiv.org/abs/2605.24569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy-Efficient Federated Learning and Migration in Digital Twin Edge Networks](https://doi.org/10.1109/tccn.2025.3567096) | 2026 | IEEE Transactions on Cognitive Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Energy Efficient Federated Learning with Hyperdimensional Computing (HDC)](https://doi.org/10.1109/icc59461.2026.11587320) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Catastrophic Forgetting in Sequential Thermal Anti-UAV Detection: The Role of Scale-Conditioned Gradient Imbalance](https://arxiv.org/abs/2610.08315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Catastrophic Learning: A New Attack Vector on Continual Learning Networks](https://arxiv.org/abs/2608.18976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CATFormer: When Continual Learning Meets Spiking Transformers With Dynamic Thresholds](https://arxiv.org/abs/2603.15184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CCCE: A Continuous Code Calibration Engine for Autonomous Enterprise Codebase Maintenance via Knowledge Graph Traversal and Adaptive Decision Gating](https://arxiv.org/abs/2604.13102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Decoupling Memory from Context: Structured Memory for Token-Efficient Test-Time Continual Learning](https://arxiv.org/abs/2610.02687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Decoupling Stability and Plasticity for Multi-Modal Test-Time Adaptation](https://arxiv.org/abs/2603.00574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Deep Fusion Memory: A Chunk-Level Parametric Memory for Large Language Models](https://arxiv.org/abs/2610.25100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Deep Learning Estimation of Sex, Age, Height, and Weight from CT-derived Digitally Reconstructed Radiographs](https://arxiv.org/abs/2607.18638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

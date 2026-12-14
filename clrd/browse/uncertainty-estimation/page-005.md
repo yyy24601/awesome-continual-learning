@@ -4,7 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [EviRCOD: Evidence-Guided Probabilistic Decoding for Referring Camouflaged Object Detection](https://arxiv.org/abs/2604.10894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evidential Perfusion Physics-Informed Neural Networks with Residual Uncertainty Quantification](https://arxiv.org/abs/2603.09359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evidential Transformation Network: Turning Pretrained Models into Evidential Models for Post-hoc Uncertainty Estimation](https://arxiv.org/abs/2604.08627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EviDep: Uncertainty-Aware Multimodal Depression Estimation via Disentangled Evidential Learning](https://arxiv.org/abs/2604.16579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EviNAM: Intelligibility and Uncertainty via Evidential Neural Additive Models](https://arxiv.org/abs/2601.08556) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EviRCOD: Evidence-Guided Probabilistic Decoding for Referring Camouflaged Object Detection](https://doi.org/10.1109/icme66108.2026.11790405) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evi-Steer: Learning to Steer Biomedical Vision-Language Models through Efficient and Generalizable Evidential Tuning](https://arxiv.org/abs/2605.26292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact Bayesian layers via characteristic functions](https://arxiv.org/abs/2611.26426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact Bayesian Tracking of Dynamic Network Topologies](https://arxiv.org/abs/2609.11263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -14,29 +18,25 @@
 | [Exact Stiefel Optimization for Probabilistic PLS: Closed-Form Updates, Error Bounds, and Calibrated Uncertainty](https://arxiv.org/abs/2605.11607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Excited-state uncertainties in lattice-QCD calculations of multi-hadron systems](https://arxiv.org/abs/2601.22272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exemplar Diffusion: Improving Medical Object Detection with Opportunistic Labels](https://arxiv.org/abs/2603.15267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Expert Knowledge-Guided Decision Calibration for Accurate Fine-Grained Tree Species Classification](https://arxiv.org/abs/2601.16498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Expert Knowledge-Guided Decision Calibration for Accurate Fine-Grained Tree Species Classification](https://doi.org/10.1016/j.isprsjprs.2026.09.013) | 2026 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explainable and Uncertainty-Aware Deep Learning for Pneumonia Detection and Localization in Chest X-Ray Images](https://doi.org/10.32877/bt.v9i2.4030) | 2026 | bit-Tech | — | — | Metadata verified | metadata_api |
 | [Explainable Flood Segmentation on Sentinel-1 SAR1 Imagery Using CNN and Transformer Architectures](https://arxiv.org/abs/2606.16302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Uncertainty Estimation for Reliable Medical AI](https://arxiv.org/abs/2608.28052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Uncertainty Quantification for Wastewater Treatment Energy Prediction via Interval Type-2 Neuro-Fuzzy System](https://doi.org/10.1007/978-3-032-28997-1_28) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Intermediate Reconstructions in Optical Coherence Tomography for Test-Time Adaption of Medical Image Segmentation](https://arxiv.org/abs/2603.05041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ExploreVLA: Dense World Modeling and Exploration for End-to-End Autonomous Driving](https://doi.org/10.1007/978-3-032-37261-1_16) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Agentic Tool-Calling Decisions via Uncertainty-Aligned Reinforcement Learning](https://arxiv.org/abs/2606.06976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Convolutional Neural Processes for Weather Downscaling](https://arxiv.org/abs/2607.04190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Hierarchical Consistency and Unbiased Objectness for Open-Vocabulary Object Detection](https://arxiv.org/abs/2604.23344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the link between predictive uncertainty and the sim-to-real gap in deep learning models utilizing synthetic data](https://arxiv.org/abs/2611.21365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Extending confidence calibration to generalised measures of variation](https://arxiv.org/abs/2602.12975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Extending ROC Analysis to Uncertainty-Aware Risk Prediction with an Interval-Based AUC (iAUC)](https://arxiv.org/abs/2602.04775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Extracting Neural Materials from Images](https://arxiv.org/abs/2606.26715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Eyes in the Update? Learning Where Rewards Land in Multimodal Reasoning](https://arxiv.org/abs/2611.22438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FACE-net: Factual Calibration and Emotion Augmentation for Retrieval-enhanced Emotional Video Captioning](https://arxiv.org/abs/2603.17455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Failure Identification in Imitation Learning Via Statistical and Semantic Filtering](https://arxiv.org/abs/2604.13788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fairness under uncertainty in sequential decisions](https://arxiv.org/abs/2604.21711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fairness under uncertainty in sequential decisions](https://doi.org/10.1145/3805689.3812272) | 2026 | Proceedings of the  ACM Conference on Fairness, Accountability, and Transparency | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FaithSCAN: Model-Driven Single-Pass Hallucination Detection for Faithful Visual Question Answering](https://arxiv.org/abs/2601.00269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FAKE NEWS DETECTION USING ARTIFICIAL INTELLIGENCE](https://doi.org/10.5281/zenodo.24917348) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [FanCyqlone: A Parallelized Solver for Multi-Horizon Optimal Control](https://arxiv.org/abs/2611.17221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FARRMAC: Fast Approximate Runtime Robustness Metric with Adversarial Calibration](https://arxiv.org/abs/2612.14699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast Conformal Prediction using Conditional Interquantile Intervals](https://arxiv.org/abs/2601.02769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FastSpecFit: Spectrophotometric Modeling of 38 Million Extragalactic Targets from the Dark Energy Spectroscopic Instrument Second Data Release](https://arxiv.org/abs/2611.22914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fed-ADE: Adaptive Learning Rate for Federated Post-adaptation under Distribution Shift](https://arxiv.org/abs/2603.01040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Language Models Under Bandwidth Budgets: Distillation Rates and Conformal Coverage](https://arxiv.org/abs/2605.09986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

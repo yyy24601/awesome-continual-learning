@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Generative multi-domain transfer learning for fault detection in data-scarce wind turbines](https://arxiv.org/abs/2608.30323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GenesisFunc: Multi-Agent Data Generation for Accurate and Generalizable Function-Calling](https://arxiv.org/abs/2605.28835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geographic Diversity Beats Data Volume for Cross-Domain Generalization in Zero-Label JEPA Driving World Models](https://arxiv.org/abs/2607.04500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Geometric Subspace Learning for Domain Generalization](https://arxiv.org/abs/2612.01377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [One scale to rule them all: interpretable multi-scale Deep Learning for predicting cell survival after proton and carbon ion irradiation](https://arxiv.org/abs/2601.15106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live IOS Apps](https://arxiv.org/abs/2610.39264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Effectiveness of Adaptation Strategies for VLM-Based Federated Learning in Remote Sensing](https://doi.org/10.1117/12.3116724) | 2026 | Artificial Intelligence and Image and Signal Processing for Remote Sensing XXXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [On the Generalization Gap in LLM Planning: Tests and Verifier-Reward RL](https://arxiv.org/abs/2601.14456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

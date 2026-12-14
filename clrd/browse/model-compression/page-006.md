@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Nano-U: Efficient Terrain Segmentation for Tiny Robot Navigation](https://arxiv.org/abs/2605.10210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Natural Language Processing: An Applied Research Practicum From Classical Text Processing to Multimodal and Agentic Systems](https://arxiv.org/abs/2605.03799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Near-Policy: Accelerating On-Policy Distillation via Asynchronous Generation and Selective Packing](https://arxiv.org/abs/2605.05940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval](https://arxiv.org/abs/2612.02850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Resource-Aware Federated Mixture-of-Experts with Adaptive Pruning for Onboard Learning in LEO Satellite Constellations](https://arxiv.org/abs/2609.31932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Responsible AI in Business](https://arxiv.org/abs/2602.13244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity](https://arxiv.org/abs/2612.15336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Rethinking Knowledge Distillation for Diffusion Language Models](https://arxiv.org/abs/2611.33670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

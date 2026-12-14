@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Designing Information in a Forest: Algorithmic Aspects](https://arxiv.org/abs/2611.16327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DetailAnywhere: Fashion Detail Generation via Cross-Modal Feature Alignment Distillation](https://arxiv.org/abs/2607.02220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [D-FROST: Decentralized Federated pRompt-tuning via Optimal tranSporT for Non-IID and Imbalanced Data](https://arxiv.org/abs/2609.01802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DFSAFNet: a dual-frequency domain and spatial feature cross-domain alignment fusion network for semantic segmentation](https://doi.org/10.1117/1.jrs.20.044511) | 2026 | Journal of Applied Remote Sensing | — | — | Metadata verified | metadata_api |
 | [DGCPath: Distribution-Aware Generative Contrastive Framework for Self-supervised Path Representation Learning -- Extended Version](https://arxiv.org/abs/2609.07316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diamond transports in quadratic-form and distorted optimal transport](https://arxiv.org/abs/2607.22589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -110,7 +113,7 @@
 | [EpiFormer: Learning Antigen-Antibody Interactions for Epitope Prediction via Geometric Deep Learning](https://arxiv.org/abs/2606.04154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Equality in all-exponent coupling bounds for Riesz capacity](https://doi.org/10.5281/zenodo.25030630) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Equilibrium with Differentiated Products as the Quantile Function of the Economy](https://arxiv.org/abs/2612.14045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Equivalence of optimal transport problems to regularization on the family of f-divergences](https://arxiv.org/abs/2604.12996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Equivalence of optimal transport problems to regularization on the family of f-divergences](https://doi.org/10.1109/isit62367.2026.11653750) | 2026 | IEEE International Symposium on Information Theory (ISIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ERA26-RES-3237 Impact of chronodisruption on blood pressure variability among prevalent hemodialysis patients in Egypt](https://doi.org/10.1093/ndt/gfag160.1898) | 2026 | Nephrology Dialysis Transplantation | — | — | Metadata verified | metadata_api |
 | [Erasing Thousands of Concepts: Towards Scalable and Practical Concept Erasure for Text-to-Image Diffusion Models](https://arxiv.org/abs/2604.16481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ergodic Optimization with Linear Constraints](https://arxiv.org/abs/2608.02435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -119,10 +122,8 @@
 | [Escort Entropic Optimal Transport for Controllable Tail Decay](https://arxiv.org/abs/2611.40803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ESFM: Reconstructing Unbalanced Dynamics via Reduction and Extended-Space Flow Matching](https://arxiv.org/abs/2611.36810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ESICA: A Scalable Framework for Text-Guided 3D Medical Image Segmentation](https://arxiv.org/abs/2604.24876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimating the Black-box LLM Uncertainty with Distribution-Aligned Adversarial Distillation](https://arxiv.org/abs/2605.05777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Black-Box Vulnerabilities with Wasserstein-Constrained Data Perturbations](https://arxiv.org/abs/2603.15867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Black-Box Vulnerabilities with Wasserstein-Constrained Data Perturbations](https://doi.org/10.1109/satml68715.2026.00010) | 2026 | IEEE Conference on Secure and Trustworthy Machine Learning (SaTML) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evaluating quality in synthetic data generation for large tabular health datasets](https://arxiv.org/abs/2604.15961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Test-Time Adaptation For Facial Expression Recognition Under Natural Cross-Dataset Distribution Shifts](https://arxiv.org/abs/2603.19994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Every Edit Its Own Budget: Per-Instruction Token Freezing for Training-Free Acceleration of Multi-Edit Image Editing](https://arxiv.org/abs/2611.32407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evidence-based Distributional Alignment for Large Language Models](https://arxiv.org/abs/2603.13305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EVL-ECG: Efficient ECG Interpretation With Multi-Aspect Heterogeneous Knowledge Distillation](https://arxiv.org/abs/2605.29977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -142,7 +143,6 @@
 | [Extension of coupling via the Projection of Optimal Transport](https://arxiv.org/abs/2603.27535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FADA: Accessible fetal ultrasound interpretation and annotation with a selectively distilled unified vision-language model](https://arxiv.org/abs/2606.11106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FA-DETR: A Structure-Prior and Feature-Alignment-Enhanced Real-Time Detection Transformer for Small-Object Detection in UAV Imagery](https://doi.org/10.3390/electronics15235725) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
-| [Failure Identification in Imitation Learning Via Statistical and Semantic Filtering](https://arxiv.org/abs/2604.13788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Failure of ambient closed-set large-deviation upper bounds in entropic optimal transport](https://arxiv.org/abs/2604.20827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FairDiff: Mitigating the Self-Reinforcing Matthew Effect in Diffusion Recommender Models](https://arxiv.org/abs/2609.36671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FAIR Universe Weak Lensing ML Uncertainty Challenge: Dataset and Cosmological Inference Competition](https://arxiv.org/abs/2611.10228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Rethinking Knowledge Distillation for Diffusion Language Models](https://arxiv.org/abs/2611.33670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking LLM Pruning via Test-Time Scaling](https://arxiv.org/abs/2611.01133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Neural Nonlinearity as Gating](https://arxiv.org/abs/2607.03148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Reverse KL as Adaptive Entropy Distillation](https://arxiv.org/abs/2608.14685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Teaching Students to Stand on Their Own: Distilling Vision Foundation Models for Fine-Grained Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2611.33749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TED: Training-Free Experience Distillation for Multimodal Reasoning](https://arxiv.org/abs/2603.26778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TeleGate: Whole-Body Humanoid Teleoperation via Gated Expert Selection with Motion Prior](https://arxiv.org/abs/2602.09628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Temperature-Adaptive Transformed Teacher Matching](https://arxiv.org/abs/2608.29099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

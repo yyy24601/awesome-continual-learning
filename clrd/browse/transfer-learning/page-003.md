@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Biological Sex Determination in Cadavers Using Deep Learning Algorithms from Computed Tomography Images of Pelvis and Skull](https://arxiv.org/abs/2606.22515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BiTro: Bidirectional Transfer Learning Enhances Bulk and Spatial Transcriptomics Prediction in Cancer Pathological Images](https://arxiv.org/abs/2603.14897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Borrowing Strength Across Stores: Transfer Learning for Choice-Based Revenue Management](https://arxiv.org/abs/2610.28708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boundary-Aligned Contribution Routing for Robust Optical--SAR Object Detection](https://arxiv.org/abs/2608.15261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BrainFusionNet: a deep learning and XAI model to understand local, global, and sequential features of MRI images for improved brain tumour detection](https://doi.org/10.1186/s40708-026-00303-3) | 2026 | Brain Informatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Breaking the Information Silo: Semantic Personas for Cross-Domain Recommendation](https://arxiv.org/abs/2606.01783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Data Gaps in Structural Fragility Modeling through Transfer Learning: Methodology and Case Studies](https://arxiv.org/abs/2606.18567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Efficient Transfer Learning of Robot Dynamic Models Using Morphological Similarity](https://doi.org/10.1109/codit70676.2026.11631228) | 2026 | 12th International Conference on Control, Decision and Information Technologies (CoDIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EGiME: Entropy-Guided Model Evaluation in Few-Shot Learning](https://arxiv.org/abs/2610.27029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Electrodermal Activity (EDA) for Stress Detection: A Comprehensive Survey and Benchmark](https://arxiv.org/abs/2609.22622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Emergence and Generalization of Neural Representations: From Learning to Unlearning](https://arxiv.org/abs/2612.08638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enabling Rapid Calibration of BCI Systems that Detect Movement-Related Cortical Potentials in Children with Cerebral Palsy](https://arxiv.org/abs/2607.19417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [English as an intermediary language in learning Spanish as a language other than English (LOTE): a learner-corpus study of errors by Chinese students](https://doi.org/10.15366/bibliotecababel2026.7.004) | 2026 | Biblioteca de Babel Revista de filología hispánica | — | — | Metadata verified | metadata_api |
-| [English-to-Prakrit Machine Translation via Multilingual Transfer Learning](https://arxiv.org/abs/2606.06038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

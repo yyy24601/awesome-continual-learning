@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CausalGraphX: A Counterfactual Graph Neural Network Framework for Explainable Systemic Risk Assessment](https://arxiv.org/abs/2607.14416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causality-Driven Disentangled Representation Learning in Multiplex Graphs](https://arxiv.org/abs/2603.24105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Causally-Constrained Probabilistic Forecasting for Time-Series Anomaly Detection](https://arxiv.org/abs/2604.17998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Mediation Analysis for Network Data with Graph Neural Network](https://arxiv.org/abs/2608.13274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Neighbourhood Learning for Invariant Graph Representations](https://arxiv.org/abs/2602.17934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal--Structural Dynamic Graph Learning for Online Transient Stability Trajectory Prediction in Power Systems](https://doi.org/10.1109/smartgridcomm69338.2026.11801330) | 2026 | IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [DiffHLS: Differential Learning for High-Level Synthesis QoR Prediction with GNNs and LLM Code Embeddings](https://doi.org/10.1109/iseda70083.2026.11751453) | 2026 | International Symposium of Electronics Design Automation (ISEDA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Diffusion-Induced Spatial Attention Overlapping Community Detection](https://arxiv.org/abs/2609.26737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors](https://arxiv.org/abs/2612.10898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Discovering new photovoltaics using optimal transport theory](https://doi.org/10.1039/d6fd00016a) | 2026 | Faraday Discussions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Disentangled Dual-Branch Graph Learning for Conversational Emotion Recognition](https://arxiv.org/abs/2604.14204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disentangling Homophily and Rarity: Explaining Failure in Graph Neural Networks](https://arxiv.org/abs/2608.14823) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

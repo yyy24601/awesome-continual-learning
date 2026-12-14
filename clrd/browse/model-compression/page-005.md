@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Knowledge-Centric Self-Improvement](https://arxiv.org/abs/2607.19592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation across Item and Code Spaces for Parallel Generative Recommendation](https://arxiv.org/abs/2610.32943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge distillation across teacher architectures for compact diabetic retinopathy grading](https://arxiv.org/abs/2610.35961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation Driven Semantic NOMA with GAN Refinement for 6G Robotic Vehicle Networks](https://arxiv.org/abs/2608.27198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [MuSID-KD: Multigranularity Knowledge Distillation for Generative Recommendation with Semantic IDs](https://arxiv.org/abs/2610.35218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NanoNet: Parameter-Efficient Learning with Label-Scarce Supervision for Lightweight Text Mining Model](https://arxiv.org/abs/2602.06093) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NanoNet: Ultra-Lightweight Network for MRI Brain Tumor Classification toward Edge AI](https://arxiv.org/abs/2611.11071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Nano-U: Efficient Terrain Segmentation for Tiny Robot Navigation](https://arxiv.org/abs/2605.10210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

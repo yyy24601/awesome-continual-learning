@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AlignedHPO: Efficient Surrogate-Guided Loss Hyperparameter Optimization](https://arxiv.org/abs/2611.22658) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Alternating Bi-Objective Optimization for Explainable Neuro-Fuzzy Systems](https://doi.org/10.1109/cai68641.2026.11536320) | 2026 | IEEE Conference on Artificial Intelligence (CAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Metaheuristic Framework for Optimized HAPS-Aided Localization in Urban Areas](https://doi.org/10.1109/taes.2026.3706330) | 2026 | IEEE Transactions on Aerospace and Electronic Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Mission Engineering Framework for Uncrewed Aerial Vehicle Design in GNSS-Denied Environments for Intelligence, Surveillance, and Reconnaissance Mission Sets](https://arxiv.org/abs/2602.22380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Modular Agentic Framework for Synthetically Constrained Multi-Objective Hit-to-Lead Optimization](https://arxiv.org/abs/2608.11483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Modular, Microservices-Based Digital Twin Architecture for Positive Energy Districts: Integrating Cadastral Data, Energy Simulations, and Unreal Engine 3D Visualization](https://doi.org/10.3390/land15122422) | 2026 | Land | — | — | Metadata verified | metadata_api |
@@ -177,28 +180,25 @@
 | [Entropy Pacing Policy Optimization for Multi-Task Agentic Reinforcement Learning](https://arxiv.org/abs/2607.07178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Eradicating Negative Transfer in Multi-Physics Foundation Models via Sparse Mixture-of-Experts Routing](https://arxiv.org/abs/2605.15179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ERFSL: An Efficient Reward Function Searcher via Language Models for Custom-Environment Multi-Objective Optimization (Student Abstract)](https://arxiv.org/abs/2605.19259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ERR+: Sequential Entropy Resolution for Efficient and Decisive LLM Reasoning](https://arxiv.org/abs/2608.28771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Escaping Offline Pessimism: Vector-Field Reward Shaping for Safe Frontier Exploration](https://arxiv.org/abs/2603.18326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Estimating and Orthogonalizing Unknown Pre-training Gradients for Continual Fine-tuning of Large Language Models](https://arxiv.org/abs/2609.30935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimating Decision Uncertainty from Preference Uncertainty: Application to Ground Vehicle Design](https://arxiv.org/abs/2604.27243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Estimating Decision Uncertainty from Preference Uncertainty: Application to Ground Vehicle Design](https://doi.org/10.1080/24725854.2026.2765533) | 2026 | IISE Transactions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evaluating Small Language Models for Front-Door Routing: A Harmonized Benchmark and Synthetic-Traffic Experiment](https://arxiv.org/abs/2604.02367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolutionary Data Theory: On the Similarities between Data Problems and Evolutionary Games](https://arxiv.org/abs/2605.26685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolutionary Multi-Task Optimization for LLM-Guided Program Discovery](https://arxiv.org/abs/2605.22613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolutionary Rule Extraction from Corporate Default Prediction Models](https://arxiv.org/abs/2605.29478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolve to Learn: Gradient-aligned experience evolution for model self-improvement](https://arxiv.org/abs/2611.32390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolving Jailbreaks: Automated Multi-Objective Long-Tail Attacks on Large Language Models](https://arxiv.org/abs/2603.20122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EVTradeMatch: A Mobility-Aware Multi-Objective Matching Framework for EV--EV Energy Trading](https://arxiv.org/abs/2609.10551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact and Evolutionary Algorithms for Sequential Multi-Objective Transmission Topology Planning](https://arxiv.org/abs/2605.03753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exergoeconomic multi-objective optimization of a geothermal steam–organic Rankine cascade hybridized with wind power for combined electricity and hydrogen production via PEM electrolysis](https://doi.org/10.17632/c5gbm2pykp) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [Experimental Realization of Optimized Ternary Mirror Coatings](https://arxiv.org/abs/2601.17886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ExpertVerse: A General-Purpose Benchmark for Expert-Level Reasoning in Knowledge-Intensive Visual Synthesis](https://arxiv.org/abs/2607.19341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Model Routing for Agentic Workflows](https://arxiv.org/abs/2604.03527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploration of Pareto-preserving Search Space Transformations in Multi-objective Test Functions](https://arxiv.org/abs/2604.08173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploration of Pareto-preserving Search Space Transformations in Multi-objective Test Functions](https://doi.org/10.1145/3795095.3805129) | 2026 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring new directions in enhancing the ACTS parameter optimization suite](https://arxiv.org/abs/2608.14714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the Potential of Multi-objective Optimization for Single-task Model Learning](https://arxiv.org/abs/2611.37884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong](https://arxiv.org/abs/2612.17272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fairness-Aware Performance Evaluation for Multi-Party Multi-Objective Optimization](https://arxiv.org/abs/2601.22497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fairness vs Performance: Characterizing the Pareto Frontier of Algorithmic Decision Systems](https://doi.org/10.1145/3805689.3812302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fairness vs Performance: Characterizing the Pareto Frontier of Algorithmic Decision Systems](https://doi.org/10.1145/3805689.3812302) | 2026 | Proceedings of the  ACM Conference on Fairness, Accountability, and Transparency | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FAQNAS: FLOPs-aware Hybrid Quantum Neural Architecture Search using Genetic Algorithm](https://doi.org/10.23919/date69613.2026.11539209) | 2026 | Design, Automation &amp;amp;amp; Test in Europe Conference (DATE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fast optics-based modeling enabling large-scale optimization of the H4 and M2 beamlines in the CERN SPS North Area](https://arxiv.org/abs/2607.28370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feasibility Restoration under Conflicting STL Specifications with Pareto-Optimal Refinement](https://arxiv.org/abs/2603.06947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

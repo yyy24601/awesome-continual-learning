@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive and Proximal Federated Optimization for Transferable Network Intrusion Detection](https://arxiv.org/abs/2610.19808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Bayesian Partner Selection for Federated Clinical Centers](https://arxiv.org/abs/2609.16446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Client Clustering and Coordination for Federated Learning Workflow Management in Edge Networks](https://arxiv.org/abs/2609.33544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Data Admission and Retention for Streaming Federated Learning](https://arxiv.org/abs/2607.23987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Determinantal Client Scheduling in Federated Learning](https://arxiv.org/abs/2609.23843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Dual-Weighting Framework for Federated Learning via Out-of-Distribution Detection](https://arxiv.org/abs/2602.01039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Closing the Semantic-Edge Gap: Tiny Language Models for 6G Wireless Intelligence](https://arxiv.org/abs/2609.03747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cluster-Aware Over-the-Air Federated Learning with Energy-Harvesting Devices: From Global Training to Model Personalization](https://arxiv.org/abs/2608.01426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clustering-Based User Selection in Federated Learning: Metadata Exploitation for 3GPP Networks](https://doi.org/10.1109/wcnc65185.2026.11555321) | 2026 | IEEE Wireless Communications and Networking Conference (WCNC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CLW-HFL: Task-Decomposed Hierarchical Federated Learning for Privacy-Preserving Network Intrusion Detection](https://arxiv.org/abs/2612.09677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CM-FTL: Federated Transfer Learning for Cross-Metric Trajectory Similarity Computation in Road Networks](https://arxiv.org/abs/2612.07453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CoASFL: Coupled Consistency Optimization for Asynchronous Split Federated Learning](https://arxiv.org/abs/2610.26992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

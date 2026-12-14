@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning in PINNs: Phase transition, diffusion equilibrium, and generalization](https://doi.org/10.1016/j.neunet.2025.107983) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Mitigating label noise in graph learning with information bottleneck-guided aggregation and adversarial consistency](https://doi.org/10.1016/j.patcog.2026.114271) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [Task-Agnostic Semantic Communications Relying on Information Bottleneck and Federated Meta-Learning](https://doi.org/10.1109/twc.2025.3632819) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Deep Generative Models for Spatial Networks via Spanning Tree Sampler](https://doi.org/10.1145/3774416) | 2025 | ACM Transactions on Knowledge Discovery from Data | B | — | Metadata verified | metadata_api |
 | [Interpretable High-order Knowledge Graph Neural Network for Predicting Synthetic Lethality in Human Cancers](https://doi.org/10.1093/bib/bbaf142) | 2025 | Briefings in Bioinformatics | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Augmentation-Free Graph Contrastive Learning of Invariant-Discriminative Representations](https://doi.org/10.1109/tnnls.2023.3248871) | 2024 | TNNLS | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -116,12 +119,9 @@
 | [Emergent Generalization by Representation Learning in Artificial Neural Networks](https://arxiv.org/abs/2607.10430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Emergent Sparsity in Frozen Random CNN Feature Extractors for Deep Reinforcement Learning](https://arxiv.org/abs/2607.26059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EMPURPLE: A Free Lunch for Diffusion Distillation based on the Information Bottleneck](https://arxiv.org/abs/2607.04276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimating Mutual Information between Time Series and Temporal Event Sequences Across Diverse Analysis Tasks](https://doi.org/10.1145/3770855.3817693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EST: Towards Efficient Scaling Laws in Click-Through Rate Prediction via Unified Modeling](https://arxiv.org/abs/2602.10811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Eve Infini-XOR U-Sensing: A Novel Mathematical Principle of Higher-Order Information Detection, Exponential Sensor-Alphabet Separation, and Discontinuous Optimal-Encoding Transitions](https://doi.org/10.5281/zenodo.24800360) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [EventVLA: Event-Driven Visual Evidence Memory for Long-Horizon Vision-Language-Action Policies](https://arxiv.org/abs/2606.20092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evidence-Grounded Mapping of Multimodal Human Sensing Psychological Transdiagnostic Dimensions](https://arxiv.org/abs/2608.24903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EvoDS: Self-Evolving Autonomous Data Science Agent with Skill Learning and Context Management](https://doi.org/10.1145/3770855.3818002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Concept Subspace for Self-explainable Text-Attributed Graph Learning](https://arxiv.org/abs/2604.11986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [External Clustering Validation by the Homogeneity-Parsimony Trade-off](https://arxiv.org/abs/2607.20799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature Selection under Class Imbalance: An Empirical Comparison of Correlation and Mutual Information](https://doi.org/10.15622/ia.25.5.4) | 2026 | Informatics and Automation | — | — | Metadata verified | metadata_api |

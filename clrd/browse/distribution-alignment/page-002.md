@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive distribution calibration via optimal transport for imbalanced SAR automatic target recognition](https://doi.org/10.1016/j.sigpro.2026.110772) | 2026 | Signal Processing | C | — | Metadata verified | metadata_api |
+| [Adversarial Batch Representation Augmentation for Batch Correction in High-Content Cellular Screening](https://doi.org/10.1016/j.knosys.2026.115829) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [BAC-TL: Behavior analogical construction transfer learning for P2P network threat detection](https://doi.org/10.1007/s12083-026-02317-4) | 2026 | Peer-to-Peer Networking and Applications | C | — | Metadata verified | metadata_api |
 | [Bidirectional Adaptive Transformers for Multimodal Anomaly Detection](https://doi.org/10.1016/j.eswa.2026.132129) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Domain Distribution Alignment for Segmentation of Private Unannotated 3D Medical Images](https://doi.org/10.1145/3822597) | 2026 | ACM Transactions on Computing for Healthcare | C | — | Metadata verified | metadata_api |
 | [DDS-UDA: Dual-Domain Synergy for Unsupervised Domain Adaptation in Joint Segmentation of Optic Disc and Optic Cup](https://doi.org/10.1016/j.media.2026.104056) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Beyond Empirical Support: Structured Outlier Generation via Sinkhorn Optimal Transport](https://arxiv.org/abs/2609.31470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Expected Information Gain: Stable Bayesian Optimal Experimental Design with Integral Probability Metrics and Plug-and-Play Extensions](https://arxiv.org/abs/2604.21849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Feature and Structure Alignment: Learning Transferable Propagation Knowledge for Graph Foundation Models](https://arxiv.org/abs/2607.28980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Feature Space: Semantic-to-Parameter Generation for Zero-Shot Skeleton-based Action Recognition](https://arxiv.org/abs/2612.01155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Gradient Flow: Identifiability and Recovery from Distribution Snapshots](https://arxiv.org/abs/2609.35060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Modeling Order: Dual-Path Spatiotemporal Representation Learning for Cross-Subject EEG Emotion Recognition](https://arxiv.org/abs/2610.35540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

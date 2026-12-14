@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Domain Adaptation with Conditional Distribution Matching and Generalized Label Shift](https://proceedings.neurips.cc/paper_files/paper/2020/hash/dfbfa7ddcfffeb581f50edcf9a0204bb-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Domain Generalization for Medical Imaging Classification with Linear-Dependency Regularization](https://proceedings.neurips.cc/paper_files/paper/2020/hash/201d7288b4c18a679e48b31c72c30ded-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Heuristic Domain Adaptation](https://proceedings.neurips.cc/paper_files/paper/2020/hash/555d6702c950ecb729a966504af0a635-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Implicit Class-Conditioned Domain Alignment for Unsupervised Domain Adaptation](https://proceedings.mlr.press/v119/jiang20d.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Instance Adaptive Self-Training for Unsupervised Domain Adaptation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/5406_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -31,6 +33,7 @@
 | [DADiff: Diffusion-Driven Cross-Domain Policy Adaptation for Reinforcement Learning](https://doi.org/10.1109/iros61738.2026.11777568) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Decoupled and Divergence-Conditioned Prompt for Multi-domain Dynamic Graph Foundation Models](https://doi.org/10.1109/tpami.2026.3751712) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Domain-Adaptive Dual-Gating Mixture of Experts for Generalizable Speech Deepfake Detection](https://doi.org/10.21437/interspeech.2026-1778) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Exploring the potential and limitations of Model Merging for Multi-Domain Adaptation in ASR](https://doi.org/10.21437/interspeech.2026-1969) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MambAdapter: Lightweight Mamba-Based Adapters for Parameter-Efficient Transfer Learning in Speech and Audio](https://doi.org/10.21437/interspeech.2026-1522) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Source-Free Domain Adaptation with Vision-Language Prior](https://doi.org/10.1007/s11263-026-03023-7) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unknown-aware Dual-temperature Open-set Contrastive Graph Domain Adaptation](https://doi.org/10.1109/tpami.2026.3759479) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -94,6 +97,7 @@
 | [Source-free Video Domain Adaptation by Learning from Noisy Labels](https://doi.org/10.1016/j.patcog.2024.111328) | 2025 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Style Transfer with Diffusion Models for Synthetic-to-Real Domain Adaptation](https://doi.org/10.1016/j.cviu.2025.104445) | 2025 | Computer Vision and Image Understanding | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Unsupervised Domain Adaptation for Neural Networks via Moment Alignment](https://doi.org/10.1016/j.ins.2019.01.025) | 2019 | Information Sciences | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Fairness-Aware Partial-label Domain Adaptation for Voice Classification of Parkinson&#x27;s and ALS](https://doi.org/10.1016/j.patrec.2026.11.023) | 2027 | Pattern Recognition Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mind the Gap: Continuous Magnification Sampling for Pathology Foundation Models](https://doi.org/10.1016/j.media.2026.104327) | 2027 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Cascaded Unsupervised-Supervised NLP Pipeline for Detecting Accusatory Language in Public Procurement](https://doi.org/10.1109/tcss.2026.3724012) | 2026 | IEEE Transactions on Computational Social Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Comprehensive Review of One-Pixel Attack: Research Status, Taxonomy, Applications, Regulation Policy and Future Directions](https://doi.org/10.1016/j.neucom.2026.134818) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [Annular liquid jets: exact constraint absorption and finite-time loss of global admissibility](https://doi.org/10.1063/5.0355839) | 2026 | Physics of Fluids | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Underexplored Frontier: Large Language Models for Rare Disease Patient Education and Communication -- A scoping review](https://doi.org/10.1109/ichi69079.2026.00254) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Unsupervised Tensor-Based Domain Alignment](https://arxiv.org/abs/2601.18564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AnyGroundBench: A Multi-Domain Adaptation Benchmark for Video Grounding in VLMs](https://arxiv.org/abs/2607.02269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [APRIL: Ambiguity-Aware Expert Routing for Respiratory Sound Domain-Incremental Learning](https://arxiv.org/abs/2610.27942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [APRIL-MedSeg: A Modular Medical Image Segmentation Toolbox Embracing Modern Paradigms](https://arxiv.org/abs/2606.30577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Architecture-Adaptive Uncertainty Fusion for Deepfake Detection](https://arxiv.org/abs/2606.06666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

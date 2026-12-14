@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Decoding Insect Song: A Multitask Semisupervised Orthoptera Bioacoustic Classifier](https://arxiv.org/abs/2606.13236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoupling Vision and Language: Codebook Anchored Visual Adaptation](https://arxiv.org/abs/2602.19449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Barycentric Regression for Optimal Transport Map Estimation and Its Statistical Optimality](https://arxiv.org/abs/2609.06598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Fusion Memory: A Chunk-Level Parametric Memory for Large Language Models](https://arxiv.org/abs/2610.25100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Generative Models in Condition and Structural Health Monitoring: Opportunities, Limitations and Future Outlook](https://doi.org/10.1016/j.ymssp.2026.114277) | 2026 | Mechanical Systems and Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DeepJEB++: Foundation Model-Driven Large-Scale 3D Engineering Dataset via 2D Latent Space Augmentation](https://arxiv.org/abs/2606.12994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis](https://doi.org/10.1038/s41746-026-03516-2) | 2026 | npj Digital Medicine | — | — | Metadata verified | metadata_api |
@@ -118,26 +122,22 @@
 | [Ensemble Detectors with Domain-Adaptive Post-Processing for Sim2Real Roadside LiDAR Object Detection](https://arxiv.org/abs/2612.10497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropic Projection Alignment: Estimating, Explaining, and Improving Model Performance Under Distribution Shift](https://arxiv.org/abs/2605.31250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Environment-Conditioned Diffusion Meta-Learning for Data-Efficient WiFi Localization](https://arxiv.org/abs/2605.10004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EQ-5D Classification Using Biomedical Entity-Enriched Pre-trained Language Models and Multiple Instance Learning](https://arxiv.org/abs/2602.21216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EQ-5D Classification Using Biomedical Entity-Enriched Pre-trained Language Models and Multiple Instance Learning](https://doi.org/10.1109/sami68106.2026.11420295) | 2026 | IEEE 24th World Symposium on Applied Machine Intelligence and Informatics (SAMI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ERTS: Adversarial Robustness Testing of Ethical AI via Semantic Perturbation in a Bounded Consequence Space](https://doi.org/10.5281/zenodo.20544025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Escaping the Capacity Ceiling: Routing on the Stiefel Manifold for Bilinear SPD Layers](https://arxiv.org/abs/2605.31043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ESRVS: Extreme Semi-Supervised Retinal Vessel Segmentation with a Single Annotated Image](https://arxiv.org/abs/2607.24453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimate Level Adjustment For Inference With Proxies Under Random Distribution Shifts](https://arxiv.org/abs/2605.06484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EttinSetNet-48M: Hypothesis-First Shared-Prefix Encoding for Efficient Set-Level Decisions](https://doi.org/10.5281/zenodo.25130952) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [EURO-5K: When Does Domain Pretraining Matter? Benchmarking Transformers for EU Reporting Obligation Extraction](https://arxiv.org/abs/2606.02971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Hallucinations in Domain-Adapted Large Language Models](https://arxiv.org/abs/2606.07521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EvBS: Event-guided Blur Synthesis for Domain-adaptive Motion Deblurring](https://arxiv.org/abs/2608.08066) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EVE: A Domain-Specific LLM Framework for Earth Intelligence](https://arxiv.org/abs/2604.13071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EvBS: Event-guided Blur Synthesis for Domain-adaptive Motion Deblurring](https://doi.org/10.1145/3767308.3835301) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EVF-Bench: A Comprehensive Benchmark for E-commerce Visual Effects in Video Generation](https://arxiv.org/abs/2611.24116) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evidence-Based Text-Conditioned 3D CT Synthesis for Ovarian Cancer](https://arxiv.org/abs/2606.28980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EW-DETR: Evolving World Object Detection via Incremental Low-Rank DEtection TRansformer](https://arxiv.org/abs/2602.20985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Experiment-free disruption prediction for new devices enabled by synthetic diagnostic data augmentation](https://arxiv.org/abs/2606.08462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Experiment-free disruption prediction for new devices enabled by synthetic diagnostic data augmentation](https://doi.org/10.1088/1361-6587/aea7d3) | 2026 | Plasma Physics and Controlled Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explainable Cross-Domain GPS Spoofing Detection in UAVs: A Comparative Study of Transfer Learning and DeepCORAL with Grad-CAM](https://doi.org/10.21203/rs.3.rs-11860497/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Explicit Entropic Constructions for Coverage, Facility Location, and Graph Cuts](https://arxiv.org/abs/2601.12724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Noise Inseparability for Weakly-Supervised Discriminative Speech Denoising Using Noisy Targets](https://arxiv.org/abs/2606.02327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring the potential and limitations of Model Merging for Multi-Domain Adaptation in ASR](https://arxiv.org/abs/2603.05354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FADA: Few-Shot Domain Adaptation via Dynamics Alignment for Humanoid Control](https://arxiv.org/abs/2606.28476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fairness-Aware Partial-label Domain Adaptation for Voice Classification of Parkinson&#x27;s and ALS](https://arxiv.org/abs/2602.18535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FAN-LoRA: A Fourier-Adaptive Nonlinear Low-Rank Adaptor for Medical Foundation Model Domain Adaptation](https://arxiv.org/abs/2608.26531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Generative Grasping via Lie Group-Constrained MeanFlow](https://arxiv.org/abs/2608.26076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Gradient-Based Approximation of Continuous Dynamic Time Warping](https://arxiv.org/abs/2610.13129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

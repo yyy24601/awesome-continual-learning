@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Body Habitus Dominates Solver Choice as a Source of Uncertainty in MRI Safety Assessment of Active Implantable Medical Devices](https://arxiv.org/abs/2607.02816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [$\boldsymbol{B_c}$ Meson Spectroscopy from Bayesian MCMC: Probing Confinement and State Mixing](https://doi.org/10.1140/epjc/s10052-026-16315-6) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Bootstrap-Conditioned Action Selection with Tabular Foundation Models](https://arxiv.org/abs/2608.06559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boundary-Centric Clip-Budgeted Active Learning for Temporal Action Segmentation](https://arxiv.org/abs/2604.15173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Brain-PACE: A Deep Siamese MRI Framework for Modelling Longitudinal Brain Acceleration](https://arxiv.org/abs/2609.11378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking Diversity Collapse in Spiking Pseudo-Ensembles for Efficient OOD Detection in Remote Sensing](https://arxiv.org/abs/2608.01090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking the Prototype Bias Loop: Confidence-Aware Federated Contrastive Learning for Highly Imbalanced Clients](https://arxiv.org/abs/2603.03007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Conformal Prediction and Scenario Optimization: Discarded Constraints and Modular Risk Allocation](https://arxiv.org/abs/2603.19396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Constellation Design and System Analysis for Sensing-assisted Vehicular Communications](https://arxiv.org/abs/2611.40561) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constrained Weighted Bayesian Bootstrap](https://arxiv.org/abs/2606.04237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constraining the Low-$p_T$ $η/π^0$ Ratio for Direct-Photon Analyses with Blast-Wave Fits to $π$, $K$, and $p$ Spectra](https://doi.org/10.1103/g5b3-6fdk) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constraint-Aware Neurosymbolic Uncertainty Quantification with Bayesian Deep Learning for Scientific Discovery](https://arxiv.org/abs/2601.12442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Context Distribution Restoration for Social Surveys: A Recoverability-Adaptive Transport Framework](https://arxiv.org/abs/2607.12535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Continuous-Time Probabilistic Correctors for Uncertainty-Aware Physics-Based Spacecraft Trajectory Forecasting](https://arxiv.org/abs/2606.21021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contraction Theory for Rendezvous and Proximity Operations](https://arxiv.org/abs/2611.39232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ContraMap: Contrastive Uncertainty Mapping for Robot Environment Representation](https://arxiv.org/abs/2603.27632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

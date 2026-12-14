@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DEAL: Dense Multi-Modal Alignment of Frozen Unimodal Encoders](https://arxiv.org/abs/2612.03913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decision Transformer with Task-Aware Representations for Offline Meta-Reinforcement Learning](https://arxiv.org/abs/2611.04010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoding Insect Song: A Multitask Semisupervised Orthoptera Bioacoustic Classifier](https://arxiv.org/abs/2606.13236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepCORO-CLIP: A Multi-View Foundation Model for Comprehensive Coronary Angiography Video-Text Analysis and External Validation](https://arxiv.org/abs/2603.17675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -132,12 +133,12 @@
 | [Enhancing Tabular Anomaly Detection via Pseudo-Label-Guided Generation](https://arxiv.org/abs/2604.18266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Transformer Representations of Symbolic ODE Expressions](https://arxiv.org/abs/2609.24746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropy-Guided Self-Supervised Learning for Medical Image Classification](https://arxiv.org/abs/2605.21970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EpicCBR: Item-Relation-Enhanced Dual-Scenario Contrastive Learning for Cold-Start Bundle Recommendation](https://doi.org/10.1145/3773966.3777993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EpicCBR: Item-Relation-Enhanced Dual-Scenario Contrastive Learning for Cold-Start Bundle Recommendation](https://doi.org/10.1145/3773966.3777993) | 2026 | Proceedings of the Nineteenth ACM International Conference on Web Search and Data Mining | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Episodic Memory Temporal Consistency for Cooperative Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2606.04492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Equilibrium contrastive learning for imbalanced image classification](https://doi.org/10.1109/tetci.2026.3670635) | 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Equivariant Multi-agent Reinforcement Learning for Multimodal Vehicle-to-Infrastructure Systems](https://arxiv.org/abs/2604.06914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Equivariant Multi-agent Reinforcement Learning for Multimodal Vehicle-to-Infrastructure Systems](https://doi.org/10.1109/tmlcn.2026.3683038) | 2026 | IEEE Transactions on Machine Learning in Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EReCu: Pseudo-label Evolution Fusion and Refinement with Multi-Cue Learning for Unsupervised Camouflage Detection](https://arxiv.org/abs/2603.11521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ERGO-ML: The assembly histories of HSC galaxy images via invertible neural networks, contrastive learning, and cosmological simulations](https://arxiv.org/abs/2601.19148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ERGO-ML: The assembly histories of HSC galaxy images via invertible neural networks, contrastive learning, and cosmological simulations](https://doi.org/10.1093/mnras/stag1057) | 2026 | Monthly Notices of the Royal Astronomical Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Escaping the Linearity Trap: Manifold Detours for Black-Box Adversarial Attacks on Singing Audio Deepfake Detection](https://arxiv.org/abs/2605.30366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EUPHORIA: Efficient Universal Planning via Hybrid Optimization for Robust Industrial Robotic Assembly](https://arxiv.org/abs/2605.18872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Pretrained General-Purpose Audio Representations for Music Genre Classification](https://arxiv.org/abs/2603.13871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -145,13 +146,12 @@
 | [EvaNet: Towards More Efficient and Consistent Infrared and Visible Image Fusion Assessment](https://arxiv.org/abs/2604.02896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EventCLR: Contrastive Self-Supervised Learning for Few-Shot Event-Based Vision using Spiking Neural Networks](https://doi.org/10.1088/2634-4386/aebe58) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Event Fields: Learning Latent Event Structure for Waveform Foundation Models](https://arxiv.org/abs/2605.08685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evidence Subspace Projection: Measuring How Much Evidence Explains Deepfake Detection in Self-Supervised Speech Models](https://arxiv.org/abs/2607.11538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolutionary Multi-Objective Fusion of Deepfake Speech Detectors](https://arxiv.org/abs/2604.01330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evolutionary Multi-Objective Fusion of Deepfake Speech Detectors](https://doi.org/10.1109/cec69861.2026.11727188) | 2026 | IEEE Congress on Evolutionary Computation (CEC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EvolvingAvatar: Interactive 3D Head Generation That Adapts as Conversations Unfold](https://arxiv.org/abs/2609.35616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolving Dexterous Robots from Scratch](https://arxiv.org/abs/2609.33101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evo-Retriever: LLM-Guided Curriculum Evolution with Viewpoint-Pathway Collaboration for Multimodal Document Retrieval](https://arxiv.org/abs/2603.16455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expanding SPHERE-JEPA: A Family of Statistical Regularizers for the Hypersphere](https://arxiv.org/abs/2606.17603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainable Deepfake Detection with Feature-robust Augmentation and Evidence-grounded Explanation Optimization](https://arxiv.org/abs/2608.20913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainable Deepfake Detection with Feature-robust Augmentation and Evidence-grounded Explanation Optimization](https://doi.org/10.1145/3767308.3838608) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explainable Interictal Epileptiform Discharge Detection Method Based on Scalp EEG and Retrieval-Augmented Generation](https://arxiv.org/abs/2602.14170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Intrinsic Duality for Multi-Hop Question Generation](https://arxiv.org/abs/2608.00712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Multi-Modal Large Language Models and Two-Stage Fine-Tuning for Fashion Image Retrieval](https://arxiv.org/abs/2606.19684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -161,7 +161,7 @@
 | [Expressivity In Multimodal Contrastive Learning](https://arxiv.org/abs/2608.17203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ExStereo: Lifting 2D Vision-Language-Action Models to 3D with Explicit Stereo Representations](https://arxiv.org/abs/2610.04805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Extended Field-of-View Passive mmWave Imaging Using Implicit Neural Representations](https://arxiv.org/abs/2611.03396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Extracting accent features in spoken Brazilian Portuguese without sociolinguistic labels](https://arxiv.org/abs/2605.30457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Extracting accent features in spoken Brazilian Portuguese without sociolinguistic labels](https://doi.org/10.14209/sbrt.2026.1571299957) | 2026 | Anais do XLIV Simpósio Brasileiro de Telecomunicações e Processamento de Sinais | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Extracting Governing Equations from Latent Dynamics via Multi-View Contrastive Learning](https://arxiv.org/abs/2606.13260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [F2F-AP: Flow-to-Future Asynchronous Policy for Real-time Dynamic Manipulation](https://arxiv.org/abs/2604.02408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Face-Guided Sentiment Boundary Enhancement for Weakly-Supervised Temporal Sentiment Localization](https://arxiv.org/abs/2603.14750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

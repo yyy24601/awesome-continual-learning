@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Coalition-Aware Skill Reliability for Self-Evolving Agents](https://arxiv.org/abs/2608.22610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coarsely Proper Actions of Topological Groups](https://arxiv.org/abs/2607.18158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CodeSkill: Latent Skill Abstraction for Long-Horizon Code Agents](https://arxiv.org/abs/2609.33243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative AI agents uncover compact symbolic patterns in human behaviour](https://arxiv.org/abs/2612.01742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Collaborative Temporal Feature Generation via Critic-Free Reinforcement Learning for Cross-User Sensor-Based Activity Recognition](https://arxiv.org/abs/2603.16043) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Color Fundus Photography Analysis: Co-evolution of Data, Preprocessing, and Modeling toward Multimodal AI](https://arxiv.org/abs/2607.23972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Common Principal Component Networks for Domain Generalization](https://arxiv.org/abs/2605.05136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Communication-Efficient Federated Domain Generalization in Edge Networks via Dynamic Prototype Regulation](https://arxiv.org/abs/2610.25810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Community Driving-Safety Deterioration as a Push Factor for Public Endorsement of AI Driving Capability](https://arxiv.org/abs/2604.04775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -126,23 +132,16 @@
 | [Evi-Steer: Learning to Steer Biomedical Vision-Language Models through Efficient and Generalizable Evidential Tuning](https://arxiv.org/abs/2605.26292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolving Medical Imaging Agents via Experience-driven Self-skill Discovery](https://arxiv.org/abs/2603.05860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exactness at Inference: A Representational Criterion for Out-of-Distribution Generalization](https://arxiv.org/abs/2609.24942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ExDet: Open-Domain Open-Vocabulary Detection with Cross-modal Extrapolation and Rectification](https://arxiv.org/abs/2606.09360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Experience with Single Domain Generalization in Real World Medical Imaging Deployments](https://arxiv.org/abs/2601.16359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainability-Guided Defense: Attribution-Aware Model Refinement Against Adversarial Data Attacks](https://arxiv.org/abs/2601.00968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainable Deepfake Detection with RL Enhanced Self-Blended Images](https://arxiv.org/abs/2601.15624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ExDet: Open-Domain Open-Vocabulary Detection with Cross-modal Extrapolation and Rectification](https://doi.org/10.1145/3767308.3835077) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploiting Longitudinal Context in Clinician-Verified Interactive Lesion Tracking](https://arxiv.org/abs/2605.23118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploiting Neural Audio Codec Latents for Adversarial Audio Attacks](https://arxiv.org/abs/2606.20893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Noise Inseparability for Weakly-Supervised Discriminative Speech Denoising Using Noisy Targets](https://arxiv.org/abs/2606.02327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploration of Fast-Slow Latent Recurrence for Train-Short, Test-Long Generalization](https://arxiv.org/abs/2604.01577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Fine-Tuning for In-Context Retrieval and Efficient KV-Caching in Long-Context Language Models](https://arxiv.org/abs/2601.18527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring the Scale and Diversity of Speech Anti-spoofing Datasets: Experiments and Analysis](https://arxiv.org/abs/2606.08038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EXPOSE: Explainable and Domain-Robust Embeddings from Pathology Vision Foundation Models using Sparse Autoencoders](https://arxiv.org/abs/2608.28191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exposure-Conditioned Depth-Free Space-Variant Defocus Augmentation for Single Domain-Generalized Detection](https://arxiv.org/abs/2612.13333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Extending Rademacher Complexity-Based Generalization Theory to Domain Generalization](https://arxiv.org/abs/2611.25650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [External Benchmarking of Lung Ultrasound Models for Pneumothorax-Related Signs: A Manifest-Based Multi-Source Study](https://arxiv.org/abs/2603.26832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [External Benchmarking of Lung Ultrasound Models for Pneumothorax-Related Signs: A Manifest-Based Multi-Source Study](https://doi.org/10.1002/ctd2.70152) | 2026 | Clinical and Translational Discovery | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FailBench: How Reliable are VLMs at Judging Robot Task Success?](https://arxiv.org/abs/2609.03611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fairness-Aware Partial-label Domain Adaptation for Voice Classification of Parkinson&#x27;s and ALS](https://arxiv.org/abs/2602.18535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FAIR_XAI: Improving Multimodal Foundation Model Fairness via Explainability for Wellbeing Assessment](https://arxiv.org/abs/2604.23786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FAIR_XAI: Improving Multimodal Foundation Model Fairness via Explainability for Wellbeing Assessment](https://doi.org/10.1145/3776574.3831199) | 2026 | Proceedings of the 28th International Conference On Multimodal Interaction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fake News and Rumor Detection on Social Media: A Review of Machine Learning and Deep Learning Approaches](https://doi.org/10.5281/zenodo.25033831) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Fast Time-Varying Exponentiated Convolution Methods for Generative Direction Dependent Reverberation](https://arxiv.org/abs/2609.24809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FCUS-rPPG: A Fast-Converging Unsupervised Framework for Remote Photoplethysmography via Gradient Oscillation Suppression](https://arxiv.org/abs/2606.03050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Generative Inverse Estimation of 3D Atomic Coordination from Near-Edge Spectra via Equivariant Diffusion Models](https://arxiv.org/abs/2602.16133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative modeling for fusion: a large-scale benchmark of stellarator fast-ion simulations](https://arxiv.org/abs/2610.37910) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Molecular Morphing for Flexible-Size Design via Unbalanced Optimal Transport](https://arxiv.org/abs/2606.07239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generative multi-domain transfer learning for fault detection in data-scarce wind turbines](https://arxiv.org/abs/2608.30323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

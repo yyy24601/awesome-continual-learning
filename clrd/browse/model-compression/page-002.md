@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Agentic Cost-Aware Query Planning with Knowledge Distillation for Big Data Analytics](https://arxiv.org/abs/2605.17831) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agentic Knowledge Distillation: Autonomous Training of Small Language Models for SMS Threat Detection](https://arxiv.org/abs/2602.10869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AgenticPruner: MAC-Constrained Neural Network Compression via LLM-Driven Strategy Search](https://arxiv.org/abs/2601.12272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agile Reinforcement Learning through Separable Neural Architecture and Applications](https://arxiv.org/abs/2601.23225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AGQ: Action-Guided Ultra-Low-Bit Quantization for Vision-Language-Action Models](https://arxiv.org/abs/2610.33074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Graphical Framework for Knowledge Exchange Between Humans and Neural Networks](https://doi.org/10.3390/jimaging12120622) | 2026 | Journal of Imaging | — | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [CrossGMN: Graph Metanetworks for Cross-Architecture Weight-Space Transformations](https://arxiv.org/abs/2610.01649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Modal Knowledge Distillation for Acoustic Pedestrian Detection](https://arxiv.org/abs/2609.31785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Modal Knowledge Distillation for PET-Free Amyloid-Beta Detection from MRI](https://arxiv.org/abs/2604.12574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Modal Knowledge Distillation from Spatial Transcriptomics to Histology](https://arxiv.org/abs/2604.09076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Paradigm Knowledge Distillation: A Comprehensive Study of Bidirectional Transfer Between Random Forests and Deep Neural Networks for Big Data Applications](https://arxiv.org/abs/2605.19299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CrossWave enables reduced-sensing microscopy through cross-wavelength knowledge distillation](https://arxiv.org/abs/2612.12060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

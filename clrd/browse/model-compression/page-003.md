@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cross-Modal Knowledge Distillation from Spatial Transcriptomics to Histology](https://arxiv.org/abs/2604.09076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Paradigm Knowledge Distillation: A Comprehensive Study of Bidirectional Transfer Between Random Forests and Deep Neural Networks for Big Data Applications](https://arxiv.org/abs/2605.19299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CrossWave enables reduced-sensing microscopy through cross-wavelength knowledge distillation](https://arxiv.org/abs/2612.12060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Crowd Counting on Resource-Constrained Edge Devices Using Attention-Based Structural Asymmetric Contrastive Knowledge Distillation](https://jutif.if.unsoed.ac.id/index.php/jurnal/article/view/6073) | 2026 | Jurnal Teknik Informatika (Jutif) | — | — | Metadata verified | metadata_api |
 | [CS3: Efficient Online Capability Synergy for Two-Tower Recommendation](https://arxiv.org/abs/2604.22761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [CS3: Efficient Online Capability Synergy for Two-Tower Recommendation](https://arxiv.org/abs/2604.19269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -185,21 +188,18 @@
 | [Enhancing the QA Model through a Multi-domain Debiasing Framework](https://arxiv.org/abs/2601.11581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropy-aware Masking for Masked Language Modeling](https://doi.org/10.18653/v1/2026.starsem-conference.27) | 2026 | Proceedings of the 15th Joint Conference on Lexical and Computational Semantics (&#42;SEM ) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Entropy Reveals Block Importance in Masked Self-Supervised Vision Transformers](https://arxiv.org/abs/2602.03918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EPTS: Elastic Post-Training Sparsity for Efficient Large Language Model Compression](https://arxiv.org/abs/2606.25285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Escaping the Procrustean Bed: Groupwise Orthogonal Connectors for Audio-Language Models](https://arxiv.org/abs/2607.06014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E-SMAD: A Simple yet Effective Ensemble of Student Models for Adversarial Defense](https://arxiv.org/abs/2611.41272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ESTS at WMT26: Routing-Informed Expert Pruning for Model Compression](https://arxiv.org/abs/2609.12310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Explainable AI Attribution Methods in Neural Machine Translation via Attention-Guided Knowledge Distillation](https://arxiv.org/abs/2603.11342) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating the Expressive Appropriateness of Speech in Rich Contexts](https://arxiv.org/abs/2605.09413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Explainable AI Attribution Methods in Neural Machine Translation via Attention-Guided Knowledge Distillation](https://doi.org/10.1017/nlp.2026.10028) | 2026 | Natural Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evaluation of Model Compression Techniques for Deploying Machine Learning in Resource-Constrained Environments](https://doi.org/10.61453/jods.v20260409) | 2026 | Journal of Data Sciences | — | — | Metadata verified | metadata_api |
 | [EVA-Net: Subject-Independent EEG Motor Decoding with Video-Derived Motor Priors](https://arxiv.org/abs/2606.01884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EviSlide-MIL: Multi-Query Pooling and Shared Prediction for Class-Incremental Whole-Slide Image Classification](https://arxiv.org/abs/2611.23212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EVL-ECG: Efficient ECG Interpretation With Multi-Aspect Heterogeneous Knowledge Distillation](https://arxiv.org/abs/2605.29977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EvoDRC: A Self-Evolving Agentic Framework for Automated DRC Violation Repair](https://arxiv.org/abs/2607.20019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolving Knowledge Distillation for Lightweight Neural Machine Translation](https://doi.org/10.1109/ictai66417.2025.00092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exceeding Structural Pruning for Diffusion Transformers without Training](https://arxiv.org/abs/2611.40797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainability-Inspired Layer-Wise Pruning of Deep Neural Networks for Efficient Object Detection](https://arxiv.org/abs/2602.14040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainable Multi-Loss Distillation Framework for Efficient and Interpretable Shrimp Disease Text Classification](https://arxiv.org/abs/2608.29027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainable Multi-Loss Distillation Framework for Efficient and Interpretable Shrimp Disease Text Classification](https://doi.org/10.1007/s44443-026-01271-8) | 2026 | Journal of King Saud University Computer and Information Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explicit, Not Longer: What Makes Epistemic Stance Survive Memory Compression](https://arxiv.org/abs/2608.06953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Correlations in Federated Learning: Opportunities and Practical Limitations](https://arxiv.org/abs/2604.14751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the Performance Frontier of Compact Unified Image Generation Models](https://arxiv.org/abs/2608.20334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

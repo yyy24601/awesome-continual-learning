@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An Attention-Driven Heterogeneous GNN Model for Credit Card Fraud Detection](https://arxiv.org/abs/2609.32106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Attention-Guided Graph Neural Network Surrogate for Boundary Integral Computation in Physical Field Reconstruction](https://arxiv.org/abs/2610.15590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AnchorRM: Parallel Intra-Batch State Reconstruction with Anchor-Based Residual Memory for Temporal Graph Neural Networks](https://arxiv.org/abs/2610.27558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Efficient High-Degree, High-Order Equivariant Graph Neural Network for Direct Crystal Structure Optimization](https://arxiv.org/abs/2603.23941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Enhanced Adaptive Graph Neural Network (AGNN) for Hardware Trojan Identification](https://arxiv.org/abs/2611.40534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A New Workflow for Materials Discovery Bridging the Gap Between Experimental Databases and Graph Neural Networks](https://doi.org/10.1016/j.jmmm.2026.174131) | 2026 | Journal of Magnetism and Magnetic Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Causal and Federated Multimodal Learning for Cardiovascular Risk Prediction under Heterogeneous Populations](https://arxiv.org/abs/2601.06140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Discovery with False Positive Error Control](https://arxiv.org/abs/2611.25376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal Graph Learning via Distributional Invariance of Cause-Effect Relationship](https://arxiv.org/abs/2602.03353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CausalGraphX: A Counterfactual Graph Neural Network Framework for Explainable Systemic Risk Assessment](https://arxiv.org/abs/2607.14416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causality-Driven Disentangled Representation Learning in Multiplex Graphs](https://arxiv.org/abs/2603.24105) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causally-Constrained Probabilistic Forecasting for Time-Series Anomaly Detection](https://arxiv.org/abs/2604.17998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

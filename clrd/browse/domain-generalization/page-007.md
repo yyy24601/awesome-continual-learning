@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Balanced Hyperbolic Embeddings Are Natural Out-of-Distribution Detectors](https://arxiv.org/abs/2506.10146) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BatStyler: Advancing Multi-category Style Generation for Source-free Domain Generalization](https://arxiv.org/abs/2501.01109) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Ophthalmology Foundation Models for Clinically Significant Age Macular Degeneration Detection](https://arxiv.org/abs/2505.05291) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking the Generality of Vision-Language-Action Models](https://arxiv.org/abs/2512.11315) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -149,6 +148,7 @@
 | [Evaluating and Enhancing Out-of-Domain Generalization of Task-Oriented Dialog Systems for Task Completion without Turn-level Dialog Annotations](https://arxiv.org/abs/2502.13310) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EvoLM: In Search of Lost Language Model Training Dynamics](https://arxiv.org/abs/2506.16029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolving Graph Learning for Out-of-Distribution Generalization in Non-stationary Environments](https://arxiv.org/abs/2511.02354) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainability-Guided Defense: Attribution-Aware Model Refinement Against Adversarial Data Attacks](https://doi.org/10.1109/icdm65498.2025.00171) | 2025 | IEEE International Conference on Data Mining (ICDM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring Graph-Transformer Out-of-Distribution Generalization Abilities](https://arxiv.org/abs/2506.20575) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Scale Shift in Crowd Localization under the Context of Domain Generalization](https://arxiv.org/abs/2510.19330) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Single Domain Generalization of LiDAR-based Semantic Segmentation under Imperfect Labels](https://arxiv.org/abs/2510.09035) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

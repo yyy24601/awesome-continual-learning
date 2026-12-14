@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Clipped Affine Policy: Low-Complexity Near-Optimal Online Power Control for Energy Harvesting Communications over Fading Channels](https://arxiv.org/abs/2601.07622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Clipping-Free Policy Optimization for Large Language Models](https://arxiv.org/abs/2601.22801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Closing the BF16-FP16 Convergence Speed Gap in RL Post-Training with Stochastic Rounding](https://arxiv.org/abs/2611.13545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Closing the Reality Gap: Zero-Shot Sim-to-Real Deployment for Dexterous Force-Based Grasping and Manipulation](https://arxiv.org/abs/2601.02778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLOT: Closed-Loop Global Motion Tracking for Whole-Body Humanoid Teleoperation](https://arxiv.org/abs/2602.15060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CM2: Reinforcement Learning with Checklist Rewards for Multi-Turn and Multi-Step Agentic Tool Use](https://arxiv.org/abs/2602.12268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CMR: Contractive Mapping Embeddings for Robust Humanoid Locomotion on Unstructured Terrains](https://arxiv.org/abs/2602.03511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Co2PO: Coordinated Constrained Policy Optimization for Multi-Agent RL](https://arxiv.org/abs/2602.02970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [COBALT: Contextual Bandit Learning with Offline Trajectories for Multi-Turn Code Generation](https://arxiv.org/abs/2602.03806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoBA-RL: Capability-Oriented Budget Allocation for Reinforcement Learning in LLMs](https://arxiv.org/abs/2602.03048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [COBRA++: Enhanced COBRA Optimizer with Augmented Surrogate Pool and Reinforced Surrogate Selection](https://arxiv.org/abs/2601.22624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cochain Perspectives on Temporal-Difference Signals for Learning Beyond Markov Dynamics](https://arxiv.org/abs/2602.06939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Code2World: A GUI World Model via Renderable Code Generation](https://arxiv.org/abs/2602.09856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Code and data for: Does Deep Reinforcement Learning Pay Off for Adaptive Virtual Inertia? A Pareto-Based Benchmark of Grid-Forming Inverter Tuning in Low-Inertia Microgrids](https://doi.org/10.5281/zenodo.25073270) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -193,14 +204,3 @@
 | [Distributional Reinforcement Learning with Information Bottleneck for Uncertainty-Aware DRAM Equalization](https://doi.org/10.1109/tcpmt.2026.3674506) | 2026 | IEEE Transactions on Components, Packaging and Manufacturing Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distribution-Aware Reward Estimation for Test-Time Reinforcement Learning](https://arxiv.org/abs/2601.21804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distribution-Centric Policy Optimization Dominates Exploration-Exploitation Trade-off](https://arxiv.org/abs/2601.12730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Disturbance-Impact-Domain-Driven Feature-Adaptive Transfer Reinforcement Learning for Reactive Robust Scheduling in Ship-Block Mixed-Flow Construction](https://doi.org/10.17632/7nm95kwg67) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
-| [DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play](https://arxiv.org/abs/2611.24836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DNN-Assisted Deterministic Policy Learning for Adaptive IRS-NOMA-OWC Networks](https://arxiv.org/abs/2611.26742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Document Reconstruction Unlocks Scalable Long-Context RLVR](https://arxiv.org/abs/2602.08237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do explanations generalize across large reasoning models?](https://arxiv.org/abs/2601.11517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do It for HER: First-Order Temporal Logic Reward Specification in Reinforcement Learning (Extended Version)](https://arxiv.org/abs/2602.06227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Don&#x27;t Freeze, Don&#x27;t Crash: Extending the Safe Operating Range of Neural Navigation in Dense Crowds](https://arxiv.org/abs/2603.06729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [D-Optimality-Guided Reinforcement Learning for Efficient Open-Loop Calibration of a 3-DOF Ankle Rehabilitation Robot](https://arxiv.org/abs/2601.15707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [D-ORCA: Dialogue-Centric Optimization for Robust Audio-Visual Captioning](https://arxiv.org/abs/2602.07960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do Reasoning Models Enhance Embedding Models?](https://arxiv.org/abs/2601.21192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Do VLMs Need to Keep Looking at Long Videos? Write It Down, Then Look Away](https://arxiv.org/abs/2611.24259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

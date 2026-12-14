@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AEGIS: A Semantic GAN and Evidential Learning Frameworkfor Robust Adversarial Detection in Vision Sensors](https://doi.org/10.3390/s26154729) | 2026 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Aegis-VLA: Reliability-Gated Action Refinement via a Trajectory World Model for Dynamic Object Manipulation](https://arxiv.org/abs/2611.33993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AEM: Adaptive Entropy Modulation for Multi-Turn Agentic Reinforcement Learning](https://arxiv.org/abs/2605.00425) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AETHER-P3 Nowcast v1.0: Model Description, Training-Data Construction, and Validation Technical report prepared in support of CCMC onboarding](https://arxiv.org/abs/2609.06777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A first application of split conformal prediction for dose prediction in knowledge-based radiotherapy planning](https://arxiv.org/abs/2611.14438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A General Framework for Post-Hoc Predictive Distributions on Fixed Regression Models via Local Error Distributions](https://arxiv.org/abs/2612.02727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A general-purpose electron density model for molecular chemistry](https://arxiv.org/abs/2611.34732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AGE-Net: Spectral--Spatial Fusion and Anatomical Graph Reasoning with Evidential Ordinal Regression for Knee Osteoarthritis Grading](https://arxiv.org/abs/2601.17336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [BLINC: Context-Specific Causal Learning for Automated RAN Configuration](https://arxiv.org/abs/2604.27084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Blockwise Advantage Estimation for Multi-Objective RL with Verifiable Rewards](https://arxiv.org/abs/2602.10231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BMDS-Net:Deployment-aware multi-modal brain tumor segmentation with adaptive fusion,decoder regularization,and Bayesian calibration](https://arxiv.org/abs/2601.17504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Body Habitus Dominates Solver Choice as a Source of Uncertainty in MRI Safety Assessment of Active Implantable Medical Devices](https://arxiv.org/abs/2607.02816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [$\boldsymbol{B_c}$ Meson Spectroscopy from Bayesian MCMC: Probing Confinement and State Mixing](https://doi.org/10.1140/epjc/s10052-026-16315-6) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Bootstrap-Conditioned Action Selection with Tabular Foundation Models](https://arxiv.org/abs/2608.06559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boundary-Centric Clip-Budgeted Active Learning for Temporal Action Segmentation](https://arxiv.org/abs/2604.15173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Brain-PACE: A Deep Siamese MRI Framework for Modelling Longitudinal Brain Acceleration](https://arxiv.org/abs/2609.11378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Emergence and Generalization of Neural Representations: From Learning to Unlearning](https://arxiv.org/abs/2612.08638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enabling Rapid Calibration of BCI Systems that Detect Movement-Related Cortical Potentials in Children with Cerebral Palsy](https://arxiv.org/abs/2607.19417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [English as an intermediary language in learning Spanish as a language other than English (LOTE): a learner-corpus study of errors by Chinese students](https://doi.org/10.15366/bibliotecababel2026.7.004) | 2026 | Biblioteca de Babel Revista de filología hispánica | — | — | Metadata verified | metadata_api |
+| [English-to-Prakrit Machine Translation via Multilingual Transfer Learning](https://arxiv.org/abs/2606.06038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhanced English-Sanskrit Translation using Multilingual NMT Approach](https://arxiv.org/abs/2611.18605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning](https://arxiv.org/abs/2612.17175) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Enhanced Seam Segmentation for Automated Welding Robot in Construction Through Transfer Learning: Addressing Limitations of Bilateral Segmentation Network](https://doi.org/10.1038/s41598-026-68118-0) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -17,7 +21,7 @@
 | [EnvShip: A Unified Framework for Context-Aware and Cross-Region Vessel Trajectory Forecasting](https://arxiv.org/abs/2606.15240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Eradicating Negative Transfer in Multi-Physics Foundation Models via Sparse Mixture-of-Experts Routing](https://arxiv.org/abs/2605.15179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EVA-Flow: Learning Shared Chemistry for Unified Environment-Aware Molecular Conformation Generation](https://arxiv.org/abs/2610.36280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Monolingual and Multilingual Large Language Models for Greek Question Answering: The DemosQA Benchmark](https://arxiv.org/abs/2602.16811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Monolingual and Multilingual Large Language Models for Greek Question Answering: The DemosQA Benchmark](https://doi.org/10.1016/j.nlp.2026.100234) | 2026 | Natural Language Processing Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evaluating Semantic and Spatial Guidance for Foundation Model Segmentation of Small-Scale PV in Remote Sensing Imagery](https://arxiv.org/abs/2608.10801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating the Effect of Frame Rate in Sequence-Based Classification of Autism-Related Self-Stimulatory Hand Idiosyncrasies](https://arxiv.org/abs/2607.07957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating the Feasibility of Inferring Dietary Behavior Change Receptivity from Egocentric Images of Eating Environment](https://arxiv.org/abs/2605.27950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -27,8 +31,7 @@
 | [EVA: Towards a universal model of the immune system](https://arxiv.org/abs/2602.10168) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Event-Level Emotion Recognition in the Wild Using Deep Facial Expression Analysis](https://doi.org/10.1109/sist61674.2026.11596138) | 2026 | IEEE 6th International Conference on Smart Information Systems and Technologies (SIST) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Every Coin Has Two Sides: On the Dual Nature of Generalization in On-Policy Distillation of Large Language Models](https://arxiv.org/abs/2608.16647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolutionary-based Transfer Learning for Physical Attack on End-to-End Autoencoder Communications](https://arxiv.org/abs/2611.17393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolutionary Transfer Learning for Dragonchess](https://arxiv.org/abs/2603.15297) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evolutionary Transfer Learning for Dragonchess](https://doi.org/10.5220/0014305100004052) | 2026 | Proceedings of the 18th International Conference on Agents and Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evolving CNN Architectures: From Custom Designs to Deep Residual Models for Diverse Image Classification and Detection Tasks](https://arxiv.org/abs/2601.01099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Execution-Anchored Hallucination Calibration Reranking for Verilog Code Generation](https://arxiv.org/abs/2608.22938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Expectation Error Bounds for Transfer Learning in Linear Regression and Linear Neural Networks](https://arxiv.org/abs/2603.28739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -39,16 +42,13 @@
 | [Explainable Diabetic Retinopathy Classification Using Vision Foundation Models](https://doi.org/10.1007/s44584-026-00015-8) | 2026 | Discover Computer Vision | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring Bad Minima in Transfer Learning](https://arxiv.org/abs/2610.41807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Learning Models for Topological Relationship Recognition from Image Data](https://arxiv.org/abs/2609.36172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Pre-training Benefits on Phoneme Addition through Fine-tuning in Speech Synthesis](https://arxiv.org/abs/2606.19792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the flavor structure of leptons via diffusion models](https://doi.org/10.1103/rtnd-vwt9) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Extending the Horizon of Early Diagnosis: Lung Cancer Prediction with Vision Transformers](https://arxiv.org/abs/2608.21571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Extracting Recurring Vulnerabilities from Black-Box LLM-Generated Software](https://arxiv.org/abs/2602.04894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Extraction of a structural short-range order descriptor from nanobeam electron diffraction patterns using a transfer learning approach](https://arxiv.org/abs/2601.21091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Extraction of a structural short-range order descriptor from nanobeam electron diffraction patterns using a transfer learning approach](https://doi.org/10.1016/j.commatsci.2026.114902) | 2026 | Computational Materials Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Facial beauty prediction fusing transfer learning and broad learning system](https://doi.org/10.1007/s00500-022-07563-1%28012345678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fairness-Aware Partial-label Domain Adaptation for Voice Classification of Parkinson&#x27;s and ALS](https://arxiv.org/abs/2602.18535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FastPM: Fast Pretrained Model for Cosmological Simulation-Based Inference](https://arxiv.org/abs/2610.33955) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FDM: A Framework for Decision-making to build ML-based Malware detection systems](https://doi.org/10.1080/23742917.2026.2759016) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FEA-SLT: A Gloss-Free End-to-End Framework for Facial-Expression-Aware Sign Language Translation](https://arxiv.org/abs/2601.03549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FDM: A Framework for Decision-making to build ML-based Malware detection systems](https://doi.org/10.1080/23742917.2026.2759016) | 2026 | Journal of Cyber Security Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Feature extraction for plant growth estimation](https://doi.org/10.1007/978-3-032-11733-5_5) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FEC-NET: Chest X-ray abnormality recognition using attention-guided feature extraction](https://doi.org/10.1371/journal.pone.0364211) | 2026 | PLoS ONE | — | — | Metadata verified | metadata_api |
 | [FedAvgIm: Federated Learning for Multi-Site Impedance Identification of Inverter-Based Resources](https://doi.org/10.1109/tsg.2026.3717637) | 2026 | IEEE Transactions on Smart Grid | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

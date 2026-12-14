@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Learning with Positive and Unlabeled Data](https://proceedings.mlr.press/v162/lin22b.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Federated Minimax Optimization: Improved Convergence Analyses and Algorithms](https://proceedings.mlr.press/v162/sharma22c.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Federated Self-supervised Learning for Video Understanding](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/7693_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [FedNest: Federated Bilevel, Minimax, and Compositional Optimization](https://proceedings.mlr.press/v162/tarzanagh22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -140,6 +141,7 @@
 | [DP-LAC: Lightweight Adaptive Clipping for Differentially Private Federated Fine-tuning of Language Models](https://doi.org/10.1109/icassp55912.2026.11460789) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Privacy-Preserving Sparse Matrix-Vector Multiplication Using Homomorphic Encryption](https://doi.org/10.1016/j.ins.2026.123180) | 2026 | Information Sciences | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing Robustness of Federated Learning via Server Learning](https://doi.org/10.1109/ijcnn69854.2026.11729858) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Experience Constrained Hierarchical Federated Reinforcement Learning for Large-scale UAV Teams in Hazardous Environments](https://doi.org/10.1109/ijcnn69854.2026.11728884) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedDBP: Enhancing Federated Prototype Learning with Dual-Branch Features and Personalized Global Fusion](https://doi.org/10.1109/icassp55912.2026.11464194) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Hierarchical Clustering with Automatic Selection of Optimal Cluster Numbers](https://doi.org/10.1016/j.ins.2025.122957) | 2026 | Information Sciences | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fed-GAME: Personalized Federated Learning with Graph Attention Mixture-of-Experts For Time-Series Forecasting](https://doi.org/10.1109/icassp55912.2026.11463034) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -166,6 +168,7 @@
 | [DriftGuard: Mitigating Asynchronous Data Drift in Federated Learning](https://doi.org/10.1109/jiot.2026.3749783) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DTQFL: A Digital Twin-Assisted Quantum Federated Learning Algorithm for Intelligent Diagnosis in 5G Mobile Network](https://doi.org/10.1109/jbhi.2023.3303401) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [Efficient Personalized Federated PCA with Manifold Optimization for IoT Anomaly Detection](https://doi.org/10.1109/jiot.2026.3701337) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FAROS: Robust Federated Learning with Adaptive Scaling against Backdoor Attacks](https://doi.org/10.1007/s11227-026-08527-0) | 2026 | The Journal of Supercomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FBFL: A Field-Based Coordination Approach for Data Heterogeneity in Federated Learning](https://doi.org/10.46298/lmcs-22(1:19)2026) | 2026 | Logical Methods in Computer Science | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated continual learning: A comprehensive survey on lifelong and privacy-preserving learning over distributed and non-stationary data](https://doi.org/10.1016/j.neucom.2026.133929) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Explainable Artificial Intelligence: Roles, Architectures, Evaluation, and Open Challenges](https://doi.org/10.1016/j.eswa.2026.133183) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Active Client Selection in Federated Trajectory Prediction with Uncertainty-Awareness and Heterogeneous Complexity](https://arxiv.org/abs/2609.29600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaBFL: Multi-Layer Defensive Adaptive Aggregation for Bzantine-Robust Federated Learning](https://arxiv.org/abs/2604.27434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AdaFedXplain: Adaptive Federated Learning with Explainable AI for Ransomware Detection](https://arxiv.org/abs/2610.25318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive and Proximal Federated Optimization for Transferable Network Intrusion Detection](https://arxiv.org/abs/2610.19808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Bayesian Partner Selection for Federated Clinical Centers](https://arxiv.org/abs/2609.16446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Client Clustering and Coordination for Federated Learning Workflow Management in Edge Networks](https://arxiv.org/abs/2609.33544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

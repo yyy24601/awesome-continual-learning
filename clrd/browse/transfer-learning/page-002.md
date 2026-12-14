@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [IoT Firmware Version Identification Using Transfer Learning with Twin Neural Networks](https://doi.org/10.1145/3799713) | 2026 | ACM Transactions on Internet Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Optimal Linear Crossover for Mitigating Negative Transfer in Evolutionary Multitasking](https://doi.org/10.1109/tevc.2024.3490174) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
 | [TMT: Cross-domain Semantic Segmentation with Region-adaptive Transferability Estimation](https://doi.org/10.1109/icassp55912.2026.11463265) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transferable Physics-Informed Representations via Closed-Form Head Adaptation](https://doi.org/10.1109/ijcnn69854.2026.11729888) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bridging the Fairness Gap: Enhancing Pre-trained Models with LLM-Generated Sentences](https://doi.org/10.1109/icassp49660.2025.10889057) | 2025 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -13,6 +15,8 @@
 | [Adversarial Teacher-Student Learning for Unsupervised Domain Adaptation](https://doi.org/10.1109/icassp.2018.8461682) | 2018 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Convolutional Neural Networks for Medical Image Analysis: Full Training or Fine Tuning?](https://doi.org/10.1109/tmi.2016.2535302) | 2016 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Humans: Multispecies Animal Face Recognition Using Transfer Learning](https://doi.org/10.1016/j.imavis.2026.106279) | 2027 | Image and Vision Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Evolutionary-based Transfer Learning for Physical Attack on End-to-End Autoencoder Communications](https://doi.org/10.1016/j.jnca.2026.104622) | 2027 | Journal of Network and Computer Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Fairness-Aware Partial-label Domain Adaptation for Voice Classification of Parkinson&#x27;s and ALS](https://doi.org/10.1016/j.patrec.2026.11.023) | 2027 | Pattern Recognition Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Data Efficiency Study of Synthetic Fog for Object Detection Using the Clear2Fog Pipeline](https://doi.org/10.1016/j.neucom.2026.134798) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [Adopting State-of-the-Art Pretrained Audio Representations for Music Recommender Systems](https://doi.org/10.1145/3808222) | 2026 | ACM Transactions on Recommender Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Priority-Aware Dual-Channel Feature Fusion Method for Urban Rail Service Traffic Classification](https://doi.org/10.1007/s10489-026-07560-z) | 2026 | Applied Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Beyond the Log-Linear Frontier: Pre-Asymptotic Analysis of Finite-Budget Neural Scaling Laws](https://arxiv.org/abs/2611.13534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiArbiter: Anchored One-Pass Bidirectional Multimodal Scoring for Unified Routing, Verification, and Decision-Making](https://arxiv.org/abs/2611.40421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BioKD: Selective Physiology-to-Video Knowledge Distillation via Reliability Gate for Emotion Recognition](https://arxiv.org/abs/2608.06023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Biological Sex Determination in Cadavers Using Deep Learning Algorithms from Computed Tomography Images of Pelvis and Skull](https://arxiv.org/abs/2606.22515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BiTro: Bidirectional Transfer Learning Enhances Bulk and Spatial Transcriptomics Prediction in Cancer Pathological Images](https://arxiv.org/abs/2603.14897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Borrowing Strength Across Stores: Transfer Learning for Choice-Based Revenue Management](https://arxiv.org/abs/2610.28708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boundary-Aligned Contribution Routing for Robust Optical--SAR Object Detection](https://arxiv.org/abs/2608.15261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

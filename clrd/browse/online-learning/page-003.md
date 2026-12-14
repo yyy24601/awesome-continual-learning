@@ -85,7 +85,7 @@
 | [Event-triggered Control and Online Learning for Networked Systems under Computational Delays](https://arxiv.org/abs/2608.29576) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact-Form Regret for Gradient Descent, Mirror Descent and Follow-the-Regularized-Leader](https://arxiv.org/abs/2609.09466) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Experience-Driven Online Learning for Agentic Recommender Systems](https://arxiv.org/abs/2611.36008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Experimental Demonstration of Online Learning-Based Concept Drift Adaptation for Failure Detection in Optical Networks](https://arxiv.org/abs/2602.10401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Experimental Demonstration of Online Learning-Based Concept Drift Adaptation for Failure Detection in Optical Networks](https://doi.org/10.1364/ofc.2026.m3a.7) | 2026 | Optical Fiber Communication Conference (OFC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explaining Week-to-Week Student Risk Changes in Online Learning: A Cross-Course Transition Attribution Framework](https://doi.org/10.3390/higheredu5040162) | 2026 | Trends in Higher Education | — | — | Metadata verified | metadata_api |
 | [Explicit Globally Asymptotically Stable Attitude Control with Reaction Wheel Angular Momentum and Torque Constraints](https://arxiv.org/abs/2610.34922) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploration and Online Transfer with Behavioral Foundation Models](https://arxiv.org/abs/2606.29980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -93,8 +93,8 @@
 | [Exploring Faculty Adoption and Use of Course Design Standards in Community Colleges](https://doi.org/10.13023/etd.2026.507) | 2026 | UKnowledge (University of Kentucky) | — | — | Metadata verified | metadata_api |
 | [Exploring Students perceptions of their learning experience and self efficacy in physics online class with project based learning](https://arxiv.org/abs/2602.13251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FACTOR: Counterfactual Training-Free Test-Time Adaptation for Open-Vocabulary Object Detection](https://arxiv.org/abs/2605.03294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fair and Efficient Scheduling for Sensor Networks via Online Whittle Index Policy](https://arxiv.org/abs/2605.08674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast and accurate quasi-atom method for simultaneous atomistic and continuum simulation of solids](https://doi.org/10.1016/j.cpc.2026.110078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fair and Efficient Scheduling for Sensor Networks via Online Whittle Index Policy](https://doi.org/10.1109/access.2026.3705112) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Fast and accurate quasi-atom method for simultaneous atomistic and continuum simulation of solids](https://doi.org/10.1016/j.cpc.2026.110078) | 2026 | Computer Physics Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fast Neural-Network Approximation of Active Target Search Under Uncertainty](https://arxiv.org/abs/2604.22254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FastODT: A tree-based framework for efficient continual learning](https://arxiv.org/abs/2603.13276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Online Learning with Gaussian Prior-Driven Hierarchical Unimodal Thompson Sampling](https://arxiv.org/abs/2602.15972) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

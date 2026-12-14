@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Energy-Aware Computing in the Year 2026](https://arxiv.org/abs/2605.24569) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Energy-Efficient Federated Learning and Migration in Digital Twin Edge Networks](https://doi.org/10.1109/tccn.2025.3567096) | 2026 | IEEE Transactions on Cognitive Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Energy Efficient Federated Learning with Hyperdimensional Computing (HDC)](https://doi.org/10.1109/icc59461.2026.11587320) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Energy Efficient Federated Learning with Hyperdimensional Computing over Wireless Communication Networks](https://arxiv.org/abs/2602.21949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy-Efficient Hierarchical Federated Anomaly Detection for the Internet of Underwater Things via Selective Cooperative Aggregation](https://arxiv.org/abs/2603.24648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Energy-Efficient Over-the-Air Federated Learning via Pinching Antenna Systems](https://doi.org/10.1109/icc59461.2026.11587052) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -18,7 +21,7 @@
 | [Equivalence Between Nested Gibbs Measures and Log-Linear Combinations of Gibbs Measures](https://arxiv.org/abs/2609.19988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ERIS: Enhancing the Privacy-Utility-Scalability Trade-Off in Federated Learning via Federated Shard Aggregation](https://arxiv.org/abs/2602.08617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Differential Privacy Against Membership Inference in Federated Learning: Insights from the NIST Genomics Red Team Challenge](https://arxiv.org/abs/2604.12737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Federated Learning approaches for mammography under breast density heterogeneity](https://arxiv.org/abs/2605.09137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Evaluating Federated Learning approaches for mammography under breast density heterogeneity](https://doi.org/10.1117/1.jmi.13.4.044504) | 2026 | Journal of Medical Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evaluating Federated Learning for Cross-Country Mood Inference from Smartphone Sensing Data](https://arxiv.org/abs/2602.15478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Federated Vision-Language and Vision-Only Models for Privacy-Aware Breast Cancer Imaging](https://arxiv.org/abs/2610.36379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Every Client Is an Environment: Federated De-confounding for Spatio-Temporal Forecasting](https://arxiv.org/abs/2607.24218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -26,15 +29,13 @@
 | [EvoCSFL: Surrogate-Assisted Evolutionary Client Selection for Efficient and Robust Federated Learning](https://arxiv.org/abs/2606.07702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolving Federated Density Peak Clustering with Shuffler-Based Anonymization](https://doi.org/10.1007/s12530-026-09884-0) | 2026 | Evolving Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Expected Gain-based Escalation in Vertical Federated Learning](https://arxiv.org/abs/2606.31331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Experience Constrained Hierarchical Federated Reinforcement Learning for Large-scale UAV Teams in Hazardous Environments](https://arxiv.org/abs/2605.02165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Experimentally validated quantum-secure federated learning over a multi-user quantum network](https://doi.org/10.34133/research.1299) | 2026 | Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explainable AI for Chronic Kidney Disease Prediction Using Simulated Federated Learning](https://arxiv.org/abs/2607.25348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explanation-Guided Federated Deep Reinforcement Learning for Joint Resource Allocation and Scheduling in 6G in-X Subnetworks](https://arxiv.org/abs/2609.24102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explanation-Guided Federated Deep Reinforcement Learning for Joint Resource Allocation and Scheduling in 6G in-X Subnetworks](https://doi.org/10.1109/vtc2026-fall68024.2026.11758227) | 2026 | IEEE 104th Vehicular Technology Conference (VTC2026-Fall) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploiting Correlations in Federated Learning: Opportunities and Practical Limitations](https://arxiv.org/abs/2604.14751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploiting Layer-Specific Vulnerabilities to Backdoor Attack in Federated Learning](https://arxiv.org/abs/2602.15161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploiting Test-Time Augmentation in Federated Learning for Brain Tumor MRI Classification](https://arxiv.org/abs/2601.12671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploiting Layer-Specific Vulnerabilities to Backdoor Attack in Federated Learning](https://doi.org/10.1109/icc59461.2026.11588117) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring CKKS Parameter Trade-offs for Privacy-Preserving Personalized Federated Learning](https://arxiv.org/abs/2606.08521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring New Frontiers in Vertical Federated Learning: the Role of Saddle Point Reformulation](https://arxiv.org/abs/2602.15996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring New Frontiers in Vertical Federated Learning: the Role of Saddle Point Reformulation](https://doi.org/10.1007/s10957-026-02961-z) | 2026 | Journal of Optimization Theory and Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Extending FAIR Principles with Observability for Trustworthy Federated Learning](https://arxiv.org/abs/2610.29252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [F3DGS: Federated 3D Gaussian Splatting for Decentralized Multi-Agent World Modeling](https://arxiv.org/abs/2604.01605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FABA: a federated-learning-inspired bees algorithm for three-dimensional bin packing](https://doi.org/10.1080/23311916.2026.2771637) | 2026 | Cogent Engineering | — | — | Metadata verified | metadata_api |
@@ -43,7 +44,6 @@
 | [FairSCS: A Two-Phase Framework for Fair Strategic Client Scheduling in Personalized Federated Learning with Vision Transformers](https://doi.org/10.5281/zenodo.24813980) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [FairSCS: Source code for strategic client scheduling and personalized federated learning](https://doi.org/10.5281/zenodo.24816655) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [FANS: Federated Adaptive Network Search Learning for Heterogeneous Devices](https://arxiv.org/abs/2609.06106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FAROS: Robust Federated Learning with Adaptive Scaling against Backdoor Attacks](https://arxiv.org/abs/2601.01833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Convergence through Distributed Augmentation for Class-Imbalanced Federated Learning](https://arxiv.org/abs/2610.05279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Faster Rates For Federated Variational Inequalities](https://arxiv.org/abs/2602.09164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Faster to the Wrong Answer: The Price of Local Updates in Federated Optimization](https://arxiv.org/abs/2611.24057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
