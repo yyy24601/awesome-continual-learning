@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Growing Transformers: Modular Composition and Layer-wise Expansion on a Frozen Substrate](https://arxiv.org/abs/2507.07129) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [GUI-Bee: Align GUI Action Grounding to Novel Environments via Autonomous Exploration](https://arxiv.org/abs/2501.13896) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [H2C: Hippocampal Circuit-inspired Continual Learning for Lifelong Trajectory Prediction in Autonomous Driving](https://arxiv.org/abs/2508.01158) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Hallucination as a Computational Boundary: A Hierarchy of Inevitability and the Oracle Escape](https://arxiv.org/abs/2508.07334) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [HanjaBridge: Resolving Semantic Ambiguity in Korean LLMs via Hanja-Augmented Pre-Training](https://arxiv.org/abs/2507.10920) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Hardware Implementation of a Zero-Prior-Knowledge Approach to Lifelong Learning in Kinematic Control of Tendon-Driven Quadrupeds](https://arxiv.org/abs/2508.15160) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Harmony: A Unified Framework for Modality Incremental Learning](https://arxiv.org/abs/2504.13218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [HearFit+: Personalized Fitness Monitoring via Audio Signals on Smart Speakers](https://arxiv.org/abs/2503.23387) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [HEM: a margin-based loss for visual categorisation tasks](https://arxiv.org/abs/2501.12191) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [HERMAN: Hierarchical Representation Matching for CLIP-based Class-Incremental Learning](https://arxiv.org/abs/2509.22645) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [HERO: Preserving Structure and Semantics in Heterogeneous Continual Graph Learning](https://arxiv.org/abs/2505.17458) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Heterogeneous Adaptive Policy Optimization: Tailoring Optimization to Every Token&#x27;s Nature](https://arxiv.org/abs/2509.16591) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Hey, That&#x27;s My Data! Token-Only Dataset Inference in Large Language Models](https://arxiv.org/abs/2506.06057) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -194,13 +204,3 @@
 | [Locate-then-Merge: Neuron-Level Parameter Fusion for Mitigating Catastrophic Forgetting in Multimodal LLMs](https://arxiv.org/abs/2505.16703) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LODAP: On-Device Incremental Learning Via Lightweight Operations and Data Pruning](https://doi.org/10.1016/j.sysarc.2025.103571) | 2025 | Journal of Systems Architecture | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LoKI: Low-damage Knowledge Implanting of Large Language Models](https://arxiv.org/abs/2505.22120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LoLA: Low-Rank Linear Attention With Sparse Caching](https://arxiv.org/abs/2505.23666) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [⭐ LongReD: Mitigating Short-Text Degradation of Long-Context Large Language Models via Restoration Distillation](https://arxiv.org/abs/2502.07365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LoRA-Based Continual Learning with Constraints on Critical Parameter Changes](https://arxiv.org/abs/2504.13407) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LoRA-Loop: Closing the Synthetic Replay Cycle for Continual VLM Learning](https://arxiv.org/abs/2507.13568) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LoRAX: LoRA eXpandable Networks for Continual Synthetic Image Attribution](https://arxiv.org/abs/2504.08149) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LoRI: Reducing Cross-Task Interference in Multi-Task Low-Rank Adaptation](https://arxiv.org/abs/2504.07448) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Low-Complexity Inference in Continual Learning via Compressed Knowledge Transfer](https://arxiv.org/abs/2505.08327) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Low-Resource Domain Adaptation for Speech LLMs via Text-Only Fine-Tuning](https://arxiv.org/abs/2506.05671) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LSEBMCL: A Latent Space Energy-Based Model for Continual Learning](https://arxiv.org/abs/2501.05495) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LTLZinc: a Benchmarking Framework for Continual Learning and Neuro-Symbolic Temporal Reasoning](https://arxiv.org/abs/2507.17482) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

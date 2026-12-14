@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Fast, Programmable GPU-to-CPU Invocation Layer for GPU-Initiated Communication](https://arxiv.org/abs/2611.23848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AFD-Ledger: Deployment Provisioning for Attention--FFN Disaggregation](https://arxiv.org/abs/2608.04502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Few Good Clauses: Comparing LLMs vs Domain-Trained Small Language Models on Structured Contract Extraction](https://arxiv.org/abs/2605.05532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AffectAgent: Collaborative Multi-Agent Reasoning for Retrieval-Augmented Multimodal Emotion Recognition](https://doi.org/10.1145/3767308.3835848) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [AffectFuse: Cross-Task Feature Fusion with Temporal Modeling for Multi-Task Affective Behavior Analysis](https://arxiv.org/abs/2607.16546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Affinity Is Not Enough: Recovering the Free Energy Principle in Mixture-of-Experts](https://arxiv.org/abs/2605.00604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Frozen 12B Beats Frontier Models on Verified Work: 100% Accuracy, 0 Tokens, Bit-Exact, Forever](https://arxiv.org/abs/2607.23806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Against the Monolithic Wireless World Model: Why NextG Needs Composable and Agentic Intelligence](https://arxiv.org/abs/2605.16689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Chimera: Designing and Chinchilla-Scaling Hybrid Visual Diffusion Transformers](https://arxiv.org/abs/2607.28611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CIERA: Cross-Iteration Exponent Reuse for Lossless Allgather in Sharded MoE Training](https://arxiv.org/abs/2609.04609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Circuit Tracing in Autoregressive Protein Language Models](https://arxiv.org/abs/2606.16044) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CL-Anomaly: Layer-Adaptive Mixture-of-Experts with Multimodal Large Language Model for Continual Learning in Anomaly Detection](https://arxiv.org/abs/2607.02930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLARA: Clip-Level Multimodal Alignment with VLM-Derived Rationales for Hateful Video Detection](https://doi.org/10.1145/3767308.3836438) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Class-Aware Dynamic Routing for Triple-Decoder Fusion in Remote Sensing Semantic Segmentation](https://doi.org/10.3390/rs18244269) | 2026 | Remote Sensing | — | — | Metadata verified | metadata_api |
-| [CLEAR-MoE: Shared-Basis Expert Extraction from Frozen Vision Transformers via Calibration-Driven Layer Selection](https://arxiv.org/abs/2606.28516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Closure-Validated Circuit Discovery in Attention Heads: Co-activation Proposes, Ablation Disposes](https://arxiv.org/abs/2606.09607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

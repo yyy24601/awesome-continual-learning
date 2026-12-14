@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dense-Joint-Based Obstacle-Aided Locomotion with a Joint-Repositionable Snake Robot](https://arxiv.org/abs/2609.29261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Denser $\neq$ Better: Limits of On-Policy Self-Distillation for Continual Post-Training](https://arxiv.org/abs/2607.01763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Designer-RSI: Evolving Procedural Memory from User Traffic for Graphic Design Agent](https://arxiv.org/abs/2609.22086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Detecting Unknown Objects via Energy-based Separation for Open World Object Detection](https://arxiv.org/abs/2603.29954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Detection of Autonomous Shuttles in Urban Traffic Images Using Adaptive Residual Context](https://arxiv.org/abs/2603.15404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale](https://arxiv.org/abs/2612.04162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Diagnosing Prototype Estimation in Few-Shot Class-Incremental Learning: Training-Free Geometry Selection and Unlabeled-Query Prototype Rectification](https://arxiv.org/abs/2611.00022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [DIALER: A Case for Improving Rare-Class Accuracy in Retraining-Free Edge Video Analytics](https://arxiv.org/abs/2610.06358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [DiaLLM: An Investigation into the Robustness-Generation Gap in English Dialect Adaptation](https://arxiv.org/abs/2607.07669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DiaScriber: A Speech LLM for Joint Diarization and Transcription in Multi-Speaker Scenarios](https://arxiv.org/abs/2608.22796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DIET: Learning to Distill Dataset Continually for Recommender Systems](https://arxiv.org/abs/2603.24958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Differentially Private Federated Class-Incremental Learning for EEG Mental State Classification](https://arxiv.org/abs/2611.17944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -195,12 +204,3 @@
 | [Few-Shot Adaptation to Non-Stationary Environments via Latent Trend Embedding for Robotics](https://arxiv.org/abs/2603.10373) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Few-shot Class-Incremental Learning via Generative Co-Memory Regularization](https://arxiv.org/abs/2601.07117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Few-Shot Continual Learning for 3D Brain MRI with Frozen Foundation Models](https://arxiv.org/abs/2602.23533) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [FGCARL: Fisher-Guided Continuously Adaptive Representation Learning for Medical Image Segmentation](https://arxiv.org/abs/2611.16210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [FGGM: Fisher-Guided Gradient Masking for Continual Learning](https://arxiv.org/abs/2601.18261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Field-Aware Agent Skill Retrieval](https://arxiv.org/abs/2608.02880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Finding Structure in Continual Learning](https://arxiv.org/abs/2602.04555) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Fine-Grained Analysis of Catastrophic Forgetting in Continual Learning via Algorithmic Stability](https://arxiv.org/abs/2610.31551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [FINER-SQL: Boosting Small Language Models for Text-to-SQL](https://arxiv.org/abs/2605.03465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Fine-Tuning LLMs for Translation: General Forgetting Mitigation Does Not Preserve MT-Specific Instruction Following](https://arxiv.org/abs/2609.28395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Fine-Tuning Qwen3-27B for C-to-Rust Code Translation: A Three-Stage Curriculum of Pretraining, Debugging-Aware SFT, and Task-Specific SFT](https://arxiv.org/abs/2608.13681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Fine-Tuning vs. RAG for Multi-Hop Question Answering with Novel Knowledge](https://arxiv.org/abs/2601.07054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

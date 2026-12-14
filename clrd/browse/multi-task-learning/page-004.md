@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Teaching Robots to Interpret Social Interactions through Lexically-guided Dynamic Graph Learning](https://arxiv.org/abs/2604.10895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TempoNet: Learning Realistic Communication and Timing Patterns for Network Traffic Simulation](https://doi.org/10.1109/acsac67867.2025.00097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Temporally Consistent Label Interpolation for Robust Surgical Multi-Task Learning under Challenging Conditions](https://arxiv.org/abs/2606.26634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Bell Boundary of Shared Representations](https://arxiv.org/abs/2610.16828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Geometry of Multitask Learning: Sharp Rates for Shared Subspace Estimation](https://arxiv.org/abs/2610.40713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Effective Multi-Task Learning for Biomedical Named Entity Recognition](https://arxiv.org/abs/2507.18542) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient and Scalable Estimation of Distributional Treatment Effects with Multi-Task Neural Networks](https://arxiv.org/abs/2507.07738) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Inter-Task Attention for Multitask Transformer Models](https://arxiv.org/abs/2508.04422) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Knowledge Transfer in Multi-Task Learning through Task-Adaptive Low-Rank Representation](https://arxiv.org/abs/2505.00009) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Multi-Task Modeling through Automated Fusion of Trained Models](https://arxiv.org/abs/2504.09812) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

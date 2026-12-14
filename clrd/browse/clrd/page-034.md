@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adapting Multilingual Speech Representation Model for a New, Underresourced Language through Multilingual Fine-tuning and Continued Pretraining](https://doi.org/10.1016/j.ipm.2022.103148) | 2023 | Information Processing &amp;amp; Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adapting to Change: Robust Counterfactual Explanations in Dynamic Data Landscapes](https://arxiv.org/abs/2308.02353) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Adaptive Contact-Implicit Model Predictive Control with Online Residual Learning](https://arxiv.org/abs/2310.09893) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Adaptive Control of Resource Flow to Optimize Construction Work and Cash Flow via Online Deep Reinforcement Learning](https://doi.org/10.1016/j.autcon.2023.104817) | 2023 | Automation in Construction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Fake Audio Detection with Low-Rank Model Squeezing](https://arxiv.org/abs/2306.04956) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive learning of effective dynamics: Adaptive real-time, online modeling for complex systems](https://arxiv.org/abs/2304.01732) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptively Integrated Knowledge Distillation and Prediction Uncertainty for Continual Learning](https://arxiv.org/abs/2301.07316) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive Reorganization of Neural Pathways for Continual Learning with Spiking Neural Networks](https://arxiv.org/abs/2309.09550) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -118,7 +123,6 @@
 | [Class-Incremental Learning Using Generative Experience Replay Based on Time-aware Regularization](https://arxiv.org/abs/2310.03898) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Class Incremental Learning with Pre-trained Vision-Language Models](https://arxiv.org/abs/2310.20348) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Class-Incremental Learning with Repetition](https://arxiv.org/abs/2301.11396) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Class Incremental Learning with Self-Supervised Pre-Training and Prototype Learning](https://arxiv.org/abs/2308.02346) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Class-Incremental Mixture of Gaussians for Deep Continual Learning](https://arxiv.org/abs/2307.04094) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Class-wise Federated Unlearning: Harnessing Active Forgetting with Teacher-Student Memory Generation](https://arxiv.org/abs/2307.03363) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization](https://arxiv.org/abs/2310.10134) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -200,7 +204,3 @@
 | [ConvBLS: An Effective and Efficient Incremental Convolutional Broad Learning System for Image Classification](https://arxiv.org/abs/2304.00219) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [COOLer: Class-Incremental Learning for Appearance-Based Multiple Object Tracking](https://arxiv.org/abs/2310.03006) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [COPR: Continual Learning Human Preference through Optimal Policy Regularization](https://arxiv.org/abs/2310.15694) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
-| [CoRe Optimizer: An All-in-One Solution for Machine Learning](https://arxiv.org/abs/2307.15663) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CoSDA: Continual Source-Free Domain Adaptation](https://arxiv.org/abs/2304.06627) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Cost-effective On-device Continual Learning over Memory Hierarchy with Miro](https://arxiv.org/abs/2308.06053) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CovarNav: Machine Unlearning via Model Inversion and Covariance Navigation](https://arxiv.org/abs/2311.12999) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

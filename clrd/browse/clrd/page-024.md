@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient 4D Gaussian Stream with Low Rank Adaptation](https://arxiv.org/abs/2502.16575) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Adaptation of Reinforcement Learning Agents to Sudden Environmental Change](https://arxiv.org/abs/2505.10330) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient ASR for Low-Resource Languages: Leveraging Cross-Lingual Unlabeled Data](https://arxiv.org/abs/2512.07277) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Continual Adaptation of Pretrained Robotic Policy with Online Meta-Learned Adapters](https://arxiv.org/abs/2503.18684) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Continual Learning in Keyword Spotting using Binary Neural Networks](https://arxiv.org/abs/2505.02469) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Continual Learning in Neural Machine Translation: A Low-Rank Adaptation Approach](https://arxiv.org/abs/2512.09910) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Continual Learning through Frequency Decomposition and Integration](https://arxiv.org/abs/2503.22175) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Distributed Exact Subgraph Matching via GNN-PE: Load Balancing, Cache Optimization, and Query Plan Ranking](https://arxiv.org/abs/2511.09052) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Domain-adaptive Continual Pretraining for the Process Industry in the German Language](https://arxiv.org/abs/2504.19856) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Emotion and Speaker Adaptation in LLM-Based TTS via Characteristic-Specific Partial Fine-Tuning](https://arxiv.org/abs/2501.14273) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Efficient Few-Shot Continual Learning in Vision-Language Models](https://arxiv.org/abs/2502.04098) | 2025 | TMLR | — | — | Metadata verified | curated_label |
 | [Efficient Hate Speech Detection: A Three-Layer LoRA-Tuned BERTweet Framework](https://arxiv.org/abs/2511.06051) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Efficient Hyperparameter Search for Non-Stationary Model Training](https://arxiv.org/abs/2512.01258) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -194,13 +204,3 @@
 | [Green Resilience of Cyber-Physical Systems: Doctoral Dissertation](https://arxiv.org/abs/2511.16593) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [GRID: Scaling Task-Agnostic Inference in Continual Prompt Tuning](https://arxiv.org/abs/2507.14725) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Growable and Interpretable Neural Control with Online Continual Learning for Autonomous Lifelong Locomotion Learning Machines](https://arxiv.org/abs/2505.12029) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Growing Transformers: Modular Composition and Layer-wise Expansion on a Frozen Substrate](https://arxiv.org/abs/2507.07129) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [GUI-Bee: Align GUI Action Grounding to Novel Environments via Autonomous Exploration](https://arxiv.org/abs/2501.13896) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [H2C: Hippocampal Circuit-inspired Continual Learning for Lifelong Trajectory Prediction in Autonomous Driving](https://arxiv.org/abs/2508.01158) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Hallucination as a Computational Boundary: A Hierarchy of Inevitability and the Oracle Escape](https://arxiv.org/abs/2508.07334) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [HanjaBridge: Resolving Semantic Ambiguity in Korean LLMs via Hanja-Augmented Pre-Training](https://arxiv.org/abs/2507.10920) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Hardware Implementation of a Zero-Prior-Knowledge Approach to Lifelong Learning in Kinematic Control of Tendon-Driven Quadrupeds](https://arxiv.org/abs/2508.15160) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Harmony: A Unified Framework for Modality Incremental Learning](https://arxiv.org/abs/2504.13218) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [HearFit+: Personalized Fitness Monitoring via Audio Signals on Smart Speakers](https://arxiv.org/abs/2503.23387) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [HEM: a margin-based loss for visual categorisation tasks](https://arxiv.org/abs/2501.12191) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [HERMAN: Hierarchical Representation Matching for CLIP-based Class-Incremental Learning](https://arxiv.org/abs/2509.22645) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Souper-Model: How Simple Arithmetic Unlocks State-of-the-Art LLM Performance](https://arxiv.org/abs/2511.13254) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPEAR-MM: Selective Parameter Evaluation and Restoration via Model Merging for Efficient Financial LLM Adaptation](https://doi.org/10.1109/bigdata66926.2025.11402347) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [STAR: Spectral Truncation and Rescale for Model Merging](https://arxiv.org/abs/2502.10339) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StatsMerging: Statistics-Guided Model Merging via Task-Specific Teacher Distillation](https://arxiv.org/abs/2506.04567) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -176,7 +177,7 @@
 | [PROMETHEUS 2: An Open Source Language Model Specialized in Evaluating Other Language Models](https://arxiv.org/abs/2405.01535) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RADIN: Souping on a Budget](https://arxiv.org/abs/2401.17790) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Realistic Evaluation of Model Merging for Compositional Generalization](https://arxiv.org/abs/2409.18314) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representation Similarity: A Better Guidance of DNN Layer Sharing for Edge Computing without Training](https://doi.org/10.1145/3636534.3695903) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representation Similarity: A Better Guidance of DNN Layer Sharing for Edge Computing without Training](https://doi.org/10.1145/3636534.3695903) | 2024 | Proceedings of the 30th Annual International Conference on Mobile Computing and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Rethinking Weight-Averaged Model-merging](https://arxiv.org/abs/2411.09263) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Revisiting Weight Averaging for Model Merging](https://arxiv.org/abs/2412.12153) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReVLA: Reverting Visual Domain Limitation of Robotic Foundation Models](https://arxiv.org/abs/2409.15250) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Task Prompt Vectors: Effective Initialization through Multi-Task Soft-Prompt Transfer](https://doi.org/10.1007/978-3-662-72243-5_5) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Construction of Instruction-tuned LLMs for Finance without Instruction Data Using Continual Pretraining and Model Merging](https://arxiv.org/abs/2409.19854) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Empirical and Radiative Transfer Hybrid (EaRTH) Disk Model: Merging Analyses of Protoplanetary Dust Disk Mineralogy and Structure](https://arxiv.org/abs/2405.11061) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [The Non-Local Model Merging Problem: Permutation Symmetries and Variance Collapse](https://arxiv.org/abs/2410.12766) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [How Far Can the Gemma 4 Speech Encoder Go Without Changing Its Weights? Saudi and Gulf Arabic Speech Recognition with a Frozen and an Adapter-Augmented Encoder](https://arxiv.org/abs/2610.28673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Finite-Rank Bottlenecks Shape the Low-Rank Adaptation Landscape](https://arxiv.org/abs/2610.23343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How LoRA Remembers? A Parametric Memory Law for LLM Finetuning](https://arxiv.org/abs/2605.30260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Many Ranks Does a Token Need? A Noise-Floor Squelch for Rank-One LoRA Experts](https://arxiv.org/abs/2610.19033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Maximizing Capacity Utilization of LoRA Adapters for Mitigating the Learning-Forgetting Trade-off](https://arxiv.org/abs/2611.17191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring and Reducing Cross-Vendor Mismatch in Language Models](https://arxiv.org/abs/2610.05458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring consistency via ensemble margin and local prediction variability: Auditing decision systems in the presence of predictive multiplicity](https://arxiv.org/abs/2609.01397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mechanistically Eliciting Latent Behaviors in Language Models](https://arxiv.org/abs/2606.29604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

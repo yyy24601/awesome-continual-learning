@@ -8,19 +8,19 @@ Browse paper titles, years, venue labels, provisional CCF/ICORE ranks and source
 
 | Topic | Records | Ranked | Formal venue unconfirmed* |
 |---|---:|---:|---:|
-| [Continual Learning](clrd/README.md) | 8,994 | 2,081 | 6,545 |
+| [Continual Learning](clrd/README.md) | 8,994 | 2,090 | 6,532 |
 
 ## RRL
 
 | Topic | Records | Ranked | Formal venue unconfirmed* |
 |---|---:|---:|---:|
-| [Multi Task Learning](multi-task-learning/README.md) | 1,885 | 245 | 1,557 |
-| [Few Shot Learning](few-shot-learning/README.md) | 1,851 | 418 | 1,167 |
+| [Multi Task Learning](multi-task-learning/README.md) | 1,885 | 247 | 1,554 |
+| [Few Shot Learning](few-shot-learning/README.md) | 1,851 | 510 | 1,014 |
 | [Transfer Learning](transfer-learning/README.md) | 2,282 | 209 | 1,877 |
-| [Meta Learning](meta-learning/README.md) | 1,980 | 455 | 1,225 |
+| [Meta Learning](meta-learning/README.md) | 1,980 | 477 | 1,179 |
 | [Domain Adaptation](domain-adaptation/README.md) | 2,871 | 285 | 2,432 |
 | [Federated Learning](federated-learning/README.md) | 3,665 | 344 | 3,116 |
-| [Online Learning](online-learning/README.md) | 2,143 | 243 | 1,770 |
+| [Online Learning](online-learning/README.md) | 2,143 | 245 | 1,766 |
 | [Self Supervised Learning](self-supervised-learning/README.md) | 2,696 | 309 | 2,291 |
 | [Reinforcement Learning](reinforcement-learning/README.md) | 2,804 | 367 | 2,253 |
 | [Graph Learning](graph-learning/README.md) | 2,809 | 227 | 2,431 |
@@ -30,18 +30,18 @@ Browse paper titles, years, venue labels, provisional CCF/ICORE ranks and source
 
 | Topic | Records | Ranked | Formal venue unconfirmed* |
 |---|---:|---:|---:|
-| [Transferability Estimation](transferability-estimation/README.md) | 1,032 | 189 | 747 |
-| [Parameter Efficient Adaptation](parameter-efficient-adaptation/README.md) | 1,711 | 217 | 1,340 |
-| [Metric Learning](metric-learning/README.md) | 425 | 75 | 305 |
-| [Prototype Learning](prototype-learning/README.md) | 1,058 | 231 | 725 |
-| [Expert Routing](expert-routing/README.md) | 2,118 | 345 | 1,515 |
+| [Transferability Estimation](transferability-estimation/README.md) | 1,032 | 225 | 670 |
+| [Parameter Efficient Adaptation](parameter-efficient-adaptation/README.md) | 1,711 | 218 | 1,339 |
+| [Metric Learning](metric-learning/README.md) | 425 | 105 | 250 |
+| [Prototype Learning](prototype-learning/README.md) | 1,058 | 333 | 591 |
+| [Expert Routing](expert-routing/README.md) | 2,118 | 350 | 1,510 |
 | [Model Compression](model-compression/README.md) | 1,623 | 124 | 1,404 |
 | [Uncertainty Estimation](uncertainty-estimation/README.md) | 1,914 | 98 | 1,702 |
-| [Representation Similarity](representation-similarity/README.md) | 1,127 | 224 | 721 |
+| [Representation Similarity](representation-similarity/README.md) | 1,127 | 265 | 639 |
 | [Gradient Conflict](gradient-conflict/README.md) | 1,575 | 153 | 1,293 |
 | [Distribution Alignment](distribution-alignment/README.md) | 2,077 | 181 | 1,811 |
 | [Covariance Estimation](covariance-estimation/README.md) | 791 | 42 | 681 |
-| [Model Merging](model-merging/README.md) | 1,244 | 211 | 1,010 |
+| [Model Merging](model-merging/README.md) | 1,244 | 212 | 1,008 |
 | [Bayesian Learning](bayesian-learning/README.md) | 1,360 | 186 | 1,072 |
 | [Information Theory](information-theory/README.md) | 1,306 | 210 | 1,021 |
 | [Representation Learning](representation-learning/README.md) | 1,997 | 185 | 1,701 |

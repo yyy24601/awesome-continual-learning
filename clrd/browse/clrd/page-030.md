@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bilingual Adaptation of Monolingual Foundation Models](https://arxiv.org/abs/2407.12869) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [BioMamba: Domain-Adaptive Biomedical Language Models](https://arxiv.org/abs/2408.02600) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [BLADE: Enhancing Black-box Large Language Models with Small Domain-Specific Models](https://arxiv.org/abs/2403.18365) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boosting Large Language Models with Continual Learning for Aspect-based Sentiment Analysis](https://arxiv.org/abs/2405.05496) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Boosting Open-Domain Continual Learning via Leveraging Intra-domain Category-aware Prototype](https://arxiv.org/abs/2408.09984) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Both Matter: Enhancing the Emotional Intelligence of Large Language Models without Compromising the General Intelligence](https://arxiv.org/abs/2402.10073) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Brain-Body-Task Co-Adaptation can Improve Autonomous Learning and Speed of Bipedal Walking](https://arxiv.org/abs/2402.02387) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Brain-Inspired Continual Learning-Robust Feature Distillation and Re-Consolidation for Class Incremental Learning](https://arxiv.org/abs/2404.14588) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Brain Surgery: Ensuring GDPR Compliance in Large Language Models via Concept Erasure](https://arxiv.org/abs/2409.14603) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Breaking Language Barriers: Cross-Lingual Continual Pre-Training at Scale](https://arxiv.org/abs/2407.02118) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Breaking the Curse of Multilinguality with Cross-lingual Expert Language Models](https://arxiv.org/abs/2401.10440) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Breaking the Stage Barrier: A Novel Single-Stage Approach to Long Context Extension for Large Language Models](https://arxiv.org/abs/2412.07171) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Neuroscience and AI: Environmental Enrichment as a Model for Forward Knowledge Transfer](https://arxiv.org/abs/2405.07295) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -165,6 +175,7 @@
 | [Distal Interference: Exploring the Limits of Model-Based Continual Learning](https://arxiv.org/abs/2402.08255) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Distilling System 2 into System 1](https://arxiv.org/abs/2407.06023) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Distributed Continual Learning](https://arxiv.org/abs/2405.17466) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Distributed Continual Learning with CoCoA in High-dimensional Linear Regression](https://doi.org/10.1109/tsp.2024.3361714) | 2024 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distribution-Aware Replay for Continual MRI Segmentation](https://arxiv.org/abs/2407.21216) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Distribution-Level Memory Recall for Continual Learning: Preserving Knowledge and Avoiding Confusion](https://arxiv.org/abs/2408.02695) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Diverse and Tailored Image Generation for Zero-shot Multi-label Classification](https://arxiv.org/abs/2404.03144) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -193,14 +204,3 @@
 | [EdgeSync: Faster Edge-model Updating via Adaptive Continuous Learning for Video Data Drift](https://arxiv.org/abs/2406.03001) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Effective Prompt Pool Learning for Continual Category Discovery](https://arxiv.org/abs/2407.19001) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Efficient Continual Pre-training by Mitigating the Stability Gap](https://arxiv.org/abs/2406.14833) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Efficient Continual Pre-training of LLMs for Low-resource Languages](https://arxiv.org/abs/2412.10244) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Data-Parallel Continual Learning with Asynchronous Distributed Rehearsal Buffers](https://arxiv.org/abs/2406.03285) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Efficient Open Set Single Image Test Time Adaptation of Vision Language Models](https://arxiv.org/abs/2406.00481) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Efficient Parameter Mining and Freezing for Continual Object Detection](https://arxiv.org/abs/2402.12624) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Efficient Robot Learning for Perception and Mapping](https://arxiv.org/abs/2405.14688) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Efficient Transfer Learning Framework for Cross-Domain Click-Through Rate Prediction](https://arxiv.org/abs/2408.16238) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [EGNN-C+: Interpretable Evolving Granular Neural Network and Application in Classification of Weakly-Supervised EEG Data Streams](https://arxiv.org/abs/2402.17792) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Elastic Multi-Gradient Descent for Parallel Continual Learning](https://arxiv.org/abs/2401.01054) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Embracing Massive Medical Data](https://arxiv.org/abs/2407.04687) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Empowering Biomedical Discovery with AI Agents](https://arxiv.org/abs/2404.02831) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Emulating Complex Synapses Using Interlinked Proton Conductors](https://arxiv.org/abs/2401.15045) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

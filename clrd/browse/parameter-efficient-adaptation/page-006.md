@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mechanistically Eliciting Latent Behaviors in Language Models](https://arxiv.org/abs/2606.29604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mechanistically Guided LoRA Improves Paraphrase Consistency in Medical Vision-Language Models](https://arxiv.org/abs/2603.00148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mechanistic Insights into LoRA: Layer Sparsity for Adaptive Fine-Tuning via Path Patching](https://arxiv.org/abs/2610.34756) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedAidDialog: A Multilingual Multi-Turn Medical Dialogue Dataset for Accessible Healthcare](https://arxiv.org/abs/2603.24132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Polarization Detection: A Hybrid Approach with AfroXLMR-Social and DeBERTa for Low- and High-Resource Settings](https://arxiv.org/abs/2607.10312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Policy Gradient with Adaptive Entropy Annealing for Continual Fine-Tuning](https://arxiv.org/abs/2602.14078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Polite on the Surface, Broken in Practice: A Curated Dataset for Fixing Generation and Register Failures in Low-Resource Bangla Text Generation](https://doi.org/10.18653/2026.groundlm-1.56) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PoLoRA: A Preconditioned Orthogonalized LoRA Optimizer](https://arxiv.org/abs/2607.17620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

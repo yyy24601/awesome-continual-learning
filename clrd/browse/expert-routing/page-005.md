@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Elbow-Based MoE Routing: A Training-Free Inference Time Plugin for Expert Selection](https://arxiv.org/abs/2608.04401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ELDR: Expert-Locality-Aware Decode Routing for PD-Disaggregated MoE Serving](https://doi.org/10.1145/3828523.3857077) | 2026 | Proceedings of the  ACM SIGOPS Annual Technical Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Eliminating Hidden Serialization in Multi-Node Megakernel Communication](https://arxiv.org/abs/2605.00686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ELMoE-3D: Leveraging Intrinsic Elasticity of MoE for Hybrid-Bonding-Enabled Self-Speculative Decoding in On-Premises Serving](https://arxiv.org/abs/2604.14626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Emergent Compositional Skills in Mixture-of-Experts VLAs](https://arxiv.org/abs/2607.20771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EMO: Frustratingly Easy Progressive Training of Extendable MoE](https://arxiv.org/abs/2605.13247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EMO: Pretraining Mixture of Experts for Emergent Modularity](https://arxiv.org/abs/2605.06663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empathetic Motion Generation for Humanoid Educational Robots via Reasoning-Guided Vision--Language--Motion Diffusion Architecture](https://arxiv.org/abs/2603.18771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers](https://arxiv.org/abs/2606.06493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Harmfulness Remains Linearly Decodable While Refusal Behavior Degrades under Benign Fine-Tuning](https://arxiv.org/abs/2611.38620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HarMoE: Multi-Source Chest Radiograph Pretraining with Dataset-Disentangled Experts](https://doi.org/10.1145/3767308.3835205) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Harnessing Routing Foresight for Micro-step-level MoE load balancing in RL Post-training](https://arxiv.org/abs/2606.11867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting](https://arxiv.org/abs/2612.04403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HARTS: A Prefix-Sharing Training System for Agentic RL with Hybrid-Attention Models](https://arxiv.org/abs/2608.28158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Harvesting Expert-Parallel Bubbles for Fine-Tuning](https://arxiv.org/abs/2611.24496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HBF Sucks? A Full-Stack Characterization of High-Bandwidth Flash for KV-Centric LLM Serving](https://arxiv.org/abs/2608.11668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

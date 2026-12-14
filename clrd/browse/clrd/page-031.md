@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Continual Pre-training of LLMs for Low-resource Languages](https://arxiv.org/abs/2412.10244) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Data-Parallel Continual Learning with Asynchronous Distributed Rehearsal Buffers](https://arxiv.org/abs/2406.03285) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Open Set Single Image Test Time Adaptation of Vision Language Models](https://arxiv.org/abs/2406.00481) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Parameter Mining and Freezing for Continual Object Detection](https://arxiv.org/abs/2402.12624) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Robot Learning for Perception and Mapping](https://arxiv.org/abs/2405.14688) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Efficient Transfer Learning Framework for Cross-Domain Click-Through Rate Prediction](https://arxiv.org/abs/2408.16238) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [EGNN-C+: Interpretable Evolving Granular Neural Network and Application in Classification of Weakly-Supervised EEG Data Streams](https://arxiv.org/abs/2402.17792) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Elastic Multi-Gradient Descent for Parallel Continual Learning](https://arxiv.org/abs/2401.01054) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Embracing Massive Medical Data](https://arxiv.org/abs/2407.04687) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Empowering Biomedical Discovery with AI Agents](https://arxiv.org/abs/2404.02831) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Emulating Complex Synapses Using Interlinked Proton Conductors](https://arxiv.org/abs/2401.15045) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Enabling On-device Continual Learning with Binary Neural Networks](https://arxiv.org/abs/2401.09916) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Energy-Efficient Personalized Federated Continual Learning on Edge](https://doi.org/10.1109/les.2024.3439552) | 2024 | IEEE Embedded Systems Letters | — | — | Metadata verified | metadata_api |
 | [Enhanced Few-Shot Class-Incremental Learning via Ensemble Models](https://arxiv.org/abs/2401.07208) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -193,14 +204,3 @@
 | [LGSDF: Continual Global Learning of Signed Distance Fields Aided by Local Updating](https://arxiv.org/abs/2404.05187) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lifelong Histopathology Whole Slide Image Retrieval via Distance Consistency Rehearsal](https://arxiv.org/abs/2407.08153) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lifelong Intelligence Beyond the Edge using Hyperdimensional Computing](https://arxiv.org/abs/2403.04759) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Knowledge Editing for LLMs with Retrieval-Augmented Continuous Prompt Learning](https://arxiv.org/abs/2405.03279) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Learning and Selective Forgetting via Contrastive Strategy](https://arxiv.org/abs/2405.18663) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong learning challenges in the era of artificial intelligence: a computational thinking perspective](https://arxiv.org/abs/2405.19837) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Learning of Video Diffusion Models From a Single Video Stream](https://arxiv.org/abs/2406.04814) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Learning Using a Dynamically Growing Tree of Sub-networks for Domain Generalization in Video Object Segmentation](https://arxiv.org/abs/2405.19525) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Person Re-Identification with Backward-Compatibility](https://arxiv.org/abs/2403.10022) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Reinforcement Learning via Neuromodulation](https://arxiv.org/abs/2408.08446) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Robot Library Learning: Bootstrapping Composable and Generalizable Skills for Embodied Control with Language Models](https://arxiv.org/abs/2406.18746) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LightCL: Compact Continual Learning with Low Memory Footprint For Edge Device](https://arxiv.org/abs/2407.10545) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LimSim++: A Closed-Loop Platform for Deploying Multimodal LLMs in Autonomous Driving](https://arxiv.org/abs/2402.01246) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Liquid Ensemble Selection for Continual Learning](https://arxiv.org/abs/2405.07327) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

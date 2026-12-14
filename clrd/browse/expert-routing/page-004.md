@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CL-Anomaly: Layer-Adaptive Mixture-of-Experts with Multimodal Large Language Model for Continual Learning in Anomaly Detection](https://arxiv.org/abs/2607.02930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLARA: Clip-Level Multimodal Alignment with VLM-Derived Rationales for Hateful Video Detection](https://doi.org/10.1145/3767308.3836438) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Class-Aware Dynamic Routing for Triple-Decoder Fusion in Remote Sensing Semantic Segmentation](https://doi.org/10.3390/rs18244269) | 2026 | Remote Sensing | — | — | Metadata verified | metadata_api |
+| [CLEAR-MoE: Shared-Basis Expert Extraction from Frozen Vision Transformers via Calibration-Driven Layer Selection](https://arxiv.org/abs/2606.28516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Closure-Validated Circuit Discovery in Attention Heads: Co-activation Proposes, Ablation Disposes](https://arxiv.org/abs/2606.09607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Clover-35B-A3B-Preview Technical Report](https://arxiv.org/abs/2611.24636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cluster-aware mixture of experts for forecasting EV thermal management energy consumption](https://doi.org/10.1016/j.rineng.2026.113241) | 2026 | Results in Engineering | — | — | Metadata verified | metadata_api |
 | [CMAD: Cooperative Multi-Agent Diffusion via Stochastic Optimal Control](https://arxiv.org/abs/2602.10933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Efficient Pre-Training with Token Superposition](https://arxiv.org/abs/2605.06546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient, VRAM-Constrained xLM Inference on Clients](https://arxiv.org/abs/2604.26334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Elastic VRAM for Long-Context Mixture-of-Experts Inference on an 8 GB Consumer GPU](https://doi.org/10.5281/zenodo.25074327) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Elbow-Based MoE Routing: A Training-Free Inference Time Plugin for Expert Selection](https://arxiv.org/abs/2608.04401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ELDR: Expert-Locality-Aware Decode Routing for PD-Disaggregated MoE Serving](https://doi.org/10.1145/3828523.3857077) | 2026 | Proceedings of the  ACM SIGOPS Annual Technical Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Eliminating Hidden Serialization in Multi-Node Megakernel Communication](https://arxiv.org/abs/2605.00686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ELMoE-3D: Leveraging Intrinsic Elasticity of MoE for Hybrid-Bonding-Enabled Self-Speculative Decoding in On-Premises Serving](https://arxiv.org/abs/2604.14626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Emergent Compositional Skills in Mixture-of-Experts VLAs](https://arxiv.org/abs/2607.20771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

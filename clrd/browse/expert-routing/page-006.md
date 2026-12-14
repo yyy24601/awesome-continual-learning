@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Harnessing Routing Foresight for Micro-step-level MoE load balancing in RL Post-training](https://arxiv.org/abs/2606.11867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting](https://arxiv.org/abs/2612.04403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HARTS: A Prefix-Sharing Training System for Agentic RL with Hybrid-Attention Models](https://arxiv.org/abs/2608.28158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Harvesting Expert-Parallel Bubbles for Fine-Tuning](https://arxiv.org/abs/2611.24496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HBF Sucks? A Full-Stack Characterization of High-Bandwidth Flash for KV-Centric LLM Serving](https://arxiv.org/abs/2608.11668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HCRMap: Pressure-Aware Hot-Expert Residency Mapping for 3.5D MoE Chiplet Inference](https://arxiv.org/abs/2607.11586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HD-DinoMoE: A Class-Aware Hierarchical Dual Mixture-of-Experts Network for Scleral Anomaly Segmentation in Complex Acquisition Scenarios](https://arxiv.org/abs/2606.04888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HealthRouter: Routing Each Image to the Right Collection of Expert Models](https://arxiv.org/abs/2612.03678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [M2IR: Proactive All-in-One Image Restoration via Mamba-style Modulation and Mixture-of-Experts](https://arxiv.org/abs/2603.14816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [M3D-BFS: a Multi-stage Dynamic Fusion Strategy for Sample-Adaptive Multi-Modal Brain Network Analysis](https://arxiv.org/abs/2604.01667) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [M3-Former: Multimodal Transformer with Mixture-of-Experts for Long-Term Vessel Trajectory Prediction](https://arxiv.org/abs/2609.10559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [M$^4$-SAM: Multi-Modal Mixture-of-Experts with Memory-Augmented SAM for RGB-D Video Salient Object Detection](https://arxiv.org/abs/2605.11760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine Learning Based Broadband Path Loss Modeling for Terahertz Band Aerial Networks](https://arxiv.org/abs/2612.16434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Machine Learning Interatomic Potentials: Advancing Open-Source Software for Efficient and Scalable Molecular Simulation](https://arxiv.org/abs/2605.22698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mach-Mind-4-Flash Technical Report](https://arxiv.org/abs/2607.09375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MACRO: Markov Chain Routing of Transformer Layers](https://arxiv.org/abs/2608.05872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

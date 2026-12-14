@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Knowledge Transfer in Multi-Task Learning through Task-Adaptive Low-Rank Representation](https://arxiv.org/abs/2505.00009) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Multi-Task Modeling through Automated Fusion of Trained Models](https://arxiv.org/abs/2504.09812) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EFIT-mini: An Embedded, Multi-task Neural Network-driven Equilibrium Inversion Algorithm](https://arxiv.org/abs/2503.19467) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EGSA-PT:Edge-Guided Spatial Attention with Progressive Training for Monocular Depth Estimation and Segmentation of Transparent Objects](https://arxiv.org/abs/2511.14970) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EMind: A Foundation Model for Multi-task Electromagnetic Signals Understanding](https://arxiv.org/abs/2508.18785) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Multi-Task Learning for Robot Perception with Imbalanced Data](https://doi.org/10.54370/ordubtd.1526381) | 2025 | Ordu Üniversitesi Bilim ve Teknoloji Dergisi | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Task Learning for Visually Grounded Reasoning in Gastrointestinal VQA](https://arxiv.org/abs/2511.04384) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Learning with Active Learning for Arabic Offensive Speech Detection](https://arxiv.org/abs/2506.02753) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Task Learning with Covariate-Overlap Regularization](https://arxiv.org/abs/2505.24281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-task Learning with Extended Temporal Shift Module for Temporal Action Localization](https://arxiv.org/abs/2512.11189) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

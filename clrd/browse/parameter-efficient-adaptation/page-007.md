@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PoLoRA: A Preconditioned Orthogonalized LoRA Optimizer](https://arxiv.org/abs/2607.17620) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Position Anchor Tuning: Towards Efficient Adaptation of Pre-Trained Point Cloud Transformers](https://arxiv.org/abs/2609.18056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Post-Optimization Adaptive Rank Allocation for LoRA](https://arxiv.org/abs/2604.27796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Post-training LLMs could have parameter updates with power-law decayed spectra under Hadamard division](https://arxiv.org/abs/2612.11315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [SPARE: Self-distillation for PARameter-Efficient Removal](https://arxiv.org/abs/2602.07058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse-Dense Mixture of Experts Adapter for Multi-Modal Tracking](https://arxiv.org/abs/2603.13719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Fine-Tuning for Parameter-Efficient Adversarial Training](https://arxiv.org/abs/2610.39455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparsity-Aware Low-Rank Representation for Efficient Fine-Tuning of Large Language Models](https://doi.org/10.1609/aaai.v40i33.40062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

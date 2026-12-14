@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ReLU-KAN: New Kolmogorov-Arnold Networks that Only Need Matrix Addition, Dot Multiplication, and ReLU](https://arxiv.org/abs/2406.02075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Remembering Transformer for Continual Learning](https://arxiv.org/abs/2404.07518) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Replay Consolidation with Label Propagation for Continual Object Detection](https://arxiv.org/abs/2409.05650) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Reset &amp; Distill: A Recipe for Overcoming Negative Transfer in Continual Reinforcement Learning](https://arxiv.org/abs/2403.05066) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Resource-Efficient Heterogenous Federated Continual Learning on Edge](https://doi.org/10.23919/date58400.2024.10546889) | 2024 | Design, Automation &amp;amp;amp; Test in Europe Conference &amp;amp;amp; Exhibition (DATE) | — | — | Metadata verified | metadata_api |
+| [Rethinking Class-Incremental Learning from a Dynamic Imbalanced Learning Perspective](https://arxiv.org/abs/2405.15157) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Reusable Architecture Growth for Continual Stereo Matching](https://arxiv.org/abs/2404.00360) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Reuse, Don&#x27;t Retrain: A Recipe for Continued Pretraining of Language Models](https://arxiv.org/abs/2407.07263) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Revisiting Catastrophic Forgetting in Large Language Model Tuning](https://arxiv.org/abs/2406.04836) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Revisiting Neural Networks for Continual Learning: An Architectural Perspective](https://arxiv.org/abs/2404.14829) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Revolutionizing Battery Disassembly: The Design and Implementation of a Battery Disassembly Autonomous Mobile Manipulator Robot(BEAM-1)](https://arxiv.org/abs/2407.06590) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -44,7 +52,6 @@
 | [Small LLMs Are Weak Tool Learners: A Multi-LLM Agent](https://arxiv.org/abs/2401.07324) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Smart Routing with Precise Link Estimation: DSEE-Based Anypath Routing for Reliable Wireless Networking](https://arxiv.org/abs/2405.10377) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [SOA: Reducing Domain Mismatch in SSL Pipeline by Speech Only Adaptation for Low Resource ASR](https://doi.org/10.1109/icasspw62465.2024.10625884) | 2024 | ICASSPW | — | — | Metadata verified | curated_label |
-| [Source-Guided Similarity Preservation for Online Person Re-Identification](https://arxiv.org/abs/2402.15206) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Space-LLaVA: a Vision-Language Model Adapted to Extraterrestrial Applications](https://arxiv.org/abs/2408.05924) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [SPAFIT: Stratified Progressive Adaptation Fine-tuning for Pre-trained Large Language Models](https://arxiv.org/abs/2405.00201) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Sparse Diffusion Policy: A Sparse, Reusable, and Flexible Policy for Robot Learning](https://arxiv.org/abs/2407.01531) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -70,7 +77,6 @@
 | [t-DGR: A Trajectory-Based Deep Generative Replay Method for Continual Learning in Decision Making](https://arxiv.org/abs/2401.02576) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Teaching Language Models to Self-Improve by Learning from Language Feedback](https://arxiv.org/abs/2406.07168) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [TEAL: New Selection Strategy for Small Buffers in Experience Replay Class Incremental Learning](https://arxiv.org/abs/2407.00673) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [TeFF: Tracking-enhanced Forgetting-free Few-shot 3D LiDAR Semantic Segmentation](https://arxiv.org/abs/2408.15657) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [TEGEE: Task dEfinition Guided Expert Ensembling for Generalizable and Few-shot Learning](https://arxiv.org/abs/2403.04233) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Tele-LLMs: A Series of Specialized Large Language Models for Telecommunications](https://arxiv.org/abs/2409.05314) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Test-time Similarity Modification for Person Re-identification toward Temporal Distribution Shift](https://arxiv.org/abs/2403.14114) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -104,7 +110,6 @@
 | [Towards Effective Authorship Attribution: Integrating Class-Incremental Learning](https://arxiv.org/abs/2408.08900) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards Effective Multiple-in-One Image Restoration: A Sequential and Prompt Learning Strategy](https://arxiv.org/abs/2401.03379) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards General Industrial Intelligence: A Survey of Continual Large Models in Industrial IoT](https://arxiv.org/abs/2409.01207) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Towards Incremental Learning in Large Language Models: A Critical Review](https://arxiv.org/abs/2404.18311) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards Interactive and Learnable Cooperative Driving Automation: a Large Language Model-Driven Decision-Making Framework](https://arxiv.org/abs/2409.12812) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards Learning Abductive Reasoning using VSA Distributed Representations](https://arxiv.org/abs/2406.19121) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards learning digital twin: case study on an anisotropic non-ideal rotor system](https://arxiv.org/abs/2408.13021) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -199,8 +204,3 @@
 | [Adapter Learning in Pretrained Feature Extractor for Continual Learning of Diseases](https://arxiv.org/abs/2304.09042) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ADAPTER-RL: Adaptation of Any Agent using Reinforcement Learning](https://arxiv.org/abs/2311.11537) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adapting Double Q-Learning for Continuous Reinforcement Learning](https://arxiv.org/abs/2309.14471) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adapting Multilingual Speech Representation Model for a New, Underresourced Language through Multilingual Fine-tuning and Continued Pretraining](https://doi.org/10.1016/j.ipm.2022.103148) | 2023 | Information Processing &amp;amp; Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Adapting to Change: Robust Counterfactual Explanations in Dynamic Data Landscapes](https://arxiv.org/abs/2308.02353) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adaptive Contact-Implicit Model Predictive Control with Online Residual Learning](https://arxiv.org/abs/2310.09893) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Adaptive Control of Resource Flow to Optimize Construction Work and Cash Flow via Online Deep Reinforcement Learning](https://doi.org/10.1016/j.autcon.2023.104817) | 2023 | Automation in Construction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Adaptive Fake Audio Detection with Low-Rank Model Squeezing](https://arxiv.org/abs/2306.04956) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

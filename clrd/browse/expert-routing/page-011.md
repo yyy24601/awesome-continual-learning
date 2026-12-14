@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [WaterMoE: Expert-Routing-based Watermarking for High Fidelity and Efficiency](https://arxiv.org/abs/2607.13099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WaveletLoRA: Frequency-Aware Content-Style Decomposition for Personalized Image Generation](https://arxiv.org/abs/2611.15617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WaveMoE: A Wavelet-Enhanced Mixture-of-Experts Foundation Model for Time Series Forecasting](https://arxiv.org/abs/2604.10544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Weave: Routing-Adaptive Runtime Warp Scheduling for MoE Megakernels](https://arxiv.org/abs/2611.27765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WeCon: An Efficient Weight-Conditioned Neural Solver for Multi-Objective Combinatorial Optimization Problems](https://arxiv.org/abs/2605.22876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weight-Adjusted Gradients Reveal Parameter Importance and Failure Modes in LLMs](https://arxiv.org/abs/2607.10803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weight-Space Mixture-of-Experts for Implicit Neural Representation Classification](https://arxiv.org/abs/2607.29463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce](https://arxiv.org/abs/2611.30662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -63,7 +68,6 @@
 | [One-Shot Price Forecasting with Covariate-Guided Experts under Privacy Constraints](https://doi.org/10.1109/ei268505.2025.11425422) | 2025 | IEEE 9th Conference on Energy Internet and Energy System Integration (EI2) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The Rise of Sparse Mixture-of-Experts: A Survey from Algorithmic Foundations to Decentralized Architectures and Vertical Domain Applications](https://doi.org/10.54097/bvpfjj49) | 2025 | Journal of Computer Science and Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mixtral of Experts](https://arxiv.org/abs/2401.04088) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Merging Experts into One: Improving Computational Efficiency of Mixture of Experts](https://arxiv.org/abs/2310.09832) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning](https://arxiv.org/abs/2201.12023) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Mixture-of-Expert Approach to RL-based Dialogue Management](https://arxiv.org/abs/2206.00059) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Review of Sparse Expert Models in Deep Learning](https://arxiv.org/abs/2209.01667) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -73,17 +77,13 @@
 | [MegaBlocks: Efficient Sparse Training with Mixture-of-Experts](https://arxiv.org/abs/2211.15841) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture of Experts for Biomedical Question Answering](https://arxiv.org/abs/2204.07469) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mixture-of-experts VAEs can disregard variation in surjective multimodal data](https://arxiv.org/abs/2204.05229) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoEBERT: from BERT to Mixture-of-Experts via Importance-Guided Adaptation](https://arxiv.org/abs/2204.07675) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MoEC: Mixture of Expert Clusters](https://arxiv.org/abs/2207.09094) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Model, Multiple Modalities: A Sparsely Activated Approach for Text, Sound, Image, Video and Code](https://arxiv.org/abs/2205.06126) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Student Knows All Experts Know: From Sparse to Dense](https://arxiv.org/abs/2201.10890) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PAD-Net: An Efficient Framework for Dynamic Networks](https://arxiv.org/abs/2211.05528) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Parameter-Efficient Mixture-of-Experts Architecture for Pre-trained Language Models](https://arxiv.org/abs/2203.01104) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Patcher: Patch Transformers with Mixture of Experts for Precise Medical Image Segmentation](https://arxiv.org/abs/2206.01741) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pathways: Asynchronous Distributed Dataflow for ML](https://arxiv.org/abs/2203.12533) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pluralistic Image Completion with Probabilistic Mixture-of-Experts](https://arxiv.org/abs/2205.09086) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Residual Mixture of Experts](https://arxiv.org/abs/2204.09636) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SkillNet-NLG: General-Purpose Natural Language Generation with a Sparsely Activated Approach](https://arxiv.org/abs/2204.12184) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparsely Activated Mixture-of-Experts are Robust Multi-Task Learners](https://arxiv.org/abs/2204.07689) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Mixers: Combining MoE and Mixing to build a more efficient BERT](https://arxiv.org/abs/2205.12399) | 2022 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [StableMoE: Stable Routing Strategy for Mixture of Experts](https://arxiv.org/abs/2204.08396) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

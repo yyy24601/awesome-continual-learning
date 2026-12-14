@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Inferring redshift and galaxy properties via a multi-task neural net with probabilistic outputs: An application to simulated MOONS spectra](https://doi.org/10.1051/0004-6361/202452799) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Instruction Pre-Training: Language Models are Supervised Multitask Learners](https://arxiv.org/abs/2406.14491) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrating knowledge bases to improve coreference and bridging resolution for the chemical domain](https://arxiv.org/abs/2404.10696) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IntentRec: Predicting User Session Intent with Hierarchical Multi-Task Learning](https://arxiv.org/abs/2408.05353) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interact with me: Joint Egocentric Forecasting of Intent to Interact, Attitude and Social Actions](https://arxiv.org/abs/2412.16698) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InternLM-Math: Open Math Large Language Models Toward Verifiable Reasoning](https://arxiv.org/abs/2402.06332) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -160,7 +163,6 @@
 | [Privacy in Metalearning and Multitask Learning: Modeling and Separations](https://arxiv.org/abs/2412.12374) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Proactive Gradient Conflict Mitigation in Multi-Task Learning: A Sparse Training Perspective](https://arxiv.org/abs/2411.18615) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Probabilistic Model Updating of Steel Frame Structures Using Strain and Acceleration Measurements: A Multitask Learning Framework](https://doi.org/10.1016/j.strusafe.2024.102442) | 2024 | Structural Safety | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [PromptRefine: Enhancing Few-Shot Performance on Low-Resource Indic Languages with Example Selection from Related Example Banks](https://arxiv.org/abs/2412.05710) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Proximity QA: Unleashing the Power of Multi-Modal Large Language Models for Spatial Proximity Analysis](https://arxiv.org/abs/2401.17862) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PSMGD: Periodic Stochastic Multi-Gradient Descent for Fast Multi-Objective Optimization](https://arxiv.org/abs/2412.10961) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QuadBEV: An Efficient Quadruple-Task Perception Framework via Bird&#x27;s-Eye-View Representation](https://arxiv.org/abs/2410.06516) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +202,5 @@
 | [SEvenLLM: Benchmarking, Eliciting, and Enhancing Abilities of Large Language Models in Cyber Threat Intelligence](https://arxiv.org/abs/2405.03446) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SGW-based Multi-Task Learning in Vision Tasks](https://arxiv.org/abs/2410.03778) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sifting through the Chaff: On Utilizing Execution Feedback for Ranking the Generated Code Candidates](https://arxiv.org/abs/2408.13976) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Single-loop Projection-free and Projected Gradient-based Algorithms for Nonconvex-concave Saddle Point Problems with Bilevel Structure](https://arxiv.org/abs/2404.13021) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SLiCK: Exploiting Subsequences for Length-Constrained Keyword Spotting](https://arxiv.org/abs/2409.09067) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SLM as Guardian: Pioneering AI Safety with Small Language Models](https://doi.org/10.18653/v1/2024.emnlp-industry.99) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SPACE-IDEAS: A Dataset for Salient Information Detection in Space Innovation](https://arxiv.org/abs/2403.16941) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

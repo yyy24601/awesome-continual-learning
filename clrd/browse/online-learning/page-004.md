@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Hierarchical Skill Policies with Offline Quality-Diversity Reinforcement Learning](https://arxiv.org/abs/2608.19684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning inadequacy of Bayesian neural operators for PDE-constrained inference and design](https://arxiv.org/abs/2611.19115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Programming in Informal Spaces: Using Emotion as a Lens to Understand Novice Struggles on r/learnprogramming](https://doi.org/10.1145/3786580.3786946) | 2026 | Proceedings of the IEEE/ACM 48th International Conference on Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Safely Without Knowing the World:COMPASS-Hedge](https://arxiv.org/abs/2603.22348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning the NMPC with Stability Guarantees](https://arxiv.org/abs/2611.11163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -147,6 +149,7 @@
 | [Online Optimization of Difference-of-Convex Compositions with Smooth Mappings](https://arxiv.org/abs/2607.19553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online optimization of nonlinear lattice using a data-driven chaos indicator](https://arxiv.org/abs/2604.16180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Optimization with Unknown Time-Varying Parameters Using Noisy Gradient Measurements](https://arxiv.org/abs/2605.22251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Planning of Power Flows for Power Systems Against Bushfires Using Spatial Context](https://doi.org/10.1016/j.automatica.2026.112985) | 2026 | Automatica | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online Policy Evaluation for MDPs with Dynamic UBSR Measures](https://arxiv.org/abs/2607.23030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Prediction System for Proactive Autoscaling](https://arxiv.org/abs/2611.33332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Quantile Regression for Nonparametric Additive Models](https://arxiv.org/abs/2604.08969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Peng&#x27;s Q($λ$) for Conservative Value Estimation in Offline Reinforcement Learning](https://arxiv.org/abs/2605.14779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Peran Guru PAK dalam Penggunaan Media Google Meet pada Pembelajaran Online di SD Negeri Osiloa Tarus Kabupaten Kupang](https://doi.org/10.55967/manthano.v1i2.16) | 2026 | Manthano: Jurnal Pendidikan Kristen | — | — | Metadata verified | metadata_api |
 | [Periodic Event-Triggered Explicit Reference Governor for Constrained Attitude Control on SO(3)](https://arxiv.org/abs/2604.04041) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Permanent and Transient Representations for Continual Reinforcement Learning](https://arxiv.org/abs/2611.07327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Personalizing Large Language Model Agents with Small Policy Models](https://arxiv.org/abs/2608.00215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PhysMani: Physics-principled 3D World Model for Dynamic Object Manipulation](https://arxiv.org/abs/2607.01938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

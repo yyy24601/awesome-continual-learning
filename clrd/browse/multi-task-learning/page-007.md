@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Zero-shot Load Forecasting for Integrated Energy Systems: A Large Language Model-based Framework with Multi-task Learning](https://arxiv.org/abs/2502.16896) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [3D Object Visibility Prediction in Autonomous Driving](https://arxiv.org/abs/2403.03681) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [7th ABAW Competition: Multi-Task Learning and Compound Expression Recognition](https://arxiv.org/abs/2407.03835) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Case Study on Context-Aware Neural Machine Translation with Multi-Task Learning](https://arxiv.org/abs/2407.03076) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accent Conversion with Articulatory Representations](https://arxiv.org/abs/2406.05947) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accurate and Data-Efficient Micro-XRD Phase Identification Using Multi-Task Learning: Application to Hydrothermal Fluids](https://arxiv.org/abs/2403.10042) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [IITK at SemEval-2024 Task 4: Hierarchical Embeddings for Detection of Persuasion Techniques in Memes](https://arxiv.org/abs/2404.04520) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Content Recommendation: Knowledge Graph-Based Semantic Contrastive Learning for Diversity and Cold-Start Users](https://arxiv.org/abs/2403.18667) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Vessel Segmentation with Multi-Task Learning and Auxiliary Data Available Only During Model Training](https://doi.org/10.1016/j.compmedimag.2024.102369) | 2024 | Computerized Medical Imaging and Graphics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Inferring redshift and galaxy properties via a multi-task neural net with probabilistic outputs: An application to simulated MOONS spectra](https://doi.org/10.1051/0004-6361/202452799) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instruction Pre-Training: Language Models are Supervised Multitask Learners](https://arxiv.org/abs/2406.14491) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating knowledge bases to improve coreference and bridging resolution for the chemical domain](https://arxiv.org/abs/2404.10696) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

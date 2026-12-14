@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Task Learning with Covariate-Overlap Regularization](https://arxiv.org/abs/2505.24281) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-task Learning with Extended Temporal Shift Module for Temporal Action Localization](https://arxiv.org/abs/2512.11189) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Learning with Feature-Similarity Laplacian Graphs for Predicting Alzheimer&#x27;s Disease Progression](https://doi.org/10.1109/bibm66473.2025.11357078) | 2025 | IEEE International Conference on Bioinformatics and Biomedicine (BIBM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Task Learning with Multi-Annotation Triplet Loss for Improved Object Detection](https://doi.org/10.1109/igarss55030.2025.11242980.) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multitask LSTM for Arboviral Outbreak Prediction Using Public Health Data](https://arxiv.org/abs/2505.04566) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -108,6 +110,7 @@
 | [Simplifying Multi-Task Architectures Through Task-Specific Normalization](https://arxiv.org/abs/2512.20420) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simultaneous improvements of nuclear mass and charge radius predictions using multi-task Gaussian process approaches](https://arxiv.org/abs/2507.17357) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Single-Input Multi-Output Model Merging: Leveraging Foundation Models for Dense Multi-Task Learning](https://arxiv.org/abs/2504.11268) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Single-loop Projection-free and Projected Gradient-based Algorithms for Nonconvex-concave Saddle Point Problems with Bilevel Structure](https://doi.org/10.1007/s10915-025-02864-7) | 2025 | Journal of Scientific Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Small Models, Smarter Learning: The Power of Joint Task Training](https://arxiv.org/abs/2505.18369) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SMILE: A Super-resolution Guided Multi-task Learning Method for Hyperspectral Unmixing](https://arxiv.org/abs/2509.11093) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Smooth-Distill: A Self-distillation Framework for Multitask Learning with Wearable Sensor Data](https://arxiv.org/abs/2507.00061) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [XMusic: Towards a Generalized and Controllable Symbolic Music Generation Framework](https://arxiv.org/abs/2501.08809) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [XY-Tokenizer: Mitigating the Semantic-Acoustic Conflict in Low-Bitrate Speech Codecs](https://arxiv.org/abs/2506.23325) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [You Only Train Once: Differentiable Subset Selection for Omics Data](https://arxiv.org/abs/2512.17678) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Zero-shot Load Forecasting for Integrated Energy Systems: A Large Language Model-based Framework with Multi-task Learning](https://arxiv.org/abs/2502.16896) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [3D Object Visibility Prediction in Autonomous Driving](https://arxiv.org/abs/2403.03681) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [7th ABAW Competition: Multi-Task Learning and Compound Expression Recognition](https://arxiv.org/abs/2407.03835) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

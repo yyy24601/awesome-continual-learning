@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Extension OL-MDISF: Online Learning from Mix-Typed, Drifted, and Incomplete Streaming Features](https://arxiv.org/abs/2507.10594) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Extracting the Structure of Press Releases for Predicting Earnings Announcement Returns](https://doi.org/10.1145/3768292.3770344) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast and Furious Symmetric Learning in Zero-Sum Games: Gradient Descent as Fictitious Play](https://arxiv.org/abs/2506.13086) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feasibility of Embodied Dynamics Based Bayesian Learning for Continuous Pursuit Motion Control of Assistive Mobile Robots in the Built Environment](https://arxiv.org/abs/2511.17401) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FeatInsight: An Online ML Feature Management System on 4Paradigm Sage-Studio Platform](https://arxiv.org/abs/2504.00786) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Online Learning for Heterogeneous Multisource Streaming Data](https://arxiv.org/abs/2508.06652) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -184,6 +187,7 @@
 | [Online regularization of Poincaré map of storage rings with Shannon entropy](https://doi.org/10.1103/physrevaccelbeams.28.034001) | 2025 | Physical Review Accelerators and Beams | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online Structure Learning and Planning for Autonomous Robot Navigation using Active Inference](https://arxiv.org/abs/2510.09574) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Regularity and Fairness of Combinatorial Multi-Armed Bandit](https://arxiv.org/abs/2509.12457) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Tractability, Complexity, and Mixed-Integer Convex Programming Representability of Distributionally Favorable Optimization](https://doi.org/10.1007/s10107-025-02299-w) | 2025 | Mathematical Programming | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On Transportability for Structural Causal Bandits](https://arxiv.org/abs/2511.17953) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Opportunities and Challenges in Harnessing Digital Technology for Effective Teaching and Learning](https://doi.org/10.3390/higheredu4010006) | 2025 | Trends in Higher Education | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimistic Feasible Search for Closed-Loop Fair Threshold Decision-Making](https://arxiv.org/abs/2512.22313) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Performance Models for a Two-tiered Storage System](https://arxiv.org/abs/2503.08966) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Federated Learning for Cellular VR: Online Learning and Dynamic Caching](https://arxiv.org/abs/2501.11745) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Physics-Aware Robotic Palletization with Online Masking Inference](https://arxiv.org/abs/2502.13443) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PINN vs LSTM: A Comparative Study for Steam Temperature Control in Heat Recovery Steam Generators](https://arxiv.org/abs/2512.04183) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Playpen: An Environment for Exploring Learning Through Conversational Interaction](https://arxiv.org/abs/2504.08590) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [POSMAC: Powering Up In-Network AR/CG Traffic Classification with Online Learning](https://arxiv.org/abs/2502.00671) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Practical considerations when designing an online learning algorithm for an app-based mHealth intervention](https://arxiv.org/abs/2511.08719) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

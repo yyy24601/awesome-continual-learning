@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CoRe Optimizer: An All-in-One Solution for Machine Learning](https://arxiv.org/abs/2307.15663) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CoSDA: Continual Source-Free Domain Adaptation](https://arxiv.org/abs/2304.06627) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Cost-effective On-device Continual Learning over Memory Hierarchy with Miro](https://arxiv.org/abs/2308.06053) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CovarNav: Machine Unlearning via Model Inversion and Covariance Navigation](https://arxiv.org/abs/2311.12999) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CoVIO: Online Continual Learning for Visual-Inertial Odometry](https://arxiv.org/abs/2303.10149) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CQural: A Novel CNN based Hybrid Architecture for Quantum Continual Machine Learning](https://arxiv.org/abs/2305.09738) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Create and Find Flatness: Building Flat Training Spaces in Advance for Continual Learning](https://arxiv.org/abs/2309.11305) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -36,7 +40,6 @@
 | [Discovering Quantum Circuit Components with Program Synthesis](https://arxiv.org/abs/2305.01707) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dissecting Continual Learning a Structural and Data Analysis](https://arxiv.org/abs/2301.01033) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Distance-based Weight Transfer from Near-field to Far-field Speaker Verification](https://arxiv.org/abs/2303.00264) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Distributed Continual Learning with CoCoA in High-dimensional Linear Regression](https://arxiv.org/abs/2312.01795) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Distribution-Aware Continual Test-Time Adaptation for Semantic Segmentation](https://arxiv.org/abs/2309.13604) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DocPrompt: Large-scale continue pretrain for zero-shot and few-shot document question answering](https://arxiv.org/abs/2308.10959) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DOCTOR: A Multi-Disease Detection Continual Learning Framework Based on Wearable Medical Sensors](https://arxiv.org/abs/2305.05738) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -201,6 +204,3 @@
 | [Incremental Learning for Heterogeneous Structure Segmentation in Brain Tumor MRI](https://arxiv.org/abs/2305.19404) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Learning of Acoustic Scenes and Sound Events](https://arxiv.org/abs/2302.14815) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Incremental Learning of Humanoid Robot Behavior from Natural Interaction and Large Language Models](https://arxiv.org/abs/2309.04316) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Incremental Learning on Food Instance Segmentation](https://arxiv.org/abs/2306.15910) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Incremental Object Detection with CLIP](https://arxiv.org/abs/2310.08815) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Incremental Outlier Detection Modelling Using Streaming Analytics in Finance &amp; Health Care](https://arxiv.org/abs/2305.09907) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

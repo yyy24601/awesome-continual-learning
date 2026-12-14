@@ -4,6 +4,28 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Dual-Continuous-Time Schedules for Diffusion Caching](https://arxiv.org/abs/2611.37710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Dynamical Systems from Multiple Sparse Datasets: A Hierarchical Bayesian Modeling Approach](https://arxiv.org/abs/2606.24966) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Dynamics to Observe Noise: Goal-Oriented Reconstruction of Stochastic PDEs](https://arxiv.org/abs/2612.09571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Entropy and Spatial Adaptation Dynamics of Multilayer Perceptrons for Structural Point Extraction](https://arxiv.org/abs/2606.10170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning PDE solution operators with variable initial conditions via Latent Dynamics Networks](https://arxiv.org/abs/2610.08475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Preference Adaptation for Large Language Model Personalization via Verbal Reinforcement Learning](https://arxiv.org/abs/2608.09507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Principal-Agent Contracts for Equitable Smallholder Carbon Farming under Moral Hazard and Adverse Selection](https://arxiv.org/abs/2609.20404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Read-Once Determinants and the Principal Minor Assignment Problem](https://doi.org/10.1145/3798129.3800875) | 2026 | Proceedings of the 58th Annual ACM Symposium on Theory of Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Learning Red Agent Policy from Observations for Neurosymbolic Autonomous Cyber Agents](https://doi.org/10.1109/coins69995.2026.11715652) | 2026 | IEEE International Conference on Omni Layer Intelligent Systems (COINS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Learning temporal embeddings from electronic health records of chronic kidney disease patients](https://arxiv.org/abs/2601.18675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning the Signature of Memorization in Autoregressive Language Models](https://arxiv.org/abs/2604.03199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Adapt Cross-Domain Preferences via Meta-LoRA for LLM Personalization](https://arxiv.org/abs/2608.12389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Continually Learn via Meta-learning Agentic Memory Designs](https://arxiv.org/abs/2602.07755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to control inexact Benders decomposition via reinforcement learning](https://doi.org/10.1016/j.compchemeng.2025.109461) | 2026 | Computers &amp;amp; Chemical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Learning to Infer: Statistical Inference through Meta Learning](https://arxiv.org/abs/2611.33742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Learn a Language](https://arxiv.org/abs/2610.05879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Learn Experiential Knowledge](https://arxiv.org/abs/2612.06319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Learn from Context: Synthetic Training from Perturbed Public Documents](https://arxiv.org/abs/2609.33642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Learn from Language Feedback with Social Meta-Learning](https://arxiv.org/abs/2602.16488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Learn from Multimodal Experience](https://arxiv.org/abs/2605.16857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Learn with Machines: Self-Regulation, Digital Use and Performance in the PISA 2025 Learning in the Digital World Assessment](https://osf.io/g2bt5) | 2026 | OSF Preprints (OSF Preprints) | — | — | Metadata verified | metadata_api |
+| [Learning to Optimize UAV Path Planning for Data Sensing in Wireless Sensor Networks](https://arxiv.org/abs/2609.16629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Order: Task Sequencing as In-Context Optimization](https://arxiv.org/abs/2603.14550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Rank Explanations for Recommendation with Language Models](https://arxiv.org/abs/2611.04775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Remember: Advances in Memory Mechanisms for Large Language Models](https://doi.org/10.1007/s44336-026-00044-1) | 2026 | Vicinagearth | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -133,6 +155,7 @@
 | [Offline Multi-Agent Reinforcement Learning for 6G Communications: Fundamentals, Applications and Future Directions](https://doi.org/10.1109/mwc.2025.3642075) | 2026 | IEEE Wireless Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online Data Generation for MIMO-OFDM Channel Denoising: Transfer Learning vs. Meta Learning](https://doi.org/10.1109/tvt.2026.3719818) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online Learning via Learned Latent Bayesian Tracking](https://arxiv.org/abs/2609.31559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Planning of Power Flows for Power Systems Against Bushfires Using Spatial Context](https://doi.org/10.1016/j.automatica.2026.112985) | 2026 | Automatica | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online Reasoning Calibration: Test-Time Training Enables Generalizable Conformal LLM Reasoning](https://arxiv.org/abs/2604.01170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Task Adaptation via Self-Organisation](https://arxiv.org/abs/2609.29281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Conditioning Consistency Gap in Conditional Neural Processes](https://arxiv.org/abs/2604.19312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -173,6 +196,7 @@
 | [Position: The Inevitable End of One-Architecture-Fits-All-Domains in Time Series Forecasting](https://arxiv.org/abs/2602.01736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Posterior and Likelihood Sensitivity in Bayesian Distributionally Robust Optimization](https://arxiv.org/abs/2605.31306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PreFER: Interactive Robo-Advisor with Scoring Mechanism](https://arxiv.org/abs/2610.03406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Pre-Training and Personalized Fine-Tuning via Over-the-Air Federated Meta-Learning: Convergence-Generalization Trade-Offs](https://doi.org/10.1109/tccn.2025.3640114) | 2026 | IEEE Transactions on Cognitive Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Pretraining Reusable Inference Across Views with Synthetic Task Priors](https://arxiv.org/abs/2608.19115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRIM: Meta-Learned Bayesian Root Cause Analysis](https://arxiv.org/abs/2605.08786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PRISM-Net: Dynamic Routing Network with VLM-Guided Disentangled Attribute Distillation for Explainable Fine-Grained Product Retrieval](https://arxiv.org/abs/2611.00458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -180,27 +204,3 @@
 | [Privacy for Free in Efficient Agnostic Halfspace Learning](https://arxiv.org/abs/2611.05208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Privacy Implies Stability: Information-Theoretic Generalization Bounds for Quantum Learning](https://arxiv.org/abs/2602.01177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Proactive Local-Minima-Free Robot Navigation: Blending Motion Prediction with Safe Control](https://doi.org/10.1109/lra.2026.3668447) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Probabilistic Data-Driven Modelling of Astrophysical Transients: The Neural Process Family for Ultrafast and Class-Agnostic Light Curve Reconstruction with NightLANP](https://arxiv.org/abs/2605.27527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Probabilistic Federated Learning on Uncertain and Heterogeneous Data with Model Personalization](https://doi.org/10.1109/tetci.2026.3683744) | 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ProDVI: Programmatic Dynamics Priors for Value Network Initialization](https://arxiv.org/abs/2608.06015) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Project Sentinel AI: An AI Driven Autonomous Framework for Real-Time Cyber Threat Detection, Response, and Adaptive Recovery](https://doi.org/10.6084/m9.figshare.35249062) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
-| [ProMeta: Few-shot PROTAC-targeted degradation prediction across E3 ligases](https://arxiv.org/abs/2609.09891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prompt Optimization Enables Stable Algorithmic Collusion in LLM Agents](https://arxiv.org/abs/2604.17774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prompt-Space Meta-Learning Does Not Transfer Across Users: A Frozen-LLM Negative Result](https://arxiv.org/abs/2609.01615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProtoFair: Fair Self-Supervised Contrastive Learning via Pseudo-Counterfactual Pairs](https://arxiv.org/abs/2605.01971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProTTT: Learning to Learn Semantic User Memory with Test-Time Training](https://arxiv.org/abs/2609.32564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Provable Data Scaling Law for Meta Learning via Complexity Minimization](https://arxiv.org/abs/2606.02008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PRTS: A Primitive Reasoning and Tasking System via Contrastive Representations](https://arxiv.org/abs/2604.27472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pub2FedIE: Public biomedical adapter preparation for efficient federated clinical information extraction with large language models](https://arxiv.org/abs/2611.37057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PulmoSight-XAI: An Explainable Multi-View Attention Ensemble with Gradient Boosting Meta-Learning for Multi-Label Chest X-Ray Classification](https://arxiv.org/abs/2607.04478) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Pulse Shape Discrimination Algorithms: Survey and Benchmark](https://doi.org/10.1016/j.radmeas.2026.107653) | 2026 | Radiation Measurements | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Purification and Regulation: Comorbidity-Aware Multi-Label Few-Shot Learning for Medical Image Classification](https://arxiv.org/abs/2609.21541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Purify-then-Align: Towards Robust Human Sensing under Modality Missing with Knowledge Distillation from Noisy Multimodal Teacher](https://arxiv.org/abs/2604.05584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Q-Measure-Learning for Continuous State RL: Efficient Implementation and Convergence](https://arxiv.org/abs/2603.03523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Qmes: Quantum Meta-Learning for Encoding Selection in Quantum Kernel Methods](https://doi.org/10.1016/j.cpc.2026.110521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Qmes: Quantum meta-learning for encoding selection in quantum kernel methods](https://doi.org/10.17632/ccss63c7x6) | 2026 | Mendeley Data | — | — | Conflict | metadata_api |
-| [Quantile Geometry Regularization for Distributional Reinforcement Learning](https://arxiv.org/abs/2605.08182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum-Based Self-Attention Mechanism for Hardware-Aware Differentiable Quantum Architecture Search](https://doi.org/10.1103/qnld-73pk) | 2026 | Physical Review Applied | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Quantum-Correlation-Based Multi-Emitter Localization in Information-Limited Regimes via Learned Inference](https://arxiv.org/abs/2610.24457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Quantum resources constrain function approximation](https://arxiv.org/abs/2611.30789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Race to Recovery: Designing Advanced Safety Systems for Autonomous Driving via Learning Autonomous Racing](https://arxiv.org/abs/2610.20873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

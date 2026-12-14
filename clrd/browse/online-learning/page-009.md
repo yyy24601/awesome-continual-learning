@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Computational Lower Bounds for Regret Minimization in Normal-Form Games](https://arxiv.org/abs/2411.01721) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Computationally Efficient System Level Tube-MPC for Uncertain Systems](https://arxiv.org/abs/2406.12573) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ConceptThread: Visualizing Threaded Concepts in MOOC Videos](https://doi.org/10.1109/tvcg.2024.3361001) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conjectural Online Learning with First-order Beliefs in Asymmetric Information Stochastic Games](https://arxiv.org/abs/2402.18781) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constraining Gaussian Process Implicit Surfaces for Robot Manipulation via Dataset Refinement](https://arxiv.org/abs/2410.00157) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contextual Restless Multi-Armed Bandits with Application to Demand Response Decision-Making](https://arxiv.org/abs/2403.15640) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continuous-Time Distributed Seeking for Variational Generalized Nash Equilibrium of Online Game](https://arxiv.org/abs/2409.04765) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -179,7 +183,6 @@
 | [OML-AD: Online Machine Learning for Anomaly Detection in Time Series Data](https://arxiv.org/abs/2409.09742) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OMLog: Online Log Anomaly Detection for Evolving System with Meta-learning](https://arxiv.org/abs/2410.16612) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Building Myopic MPC Policies using Supervised Learning](https://arxiv.org/abs/2401.12546) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On-device Online Learning and Semantic Management of TinyML Systems](https://doi.org/10.1145/3665278) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One nose but two nostrils: Learn to align with sparse connections between two olfactory cortices](https://doi.org/10.1103/prxlife.2.043016) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OnePerc: A Randomness-aware Compiler for Photonic Quantum Computing](https://arxiv.org/abs/2403.01829) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Adaptive Platoon Control for Connected and Automated Vehicles via Physics Enhanced Residual Learning](https://arxiv.org/abs/2412.20680) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Online Learning for Autonomous Management of Intent-based 6G Networks](https://arxiv.org/abs/2407.17767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning for Function Placement in Serverless Computing](https://arxiv.org/abs/2410.13696) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Learning for Intelligent Thermal Management of Interference-coupled and Passively Cooled Base Stations](https://arxiv.org/abs/2410.08799) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning from Strategic Human Feedback in LLM Fine-Tuning](https://arxiv.org/abs/2412.16834) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Learning Guided Quasi-Newton Methods with Global Non-Asymptotic Convergence](https://arxiv.org/abs/2410.02626) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online learning in bifurcating dynamic systems via SINDy and Kalman filtering](https://arxiv.org/abs/2411.04842) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

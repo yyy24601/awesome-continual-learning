@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Predictive World Models from Real-World Partial Observations](https://arxiv.org/abs/2301.04783) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Preserving Commonsense Knowledge from Pre-trained Language Models via Causal Inference](https://arxiv.org/abs/2306.10790) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Preserving Locality in Vision Transformers for Class Incremental Learning](https://arxiv.org/abs/2304.06971) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Preserving Pre-trained Features Helps Calibrate Fine-tuned Language Models](https://arxiv.org/abs/2305.19249) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -63,7 +64,6 @@
 | [RITA: Group Attention is All You Need for Timeseries Analytics](https://arxiv.org/abs/2306.01926) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Roadmap for Unconventional Computing with Nanotechnology](https://arxiv.org/abs/2301.06727) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Robust Deep Reinforcement Learning Scheduling via Weight Anchoring](https://arxiv.org/abs/2304.10176) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Robust Feature Learning and Global Variance-Driven Classifier Alignment for Long-Tail Class Incremental Learning](https://arxiv.org/abs/2311.01227) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Robust Internal Representations for Domain Generalization](https://arxiv.org/abs/2309.15522) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Robust Lagrangian and Adversarial Policy Gradient for Robust Constrained Markov Decision Processes](https://arxiv.org/abs/2308.11267) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Robustness-preserving Lifelong Learning via Dataset Condensation](https://arxiv.org/abs/2303.04183) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -83,7 +83,7 @@
 | [Scaling Distributed Multi-task Reinforcement Learning with Experience Sharing](https://arxiv.org/abs/2307.05834) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [SCLIFD:Supervised Contrastive Knowledge Distillation for Incremental Fault Diagnosis under Limited Fault Data](https://arxiv.org/abs/2302.05929) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ScrollNet: Dynamic Weight Importance for Continual Learning](https://arxiv.org/abs/2308.16567) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [SCStory: Self-supervised and Continual Online Story Discovery](https://arxiv.org/abs/2312.03725) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [SCStory: Self-supervised and Continual Online Story Discovery](https://doi.org/10.1145/3543507.3583507) | 2023 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Seeking Next Layer Neurons&#x27; Attention for Error-Backpropagation-Like Training in a Multi-Agent Network Framework](https://arxiv.org/abs/2310.09952) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Selective experience replay compression using coresets for lifelong deep reinforcement learning in medical imaging](https://arxiv.org/abs/2302.11510) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Self-paced Weight Consolidation for Continual Learning](https://arxiv.org/abs/2307.10845) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

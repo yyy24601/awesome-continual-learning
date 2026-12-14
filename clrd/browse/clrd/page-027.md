@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Out-of-Distribution Detection for Continual Learning: Design Principles and Benchmarking](https://arxiv.org/abs/2512.19725) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Out of Distribution Detection for Efficient Continual Learning in Quality Prediction for Arc Welding](https://arxiv.org/abs/2508.16832) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Overcoming catastrophic forgetting in neural networks](https://arxiv.org/abs/2507.10485) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [PAL: Prompting Analytic Learning with Missing Modality for Multi-Modal Class-Incremental Learning](https://arxiv.org/abs/2501.09352) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [PAME-AI: Patient Messaging Creation and Optimization using Agentic AI](https://arxiv.org/abs/2509.24263) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [PANDA -- Patch And Distribution-Aware Augmentation for Long-Tailed Exemplar-Free Continual Learning](https://arxiv.org/abs/2511.09791) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Parabolic Continual Learning](https://arxiv.org/abs/2503.02117) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Parameter-Efficient Continual Fine-Tuning: A Survey](https://arxiv.org/abs/2504.13822) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Parameter Efficient Continual Learning with Dynamic Low-Rank Adaptation](https://arxiv.org/abs/2505.11998) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Parameter-efficient Multi-Task and Multi-Domain Learning using Factorized Tensor Networks](https://doi.org/10.1109/ojsp.2025.3613142) | 2025 | IEEE Open Journal of Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Parameter Importance-Driven Continual Learning for Foundation Models](https://arxiv.org/abs/2511.15375) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Parental Guidance: Efficient Lifelong Learning through Evolutionary Distillation](https://arxiv.org/abs/2503.18531) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Pareto Continual Learning: Preference-Conditioned Learning and Adaption for Dynamic Stability-Plasticity Trade-off](https://arxiv.org/abs/2503.23390) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -194,13 +204,3 @@
 | [SelfAug: Mitigating Catastrophic Forgetting in Retrieval-Augmented Generation via Distribution Self-Alignment](https://arxiv.org/abs/2509.03934) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Self-Composing Policies for Scalable Continual Reinforcement Learning](https://arxiv.org/abs/2506.14811) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
 | [Self-Controlled Dynamic Expansion Model for Continual Learning](https://arxiv.org/abs/2504.10561) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Self-Evolving LLMs via Continual Instruction Tuning](https://arxiv.org/abs/2509.18133) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Self-Organising Memristive Networks as Physical Learning Systems](https://arxiv.org/abs/2509.00747) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Self-Organizing Language](https://arxiv.org/abs/2506.23293) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Semantic-aware Graph-guided Behavior Sequences Generation with Large Language Models for Smart Homes](https://arxiv.org/abs/2508.03484) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Semantic Synergy: Unlocking Policy Insights and Learning Pathways Through Advanced Skill Mapping](https://arxiv.org/abs/2503.10094) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Semantic Temporal Single-photon LiDAR](https://arxiv.org/abs/2512.06008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Semi-parametric Memory Consolidation: Towards Brain-like Deep Continual Learning](https://arxiv.org/abs/2504.14727) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Semi-Supervised Diversity-Aware Domain Adaptation for 3D Object detection](https://arxiv.org/abs/2512.24922) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Sentra-Guard: A Real-Time Multilingual Defense Against Adversarial LLM Prompts](https://arxiv.org/abs/2510.22628) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Separation and Collaboration: Two-Level Routing Grouped Mixture-of-Experts for Multi-Domain Continual Learning](https://arxiv.org/abs/2508.07738) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

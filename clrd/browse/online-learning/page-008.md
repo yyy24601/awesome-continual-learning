@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PINN vs LSTM: A Comparative Study for Steam Temperature Control in Heat Recovery Steam Generators](https://arxiv.org/abs/2512.04183) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Playpen: An Environment for Exploring Learning Through Conversational Interaction](https://arxiv.org/abs/2504.08590) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [POSMAC: Powering Up In-Network AR/CG Traffic Classification with Online Learning](https://arxiv.org/abs/2502.00671) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Practical considerations when designing an online learning algorithm for an app-based mHealth intervention](https://arxiv.org/abs/2511.08719) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Pref-GUIDE: Continual Policy Learning from Real-Time Human Feedback via Preference-Based Learning](https://arxiv.org/abs/2508.07126) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Prior-informed optimization of treatment recommendation via bandit algorithms trained on large language model-processed historical records](https://arxiv.org/abs/2510.19014) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Private Learning of Littlestone Classes, Revisited](https://arxiv.org/abs/2510.00076) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [COIN: Chance-Constrained Imitation Learning for Uncertainty-aware Adaptive Resource Oversubscription Policy](https://arxiv.org/abs/2401.07051) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Combinatorial Logistic Bandits](https://arxiv.org/abs/2410.17075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Computational bounds on randomized algorithms for online bin stretching](https://arxiv.org/abs/2405.19071) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Computational Lower Bounds for Regret Minimization in Normal-Form Games](https://arxiv.org/abs/2411.01721) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Computationally Efficient System Level Tube-MPC for Uncertain Systems](https://arxiv.org/abs/2406.12573) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ConceptThread: Visualizing Threaded Concepts in MOOC Videos](https://doi.org/10.1109/tvcg.2024.3361001) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conjectural Online Learning with First-order Beliefs in Asymmetric Information Stochastic Games](https://arxiv.org/abs/2402.18781) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

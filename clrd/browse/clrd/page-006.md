@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dealing With Cross-Task Class Discrimination in Online Continual Learning](https://openaccess.thecvf.com/content/CVPR2023/html/Guo_Dealing_With_Cross-Task_Class_Discrimination_in_Online_Continual_Learning_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [DeDrift: Robust Similarity Search under Content Drift](https://openaccess.thecvf.com/content/ICCV2023/html/Baranchuk_DEDRIFT_Robust_Similarity_Search_under_Content_Drift_ICCV_2023_paper.html) | 2023 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Dense Network Expansion for Class Incremental Learning](https://openaccess.thecvf.com/content/CVPR2023/html/Hu_Dense_Network_Expansion_for_Class_Incremental_Learning_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [DFRD: Data-Free Robustness Distillation for Heterogeneous Federated Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/39ca8893ea38905a9d2ffe786e85af0f-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -179,7 +180,7 @@
 | [Continual Normalization: Rethinking Batch Normalization for Online Continual Learning](https://arxiv.org/abs/2203.16102) | 2022 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Continual Prompt Tuning for Dialog State Tracking](https://arxiv.org/abs/2203.06654) | 2022 | ACL | A | A&#42; | Metadata verified | curated_label |
 | [Continual Semantic Segmentation Leveraging Image-level Labels and Rehearsal](https://doi.org/10.24963/ijcai.2022/177) | 2022 | IJCAI | B | A&#42; | Metadata verified | metadata_api |
-| [Continual Sequence Generation with Adaptive Compositional Modules](https://arxiv.org/abs/2203.10652) | 2022 | ACL | A | A&#42; | Metadata verified | curated_label |
+| [Continual Sequence Generation with Adaptive Compositional Modules](https://doi.org/10.18653/v1/2022.acl-long.255) | 2022 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Controlling Conditional Language Models without Catastrophic Forgetting](https://proceedings.mlr.press/v162/korbak22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Coscl: Cooperation of small continual learners is stronger than a big one](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/2904_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Disentangling Transfer in Continual Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2022/hash/2938ad0434a6506b125d8adaff084a4a-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [General Incremental Learning with Domain-aware Categorical Representations](https://openaccess.thecvf.com/content/CVPR2022/html/Xie_General_Incremental_Learning_With_Domain-Aware_Categorical_Representations_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Generative negative text replay for continual vision-language pretraining](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1693_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Grow and Merge: A Unified Framework for Continuous Categories Discovery](https://proceedings.neurips.cc/paper_files/paper/2022/hash/afe37ac3ce109cd33a23a6b3ed0cfc21-Abstract-Conference.html) | 2022 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Improving Task-free Continual Learning by Distributionally Robust Memory Evolution](https://proceedings.mlr.press/v162/wang22v.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

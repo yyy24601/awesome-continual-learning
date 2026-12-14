@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SPACE-IDEAS: A Dataset for Salient Information Detection in Space Innovation](https://arxiv.org/abs/2403.16941) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatiotemporal Predictive Pre-training for Robotic Motor Control](https://arxiv.org/abs/2403.05304) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Speaker- and Text-Independent Estimation of Articulatory Movements and Phoneme Alignments from Speech](https://arxiv.org/abs/2407.03132) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Speaker-Independent Dysarthria Severity Classification using Self-Supervised Transformers and Multi-Task Learning](https://arxiv.org/abs/2403.00854) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -55,7 +56,6 @@
 | [Towards Multi-Modal Mastery: A 4.5B Parameter Truly Multi-Modal Small Language Model](https://arxiv.org/abs/2411.05903) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Principled Task Grouping for Multi-Task Learning](https://arxiv.org/abs/2402.15328) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Understanding Multi-Task Learning (Generalization) of LLMs via Detecting and Exploring Task-Specific Neurons](https://arxiv.org/abs/2407.06488) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Unified Task Embeddings Across Multiple Models: Bridging the Gap for Prompt-Based Large Language Models and Beyond](https://arxiv.org/abs/2402.14522) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TRACE: Transformer-based user Representations from Attributed Clickstream Event sequences](https://arxiv.org/abs/2409.12972) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning for the Prediction of Entity Modifiers in Clinical Text: Application to Opioid Use Disorder Case Detection](https://arxiv.org/abs/2401.15222) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transformer based Multitask Learning for Image Captioning and Object Detection](https://arxiv.org/abs/2403.06292) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

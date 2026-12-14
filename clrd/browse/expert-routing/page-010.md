@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [StepAudio 3 Music Technical Report](https://arxiv.org/abs/2609.16034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sticky Routing: Training MoE Models for Memory-Efficient Inference](https://arxiv.org/abs/2607.08780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [StoSignSGD: Unbiased Structural Stochasticity Fixes SignSGD for Training Large Language Models](https://arxiv.org/abs/2604.15416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stream-T1: Test-Time Scaling for Streaming Video Generation](https://arxiv.org/abs/2605.04461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [StreamWeave: Curating Multi-Timescale Visual Evidence for Streaming Video Understanding](https://arxiv.org/abs/2611.35833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stress Estimation in Elderly Oncology Patients Using Visual Wearable Representations and Multi-Instance Learning](https://arxiv.org/abs/2604.06990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stress-Testing Efficient Responsible-AI Evaluation: When Compute Savings Change Benchmark Conclusions](https://arxiv.org/abs/2608.31108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [StrLoRA: Towards Streaming Continual Visual Instruction Tuning for MLLMs](https://arxiv.org/abs/2605.16353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [VLT: A Vision-Language-Time Series Multimodal Foundation Model for Industrial Intelligence](https://arxiv.org/abs/2607.14510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Volador 1.0: A Data-Driven Air-Sea Full-Coupling Regional Forecast Model with Submesoscale-Permitting Based on MOE-Swin-Transformer Framework](https://arxiv.org/abs/2605.24032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Vortex-D / Eolo: Hybrid-State Parallel Tree-Diffusion Drafting for Linear-Recurrent and Attention MoE Models](https://doi.org/10.5281/zenodo.25072632) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [WaterMoE: Expert-Routing-based Watermarking for High Fidelity and Efficiency](https://arxiv.org/abs/2607.13099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WaveletLoRA: Frequency-Aware Content-Style Decomposition for Personalized Image Generation](https://arxiv.org/abs/2611.15617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WaveMoE: A Wavelet-Enhanced Mixture-of-Experts Foundation Model for Time Series Forecasting](https://arxiv.org/abs/2604.10544) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Weave: Routing-Adaptive Runtime Warp Scheduling for MoE Megakernels](https://arxiv.org/abs/2611.27765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WeCon: An Efficient Weight-Conditioned Neural Solver for Multi-Objective Combinatorial Optimization Problems](https://arxiv.org/abs/2605.22876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [The Non-Local Model Merging Problem: Permutation Symmetries and Variance Collapse](https://arxiv.org/abs/2410.12766) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Efficient Pareto Set Approximation via Mixture of Experts Based Model Fusion](https://arxiv.org/abs/2406.09770) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards General Industrial Intelligence: A Survey of Continual Large Models in Industrial IoT](https://arxiv.org/abs/2409.01207) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tracking Universal Features Through Fine-Tuning and Model Merging](https://arxiv.org/abs/2410.12391) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -38,7 +39,6 @@
 | [MerA: Merging pretrained adapters for few-shot learning](https://arxiv.org/abs/2308.15982) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging by Matching Models in Task Parameter Subspaces](https://arxiv.org/abs/2312.04339) | 2023 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Merging Decision Transformers: Weight Averaging for Forming Multi-Task Policies](https://arxiv.org/abs/2303.07551) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Merging Experts into One: Improving Computational Efficiency of Mixture of Experts](https://arxiv.org/abs/2310.09832) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging Vision Transformers from Different Tasks and Domains](https://arxiv.org/abs/2312.16240) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mitigating the Alignment Tax of RLHF](https://arxiv.org/abs/2309.06256) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model soups to increase inference without increasing compute time](https://arxiv.org/abs/2301.10092) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
