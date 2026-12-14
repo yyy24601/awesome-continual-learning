@@ -4,7 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Massive MIMO CSI Feedback with Spiking Neural Networks](https://arxiv.org/abs/2605.12434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Massive MIMO CSI Feedback with Spiking Neural Networks](https://doi.org/10.1109/lwc.2026.3725921) | 2026 | IEEE Wireless Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mean Masked Autoencoder with Flow-Mixing for Encrypted Traffic Classification](https://arxiv.org/abs/2603.29537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedProbCLIP: Probabilistic Adaptation of Vision-Language Foundation Model for Reliable Radiograph-Report Retrieval](https://arxiv.org/abs/2602.16019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MemCoRe: Recovering Evidence from Progressively Compressed Factual Knowledge for Agent Memory](https://arxiv.org/abs/2602.07885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DDK: Distilling Domain Knowledge for Efficient Large Language Models](https://proceedings.neurips.cc/paper_files/paper/2024/hash/b206d54ffbb803b5c51d85f405d422e4-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Defense without Forgetting: Continual Adversarial Defense with Anisotropic &amp; Isotropic Pseudo Replay](https://openaccess.thecvf.com/content/CVPR2024/html/Zhou_Defense_without_Forgetting_Continual_Adversarial_Defense_with_Anisotropic__Isotropic_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [DHA: Learning Decoupled-Head Attention from Transformer Checkpoints via Adaptive Heads Fusion](https://proceedings.neurips.cc/paper_files/paper/2024/hash/518a75257f37b32f711082dff33c2ffc-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [DiffClass: Diffusion-Based Class Incremental Learning](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/11819_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Diffusion Soup: Model Merging for Text-to-Image Diffusion Models](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/8027_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [DiNADO: Norm-Disentangled Neurally-Decomposed Oracles for Controlling Language Models](https://proceedings.mlr.press/v235/lu24o.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Discounted Adaptive Online Learning: Towards Better Regularization](https://proceedings.mlr.press/v235/zhang24e.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | [Kalman Filter Online Classification from non-Stationary Data](https://openreview.net/attachment?id=ZzmKEpze8e&name=pdf) | 2024 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Latent Trajectory Learning for Limited Timestamps under Distribution Shift over Time](https://proceedings.iclr.cc/paper_files/paper/2024/hash/c30d6805267f90b61a30b1e6b71b7b10-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Learning Continual Compatible Representation for Re-indexing Free Lifelong Person Re-identification](https://openaccess.thecvf.com/content/CVPR2024/papers/Cui_Learning_Continual_Compatible_Representation_for_Re-indexing_Free_Lifelong_Person_Re-identification_CVPR_2024_paper.pdf) | 2024 | CVPR | A | A&#42; | Conflict | curated_label |
-| [Learning Task-Aware Language-Image Representation for Class-Incremental Object Detection](https://ojs.aaai.org/index.php/AAAI/article/view/28537/29047) | 2024 | AAAI | A | A&#42; | Candidate | curated_label |
-| [Long-Tail Class Incremental Learning via Independent Sub-prototype Construction](https://openaccess.thecvf.com/content/CVPR2024/html/Wang_Long-Tail_Class_Incremental_Learning_via_Independent_Sub-prototype_Construction_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Maintaining Fairness in Logit-based Knowledge Distillation for Class-Incremental Learning](https://ojs.aaai.org/index.php/AAAI/article/view/33842) | 2024 | AAAI | A | A&#42; | Candidate | curated_label |
-| [Mind the Interference: Retaining Pre-trained Knowledge in Parameter Efficient Continual Learning of Vision-Language Models (DIKI)](https://arxiv.org/abs/2407.05342) | 2024 | ECCV | B | A&#42; | Conflict | curated_label |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EvoSherlock: Towards Agentic Lifelong Evolution for Unseen Long-Tailed Security-Critical Events in Videos](https://doi.org/10.1145/3767308.3836159) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [EWC-IA3: Adapter Geometry Determines Forgetting in Continual Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2612.04849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Exchange-Only Silicon Based Spin Qubits: Charge Noise, PINN Optimised Pulse Sequences,and Gate-Level Fidelity](https://arxiv.org/abs/2605.03056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Exemplar-Free Analytic Learning for Multi-Label Audio Class-Incremental Learning](https://arxiv.org/abs/2609.29777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Exo: An Architecture for Self-Improving Systems at Runtime](https://arxiv.org/abs/2611.00463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Expanding the Lexicon of Ge&#x27;ez Based African Languages: A Comparative Study of Amharic and Tigrinya](https://arxiv.org/abs/2607.15209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Experience as a Compass: Multi-agent RAG with Evolving Orchestration and Agent Prompts](https://arxiv.org/abs/2604.00901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Experience-Driven Continual Learning of Terrain Traversability for Quadruped Robots](https://arxiv.org/abs/2609.39755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Expert-like Bone Ultrasound Segmentation through Expert-in-the-loop Mask-conditioned Progressive Learning](https://arxiv.org/abs/2609.00473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Explaining f-Divergence-Based Regularization via Local Curvature and Sharpness-Aware Minimization](https://arxiv.org/abs/2609.09367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Explore with Long-term Memory: A Benchmark and Multimodal LLM-based Reinforcement Learning Framework for Embodied Exploration](https://arxiv.org/abs/2601.10744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Exploring the Impact of Parameter Update Magnitude on Forgetting and Generalization of Continual Learning](https://arxiv.org/abs/2602.20796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -195,12 +204,3 @@
 | [Implicit Assumptions About Tasks in Continual Learning](https://arxiv.org/abs/2610.41792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ImplicitHop: Evaluating knowledge integration across context and memory](https://arxiv.org/abs/2610.41169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Implicit Reasoning Steering via Concept Chaining](https://arxiv.org/abs/2607.14242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Improved Elastic Weight Consolidation as an Optimization Constraint for Continual Learning](https://arxiv.org/abs/2611.16039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ImprovedVBGS: Real-time Continual Variational Bayes Gaussian Splatting](https://arxiv.org/abs/2607.15542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Improve Large Language Model Systems with User Logs](https://arxiv.org/abs/2602.06470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Improving Continual Learning for Gaussian Splatting based Environments Reconstruction on Commercial Off-the-Shelf Edge Devices](https://doi.org/10.1109/coins69995.2026.11715562) | 2026 | IEEE International Conference on Omni Layer Intelligent Systems (COINS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Improving Sparse Memory Finetuning](https://arxiv.org/abs/2604.05248) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [InCLAD: A Continual Learning Benchmark for Industrial Visual Anomaly Detection](https://arxiv.org/abs/2610.15032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Inclusive Learning Analytics with Embedded Data Comics: A Conceptual Framework for Public Understanding of AI Ethics](https://arxiv.org/abs/2604.22322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [IncreFA: Breaking the Static Wall of Generative Model Attribution](https://arxiv.org/abs/2604.17736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Incremental Federated Learning for Intrusion Detection in IoT Networks under Evolving Threat Landscape](https://doi.org/10.5220/0014475900004061) | 2026 | Proceedings of the 12th International Conference on Information Systems Security and Privacy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

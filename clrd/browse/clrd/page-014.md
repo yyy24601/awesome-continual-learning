@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Covertness Recovery in Multi-RAT UAV Swarms Under Post-Detection Threat Escalation via Lifelong Reinforcement Learning](https://doi.org/10.1109/vtc2026-fall68024.2026.11758399) | 2026 | IEEE 104th Vehicular Technology Conference (VTC2026-Fall) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [COvolve: Adversarial Co-Evolution of Large-Language-Model-Generated Policies and Environments via Two-Player Zero-Sum Game](https://doi.org/10.1145/3795095.3805144) | 2026 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CowCare: A Unified Visual Framework for Viewpoint-Robust Cattle Tracking and Spatiotemporal Heat-Stress Analysis](https://arxiv.org/abs/2610.15012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CP-MoE: Consistency-Preserving Mixture-of-Experts for Continual Learning](https://arxiv.org/abs/2605.20247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [cPNN: Continuous Progressive Neural Networks for Evolving Streaming Time Series](https://arxiv.org/abs/2603.03040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CRAFT: Forgetting-Aware Intervention-Based Adaptation for Continual Learning](https://arxiv.org/abs/2605.05732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CREST: Exemplar-Free Continual Adaptation of Vision-Language Models via Shared Subspace Flow Routing](https://arxiv.org/abs/2611.36454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [CRL-VLA: Continual Vision-Language-Action Learning](https://arxiv.org/abs/2602.03445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Cross-Modal Forgetting and Transfer in Unified Multimodal Post-Training](https://arxiv.org/abs/2610.23918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Cross-User Adaptation for sEMG Gesture Recognition via Continual Learning](https://arxiv.org/abs/2610.34011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CSD: Common-Support Distillation for Cross-Tokenizer Knowledge Transfer](https://arxiv.org/abs/2610.28895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Curiosity-0826-4B: Generative Medical Event Sequence Modeling Across Pediatric and Adult Populations](https://arxiv.org/abs/2611.15710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -195,12 +204,3 @@
 | [EvolvAttack: Backdooring self Evolving VLM Agents](https://arxiv.org/abs/2610.15244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Evolving Machine Learning in Non-Stationary Environments: A Unified Survey of Drift, Forgetting, and Adaptation](https://doi.org/10.1080/08839514.2026.2707047) | 2026 | Applied Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evolving Without Ending: Unifying Multimodal Incremental Learning for Continual Panoptic Perception](https://arxiv.org/abs/2601.15643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [EvoSherlock: Towards Agentic Lifelong Evolution for Unseen Long-Tailed Security-Critical Events in Videos](https://doi.org/10.1145/3767308.3836159) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [EWC-IA3: Adapter Geometry Determines Forgetting in Continual Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2612.04849) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Exchange-Only Silicon Based Spin Qubits: Charge Noise, PINN Optimised Pulse Sequences,and Gate-Level Fidelity](https://arxiv.org/abs/2605.03056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Exemplar-Free Analytic Learning for Multi-Label Audio Class-Incremental Learning](https://arxiv.org/abs/2609.29777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Exo: An Architecture for Self-Improving Systems at Runtime](https://arxiv.org/abs/2611.00463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Expanding the Lexicon of Ge&#x27;ez Based African Languages: A Comparative Study of Amharic and Tigrinya](https://arxiv.org/abs/2607.15209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Experience as a Compass: Multi-agent RAG with Evolving Orchestration and Agent Prompts](https://arxiv.org/abs/2604.00901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Experience-Driven Continual Learning of Terrain Traversability for Quadruped Robots](https://arxiv.org/abs/2609.39755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Expert-like Bone Ultrasound Segmentation through Expert-in-the-loop Mask-conditioned Progressive Learning](https://arxiv.org/abs/2609.00473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

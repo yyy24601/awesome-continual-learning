@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Incremental mixture of experts: Continual learning for object detection in forestry scenarios](https://doi.org/10.1016/j.patcog.2025.113001) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
+| [Inverse-Hessian Regularization for Continual Learning in ASR](https://doi.org/10.1109/icassp55912.2026.11461503) | 2026 | ICASSP | B | — | Metadata verified | curated_label |
+| [Key-Value Pair-Free Continual Learner via Task-Specific Prompt-Prototype](https://doi.org/10.1016/j.neunet.2026.108576) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [LDEPrompt: Layer-importance guided Dual Expandable Prompt Pool for Pre-trained Model-based Class-Incremental Learning](https://doi.org/10.1109/icassp55912.2026.11463186) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [LeapVAD: A Leap in Autonomous Driving via Cognitive Perception and Dual-Process Thinking](https://doi.org/10.1109/tnnls.2025.3626711) | 2026 | TNNLS | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Lifelong Learning of Scheduling Rules with Surrogate-assisted Genetic Programming for Dynamic Flexible Job Shop Scheduling](https://doi.org/10.1109/tevc.2026.3752395) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Low-Complexity Multi-Agent Continual Learning for Stacked Intelligent Metasurface-Assisted Secure Communications](https://doi.org/10.1109/twc.2026.3755045) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MiLorE-SSL: Scaling Multilingual Capabilities in Self-Supervised Models without Forgetting](https://doi.org/10.1109/icassp55912.2026.11461310) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MoTiC: Momentum Tightness and Contrast for Few-Shot Class-Incremental Learning](https://doi.org/10.1016/j.patcog.2025.112753) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Open-world Point Cloud Semantic Segmentation: A Human-in-the-loop Framework](https://doi.org/10.1109/tcsvt.2025.3596238) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -142,6 +149,8 @@
 | [Federated continual learning meets digital twins: A survey on methods, intersections and perspectives](https://doi.org/10.1016/j.neucom.2026.133366) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [FSE: Continual Learning for Named Entity Recognition by Fast-Slow Experts](https://doi.org/10.1016/j.patrec.2026.07.027) | 2026 | Pattern Recognition Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Gated Adaptation for Continual Learning in Human Activity Recognition](https://doi.org/10.1109/jiot.2026.3717877) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Local Updates, Global Learning (LUGL): Playing Games with non-incremental Learners](https://doi.org/10.1109/tg.2026.3728111) | 2026 | IEEE Transactions on Games | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Long-term Power Grid Planning via Answer Set Programming](https://doi.org/10.1017/s1471068426100490) | 2026 | Theory and Practice of Logic Programming | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reducing catastrophic forgetting via gradient-based task organization in class-incremental learning](https://doi.org/10.1016/j.neucom.2026.134964) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [Robust emotion recognition via bi-level self-supervised continual learning](https://arxiv.org/abs/2505.10575) | 2026 | Neurocomputing | C | — | Metadata verified | curated_label |
 | [TKRL: Targeted Knowledge Rectification Learning Against Teacher-Originated Defects in Domain Continual Segmentation](https://doi.org/10.1109/jbhi.2026.3656447) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -195,12 +204,3 @@
 | [0.5%&gt;100%: Bidirectional Reciprocal Learning for Referring Image Segmentation](https://arxiv.org/abs/2609.24510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Backpropagation-Free Feedback-Hebbian Network for Continual Learning Dynamics](https://arxiv.org/abs/2601.06758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Bellman Optimality Equation for Plasticity](https://arxiv.org/abs/2609.10776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Ability Transfer and Recovery via Modularized Parameters Localization](https://arxiv.org/abs/2601.09398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ABot-ER: Unified Embodied Reasoning through Agentic Data-Model Co-Evolution](https://arxiv.org/abs/2610.18355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Causal Language Modeling Detour Improves Encoder Continued Pretraining](https://arxiv.org/abs/2605.12438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AccentCL: Robust Accent Classification with Incremental Expansion](https://arxiv.org/abs/2610.07426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ACE-Brain-0: Spatial Intelligence as a Shared Scaffold for Universal Embodiments](https://arxiv.org/abs/2603.03198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ACE-LoRA: Adaptive Orthogonal Decoupling for Continual Image Editing](https://arxiv.org/abs/2605.14948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AcePlayer: A Generalist 3D Game Player via Action-Conditioned Embedding Prediction of Scene Dynamics](https://arxiv.org/abs/2612.11122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Ace-Skill: Bootstrapping Multimodal Agents with Prioritized and Clustered Evolution](https://arxiv.org/abs/2605.08887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ACIL: Active Class Incremental Learning for Image Classification](https://arxiv.org/abs/2602.04252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

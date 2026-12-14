@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Flowette: Flow Matching with Graphette Priors for Graph Generation](https://arxiv.org/abs/2602.23566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLOW: Feature-Level Optimal Warping for Generalized Remote Physiological Measurement](https://arxiv.org/abs/2609.38913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlowLOT: Linearized Optimal Transport for Flow Cytometry Analysis](https://arxiv.org/abs/2609.17906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow-Matched Motion Priors: Online Optimal-Transport Rewards for Imitation Learning](https://arxiv.org/abs/2609.15631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Large-time behavior and accuracy of the Mean-Field Ensemble Kalman Filter in the Linear Detectable Setting](https://arxiv.org/abs/2606.07729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LaST-VLA: Thinking in Latent Spatio-Temporal Space for Vision-Language-Action in Autonomous Driving](https://arxiv.org/abs/2603.01928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Latent Bridge: From Video Latents to 3D Geometry via Feature Alignment](https://arxiv.org/abs/2610.28521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Latent Denoising Improves Visual Alignment in Large Multimodal Models](https://doi.org/10.1145/3767308.3836424) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

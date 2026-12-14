@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Boosting Maximum Entropy Reinforcement Learning via One-Step Flow Matching](https://arxiv.org/abs/2602.01606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bootstrapping Exploration with Group-Level Natural Language Feedback in Reinforcement Learning](https://arxiv.org/abs/2603.04597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boundary-Aware NL2SQL: Integrating Reliability through Hybrid Reward and Data Synthesis](https://arxiv.org/abs/2601.10318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boundary-Aware Set Control for Hierarchical Reinforcement Learning in Flock Herding](https://doi.org/10.1007/978-3-032-46902-1_14) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
+| [BRAIN: Bayesian Reasoning via Active Inference for Agentic and Embodied Intelligence in Mobile Networks](https://arxiv.org/abs/2602.14033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BranPO: Scalable Contrastive Branch Sampling for Long-Horizon Agentic Reinforcement Learning](https://arxiv.org/abs/2602.03719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Breaking Task Impasses Quickly: Adaptive Neuro-Symbolic Learning for Open-World Robotics](https://arxiv.org/abs/2601.16985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Breaking the Grid: Distance-Guided Reinforcement Learning in Large Discrete Action Spaces](https://arxiv.org/abs/2602.08616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BRIDGE: Bridging Reasoning In Distillation Gap Elimination via Structure-Aware Masking](https://arxiv.org/abs/2602.17686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Dynamics Gaps via Diffusion Schrödinger Bridge for Cross-Domain Reinforcement Learning](https://arxiv.org/abs/2602.23737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Efficiency and Transparency: Explainable CoT Compression in Multimodal Large Reasoning Models](https://arxiv.org/abs/2602.09485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Simulation-to-Reality Gap in Reinforcement Learning-Based Autonomous Robot Navigation](https://doi.org/10.5281/zenodo.21791119) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -195,12 +204,3 @@
 | [Deep Reinforcement Learning for Control of Microgrids: A Review](https://doi.org/10.54692/lgurjcsit.2022.0604359) | 2026 | Lahore Garrison University Research Journal of Computer Science and Information Technology | — | — | Metadata verified | metadata_api |
 | [Deep Reinforcement Learning for Fault-Adaptive Routing in Eisenstein-Jacobi Interconnection Topologies](https://doi.org/10.1109/access.2026.3733611) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep Reinforcement Learning for Heat Pump and Underfloor Heating Control: An End-to-End Case Study](https://arxiv.org/abs/2611.23063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Reinforcement Learning for Interference Suppression in RIS-Aided Space-Air-Ground Integrated Networks](https://doi.org/10.1109/iccworkshops63917.2026.11586530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Reinforcement Learning for Optimal Portfolio Allocation: A Comparative Study with Mean-Variance Optimization](https://arxiv.org/abs/2602.17098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Reinforcement Learning for Optimizing Energy Consumption in Smart Grid Systems](https://arxiv.org/abs/2602.18531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Reinforcement Learning for Optimum Order Execution: Mitigating Risk and Maximizing Returns](https://arxiv.org/abs/2601.04896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Defending Enterprise Machine Learning Models Against Data Poisoning and Evasion Attacks: A Reinforcement-Learning Simulation Study](https://doi.org/10.55041/ijcope.ngtdac.084) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Metadata verified | metadata_api |
-| [Degradation-Aware Frequency Regulation of a Heterogeneous Battery Fleet via Reinforcement Learning](https://arxiv.org/abs/2601.22865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Delay-Aware Reinforcement Learning for O-RAN Control under Stochastic Reward Feedback](https://doi.org/10.1109/lnet.2026.3699505) | 2026 | IEEE Networking Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Delayed Heuristic-Behavior-Target Coupling for Off-Policy Reinforcement Learning in Inventory Control](https://arxiv.org/abs/2611.19917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DELTA: Deliberative Multi-Agent Reasoning with Reinforcement Learning for Multimodal Psychological Counseling](https://arxiv.org/abs/2602.04112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

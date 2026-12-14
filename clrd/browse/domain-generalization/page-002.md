@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Test-Time Domain Generalization via Universe Learning: A Multi-Graph Matching Approach for Medical Image Segmentation](https://openaccess.thecvf.com/content/CVPR2025/html/Lv_Test-Time_Domain_Generalization_via_Universe_Learning_A_Multi-Graph_Matching_Approach_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Time Series Generation Under Data Scarcity: A Unified Generative Modeling Approach](https://proceedings.neurips.cc/paper_files/paper/2025/hash/fc1767dae81344d5b9290abfdceed417-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Towards Effective Federated Graph Foundation Model via Mitigating Knowledge Entanglement](https://proceedings.neurips.cc/paper_files/paper/2025/hash/5d68a3f05ee2aae6a0fb2d94959082a0-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Towards Single-Source Domain Generalized Object Detection via Causal Visual Prompts](https://proceedings.neurips.cc/paper_files/paper/2025/hash/9718ad22f53ea3566cdd5011844728dc-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Tropical Attention: Neural Algorithmic Reasoning for Combinatorial Algorithms](https://proceedings.neurips.cc/paper_files/paper/2025/hash/8e0be7875ffe7dcfea07e35c79e1a923-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Two Experts Are All You Need for Steering Thinking: Reinforcing Cognitive Effort in MoE Reasoning Models Without Additional Training](https://proceedings.neurips.cc/paper_files/paper/2025/hash/cdcfd67988fea858bb22317497105053-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [Can Domain Generalization be Guaranteed in Small-Sample Learning?](https://arxiv.org/abs/2609.39512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can LLMs Time Travel? Enhancing Temporal Consistency in Legal Agentic Search through Reinforcement Learning](https://arxiv.org/abs/2605.25920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Retrievers Find the Same Paper from Different Aspects? A Multi-Aspect Full-Paper Scientific Retrieval Benchmark](https://arxiv.org/abs/2608.15624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Capacity-Aware Deep Learning for Generalizable Traffic Volume Estimation Across Links and Cities](https://arxiv.org/abs/2607.24056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAPS: Clinically-Verifiable Anatomy-Prioritized Synthesis for Missing MRI Imputation in Brain Tumor Segmentation](https://arxiv.org/abs/2610.28179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CarbonBench: A Global Benchmark for Upscaling of Carbon Fluxes Using Zero-Shot Learning](https://doi.org/10.1145/3770855.3817566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

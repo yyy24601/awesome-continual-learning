@@ -4,11 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Merging Methods for Multilingual Knowledge Editing for Large Language Models: An Empirical Odyssey](https://arxiv.org/abs/2605.13919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Merging of zonal flows in gyrofluid resistive drift-wave turbulence](https://arxiv.org/abs/2602.23007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Merging Beyond: Streaming LLM Updates via Activation-Guided Rotations](https://arxiv.org/abs/2602.03237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Merging Large Language Models and Battery Physics for User-Aware Electric Vehicle Driving Management](https://arxiv.org/abs/2609.27050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Merging Methods for Multilingual Knowledge Editing for Large Language Models: An Empirical Odyssey](https://doi.org/10.3390/electronics15122747) | 2026 | Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Merging of zonal flows in gyrofluid resistive drift-wave turbulence](https://doi.org/10.1063/5.0316946) | 2026 | Physics of Plasmas | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Merging RLVR-Trained Experts via Policy-Shift-Guided Spectral Alignment](https://arxiv.org/abs/2612.03299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Merging the Knowledge of LLMs for Automatic Speech Recognition](https://arxiv.org/abs/2609.15743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Merging Triggers, Breaking Backdoors: Defensive Poisoning for Instruction-Tuned Language Models](https://arxiv.org/abs/2601.04448) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Metacognitive Monitoring in Academic Assessments: Structure, Rank-Order Stability, and Correlates](https://doi.org/10.3390/jintelligence14120332) | 2026 | Journal of Intelligence | — | — | Metadata verified | metadata_api |
 | [Mi:dm K 2.5 Pro](https://arxiv.org/abs/2603.18788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mint-Agent: Introducing Finance-Native Agentic Foundation Models](https://arxiv.org/abs/2608.16386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

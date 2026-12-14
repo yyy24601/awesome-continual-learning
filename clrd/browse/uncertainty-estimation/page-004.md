@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Conformal Reachability for Safe Control in Unknown Environments](https://arxiv.org/abs/2602.03799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Risk-Averse Decision Making with Optimized Certainty Equivalent Risk Control](https://arxiv.org/abs/2608.28179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal risk control for model-form uncertainty in parametric non-intrusive reduced-order models](https://arxiv.org/abs/2608.03360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Risk Control for Non-Monotonic Losses](https://doi.org/10.1098/rsta.2025.0068) | 2026 | Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Ensemble World Models for Multi-Agent Reinforcement Learning in Cooperative Robotics](https://arxiv.org/abs/2612.09071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EnSol: an environment-aware graph neural network for molecular solubility prediction](https://arxiv.org/abs/2609.21151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropy-Guided k-Guard Sampling for Long-Horizon Autoregressive Video Generation](https://arxiv.org/abs/2601.19488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Entropy-Tree: Tree-Based Decoding with Entropy-Guided Exploration](https://arxiv.org/abs/2601.15296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

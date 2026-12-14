@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hybrid Belief Reinforcement Learning for Efficient Coordinated Spatial Exploration](https://arxiv.org/abs/2603.03595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid Offline-Online Reinforcement Learning for Sensorless, High-Precision Force Regulation in Surgical Robotic Grasping](https://arxiv.org/abs/2602.23870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid Orchestration of Edge AI and Microservices via Graph-based Self-Imitation Learning](https://arxiv.org/abs/2603.06669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hybrid TD3: Overestimation Bias Analysis and Stable Policy Optimization for Hybrid Action Space](https://doi.org/10.1109/case69030.2026.11704359) | 2026 | IEEE 22nd International Conference on Automation Science and Engineering (CASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HydroShear: Hydroelastic Shear Simulation for Tactile Sim-to-Real Reinforcement Learning](https://doi.org/10.15607/rss.2026.xxii.155) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HyInv Technical Report](https://arxiv.org/abs/2611.11997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HyperGraphPro: Progress-Aware Reinforcement Learning for Structure-Guided Hypergraph RAG](https://arxiv.org/abs/2601.17755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HyperPage: Learned Page Layouts for Disk-Resident Graph Vector Indexes](https://arxiv.org/abs/2611.16149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HyperSkill: Training-Free Omnimodal GRPO via Hypergraph-Indexed Skill-Library Evolution](https://arxiv.org/abs/2611.15178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hypersonic Flow Control: Generalized Deep Reinforcement Learning for Hypersonic Intake Unstart Control under Uncertainty](https://doi.org/10.1063/5.0324870) | 2026 | Physics of Fluids | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HyperWalker: Dynamic Hypergraph-Based Deep Diagnosis for Multi-Hop Clinical Modeling across EHR and X-Ray in Medical VLMs](https://arxiv.org/abs/2601.13919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hán Dān Xué Bù (Mimicry) or Qīng Chū Yú Lán (Mastery)? A Cognitive Perspective on Reasoning Distillation in Large Language Models](https://arxiv.org/abs/2601.05019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [LightSim: A Lightweight Cell Transmission Model Simulator for Traffic Signal Control Research](https://arxiv.org/abs/2602.21852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight Anomaly Detection for Smart Home IOT Traffic Using Decision Trees and Random Forests](https://doi.org/10.55041/ijcope.ngtdac.070) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Metadata verified | metadata_api |
 | [Lightweight Yet Secure: Secure Scripting Language Generation via Lightweight LLMs](https://arxiv.org/abs/2601.06419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Likelihood-Based Reward Designs for General LLM Reasoning](https://arxiv.org/abs/2602.03979) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Linear Dynamics in the RLVR Training of Large Language Models](https://arxiv.org/abs/2601.04537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLaDA2.1: Speeding Up Text Diffusion via Token Editing](https://arxiv.org/abs/2602.08676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Llama-3.1-FoundationAI-SecurityLLM-Reasoning-8B Technical Report](https://arxiv.org/abs/2601.21051) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM-assisted Semantic Option Discovery for Facilitating Adaptive Deep Reinforcement Learning](https://arxiv.org/abs/2603.01488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM-Enhanced Deep Reinforcement Learning with Human-in-the-Loop Calibration for Real-Time Optimal Power Flow](https://arxiv.org/abs/2611.15003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM-Enhanced Reinforcement Learning for Long-Term User Satisfaction in Interactive Recommendation](https://doi.org/10.1007/978-981-92-0363-5_28) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM-Enhanced Reinforcement Learning for Time Series Anomaly Detection](https://arxiv.org/abs/2601.02511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM-Guided Decentralized Exploration with Self-Organizing Robot Teams](https://arxiv.org/abs/2603.04762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AgriGov: A Structured Multilingual Dataset Curation for Indian Government Schemes for Farmers](https://arxiv.org/abs/2606.08272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A High-Resolution UAV Benchmark Dataset and Baseline Evaluation for Teak Crown Segmentation in Western Ghats Tropical Forests](https://arxiv.org/abs/2611.30888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AIDA-ReID: Adaptive Intermediate Domain Adaptation for Generalizable and Source-Free Person Re-Identification](https://arxiv.org/abs/2605.00111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Language-Agnostic Hierarchical LoRA-MoE Architecture for CTC-based Multilingual ASR](https://arxiv.org/abs/2601.00557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A large-scale climate-aware satellite image dataset for domain adaptive land-cover semantic segmentation](https://doi.org/10.1016/j.isprsjprs.2023.09.007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Lightweight Foundation Model for Collider Physics with Multi-Domain Adaptation](https://arxiv.org/abs/2607.27501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aligning the Incomplete: Joint Distribution Calibration for Multimodal EEG-Eye Emotion Recognition](https://arxiv.org/abs/2609.39413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching](https://arxiv.org/abs/2611.23229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multi-Dataset Benchmark of YOLO-Based Weed Detection in Precision Agriculture](https://arxiv.org/abs/2609.33991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multi-Modal Framework with Cross-Subject Pseudo-Labeling and Semantic Alignment for Micro-Gesture Recognition](https://arxiv.org/abs/2606.13030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multi-Resolution Multi-Domain Pre-Training Framework for Universal Traffic Forecasting](https://arxiv.org/abs/2609.13878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Cross-domain object detection using unsupervised image translation](https://doi.org/10.1016/j.eswa.2021.116334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross domain Persistent Monitoring for Hybrid Aerial Underwater Vehicles](https://doi.org/10.1109/cros69211.2026.11565775) | 2026 | Brazilian Conference on Robotics (CROS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Domain Transfer with Self-Supervised Spectral-Spatial Modeling for Hyperspectral Image Classification](https://arxiv.org/abs/2601.18088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CrossHGL: A Text-Free Foundation Model for Cross-Domain Heterogeneous Graph Learning](https://arxiv.org/abs/2603.27685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Language Speaker Attribute Prediction Using MIL and RL](https://arxiv.org/abs/2601.04257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Lingual Vehicle Plate Recognition Using Convolutional Super-Resolution and Unsupervised Domain Adaptation](https://doi.org/10.3390/engproc2026168059) | 2026 | ICATH | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Cross-Platform Chinese Offensive Comment Detection via Dual-Threshold Hard Example Mining](https://arxiv.org/abs/2606.27629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Platform Domain Adaptation for Multi-Modal MOOC Learner Satisfaction Prediction](https://arxiv.org/abs/2604.13247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CrossPortrait: Cross-Species Portrait Animation via Adversarial Motion Alignment](https://arxiv.org/abs/2610.17532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Presentation Generalization and Deployment Reliability in Early Academic Risk Prediction: A Time-Forward Evaluation on OULAD](https://doi.org/10.3390/app162412264) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
-| [Cross-Receiver Open-Set Radio Frequency Fingerprinting via Structure-First Adaptation](https://arxiv.org/abs/2607.02567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Hybrid GNN-FEM Framework for Phase-Field Fracture Simulation. Physics-Preserving Hybridization for Generalizable Surrogate Modeling](https://arxiv.org/abs/2606.19378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Hybrid TGN-SEAL Model for Dynamic Graph Link Prediction](https://doi.org/10.1140/epjds/s13688-026-00670-1) | 2026 | EPJ Data Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AICON: An operational global machine learning weather forecasting model](https://arxiv.org/abs/2608.24651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-Driven Cyber-Resilient Inventory Management Using Dynamic Asset Graphs, Contextual Risk Detection, and Secure Allocation](https://doi.org/10.63503/acset.200) | 2026 | Adroid Conference Series Engineering and Technology | — | — | Metadata verified | metadata_api |
 | [AI-driven Inverse Design of Complex Oxide Thin Films for Semiconductor Devices](https://arxiv.org/abs/2603.09744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Bilevel Graph Structure Learning, Revisited: Inner-Channel Origins of the Reported Gain](https://arxiv.org/abs/2605.07577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Billion-Scale Graph Foundation Models](https://arxiv.org/abs/2602.04768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bipartite Cholesky Graph Networks for Many-Body Quantum Chemistry](https://arxiv.org/abs/2605.25268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BiTA: Bidirectional Gated Recurrent Unit-Transformer Aggregator in a Temporal Graph Network Framework for Alert Prediction in Computer Networks](https://arxiv.org/abs/2604.22781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Blackknife: Query-Free Black-Box Rewiring Attacks on Heterogeneous Graph Neural Networks](https://arxiv.org/abs/2606.29240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

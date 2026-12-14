@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Latent Denoising Improves Visual Alignment in Large Multimodal Models](https://doi.org/10.1145/3767308.3836424) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Layer-Resolved Optimal Transport for Hallucination Detection in NMT and Abstractive Summarization](https://arxiv.org/abs/2606.13216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Cross-Atlas Consistent Brain Disorder Representations via Disentangled Multi-Atlas Functional Connectivity Learning](https://arxiv.org/abs/2605.07026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning fMRI activations dictionaries across individual geometries via optimal transport](https://arxiv.org/abs/2605.20883) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -60,10 +61,9 @@
 | [Long-Tailed 3D Point Cloud Dataset Distillation](https://arxiv.org/abs/2607.26763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Look Both Ways Before You Cross: Lifting Cross Fields From 2D Visual Priors](https://arxiv.org/abs/2605.26062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoopVLA: Learning Sufficiency in Recurrent Refinement for Vision-Language-Action Models](https://arxiv.org/abs/2605.09948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Losses that Cook: Topological Optimal Transport for Structured Recipe Generation](https://doi.org/10.18653/v1/2026.findings-acl.1318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Budget Active Learning through Entropic Optimal Transport](https://arxiv.org/abs/2610.01199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lower Bound for Weighted Intermediate Ricci Curvature and Tensorial Entropy Convexity](https://arxiv.org/abs/2608.03405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lower Estimates for $L_1$-Distortion of Transportation Cost Spaces](https://arxiv.org/abs/2602.14852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lower Estimates for $L_1$-Distortion of Transportation Cost Spaces](https://doi.org/10.1145/3798129.3800785) | 2026 | Proceedings of the 58th Annual ACM Symposium on Theory of Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Lowering LCU Circuit Width through Maximum-Weight Birkhoff-von Neumann Decomposition](https://arxiv.org/abs/2605.27430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Latency Generative Semantic Communication via Channel-Realization Flow Matching](https://arxiv.org/abs/2607.24876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Rank Tensor Representations for Efficient Multimarginal Optimal Transport](https://arxiv.org/abs/2611.30376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -89,14 +89,14 @@
 | [Mathematical modelling of a multicluster open system: transfer-operator recovery from aggregate data under a least-action prior](https://arxiv.org/abs/2609.29628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mean Field Game Problem with Kantorovich Potential Coupling: An Attrition model](https://arxiv.org/abs/2611.01616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mean-Field Oscillator Ising Machines: Gradient Flows and Classification of Limit Solutions](https://arxiv.org/abs/2608.16025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mean-Field Path-Integral Diffusion: From Samples to Interacting Agents](https://arxiv.org/abs/2605.00007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mean-Field Path-Integral Diffusion: From Samples to Interacting Agents](https://doi.org/10.1038/s42005-026-02750-0) | 2026 | Communications Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Measurable Universality and Selection in Optimal Transport](https://arxiv.org/abs/2611.37551) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring Optimal Transport in Transformer Depth](https://arxiv.org/abs/2609.00748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring Spatial Clustering via Metropolis-Hastings Diffusion Distance](https://arxiv.org/abs/2607.14880) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring What is Repeated and Novel in Earnings Disclosures Using Optimal Transport](https://arxiv.org/abs/2610.04094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mechanistic Reaction Prediction via Discrete Flow Matching on Graph-Structured Electron Occupation](https://arxiv.org/abs/2608.27429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Memorization Control in Diffusion Models from Denoising-centric Perspective](https://arxiv.org/abs/2601.21348) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MeshFlow: Mesh Generation with Equivariant Flow Matching](https://arxiv.org/abs/2606.23489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MeshFlow: Mesh Generation with Equivariant Flow Matching](https://doi.org/10.1145/3799902.3811195) | 2026 | Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Metricity of separable quantum optimal transport with the Hilbert-Schmidt cost](https://arxiv.org/abs/2609.03769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MGMCL: Multi-Granularity Manifold Contrastive Learning With Neural ODEs for Cross-Subject EEG Emotion Recognition](https://arxiv.org/abs/2608.08440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [(MGS)$^2$-Net: Unifying Micro-Geometric Scale and Macro-Geometric Structure for Cross-View Geo-Localization](https://arxiv.org/abs/2602.10704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

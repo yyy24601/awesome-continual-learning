@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Non-IID: Learner--Client Distribution Mismatch in Federated Learning](https://arxiv.org/abs/2608.27715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Owls: Subliminal Learning Can Transfer Learned Capabilities and Backdoors](https://arxiv.org/abs/2610.10657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Pseudo-Labeling: Retrieval-Augmented Visual Tuning for Semi-Supervised Learning in the Wild](https://arxiv.org/abs/2612.03958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Beyond Representation Transfer: An Empirical Study of Strict Zero-Shot Intrusion Detection Across Heterogeneous Operating-System Logs](https://doi.org/10.3390/electronics15245762) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Dynamics Creation through Neural Dynamical Transfer Learning](https://doi.org/10.1103/ccgv-hgjb) | 2026 | Physical Review Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DyTransRM: A Unified Simulation-to-Real Framework for Dynamic Radio Map Prediction](https://arxiv.org/abs/2611.19430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E2E-Fly: An Integrated Training-to-Deployment System for End-to-End Quadrotor Autonomy](https://arxiv.org/abs/2604.12916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EBL: Efficient Broad Learning for Distributed Adaptive Harmonic Analysis](https://arxiv.org/abs/2609.16358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

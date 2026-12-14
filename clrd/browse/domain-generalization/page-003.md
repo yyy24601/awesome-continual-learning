@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Capacity-Aware Deep Learning for Generalizable Traffic Volume Estimation Across Links and Cities](https://arxiv.org/abs/2607.24056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAPS: Clinically-Verifiable Anatomy-Prioritized Synthesis for Missing MRI Imputation in Brain Tumor Segmentation](https://arxiv.org/abs/2610.28179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CarbonBench: A Global Benchmark for Upscaling of Carbon Fluxes Using Zero-Shot Learning](https://doi.org/10.1145/3770855.3817566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CataOPD: Catalytic On-Policy Distillation for Large Language Model Reasoning](https://arxiv.org/abs/2609.29518) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking](https://arxiv.org/abs/2612.09833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CATeye: Coupled Attribute-Topology Invariance Learning for Voucher Abuse Detection](https://doi.org/10.1145/3799682.3840105) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [From Subspaces to Manifolds: Local Range-Null Decompositions for Domain Generalization](https://arxiv.org/abs/2612.01445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Surface to Depth: Towards Cognitive Appraisal Reasoning in Multimodal Emotion Understanding](https://arxiv.org/abs/2610.11918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FunduSegmenter: Leveraging the RETFound Foundation Model for Joint Optic Disc and Optic Cup Segmentation in Retinal Fundus Images](https://doi.org/10.1167/tvst.15.5.14) | 2026 | Translational Vision Science &amp;amp; Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [G0.7: Scaling Up a Fast World Action Model with Long Context](https://arxiv.org/abs/2611.31822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [G2VD: Generalizable AI-Generated Video Detection via Counterfactual Intervention and Causal Disentanglement](https://arxiv.org/abs/2607.04607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GA-Field: Geometry-Aware Vehicle Aerodynamic Field Prediction](https://arxiv.org/abs/2602.20609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CrossHGL: A Text-Free Foundation Model for Cross-Domain Heterogeneous Graph Learning](https://arxiv.org/abs/2603.27685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Language Speaker Attribute Prediction Using MIL and RL](https://arxiv.org/abs/2601.04257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Lingual Vehicle Plate Recognition Using Convolutional Super-Resolution and Unsupervised Domain Adaptation](https://doi.org/10.3390/engproc2026168059) | 2026 | ICATH | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Cross-Platform Chinese Offensive Comment Detection via Dual-Threshold Hard Example Mining](https://arxiv.org/abs/2606.27629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Platform Domain Adaptation for Multi-Modal MOOC Learner Satisfaction Prediction](https://arxiv.org/abs/2604.13247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CrossPortrait: Cross-Species Portrait Animation via Adversarial Motion Alignment](https://arxiv.org/abs/2610.17532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Presentation Generalization and Deployment Reliability in Early Academic Risk Prediction: A Time-Forward Evaluation on OULAD](https://doi.org/10.3390/app162412264) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
+| [Cross-Receiver Open-Set Radio Frequency Fingerprinting via Structure-First Adaptation](https://arxiv.org/abs/2607.02567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Resolution Semantic Learning for Graph Domain Adaptation](https://arxiv.org/abs/2607.29365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Sensor Generalization of Minutiae-Eigenface Fusion Pipelines: A Domain Adaptation Study for Multi-Vendor Electoral Biometric Hardware](https://doi.org/10.13140/rg.2.2.34381.06885) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Cross-Sign Language Transfer Learning Using Domain Adaptation with Multi-scale Temporal Alignment](https://doi.org/10.1007/s11042-023-16703-0) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [FUSEP: A Multi-Center Benchmark for Diverse Tasks in Early Pregnancy Fetal Ultrasound Screening](https://arxiv.org/abs/2608.04766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GAIN: Multiplicative Modulation for Domain Adaptation](https://arxiv.org/abs/2604.04516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generating Data-Driven Reasoning Rubrics for Domain-Adaptive Reward Modeling](https://arxiv.org/abs/2602.06795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generation of Heterogeneous PET Images from Uniform Organ Activity Maps Using a Pretrained Domain-Adapted Diffusion Model](https://arxiv.org/abs/2605.20267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative artificial intelligence for reliable mechanistic reasoning for corrosion](https://arxiv.org/abs/2609.00099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Generative Augmentation of Imbalanced Flight Records for Flight Diversion Prediction: A Multi-objective Optimisation Framework](https://doi.org/10.1016/j.ast.2026.113224) | 2026 | Aerospace Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [GenSyn10: A Multi-Generative AI Dataset For Benchmarking Image Classification](https://arxiv.org/abs/2607.16283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometric Domain Adaptation via Optimal Transport for Linear Regression in R^2](https://arxiv.org/abs/2606.14023) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometry Beats Estimated Depth: RGB-Only Multi-Camera 3D Tracking under Sim2Real](https://arxiv.org/abs/2608.07579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometry beneath the Waves: Dense Priors for Sparse-View Underwater 3D Gaussian Splatting](https://arxiv.org/abs/2609.18737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Geometry Preserving Loss Functions Promote Improved Adaptation of Blackbox Generative Model](https://arxiv.org/abs/2604.23888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

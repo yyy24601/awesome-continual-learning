@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| UC-OWOD: Unknown-Classified Open World Object Detection | Unknown | ECCV | B | A&#42; | Candidate | curated_label |
+| [&#96;WA&#96;: Maintaining Discrimination and Fairness in Class Incremental Learning. CVPR2020](https://arxiv.org/abs/1911.07053) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
+| [Adapting Text LLMs to Speech via Multimodal Depth Up-Scaling](https://doi.org/10.21437/interspeech.2026-2099) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Alleviating Regional Shortcuts for Few-Shot Class-Incremental Learning](https://doi.org/10.1109/tmm.2026.3727872) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Multihead Continual Learning Framework for Fine-Grained Fashion Image Retrieval with Contrastive Learning and Exponential Moving Average Distillation](https://doi.org/10.1109/tmm.2026.3685542) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Stationary (and Therefore Compatible) Representation is All You Need](https://doi.org/10.1109/tpami.2026.3692279) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CLARE: Scalable Class-Incremental Continual Learning via a Sparsity-Based Framework](https://doi.org/10.5244/c.40.87) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -22,6 +26,8 @@
 | [Hybrid Continual Learning for Low-Resource Australian Aboriginal Language Identification](https://doi.org/10.21437/interspeech.2026-1789) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HyperDCM: Dynamic Cluster Memory Replay in Hyperbolic Space for Continual Robotic Navigation Across Scenes](https://doi.org/10.1109/iros61738.2026.11776197) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Incremental Learning of Vision-Language Models via Task Subspace Projection and Dynamic LoRA](https://doi.org/10.1007/s11263-026-03079-5) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Locally Linear Continual Learning for Time Series based on VC-Theoretical Generalization Bounds](https://doi.org/10.1109/tpami.2026.3672726) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Memory-Bounded Continuation of Greedy Sampling for Continual Anomaly Detection](https://doi.org/10.5244/c.40.29) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Reasoning Segmentation for Open-World MLLMs without Catastrophic Forgetting](https://doi.org/10.1007/s11263-026-03118-1) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | metadata_api |
 | [TempRetriever: Fusion-based Temporal Dense Passage Retrieval for Time-Sensitive Questions](https://dl.acm.org/doi/10.1145/3773966.3777938) | 2026 | WSDM | B | A | Candidate | curated_label |
 | [Unsupervised Continual Clustering via Forward-Backward Knowledge Distillation](https://link.springer.com/chapter/10.1007/978-3-032-37657-2_4) | 2026 | ECML PKDD | B | A | Candidate | curated_label |
@@ -198,9 +204,3 @@
 | [Geodesic-SVDD Latent Mixup for One-Shot Distributed Tabular Learning](https://doi.org/10.1109/ijcnn69854.2026.11728825) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hybrid-Field Sparse Channel Representation and Recovery for XL-RIS-Assisted mmWave MIMO Systems](https://doi.org/10.1109/twc.2026.3746249) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Incremental Learning for Audio Classification with Hebbian Deep Neural Networks](https://doi.org/10.1109/icassp55912.2026.11463166) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Incremental mixture of experts: Continual learning for object detection in forestry scenarios](https://doi.org/10.1016/j.patcog.2025.113001) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
-| [Inverse-Hessian Regularization for Continual Learning in ASR](https://doi.org/10.1109/icassp55912.2026.11461503) | 2026 | ICASSP | B | — | Metadata verified | curated_label |
-| [Key-Value Pair-Free Continual Learner via Task-Specific Prompt-Prototype](https://doi.org/10.1016/j.neunet.2026.108576) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [LDEPrompt: Layer-importance guided Dual Expandable Prompt Pool for Pre-trained Model-based Class-Incremental Learning](https://doi.org/10.1109/icassp55912.2026.11463186) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [LeapVAD: A Leap in Autonomous Driving via Cognitive Perception and Dual-Process Thinking](https://doi.org/10.1109/tnnls.2025.3626711) | 2026 | TNNLS | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Lifelong Learning of Scheduling Rules with Surrogate-assisted Genetic Programming for Dynamic Flexible Job Shop Scheduling](https://doi.org/10.1109/tevc.2026.3752395) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

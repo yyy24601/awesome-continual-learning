@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [SLM-Conditioned Hierarchical Relation Routing for Labeled Property Graph Learning](https://arxiv.org/abs/2608.26132) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SMGFM: Spectral Multimodal Graph Pretraining for Multimodal-Attributed Graphs](https://arxiv.org/abs/2606.12867) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SMILESGNN: Interpretable Clinical Toxicity Prediction via SMILES-Graph Cross-Attention Fusion](https://doi.org/10.1109/mapr72750.2026.11685822) | 2026 | International Conference on Multimedia Analysis and Pattern Recognition (MAPR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SmoGVLM: A Small, Graph-enhanced Vision-Language Model](https://arxiv.org/abs/2604.16517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Topology-Aware PAC-Bayesian Generalization Analysis for Graph Neural Networks](https://arxiv.org/abs/2604.10553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Aware Query Selection for Surgical Instrument Instance Segmentation](https://arxiv.org/abs/2608.11607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology-Aware Reasoning over Incomplete Knowledge Graph with Graph-Based Soft Prompting](https://arxiv.org/abs/2604.12503) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topology-induced Operators Reveal Complementary Graph Representations without Training](https://arxiv.org/abs/2609.08152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

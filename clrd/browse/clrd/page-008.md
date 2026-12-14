@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DyStaB: Unsupervised Object Segmentation via Dynamic-Static Bootstrapping](https://openaccess.thecvf.com/content/CVPR2021/html/Yang_DyStaB_Unsupervised_Object_Segmentation_via_Dynamic-Static_Bootstrapping_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [ECONET: Effective Continual Pretraining of Language Models for Event Temporal Reasoning](https://arxiv.org/abs/2012.15283) | 2021 | EMNLP | B | A&#42; | Metadata verified | curated_label |
+| [Efficient Feature Transformations for Discriminative and Generative Continual Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Verma_Efficient_Feature_Transformations_for_Discriminative_and_Generative_Continual_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Federated Continual Learning with Weighted Inter-client Transfer](https://proceedings.mlr.press/v139/yoon21b.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [FedSpeech: Federated Text-to-Speech with Continual Learning](https://doi.org/10.24963/ijcai.2021/527) | 2021 | IJCAI | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Few-Shot and Continual Learning with Attentive Independent Mechanisms](https://openaccess.thecvf.com/content/ICCV2021/html/Lee_Few-Shot_and_Continual_Learning_With_Attentive_Independent_Mechanisms_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Few-Shot Class-Incremental Learning via Relation Knowledge Distillation](https://doi.org/10.1609/aaai.v35i2.16213) | 2021 | AAAI | A | A&#42; | Metadata verified | metadata_api |
@@ -200,7 +204,3 @@
 | [What is being transferred in transfer learning?](https://proceedings.neurips.cc/paper_files/paper/2020/hash/0607f4c705595b911a4f3e7a127b44e0-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [A comprehensive, application-oriented study of catastrophic forgetting in DNNs](https://arxiv.org/abs/1905.08101) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [A multi-label, dual-output deep neural network for automated bug triaging](https://doi.org/10.1109/icmla.2019.00161) | 2019 | ICML | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Progressive Model to Enable Continual Learning for Semantic Slot Filling](https://doi.org/10.18653/v1/d19-1126) | 2019 | EMNLP | B | A&#42; | Metadata verified | metadata_api |
-| [Backpropamine: Training Self-Modifying Neural Networks with Differentiable Neuromodulated Plasticity](https://arxiv.org/abs/2002.10585) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Compacting, Picking and Growing for Unforgetting Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2019/hash/3b220b436e5f3d917a1e649a0dc0281c-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Complementary Learning for Overcoming Catastrophic Forgetting Using Experience Replay](https://arxiv.org/abs/1903.04566) | 2019 | IJCAI | B | A&#42; | Metadata verified | curated_label |

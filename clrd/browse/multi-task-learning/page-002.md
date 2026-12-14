@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-task learning as multi-objective optimization](https://arxiv.org/abs/1810.04650) | 2018 | NeurIPS | A | A&#42; | Conflict | publisher_url_hint |
 | [Piggyback: Adapting a Single Network to Multiple Tasks by Learning to Mask Weights](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Arun_Mallya_Piggyback_Adapting_a_ECCV_2018_paper.php) | 2018 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Pseudo-task Augmentation: From Deep Multitask Learning to Intratask Sharing---and Back](https://proceedings.mlr.press/v80/meyerson18a.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Distral: Robust Multitask Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2017/hash/0abdc563a06105aee3c6136871c9f4d1-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Foundation Model Challenge for Ultrasound Image Analysis](https://arxiv.org/abs/2612.08724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FrameONE: Hierarchical Motion Modeling for Universal Multi-View Echocardiographic Keyframe Detection](https://arxiv.org/abs/2607.00748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency Switching Mechanism for Parameter-E!cient Multi-Task Learning](https://arxiv.org/abs/2603.21111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Boundaries to Semantics: Prompt-Guided Multi-Task Learning for Petrographic Thin-section Segmentation](https://arxiv.org/abs/2604.14805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Boundaries to Semantics: Prompt-Guided Multi-Task Learning for Petrographic Thin-section Segmentation](https://arxiv.org/abs/2604.14805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Images to Decisions: Assistive Computer Vision for Non-Metallic Content Estimation in Scrap Metal](https://arxiv.org/abs/2602.07062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Monolingual to Multilingual: Evaluating Mamba for ASR in South African Languages](https://arxiv.org/abs/2607.01502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Shots to Rallies to Sets: Hierarchy-Aligned Multi-Task Learning for Next-Shot Prediction in Racket Sports](https://arxiv.org/abs/2611.15529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -62,17 +63,16 @@
 | [LLaVA-Assessor: Building the Foundation LMM For Visual Quality Assessment](https://arxiv.org/abs/2609.26205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM Benchmarking via Representation Multi-task Learning](https://arxiv.org/abs/2610.05613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LogSigma at SemEval-2026 Task 3: Uncertainty-Weighted Multitask Learning for Dimensional Aspect-Based Sentiment Analysis](https://arxiv.org/abs/2603.24896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Long-Range Indirect Control-Flow Prediction in Stripped Binaries via Dual Virtual Hubs and Multi-Task Graph Learning](https://arxiv.org/abs/2609.03280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Long-Range Indirect Control-Flow Prediction in Stripped Binaries via Dual Virtual Hubs and Multi-Task Graph Learning](https://doi.org/10.1145/3830454.3846662) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LoopWAM: Closed-Loop Generalist Policy Improvement from Deployment Rollouts](https://arxiv.org/abs/2610.18873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoRA-Diffusion: Parameter-Efficient Fine-Tuning via Low-Rank Trajectory Decomposition](https://arxiv.org/abs/2608.12328) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoRaWAN-enabled multimodal wearable sensing for emotion-aware behavioural deviation detection using attention-based BiLSTM](https://doi.org/10.1038/s41598-026-81958-0) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Low-Latency Embedded Driver Monitoring System with a Multi-Task Neural Network](https://doi.org/10.1109/rage71062.2026.00010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [M2A: Synergizing Mathematical and Agentic Reasoning in Large Language Models](https://arxiv.org/abs/2605.09879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAdam: Metric-Aware Multi-Objective Adam](https://arxiv.org/abs/2606.03904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MAGE-Vein: Multi-Instance Age and Gender Estimation from Finger Vein Images](https://arxiv.org/abs/2607.20897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MAGE-Vein: Multi-Instance Age and Gender Estimation from Finger Vein Images](https://doi.org/10.1109/ijcb69177.2026.11800626) | 2026 | IEEE International Joint Conference on Biometrics (IJCB) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MAJIC: Leveraging Articulatory Motion for Speech-based Emotion Recognition](https://arxiv.org/abs/2606.18228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MDF++: Visuo-Tactile World Action Model with End-to-end Representation Learning](https://arxiv.org/abs/2611.09293) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MDL: A Unified Multi-Distribution Learner in Large-scale Industrial Recommendation through Tokenization](https://arxiv.org/abs/2602.07520) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MFFF: A Novel Hierarchical Feature Fusion Framework Integrating Multi‐Task Learning for Multi‐Sensor Fault Diagnosis Under Small Samples](https://doi.org/10.1002/qre.70536) | 2026 | Quality and Reliability Engineering International | — | — | Metadata verified | metadata_api |
 | [Mind the Gap: Bridging Behavioral Silos with LLMs in Multi-Vertical Recommendations](https://arxiv.org/abs/2606.06779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Model Merging in the Era of Large Language Models: Methods, Applications, and Future Directions](https://arxiv.org/abs/2603.09938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Topology-induced Operators Reveal Complementary Graph Representations without Training](https://arxiv.org/abs/2609.08152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TopoVST: Toward Topology-fidelitous Vessel Skeleton Tracking](https://arxiv.org/abs/2603.14909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward a Unified Statistical Theory of Multi-View Pretraining for Neural Knowledge Graph Learning](https://arxiv.org/abs/2607.26346) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward a universal foundation model for graph-structured data](https://arxiv.org/abs/2604.06391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,6 +199,7 @@
 | [Hardware-aware Graph Neural Networks prunning for embedded event-based vision](https://doi.org/10.23919/spa65537.2025.11215154) | 2025 | Signal Processing: Algorithms, Architectures, Arrangements, and Applications (SPA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improved FedProx-TinyViT Model for Low-Voltage Distribution Area Topology Identification Under Smart Meter Voltage-Related Data](https://doi.org/10.64972/dea.2025.v4i4.3942d:17-29) | 2025 | Data Engineering and Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Investigating the Effect of k-NN Preprocessing on Developing Graph Neural Networks: A Fairness-Based Perspective](https://doi.org/10.1109/iisa66859.2025.11771048) | 2025 | 16th International Conference on Information, Intelligence, Systems &amp;amp; Applications (IISA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Machine-Learned Hamiltonians for Quantum Transport Simulation of Valence Change Memories](https://doi.org/10.1109/sispad66650.2025.11186322) | 2025 | International Conference on Simulation of Semiconductor Processes and Devices (SISPAD) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Machine learning pipeline for identifying tracks of muons and hadrons at GRAPES-3 muon telescope](https://doi.org/10.22323/1.501.0410) | 2025 | Proceedings of 39th International Cosmic Ray Conference — PoS(ICRC2025) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [The Deep Learning Cosmic Ray Energy Reconstruction Pipeline for the GRAPES-3 Experiment](https://doi.org/10.22323/1.501.0383) | 2025 | Proceedings of 39th International Cosmic Ray Conference — PoS(ICRC2025) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Graph Neural Network Approach for Solving the Ranked Assignment Problem in Multi-Object Tracking](https://doi.org/10.1109/iv55156.2024.10588674) | 2024 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

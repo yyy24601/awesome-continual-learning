@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Merging Experts into One: Improving Computational Efficiency of Mixture of Experts](https://doi.org/10.18653/v1/2023.emnlp-main.907) | 2023 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multi-Head Adapter Routing for Cross-Task Generalization](https://proceedings.neurips.cc/paper_files/paper/2023/hash/b295b3a940706f431076c86b78907757-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Revisiting Weighted Aggregation in Federated Learning with Neural Networks](https://proceedings.mlr.press/v202/li23s.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Seasoning model soups for robustness to adversarial and natural distribution shifts](https://openaccess.thecvf.com/content/CVPR2023/html/Croce_Seasoning_Model_Soups_for_Robustness_to_Adversarial_and_Natural_Distribution_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models](https://proceedings.neurips.cc/paper_files/paper/2023/hash/d28077e5ff52034cd35b4aa15320caea-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -31,6 +33,7 @@
 | [Ecologically-Constrained Task Arithmetic for Multi-Taxa Bioacoustic Classifiers Without Shared Data](https://doi.org/10.21437/interspeech.2026-2629) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring the potential and limitations of Model Merging for Multi-Domain Adaptation in ASR](https://doi.org/10.21437/interspeech.2026-1969) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GimmBO: Interactive Generative Image Model Merging via Bayesian Optimization](https://doi.org/10.1145/3811293) | 2026 | ACM Transactions on Graphics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Merging the Knowledge of LLMs for Automatic Speech Recognition](https://doi.org/10.21437/interspeech.2026-2561) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LoRA-Composer: Leveraging Low-Rank Adaptation for Multi-Concept Customization in Training-Free Diffusion Models](https://doi.org/10.1109/tip.2025.3633153) | 2025 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A parameter-efficient three-branch architecture for multimodal misinformation detection with limited annotations](https://doi.org/10.1016/j.cviu.2026.104929) | 2026 | Computer Vision and Image Understanding | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Data-driven Clustering and Merging of Adapters for On-device Large Language Models](https://doi.org/10.1109/icassp55912.2026.11463502) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -195,12 +198,9 @@
 | [Mashup Learning: Faster Finetuning by Remixing Past Checkpoints](https://arxiv.org/abs/2603.10156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Memory Merge DQN: Sensitivity Weighted Target Updates for Stable Value Learning](https://arxiv.org/abs/2607.19397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MemSifter: Offloading LLM Memory Retrieval via Outcome-Driven Proxy Reasoning](https://arxiv.org/abs/2603.03379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Merge and Conquer: Instructing Multilingual Models by Adding Target Language Weights](https://arxiv.org/abs/2603.28263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Merge and Conquer: Instructing Multilingual Models by Adding Target Language Weights](https://doi.org/10.63317/4k6cgmb8djof) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MergeHEIR: Mitigating Multimodal Hallucinations as the Tax of Model Merging](https://arxiv.org/abs/2609.32422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MergePipe: A Budget-Aware Parameter Management System for Scalable LLM Merging](https://arxiv.org/abs/2602.13273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MergeRec: Model Merging for Data-Isolated Cross-Domain Sequential Recommendation](https://doi.org/10.1145/3770854.3780264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MergeSE: Post-Hoc Model Merging for Software Engineering Tasks without Retraining](https://doi.org/10.1145/3832783.3834630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MergeSE: Post-Hoc Model Merging for Software Engineering Tasks without Retraining](https://doi.org/10.1145/3832783.3834630) | 2026 | Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MergeSurv: Merging-Based Continual Learning for Survival Analysis on Whole-Slide Images](https://arxiv.org/abs/2607.04747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merge++: Universal Merge Refinement Through Data-Free Checkpoint Inversion](https://arxiv.org/abs/2609.22886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Merging Beyond: Streaming LLM Updates via Activation-Guided Rotations](https://arxiv.org/abs/2602.03237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Merging Large Language Models and Battery Physics for User-Aware Electric Vehicle Driving Management](https://arxiv.org/abs/2609.27050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

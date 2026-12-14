@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Compression Technique Interactions in Small Language Models: A Factorial Ablation Study](https://arxiv.org/abs/2611.00464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compression Through a Context Lens: Evaluating Adaptation, Quantization, and Distillation in Arabic Legal LLMs](https://arxiv.org/abs/2611.07988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Concatenated Matrix SVD: Compression Bounds, Incremental Approximation, and Error-Constrained Clustering](https://arxiv.org/abs/2601.11626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ConQUESTA: Topology-Aware Post-Training Structural Pruning of Quantum Neural Networks](https://arxiv.org/abs/2610.23415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Consistently Informative Soft-Label Temperature for Knowledge Distillation](https://arxiv.org/abs/2605.20357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constrained Dynamic Gaussian Splatting](https://arxiv.org/abs/2602.03538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Constraint-Driven Model Optimization: An Industry Framework for Selecting Compression and Acceleration Techniques in Modern Machine Learning Systems](https://arxiv.org/abs/2607.13735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Empirical Validation of the Golden Topological Optimizer (GTO): Reproducible Benchmarks in Computer Vision and Autoregressive Language Modeling Across Multi-Scale Architectures](https://doi.org/10.5281/zenodo.24431675) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Empowering Compact LLMs with Fusion of Layer-wise Exits for Recommendation](https://arxiv.org/abs/2608.17316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [End-to-End Voice Intent Recognition for Spontaneous Human-Drone Interaction with Naive Users](https://doi.org/10.1109/ro-man72286.2026.11714651) | 2026 | IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ENEC: A Lossless AI Model Compression Method Enabling Fast Inference on Ascend NPUs](https://doi.org/10.1109/isca66397.2026.00100) | 2026 | ACM/IEEE 53rd Annual International Symposium on Computer Architecture (ISCA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Energy-Aware Ensemble Learning for Coffee Leaf Disease Classification](https://doi.org/10.1109/ccnc65079.2026.11366365) | 2026 | IEEE 23rd Consumer Communications &amp;amp;amp; Networking Conference (CCNC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Energy-Efficient Plant Monitoring via Knowledge Distillation](https://arxiv.org/abs/2604.27178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Energy estimates of open-weight large language models across stated food weights: a dose-response evaluation](https://arxiv.org/abs/2611.25976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

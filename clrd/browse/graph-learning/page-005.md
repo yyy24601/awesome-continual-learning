@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DeepNC: A Fast GNN-based Pre-Verification Surrogate for TSN Configuration](https://arxiv.org/abs/2607.24398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Neural Sheaf Diffusion](https://arxiv.org/abs/2605.19021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Reinforcement Learning on Item-Compatibility Graphs for One-Dimensional Bin Packing](https://arxiv.org/abs/2609.25397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepStage: Learning Autonomous Defense Policies Against Multi-Stage APT Campaigns](https://doi.org/10.1109/csr69374.2026.11759781) | 2026 | IEEE International Conference on Cyber Security and Resilience (CSR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DeepXplain: XAI-Guided Autonomous Defense Against Multi-Stage APT Campaigns](https://arxiv.org/abs/2603.21296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Extracting roof geometrical components from bimodal datasets using deformable convolutions and graph neural networks](https://doi.org/10.1080/17538947.2026.2776725) | 2026 | International Journal of Digital Earth | — | — | Metadata verified | metadata_api |
 | [Extremely Fast and Compact Binary Graph Representations via Randomized Operator Sketching](https://arxiv.org/abs/2609.32641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Factored Sparse Approximate Inverse Preconditioning via Spectral Optimization](https://arxiv.org/abs/2606.22742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FairGU: Fairness-aware Graph Unlearning in Social Networks](https://arxiv.org/abs/2601.09469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fairness-Aware Network Embeddings: Methods, Applications, and Challenges](https://arxiv.org/abs/2608.19381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

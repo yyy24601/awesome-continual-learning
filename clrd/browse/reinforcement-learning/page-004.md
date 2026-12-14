@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AdNanny: One Reasoning LLM for All Offline Ads Recommendation Tasks](https://arxiv.org/abs/2602.01563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A DQN-based model for intelligent network selection in heterogeneous wireless systems](https://arxiv.org/abs/2601.04978) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Advanced Manufacturing with Renewable and Bio-based Materials: AI/ML workflows and Process Optimization](https://arxiv.org/abs/2601.10382) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Advances and Frontiers of LLM-based Issue Resolution in Software Engineering: A Comprehensive Survey](https://arxiv.org/abs/2601.11655) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Advances in GRPO for Generation Models: A Survey](https://arxiv.org/abs/2603.06623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Advancing General-Purpose Reasoning Models with Modular Gradient Surgery](https://arxiv.org/abs/2602.02301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Advancing Medical Imaging and AI: The Siemens Healthineers AI Center and FAU Partnership](https://doi.org/10.1007/978-3-032-43539-2_17) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
+| [Advancing Quantum Reinforcement Learning with Differentiable Quantum Architecture Search and Adaptive Non-local Observables](https://arxiv.org/abs/2611.19182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Advancing Smart and Sustainable Utilities with AI at the Pattern Recognition Lab](https://doi.org/10.1007/978-3-032-43539-2_14) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
 | [Advantage-based Temporal Attack in Reinforcement Learning](https://arxiv.org/abs/2602.19582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Instance Generation and Robust Training for Neural Combinatorial Optimization with Multiple Objectives](https://arxiv.org/abs/2601.01665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Reward Auditing for Active Detection and Mitigation of Reward Hacking](https://arxiv.org/abs/2602.01750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Bookkeeping Is Not Judgement: EJBench, an Engineering Judgement Benchmark Built from a Conjugate Heat Transfer Design Campaign](https://arxiv.org/abs/2611.21707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting deep Reinforcement Learning using pretraining with Logical Options](https://arxiv.org/abs/2603.06565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting LLM Reasoning via Human-Inspired Reward Shaping](https://arxiv.org/abs/2602.04265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boosting Maximum Entropy Reinforcement Learning via One-Step Flow Matching](https://arxiv.org/abs/2602.01606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bootstrapping Exploration with Group-Level Natural Language Feedback in Reinforcement Learning](https://arxiv.org/abs/2603.04597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boundary-Aware NL2SQL: Integrating Reliability through Hybrid Reward and Data Synthesis](https://arxiv.org/abs/2601.10318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Boundary-Aware Set Control for Hierarchical Reinforcement Learning in Flock Herding](https://doi.org/10.1007/978-3-032-46902-1_14) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
-| [BRAIN: Bayesian Reasoning via Active Inference for Agentic and Embodied Intelligence in Mobile Networks](https://arxiv.org/abs/2602.14033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BranPO: Scalable Contrastive Branch Sampling for Long-Horizon Agentic Reinforcement Learning](https://arxiv.org/abs/2602.03719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Breaking Task Impasses Quickly: Adaptive Neuro-Symbolic Learning for Open-World Robotics](https://arxiv.org/abs/2601.16985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Breaking the Grid: Distance-Guided Reinforcement Learning in Large Discrete Action Spaces](https://arxiv.org/abs/2602.08616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BRIDGE: Bridging Reasoning In Distillation Gap Elimination via Structure-Aware Masking](https://arxiv.org/abs/2602.17686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

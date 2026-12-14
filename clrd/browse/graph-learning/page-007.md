@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Graph-Based RL for Sequential Rendezvous Planning with Multiple Patrolling USVs](https://arxiv.org/abs/2611.12205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraphBEAT: Graph-based Bucketized Event Aggregation Over Time for Early Risk Stratification of Gastrointestinal Cancers](https://arxiv.org/abs/2610.22014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Cascades: Contagion-Based Mesoscopic Rewiring for Structure-Aware Graph Machine Learning](https://arxiv.org/abs/2606.05046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Classification via Network Usable Information: From Representation Evaluation to Structure Selection](https://arxiv.org/abs/2607.03587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Computation Meets Circuit Algebra: A Task-Aligned Analysis of Graph Neural Networks for Electronic Design Automation](https://arxiv.org/abs/2605.08291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Implicit Neural Representation for Multiuser Continuous Aperture Array Beamforming](https://arxiv.org/abs/2603.16053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Implicit Regularization of Mini-Batch Training in Graph Neural Networks](https://arxiv.org/abs/2605.22480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Implicit Virtual Leader: Decentralized Vision-Only Relative Pose Estimation for Multi-Robot Formations](https://arxiv.org/abs/2607.15708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improved large-scale graph learning through ridge spectral sparsification](https://arxiv.org/abs/2604.20078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improved Learning of Molecular Energetics Through an Electron-Wise Joint Charge Density and Energy Objective](https://arxiv.org/abs/2609.32858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

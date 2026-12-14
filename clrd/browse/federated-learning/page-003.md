@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedSADF: Discriminative Semantic Anchor Driven Personalized Federated Learning](https://doi.org/10.1016/j.eswa.2026.135471) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
 | [FedTVD: Balancing Data Quality and Quantity for Robust Federated Learning](https://doi.org/10.1016/j.future.2025.108177) | 2026 | Future Generation Computer Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Data Heterogeneity to Convergence: A Data-Centric Review of Federated Learning](https://doi.org/10.1016/j.neucom.2026.135005) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Function-Space ADMM for Decentralized Federated Learning: A Control Theoretic Perspective](https://doi.org/10.1109/jiot.2026.3690200) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Byzantine-Robust Federated Representation Learning](https://arxiv.org/abs/2609.36660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Byzantine-Robust Muon: Resilient Momentum Orthogonalization for Distributed Learning](https://arxiv.org/abs/2611.13137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [C2FL: Clustered Continual Federated Learning under Spatial and Temporal Drift](https://arxiv.org/abs/2606.18003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CA-AFP: Cluster-Aware Adaptive Federated Pruning](https://arxiv.org/abs/2603.01739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

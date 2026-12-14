@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Exploring new directions in enhancing the ACTS parameter optimization suite](https://arxiv.org/abs/2608.14714) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring the Potential of Multi-objective Optimization for Single-task Model Learning](https://arxiv.org/abs/2611.37884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong](https://arxiv.org/abs/2612.17272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fairness vs Performance: Characterizing the Pareto Frontier of Algorithmic Decision Systems](https://doi.org/10.1145/3805689.3812302) | 2026 | Proceedings of the  ACM Conference on Fairness, Accountability, and Transparency | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FAQNAS: FLOPs-aware Hybrid Quantum Neural Architecture Search using Genetic Algorithm](https://doi.org/10.23919/date69613.2026.11539209) | 2026 | Design, Automation &amp;amp;amp; Test in Europe Conference (DATE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -144,9 +146,7 @@
 | [LoopWeaver: Weaving Feedback Loops into Hierarchical Generation under Constraints](https://arxiv.org/abs/2603.04996) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Loss Landscape Geometry of Partial Differential Equation Emulators: Or, Symmetry Learning via Gradient Alignment](https://arxiv.org/abs/2601.20172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lost in Refusal: How Far Can Guard-Measured Safety Drift Be Trusted After Benign Multilingual Fine-Tuning?](https://arxiv.org/abs/2611.39414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Low-altitude Multi-UAV-assisted Data Collection and Semantic Forwarding for Post-Disaster Relief](https://arxiv.org/abs/2601.16146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Rank Adapters Initialization via Gradient Surgery for Continual Learning](https://arxiv.org/abs/2605.12752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LURE: Latent Space Unblocking for Multi-Concept Reawakening in Diffusion Models](https://arxiv.org/abs/2601.14330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lyapunov Stability of Stochastic Vector Optimization: Theory and Numerical Implementation](https://doi.org/10.1007/s10957-026-03171-3) | 2026 | Journal of Optimization Theory and Applications | — | — | Metadata verified | metadata_api |
 | [Machine-Learning-Assisted Geometry Optimization of Variable-Speed Scroll Compressors with Vapor Injection for Low-GWP Refrigerants](https://doi.org/10.5703/1288284318868) | 2026 | Purdue e-Pubs (Purdue University System) | — | — | Metadata verified | metadata_api |
 | [Machine Learning-Driven Prediction and Multi-objective Optimization of Mechanical Behaviour in Flax Fiber Reinforced Aluminium 6082 Natural Fiber Metal Laminates](https://doi.org/10.1007/s40033-026-01101-1) | 2026 | Journal of The Institution of Engineers (India) Series D | — | — | Metadata verified | metadata_api |
@@ -157,7 +157,7 @@
 | [Measuring and Improving Transfer of Neural Surrogates for Vehicle Aerodynamics](https://arxiv.org/abs/2611.24843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MERCI Cards: An LLM Evaluation and Deployment Framework for High-Stakes Domains](https://arxiv.org/abs/2610.04430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MESD: A Risk-Sensitive Metric for Explanation Fairness Across Intersectional Subgroups](https://arxiv.org/abs/2603.13452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Meta-Black-Box Optimization with Ensemble Surrogate Modeling for Robustness-Accuracy Trade-off within SAEA](https://arxiv.org/abs/2606.00862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Meta-Black-Box Optimization with Ensemble Surrogate Modeling for Robustness-Accuracy Trade-off within SAEA](https://doi.org/10.1016/j.swevo.2026.102425) | 2026 | Swarm and Evolutionary Computation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Micro-Swarm Locomotion Optimization in Dynamic Flow using Multi-Objective Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2605.25025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MileStone: A Multi-Objective Compiler Phase Ordering Framework for Graph-based IR-Level Optimization](https://arxiv.org/abs/2605.23435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimal branching and fusion morphogenesis approaches biological multi-objective optimality](https://arxiv.org/abs/2601.03877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

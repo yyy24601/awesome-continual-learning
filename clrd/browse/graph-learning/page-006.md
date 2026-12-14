@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FairGU: Fairness-aware Graph Unlearning in Social Networks](https://arxiv.org/abs/2601.09469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fairness-Aware Network Embeddings: Methods, Applications, and Challenges](https://arxiv.org/abs/2608.19381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FairProp: Fair Node Representation Learning via Differentiable Propagation Layers](https://arxiv.org/abs/2610.06484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Faithful, Sufficient and Understandable: Rethinking Graph Counterfactual Explanations via Discrete Diffusion Inversion](https://arxiv.org/abs/2608.12083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fake News Detection in Social Media Using Graph Neural Networks and Reinforcement Learning](https://doi.org/10.20944/preprints202612.1072.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Graph-based learning of nanopore translocation event signals](https://doi.org/10.1039/d6nr01686c) | 2026 | Nanoscale | — | — | Metadata verified | metadata_api |
 | [Graph-Based Meshfree Multi-scale Coarse Space Approximation for Two-Level Schwarz Methods](https://arxiv.org/abs/2603.26149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Based Recognition of Simulated Train-Driver States From Facial and Upper-Body Keypoints](https://arxiv.org/abs/2610.07083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph-Based RL for Sequential Rendezvous Planning with Multiple Patrolling USVs](https://arxiv.org/abs/2611.12205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraphBEAT: Graph-based Bucketized Event Aggregation Over Time for Early Risk Stratification of Gastrointestinal Cancers](https://arxiv.org/abs/2610.22014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

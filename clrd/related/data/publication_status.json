@@ -1,12 +1,12 @@
 {
   "application": {
-    "index_matches": 5989,
+    "index_matches": 6100,
     "official_matches": 4711,
     "existing_venue_conflict": 44,
     "anchor_with_identity_flag_retained": 4
   },
   "arxiv_journal_ref_hints": 2786,
-  "evidence_titles": 10444,
+  "evidence_titles": 10554,
   "note": "Official proceedings evidence and exact-title/year DBLP or Crossref index evidence are distinct. Conflicts retained; no-match is not evidence of non-publication.",
   "source_attempts_this_run": 3,
   "sources": {
@@ -495,18 +495,18 @@
       "year": 2024
     }
   },
-  "utc": "2026-12-14T13:31:43.307394+00:00",
+  "utc": "2026-12-14T14:19:21.133066+00:00",
   "long_recovery": {
-    "utc": "2026-12-14T13:31:41.407394+00:00",
+    "utc": "2026-12-14T14:19:19.193508+00:00",
     "counts": {
-      "titles_attempted": 520,
-      "Crossref_requests": 520,
-      "retry": 414,
-      "matched": 106
+      "titles_attempted": 641,
+      "Crossref_requests": 641,
+      "matched": 110,
+      "retry": 531
     },
     "disabled_providers": [
       "DBLP"
     ],
-    "eligible_title_groups": 37311
+    "eligible_title_groups": 37205
   }
 }

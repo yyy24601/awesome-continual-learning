@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Super Agents and Confounders: Influence of surrounding agents on vehicle trajectory prediction](https://doi.org/10.1109/iros61738.2026.11777389) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Embracing the Power of Known Class Bias in Open Set Recognition From a Reconstruction Perspective](https://doi.org/10.1109/tip.2025.3644791) | 2025 | IEEE Transactions on Image Processing | A | — | Metadata verified | metadata_api |
 | [Learning Subgraph-Based Normality for Interpretable Graph-Level Anomaly Detection](https://doi.org/10.1109/tifs.2025.3647221) | 2025 | IEEE Transactions on Information Forensics and Security | A | — | Metadata verified | metadata_api |
 | [Semantic Covert Communication: Concealing Sensitive Image Information via Covertness-Oriented Artificial Noise](https://doi.org/10.1109/jsac.2025.3648706) | 2025 | IEEE Journal on Selected Areas in Communications | A | — | Metadata verified | metadata_api |
 | [Controllable Singing Style Conversion with Boundary-Aware Information Bottleneck](https://doi.org/10.1109/ijcnn69854.2026.11729582) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +201,6 @@
 | [Learning Physically Meaningful and Actionable Key Geometries via Multimodal Information Bottlenecks for Molecule--Surface System Discovery](https://arxiv.org/abs/2611.35504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lessons from Skill Development Programs -- Livelihood College of Dhamtari](https://doi.org/10.1007/978-3-031-80829-6_13) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LightSplit: Practical Privacy-Preserving Split Learning via Orthogonal Projections (Full Version)](https://arxiv.org/abs/2605.13265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Linguistic Bias Mitigation for Spoofing Detection via Gradient Reversal and A Variational Information Bottleneck](https://arxiv.org/abs/2606.31411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM as Graph Kernel: Rethinking Message Passing on Text-Rich Graphs](https://arxiv.org/abs/2603.14937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Global Games and Network Common Learning](https://arxiv.org/abs/2607.28821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lost in the Prompt Order: Revealing the Limitations of Causal Attention in Language Models](https://arxiv.org/abs/2601.14152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mask World Model: Predicting What Matters for Robust Robot Policy Learning](https://arxiv.org/abs/2604.19683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

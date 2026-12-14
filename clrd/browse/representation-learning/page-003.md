@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Atoms of Thought: Universal EEG Representation Learning with Microstates](https://doi.org/10.1145/3746270.3760230) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Transport Geometry of Benign Overfitting](https://arxiv.org/abs/2604.08625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attention-based PCA](https://arxiv.org/abs/2605.18315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attention mechanisms in neural networks](https://arxiv.org/abs/2601.03329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Attribution-Driven Explainable Intrusion Detection with Encoder-Based Large Language Models](https://doi.org/10.1109/southeastcon63549.2026.11476386) | 2026 | SoutheastCon | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Attribution-Guided Shared-Private Decoupling for Noise-Reduced Audio-Visual Representation Learning](https://arxiv.org/abs/2611.19236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Tumor Aware DenseNet Swin Hybrid Learning with Boosted and Hierarchical Feature Spaces for Large-Scale Brain MRI Classification](https://arxiv.org/abs/2601.18330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Two-Stage Multitask Vision-Language Framework for Explainable Crop Disease Visual Question Answering](https://arxiv.org/abs/2601.05143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Framework of Hyperbolic Graph Representation Learning Methods](https://arxiv.org/abs/2604.28070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AURORA: Contextual Orthogonalization for Geometric Representation Learning in Healthcare Foundation Models](https://arxiv.org/abs/2605.17765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Auto-Augmentation Contrastive Learning for Wearable-based Human Activity Recognition](https://arxiv.org/abs/2602.02542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Continuous Latent Diffusion Language Model](https://arxiv.org/abs/2605.06548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Continuous Limits of Coupled Flows in Representation Learning](https://arxiv.org/abs/2604.16801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contrast encodes inductive bias: separating slow noise from dynamics in predictive representation learning](https://arxiv.org/abs/2606.07770) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ContrAst: Factorized Representation Learning for Multimodal Astronomical Data](https://arxiv.org/abs/2612.04532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive and Multi-Task Learning on Noisy Brain Signals with Nonlinear Dynamical Signatures](https://arxiv.org/abs/2601.08549) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Bootstrap Representation Learning for Label-Efficient Agricultural Image Classification](https://arxiv.org/abs/2611.15610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Continual Learning for Model Adaptability in Internet of Things](https://arxiv.org/abs/2602.04881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive latent representation learning with denoising score matching](https://arxiv.org/abs/2611.18469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Learning for Privacy Enhancements in Industrial Internet of Things](https://arxiv.org/abs/2602.00515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contrastive Metric Learning for Point Cloud Segmentation in Highly Granular Detectors](https://doi.org/10.1103/tsc6-gn3r) | 2026 | PRX Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Control-centric Representation Learning using Action-free Datasets with Distinct Policies](https://arxiv.org/abs/2612.09957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

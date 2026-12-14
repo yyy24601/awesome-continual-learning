@@ -8,23 +8,23 @@ Browse paper titles, years, venue labels, provisional CCF/ICORE ranks and source
 
 | Topic | Records | Ranked | Formal venue unconfirmed* |
 |---|---:|---:|---:|
-| [Continual Learning](clrd/README.md) | 8,994 | 2,186 | 6,375 |
+| [Continual Learning](clrd/README.md) | 8,994 | 2,195 | 6,362 |
 
 ## RRL
 
 | Topic | Records | Ranked | Formal venue unconfirmed* |
 |---|---:|---:|---:|
-| [Multi Task Learning](multi-task-learning/README.md) | 1,885 | 272 | 1,514 |
+| [Multi Task Learning](multi-task-learning/README.md) | 1,885 | 273 | 1,511 |
 | [Few Shot Learning](few-shot-learning/README.md) | 1,851 | 531 | 988 |
-| [Transfer Learning](transfer-learning/README.md) | 2,282 | 240 | 1,776 |
+| [Transfer Learning](transfer-learning/README.md) | 2,282 | 241 | 1,768 |
 | [Meta Learning](meta-learning/README.md) | 1,980 | 477 | 1,179 |
-| [Domain Adaptation](domain-adaptation/README.md) | 2,871 | 345 | 2,324 |
-| [Federated Learning](federated-learning/README.md) | 3,665 | 418 | 2,933 |
-| [Online Learning](online-learning/README.md) | 2,143 | 258 | 1,732 |
-| [Self Supervised Learning](self-supervised-learning/README.md) | 2,696 | 401 | 2,123 |
-| [Reinforcement Learning](reinforcement-learning/README.md) | 2,804 | 536 | 1,977 |
-| [Graph Learning](graph-learning/README.md) | 2,809 | 309 | 2,187 |
-| [Domain Generalization](domain-generalization/README.md) | 1,862 | 277 | 1,479 |
+| [Domain Adaptation](domain-adaptation/README.md) | 2,871 | 353 | 2,315 |
+| [Federated Learning](federated-learning/README.md) | 3,665 | 419 | 2,930 |
+| [Online Learning](online-learning/README.md) | 2,143 | 258 | 1,731 |
+| [Self Supervised Learning](self-supervised-learning/README.md) | 2,696 | 408 | 2,108 |
+| [Reinforcement Learning](reinforcement-learning/README.md) | 2,804 | 545 | 1,962 |
+| [Graph Learning](graph-learning/README.md) | 2,809 | 311 | 2,181 |
+| [Domain Generalization](domain-generalization/README.md) | 1,862 | 280 | 1,475 |
 
 ## Mechanism
 
@@ -35,15 +35,15 @@ Browse paper titles, years, venue labels, provisional CCF/ICORE ranks and source
 | [Metric Learning](metric-learning/README.md) | 425 | 154 | 189 |
 | [Prototype Learning](prototype-learning/README.md) | 1,058 | 366 | 553 |
 | [Expert Routing](expert-routing/README.md) | 2,118 | 356 | 1,504 |
-| [Model Compression](model-compression/README.md) | 1,623 | 188 | 1,281 |
-| [Uncertainty Estimation](uncertainty-estimation/README.md) | 1,914 | 162 | 1,556 |
+| [Model Compression](model-compression/README.md) | 1,623 | 192 | 1,272 |
+| [Uncertainty Estimation](uncertainty-estimation/README.md) | 1,914 | 163 | 1,553 |
 | [Representation Similarity](representation-similarity/README.md) | 1,127 | 265 | 639 |
-| [Gradient Conflict](gradient-conflict/README.md) | 1,575 | 175 | 1,242 |
-| [Distribution Alignment](distribution-alignment/README.md) | 2,077 | 226 | 1,729 |
+| [Gradient Conflict](gradient-conflict/README.md) | 1,575 | 177 | 1,239 |
+| [Distribution Alignment](distribution-alignment/README.md) | 2,077 | 227 | 1,725 |
 | [Covariance Estimation](covariance-estimation/README.md) | 791 | 45 | 668 |
-| [Model Merging](model-merging/README.md) | 1,244 | 236 | 980 |
-| [Bayesian Learning](bayesian-learning/README.md) | 1,360 | 190 | 1,058 |
-| [Information Theory](information-theory/README.md) | 1,306 | 227 | 990 |
-| [Representation Learning](representation-learning/README.md) | 1,997 | 260 | 1,546 |
+| [Model Merging](model-merging/README.md) | 1,244 | 239 | 973 |
+| [Bayesian Learning](bayesian-learning/README.md) | 1,360 | 190 | 1,056 |
+| [Information Theory](information-theory/README.md) | 1,306 | 229 | 987 |
+| [Representation Learning](representation-learning/README.md) | 1,997 | 268 | 1,536 |
 
 *Includes unknown, arXiv-only and disputed labels. Other venue labels may still be unverified. Year uses confirmed publication year when available, otherwise the original record year; the venue-evidence column distinguishes official proceedings from provisional labels. See source metadata for evidence. CCF and ICORE ranks are 2026 third-party transcription matches, not independently verified official ranks.

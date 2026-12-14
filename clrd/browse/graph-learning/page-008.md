@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Improved large-scale graph learning through ridge spectral sparsification](https://arxiv.org/abs/2604.20078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improved Learning of Molecular Energetics Through an Electron-Wise Joint Charge Density and Energy Objective](https://arxiv.org/abs/2609.32858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving and Learning to Guide Heuristics for 2-Edge-Connectivity Augmentation: Efficient, Lightweight, and Generalizable](https://doi.org/10.1109/access.2026.3758417) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving fine-grained expressivity of graph neural networks](https://arxiv.org/abs/2611.20020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Human-Robot Teamwork in Urban Search and Rescue Through Episodic Memory of Prior Collaboration](https://doi.org/10.1109/ro-man72286.2026.11714607) | 2026 | IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -156,12 +158,10 @@
 | [LimeTree: Linear-Memory Graph Neural Networks over Tree-Graphs for Resource-Efficient Language Modeling and Context Extrapolation](https://arxiv.org/abs/2611.30934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Limit Analysis of Graph Neural Networks with Wireless Conflict Graphs](https://arxiv.org/abs/2606.03794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linear-Scaling Quantum Transport from Machine-Learning Density Functional Theory Hamiltonians](https://arxiv.org/abs/2609.37058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LineMVGNN: Anti-Money Laundering with Line-Graph-Assisted Multi-View Graph Neural Networks](https://doi.org/10.3390/ai6040069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linking information entropy to atomistic thermodynamics by dynamically coarse-graining graph latent representations](https://arxiv.org/abs/2611.39626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LINK: Lightweight and Inductive Node-to-Node Propagation Rule Learning for Traffic Kriging](https://arxiv.org/abs/2611.20521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LION: A Clifford Neural Paradigm for Multimodal-Attributed Graph Learning](https://arxiv.org/abs/2601.21453) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [LION: A Clifford Neural Paradigm for Multimodal-Attributed Graph Learning](https://arxiv.org/abs/2608.24795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [LLM as Clinical Graph Structure Refiner: Enhancing Representation Learning in EEG Seizure Diagnosis](https://arxiv.org/abs/2604.28178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM as Graph Kernel: Rethinking Message Passing on Text-Rich Graphs](https://arxiv.org/abs/2603.14937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM-Driven Cross-Paradigm Design for Quantum Optimal Control](https://arxiv.org/abs/2607.17498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM-Enhanced Heterogeneous Graph Learning with Business Semantics for Financial Fraud Detection](https://arxiv.org/abs/2610.35298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -180,7 +180,7 @@
 | [Logical Grammar Induction via Graph Kolmogorov Complexity: A Neuro-Symbolic Framework for Self-Healing Clinical Data Integrity](https://arxiv.org/abs/2605.15242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Logic Gate Graph Neural Networks with Exact Count-Preserving Rules](https://arxiv.org/abs/2612.02147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Long-Horizon Wireless Link Scheduling with State-Augmented Graph Neural Networks](https://arxiv.org/abs/2607.18480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Long-Range Indirect Control-Flow Prediction in Stripped Binaries via Dual Virtual Hubs and Multi-Task Graph Learning](https://arxiv.org/abs/2609.03280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Long-Range Indirect Control-Flow Prediction in Stripped Binaries via Dual Virtual Hubs and Multi-Task Graph Learning](https://doi.org/10.1145/3830454.3846662) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LoRAP: Low-Rank Aggregation Prompting for Quantized Graph Neural Networks Training](https://arxiv.org/abs/2601.15079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LoReC: Rethinking Large Language Models for Graph Data Analysis](https://arxiv.org/abs/2604.17897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lost in Aggregation: On a Fundamental Expressivity Limit of Message-Passing Graph Neural Networks](https://arxiv.org/abs/2603.14846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,7 +191,6 @@
 | [LSA: A Long-Short-term Aspect Interest Transformer for Aspect-Based Recommendation](https://arxiv.org/abs/2603.21243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lyapunov Stable Graph Neural Flow](https://arxiv.org/abs/2603.12557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [M2G-LLM: Enhancing Clinical Prediction via Multimodal Graph Reasoning and LLM Context Injection](https://arxiv.org/abs/2609.21164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine-Learned Hamiltonians for Quantum Transport Simulation of Valence Change Memories](https://doi.org/10.1109/sispad66650.2025.11186322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning and Deep Learning in Quantum Materials: Symmetry, Topology, and the Rise of Altermagnets](https://arxiv.org/abs/2604.15985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine learning and high accuracy: Neural preconditioners for computational gravity](https://arxiv.org/abs/2611.16106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning-Enhanced Tabu Search for Tactical Wireless Network Design](https://arxiv.org/abs/2608.28627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Machine-State Embeddings as an Operational Coordinate System for Accelerator Operation](https://doi.org/10.1103/d1b7-qdcm) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MacroNet minimal source release](https://doi.org/10.5281/zenodo.24965024) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [MAEM: Mitigating Recency Bias via a Replay-Free, Capacity-Controlled Dynamic Mixture of Experts for Class-Incremental Graph Learning](https://arxiv.org/abs/2610.20238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MAGE: Meta-path Adaptive Graph Evidence for Transferable Multimodal Graph Learning](https://arxiv.org/abs/2611.20449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BiTA: Bidirectional Gated Recurrent Unit-Transformer Aggregator in a Temporal Graph Network Framework for Alert Prediction in Computer Networks](https://arxiv.org/abs/2604.22781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Blackknife: Query-Free Black-Box Rewiring Attacks on Heterogeneous Graph Neural Networks](https://arxiv.org/abs/2606.29240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Blocked Gibbs meets Diffusion Transformers: Unsupervised Learning for Constraint Optimization](https://arxiv.org/abs/2605.25129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BoostFGL: Boosting Fairness in Federated Graph Learning](https://arxiv.org/abs/2601.16496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BOOST-RPF: Boosted Sequential Trees for Radial Power Flow](https://arxiv.org/abs/2603.21977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Deep Bundle Adjustment](https://arxiv.org/abs/2611.18256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Graph-Language Fusion for Structure-Aware Code Generation](https://doi.org/10.1145/3793655.3793724) | 2026 | Proceedings of the  IEEE/ACM Third International Conference on AI Foundation Models and Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep-Learning-Accelerated Dopant Selection for High-k HfO2 Dielectrics: A Disorder-Resolved Study of Y, Si and Al](https://arxiv.org/abs/2608.11725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeepNC: A Fast GNN-based Pre-Verification Surrogate for TSN Configuration](https://arxiv.org/abs/2607.24398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Neural Sheaf Diffusion](https://arxiv.org/abs/2605.19021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

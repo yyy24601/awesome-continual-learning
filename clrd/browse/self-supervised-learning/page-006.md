@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Far from the Crowd: Scalable Self-Supervised Learning via Geographic Isolation](https://arxiv.org/abs/2608.19766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FAST3DIS: Feed-forward Anchored Scene Transformer for 3D Instance Segmentation](https://arxiv.org/abs/2603.25993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast Neural Combinatorial Optimization via Parallel Oracles](https://arxiv.org/abs/2611.35767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast Rates for Semi-Supervised Learning via Data-Augmentation Graph Regularization](https://arxiv.org/abs/2607.07513) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FATE: Frame-Level Audio-Visual Temporal Embedding](https://arxiv.org/abs/2608.01310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FeaTok: Feature-Loss Tokenization for Image Generation](https://arxiv.org/abs/2610.22060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feature-level Site Leakage Reduction for Cross-Hospital Chest X-ray Transfer via Self-Supervised Learning](https://arxiv.org/abs/2604.00263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature Lottery? A Bifurcation Theory of Concept Emergence](https://arxiv.org/abs/2605.24057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedCRF: A Federated Cross-domain Recommendation Method with Semantic-driven Deep Knowledge Fusion](https://doi.org/10.1016/j.ipm.2026.104827) | 2026 | Information Processing &amp;amp; Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Learning and Unlearning for Recommendation with Personalized Data Sharing](https://arxiv.org/abs/2603.11610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [IRIS: Implicit Rendering Matters for Pose-Free Novel View Synthesis](https://doi.org/10.1145/3767308.3835537) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IRMA: Irregular Multivariate Time Series Forecasting and Classification with Transformers](https://arxiv.org/abs/2612.07212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is Domain Adaptation Always Helpful? A Frozen-Backbone Study of Cross-Domain Sentiment Transfer](https://arxiv.org/abs/2607.05937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Isotropy-Optimized Contrastive Learning for Semantic Course Recommendation](https://arxiv.org/abs/2601.11427) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is Semantics Enough for Speech Mean Opinion Score Prediction?](https://arxiv.org/abs/2609.03283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is Spectral Self-Supervised Learning a Minimax Optimal Method of Density Ratio Estimation?](https://arxiv.org/abs/2610.31603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ITGPT: Generative Pretraining on Irregular Timeseries](https://arxiv.org/abs/2605.16069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ITO: Multi-View Alignment and Training-Time Fusion for Image-Text Pretraining](https://arxiv.org/abs/2603.02767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [J3PA: A Predictive Approach to Self-Supervised 3D Representation Learning on Point Clouds](https://arxiv.org/abs/2611.35165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Jailbreak Detection on Large Language Models via Contrastive Prototype Structures](https://arxiv.org/abs/2611.24936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

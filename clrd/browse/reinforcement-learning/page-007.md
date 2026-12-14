@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Explainable Reinforcement Learning for Autonomous Cyber Defense in Industrial IOT](https://doi.org/10.5281/zenodo.25089642) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [ExpLang: Improved Exploration and Exploitation in LLM Reasoning with On-Policy Thinking Language Selection](https://arxiv.org/abs/2602.21887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explicit Credit Assignment through Local Rewards and Dependence Graphs in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2601.21523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploration of Reinforcement Learning in Generative Recommendation Models](https://arxiv.org/abs/2611.19742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploration Through Introspection: A Self-Aware Reward Model](https://arxiv.org/abs/2601.03389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploratory Randomization for Discrete-Time Risk-Sensitive Benchmarked Investment Management with Reinforcement Learning](https://arxiv.org/abs/2603.00738) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explore with Long-term Memory: A Benchmark and Multimodal LLM-based Reinforcement Learning Framework for Embodied Exploration](https://arxiv.org/abs/2601.10744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring the holographic entropy cone via reinforcement learning](https://doi.org/10.1007/jhep06(2026)267) | 2026 | Journal of High Energy Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Exploring Weaknesses in Function Call Models via Reinforcement Learning: An Adversarial Data Augmentation Approach](https://arxiv.org/abs/2601.19122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exposure-Aware Informative Path Planning Using Deep Reinforcement Learning](https://arxiv.org/abs/2611.26302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ExRL: Sample-Efficient Online Adaptation of Long-Chunk Policies via Execution Length Control](https://arxiv.org/abs/2611.13482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Extending Puzzle for Mixture-of-Experts Reasoning Models with Application to GPT-OSS Acceleration](https://arxiv.org/abs/2602.11937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Human Supervision as an Information Bottleneck: A Unified Theory of Error Floors in Human-Guided Learning](https://doi.org/10.1109/cai68641.2026.11536549) | 2026 | IEEE Conference on Artificial Intelligence (CAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Human-to-Robot Interaction: Learning from Video Demonstration for Robot Imitation](https://arxiv.org/abs/2602.19184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HuMI: Humanoid Whole-Body Manipulation from Humanoid-Free Demonstrations](https://arxiv.org/abs/2602.06643) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Belief Reinforcement Learning for Efficient Coordinated Spatial Exploration](https://arxiv.org/abs/2603.03595) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Offline-Online Reinforcement Learning for Sensorless, High-Precision Force Regulation in Surgical Robotic Grasping](https://arxiv.org/abs/2602.23870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid Orchestration of Edge AI and Microservices via Graph-based Self-Imitation Learning](https://arxiv.org/abs/2603.06669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hybrid TD3: Overestimation Bias Analysis and Stable Policy Optimization for Hybrid Action Space](https://doi.org/10.1109/case69030.2026.11704359) | 2026 | IEEE 22nd International Conference on Automation Science and Engineering (CASE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [HydroShear: Hydroelastic Shear Simulation for Tactile Sim-to-Real Reinforcement Learning](https://doi.org/10.15607/rss.2026.xxii.155) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [HyInv Technical Report](https://arxiv.org/abs/2611.11997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HyperGraphPro: Progress-Aware Reinforcement Learning for Structure-Guided Hypergraph RAG](https://arxiv.org/abs/2601.17755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HyperPage: Learned Page Layouts for Disk-Resident Graph Vector Indexes](https://arxiv.org/abs/2611.16149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HyperSkill: Training-Free Omnimodal GRPO via Hypergraph-Indexed Skill-Library Evolution](https://arxiv.org/abs/2611.15178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Task-Aware Language-Image Representation for Class-Incremental Object Detection](https://ojs.aaai.org/index.php/AAAI/article/view/28537/29047) | 2024 | AAAI | A | A&#42; | Candidate | curated_label |
+| [Long-Tail Class Incremental Learning via Independent Sub-prototype Construction](https://openaccess.thecvf.com/content/CVPR2024/html/Wang_Long-Tail_Class_Incremental_Learning_via_Independent_Sub-prototype_Construction_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Maintaining Fairness in Logit-based Knowledge Distillation for Class-Incremental Learning](https://ojs.aaai.org/index.php/AAAI/article/view/33842) | 2024 | AAAI | A | A&#42; | Candidate | curated_label |
+| [Mind the Interference: Retaining Pre-trained Knowledge in Parameter Efficient Continual Learning of Vision-Language Models (DIKI)](https://arxiv.org/abs/2407.05342) | 2024 | ECCV | B | A&#42; | Conflict | curated_label |
 | [Mitigating Catastrophic Forgetting in Online Continual Learning by Modeling Previous Task Interrelations via Pareto Optimization](https://proceedings.mlr.press/v235/wu24ab.html) | 2024 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Multi-layer Rehearsal Feature Augmentation for Class-Incremental Learning](https://proceedings.mlr.press/v235/zheng24p.html) | 2024 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [NICE: Neurogenesis Inspired Contextual Encoding for Replay-free Class Incremental Learning](https://openaccess.thecvf.com/content/CVPR2024/html/Gurbuz_NICE_Neurogenesis_Inspired_Contextual_Encoding_for_Replay-free_Class_Incremental_Learning_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | [&#96;MEMO&#96;: A Model or 603 Exemplars: Towards Memory-Efficient Class-Incremental Learning. ICLR 2023](https://arxiv.org/abs/2205.13218) | 2023 | ICLR | A | A&#42; | Conflict | curated_label |
 | [Multi-Domain Lifelong Visual Question Answering via Self-Critical Distillation](https://dl.acm.org/doi/pdf/10.1145/3581783.3612121) | 2023 | ACM MM | A | A&#42; | Candidate | curated_label |
 | Online Bias Correction for Task-Free Continual Learning | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
-| Online Boundary-Free Continual Learning by Scheduled Data Prior | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
-| On the Soft-Subnetwork for Few-Shot Class Incremental Learning | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
-| [On the Stability-Plasticity Dilemma in Continual Meta-Learning: Theory and Algorithm](https://proceedings.neurips.cc/paper_files/paper/2023/hash/57587d8d6a7ede0e5302fc22d0878c53-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Poisoning Generative Replay in Continual Learning to Promote Forgetting](https://proceedings.mlr.press/v202/kang23c.html) | 2023 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| Online Boundary-Free Continual Learning by Scheduled Data Prior | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
+| On the Soft-Subnetwork for Few-Shot Class Incremental Learning | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
+| [On the Stability-Plasticity Dilemma in Continual Meta-Learning: Theory and Algorithm](https://proceedings.neurips.cc/paper_files/paper/2023/hash/57587d8d6a7ede0e5302fc22d0878c53-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Poisoning Generative Replay in Continual Learning to Promote Forgetting](https://proceedings.mlr.press/v202/kang23c.html) | 2023 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Prediction and Control in Continual Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/c94bbbef466ab1b2cfa100e41413b3a8-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Preventing Zero-Shot Transfer Degradation in Continual Learning of Vision-Language Models (ZSCL)](https://arxiv.org/abs/2303.06628) | 2023 | CVPR | A | A&#42; | Conflict | curated_label |
 | Progressive Prompts: Continual Learning for Language Models without Forgetting | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
@@ -200,7 +204,3 @@
 | [Distilling causal effect of data in class-incremental learning](https://openaccess.thecvf.com/content/CVPR2021/html/Hu_Distilling_Causal_Effect_of_Data_in_Class-Incremental_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Dualnet: Continual learning, fast and slow](https://proceedings.neurips.cc/paper_files/paper/2021/hash/86a1fa88adb5c33bd7a68ac2f9f3f96b-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Dynamic Language Models for Continuously Evolving Content](https://doi.org/10.1145/3447548.3467162) | 2021 | KDD | — | A&#42; | Metadata verified | curated_label |
-| [DyStaB: Unsupervised Object Segmentation via Dynamic-Static Bootstrapping](https://openaccess.thecvf.com/content/CVPR2021/html/Yang_DyStaB_Unsupervised_Object_Segmentation_via_Dynamic-Static_Bootstrapping_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [ECONET: Effective Continual Pretraining of Language Models for Event Temporal Reasoning](https://arxiv.org/abs/2012.15283) | 2021 | EMNLP | B | A&#42; | Metadata verified | curated_label |
-| [Efficient Feature Transformations for Discriminative and Generative Continual Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Verma_Efficient_Feature_Transformations_for_Discriminative_and_Generative_Continual_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Federated Continual Learning with Weighted Inter-client Transfer](https://proceedings.mlr.press/v139/yoon21b.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

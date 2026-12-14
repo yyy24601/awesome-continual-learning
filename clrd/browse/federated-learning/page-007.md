@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Transfer to Collaboration: A Federated Framework for Cross-Market Sequential Recommendation](https://doi.org/10.1145/3767308.3835464) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fundamental Limits of Information-Theoretic Secure Aggregation with User Dropouts in Federated Learning](https://arxiv.org/abs/2610.25743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FusedSpaceFed: Enhanced Federated Learning Through Dual-Space Data Fusion](https://arxiv.org/abs/2612.10635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FUSE: Fairness-aware Update Screening against Byzantine Exploitation in $q$-Fair Federated Learning](https://arxiv.org/abs/2610.20264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -136,18 +137,17 @@
 | [Local Gradient Regulation Stabilizes Federated Learning under Client Heterogeneity](https://arxiv.org/abs/2601.03584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Locality and redundancy: attempts at learning without end-to-end back-propagation](https://arxiv.org/abs/2612.09117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Layer-wise Differential Privacy in Federated Learning](https://arxiv.org/abs/2601.01737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Local Updates in Distributed Optimization: Provable Acceleration and Topology Effects](https://arxiv.org/abs/2601.03442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Local Updates in Distributed Optimization: Provable Acceleration and Topology Effects](https://doi.org/10.1109/tcns.2026.3727542) | 2026 | IEEE Transactions on Control of Network Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LoDAdaC: a unified local training-based decentralized framework with adaptive gradients and compressed communication](https://arxiv.org/abs/2604.09970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LOSCAR-SGD: Local SGD with Communication-Computation Overlap and Delay-Corrected Sparse Model Averaging](https://arxiv.org/abs/2605.20866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Loss Gap Parity for Fairness in Heterogeneous Federated Learning](https://arxiv.org/abs/2603.29818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Loss Landscape Poisoning: Targeted Extraction of Unseen Training Data from LLMs](https://arxiv.org/abs/2606.17110) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low-Latency Federated Fine-Tuning for Large Language Models Over Wireless Networks](https://arxiv.org/abs/2602.01024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low-Latency Federated Fine-Tuning for Large Language Models Over Wireless Networks](https://doi.org/10.1109/lwc.2026.3672798) | 2026 | IEEE Wireless Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [M$^2$FedAQI: Multimodal Federated Learning for Air Quality Prediction on Heterogeneous Edge Devices](https://arxiv.org/abs/2605.16375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Machine Learning for Specialized QKD Aspects: A Survey of Adaptive Protocols, Free-Space Links, 6G Integration, and Steerability-Aware Security](https://arxiv.org/abs/2608.08280) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Making Cross-Continental Federated Learning Repeatable with FLIP: a Multi-Application Study](https://arxiv.org/abs/2609.36001) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Making Federated Learning Faster: How to Cut Down Communication Delays in Decentralized IoT Networks](https://doi.org/10.55041/ijcope.ngtdac.043) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Metadata verified | metadata_api |
 | [Mechanical Conscience: A Mathematical Framework for Dependability of Machine Intelligence](https://arxiv.org/abs/2605.03847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mechanism Design for Federated Learning with Non-Monotonic Network Effects](https://arxiv.org/abs/2601.04648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedFL-Stress: A Systematic Robustness Evaluation of Federated Brain Tumor Segmentation under Cross-Hospital MRI Appearance Shift](https://arxiv.org/abs/2605.09025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedMix: Specialization-Consistent Federated Sparse MoEs under Modality Heterogeneity](https://arxiv.org/abs/2608.13911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Med-MMFL: A Multimodal Federated Learning Benchmark in Healthcare](https://arxiv.org/abs/2602.04416) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

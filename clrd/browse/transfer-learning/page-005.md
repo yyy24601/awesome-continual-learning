@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Instability-Avoiding Active Learning for Cluster Expansions in Complex Multielement Materials](https://arxiv.org/abs/2607.16486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instrumental Transfer Learning for Solution Operators](https://arxiv.org/abs/2610.41262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instrumental Variable Analysis in Underrepresented Subpopulations Powered by Knowledge Transfer](https://arxiv.org/abs/2610.05680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intelligent Waste Detection Using Illumination-Enhanced Deep Learning From Trashnet Master Images](https://doi.org/10.4018/979-8-3373-9828-0.ch007) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
@@ -84,11 +85,11 @@
 | [LLM-Inspired Pretrain-Then-Finetune for Small-Data, Large-Scale Optimization](https://arxiv.org/abs/2602.03690) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [lmfaoooo at SemEval-2026 Task 1: Humor Is an Audience. Preference Modeling for Constrained Humor Generation](https://arxiv.org/abs/2606.00022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Localizing Transfer Between Memorization Tasks](https://arxiv.org/abs/2610.00771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LocQE: Principled Domain Adaptation for Localisation Quality Estimation by Leveraging Post-Edits](https://arxiv.org/abs/2609.18720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LocQE: Principled Domain Adaptation for Localisation Quality Estimation by Leveraging Post-Edits](https://doi.org/10.18653/2026.wmt-main.12) | 2026 | Proceedings of the Eleventh Conference on Machine Translation | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Log-Euclidean covariance descriptors and class-conditioned alignment for severity-robust compound fault diagnosis](https://doi.org/10.1177/10775463261516261) | 2026 | Journal of Vibration and Control | — | — | Metadata verified | metadata_api |
 | [Loss-Shift Transfer via Bayes Quotients](https://arxiv.org/abs/2606.13178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low-Altitude Fluid Antenna Network with Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2608.27909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Low-Data OOD Prediction of SAW Resonators with Simulation-Compensated Transfer Learning](https://arxiv.org/abs/2611.15140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Low-Altitude Fluid Antenna Network with Multi-Agent Reinforcement Learning](https://doi.org/10.1109/mcom.001.2600548) | 2026 | IEEE Communications Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Low-Data OOD Prediction of SAW Resonators with Simulation-Compensated Transfer Learning](https://doi.org/10.1109/ius62466.2026.11774408) | 2026 | IEEE International Ultrasonics Symposium (IUS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Low-resource Language Discrimination Towards Chinese Dialects with Transfer learning and Data Augmentation](https://arxiv.org/abs/2606.18597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LukeNet: A lightweight CNN integrated with an XAI model for Smart acute lymphoblastic leukemia detection and management](https://arxiv.org/abs/2609.31736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LuMon: A Comprehensive Benchmark and Development Suite with Novel Datasets for Lunar Monocular Depth Estimation](https://arxiv.org/abs/2604.09352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -107,20 +108,19 @@
 | [MambaFormer: Token-Level Guided Routing Mixture-of-Experts for Accurate and Efficient Clinical Assistance](https://arxiv.org/abs/2601.01260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAP4CS: A Multi-dimensional Data Pruning Framework for Efficient Code Retriever Fine-tuning](https://arxiv.org/abs/2610.11727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MarsCast: Transfer Learning of AI Weather Foundation Models to Planetary Atmospheres](https://arxiv.org/abs/2608.05054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mask-Guided Multi-Task Network for Face Attribute Recognition](https://doi.org/10.1007/s13042-025-02900-w) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mask-Guided Multi-Task Network for Face Attribute Recognition](https://doi.org/10.1007/s13042-025-02900-w) | 2026 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Matched-Learning-Rate Analysis of Attention Drift and Transfer Retention in Fine-Tuned CLIP](https://arxiv.org/abs/2604.16410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Matched-View Cross-Domain Evaluation of WireGuard VPN Traffic Classification Using Early-Flow Fingerprints](https://arxiv.org/abs/2608.30000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Matched-View Cross-Domain Evaluation of WireGuard VPN Traffic Classification Using Early-Flow Fingerprints](https://doi.org/10.23919/cnsm71600.2026.11814829) | 2026 | 22nd International Conference on Network and Service Management (CNSM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [$\mathcal{B}^{3}$-Net: Controlled Posterior Bridge Learning for Multi-Task Dense Prediction](https://doi.org/10.1109/tcsvt.2026.3751332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [McMg: A Learned Phase-Space Multi-channel Multigrid Preconditioner for Helmholtz Equation](https://arxiv.org/abs/2606.30495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mechanical Conscience: A Mathematical Framework for Dependability of Machine Intelligence](https://arxiv.org/abs/2605.03847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MemHarness: Memory Is Reconstructed, Not Replayed](https://arxiv.org/abs/2607.28272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Memory-Efficient Transfer Learning with Fading Side Networks via Masked Dual Path Distillation](https://arxiv.org/abs/2604.09088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Memory Transfer Learning: How Memories are Transferred Across Domains in Coding Agents](https://arxiv.org/abs/2604.14004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MetaARIMA: Configuration-Level Transfer Learning for ARIMA Models](https://arxiv.org/abs/2610.34171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MetaARIMA: Configuration-Level Transfer Learning for ARIMA Models](https://doi.org/10.1016/j.ijforecast.2026.11.003) | 2026 | International Journal of Forecasting | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Metaphor-Induced Algorithmic Steering: Cross-Domain Procedural Transfer in LLM Code Generation](https://arxiv.org/abs/2607.28683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MetaSort: An Accelerated Approach for Non-uniform Compression and Few-shot Classification of Neural Spike Waveforms](https://doi.org/10.1109/icbet70050.2026.11781295) | 2026 | 16th International Conference on Biomedical Engineering and Technology (ICBET) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Meta-Transfer Learning for mmWave Beam Alignment](https://arxiv.org/abs/2607.00860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MFTune: An Efficient Multi-fidelity Framework for Spark SQL Configuration Tuning](https://arxiv.org/abs/2603.16450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MFTune: An Efficient Multi-fidelity Framework for Spark SQL Configuration Tuning](https://doi.org/10.14778/3836663.3836715) | 2026 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Microscopy and Histology Processing at the Pattern Recognition Lab: From Algorithms to Clinical Integration](https://doi.org/10.1007/978-3-032-43539-2_44) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
 | [MI-Hyper: Generating Multiple Instance Models for Weight Space Transfer Learning in Histopathology via Mixed Tasks Pretrained HyperNetwork](https://arxiv.org/abs/2611.22968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Minimax and Adaptive Transfer Learning for Sparse Canonical Correlation Analysis](https://arxiv.org/abs/2610.05735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

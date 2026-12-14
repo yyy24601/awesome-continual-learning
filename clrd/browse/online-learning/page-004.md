@@ -29,7 +29,7 @@
 | [Lodestar: An Online-Learning LLM Inference Router](https://arxiv.org/abs/2606.00946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Longitudinal Learner Participation Profiling in Online Learning: Heterogeneous Consensus Clustering under Unequal Observation Windows](https://arxiv.org/abs/2610.17494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lower Bounds for Linear-Oracle Online Learning](https://arxiv.org/abs/2609.38375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine learning of quantum data using optimal similarity measurements](https://arxiv.org/abs/2602.23501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine learning of quantum data using optimal similarity measurements](https://doi.org/10.1364/quantum.2026.qw4a.6) | 2026 | Quantum 2.0 Conference and Exhibition | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MA-FPPO: Multi-Agent Flow-Pretrained Policy Optimization](https://arxiv.org/abs/2609.32594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Making Sense of Numbers: Multimodal Storytelling and the Flipped Classroom in University Finance Education](https://doi.org/10.24197/hmrxfk82) | 2026 | Nudos Revista Transdisciplinar de Sociología Teoría y Didáctica de la Literatura | — | — | Metadata verified | metadata_api |
 | [Massive Redundancy in Gradient Transport Enables Sparse Online Learning](https://arxiv.org/abs/2603.15195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

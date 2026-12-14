@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Accelerated Sinkhorn Algorithms for Partial Optimal Transport](https://doi.org/10.1109/icassp55912.2026.11463886) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Distribution Matching Approach to Neural Piano Transcription with Optimal Transport](https://doi.org/10.1109/icassp55912.2026.11461003) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AlignMamba-2: Enhancing Multimodal Fusion and Sentiment Analysis with Modality-Aware Mamba](https://doi.org/10.1016/j.patcog.2026.113517) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BCMDA: Bidirectional Correlation Maps Domain Adaptation for Mixed Domain Semi-Supervised Medical Image Segmentation](https://doi.org/10.1016/j.neunet.2026.108877) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Bag of Bags: Adaptive Visual Vocabularies for Genizah Join Image Retrieval](https://arxiv.org/abs/2604.08138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balanced metric potentials at the large complex structure limit](https://arxiv.org/abs/2612.10751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ballistic](https://doi.org/10.5281/zenodo.25019447) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Ballistic : Recovering spatial domain trajectories with Optimal Transport](https://doi.org/10.64898/2026.12.10.772842) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |

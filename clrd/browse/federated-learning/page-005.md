@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dynamic Free-Rider Detection in Cross-Silo Federated Learning via Simulated Attack Patterns](https://arxiv.org/abs/2604.04611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Meta-Layer Aggregation for Byzantine-Robust Federated Learning](https://arxiv.org/abs/2603.16846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dysco: Dynamic Subspace Boosting to Mitigate LoRA Interference in Federated Learning](https://arxiv.org/abs/2607.14367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Eavesdropping on Federated RF Fingerprinting: Leaking Transmitter Presence from Model Updates](https://arxiv.org/abs/2612.16021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -203,4 +204,3 @@
 | [Federated Learning Meets Non-Terrestrial Networks: A Comprehensive Survey](https://arxiv.org/abs/2612.02161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning Meets Random Access: Energy-Efficient Uplink Resource Allocation](https://doi.org/10.1109/iccworkshops63917.2026.11586396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning of AnDE Classifiers](https://doi.org/10.1007/978-3-032-19102-1_28) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning of Binary Neural Networks: Enabling Low-Cost Inference](https://arxiv.org/abs/2603.15507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

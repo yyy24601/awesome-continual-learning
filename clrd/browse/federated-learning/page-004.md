@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CA-AFP: Cluster-Aware Adaptive Federated Pruning](https://arxiv.org/abs/2603.01739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CACTUS: Mask-Guided Semantic Clean-Label Backdoors in Decentralized Federated Learning](https://arxiv.org/abs/2609.02450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CA-HFP: Curvature-Aware Heterogeneous Federated Pruning with Model Reconstruction](https://doi.org/10.1109/icme66108.2026.11791936) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CALM: Class-wise Agreement and Label-gated Disagreement Modulation for Decentralized Federated Learning](https://arxiv.org/abs/2609.05884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [DuoFuse: Communication-Efficient Graph-Attention Fusion for Federated Cyberbullying Detection in Code-Mixed Memes](https://doi.org/10.3390/math14244574) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |
 | [Dynamic Entanglement-Weighted Pruning for Quantum Federated Unlearning in Supply-Chain Risk Prediction](https://arxiv.org/abs/2608.17069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Feature-Embedding Communication via Codebook Distillation for Federated Recommendation](https://doi.org/10.1145/3799682.3841023) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Dynamic Free-Rider Detection in Cross-Silo Federated Learning via Simulated Attack Patterns](https://arxiv.org/abs/2604.04611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

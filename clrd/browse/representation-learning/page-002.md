@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Disentangled Representations for Generalized Multi-view Clustering](https://doi.org/10.1109/tpami.2026.3687339) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Learning Emotion-discriminative Representations for Zero-Shot Cross-lingual Speech Emotion Recognition](https://doi.org/10.21437/interspeech.2026-1170) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Learning Feature Encoder with Synthetic Anomalies for Weakly Supervised Graph Anomaly Detection](https://doi.org/10.1109/tkde.2026.3656821) | 2026 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Lung-SRAD: Spectral-Aware Regularized Audio DASS with Dual-Axis Patch-Mix Contrastive Learning for Respiratory Sound Classification](https://doi.org/10.21437/interspeech.2026-550) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MFVLR: Multi-domain Fine-grained Vision-Language Reconstruction for Generalizable Diffusion Face Forgery Detection and Localization](https://doi.org/10.1109/tpami.2026.3692791) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MonoAGP: Perspective Geometry-Guided Monocular 3D Object Detection](https://doi.org/10.1109/tpami.2026.3759443) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
+| [muat: portable transformer-based method for tumour classification and representation learning from somatic variants](https://doi.org/10.1093/bioinformatics/btag920) | 2026 | Bioinformatics | A | — | Metadata verified | metadata_api |
+| [MultiLinguahah : A New Unsupervised Multilingual Acoustic Laughter Segmentation Method](https://doi.org/10.21437/interspeech.2026-2352) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [NaviNeRF++: Towards Interpretable 3D Reconstruction Via Unsupervised Disentangled Representation Learning](https://doi.org/10.1109/tpami.2025.3601145) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
 | [Scene Structure Guidance Network: Unfolding Graph Partitioning into Spatial Feature Learning](https://doi.org/10.1007/s11263-026-03159-6) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | metadata_api |
 | [SignFML: Gloss-Free Sign Language Production via Multi-Scale Latent Flow Matching](https://doi.org/10.5244/c.40.25) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [A Theory on Flow Matching with Neural Networks](https://arxiv.org/abs/2606.10089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A thorough review on Deep Learning approaches to 2D-to-3D Registration in Medical Imaging](https://arxiv.org/abs/2611.17468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Atom-level Protein Representation Learning Improves Protein Structure Prediction](https://arxiv.org/abs/2605.22133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Atoms of Thought: Universal EEG Representation Learning with Microstates](https://doi.org/10.1145/3746270.3760230) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Transport Geometry of Benign Overfitting](https://arxiv.org/abs/2604.08625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Attention-based PCA](https://arxiv.org/abs/2605.18315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Attention mechanisms in neural networks](https://arxiv.org/abs/2601.03329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Attribution-Driven Explainable Intrusion Detection with Encoder-Based Large Language Models](https://doi.org/10.1109/southeastcon63549.2026.11476386) | 2026 | SoutheastCon | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Attribution-Guided Shared-Private Decoupling for Noise-Reduced Audio-Visual Representation Learning](https://arxiv.org/abs/2611.19236) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Tumor Aware DenseNet Swin Hybrid Learning with Boosted and Hierarchical Feature Spaces for Large-Scale Brain MRI Classification](https://arxiv.org/abs/2601.18330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Two-Stage Multitask Vision-Language Framework for Explainable Crop Disease Visual Question Answering](https://arxiv.org/abs/2601.05143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Recurrent Space-time Graph Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2019/hash/383beaea4aa57dd8202dbff464fee3af-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Self-Attention Graph Pooling](https://proceedings.mlr.press/v97/lee19c.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Simplifying Graph Convolutional Networks](https://proceedings.mlr.press/v97/wu19e.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Understanding Attention and Generalization in Graph Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2019/hash/4c5bcfec8584af0d967f1ab10179ca4b-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -51,6 +52,7 @@
 | [Multi-Phonation Graph Learning with Self-Supervised Speech Embeddings for ALS Detection and Progression Prediction](https://doi.org/10.21437/interspeech.2026-844) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Relation-aware heterogeneous graph learning for robust cell-type annotation transfer with scHetGTL](https://doi.org/10.1093/bioinformatics/btag911) | 2026 | Bioinformatics | A | — | Metadata verified | metadata_api |
 | [GIANT - Global Path Integration and Attentive Graph Networks for Multi-Agent Trajectory Planning](https://doi.org/10.1109/iros60139.2025.11246312) | 2025 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [LineMVGNN: Anti-Money Laundering with Line-Graph-Assisted Multi-View Graph Neural Networks](https://doi.org/10.3390/ai6040069) | 2025 | AI | A | Australasian B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CCGL: Contrastive Cascade Graph Learning](https://doi.org/10.1109/tkde.2022.3151829) | 2022 | IEEE Transactions on Knowledge and Data Engineering | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Modeling polypharmacy side effects with graph convolutional networks](https://doi.org/10.1093/bioinformatics/bty294) | 2018 | Bioinformatics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Addressing Spatial Indistinguishability in Spatiotemporal Prediction via Optimal Transport-Guided Masking](https://doi.org/10.1016/j.patcog.2026.115059) | 2027 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [A hierarchical graph neural network for efficient particle-resolved prediction of granular flow dynamics](https://arxiv.org/abs/2611.17156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Hybrid Deep Learning Framework for Real-Time Intrusion Detection Using Graph Neural Networks and Transformer-Based Feature Fusion](https://doi.org/10.5281/zenodo.25046100) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [A Hybrid Equivariant-Scalar Message Passing Framework for Geometric Molecular Graphs](https://arxiv.org/abs/2612.01844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Hybrid GNN-FEM Framework for Phase-Field Fracture Simulation. Physics-Preserving Hybridization for Generalizable Surrogate Modeling](https://arxiv.org/abs/2606.19378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Hybrid TGN-SEAL Model for Dynamic Graph Link Prediction](https://doi.org/10.1140/epjds/s13688-026-00670-1) | 2026 | EPJ Data Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

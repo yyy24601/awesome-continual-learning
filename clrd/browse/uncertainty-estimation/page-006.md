@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Inductive Venn-Abers and related regressors](https://arxiv.org/abs/2605.06646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference-Time Temporal Probability Smoothing for Stable Video Segmentation with SAM2 under Weak Prompts](https://arxiv.org/abs/2604.17115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference-time Unlearning Using Conformal Prediction](https://arxiv.org/abs/2602.03787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inferring and Predicting Clade-Level Relative Transmission Fitness in Seasonal Influenza A Using Differential Population Growth Rate and Deep Learning](https://arxiv.org/abs/2606.22279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -96,7 +97,6 @@
 | [Localized Anomaly Detection via Differentiable D-vine Copulas](https://arxiv.org/abs/2607.25020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Localized conformal inference for individual treatment effects](https://arxiv.org/abs/2608.09612) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Localized Conformal Prediction for Image Classification with Vision-Language Models](https://doi.org/10.1109/euvip66349.2025.11238757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Localize-Then-Decide Guarantees for LLM Judgments](https://arxiv.org/abs/2608.25824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Localizing Input Uncertainty Quantification for Large Language Models via Shapley Values](https://arxiv.org/abs/2605.28170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local online conformal prediction for power load forecasting intervals](https://doi.org/10.1016/j.epsr.2026.113412) | 2026 | Electric Power Systems Research | — | — | Metadata verified | metadata_api |
 | [Local Sensitivity Analysis for Kernel-Regularized ARX Predictors in Data-Driven Predictive Control](https://arxiv.org/abs/2604.05832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -108,8 +108,8 @@
 | [Lost in the Folds: When Cross-Validation Is Not a Deep Ensemble for Uncertainty Estimation](https://arxiv.org/abs/2605.18329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Low-Cost Labels, Reliable Choices: Rollout-Calibrated Hyper-Heuristics for Job Shop Scheduling](https://arxiv.org/abs/2605.23957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lévy Attention: Single-Pass Predictive Uncertainty for Continuous-Time Attention](https://arxiv.org/abs/2608.19171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine learning enhanced data assimilation framework for multiscale carbonate rock characterization](https://arxiv.org/abs/2602.06989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Machine-learning surrogate models for nonlinear energetic-particle transport predictions in ITER](https://arxiv.org/abs/2608.11058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Machine learning enhanced data assimilation framework for multiscale carbonate rock characterization](https://doi.org/10.1016/j.advwatres.2026.105396) | 2026 | Advances in Water Resources | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Machine-learning surrogate models for nonlinear energetic-particle transport predictions in ITER](https://doi.org/10.1088/1741-4326/aec848) | 2026 | Nuclear Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Machine Learning Surrogate Models in Automotive Thermal Management: A Review](https://doi.org/10.30939/ijastech..2035584) | 2026 | International Journal of Automotive Science And Technology | — | — | Metadata verified | metadata_api |
 | [Making Conformal Predictors Robust in Healthcare Settings: a Case Study on EEG Classification](https://arxiv.org/abs/2602.19483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MammoMix: Leveraging Mixture of Experts for Robust Mammogram Breast Detection](https://doi.org/10.1007/978-981-95-4972-6_22) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
