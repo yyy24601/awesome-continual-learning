@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [IDIOLEX: Unified and Continuous Representations for Idiolectal and Stylistic Variation](https://arxiv.org/abs/2604.04704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IDRL: An Individual-Aware Multimodal Depression-Related Representation Learning Framework for Depression Diagnosis](https://arxiv.org/abs/2603.11644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [iGVLM: Dynamic Instruction-Guided Vision Encoding for Question-Aware Multimodal Understanding](https://arxiv.org/abs/2603.02748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Image Classification via Random Dilated Convolution with Multi-Branch Feature Extraction and Context Excitation](https://arxiv.org/abs/2604.25188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [MAUGen: A Unified Diffusion Approach for Multi-Identity Facial Expression and AU Label Generation](https://arxiv.org/abs/2602.00583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MaxSketch: Robust Distinct Counting in Streams via Random Projections](https://arxiv.org/abs/2605.15571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MDDO: An Analytical Spectral Operator for Supervised Contrastive Representation Learning on Continuous Signals](https://arxiv.org/abs/2611.38543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MD-Face: MoE-Enhanced Label-Free Disentangled Representation for Interactive Facial Attribute Editing](https://arxiv.org/abs/2604.20317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

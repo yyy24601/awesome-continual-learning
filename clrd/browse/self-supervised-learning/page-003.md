@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AdaMuS: Adaptive Multi-view Sparsity Learning for Dimensionally Unbalanced Data](https://arxiv.org/abs/2603.17610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adapter-Based Few-Shot Continual Learning for Malicious Packet Recognition](https://doi.org/10.1109/milcom67113.2026.11820272) | 2026 | MILCOM  -  IEEE Military Communications Conference (MILCOM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AdaptiveEmbed: Sample-Adaptive Multi-Vector Representation for Multimodal Retrieval](https://arxiv.org/abs/2608.25412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Preference Modeling via Explicit Indirect Relational Learning for Personalized Fashion Matching](https://arxiv.org/abs/2609.21475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive-Scene-Preparation-and-Self-Supervised-Learning-for-Content-Based-Video-Retrieval](https://doi.org/10.6084/m9.figshare.35262862) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [BrainSTR: Spatio-Temporal Contrastive Learning for Interpretable Dynamic Brain Network Modeling](https://arxiv.org/abs/2603.09825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking Noise Shortcuts in Self-Supervised Learning Via Noise-Aligned View Generation](https://arxiv.org/abs/2611.25335) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking Spurious Correlations via Generative Randomization and Cross-Variant Self-Supervised Learning](https://arxiv.org/abs/2607.05850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Breaking Structural Isolation: Scalable Graph Clustering via Community-Aware Sampling and Structural Entropy](https://doi.org/10.14778/3836663.3836704) | 2026 | Proceedings of the VLDB Endowment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Breaking the Modality Barrier: Multimodal Fusion With Missing Modalities for Cybersickness Prediction](https://arxiv.org/abs/2611.07386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

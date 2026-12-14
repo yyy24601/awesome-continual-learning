@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Horizon Imagination: Efficient On-Policy Rollout in Diffusion World Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/f78b741dc0d0c25820de713e6a82321e-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [How Does the Lagrangian Guide Safe Reinforcement Learning through Diffusion Models?](https://proceedings.mlr.press/v306/cheng26q.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [How Far Are LLMs from Professional Poker Players? Revisiting Game-Theoretic Reasoning with Agentic Tool Use](https://proceedings.iclr.cc/paper_files/paper/2026/hash/03e0712bf85ebe7cec4f1a7fc53216c9-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [How RL Unlocks the Aha Moment in Geometric Interleaved Reasoning](https://proceedings.mlr.press/v306/zhang26bt.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [HumanLM: Simulating Users with State Alignment Beats Response Imitation](https://proceedings.mlr.press/v306/wu26k.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [HyMTRL: A Hybrid Multi-Task Reinforcement Learning Framework via Phased Policy Evolution](https://proceedings.mlr.press/v306/he26v.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [Unveiling the Cognitive Compass: Theory-of-Mind-Guided Multimodal Emotion Reasoning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/89ab43b626b480347dbaccda7be8aedb-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Urban Socio-Semantic Segmentation with Vision-Language Reasoning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/792845ddfe4047d7066348e52e46b74d-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Video-KTR: Reinforcing Video Reasoning via Key Token Attribution](https://proceedings.iclr.cc/paper_files/paper/2026/hash/749b64078a64fa5734a49fb40bc9fd65-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Video-o3: Native Interleaved Clue Seeking for Long Video Multi-Hop Reasoning](https://proceedings.mlr.press/v306/zeng26y.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Video-OPD: Efficient Post-Training of Multimodal Large Language Models for Temporal Video Grounding via On-Policy Distillation](https://proceedings.mlr.press/v306/li26im.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [VideoTemp-o3: Harmonizing Temporal Grounding and Video Understanding in Agentic Thinking-with-Videos](https://proceedings.mlr.press/v306/liu26ej.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

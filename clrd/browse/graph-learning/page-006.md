@@ -4,14 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [FLASH: Efficient Impact Fall Detection with Unified Hypergraph State-Space Model](https://arxiv.org/abs/2607.25791) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fixed Points Without Fixed Diffusion: Implicit Neural Sheaves for Convergent Test-Time Computation](https://arxiv.org/abs/2609.30277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FLASH: Efficient Impact Fall Detection with Unified Hypergraph State-Space Model](https://doi.org/10.1109/icip61757.2026.11630266) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FlashSchNet: Fast and Accurate Coarse-Grained Neural Network Molecular Dynamics](https://arxiv.org/abs/2602.13140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flo: A data-driven limited-area storm surge model](https://arxiv.org/abs/2601.02090) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FloodFusionNet: A Multi-Hybrid Explainable Framework Integrating a Temporal Transformer, Graph Attention, Weather Forecasting and a Bayesian Network for Multi-Day River Flood Risk Prediction in India](https://doi.org/10.5281/zenodo.24979675) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Flood Risk Follows Valleys, Not Grids: Graph Neural Networks for Flash Flood Susceptibility Mapping in Himachal Pradesh with Conformal Uncertainty Quantification](https://arxiv.org/abs/2603.15681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FlowAdam: Implicit Regularization via Geometry-Aware Soft Momentum Injection](https://arxiv.org/abs/2604.06652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flowette: Flow Matching with Graphette Priors for Graph Generation](https://arxiv.org/abs/2602.23566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Flow Matching and Diffusion Models via PointNet for Generating Fluid Fields on Irregular Geometries](https://arxiv.org/abs/2601.03030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flow Matching and Diffusion Models via PointNet for Generating Fluid Fields on Irregular Geometries](https://doi.org/10.1016/j.cma.2026.119037) | 2026 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fluid-DiT: Graph-Free Diffusion Transformers for Fluid Flow Simulations Learning](https://arxiv.org/abs/2608.07161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlyRouter: Measured Fly Motion Circuits as Routing Priors for Video Object Detection](https://arxiv.org/abs/2612.16211) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FM Synthesizer Audio-Parameter Shared Embeddings](https://arxiv.org/abs/2608.18226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

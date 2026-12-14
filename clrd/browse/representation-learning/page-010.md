@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [The role of class encoding in neural collapse](https://arxiv.org/abs/2606.00344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Role of Weight Decay in Training Data Reconstruction from Feature-Learning Networks](https://arxiv.org/abs/2612.09583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Rules-and-Facts Model for Simultaneous Generalization and Memorization in Neural Networks](https://arxiv.org/abs/2603.25579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [THETA: Heat Diffusion as a Structural Prior for Cross-Domain Transfer in Graph Foundation Models](https://arxiv.org/abs/2611.29210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,6 +191,7 @@
 | [Zero-Shot Cross-City Generalization in End-to-End Autonomous Driving: Self-Supervised versus Supervised Representations](https://arxiv.org/abs/2603.11417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BreathAI: Transfer Learning-Based Thermal Imaging for Automated Breathing Pattern Recognition](https://doi.org/10.1109/icip55913.2025.11084681) | 2025 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Neural Architectures for Real-Time ECG Interpretation on Limited Hardware](https://doi.org/10.1109/bigdata66926.2025.11402097) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FITMM: Adaptive Frequency-Aware Multimodal Recommendation via Information-Theoretic Representation Learning](https://doi.org/10.1145/3746027.3755540) | 2025 | Proceedings of the 33rd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ICARE: cross-domain text classification with incremental class-aware representation and distillation learning](https://doi.org/10.1007/s13042-025-02572-6) | 2025 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A General Framework for Generative Self-supervised Learning in Non-invasive Estimation of Physiological Parameters Using Photoplethysmography](https://doi.org/10.1016/j.bspc.2024.106788) | 2024 | Biomedical Signal Processing and Control | — | — | Metadata verified | metadata_api |
 | [Deep Image Clustering Based on Curriculum Learning and Density Information](https://doi.org/10.1145/3652583.3658081) | 2024 | Proceedings of the  International Conference on Multimedia Retrieval | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

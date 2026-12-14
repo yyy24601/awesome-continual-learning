@@ -164,7 +164,7 @@
 | [Explainable Outlier Detection for Multivariate Functional Data](https://arxiv.org/abs/2605.20325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Functional Clustering via Closed-Form Covariance Updates](https://arxiv.org/abs/2611.08227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Differentially Private Optimization via Low-Rank Preconditioning](https://arxiv.org/abs/2610.31069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fewer simulations, sharper covariances: Reducing mock covariance noise with Zeldovich approximation control variates](https://arxiv.org/abs/2605.28817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fewer simulations, sharper covariances: Reducing mock covariance noise with Zeldovich approximation control variates](https://doi.org/10.1103/tttv-bycj) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fingerprint Analysis for Climate Change Detection and Attribution under a Latent Factor Model](https://arxiv.org/abs/2609.13488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finite-Sample Distribution Theory and Efficient Large-Scale Inference for Online Quantile Regression](https://arxiv.org/abs/2610.05869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finite-Sample Selected Covariance Spectra in Classical Shadows](https://arxiv.org/abs/2606.00527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

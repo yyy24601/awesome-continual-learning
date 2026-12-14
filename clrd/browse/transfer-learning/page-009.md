@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Bias and Generalizability of Foundation Models across Datasets in Breast Mammography](https://arxiv.org/abs/2505.10579) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bio-inspired fine-tuning for selective transfer learning in image classification](https://doi.org/10.1109/access.2025.3587524) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Block Toeplitz Sparse Precision Matrix Estimation for Large-Scale Interval-Valued Time Series Forecasting](https://arxiv.org/abs/2504.03322) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boosting multi-demographic federated learning for chest radiograph analysis using general-purpose self-supervised representations](https://doi.org/10.1016/j.ejrai.2025.100028) | 2025 | European Journal of Radiology Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -155,6 +154,7 @@
 | [Fault Detection in New Wind Turbines with Limited Data by Generative Transfer Learning](https://doi.org/10.1016/j.egyai.2025.100626) | 2025 | Energy and AI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FCKT: Fine-Grained Cross-Task Knowledge Transfer with Semantic Contrastive Learning for Targeted Sentiment Analysis](https://arxiv.org/abs/2505.21040) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FiberKAN: Kolmogorov-Arnold Networks for Nonlinear Fiber Optics](https://arxiv.org/abs/2504.18833) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FilterLoss: A Transfer Learning Approach for Communication Scene Recognition](https://doi.org/10.1109/iccc68654.2025.11438138) | 2025 | 11th International Conference on Computer and Communications (ICCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fine-tuning foundation models of materials interatomic potentials with frozen transfer learning](https://arxiv.org/abs/2502.15582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-tuning machine-learned particle-flow reconstruction for new detector geometries in future colliders](https://doi.org/10.1103/physrevd.111.092015) | 2025 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Finetuning Vision-Language Models as OCR Systems for Low-Resource Languages: A Case Study of Manchu](https://arxiv.org/abs/2507.06761) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

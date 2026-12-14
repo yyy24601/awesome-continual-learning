@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Benchmarking Neural Speech Compression from a Rate-Distortion Perspective](https://arxiv.org/abs/2606.11631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Video Foundation Models for Remote Parkinson&#x27;s Disease Screening](https://arxiv.org/abs/2602.13507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benchmarking Wireless Representations: High-Dimensional vs. Compressed Embeddings for Efficiency and Robustness](https://arxiv.org/abs/2605.02009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Benefit of Structured Representations: When Equivariance Helps in Image Classification](https://arxiv.org/abs/2611.34140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Cross-Scale Pansharpening via ScaleFormer and the PanScale Benchmark](https://arxiv.org/abs/2603.00543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Scale Pretraining: Enhancing Self-Supervised Learning for Low-Resolution Satellite Imagery for Semantic Segmentation](https://doi.org/10.1109/igarss60577.2026.11730989) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Sectional Asset Retrieval via Future-Aligned Soft Contrastive Learning](https://arxiv.org/abs/2602.10711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-View Attention Fusion Net: A Prior-Guided Dual-View Representation Learning for Cardiac Output Estimation from Short-Term PPG Signals](https://arxiv.org/abs/2605.19666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

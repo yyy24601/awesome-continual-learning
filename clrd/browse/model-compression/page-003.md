@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cross-Architecture Knowledge Distillation from a Vision Foundation Model to a Lightweight Visual State Space Model for Tea Leaf Disease Classification](https://arxiv.org/abs/2608.26771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Domain Dead Tree Detection via Knowledge Distillation in Aerial Imagery](https://arxiv.org/abs/2606.02303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CrossGMN: Graph Metanetworks for Cross-Architecture Weight-Space Transformations](https://arxiv.org/abs/2610.01649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Modal Knowledge Distillation for Acoustic Pedestrian Detection](https://arxiv.org/abs/2609.31785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Modal Knowledge Distillation for PET-Free Amyloid-Beta Detection from MRI](https://arxiv.org/abs/2604.12574) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Modal Knowledge Distillation from Spatial Transcriptomics to Histology](https://arxiv.org/abs/2604.09076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Paradigm Knowledge Distillation: A Comprehensive Study of Bidirectional Transfer Between Random Forests and Deep Neural Networks for Big Data Applications](https://arxiv.org/abs/2605.19299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossWave enables reduced-sensing microscopy through cross-wavelength knowledge distillation](https://arxiv.org/abs/2612.12060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [EvoDRC: A Self-Evolving Agentic Framework for Automated DRC Violation Repair](https://arxiv.org/abs/2607.20019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exceeding Structural Pruning for Diffusion Transformers without Training](https://arxiv.org/abs/2611.40797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainability-Inspired Layer-Wise Pruning of Deep Neural Networks for Efficient Object Detection](https://arxiv.org/abs/2602.14040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainable Multi-Loss Distillation Framework for Efficient and Interpretable Shrimp Disease Text Classification](https://doi.org/10.1007/s44443-026-01271-8) | 2026 | Journal of King Saud University Computer and Information Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Explicit, Not Longer: What Makes Epistemic Stance Survive Memory Compression](https://arxiv.org/abs/2608.06953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploiting Correlations in Federated Learning: Opportunities and Practical Limitations](https://arxiv.org/abs/2604.14751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring the Performance Frontier of Compact Unified Image Generation Models](https://arxiv.org/abs/2608.20334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring the Trade-Off Between Structured Pruning and Fault Tolerance in Deep Neural Networks for Space Applications](https://arxiv.org/abs/2610.03117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

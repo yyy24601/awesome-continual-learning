@@ -48,6 +48,7 @@
 | [Enhancing LLMs for Graph Tasks via Graph-aware LoRA Generation](https://proceedings.mlr.press/v306/sun26f.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [ERAlign: Energy-based Representation Alignment of GNNs and LLMs on Text-attributed Graphs](https://proceedings.mlr.press/v306/zeng26t.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Factored Value Functions for Graph-Based Multi-Agent Reinforcement Learning](https://proceedings.mlr.press/v306/rashwan26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Few-Shot Neural Differentiable Simulator: Real-to-Sim Rigid-Contact Modeling](https://doi.org/10.1109/icra57385.2026.11695915) | 2026 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fixed Aggregation Features Can Rival GNNs](https://proceedings.mlr.press/v306/rubio-madrigal26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [FlatLand: Personalized Graph Federated Learning via Tailored Lorentz Space](https://proceedings.mlr.press/v306/liu26b.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Foundations of Equivariant Deep Learning: Unifying Graph and Sheaf Neural Networks](https://proceedings.mlr.press/v306/maruyama26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [Representation Learning on Graphs with Jumping Knowledge Networks](https://proceedings.mlr.press/v80/xu18c.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Stochastic Training of Graph Convolutional Networks with Variance Reduction](https://proceedings.mlr.press/v80/chen18p.html) | 2018 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A simple neural network module for relational reasoning](https://proceedings.neurips.cc/paper_files/paper/2017/hash/e6acf4b0f69f6f6e60e9a815938aa1ff-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Geometric Matrix Completion with Recurrent Multi-Graph Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2017/hash/2eace51d8f796d04991c831a07059758-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

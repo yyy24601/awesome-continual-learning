@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Mask World Model: Predicting What Matters for Robust Robot Policy Learning](https://arxiv.org/abs/2604.19683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Massive MIMO CSI Feedback with Spiking Neural Networks](https://arxiv.org/abs/2605.12434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mean Masked Autoencoder with Flow-Mixing for Encrypted Traffic Classification](https://arxiv.org/abs/2603.29537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedProbCLIP: Probabilistic Adaptation of Vision-Language Foundation Model for Reliable Radiograph-Report Retrieval](https://arxiv.org/abs/2602.16019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [A Data-driven Approach to Industrial Process Analysis and Quality Assurance in Steel Manufacturing Company Using Machine Learning Techniques](https://doi.org/10.1109/icspis68676.2025.11551711) | 2025 | 11th International Conference on Signal Processing and Intelligent Systems (ICSPIS) | — | — | Metadata verified | metadata_api |
 | [Addressing Noise and Stochasticity in Fraud Detection for Service Networks](https://arxiv.org/abs/2505.00946) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Deep Bayesian Nonparametric Framework for Robust Mutual Information Estimation](https://arxiv.org/abs/2503.08902) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Dual Approach for Hierarchical Information-Theoretic Tree Abstractions](https://arxiv.org/abs/2512.01985) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

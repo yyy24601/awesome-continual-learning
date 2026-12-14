@@ -126,7 +126,6 @@
 | [External Clustering Validation by the Homogeneity-Parsimony Trade-off](https://arxiv.org/abs/2607.20799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature Selection under Class Imbalance: An Empirical Comparison of Correlation and Mutual Information](https://doi.org/10.15622/ia.25.5.4) | 2026 | Informatics and Automation | — | — | Metadata verified | metadata_api |
 | [Few Batches or Little Memory, But Not Both: Simultaneous Space and Adaptivity Constraints in Stochastic Bandits](https://arxiv.org/abs/2603.13742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FITMM: Adaptive Frequency-Aware Multimodal Recommendation via Information-Theoretic Representation Learning](https://arxiv.org/abs/2601.22498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ForensicsTok: Forensics-Guided Tokenized Modeling for Image Tampering Localization](https://arxiv.org/abs/2606.24538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Formal Verification of Learned Multi-Agent Communication Policies via Decision Tree Distillation](https://arxiv.org/abs/2606.19632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From atomic events to material degradation across metre and year scales](https://arxiv.org/abs/2611.28559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [LLM as Graph Kernel: Rethinking Message Passing on Text-Rich Graphs](https://arxiv.org/abs/2603.14937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Global Games and Network Common Learning](https://arxiv.org/abs/2607.28821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lost in the Prompt Order: Revealing the Limitations of Causal Attention in Language Models](https://arxiv.org/abs/2601.14152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Mask World Model: Predicting What Matters for Robust Robot Policy Learning](https://arxiv.org/abs/2604.19683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

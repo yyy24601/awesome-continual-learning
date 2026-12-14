@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CIV-DG: Conditional Instrumental Variables for Domain Generalization in Medical Imaging](https://arxiv.org/abs/2603.25202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CLEF HIPE-2026: Evaluating Accurate and Efficient Person-Place Relation Extraction from Multilingual Historical Texts](https://doi.org/10.1007/978-3-032-21321-1_46) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ClimateBench v2.0: Probabilistic Climate Model Benchmarking](https://arxiv.org/abs/2610.04558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Closed-loop domain generation enhances battery health diagnosis](https://arxiv.org/abs/2610.12859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CMHL: Contrastive Multi-Head Learning for Emotionally Consistent Text Classification](https://arxiv.org/abs/2603.14078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coalition-Aware Skill Reliability for Self-Evolving Agents](https://arxiv.org/abs/2608.22610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Coarsely Proper Actions of Topological Groups](https://arxiv.org/abs/2607.18158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CodeSkill: Latent Skill Abstraction for Long-Horizon Code Agents](https://arxiv.org/abs/2609.33243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -145,20 +150,15 @@
 | [Fake News and Rumor Detection on Social Media: A Review of Machine Learning and Deep Learning Approaches](https://doi.org/10.5281/zenodo.25033831) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Fast Time-Varying Exponentiated Convolution Methods for Generative Direction Dependent Reverberation](https://arxiv.org/abs/2609.24809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FCUS-rPPG: A Fast-Converging Unsupervised Framework for Remote Photoplethysmography via Gradient Oscillation Suppression](https://arxiv.org/abs/2606.03050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedARKS: Federated Aggregation via Robust and Discriminative Knowledge Selection and Integration for Person Re-identification](https://arxiv.org/abs/2603.06122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedBPrompt: Federated Domain Generalization Person Re-Identification via Body Distribution Aware Visual Prompts](https://arxiv.org/abs/2603.12912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedCausal-Dyn: A Causal-Dynamic Paradigm for Federated Learning under Dynamic Feature Drift](https://arxiv.org/abs/2607.09695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedCFM: Federated Continual Domain Generalization for Fake Speech Detection via Conditional Flow Matching](https://arxiv.org/abs/2610.01242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedCGR: Federated Cross-Domain Generative Recommendation](https://arxiv.org/abs/2608.10929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Joint Learning for Domain and Class Generalization](https://arxiv.org/abs/2601.12253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedRD: Reducing Divergences for Generalized Federated Learning via Heterogeneity-aware Parameter Guidance](https://arxiv.org/abs/2601.20397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedCGR: Federated Cross-Domain Generative Recommendation](https://doi.org/10.1145/3799682.3840895) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedSAP: Federated Learning with Structured Adaptive Partitioning for Multi-Domain Heterogeneous Edge Devices](https://arxiv.org/abs/2610.01638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedStain: Modeling Higher-Order Stain Statistics for Federated Domain Generalization in Computational Pathology](https://arxiv.org/abs/2605.14590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedUDG: Federated Domain Generalization with Unlabeled Clients](https://arxiv.org/abs/2611.01498) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FGML-DG: Feynman-Inspired Cognitive Science Paradigm for Cross-Domain Medical Image Segmentation](https://doi.org/10.3233/faia251276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Findings of the Counter Turing Test: AI-Generated Text Detection](https://arxiv.org/abs/2605.20761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Grained Generalization via Structuralizing Concept and Feature Space into Commonality, Specificity and Confounding](https://arxiv.org/abs/2601.03056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-tuning vs. In-context Learning in Large Language Models: A Formal Language Learning Perspective](https://arxiv.org/abs/2604.23267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlatASCEND: Autoregressive Clinical Sequence Generation with Continuous Time Prediction and Association-Based Pharmacological Testing](https://arxiv.org/abs/2605.04071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flatness and Gradient Alignment Are Both Necessary: Spectral-Aware Gradient-Aligned Exploration for Multi-Distribution Learning](https://arxiv.org/abs/2605.07914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FloMo: 3D Scene Flow as a World Action Model Intermediate for Learning from Human Video](https://arxiv.org/abs/2611.05062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

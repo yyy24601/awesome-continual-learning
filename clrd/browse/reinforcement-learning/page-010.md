@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Online Learning in MDPs with Partially Adversarial Transitions and Losses](https://arxiv.org/abs/2602.09474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Markov Decision Processes with Terminal Law Constraints](https://arxiv.org/abs/2601.07492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online World Modeling Enables Real-World Inverse Reinforcement Learning from Observation](https://arxiv.org/abs/2602.24121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On numerical issues of divergences between nearly equal distributions](https://arxiv.org/abs/2611.18511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [RABot: Reinforcement-Guided Graph Augmentation for Imbalanced and Noisy Social Bot Detection](https://arxiv.org/abs/2602.21749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RADAR: Reasoning as Discrimination with Aligned Representations for LLM-based Knowledge Graph Reasoning](https://arxiv.org/abs/2602.21951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAIL: Representation-Aligned Imitation Learning for Student-Compatible Teacher Policies](https://arxiv.org/abs/2611.12251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [R-Align: Enhancing Generative Reward Models through Rationale-Centric Meta-Judging](https://arxiv.org/abs/2602.06763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

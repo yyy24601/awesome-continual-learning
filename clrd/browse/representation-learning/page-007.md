@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [MD-Face: MoE-Enhanced Label-Free Disentangled Representation for Interactive Facial Attribute Editing](https://arxiv.org/abs/2604.20317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Measuring, Revealing and Mitigating Harmful Content Propagation in Recommender Systems](https://arxiv.org/abs/2611.15160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MEBM-Speech: Multi-scale Enhanced BrainMagic for Robust MEG Speech Detection](https://arxiv.org/abs/2603.02255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MECI: Multi-Element Collaborative Interaction for Multimodal Entity Linking](https://arxiv.org/abs/2611.24522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Perturbation-specific gene prioritization improves effect detection and representation learning for heterogeneous CRISPR screens](https://doi.org/10.64898/2026.12.09.772780) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
 | [PFM-VEPAR: Prompting Foundation Models for RGB-Event Camera based Pedestrian Attribute Recognition](https://arxiv.org/abs/2603.19565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PGR-Net: Prior-Guided ROI Reasoning Network for Brain Tumor MRI Segmentation](https://arxiv.org/abs/2603.21626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Phantom of the Masquerade: Graph Neural Network-Based Detection of Masquerade Attacks in Controller Area Networks](https://arxiv.org/abs/2611.26094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

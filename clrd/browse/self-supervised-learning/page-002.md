@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OBoW: Online Bag-of-Visual-Words Generation for Self-Supervised Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Gidaris_OBoW_Online_Bag-of-Visual-Words_Generation_for_Self-Supervised_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Predicting What You Already Know Helps: Provable Self-Supervised Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/02e656adee09f8394b402d9958389b7d-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Propagate Yourself: Exploring Pixel-Level Consistency for Unsupervised Visual Representation Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Xie_Propagate_Yourself_Exploring_Pixel-Level_Consistency_for_Unsupervised_Visual_Representation_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Robust Contrastive Learning Using Negative Samples with Diminished Semantics](https://proceedings.neurips.cc/paper_files/paper/2021/hash/e5afb0f2dbc6d39b312d7406054cb4c6-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -138,6 +139,7 @@
 | [Efficient and Scalable Multi-View Masked Autoencoder for Heterogeneous Graph Self-Supervised Learning](https://doi.org/10.1109/tnnls.2026.3745261) | 2026 | TNNLS | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Feature Projection Learning for Better Vision-Language Reasoning](https://doi.org/10.1109/icassp55912.2026.11463230) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedDBP: Enhancing Federated Prototype Learning with Dual-Branch Features and Personalized Global Fusion](https://doi.org/10.1109/icassp55912.2026.11464194) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Few-Shot Video Object Segmentation in X-Ray Angiography Using Local Matching and Spatio-Temporal Consistency Loss](https://doi.org/10.1016/j.neunet.2026.108808) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GCB-MCDRP: Graph contrastive bilinear interactive attention framework for multi-omics cancer drug response prediction](https://doi.org/10.1371/journal.pcbi.1015009) | 2026 | PLoS Computational Biology | B | — | Metadata verified | metadata_api |
 | [Human-in-the-loop Adaptation in Group Activity Feature Learning for Team Sports Video Retrieval](https://doi.org/10.1016/j.cviu.2025.104577) | 2026 | Computer Vision and Image Understanding | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving Multi-Label Contrastive Learning by Leveraging Label Distribution](https://doi.org/10.1016/j.patcog.2025.113011) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Acting Flatterers via LLMs Sycophancy: Combating Clickbait with LLMs Opposing-Stance Reasoning](https://doi.org/10.1145/3774904.3792506) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Action-Centered Causal Bandits for Budget-Constrained Promotion Targeting](https://arxiv.org/abs/2611.08990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ACT-JEPA: Novel Joint-Embedding Predictive Architecture for Efficient Policy Representation Learning](https://doi.org/10.1109/access.2026.3696039) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [AdaMuS: Adaptive Multi-view Sparsity Learning for Dimensionally Unbalanced Data](https://arxiv.org/abs/2603.17610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adapter-Based Few-Shot Continual Learning for Malicious Packet Recognition](https://doi.org/10.1109/milcom67113.2026.11820272) | 2026 | MILCOM  -  IEEE Military Communications Conference (MILCOM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

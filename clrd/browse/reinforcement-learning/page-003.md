@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Video-o3: Native Interleaved Clue Seeking for Long Video Multi-Hop Reasoning](https://proceedings.mlr.press/v306/zeng26y.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Video-OPD: Efficient Post-Training of Multimodal Large Language Models for Temporal Video Grounding via On-Policy Distillation](https://proceedings.mlr.press/v306/li26im.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [VideoTemp-o3: Harmonizing Temporal Grounding and Video Understanding in Agentic Thinking-with-Videos](https://proceedings.mlr.press/v306/liu26ej.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [VideoVeritas: AI-Generated Video Detection via Perception Pretext Reinforcement Learning](https://proceedings.mlr.press/v306/tan26b.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [VowelPrompt: Hearing Speech Emotions from Text via Vowel-level Prosodic Augmentation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/229f5acfbf6d906310fd4f19203f113e-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [WebFactory: Automated Compression of Foundational Language Intelligence into Grounded Web Agents](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d560f94c582033e6d8eb0c97cdd4f721-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -69,6 +72,8 @@
 | [ECO: Energy-Constrained Optimization with Reinforcement Learning for Humanoid Walking](https://doi.org/10.1109/tase.2026.3662755) | 2026 | IEEE Transactions on Automation Science and Engineering | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explainable Deepfake Detection with RL Enhanced Self-Blended Images](https://doi.org/10.1109/icassp55912.2026.11464556) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fake-HR1: Rethinking Reasoning of Vision Language Model for Synthetic Image Detection](https://doi.org/10.1109/icassp55912.2026.11462736) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Federated Heterogeneous Language Model Optimization for Hybrid Automatic Speech Recognition](https://doi.org/10.1109/icassp55912.2026.11460729) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FlowSE-GRPO: Training Flow Matching Speech Enhancement via Online Reinforcement Learning](https://doi.org/10.1109/icassp55912.2026.11461623) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Improving Policy Exploitation in Online Reinforcement Learning with Instant Retrospect Action](https://doi.org/10.1016/j.neunet.2026.108667) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning the Value Systems of Agents with Preference-based and Inverse Reinforcement Learning](https://doi.org/10.1007/s10458-026-09732-0) | 2026 | Autonomous Agents and Multi-Agent Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Niching Genetic Programming to Learn Actions for Deep Reinforcement Learning in Dynamic Flexible Scheduling](https://doi.org/10.1109/tevc.2024.3395699) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [All-Quadrant Bounded Clipping GRPO: Closing the Unbounded Blind Spot for Stable and Generalizable Training](https://arxiv.org/abs/2601.03895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Almost Sure Convergence of Differential Temporal Difference Learning for Average Reward Markov Decision Processes](https://arxiv.org/abs/2602.16629) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ALOE: Action-Level Off-Policy Evaluation for Vision-Language-Action Model Post-Training](https://arxiv.org/abs/2602.12691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ALORE: Autonomous Large-Object Rearrangement with a Legged Manipulator](https://arxiv.org/abs/2602.04214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ALPACA: A Reinforcement Learning Environment for Medication Repurposing and Treatment Optimization in Alzheimer&#x27;s Disease](https://arxiv.org/abs/2602.19298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Alpha-RF: Automated RF-Filter-Circuit Design with Neural Simulator and Reinforcement Learning](https://arxiv.org/abs/2603.00104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Alternating Reinforcement Learning with Contextual Rubric Rewards: Beyond the Scalarization Strategy](https://arxiv.org/abs/2603.15646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Mathematical Theory of Agency and Intelligence](https://arxiv.org/abs/2602.22519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

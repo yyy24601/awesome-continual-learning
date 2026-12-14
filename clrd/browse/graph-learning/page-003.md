@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Analysis of Federated Graph Neural Networks for Predicting Nuclear Core Properties](https://doi.org/10.1145/3861039.3862797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Analytic Drift Resister for Non-Exemplar Continual Graph Learning](https://arxiv.org/abs/2604.02633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Attention-Driven Heterogeneous GNN Model for Credit Card Fraud Detection](https://arxiv.org/abs/2609.32106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Attention-Guided Graph Neural Network Surrogate for Boundary Integral Computation in Physical Field Reconstruction](https://arxiv.org/abs/2610.15590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AnchorRM: Parallel Intra-Batch State Reconstruction with Anchor-Based Residual Memory for Temporal Graph Neural Networks](https://arxiv.org/abs/2610.27558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [CASTANET: Causality-Aware Spatio-Temporal Adversarial Network Using Traffic Incident Effects](https://arxiv.org/abs/2608.27942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Catalyst-Agent: Autonomous heterogeneous catalyst screening with an LLM Agent](https://arxiv.org/abs/2603.01311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causal and Federated Multimodal Learning for Cardiovascular Risk Prediction under Heterogeneous Populations](https://arxiv.org/abs/2601.06140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Discovery with False Positive Error Control](https://arxiv.org/abs/2611.25376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Causal Graph Learning via Distributional Invariance of Cause-Effect Relationship](https://arxiv.org/abs/2602.03353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

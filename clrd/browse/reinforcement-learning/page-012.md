@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Safe Reinforcement Learning via Recovery-based Shielding with Gaussian Process Dynamics Models](https://doi.org/10.65109/eahu8566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Safe Reinforcement Learning with Hard Constraints: Policy Gradient Methods with Intersample Guarantees](https://arxiv.org/abs/2611.21987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SaFeR: Safety-Critical Scenario Generation for Autonomous Driving Test via Feasibility-Constrained Token Resampling](https://arxiv.org/abs/2603.04071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SAFE: Stable Alignment Finetuning with Entropy-Aware Predictive Control for Reinforcement Learning from Human Feedback (RLHF)](https://arxiv.org/abs/2602.04651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Surrogate Ensemble in Expensive Multi-Objective Optimization via Deep Q-Learning](https://arxiv.org/abs/2602.00540) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Survival Dynamics of Neural and Programmatic Policies in Evolutionary Reinforcement Learning](https://arxiv.org/abs/2601.04365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SuS: Strategy-aware Surprise for Intrinsic Exploration](https://arxiv.org/abs/2601.10349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SWaRL: Safeguard Code Watermarking via Reinforcement Learning](https://arxiv.org/abs/2601.02602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

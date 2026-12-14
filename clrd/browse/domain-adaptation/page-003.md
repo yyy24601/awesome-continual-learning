@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [An Unsupervised Tensor-Based Domain Alignment](https://arxiv.org/abs/2601.18564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AnyGroundBench: A Multi-Domain Adaptation Benchmark for Video Grounding in VLMs](https://arxiv.org/abs/2607.02269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [APRIL: Ambiguity-Aware Expert Routing for Respiratory Sound Domain-Incremental Learning](https://arxiv.org/abs/2610.27942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [APRIL-MedSeg: A Modular Medical Image Segmentation Toolbox Embracing Modern Paradigms](https://arxiv.org/abs/2606.30577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Data Synthesis Improves 3D Myotube Instance Segmentation](https://doi.org/10.1515/cdbme-2026-0134) | 2026 | Current Directions in Biomedical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Data Turnstile: A Scalable Open Framework for Function-Calling Data Generation](https://arxiv.org/abs/2607.29250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DA-UCT: Self-Supervised Domain-Adaptive Ultrasound Computed Tomography for Rapid Musculoskeletal Sound Speed Reconstruction](https://arxiv.org/abs/2605.25024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DDTNet: Degradation Disentanglement and Transfer Network for Test-Time All-in-One De-weathering Adaptation](https://arxiv.org/abs/2606.16298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

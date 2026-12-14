@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Density-Reweighted Entropic Optimal Transport: Decoupling Geometry from Sampling Density](https://arxiv.org/abs/2608.16506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dependence Measures via Adapted Optimal Transport: Stability and Rates of Convergence](https://arxiv.org/abs/2606.07354) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DepthPilot: From Controllability to Interpretability in Colonoscopy Video Generation](https://arxiv.org/abs/2604.26232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deriving a comprehensive dataset of optical constants for metal halide perovskites](https://arxiv.org/abs/2601.11793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing Information in a Forest: Algorithmic Aspects](https://arxiv.org/abs/2611.16327) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DetailAnywhere: Fashion Detail Generation via Cross-Modal Feature Alignment Distillation](https://arxiv.org/abs/2607.02220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [D-FROST: Decentralized Federated pRompt-tuning via Optimal tranSporT for Non-IID and Imbalanced Data](https://arxiv.org/abs/2609.01802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -157,7 +161,7 @@
 | [FDMA-Net: four-directional Mamba alignment for tiny object detection in visible and thermal imagery](https://doi.org/10.1038/s41598-026-82501-x) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [fdWasserstein: Optimal Transport Methods for Covariance Operators of Functional Data](https://arxiv.org/abs/2608.22921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feasible sub-replicating portfolios for basket options via the block rearrangement algorithm](https://arxiv.org/abs/2611.26119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Feature-Aligned Speech Watermarking for Robustness to Reconstruction Distortions](https://arxiv.org/abs/2606.11828) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feature-Aligned Speech Watermarking for Robustness to Reconstruction Distortions](https://doi.org/10.1109/icme66108.2026.11791693) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Feature, Alignment, and Supervision in Category Learning: A Comparative Approach with Children and Neural Networks](https://arxiv.org/abs/2602.03124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature Alignment Determines Fusion Strategy: A Comparative Study of Cross-Attention and Concatenation in Multimodal Learning](https://arxiv.org/abs/2606.01207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedE2E: One-Shot Federated Learning for End-to-End Autonomous Driving with Closed-Loop Evaluation](https://arxiv.org/abs/2611.24254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -173,22 +177,18 @@
 | [FGML-DG: Feynman-Inspired Cognitive Science Paradigm for Cross-Domain Medical Image Segmentation](https://doi.org/10.3233/faia251276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fidelity-Diversity Metrics for Text](https://arxiv.org/abs/2607.04563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Field Codes for Distributed Coupling Samplers and Certified Empirical Transport](https://arxiv.org/abs/2607.27078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Filling in the Mechanisms: How do LMs Learn Filler-Gap Dependencies under Developmental Constraints?](https://arxiv.org/abs/2604.14459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FiLoRA: Focus-and-Ignore LoRA for Controllable Feature Reliance](https://arxiv.org/abs/2602.02060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Financial Tail Risk Beyond Lipschitz Continuity via Semi-Discrete Optimal Transport](https://arxiv.org/abs/2609.27785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fine-Grained Analysis of Shared Syntactic Mechanisms in Language Models](https://arxiv.org/abs/2604.22166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FineMoLA: Towards Fine-Grained Motion-Language Alignment from Clip-Level Supervision](https://arxiv.org/abs/2608.01392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fingertip Micro-Motion as a Source of Respiratory Information During Sleep Using Triaxial Accelerometers](https://arxiv.org/abs/2604.22907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finite-energy weak solutions and relaxation for a compressible kinetic--fluid system with locally averaged Brinkman force](https://arxiv.org/abs/2608.13777) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finite-sample bounds for regularized optimal transport](https://arxiv.org/abs/2606.25947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinStressTS: A Parametric Synthetic Benchmark for Time-Series Forecasting in Finance](https://doi.org/10.1145/3770855.3817578) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [First-order $Γ$-expansion for entropic optimal transport with non-degenerate costs](https://arxiv.org/abs/2610.10257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FIS-OT: Feature-Induced Optimal Transport for Unsupervised Action Segmentation](https://doi.org/10.1109/icme66108.2026.11791691) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FlashSinkhorn 2: Block-Sparse Entropic Optimal Transport](https://arxiv.org/abs/2610.02395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flexible and Interpretable Accent Distance Measurements](https://arxiv.org/abs/2609.11458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flowette: Flow Matching with Graphette Priors for Graph Generation](https://arxiv.org/abs/2602.23566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FLOW: Feature-Level Optimal Warping for Generalized Remote Physiological Measurement](https://arxiv.org/abs/2609.38913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FlowIt: Global Matching via Hierarchical Transformers and Optimal Transport for Optical Flow](https://arxiv.org/abs/2603.28759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlowLOT: Linearized Optimal Transport for Flow Cytometry Analysis](https://arxiv.org/abs/2609.17906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow-Matched Motion Priors: Online Optimal-Transport Rewards for Imitation Learning](https://arxiv.org/abs/2609.15631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow Matching for Probabilistic Monocular 3D Human Pose Estimation](https://arxiv.org/abs/2601.16763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

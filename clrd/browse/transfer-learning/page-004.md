@@ -53,7 +53,7 @@
 | [FEC-NET: Chest X-ray abnormality recognition using attention-guided feature extraction](https://doi.org/10.1371/journal.pone.0364211) | 2026 | PLoS ONE | — | — | Metadata verified | metadata_api |
 | [FedAvgIm: Federated Learning for Multi-Site Impedance Identification of Inverter-Based Resources](https://doi.org/10.1109/tsg.2026.3717637) | 2026 | IEEE Transactions on Smart Grid | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedBiCross: Personalized One-Shot Federated Learning on Medical Images](https://arxiv.org/abs/2601.01901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedCGR: Federated Cross-Domain Generative Recommendation](https://arxiv.org/abs/2608.10929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedCGR: Federated Cross-Domain Generative Recommendation](https://doi.org/10.1145/3799682.3840895) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedeKD: Energy-Based Gating for Robust Federated Knowledge Distillation under Heterogeneous Settings](https://arxiv.org/abs/2605.05553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Transfer Learning for Medical Image Classification under Mixed Skew](https://arxiv.org/abs/2611.05035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedTransKD-IDS: Robust Federated Transfer Learning with Knowledge Distillation for Intrusion Detection in IoT](https://doi.org/10.1109/icwr69602.2026.11513359) | 2026 | 12th International Conference on Web Research (ICWR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -61,7 +61,6 @@
 | [Few-Shot Cross-Device Transfer for Quantum Noise Modeling on Real Hardware](https://arxiv.org/abs/2604.24397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FFDT: Sim-to-Real Domain Transfer Method for Far-Field Ground Penetrating Radar](https://arxiv.org/abs/2610.19265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Figurative and Cultural Knowledge in LLMs: Investigating Cross-Domain Transfer through Fine-Tuning](https://arxiv.org/abs/2608.18361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FilterLoss: A Transfer Learning Approach for Communication Scene Recognition](https://arxiv.org/abs/2602.07772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-tuned Normalizing Flows for ALICE Zero Degree Calorimeter Fast Simulation](https://arxiv.org/abs/2608.12795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-Tuning Large Language Models for Automatic Detection of Sexually Explicit Content in Spanish-Language Song Lyrics](https://arxiv.org/abs/2602.05485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-tuning Timeseries Predictors Using Reinforcement Learning](https://arxiv.org/abs/2603.20063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Instability-Avoiding Active Learning for Cluster Expansions in Complex Multielement Materials](https://arxiv.org/abs/2607.16486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instrumental Transfer Learning for Solution Operators](https://arxiv.org/abs/2610.41262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instrumental Variable Analysis in Underrepresented Subpopulations Powered by Knowledge Transfer](https://arxiv.org/abs/2610.05680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Intelligent Domain Adaptation for Power System Transient Stability Assessment Under Varying Operating Scenarios](https://arxiv.org/abs/2606.14291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

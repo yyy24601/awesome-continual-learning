@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Geometric Matrix Completion with Recurrent Multi-Graph Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2017/hash/2eace51d8f796d04991c831a07059758-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Know-Evolve: Deep Temporal Reasoning for Dynamic Knowledge Graphs](https://proceedings.mlr.press/v70/trivedi17a.html) | 2017 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Neural Message Passing for Quantum Chemistry](https://proceedings.mlr.press/v70/gilmer17a.html) | 2017 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [VAIN: Attentional Multi-agent Predictive Modeling](https://proceedings.neurips.cc/paper_files/paper/2017/hash/748ba69d3e8d1af87f84fee909eef339-Abstract.html) | 2017 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -48,6 +49,7 @@
 | [Evaluation of cross-silo federated graph learning under data heterogeneity](https://doi.org/10.1007/s11704-025-50666-9) | 2026 | Frontiers of Computer Science | B | — | Metadata verified | metadata_api |
 | [Evolutionary Knowledge Transfer via Graph Learning for Many-Task Heterogeneous Routing Problems](https://doi.org/10.1109/tevc.2025.3649317) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
 | [FairGC: Fairness-aware Graph Condensation](https://doi.org/10.1109/ijcnn69854.2026.11729123) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FlowAdam: Implicit Regularization via Geometry-Aware Soft Momentum Injection](https://doi.org/10.1109/ijcnn69854.2026.11729766) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Graph Representation Learning in the Large Model Era: Foundations, Limitations, and Future Directions](https://doi.org/10.1145/3872810) | 2026 | ACM Transactions on Knowledge Discovery from Data | B | — | Metadata verified | metadata_api |
 | [How Embeddings Shape Graph Neural Networks: Classical vs Quantum-Oriented Node Representations](https://doi.org/10.1109/ijcnn69854.2026.11728756) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [KARAMEL: Knowledge-Aware Ranking for Multimodal Entity Linking in the Arts via Heterogeneous Graphs](https://doi.org/10.1007/s10994-026-07172-1) | 2026 | Machine Learning | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [An Algorithm for Fast Assembling Large-Scale Defect-Free Atom Arrays](https://arxiv.org/abs/2604.08669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analog quantum approximate optimization algorithm for solving the weighted MaxCut problem on three-dimensional single-atom Rydberg array](https://arxiv.org/abs/2611.13796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analog Quantum Asynchronous Event-Based Graph Neural Network](https://arxiv.org/abs/2606.11000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Analysis of Federated Graph Neural Networks for Predicting Nuclear Core Properties](https://doi.org/10.1145/3861039.3862797) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Analytic Drift Resister for Non-Exemplar Continual Graph Learning](https://arxiv.org/abs/2604.02633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

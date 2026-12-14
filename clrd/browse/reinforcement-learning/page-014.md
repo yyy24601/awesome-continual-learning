@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Unified Personalized Reward Model for Vision Generation](https://arxiv.org/abs/2602.02380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unified Thinker: A General Reasoning Modular Core for Image Generation](https://arxiv.org/abs/2601.03127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [UnifSrv: AP Selection for Achieving Uniformly Good Performance of CF-mMIMO in Realistic Urban Networks](https://arxiv.org/abs/2602.06780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unifying Hamilton-Jacobi Reachability and Reinforcement Learning](https://arxiv.org/abs/2601.08050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -167,6 +166,7 @@
 | [SymbXRL: Symbolic Explainable Deep Reinforcement Learning for Mobile Networks](https://doi.org/10.1109/infocom55648.2025.11044492) | 2025 | IEEE INFOCOM  - IEEE Conference on Computer Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TDPNavigator-Placer: Thermal- and Wirelength-Aware Chiplet Placement in 2.5D Systems Through Multi-Agent Reinforcement Learning](https://doi.org/10.1109/eptc67330.2025.11392651) | 2025 | IEEE 27th Electronics Packaging Technology Conference (EPTC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Discovery of new antiviral agents through artificial intelligence: in vitro and in vivo results](https://doi.org/10.1016/j.antiviral.2024.105818) | 2024 | Antiviral Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Federated TD Learning in Heterogeneous Environments with Average Rewards: A Two-timescale Approach with Polyak-Ruppert Averaging](https://doi.org/10.1109/cdc56724.2024.10885965) | 2024 | IEEE 63rd Conference on Decision and Control (CDC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Uncertainty-Aware Rank-One MIMO Q Network Framework for Accelerated Offline Reinforcement Learning](https://doi.org/10.1109/access.2024.3404474) | 2024 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An Introduction to Deep Reinforcement Learning](https://doi.org/10.1561/2200000071) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Painterly Harmonization](https://arxiv.org/abs/1804.03189) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

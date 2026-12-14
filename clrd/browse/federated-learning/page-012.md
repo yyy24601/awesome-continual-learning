@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [FedEAT: A Robustness Optimization Framework for Federated LLMs](https://arxiv.org/abs/2502.11863) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedEFM: Federated Endovascular Foundation Model with Unseen Data](https://arxiv.org/abs/2501.16992) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedEMA: Federated Exponential Moving Averaging with Negative Entropy Regularizer in Autonomous Driving](https://arxiv.org/abs/2505.00318) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedEM: A Privacy-Preserving Framework for Concurrent Utility Preservation in Federated Learning](https://arxiv.org/abs/2503.06021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -81,6 +80,7 @@
 | [FedGrAINS: Personalized SubGraph Federated Learning with Adaptive Neighbor Sampling](https://arxiv.org/abs/2501.12592) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedGraM: Defending Against Untargeted Attacks in Federated Learning via Embedding Gram Matrix](https://arxiv.org/abs/2505.14024) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedGRec: Dynamic Spatio-Temporal Federated Graph Learning for Secure and Efficient Cross-Border Recommendations](https://arxiv.org/abs/2505.18177) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FED-HARGPT: A Hybrid Centralized-Federated Approach of a Transformer-based Architecture for Human Context Recognition](https://doi.org/10.29327/1842969.1-372) | 2025 | Anais do XVII Simpósio Brasileiro de Automação Inteligente (SBAI 					) e XI Simpósio Brasileiro de Sistemas Elétricos (SBSE ) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedHC: A Hierarchical Clustered Federated Learning Framework for Satellite Networks](https://doi.org/10.1109/globecom59602.2025.11432605) | 2025 | GLOBECOM  -  IEEE Global Communications Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedHERO: A Federated Learning Approach for Node Classification Task on Heterophilic Graphs](https://arxiv.org/abs/2504.21206) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedHL: Federated Learning for Heterogeneous Low-Rank Adaptation via Unbiased Aggregation](https://arxiv.org/abs/2505.18494) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

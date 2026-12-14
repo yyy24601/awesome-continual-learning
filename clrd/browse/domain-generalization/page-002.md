@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Do Neural Networks Learn World Models?](https://proceedings.mlr.press/v267/zhang25j.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [When is Task Vector Provably Effective for Model Editing? A Generalization Analysis of Nonlinear Transformers](https://proceedings.iclr.cc/paper_files/paper/2025/hash/fb23cf87a9e04d7677b73c47acd060ef-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Partial Transportability for Domain Generalization](https://proceedings.neurips.cc/paper_files/paper/2024/hash/f90d2001ec7595d4b8fdfa4db966d154-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Vision Transformer Neural Architecture Search for Out-of-Distribution Generalization: Benchmark and Insights](https://proceedings.neurips.cc/paper_files/paper/2024/hash/9952369f49ecc064d169fe6612cbf204-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Bayesian Cross-Modal Alignment Learning for Few-Shot Out-of-Distribution Generalization](https://doi.org/10.1609/aaai.v37i9.26355) | 2023 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Causal Inference via Style Transfer for Out-of-distribution Generalisation](https://doi.org/10.1145/3580305.3599270) | 2023 | KDD | — | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -40,6 +43,8 @@
 | [Dementia Etiology Diagnosis via Collaborative Meta Knowledge Enhancement](https://doi.org/10.1109/tmi.2026.3727981) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Domain-generalizable Face Anti-Spoofing with Patch-based Multi-tasking and Artifact Pattern Conversion](https://doi.org/10.1016/j.patcog.2026.113640) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explainable Deepfake Detection with RL Enhanced Self-Blended Images](https://doi.org/10.1109/icassp55912.2026.11464556) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Federated Joint Learning for Domain and Class Generalization](https://doi.org/10.1109/icassp55912.2026.11462540) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FedRD: Reducing Divergences for Generalized Federated Learning via Heterogeneity-aware Parameter Guidance](https://doi.org/10.1109/icassp55912.2026.11460700) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Generalizable speech deepfake detection via meta-learned LoRA](https://doi.org/10.1109/icassp55912.2026.11463170) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GeoDINO: A Unified Geometry-Aware Framework for Multimodal Remote Sensing Semantic Segmentation Across Domains](https://doi.org/10.1109/tgrs.2026.3755058) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [iFuzz-Meta: An Interpretable Fuzzy Learning Framework Bridging Top-Down and Bottom-Up Knowledge Integration](https://doi.org/10.1109/tfuzz.2026.3683688) | 2026 | IEEE Transactions on Fuzzy Systems | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [Chaos Is a LADDER: Domain Generalization Beyond Invariance via Reweighting](https://arxiv.org/abs/2607.26458) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Characterizing the Edge of Stability in Variational Training Without Priors](https://arxiv.org/abs/2611.15990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Chart-RL: Generalized Chart Comprehension via Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2603.06958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CIV-DG: Conditional Instrumental Variables for Domain Generalization in Medical Imaging](https://arxiv.org/abs/2603.25202) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLEF HIPE-2026: Evaluating Accurate and Efficient Person-Place Relation Extraction from Multilingual Historical Texts](https://doi.org/10.1007/978-3-032-21321-1_46) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ClimateBench v2.0: Probabilistic Climate Model Benchmarking](https://arxiv.org/abs/2610.04558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Closed-loop domain generation enhances battery health diagnosis](https://arxiv.org/abs/2610.12859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CMHL: Contrastive Multi-Head Learning for Emotionally Consistent Text Classification](https://arxiv.org/abs/2603.14078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

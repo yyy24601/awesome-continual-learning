@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [A Dual Approach for Hierarchical Information-Theoretic Tree Abstractions](https://arxiv.org/abs/2512.01985) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Generalized Information Bottleneck Theory of Deep Learning](https://arxiv.org/abs/2509.26327) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AIF-SFDA: Autonomous Information Filter-driven Source-Free Domain Adaptation for Medical Image Segmentation](https://arxiv.org/abs/2501.03074) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning Task- and Reconstruction-Oriented Communications for Edge Intelligence](https://arxiv.org/abs/2502.15472) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -68,6 +67,7 @@
 | [FASIONAD++ : Integrating High-Level Instruction and Information Bottleneck in FAt-Slow fusION Systems for Enhanced Safety in Autonomous Driving with Adaptive Feedback](https://arxiv.org/abs/2503.08162) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feedback Descent: Open-Ended Text Optimization via Pairwise Comparison](https://arxiv.org/abs/2511.07919) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FINE: Factorized multimodal sentiment analysis via mutual INformation Estimation](https://arxiv.org/abs/2511.20167) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FITMM: Adaptive Frequency-Aware Multimodal Recommendation via Information-Theoretic Representation Learning](https://doi.org/10.1145/3746027.3755540) | 2025 | Proceedings of the 33rd ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FlowDistill: Scalable Traffic Flow Prediction via Distillation from LLMs](https://arxiv.org/abs/2504.02094) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FMMI: Flow Matching Mutual Information Estimation](https://arxiv.org/abs/2511.08552) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FTIN: Frequency-Time Integration Network for Inertial Odometry](https://arxiv.org/abs/2507.16120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

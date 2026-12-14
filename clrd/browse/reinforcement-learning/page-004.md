@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ALORE: Autonomous Large-Object Rearrangement with a Legged Manipulator](https://arxiv.org/abs/2602.04214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ALPACA: A Reinforcement Learning Environment for Medication Repurposing and Treatment Optimization in Alzheimer&#x27;s Disease](https://arxiv.org/abs/2602.19298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Alpha-RF: Automated RF-Filter-Circuit Design with Neural Simulator and Reinforcement Learning](https://arxiv.org/abs/2603.00104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Alternating Reinforcement Learning with Contextual Rubric Rewards: Beyond the Scalarization Strategy](https://arxiv.org/abs/2603.15646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Mathematical Theory of Agency and Intelligence](https://arxiv.org/abs/2602.22519) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AMIR-GRPO: Inducing Implicit Preference Signals into GRPO](https://arxiv.org/abs/2601.03661) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AML-QKD: Adaptive Machine Learning Framework for Real-time Parameter Tuning in QKD](https://arxiv.org/abs/2603.04192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Mobile Magnetic Manipulation Platform for Gastrointestinal Navigation with Deep Reinforcement Learning Control](https://doi.org/10.1109/ismr69606.2026.11536616) | 2026 | International Symposium on Medical Robotics (ISMR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [ChemBART: Pre-training a Reaction Language Model for Comprehensive Synthesis Planning](https://arxiv.org/abs/2601.02915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CHIMERA: Compact Synthetic Data for Generalizable LLM Reasoning](https://arxiv.org/abs/2603.00889) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Choice-Model-Assisted Q-learning for Delayed-Feedback Revenue Management](https://arxiv.org/abs/2602.02283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CI4A: Semantic Component Interfaces for Agents Empowering Web Automation](https://arxiv.org/abs/2601.14790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Clarify or Answer: Reinforcement Learning for Agentic VQA with Context Under-specification](https://arxiv.org/abs/2601.16400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLASH: Collision Learning via Augmented Sim-to-real Hybridization to Bridge the Reality Gap](https://arxiv.org/abs/2602.18707) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CLEANER: Self-Purified Trajectories Boost Agentic Reinforcement Learning](https://arxiv.org/abs/2601.15141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cleanly-DINO: Efficiently Learning Visual Task Spaces for Robotics](https://arxiv.org/abs/2611.20137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

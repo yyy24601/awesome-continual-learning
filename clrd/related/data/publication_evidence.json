@@ -93178,6 +93178,966 @@
         "method": "bibliographic_index_crossref_exact_title_year",
         "doi": "10.18653/2026.emnlp-main.1999"
       }
+    ],
+    "featurealignedspeechwatermarkingforrobustnesstoreconstructiondistortions": [
+      {
+        "title": "Feature-Aligned Speech Watermarking for Robustness to Reconstruction Distortions",
+        "venue": "IEEE International Conference on Multimedia and Expo (ICME)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icme66108.2026.11791693",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icme66108.2026.11791693"
+      }
+    ],
+    "featureawareoneshotfederatedlearningviahierarchicaltokensequences": [
+      {
+        "title": "Feature-Aware One-Shot Federated Learning via Hierarchical Token Sequences",
+        "venue": "AAAI",
+        "year": 2026,
+        "url": "https://doi.org/10.1609/aaai.v40i28.39557",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1609/aaai.v40i28.39557"
+      }
+    ],
+    "fedactconcurrentfederatedintelligenceacrossheterogeneousdatasources": [
+      {
+        "title": "FedACT: Concurrent Federated Intelligence across Heterogeneous Data Sources",
+        "venue": "IEEE International Parallel and Distributed Processing Symposium (IPDPS)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/ipdps65963.2026.00065",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/ipdps65963.2026.00065"
+      }
+    ],
+    "fedarksfederatedaggregationviarobustanddiscriminativeknowledgeselectionandintegrationforpersonreidentification": [
+      {
+        "title": "FedARKS: Federated Aggregation via Robust and Discriminative Knowledge Selection and Integration for Person Re-identification",
+        "venue": "AAAI",
+        "year": 2026,
+        "url": "https://doi.org/10.1609/aaai.v40i14.38124",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1609/aaai.v40i14.38124"
+      }
+    ],
+    "fedavgforharexploringthetradeoffbetweenpersonalizedandgeneralizationaccuracy": [
+      {
+        "title": "FedAvg for HAR: Exploring the Tradeoff Between Personalized and Generalization Accuracy",
+        "venue": "ICML",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icmlt69916.2026.11689227",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icmlt69916.2026.11689227"
+      }
+    ],
+    "fedbacfederatedbanditguidedadditiveclusteringinhierarchicalfederatedlearning": [
+      {
+        "title": "Fed-BAC: Federated Bandit-Guided Additive Clustering in Hierarchical Federated Learning",
+        "venue": "2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/flics70075.2026.11621922",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/flics70075.2026.11621922"
+      }
+    ],
+    "fedbstbilateralselftrainingforunsupervisedfederatedclassification": [
+      {
+        "title": "FedBST: Bilateral Self-Training for Unsupervised Federated Classification",
+        "venue": "IEEE International Conference on Multimedia and Expo (ICME)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icme66108.2026.11792000",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icme66108.2026.11792000"
+      }
+    ],
+    "fedbudjointincentiveandprivacyoptimizationforresourceconstrainedfederatedlearning": [
+      {
+        "title": "FEDBUD: Joint Incentive and Privacy Optimization for Resource-Constrained Federated Learning",
+        "venue": "IEEE 20th International Conference on Control and Automation (ICCA)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icca69928.2026.11618100",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icca69928.2026.11618100"
+      }
+    ],
+    "fedcarefederatedunlearningwithconflictawareprojectionandrelearningresistantrecovery": [
+      {
+        "title": "FedCARE: Federated Unlearning with Conflict-Aware Projection and Relearning-Resistant Recovery",
+        "venue": "IJCAI",
+        "year": 2026,
+        "url": "https://doi.org/10.24963/ijcai.2026/621",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.24963/ijcai.2026/621"
+      }
+    ],
+    "fedcausaldiffdecoupledsynchronizationforfederateddosimulationandpolicyevaluation": [
+      {
+        "title": "Fed-CausalDiff: Decoupled Synchronization for Federated Do-Simulation and Policy Evaluation",
+        "venue": "2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/flics70075.2026.11621931",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/flics70075.2026.11621931"
+      }
+    ],
+    "fedccaclientcentricadaptationagainstdataheterogeneityinfederatedlearningoniotdevices": [
+      {
+        "title": "FedCCA: Client-Centric Adaptation against Data Heterogeneity in Federated Learning on IoT Devices",
+        "venue": "IEEE Annual Congress on Artificial Intelligence of Things (AIoT)",
+        "year": 2025,
+        "url": "https://doi.org/10.1109/aiot66900.2025.00077",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/aiot66900.2025.00077"
+      }
+    ],
+    "fedcgrfederatedcrossdomaingenerativerecommendation": [
+      {
+        "title": "FedCGR: Federated Cross-Domain Generative Recommendation",
+        "venue": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3799682.3840895",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3799682.3840895"
+      }
+    ],
+    "fedcmapssabenchmarkforfederatedlearninginremainingusefullifeestimation": [
+      {
+        "title": "FedCMAPSS: A Benchmark for Federated Learning in Remaining Useful Life Estimation",
+        "venue": "IEEE 21st Conference on Industrial Electronics and Applications (ICIEA)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/iciea69691.2026.11760531",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/iciea69691.2026.11760531"
+      }
+    ],
+    "fedcompassfederatedclusteredandperiodicaggregationframeworkforhybridclassicalquantummodels": [
+      {
+        "title": "FEDCOMPASS: Federated Clustered and Periodic Aggregation Framework for Hybrid Classical-Quantum Models",
+        "venue": "ICASSP",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icassp55912.2026.11460735",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icassp55912.2026.11460735"
+      }
+    ],
+    "fedcrfafederatedcrossdomainrecommendationmethodwithsemanticdrivendeepknowledgefusion": [
+      {
+        "title": "FedCRF: A Federated Cross-domain Recommendation method with semantic-driven deep knowledge Fusion",
+        "venue": "Information Processing &amp; Management",
+        "year": 2026,
+        "url": "https://doi.org/10.1016/j.ipm.2026.104827",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1016/j.ipm.2026.104827"
+      }
+    ],
+    "feddetoxrobustfederatedslmalignmentviaondevicedatasanitization": [
+      {
+        "title": "FedDetox: Robust Federated SLM Alignment via On-Device Data Sanitization",
+        "venue": "IJCNN",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/ijcnn69854.2026.11729361",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/ijcnn69854.2026.11729361"
+      }
+    ],
+    "fedequilibriumframeworkfortopologicalparetocontrolinrobustandfairclinicalfederatedlearning": [
+      {
+        "title": "Fed-Equilibrium Framework for Topological Pareto Control in Robust and Fair Clinical Federated Learning",
+        "venue": "IEEE Canadian Conference on Electrical and Computer Engineering (CCECE)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/ccece68150.2026.11610166",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/ccece68150.2026.11610166"
+      }
+    ],
+    "federated3dgaussiansplattingforlargescalescenereconstructionatwirelessedge": [
+      {
+        "title": "Federated 3-D Gaussian Splatting for Large-Scale Scene Reconstruction at Wireless Edge",
+        "venue": "IEEE Journal on Selected Areas in Communications",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/jsac.2026.3740369",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/jsac.2026.3740369"
+      }
+    ],
+    "federatedbinarygatingwithserversidevisionlanguageinferenceforsurveillanceanomalyclassification": [
+      {
+        "title": "Federated Binary Gating with Server-Side Vision-Language Inference for Surveillance Anomaly Classification",
+        "venue": "International Conference on Advanced Visual and Signal-Based Systems (AVSS)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/avss69871.2026.11814860",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/avss69871.2026.11814860"
+      }
+    ],
+    "federatedcustomizationoflargemodelsapproachesexperimentsandinsights": [
+      {
+        "title": "Federated Customization of Large Models: Approaches, Experiments, and Insights",
+        "venue": "IEEE Network",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/mnet.2025.3648812",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/mnet.2025.3648812"
+      }
+    ],
+    "federatedensemblelearningwithprogressivemodelpersonalization": [
+      {
+        "title": "Federated ensemble learning with progressive model personalization",
+        "venue": "Expert Systems with Applications",
+        "year": 2027,
+        "url": "https://doi.org/10.1016/j.eswa.2026.134790",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1016/j.eswa.2026.134790"
+      }
+    ],
+    "federatedheterogeneouslanguagemodeloptimizationforhybridautomaticspeechrecognition": [
+      {
+        "title": "Federated Heterogeneous Language Model Optimization for Hybrid Automatic Speech Recognition",
+        "venue": "ICASSP",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icassp55912.2026.11460729",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icassp55912.2026.11460729"
+      }
+    ],
+    "federatedimputationunderheterogeneousfeaturespaces": [
+      {
+        "title": "Federated Imputation under Heterogeneous Feature Spaces",
+        "venue": "2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/flics70075.2026.11621887",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/flics70075.2026.11621887"
+      }
+    ],
+    "federatedjointlearningfordomainandclassgeneralization": [
+      {
+        "title": "Federated Joint Learning for Domain and Class Generalization",
+        "venue": "ICASSP",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icassp55912.2026.11462540",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icassp55912.2026.11462540"
+      }
+    ],
+    "federatedlearningandllmdriventhreatintelligenceforzerotrustiotarchitecture": [
+      {
+        "title": "Federated Learning and LLM-Driven Threat Intelligence for Zero Trust IoT Architecture",
+        "venue": "MILCOM  -  IEEE Military Communications Conference (MILCOM)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/milcom67113.2026.11820218",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/milcom67113.2026.11820218"
+      }
+    ],
+    "federatedlearningformalwareimageclassificationunderdataheterogeneity": [
+      {
+        "title": "Federated Learning for Malware Image Classification under Data Heterogeneity",
+        "venue": "Proceedings of the 23rd International Conference on Security and Cryptography",
+        "year": 2026,
+        "url": "https://doi.org/10.5220/0015078800004103",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.5220/0015078800004103"
+      }
+    ],
+    "federatedlearningformulticentersepsisearlypredictionwithprivacypreserving": [
+      {
+        "title": "Federated Learning for Multi-Center Sepsis Early Prediction with Privacy-Preserving",
+        "venue": "Joint International Conference on Automation-Intelligence-Safety (ICAIS) &amp;amp; International Symposium on Autonomous Systems (ISAS)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icaisisas68969.2026.11567674",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icaisisas68969.2026.11567674"
+      }
+    ],
+    "federatedlearningforsemanticcommunicationsovermultipleaccesschannels": [
+      {
+        "title": "Federated Learning for Semantic Communications Over Multiple Access Channels",
+        "venue": "IEEE 104th Vehicular Technology Conference (VTC2026-Fall)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/vtc2026-fall68024.2026.11758264",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/vtc2026-fall68024.2026.11758264"
+      }
+    ],
+    "federatedlearningontheamericansciencecloudusingappfl": [
+      {
+        "title": "Federated Learning on the American Science Cloud using APPFL",
+        "venue": "IEEE International Conference on eScience (eScience)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/escience70237.2026.00095",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/escience70237.2026.00095"
+      }
+    ],
+    "federatedlearningplayground": [
+      {
+        "title": "Federated Learning Playground",
+        "venue": "AAAI",
+        "year": 2026,
+        "url": "https://doi.org/10.1609/aaai.v40i48.42349",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1609/aaai.v40i48.42349"
+      }
+    ],
+    "federatedlearningwithquantumenhancedlstmforapplicationsinhighenergyphysics": [
+      {
+        "title": "Federated Learning with Quantum Enhanced LSTM for Applications in High Energy Physics",
+        "venue": "IJCNN",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/ijcnn69854.2026.11730005",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/ijcnn69854.2026.11730005"
+      }
+    ],
+    "federatedmedicalimagesegmentationunderrealworldlabelnoiseabenchmarksuitefornoisylabellearningmethodselection": [
+      {
+        "title": "Federated Medical Image Segmentation under Real-World Label Noise: A Benchmark Suite for Noisy Label Learning Method Selection",
+        "venue": "Journal of Imaging Informatics in Medicine",
+        "year": 2026,
+        "url": "https://doi.org/10.1007/s10278-026-02205-6",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1007/s10278-026-02205-6"
+      }
+    ],
+    "federatedmodalityspecificencodersandpartiallypersonalizedfusiondecoderformultimodalbraintumorsegmentation": [
+      {
+        "title": "Federated modality-specific encoders and partially personalized fusion decoder for multimodal brain tumor segmentation",
+        "venue": "Medical Image Analysis",
+        "year": 2025,
+        "url": "https://doi.org/10.1016/j.media.2025.103759",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1016/j.media.2025.103759"
+      }
+    ],
+    "federatedpersonalizationofearlyexitnetworks": [
+      {
+        "title": "Federated Personalization of Early-Exit Networks",
+        "venue": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3799682.3840572",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3799682.3840572"
+      }
+    ],
+    "federatedreinforcementlearningforefficientmobilecrowdsensingunderincompleteinformation": [
+      {
+        "title": "Federated Reinforcement Learning for Efficient Mobile Crowdsensing Under Incomplete Information",
+        "venue": "IEEE Internet of Things Journal",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/jiot.2026.3703076",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/jiot.2026.3703076"
+      }
+    ],
+    "federatedtdlearninginheterogeneousenvironmentswithaveragerewardsatwotimescaleapproachwithpolyakruppertaveraging": [
+      {
+        "title": "Federated TD Learning in Heterogeneous Environments with Average Rewards: A Two-timescale Approach with Polyak-Ruppert Averaging",
+        "venue": "IEEE 63rd Conference on Decision and Control (CDC)",
+        "year": 2024,
+        "url": "https://doi.org/10.1109/cdc56724.2024.10885965",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/cdc56724.2024.10885965"
+      }
+    ],
+    "federatedtransformergnnforprivacypreservingbraintumorlocalizationwithmodalitylevelexplainability": [
+      {
+        "title": "Federated Transformer-GNN for Privacy-Preserving Brain Tumor Localization with Modality-Level Explainability",
+        "venue": "Proceedings of the 19th International Joint Conference on Biomedical Engineering Systems and Technologies",
+        "year": 2026,
+        "url": "https://doi.org/10.5220/0014706700004070",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.5220/0014706700004070"
+      }
+    ],
+    "federateduserbehaviormodelingforprivacypreservingllmrecommendation": [
+      {
+        "title": "Federated user behavior modeling for privacy-preserving LLM recommendation",
+        "venue": "Expert Systems with Applications",
+        "year": 2027,
+        "url": "https://doi.org/10.1016/j.eswa.2026.135114",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1016/j.eswa.2026.135114"
+      }
+    ],
+    "federatedvisiontransformerwithadaptivefocallossformedicalimageclassification": [
+      {
+        "title": "Federated vision transformer with adaptive focal loss for medical image classification",
+        "venue": "Knowledge-Based Systems",
+        "year": 2026,
+        "url": "https://doi.org/10.1016/j.knosys.2026.115474",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1016/j.knosys.2026.115474"
+      }
+    ],
+    "fedgmigenerativemodeldrivenfederatedlearningforprobabilisticmixtureinference": [
+      {
+        "title": "FedGMI: Generative Model-Driven Federated Learning for Probabilistic Mixture Inference",
+        "venue": "IEEE Transactions on Artificial Intelligence",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/tai.2026.3710710",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/tai.2026.3710710"
+      }
+    ],
+    "fedguarddcprivacypreservingfederatedloadforecastingandcyberattackdetectionfordatacenterloadsintransmissionsystems": [
+      {
+        "title": "FedGuard-DC: Privacy-Preserving Federated Load Forecasting and Cyber-Attack Detection for Data-Center Loads in Transmission Systems",
+        "venue": "58th North American Power Symposium (NAPS)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/naps73692.2026.11799886",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/naps73692.2026.11799886"
+      }
+    ],
+    "fedguibenchmarkingfederatedguiagentsacrossheterogeneousplatformsdevicesandoperatingsystems": [
+      {
+        "title": "FedGUI: Benchmarking Federated GUI Agents across Heterogeneous Platforms, Devices, and Operating Systems",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.findings-acl.1436",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.findings-acl.1436"
+      }
+    ],
+    "fedhargptahybridcentralizedfederatedapproachofatransformerbasedarchitectureforhumancontextrecognition": [
+      {
+        "title": "FED-HARGPT: A Hybrid Centralized-Federated Approach of a\n\t\t\t\t\t\tTransformer-based Architecture for Human Context Recognition",
+        "venue": "Anais do XVII Simpósio Brasileiro de Automação Inteligente (SBAI\n\t\t\t\t\t) e XI Simpósio Brasileiro de Sistemas Elétricos (SBSE )",
+        "year": 2025,
+        "url": "https://doi.org/10.29327/1842969.1-372",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.29327/1842969.1-372"
+      }
+    ],
+    "fedhenetafrugalfederatedlearningframeworkforheterogeneousenvironments": [
+      {
+        "title": "FedHENet: A Frugal Federated Learning Framework for Heterogeneous Environments",
+        "venue": "ESANN  proceesdings",
+        "year": 2026,
+        "url": "https://doi.org/10.14428/esann/2026.es2026-165",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.14428/esann/2026.es2026-165"
+      }
+    ],
+    "fedkpertacklinggeneralizationandpersonalizationinmedicalfederatedlearningviaknowledgepersonalization": [
+      {
+        "title": "FedKPer: Tackling Generalization and Personalization in Medical Federated Learning via Knowledge Personalization",
+        "venue": "IEEE International Conference on Image Processing (ICIP)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icip61757.2026.11630303",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icip61757.2026.11630303"
+      }
+    ],
+    "fedleccclusterandlossguidedclientselectionforfederatedlearningundernoniiddata": [
+      {
+        "title": "FedLECC: Cluster- and Loss-Guided Client Selection for Federated Learning under Non-IID Data",
+        "venue": "IEEE INFOCOM  - IEEE Conference on Computer Communications",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/infocom59046.2026.11571294",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/infocom59046.2026.11571294"
+      }
+    ],
+    "fedlistingfederatedlabeldistributioninferenceingraphneuralnetworks": [
+      {
+        "title": "Fed-Listing: Federated Label Distribution Inference in Graph Neural Networks",
+        "venue": "35th International Conference on Computer Communications and Networks (ICCCN)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icccn69946.2026.11662767",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icccn69946.2026.11662767"
+      }
+    ],
+    "fedllmaprivacypreservingfederatedlargelanguagemodelforexplainabletrafficflowprediction": [
+      {
+        "title": "FedLLM: A privacy-preserving federated large language model for explainable traffic flow prediction",
+        "venue": "Intelligent Systems with Applications",
+        "year": 2026,
+        "url": "https://doi.org/10.1016/j.iswa.2026.200758",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1016/j.iswa.2026.200758"
+      }
+    ],
+    "fedmentalevaluatingfederatedlearningformentalhealthdetectionfromsocialmediadata": [
+      {
+        "title": "FedMental: Evaluating Federated Learning for Mental Health Detection from Social Media Data",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.acl-long.1899",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.acl-long.1899"
+      }
+    ],
+    "fedmmfederatedcollaborativesignalquantizationformultimarketctrprediction": [
+      {
+        "title": "FedMM: Federated Collaborative Signal Quantization for Multi-Market CTR Prediction",
+        "venue": "SIGIR",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3805712.3809654",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3805712.3809654"
+      }
+    ],
+    "fedmtfifeatureimportancebasedoptimizedmultiteacherknowledgedistillationinheterogeneousfederatedlearningenvironment": [
+      {
+        "title": "FedMTFI: Feature Importance Based Optimized Multi Teacher Knowledge Distillation in Heterogeneous Federated Learning Environment",
+        "venue": "IJCNN",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/ijcnn69854.2026.11729429",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/ijcnn69854.2026.11729429"
+      }
+    ],
+    "fedopaloneshotfederatedlearningviaanalyticvisualprompttuning": [
+      {
+        "title": "FedOPAL: One-Shot Federated Learning via Analytic Visual Prompt Tuning",
+        "venue": "2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/flics70075.2026.11621904",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/flics70075.2026.11621904"
+      }
+    ],
+    "fedpsamodelingbehavioralstalenessinasynchronousfederatedlearning": [
+      {
+        "title": "FedPSA: Modeling behavioral staleness in asynchronous federated learning",
+        "venue": "Expert Systems with Applications",
+        "year": 2026,
+        "url": "https://doi.org/10.1016/j.eswa.2026.133003",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1016/j.eswa.2026.133003"
+      }
+    ],
+    "fedrdreducingdivergencesforgeneralizedfederatedlearningviaheterogeneityawareparameterguidance": [
+      {
+        "title": "FEDRD: Reducing Divergences for Generalized Federated Learning via Heterogeneity-Aware Parameter Guidance",
+        "venue": "ICASSP",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icassp55912.2026.11460700",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icassp55912.2026.11460700"
+      }
+    ],
+    "fedsqoptimizedweightaveragingviafixedgating": [
+      {
+        "title": "FedSQ: Optimized Weight Averaging via Fixed Gating",
+        "venue": "2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/flics70075.2026.11621960",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/flics70075.2026.11621960"
+      }
+    ],
+    "fedsubmuoncommunicationefficientfederatedllmfinetuningviastructuredsubspacemuon": [
+      {
+        "title": "FedSubMuon: Communication-Efficient Federated LLM Fine-Tuning via Structured Subspace Muon",
+        "venue": "EMNLP",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/2026.findings-emnlp.990",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/2026.findings-emnlp.990"
+      }
+    ],
+    "fedtastetopologyawarestructuraltransferformultimodalfederatedlearningwithmissingmodalities": [
+      {
+        "title": "FedTaste: Topology-Aware Structural Transfer for Multimodal Federated Learning with Missing Modalities",
+        "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3767308.3836035",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3767308.3836035"
+      }
+    ],
+    "feduafuncertaintyawarefusionwithreliabilityguidedaggregationformultimodalfederatedsentimentanalysis": [
+      {
+        "title": "FedUAF: Uncertainty-Aware Fusion with Reliability-Guided Aggregation for Multimodal Federated Sentiment Analysis",
+        "venue": "IEEE International Conference on Multimedia and Expo (ICME)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icme66108.2026.11791661",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icme66108.2026.11791661"
+      }
+    ],
+    "fedvarprototypealignedfederatedframeworkforvideoanomalyrecognition": [
+      {
+        "title": "FedVAR: Prototype-aligned federated framework for Video Anomaly Recognition",
+        "venue": "Future Generation Computer Systems",
+        "year": 2027,
+        "url": "https://doi.org/10.1016/j.future.2026.108745",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1016/j.future.2026.108745"
+      }
+    ],
+    "fedvggradientguidedaggregationforenhancedfederatedlearning": [
+      {
+        "title": "FedVG: Gradient-Guided Aggregation for Enhanced Federated Learning",
+        "venue": "CVPR",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/cvprf71909.2026.00273",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/cvprf71909.2026.00273"
+      }
+    ],
+    "fedzmgefficientclientsideoptimizationinfederatedlearning": [
+      {
+        "title": "FedZMG: Efficient Client-Side Optimization in Federated Learning",
+        "venue": "IEEE Open Journal of the Computer Society",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/ojcs.2026.3748315",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/ojcs.2026.3748315"
+      }
+    ],
+    "fewersimulationssharpercovariancesreducingmockcovariancenoisewithzeldovichapproximationcontrolvariates": [
+      {
+        "title": "Fewer simulations, sharper covariances: Reducing mock covariance noise with Zel’dovich approximation control variates",
+        "venue": "Physical Review D",
+        "year": 2026,
+        "url": "https://doi.org/10.1103/tttv-bycj",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1103/tttv-bycj"
+      }
+    ],
+    "fewmedoidsanembarrassinglysimplecoresetselectionmethodforfewshotknowledgedistillation": [
+      {
+        "title": "Few-Medoids: An Embarrassingly Simple Coreset Selection Method for Few-Shot Knowledge Distillation",
+        "venue": "Procedia Computer Science",
+        "year": 2026,
+        "url": "https://doi.org/10.1016/j.procs.2026.10.247",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1016/j.procs.2026.10.247"
+      }
+    ],
+    "fewshotclassincrementallearningviagenerativecomemoryregularization": [
+      {
+        "title": "Few-shot Class-Incremental Learning via Generative Co-Memory Regularization",
+        "venue": "International Journal of Computer Vision",
+        "year": 2026,
+        "url": "https://doi.org/10.1007/s11263-026-02746-x",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1007/s11263-026-02746-x"
+      }
+    ],
+    "fewshotdomainadaptationwithtemporalreferencesandstaticpriorsforglaciercalvingfrontdelineation": [
+      {
+        "title": "Few-Shot Domain Adaptation with Temporal References and Static Priors for Glacier Calving Front Delineation",
+        "venue": "IEEE International Conference on Image Processing (ICIP)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icip61757.2026.11630261",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icip61757.2026.11630261"
+      }
+    ],
+    "fewshotneuraldifferentiablesimulatorrealtosimrigidcontactmodeling": [
+      {
+        "title": "Few-Shot Neural Differentiable Simulator: Real-to-Sim Rigid-Contact Modeling",
+        "venue": "ICRA",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icra57385.2026.11695915",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icra57385.2026.11695915"
+      }
+    ],
+    "fewshotvideoobjectsegmentationinxrayangiographyusinglocalmatchingandspatiotemporalconsistencyloss": [
+      {
+        "title": "Few-shot video object segmentation in X-ray angiography using local matching and spatio-temporal consistency loss",
+        "venue": "Neural Networks",
+        "year": 2026,
+        "url": "https://doi.org/10.1016/j.neunet.2026.108808",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1016/j.neunet.2026.108808"
+      }
+    ],
+    "fggmfisherguidedgradientmaskingforcontinuallearning": [
+      {
+        "title": "FGGM: Fisher-Guided Gradient Masking for Continual Learning",
+        "venue": "ICASSP",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icassp55912.2026.11462111",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icassp55912.2026.11462111"
+      }
+    ],
+    "fgrpodontletyourpolicylearntheobviousandforgettherare": [
+      {
+        "title": "F-GRPO: Don’t Let Your Policy Learn the Obvious and Forget the Rare",
+        "venue": "EMNLP",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/2026.emnlp-main.1411",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/2026.emnlp-main.1411"
+      }
+    ],
+    "fightpoisonwithpoisonenhancingrobustnessinfewshotmachinegeneratedtextdetectionwithadversarialtraining": [
+      {
+        "title": "Fight Poison with Poison: Enhancing Robustness in Few-shot Machine-Generated Text Detection with Adversarial Training",
+        "venue": "EMNLP",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/2026.emnlp-main.171",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/2026.emnlp-main.171"
+      }
+    ],
+    "figmatowardsfinegrainedmusicretrieval": [
+      {
+        "title": "FIGMA: Towards FIne-Grained Music retrievAl",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.acl-long.2197",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.acl-long.2197"
+      }
+    ],
+    "fillinginthemechanismshowdolmslearnfillergapdependenciesunderdevelopmentalconstraints": [
+      {
+        "title": "Filling in the Mechanisms: How do LMs Learn Filler-Gap Dependencies under Developmental Constraints?",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.findings-acl.1737",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.findings-acl.1737"
+      }
+    ],
+    "filterlossatransferlearningapproachforcommunicationscenerecognition": [
+      {
+        "title": "FilterLoss: A Transfer Learning Approach for Communication Scene Recognition",
+        "venue": "11th International Conference on Computer and Communications (ICCC)",
+        "year": 2025,
+        "url": "https://doi.org/10.1109/iccc68654.2025.11438138",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/iccc68654.2025.11438138"
+      }
+    ],
+    "findingreliefshapingreasoningbehaviorwithoutreasoningsupervisionviabeliefengineering": [
+      {
+        "title": "Finding RELIEF: Shaping Reasoning Behavior without Reasoning Supervision via Belief Engineering",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.findings-acl.218",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.findings-acl.218"
+      }
+    ],
+    "finegrainedanalysisofsharedsyntacticmechanismsinlanguagemodels": [
+      {
+        "title": "Fine-Grained Analysis of Shared Syntactic Mechanisms in Language Models",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.acl-long.2078",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.acl-long.2078"
+      }
+    ],
+    "finegrainedgeneralizationviastructuralizingconceptandfeaturespaceintocommonalityspecificityandconfounding": [
+      {
+        "title": "Fine-Grained Generalization via Structuralizing Concept and Feature Space into Commonality, Specificity and Confounding",
+        "venue": "AAAI",
+        "year": 2026,
+        "url": "https://doi.org/10.1609/aaai.v40i12.38010",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1609/aaai.v40i12.38010"
+      }
+    ],
+    "finememfinegrainedfeedbackalignmentforlonghorizonmemorymanagement": [
+      {
+        "title": "Fine-Mem: Fine-Grained Feedback Alignment for Long-Horizon Memory Management",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.acl-long.900",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.acl-long.900"
+      }
+    ],
+    "finetuningfreediffusionmodelwithadaptiveconstraintguidanceforinorganiccrystalstructuregeneration": [
+      {
+        "title": "Fine-tuning-free diffusion model with adaptive constraint guidance for inorganic crystal structure generation",
+        "venue": "Computational Science and Engineering",
+        "year": 2026,
+        "url": "https://doi.org/10.1007/s44207-026-00021-y",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1007/s44207-026-00021-y"
+      }
+    ],
+    "finetuningllmsfortranslationgeneralforgettingmitigationdoesnotpreservemtspecificinstructionfollowing": [
+      {
+        "title": "Fine-Tuning LLMs for Translation: General Forgetting Mitigation Does Not Preserve MT-Specific Instruction Following",
+        "venue": "Proceedings of the Eleventh Conference on Machine Translation",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/2026.wmt-main.36",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/2026.wmt-main.36"
+      }
+    ],
+    "finetuningvsincontextlearninginlargelanguagemodelsaformallanguagelearningperspective": [
+      {
+        "title": "Fine-tuning vs. In-context Learning in Large Language Models: A Formal Language Learning Perspective",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.acl-long.1932",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.acl-long.1932"
+      }
+    ],
+    "finstresstsaparametricsyntheticbenchmarkfortimeseriesforecastinginfinance": [
+      {
+        "title": "FinStressTS: A Parametric Synthetic Benchmark for Time-Series Forecasting in Finance",
+        "venue": "KDD",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3770855.3817578",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3770855.3817578"
+      }
+    ],
+    "firstseethendesignamultistakeholderviewforoptimalperformancefairnesstradeoffs": [
+      {
+        "title": "First-See-Then-Design: A Multi-Stakeholder View for Optimal Performance-Fairness Trade-Offs",
+        "venue": "Proceedings of the  ACM Conference on Fairness, Accountability, and Transparency",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3805689.3806541",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3805689.3806541"
+      }
+    ],
+    "fitmmadaptivefrequencyawaremultimodalrecommendationviainformationtheoreticrepresentationlearning": [
+      {
+        "title": "FITMM: Adaptive Frequency-Aware Multimodal Recommendation via Information-Theoretic Representation Learning",
+        "venue": "Proceedings of the 33rd ACM International Conference on Multimedia",
+        "year": 2025,
+        "url": "https://doi.org/10.1145/3746027.3755540",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3746027.3755540"
+      }
+    ],
+    "flamevaluatingmodelperformancewithaggregatablemeasuresinfederatedlearning": [
+      {
+        "title": "FLAM: Evaluating Model Performance with Aggregatable Measures in Federated Learning",
+        "venue": "2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/flics70075.2026.11621886",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/flics70075.2026.11621886"
+      }
+    ],
+    "flashefficientimpactfalldetectionwithunifiedhypergraphstatespacemodel": [
+      {
+        "title": "FLASH: Efficient Impact Fall Detection with Unified Hypergraph State-Space Model",
+        "venue": "IEEE International Conference on Image Processing (ICIP)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icip61757.2026.11630266",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icip61757.2026.11630266"
+      }
+    ],
+    "flashunifiedatrainingfreeandtaskawareaccelerationframeworkfornativeunifiedmodels": [
+      {
+        "title": "Flash-Unified: A Training-Free and Task-Aware Acceleration Framework for Native Unified Models",
+        "venue": "CVPR",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/cvprf71909.2026.00876",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/cvprf71909.2026.00876"
+      }
+    ],
+    "flexmarlgraphdrivenrollouttrainingcodesignforllmbasedmultiagentreinforcementlearning": [
+      {
+        "title": "FlexMARL: Graph-Driven Rollout-Training Co-Design for LLM-Based Multi-Agent Reinforcement Learning",
+        "venue": "Proceedings of the  ACM SIGOPS Annual Technical Conference",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3828523.3857118",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3828523.3857118"
+      }
+    ],
+    "florafusionlatentforopticalreconstructionandfloodareasegmentationviacrossmodalmultitaskdistillationnetwork": [
+      {
+        "title": "FLoRA: Fusion-Latent for Optical Reconstruction and Flood Area Segmentation via Cross-Modal Multitask Distillation Network",
+        "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/tgrs.2026.3701300",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/tgrs.2026.3701300"
+      }
+    ],
+    "flowadamimplicitregularizationviageometryawaresoftmomentuminjection": [
+      {
+        "title": "FlowAdam: Implicit Regularization via Geometry-Aware Soft Momentum Injection",
+        "venue": "IJCNN",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/ijcnn69854.2026.11729766",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/ijcnn69854.2026.11729766"
+      }
+    ],
+    "flowaugmentationandknowledgedistillationforlightweightfacepresentationattackdetection": [
+      {
+        "title": "Flow Augmentation and Knowledge Distillation for Lightweight Face Presentation Attack Detection",
+        "venue": "IEEE 20th International Conference on Automatic Face and Gesture Recognition (FG)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/fg67764.2026.11557065",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/fg67764.2026.11557065"
+      }
+    ],
+    "flowitglobalmatchingviahierarchicaltransformersandoptimaltransportforopticalflow": [
+      {
+        "title": "FlowIt: Global Matching via Hierarchical Transformers and Optimal Transport for Optical Flow",
+        "venue": "BMVC",
+        "year": 2026,
+        "url": "https://doi.org/10.5244/c.40.68",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.5244/c.40.68"
+      }
+    ],
+    "flowmapdistillationonrelationmanifoldsforimagerestoration": [
+      {
+        "title": "Flow-Map Distillation on Relation Manifolds for Image Restoration",
+        "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3767308.3836125",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3767308.3836125"
+      }
+    ],
+    "flowmatchinganddiffusionmodelsviapointnetforgeneratingfluidfieldsonirregulargeometries": [
+      {
+        "title": "Flow matching and diffusion models via PointNet for generating fluid fields on irregular geometries",
+        "venue": "Computer Methods in Applied Mechanics and Engineering",
+        "year": 2026,
+        "url": "https://doi.org/10.1016/j.cma.2026.119037",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1016/j.cma.2026.119037"
+      }
+    ],
+    "flowsegrpotrainingflowmatchingspeechenhancementviaonlinereinforcementlearning": [
+      {
+        "title": "FlowSE-GRPO: Training Flow Matching Speech Enhancement via Online Reinforcement Learning",
+        "venue": "ICASSP",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icassp55912.2026.11461623",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icassp55912.2026.11461623"
+      }
+    ],
+    "flrspprivacypreservingfederatedlearningusingrandomlyselectedmodelparameters": [
+      {
+        "title": "FLRSP: privacy-preserving federated learning using randomly selected model parameters",
+        "venue": "APSIPA Transactions on Signal and Information Processing",
+        "year": 2026,
+        "url": "https://doi.org/10.1108/atsip-01-2026-0004",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1108/atsip-01-2026-0004"
+      }
+    ],
+    "focussessionhardwareandsoftwaretechniquesforacceleratingmultimodalfoundationmodels": [
+      {
+        "title": "Focus Session: Hardware and Software Techniques for Accelerating Multimodal Foundation Models",
+        "venue": "Design, Automation &amp;amp; Test in Europe Conference (DATE)",
+        "year": 2026,
+        "url": "https://doi.org/10.23919/date69613.2026.11539480",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.23919/date69613.2026.11539480"
+      }
     ]
   },
   "sources": {
