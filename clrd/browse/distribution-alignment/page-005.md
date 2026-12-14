@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FLOW: Feature-Level Optimal Warping for Generalized Remote Physiological Measurement](https://arxiv.org/abs/2609.38913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FlowLOT: Linearized Optimal Transport for Flow Cytometry Analysis](https://arxiv.org/abs/2609.17906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Flow-Matched Motion Priors: Online Optimal-Transport Rewards for Imitation Learning](https://arxiv.org/abs/2609.15631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow Matching for Probabilistic Monocular 3D Human Pose Estimation](https://arxiv.org/abs/2601.16763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow Matching from Viewpoint of Proximal Operators](https://arxiv.org/abs/2602.12683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fluctuations of the quadratic matching cost on the flat torus: dimensions two, three and four](https://arxiv.org/abs/2609.26597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -175,21 +178,19 @@
 | [Interpretable Multimodal Data Fusion via Optimal Transport Alignment and Feature Graph Embedding](https://arxiv.org/abs/2612.11624) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Invariant Multi-Marginal Optimal Transport](https://arxiv.org/abs/2612.16592) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Inverse Problems for the Monge-Ampère Equation: Linearization and Nonlinear Recovery](https://arxiv.org/abs/2606.13939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inverse Stochastic Control via Generalized Schrödinger Problems](https://arxiv.org/abs/2601.09210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IUP-Pose: Decoupled Iterative Uncertainty Propagation for Real-time Relative Pose Regression via Implicit Dense Alignment v1](https://arxiv.org/abs/2603.19625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JEDI: JEPA-to-Edge Distillation for Efficient Cropland Segmentation from Satellite Imagery](https://arxiv.org/abs/2609.07915) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JMT-YOLO: Multi-task Domain Adaptation via Segmentation-Guided Consistency Learning](https://arxiv.org/abs/2610.12901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Distribution Alignment for Universal Domain Adaptation](https://arxiv.org/abs/2608.24429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Latent Reasoning and Observation for Agentic Video Understanding](https://arxiv.org/abs/2610.35229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Learning of Factual and Counterfactual Worlds for Causal Prior-data Fitted Networks](https://arxiv.org/abs/2611.19710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Segmentation and Grading with Iterative Optimization for Multimodal Glaucoma Diagnosis](https://arxiv.org/abs/2603.14188) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Segmentation and Grading with Iterative Optimization for Multimodal Glaucoma Diagnosis](https://doi.org/10.1109/isbi61048.2026.11515543) | 2026 | IEEE 23rd International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [JudgeMix: Judge-Guided Mixed-Rollout Data Synthesis for LLM Agents](https://arxiv.org/abs/2611.16174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Just Add Noise: Renoise-Denoise is a Universal Primitive for Generative Control](https://arxiv.org/abs/2612.11776) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Just Align $\bm{x}$: Aligning Predictions, Not Representations](https://arxiv.org/abs/2610.00600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kantorovich Distance via Spanning Trees: Properties and Algorithms](https://arxiv.org/abs/2601.08396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kantorovich Regression Analysis of Random Distributions with Mixed Predictors](https://arxiv.org/abs/2603.08511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kd-tree Based Wasserstein Distance Approximation for High-Dimensional Data](https://arxiv.org/abs/2601.12975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KG-CMI: Knowledge graph enhanced cross-Mamba interaction for medical visual question answering](https://arxiv.org/abs/2604.00601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kinematic Interface for the Wild: Modular Bimanual Loco-Manipulation Capture from 360$^{\circ}$ Cameras Alone](https://arxiv.org/abs/2609.22809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kinetic Mean-Field Planning via Schrödinger Bridges: Existence, Penalization, and Consistency Bounds](https://arxiv.org/abs/2610.28924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [K-MaT: Knowledge-Anchored Manifold Transport for Cross-Modal Prompt Learning in Medical Imaging](https://arxiv.org/abs/2603.06340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +198,9 @@
 | [Label-Free Performance Estimation of Deep Learning Based Radar Detectors in Time-Varying Environments](https://arxiv.org/abs/2611.01407) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LAB-Tab: LLM-Augmented Bayesian Network Adaptation for Few-Shot Tabular Generation](https://arxiv.org/abs/2608.01879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lagrangian Flow Matching: A Least-Action Framework for Principled Path Design](https://arxiv.org/abs/2605.15419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Language on Demand, Knowledge at Core: Composing LLMs with Encoder-Decoder Translation Models for Extensible Multilinguality](https://arxiv.org/abs/2603.17512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Language Model Assisted Transportation Planning through a Differentiable User Equilibrium Layer](https://arxiv.org/abs/2610.16140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large-scale regularity theory for optimal $p-$transport maps and application to concentration in the matching problem](https://arxiv.org/abs/2611.25660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large-time behavior and accuracy of the Mean-Field Ensemble Kalman Filter in the Linear Detectable Setting](https://arxiv.org/abs/2606.07729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LaST-VLA: Thinking in Latent Spatio-Temporal Space for Vision-Language-Action in Autonomous Driving](https://arxiv.org/abs/2603.01928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Latent Bridge: From Video Latents to 3D Geometry via Feature Alignment](https://arxiv.org/abs/2610.28521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Latent Denoising Improves Visual Alignment in Large Multimodal Models](https://arxiv.org/abs/2604.21343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Latent Denoising Improves Visual Alignment in Large Multimodal Models](https://doi.org/10.1145/3767308.3836424) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

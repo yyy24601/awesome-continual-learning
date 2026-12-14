@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Graph Edit Distance Formulation for the Vehicle Routing Problem: Theory and Analysis](https://doi.org/10.1109/access.2026.3713601) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [GraphFAS: A Distributed System for Automated Graph Feature Generation and Selection in Industrial Transaction Networks](https://doi.org/10.1145/3799682.3840143) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Graph Hierarchical Recurrence for Long-Range Generalization](https://arxiv.org/abs/2605.18387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraphIP-Bench: How Hard Is It to Steal a Graph Neural Network, and Can We Stop It?](https://arxiv.org/abs/2605.12827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GRAPHLCP: Structure-Aware Localized Conformal Prediction on Graphs](https://arxiv.org/abs/2605.08074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphLeap: Decoupling Graph Construction and Convolution for Vision GNN Acceleration on FPGA](https://doi.org/10.1109/fccm68464.2026.00019) | 2026 | IEEE 34th Annual International Symposium on Field-Programmable Custom Computing Machines (FCCM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Graph-Learned Spring SST Evolution and Land-Ocean Synergy Improve Yangtze Summer Rainfall Prediction](https://arxiv.org/abs/2610.23094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [In-Context Residual Calibration for Uncertainty Quantification of Energy Time Series over Graphs](https://arxiv.org/abs/2606.31804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incorporating Deep Learning Design in Database Queries](https://arxiv.org/abs/2605.24207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incorporating Inelasticity Reconstruction into Neutrino Mass Ordering Studies with IceCube](https://arxiv.org/abs/2604.23055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incremental GNN Embedding Computation on Streaming Graphs](https://doi.org/10.1109/icde65706.2026.00176) | 2026 | IEEE 42nd International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Inductive Biases in Field-Level Cosmological Inference from Galaxy Catalogs](https://doi.org/10.3847/1538-4357/aea400) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Inductive Correlation Clustering with Graph Neural Networks](https://doi.org/10.1145/3799682.3840656) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Inferring Inventory Dynamics from Supply Chain Networks: A Graph Learning Approach with Autonomous Validation](https://arxiv.org/abs/2607.10642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

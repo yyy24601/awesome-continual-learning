@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fast Tri-Hybrid Beamforming via Deep Unfolding](https://doi.org/10.1109/tsp.2026.3739679) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Feasible but Not Safe: Constraint Violations and Report-Channel Attacks in Learned Cell-Free ISAC Association](https://doi.org/10.1145/3842433.3843753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FEAST: Fully Connected Expressive Attention for Spatial Transcriptomics](https://arxiv.org/abs/2603.25247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feature-Aware Anisotropic Local Differential Privacy for Utility-Preserving Graph Representation Learning in Metal Additive Manufacturing](https://arxiv.org/abs/2604.05077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature-Aware Edge Sampling for Approximate One-Step Laplacian Propagation](https://arxiv.org/abs/2611.16169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Graph AGI for Cross-Border Insider Threat Intelligence in Government Financial Schemes](https://arxiv.org/abs/2602.16109) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Layer-Wise Exchange for Cross-Client Money Laundering Pattern Detection](https://arxiv.org/abs/2605.06433) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Graph-dependent pooling: adaptive granularity in hierarchical graph neural networks](https://arxiv.org/abs/2610.33623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphDLG: Exploring Deep Leakage from Gradients in Federated Graph Learning](https://arxiv.org/abs/2601.19745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphECG: A Physically Grounded, Electrode-Based Representation for Electrocardiogram Learning](https://arxiv.org/abs/2612.16343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Edit Distance Formulation for the Vehicle Routing Problem: Theory and Analysis](https://doi.org/10.1109/access.2026.3713601) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [GraphFAS: A Distributed System for Automated Graph Feature Generation and Selection in Industrial Transaction Networks](https://doi.org/10.1145/3799682.3840143) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Graph Hierarchical Recurrence for Long-Range Generalization](https://arxiv.org/abs/2605.18387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraphIP-Bench: How Hard Is It to Steal a Graph Neural Network, and Can We Stop It?](https://arxiv.org/abs/2605.12827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

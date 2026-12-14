@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Distribution Matching Approach to Neural Piano Transcription with Optimal Transport](https://doi.org/10.1109/icassp55912.2026.11461003) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AlignMamba-2: Enhancing Multimodal Fusion and Sentiment Analysis with Modality-Aware Mamba](https://doi.org/10.1016/j.patcog.2026.113517) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [BCMDA: Bidirectional Correlation Maps Domain Adaptation for Mixed Domain Semi-Supervised Medical Image Segmentation](https://doi.org/10.1016/j.neunet.2026.108877) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Mapping : Domain-Invariant Representations via Spectral Embedding of Optimal Transport Plans](https://doi.org/10.1109/icassp55912.2026.11462413) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -27,8 +28,10 @@
 | [Bidirectional Adaptive Transformers for Multimodal Anomaly Detection](https://doi.org/10.1016/j.eswa.2026.132129) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Domain Distribution Alignment for Segmentation of Private Unannotated 3D Medical Images](https://doi.org/10.1145/3822597) | 2026 | ACM Transactions on Computing for Healthcare | C | — | Metadata verified | metadata_api |
 | [DDS-UDA: Dual-Domain Synergy for Unsupervised Domain Adaptation in Joint Segmentation of Optic Disc and Optic Cup](https://doi.org/10.1016/j.media.2026.104056) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [KG-CMI: Knowledge graph enhanced cross-Mamba interaction for medical visual question answering](https://doi.org/10.1109/tii.2026.3676874) | 2026 | IEEE Transactions on Industrial Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Optimal transport-guided multivariable model for point set matching problems](https://doi.org/10.1016/j.sigpro.2025.110090) | 2026 | Signal Processing | C | — | Metadata verified | metadata_api |
 | [Bridging the climate to energy data gap: simulated annealing for representative climate year selection](https://doi.org/10.1016/j.apenergy.2026.129090) | 2027 | Applied Energy | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Inverse Stochastic Control via Generalized Schrödinger Problems](https://doi.org/10.1016/j.sysconle.2026.106614) | 2027 | Systems &amp;amp; Control Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Smart Transfer: Leveraging Vision Foundation Model for Rapid Building Damage Mapping with Post-Earthquake VHR Imagery](https://doi.org/10.1016/j.rse.2026.115744) | 2027 | Remote Sensing of Environment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [3D-Fixer: Coarse-to-Fine In-place Completion for 3D Scenes from a Single Image](https://arxiv.org/abs/2604.04406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D Transport-based Morphometry (3D-TBM) for medical image analysis](https://arxiv.org/abs/2602.07260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Balanced metric potentials at the large complex structure limit](https://arxiv.org/abs/2612.10751) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ballistic](https://doi.org/10.5281/zenodo.25019447) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Ballistic : Recovering spatial domain trajectories with Optimal Transport](https://doi.org/10.64898/2026.12.10.772842) | 2026 | bioRxiv (Cold Spring Harbor Laboratory) | — | — | Metadata verified | metadata_api |
-| [Banach Control Barrier Functions for Large-Scale Swarm Control](https://arxiv.org/abs/2602.05011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BARQ: Balanced Codebook Refinement for Low-Bit LLM Quantization](https://arxiv.org/abs/2610.04490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Barron Optimal Transport I: Generative Modeling](https://arxiv.org/abs/2610.10875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CSPF: A Constrained Shared-Private Fusion Method for Non-Verifiable Preference Evaluation](https://arxiv.org/abs/2607.20862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DA-Cal: Towards Cross-Domain Calibration in Semantic Segmentation](https://doi.org/10.1109/tip.2026.3705209) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DA-Mamba: Learning Domain-Aware State Space Model for Global-Local Alignment in Domain Adaptive Object Detection](https://arxiv.org/abs/2603.18757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DA-MergeLoRA: Hypernetwork-Based LoRA Merging for Few-Shot Test-Time Domain Adaptation](https://arxiv.org/abs/2607.17467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DANTE: A Reference-Guided Unsupervised Pipeline for Extended-Transient Anomaly Characterization in LIGO O4a](https://arxiv.org/abs/2606.25702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [GMM-COMET: Continual Source-Free Universal Domain Adaptation via a Mean Teacher and Gaussian Mixture Model-Based Pseudo-Labeling](https://arxiv.org/abs/2601.11161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GMN4AD: Graph Matching Network for Alzheimer&#x27;s Disease Diagnosis with Test-Time Domain Adaptation using Multi-centered Structure Magnetic Resonance Imaging](https://arxiv.org/abs/2606.13919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GOLD-BEV: GrOund and aeriaL Data for Dense Semantic BEV Mapping of Dynamic Scenes](https://arxiv.org/abs/2604.19411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gradual Adversarial Transition Alignment for Robust Vision-Language Models](https://arxiv.org/abs/2612.09619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Domain Adaptation Does Not End with Representation Learning](https://arxiv.org/abs/2609.25692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

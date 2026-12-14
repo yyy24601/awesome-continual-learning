@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [On the Expressive Power of the Transverse-Field Ising Model for Graph Learning](https://arxiv.org/abs/2608.17750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Geometric Coherence of Global Aggregation in Federated Graph Neural Networks](https://arxiv.org/abs/2602.15510) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Informativeness of Structural Stability Bounds for GNNs: GINs versus GATs](https://arxiv.org/abs/2611.25603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Potential of Graph Neural Networks as Metamodels for Supply Chain Optimization: Dataset, Architectures, and Directions](https://arxiv.org/abs/2607.16769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [RAG-GNN: Integrating Retrieved Knowledge with Graph Neural Networks for Precision Medicine](https://doi.org/10.3389/frai.2026.1851917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RamanGPT: Bidirectional Mapping Between Crystal Structures and Raman Spectra with Graph Neural Networks and Generative Transformers](https://arxiv.org/abs/2606.03764) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ramanujan Graph Rewiring with Non Negative Resistance Curvature](https://arxiv.org/abs/2606.21333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Random-Forest-Induced Graph Neural Networks for Tabular Learning](https://arxiv.org/abs/2602.24224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

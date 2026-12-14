@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Scaling Laws from Sequential Feature Recovery: A Solvable Hierarchical Model](https://arxiv.org/abs/2605.14567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Scaling Mixture-of-Experts Image Generators with Better Representations](https://arxiv.org/abs/2611.41781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Multilingual Semantic Search in Uber Eats Delivery](https://arxiv.org/abs/2603.06586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling of learning time for high dimensional inputs](https://arxiv.org/abs/2603.01184) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SCAR: Self-Supervised Continuous Action Representation Learning](https://arxiv.org/abs/2605.16412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [The Proxy Presumption: From Semantic Embeddings to Valid Social Measures](https://doi.org/10.18653/v1/2026.acl-long.1048) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Thermodynamics of Reinforcement Learning Curricula](https://arxiv.org/abs/2603.12324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The role of class encoding in neural collapse](https://arxiv.org/abs/2606.00344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Role of Weight Decay in Training Data Reconstruction from Feature-Learning Networks](https://arxiv.org/abs/2612.09583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [The Rules-and-Facts Model for Simultaneous Generalization and Memorization in Neural Networks](https://arxiv.org/abs/2603.25579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

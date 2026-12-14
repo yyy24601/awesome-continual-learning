@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AutoViVQA: A Large-Scale Automatically Constructed Dataset for Vietnamese Visual Question Answering](https://arxiv.org/abs/2603.09689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AV-Sim: a fully customizable Audio-Visual Simulator](https://arxiv.org/abs/2612.01479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Weakly Localized Anatomy-Guided Cross-Attention Network for Glaucoma Classification](https://doi.org/10.48084/etasr.20507) | 2026 | Engineering Technology &amp; Applied Science Research | — | — | Metadata verified | metadata_api |
+| [A World Model of Radiologist Reading for Medical Image Representation Learning](https://arxiv.org/abs/2605.23992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Backdoor Attacks on Contrastive Continual Learning for IoT Systems](https://arxiv.org/abs/2602.13062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Backdoor Attacks on Multi-modal Contrastive Learning](https://arxiv.org/abs/2601.11006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backdoor Learning in Language Models and Vision-Language Models](https://arxiv.org/abs/2608.18095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Back to Point: Exploring Point-Language Models for Zero-Shot 3D Anomaly Detection](https://arxiv.org/abs/2603.21511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Balancing Image Compression and Generation with Bootstrapped Tokenization](https://arxiv.org/abs/2606.05552) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [CortiNet: A Physics-Perception Hybrid Cortical-Inspired Dual-Stream Network for Gallbladder Disease Diagnosis from Ultrasound](https://arxiv.org/abs/2602.01000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cosine-Normalized Attention for Hyperspectral Image Classification](https://arxiv.org/abs/2604.01763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cost-Driven Representation Learning for Linear Quadratic Gaussian Control: Part II](https://arxiv.org/abs/2603.07437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoSTL: Comprehensive Spatial-Temporal Representation Learning for Moment Retrieval and Highlight Detection](https://arxiv.org/abs/2606.01149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [COTTI: Contrastive Training and Time-Aware Inference for Robust Industrial Recommendation under Promotional Drift](https://arxiv.org/abs/2611.22597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoughPhase-CLR: Designing an acoustics-informed foundation model for coughing sound classification](https://arxiv.org/abs/2606.21411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Counterfactual Feature Regularization for Expansion-Based Class-Incremental Learning](https://arxiv.org/abs/2603.09145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Coverage-aware Semantic Representation Learning for Underrepresented Visual Concepts](https://arxiv.org/abs/2602.16917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CRCC: Contrast-Based Robust Cross-Subject and Cross-Site Representation Learning for EEG](https://arxiv.org/abs/2602.19138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

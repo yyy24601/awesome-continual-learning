@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Function-Space ADMM for Decentralized Federated Learning: A Control Theoretic Perspective](https://doi.org/10.1109/jiot.2026.3690200) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GTAFL: Addressing Test-Agnostic Long-Tailed Federated Learning in Medical Image](https://doi.org/10.1109/jbhi.2026.3693747) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IoT and AI Architectures for Environmental Monitoring: A Deployment-Aware Systematic Review on Desertification and Illegal Logging](https://doi.org/10.3390/iot7040108) | 2026 | IoT | C | — | Metadata verified | metadata_api |
 | [One-Shot Federated Clustering of Non-Independent Completely Distributed Data](https://doi.org/10.1109/jiot.2026.3650778) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [CA-AFP: Cluster-Aware Adaptive Federated Pruning](https://arxiv.org/abs/2603.01739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CACTUS: Mask-Guided Semantic Clean-Label Backdoors in Decentralized Federated Learning](https://arxiv.org/abs/2609.02450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CA-HFP: Curvature-Aware Heterogeneous Federated Pruning with Model Reconstruction](https://doi.org/10.1109/icme66108.2026.11791936) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CALM: Class-wise Agreement and Label-gated Disagreement Modulation for Decentralized Federated Learning](https://arxiv.org/abs/2609.05884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

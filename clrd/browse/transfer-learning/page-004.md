@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Effective-dimension estimation of a minimal turbulent channel flow via IRMAE-WD](https://arxiv.org/abs/2611.25631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Data Selection for Multimodal Models via Incremental Optimization Utility](https://doi.org/10.1145/3767308.3836581) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient, Equivariant Predictions of Distributed Charge Models](https://arxiv.org/abs/2602.07234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Hybrid CNN-GNN Architecture for Monocular Depth Estimation](https://arxiv.org/abs/2605.10251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Perception in Automotive Detection and Tracking Using Neuromorphic Computing](https://arxiv.org/abs/2607.04921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Instability-Avoiding Active Learning for Cluster Expansions in Complex Multielement Materials](https://arxiv.org/abs/2607.16486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instrumental Transfer Learning for Solution Operators](https://arxiv.org/abs/2610.41262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instrumental Variable Analysis in Underrepresented Subpopulations Powered by Knowledge Transfer](https://arxiv.org/abs/2610.05680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intelligent Domain Adaptation for Power System Transient Stability Assessment Under Varying Operating Scenarios](https://arxiv.org/abs/2606.14291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intelligent Waste Detection Using Illumination-Enhanced Deep Learning From Trashnet Master Images](https://doi.org/10.4018/979-8-3373-9828-0.ch007) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Descent-Guided Policy Gradient for Scalable Cooperative Multi-Agent Learning](https://arxiv.org/abs/2602.20078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Design and Effectiveness Evaluation of Multi-Strategy Collaborative Control Algorithm for Expressways](https://doi.org/10.4271/2026-99-3124) | 2026 | SAE technical papers on CD-ROM/SAE technical paper series | — | — | Metadata verified | metadata_api |
+| [Design and Empirical Study of a Large Language Model-Based Multi-Agent Investment System for Chinese Public REITs](https://arxiv.org/abs/2602.00082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Designing RNAs with Language Models](https://arxiv.org/abs/2602.12470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detect and Act: Automated Dynamic Optimizer through Meta-Black-Box Optimization](https://doi.org/10.1145/3795095.3805055) | 2026 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Detecting Fake Login Pages Using Visual Similarity and DOM Tree Analysis](https://doi.org/10.55041/ijcope.ngtdac.073) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Metadata verified | metadata_api |
+| [Detecting RLVR Training Data via Structural Convergence of Reasoning](https://arxiv.org/abs/2602.11792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Development and external validation of a reinforcement learning model for intraoperative mechanical ventilation: a retrospective multicohort study](https://doi.org/10.21203/rs.3.rs-11701099/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Development of a Collective Intelligence Framework for Optimising Demand and Supply-Side Smart Energy Management to Support Net-Zero Energy Outcomes in the Built Environment](https://doi.org/10.26190/unsworks/32653) | 2026 | UNSWorks (University of New South Wales, Sydney, Australia) | — | — | Metadata verified | metadata_api |
 | [DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping](https://arxiv.org/abs/2611.20273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DexOPD: Dual-Extrapolation On-Policy Distillation for Diffusion Models](https://arxiv.org/abs/2611.31969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DFPO: Scaling Value Modeling via Distributional Flow towards Robust and Generalizable LLM Post-Training](https://arxiv.org/abs/2602.05890) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Fade to... Red? Scheduling Coloured Noise Exploration Supports Efficient Robot Learning with Reduced Movement Jerk](https://arxiv.org/abs/2611.11868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fairness-Aware Clustered Deep Reinforcement Learning for Multi-User Dynamic Spectrum Access under Imperfect Sensing](https://doi.org/10.5281/zenodo.25076509) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Fairness Begins with State: Purifying Latent Preferences for Hierarchical Reinforcement Learning in Interactive Recommendation](https://arxiv.org/abs/2603.03820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fairness over Equality: Correcting Social Incentives in Asymmetric Sequential Social Dilemmas](https://doi.org/10.65109/czpz7833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fair Recourse for All: Ensuring Individual and Group Fairness in Counterfactual Explanations](https://doi.org/10.1109/tai.2026.3688207) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FamilySpace: From Emergent Chemical Semantics to Controllable Crystal Generation](https://arxiv.org/abs/2611.25452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FARE: Fast-Slow Agentic Robotic Exploration](https://arxiv.org/abs/2601.14681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FARM: Fundamental Agentic Reward Model For Multi-task Wireless Network Optimization](https://arxiv.org/abs/2610.02947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [FAROS: Forecast-Aware Risk-Informed Online Reinforcement Learning for Proactive O-RAN Slicing](https://arxiv.org/abs/2611.12638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Faster and Better Alignment for Flow Matching Models via Step-aware Advantages](https://arxiv.org/abs/2602.01591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FaST: Factored Synthesis of Transitions for Offline Reinforcement Learning](https://arxiv.org/abs/2611.13013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FastStair: Learning to Run Up Stairs with Humanoid Robots](https://doi.org/10.1109/lra.2026.3701575) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Understanding Textual Capability Degradation in Speech LLMs via Parameter Importance Analysis](https://doi.org/10.1109/icassp55912.2026.11461684) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
+| [Confusion distillation for Continual Self-Supervised Learning](https://www.sciencedirect.com/science/article/pii/S0031320326010368) | 2026 | Pattern Recognition | B | — | Candidate | curated_label |
+| [Lamer-SSL: Layer-aware Mixture of LoRA Experts for Continual Multilingual Expansion of Self-supervised Models without Forgetting](https://ieeexplore.ieee.org/document/11460741) | 2026 | ICASSP | B | — | Candidate | curated_label |
+| [Branch-Tuning: Balancing Stability and Plasticity for Continual Self-Supervised Learning](https://doi.org/10.1109/tnnls.2025.3579928) | 2025 | TNNLS | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Class Incremental Learning with Self-Supervised Pre-Training and Prototype Learning](https://doi.org/10.1016/j.patcog.2024.110943) | 2025 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Continual Gesture Learning without Data via Synthetic Feature Sampling](https://doi.org/10.1109/ijcnn64981.2025.11229215) | 2025 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Continual learning of conjugated visual representations through higher-order motion flows](https://arxiv.org/abs/2409.11441) | 2025 | Neural Networks | B | — | Metadata verified | curated_label |
@@ -200,7 +204,3 @@
 | [A Comparative Empirical Study of Catastrophic Forgetting Mitigation in Sequential Task Adaptation for Continual Natural Language Processing Systems](https://arxiv.org/abs/2603.18641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Continual Learning Framework for Adaptive Control of Modular Soft Robots](https://arxiv.org/abs/2607.06740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ACORN-IDS: Adaptive Continual Novelty Detection for Intrusion Detection Systems](https://arxiv.org/abs/2602.07291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AcquisitionSynthesis: Targeted Data Generation using Acquisition Functions](https://arxiv.org/abs/2605.13149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ActiveMem: Dynamic Latent Memory Trees for Long-Horizon Agents](https://arxiv.org/abs/2609.33244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Active perception and disentangled representations allow continual, episodic zero and few-shot learning](https://arxiv.org/abs/2602.19355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AdaFlash: Adaptive Speculative Decoding via On-Policy Distilled Diffusion Drafters](https://arxiv.org/abs/2607.19223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

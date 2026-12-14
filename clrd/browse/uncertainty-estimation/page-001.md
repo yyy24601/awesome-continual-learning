@@ -84,6 +84,9 @@
 | [How Far Ahead Do LLMs Plan? Uncovering the Latent Horizon in Chain-of-Thought Reasoning](https://proceedings.mlr.press/v306/xu26cb.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Improving Backward Conformal Prediction via Non-Conformity Score Transformation](https://proceedings.mlr.press/v306/liu26fu.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Inference-Time Conformal Reasoning with Valid Factuality Control for Large Language Models](https://proceedings.mlr.press/v306/wang26gw.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [INTRYGUE: Induction-Aware Entropy Gating for Reliable RAG Uncertainty Estimation](https://doi.org/10.18653/2026.emnlp-main.2236) | 2026 | EMNLP | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Investigating the Multilingual Calibration Effects of Language Model Instruction-Tuning](https://doi.org/10.18653/v1/2026.eacl-short.1) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Knowing When to Abstain: Medical LLMs Under Clinical Uncertainty](https://doi.org/10.18653/v1/2026.eacl-long.291) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Large-scale Uncertainty Quantification for Latent Variable Models Using Subsampling Markov Chain Monte Carlo](https://proceedings.mlr.press/v306/wang26ck.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [MIRA: A Score for Conditional Distribution Accuracy and Model Comparison](https://proceedings.mlr.press/v306/sharief26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Multi-Distribution Robust Conformal Prediction](https://proceedings.mlr.press/v306/yang26ad.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -201,6 +204,3 @@
 | [Adaptive Confidence-weighted Expansion for Trustworthy Multi-Omics Multimodal Fusion](https://arxiv.org/abs/2607.20742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Conformal Inference Under Delayed Feedback: Coverage Guarantees and a Delay-to-Memory Diagnostic](https://arxiv.org/abs/2609.07251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Conformal Prediction for Improving Factuality of Generations by Large Language Models](https://arxiv.org/abs/2604.13991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Conformal Prediction for Reliable and Explainable Medical Image Classification](https://arxiv.org/abs/2605.12917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Conformal Prediction via Bayesian Uncertainty Weighting for Hierarchical Healthcare Data](https://arxiv.org/abs/2601.01223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adaptive Conformal Redistribution for Inter-class Transitional Uncertainty in Medical Image Classification](https://arxiv.org/abs/2609.13303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

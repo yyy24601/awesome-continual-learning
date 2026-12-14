@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AcquisitionSynthesis: Targeted Data Generation using Acquisition Functions](https://arxiv.org/abs/2605.13149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [ActiveMem: Dynamic Latent Memory Trees for Long-Horizon Agents](https://arxiv.org/abs/2609.33244) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Active perception and disentangled representations allow continual, episodic zero and few-shot learning](https://arxiv.org/abs/2602.19355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [AdaFlash: Adaptive Speculative Decoding via On-Policy Distilled Diffusion Drafters](https://arxiv.org/abs/2607.19223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AdaHAT: Adaptive Hard Attention to the Task in Task-Incremental Learning](https://doi.org/10.1007/978-3-031-70352-2_9) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AdaHVLA: Adaptive Harnesses for Long-Horizon Vision-Language-Action Execution](https://arxiv.org/abs/2609.29204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AdaPonderLM: Gated Pondering Language Models with Token-Wise Adaptive Depth](https://arxiv.org/abs/2603.01914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -200,7 +204,3 @@
 | [Bring Back Language to Actions: Restoring VLM capabilities in VLA Models via Parameter Merging](https://arxiv.org/abs/2611.18891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Building Telecom Language Models with RSOD: Domain Data, Specialist Post-Training, Memory-Conscious Distillation, and Networking Evaluation](https://arxiv.org/abs/2610.27993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [BYOL: Bring Your Own Language Into LLMs](https://arxiv.org/abs/2601.10804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [C2FL: Clustered Continual Federated Learning under Spatial and Temporal Drift](https://arxiv.org/abs/2606.18003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [C$^2$Path: Class-Conditional Pathway Decoupling for Vision-Language Incremental Object Detection](https://arxiv.org/abs/2608.21937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [C2P-VAR: Continual and Compositional Personalization in Visual Autoregressive Models](https://arxiv.org/abs/2605.19750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [C3Box: A CLIP-based Class-Incremental Learning Toolbox](https://arxiv.org/abs/2601.20852) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Monolingual to Multilingual: Evaluating Mamba for ASR in South African Languages](https://arxiv.org/abs/2607.01502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Shots to Rallies to Sets: Hierarchy-Aligned Multi-Task Learning for Next-Shot Prediction in Racket Sports](https://arxiv.org/abs/2611.15529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Sparse Decisions to Dense Reasoning: A Multi-attribute Trajectory Paradigm for Multimodal Moderation](https://arxiv.org/abs/2602.02536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Supervision Scarcity to Scalable Practice: Structured LLM Feedback for Resistance-Aware Counselor Training](https://arxiv.org/abs/2612.13159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -44,7 +45,6 @@
 | [JMT-YOLO: Multi-task Domain Adaptation via Segmentation-Guided Consistency Learning](https://arxiv.org/abs/2610.12901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Interference Detection and Identification via Adversarial Multi-task Learning](https://doi.org/10.1109/ojcoms.2026.3751098) | 2026 | IEEE Open Journal of the Communications Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [KAD-Net: Kinematics-Aware Decoupled Learning for Robust 3D Hand Pose Estimation from a Single Depth Image](https://arxiv.org/abs/2609.12559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KG-CMI: Knowledge graph enhanced cross-Mamba interaction for medical visual question answering](https://arxiv.org/abs/2604.00601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge-Guided Geospatial Representation Learning](https://doi.org/10.21203/rs.3.rs-11556926/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [LAA-X: Unified Localized Artifact Attention for Quality-Agnostic and Generalizable Face Forgery Detection](https://arxiv.org/abs/2604.04086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large language model for unified and accurate description of multidimensional nuclear properties](https://arxiv.org/abs/2605.29408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Phase-Consistent Magnetic Spectral Learning for Multi-View Clustering](https://arxiv.org/abs/2602.18728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Phase Transitions for Feature Learning in Neural Networks](https://arxiv.org/abs/2602.01434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phase Transitions in Attention: A Bayesian Theory of Copy Head Emergence](https://arxiv.org/abs/2606.12058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phi-Former: A Pairwise Hierarchical Approach for Compound-Protein Interactions Prediction](https://arxiv.org/abs/2602.05479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PhiJEPA: Denoising Latent Predictions for Visual Representation Learning](https://arxiv.org/abs/2611.27516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [ScaleBrain: A Scale-Consistent Framework for EEG Foundation Models](https://arxiv.org/abs/2611.14035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scale-Robust and Global-Aware Representation Learning for Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2611.32033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](https://arxiv.org/abs/2612.06223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scaling Laws from Sequential Feature Recovery: A Solvable Hierarchical Model](https://arxiv.org/abs/2605.14567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scaling Mixture-of-Experts Image Generators with Better Representations](https://arxiv.org/abs/2611.41781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

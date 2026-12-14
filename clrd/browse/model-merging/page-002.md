@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Seasoning model soups for robustness to adversarial and natural distribution shifts](https://openaccess.thecvf.com/content/CVPR2023/html/Croce_Seasoning_Model_Soups_for_Robustness_to_Adversarial_and_Natural_Distribution_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models](https://proceedings.neurips.cc/paper_files/paper/2023/hash/d28077e5ff52034cd35b4aa15320caea-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [TIES-Merging: Resolving Interference When Merging Models](https://proceedings.neurips.cc/paper_files/paper/2023/hash/1644c9af28ab7916874f6fd6228a9bcf-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [To Stay or Not to Stay in the Pre-train Basin: Insights on Ensembling in Transfer Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/336572db3e99930814d6b328d4220cb6-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -36,6 +37,7 @@
 | [Domain-Adaptive Model Merging across Disconnected Modes](https://doi.org/10.1109/icassp55912.2026.11464725) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ForgetMark: Stealthy Fingerprint Embedding via Targeted Unlearning in Language Models](https://doi.org/10.1109/icassp55912.2026.11464391) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HPE-CogVLM: Advancing Vision Language Models with a Head Pose Grounding Task](https://doi.org/10.1109/tcsvt.2026.3675940) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [KinGuard: Hierarchical Kinship-Aware Fingerprinting to Defend Against Large Language Model Stealing](https://doi.org/10.1109/icassp55912.2026.11461731) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unlocking generality in model merging: Task routing over unified label spaces](https://doi.org/10.1016/j.patcog.2026.115416) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [A Broader Look at Model Merging: Rethinking Implicit Regularization Induced by Task Arithmetic](https://arxiv.org/abs/2610.07990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Access Sets Matter: Budgeting Expert Reads for Scalable Weight-Space Model Merging](https://arxiv.org/abs/2605.29489) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -164,12 +166,10 @@
 | [InterCorrect: Intersection-Aware Correction of Demographic Model Merging for Fair ASR](https://arxiv.org/abs/2610.08604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interference Bounds and Merge-Aware Training Dynamics for Composable Fine-Tuned Models](https://arxiv.org/abs/2611.25430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Internalized Reasoning for Long-Context Visual Document Understanding](https://arxiv.org/abs/2604.02371) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Investigating Cross-Modal Skill Injection: Scenarios, Methods, and Hyperparameters](https://arxiv.org/abs/2605.19523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems](https://arxiv.org/abs/2610.30949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is Biomedical Specialization Still Worth It? Insights from Domain-Adaptive Language Modelling with a New French Health Corpus](https://arxiv.org/abs/2604.06903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Is Biomedical Specialization Still Worth It? Insights from Domain-Adaptive Language Modelling with a New French Health Corpus](https://doi.org/10.63317/5aujtfs5wq6b) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Joint Null-Space Projection for Data-Free Model Merging](https://arxiv.org/abs/2611.17103) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Keeping pathology AI reliable after deployment: a systematic review and benchmark of shift monitoring, test-time adaptation, continual learning and model merging](https://doi.org/10.21203/rs.3.rs-11808478/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [KinGuard: Hierarchical Kinship-Aware Fingerprinting to Defend Against Large Language Model Stealing](https://arxiv.org/abs/2601.12986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Label-Free Cross-Task LoRA Merging with Null-Space Compression](https://arxiv.org/abs/2603.26317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large-scale Model Merging via Recovery-aware Task Weighting](https://arxiv.org/abs/2611.33315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LARV: Data-Free Layer-wise Adaptive Rescaling Veneer for Model Merging](https://arxiv.org/abs/2602.09413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

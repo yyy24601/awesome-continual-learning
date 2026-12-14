@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CoSTL: Comprehensive Spatial-Temporal Representation Learning for Moment Retrieval and Highlight Detection](https://arxiv.org/abs/2606.01149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [COTTI: Contrastive Training and Time-Aware Inference for Robust Industrial Recommendation under Promotional Drift](https://arxiv.org/abs/2611.22597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoughPhase-CLR: Designing an acoustics-informed foundation model for coughing sound classification](https://arxiv.org/abs/2606.21411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Counterfactual Feature Regularization for Expansion-Based Class-Incremental Learning](https://arxiv.org/abs/2603.09145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coverage-aware Semantic Representation Learning for Underrepresented Visual Concepts](https://arxiv.org/abs/2602.16917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CRCC: Contrast-Based Robust Cross-Subject and Cross-Site Representation Learning for EEG](https://arxiv.org/abs/2602.19138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CREDIT: Compositional Reliability Learning for Noisy Composed Image Retrieval](https://arxiv.org/abs/2611.32310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRMSurv: Learning Compact and Risk-discriminative Representations for Multimodal Cancer Survival Analysis](https://arxiv.org/abs/2611.35717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CroCoMAE: Cross-modal self-supervised collaborative representation learning for SAR-optical remote sensing data](https://arxiv.org/abs/2611.14124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Error Analysis of Deep Learning](https://arxiv.org/abs/2611.23321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evaluating Tabular Representation Learning for Network Intrusion Detection](https://doi.org/10.1109/csr69374.2026.11759614) | 2026 | IEEE International Conference on Cyber Security and Resilience (CSR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EviDep: Uncertainty-Aware Multimodal Depression Estimation via Disentangled Evidential Learning](https://arxiv.org/abs/2604.16579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolution of Residual Populations in nGPT](https://arxiv.org/abs/2612.14983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EX-FIQA: Leveraging Intermediate Early eXit Representations from Vision Transformers for Face Image Quality Assessment](https://doi.org/10.1109/fg67764.2026.11557000) | 2026 | IEEE 20th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Expectation and Acoustic Neural Network Representations Enhance Music Identification from Brain Activity](https://doi.org/10.1038/s41598-026-65711-1) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Experimental Analysis of Neural Network-Based Image Classification on the CIFAR-10 Dataset](https://arxiv.org/abs/2606.18565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainable Music Emotion Recognition for Stress-Relief-Oriented Music Recommendation Using Multi-Representation Learning](https://doi.org/10.32877/bt.v9i2.4329) | 2026 | bit-Tech | — | — | Metadata verified | metadata_api |
-| [Explicit Entropic Constructions for Coverage, Facility Location, and Graph Cuts](https://arxiv.org/abs/2601.12724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

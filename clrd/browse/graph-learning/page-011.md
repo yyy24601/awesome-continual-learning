@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Random-Forest-Induced Graph Neural Networks for Tabular Learning](https://arxiv.org/abs/2602.24224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Random Probing for Structural Self-Interactions in Graph Neural Networks](https://arxiv.org/abs/2610.18164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Random-Set Graph Neural Networks](https://arxiv.org/abs/2605.11987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Random Wavelet Features for Graph Kernel Machines](https://arxiv.org/abs/2602.15711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Single-Edge Node Injection Threats to GNN-Based Security Monitoring in Industrial Graph Systems](https://arxiv.org/abs/2602.01113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SiST-GNN: Simultaneous Spatial-Temporal Message Passing for Dynamic Graph Representation Learning](https://arxiv.org/abs/2605.25548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Size-Transferability of Graph Transformers with Convolutional Positional Encodings](https://arxiv.org/abs/2602.15239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SLAC: Access-Driven CPU-to-GPU Side-channel Attacks via System-Level Cache on Apple Silicon](https://arxiv.org/abs/2608.09075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

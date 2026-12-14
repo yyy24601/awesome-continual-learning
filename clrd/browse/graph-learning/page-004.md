@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Breaking Symmetry Bottlenecks in GNN Readouts](https://arxiv.org/abs/2602.05950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BRIDGE: Biological Evidence Refinement and Heterogeneous Dynamic Gating for Gene Regulatory Networks](https://arxiv.org/abs/2606.14734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bridge the Gaps: Heterogeneous Attributed Graph Clustering via Quaternion Representation Learning](https://doi.org/10.1109/tetci.2026.3716781) | 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Bridging CAD and Data-Driven Design: Attributed Feature Graphs for Engineering Design](https://doi.org/10.1115/detc2026-195034) | 2026 | Volume 2A: 46th Computers and Information in Engineering Conference (CIE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bridging Cognitive Neuroscience and Graph Intelligence: Hippocampus-Inspired Multi-View Hypergraph Learning for Web Finance Fraud](https://doi.org/10.1145/3774904.3792979) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bridging Local and Global Knowledge Gap: An LLM Augmented Dual-Scale Graph Learning Framework for Joint Information Extraction](https://arxiv.org/abs/2612.13115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Bridging Semantics and Structure: A Theoretically Grounded Framework for Link Prediction on TAGs](https://arxiv.org/abs/2610.40192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Degraded but Not Entirely Ineffective: PE-Based Deformable Graph Neural Networks](https://arxiv.org/abs/2609.13712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Degree-Mass Message Passing for Betweenness Ranking in Directed and Undirected Networks](https://doi.org/10.1145/3799682.3840622) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DeKoR: Decomposed Knowledge Routing for Efficient GNN--LLM Fusion](https://arxiv.org/abs/2610.14710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Demographically-Informed Heat-Mortality Risk Curves via Risk Graph Neural Networks](https://arxiv.org/abs/2607.21131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeNA-SGN: Deterministic Neighborhood Aggregation for Verified Spiking Graph Inference](https://arxiv.org/abs/2611.14775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DepTGL: A Parallel Framework for Memory-based TGNN Training with Adaptive Temporal Data Dependency Management](https://arxiv.org/abs/2608.16305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DermKG: A Concept-Centric Knowledge Graph for Interpretable Skin Disease Diagnosis from Dermatological Morphology](https://arxiv.org/abs/2611.27283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

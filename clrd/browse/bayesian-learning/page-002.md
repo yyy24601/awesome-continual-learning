@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Active Inference as the Test-Time Scaling Law for Physical AI Agents](https://arxiv.org/abs/2606.22813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Active Inference for Physical AI Agents -- An Engineering Perspective](https://arxiv.org/abs/2603.20927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Exponential Integration for Stable Gaussian Mixture Black-Box Variational Inference](https://arxiv.org/abs/2601.14855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Functional Clustering with Structured Dependence via Variational Inference](https://arxiv.org/abs/2608.29619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive mixture variational inference for spike-and-slab regression](https://arxiv.org/abs/2609.38656) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Input-driven analysis in predicting nuclear charge radii using Monte Carlo dropout Bayesian neural network](https://arxiv.org/abs/2606.22937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instance-Adaptive Parametrization for Amortized Variational Inference](https://arxiv.org/abs/2604.06796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Latent Block Models into Variational Autoencoders for Disentangled Representation Learning](https://arxiv.org/abs/2611.20253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inter-Cell Interference Suppression for Channel Estimation and Data Detection in MIMO-OFDM Systems via Score-Based Variational Inference](https://arxiv.org/abs/2610.15455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Investigating Batch Inference in a Sequential Monte Carlo Framework for Neural Networks](https://arxiv.org/abs/2601.21983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

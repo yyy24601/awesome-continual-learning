@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Demographically-Informed Heat-Mortality Risk Curves via Risk Graph Neural Networks](https://arxiv.org/abs/2607.21131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeNA-SGN: Deterministic Neighborhood Aggregation for Verified Spiking Graph Inference](https://arxiv.org/abs/2611.14775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DepTGL: A Parallel Framework for Memory-based TGNN Training with Adaptive Temporal Data Dependency Management](https://arxiv.org/abs/2608.16305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DermKG: A Concept-Centric Knowledge Graph for Interpretable Skin Disease Diagnosis from Dermatological Morphology](https://arxiv.org/abs/2611.27283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Design and Over-the-Air Evaluation of a Digital Twin-Driven Site-Specific Neural Receiver for 5G NR on NVIDIA DGX Spark](https://arxiv.org/abs/2611.13490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing Active Tether-Net Systems for Space Debris Capture with Graph-Learning-Aided Mixed-Combinatorial Optimization](https://doi.org/10.2514/6.2026-4804) | 2026 | AIAA AVIATION  Forum | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Design Space Exploration of Reinforcement Learning Configurations for Post-Legalization Placement](https://arxiv.org/abs/2610.20224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Fast and Consistent Structure Learning in Graphical Models via Approximate Cross-Validation](https://arxiv.org/abs/2611.30822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast contracted Clebsch--Gordan tensor products for equivariant graph neural networks](https://doi.org/10.1088/2632-2153/aec40f) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fast, Data-driven Congestion Management using Phase-shifting Transformers](https://arxiv.org/abs/2612.08029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast Tri-Hybrid Beamforming via Deep Unfolding](https://doi.org/10.1109/tsp.2026.3739679) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Feasible but Not Safe: Constraint Violations and Report-Channel Attacks in Learned Cell-Free ISAC Association](https://doi.org/10.1145/3842433.3843753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FEAST: Fully Connected Expressive Attention for Spatial Transcriptomics](https://arxiv.org/abs/2603.25247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Feature-Aware Anisotropic Local Differential Privacy for Utility-Preserving Graph Representation Learning in Metal Additive Manufacturing](https://arxiv.org/abs/2604.05077) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

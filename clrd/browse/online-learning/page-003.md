@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Control of Linear Dynamical Systems with Operational Constraints](https://arxiv.org/abs/2611.10214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cooperative Learning of Shared Latent Dynamics for Distributed Online Optimization](https://arxiv.org/abs/2611.15953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COOPO: Cyclic Offline-Online Policy Optimization Algorithm](https://arxiv.org/abs/2605.18675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cost-Sensitive Online Window Size Selection for Portfolio Management](https://arxiv.org/abs/2609.29887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -177,7 +178,6 @@
 | [Jailbreaking for the Average Jane: Choosing Optimal Jailbreaks via Bandit Algorithms for Automatically Enhanced Queries](https://arxiv.org/abs/2606.26936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Angle Estimation with Customized Wristband Based on Online Incremental Learning](https://arxiv.org/abs/2605.29771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Movable Antenna Positioning and Precoding for ISAC via a Two-Timescale Model-Based GNN](https://arxiv.org/abs/2611.19178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Optimization of Training and Inference in Federated Edge Learning via Constrained Multi-Objective Deep Reinforcement Learning](https://arxiv.org/abs/2605.25916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JOVE: Joint Execution and Verification for Resource-Aware LLM Task Graphs](https://arxiv.org/abs/2610.03296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kairos: Numerically Robust News Recommendation under Item Cold-Start via Cholesky-based LinUCB](https://doi.org/10.18420/skill2026_03) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KAN-Koopman Based Rapid Detection Of Battery Thermal Anomalies With Diagnostics Guarantees](https://arxiv.org/abs/2602.21155) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,7 +187,7 @@
 | [K-prop: Deep Online Learning by Backpropagating Temporal Kernels](https://arxiv.org/abs/2611.12530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lagrangian Index Policy for Restless Bandits with Average Reward](https://doi.org/10.1007/s11134-026-09976-3) | 2026 | Queueing Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Language Learning Principles](https://doi.org/10.1017/9781009875325.004) | 2026 | Cambridge University Press eBooks | — | — | Metadata verified | metadata_api |
-| [LAPS: Improving Incremental LiDAR Mapping using Active Pooling and Sampling for Neural Distance Fields](https://arxiv.org/abs/2605.15496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LAPS: Improving Incremental LiDAR Mapping using Active Pooling and Sampling for Neural Distance Fields](https://doi.org/10.1109/lra.2026.3699255) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Latent Geometry Beyond Search: Amortizing Planning in World Models](https://arxiv.org/abs/2605.08732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LayerCanvas: Infographic Generation in AI Learning Assistants via Hybrid Layer-Set Diffusion](https://arxiv.org/abs/2610.18763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lean 4 formalization of &quot;Curvature-Independent Regret Bounds for Distributed Online Optimization on Hadamard Manifolds&quot; (arxiv:2609.13646)](https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2609.13646) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |

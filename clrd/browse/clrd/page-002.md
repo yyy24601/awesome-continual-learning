@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OWLEYE: Zero-Shot Learner for Cross-Domain Graph Data Anomaly Detection](https://proceedings.iclr.cc/paper_files/paper/2026/hash/387982dbf23d9975c7fc45813dd3dabc-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [PACE: Pretrained Audio Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/26cce1e512793f2072fd27c391e04652-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Panini: Continual Learning in Token Space via Structured Memory](https://proceedings.mlr.press/v306/rajesh26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Parameterized Prompt for Incremental Object Detection](https://arxiv.org/abs/2510.27316) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [PASs-MoE: Mitigating Misaligned Co-drift among Router and Experts via Pathway Activation Subspaces for Continual Learning](https://doi.org/10.18653/v1/2026.acl-long.1474) | 2026 | ACL | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PFT: Phonon Fine-tuning for Machine Learned Interatomic Potentials](https://proceedings.mlr.press/v306/koker26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [PLATE: Plasticity-Tunable Efficient Adapters for Geometry-Aware Continual Learning](https://proceedings.mlr.press/v306/cosentino26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | [Ask and Remember: A Questions-Only Replay Strategy for Continual Visual Question Answering](https://arxiv.org/abs/2502.04469) | 2025 | ICCV | A | A&#42; | Conflict | curated_label |
 | [A Theory of Initialisation&#x27;s Impact on Specialisation](https://proceedings.iclr.cc/paper_files/paper/2025/hash/8f31e582a956549d86d0e46743b2d079-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Auto-Compressing Networks](https://proceedings.neurips.cc/paper_files/paper/2025/hash/9ff1ac9a659085fed0735362cafe5e53-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Autoencoder-Based Hybrid Replay for Class-Incremental Learning](https://proceedings.mlr.press/v267/khademi-nori25a.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [BECAME: Bayesian Continual Learning with Adaptive Model Merging](https://proceedings.mlr.press/v267/li25bk.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Beyond Background Shift: Rethinking Instance Replay in Continual Semantic Segmentation](https://openaccess.thecvf.com/content/CVPR2025/html/Yin_Beyond_Background_Shift_Rethinking_Instance_Replay_in_Continual_Semantic_Segmentation_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Bisecle: Binding and Separation in Continual Learning for Video Language Understanding](https://proceedings.neurips.cc/paper_files/paper/2025/hash/3085fd61063840fdb2e6eafac58589f8-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

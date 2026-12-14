@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CACTO-BIC: Scalable Actor-Critic Learning via Biased Sampling and GPU-Accelerated Trajectory Optimization](https://doi.org/10.3390/robotics15080144) | 2026 | Robotics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CADENCE: Learning Acyclic Gaits for Model-Based Quadruped Locomotion](https://arxiv.org/abs/2611.23102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CADENT: Gated Hybrid Distillation for Sample-Efficient Transfer in Reinforcement Learning](https://arxiv.org/abs/2602.02532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CADET: Construction of PCB Routing Instances with Executable Demonstrations](https://arxiv.org/abs/2611.16913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CADO: From Imitation to Cost Minimization for Heatmap-based Solvers in Combinatorial Optimization](https://arxiv.org/abs/2602.08210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAFE: Causally-Guided Automated Feature Engineering with Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2602.16435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Calibrated Decision Rewards: Training Language Models with a Judge That Knows How Sure It Is](https://arxiv.org/abs/2611.25135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can Bandits Learn to Share a Channel? Distributed Multi-Armed Bandits for Slotted ALOHA](https://arxiv.org/abs/2611.24676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Can David Beat Goliath? On Multi-Hop Reasoning with Resource-Constrained Agents](https://arxiv.org/abs/2601.21699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CANDOR: Contrastive Self-Denoising Rewards for Label-Free Text-to-Image Post-Training](https://arxiv.org/abs/2611.25457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Hindsight Critics Guide Delayed Actors?](https://arxiv.org/abs/2611.11863) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Optimal Transport Improve Federated Inverse Reinforcement Learning?](https://arxiv.org/abs/2601.00309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [DER Aggregators in Wholesale Electricity Markets: A Hybrid Mean-Field Framework with Endogenous Price Feedback](https://arxiv.org/abs/2611.16230) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeRep: Learning Depth Representations for End-to-End Navigation in Cluttered Environments](https://arxiv.org/abs/2611.13499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DermoGPT: Open Weights and Open Data for Morphology-Grounded Dermatological Reasoning MLLMs](https://arxiv.org/abs/2601.01868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Descent-Guided Policy Gradient for Scalable Cooperative Multi-Agent Learning](https://arxiv.org/abs/2602.20078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Design and Effectiveness Evaluation of Multi-Strategy Collaborative Control Algorithm for Expressways](https://doi.org/10.4271/2026-99-3124) | 2026 | SAE technical papers on CD-ROM/SAE technical paper series | — | — | Metadata verified | metadata_api |
-| [Design and Empirical Study of a Large Language Model-Based Multi-Agent Investment System for Chinese Public REITs](https://arxiv.org/abs/2602.00082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Designing RNAs with Language Models](https://arxiv.org/abs/2602.12470) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detect and Act: Automated Dynamic Optimizer through Meta-Black-Box Optimization](https://doi.org/10.1145/3795095.3805055) | 2026 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Detecting Fake Login Pages Using Visual Similarity and DOM Tree Analysis](https://doi.org/10.55041/ijcope.ngtdac.073) | 2026 | International Journal of Creative and Open Research in Engineering and Management | — | — | Metadata verified | metadata_api |
-| [Detecting RLVR Training Data via Structural Convergence of Reasoning](https://arxiv.org/abs/2602.11792) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Development and external validation of a reinforcement learning model for intraoperative mechanical ventilation: a retrospective multicohort study](https://doi.org/10.21203/rs.3.rs-11701099/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
-| [Development of a Collective Intelligence Framework for Optimising Demand and Supply-Side Smart Energy Management to Support Net-Zero Energy Outcomes in the Built Environment](https://doi.org/10.26190/unsworks/32653) | 2026 | UNSWorks (University of New South Wales, Sydney, Australia) | — | — | Metadata verified | metadata_api |

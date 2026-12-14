@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FFR: Forward-Forward Learning for Regression](https://arxiv.org/abs/2606.03927) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FIDA: Feature Instability-Driven Attack on Self-Supervised Facial Representation](https://arxiv.org/abs/2608.26861) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Findings of the Counter Turing Test: AI-Generated Image Detection](https://arxiv.org/abs/2605.20787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-grained Distributed Backdoor Attacks in Federated Learning](https://arxiv.org/abs/2609.07147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fine-tuning Pre-trained Vision-Language Models in a Human-Annotation-Free Manner](https://arxiv.org/abs/2602.04337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Finetuning Strategies for Querying Sounds by Vocal Imitation](https://arxiv.org/abs/2608.19174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -179,12 +182,11 @@
 | [Interpretable morphology-based marked statistics](https://arxiv.org/abs/2611.31167) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Neural Marked Statistics for Cosmological Inference](https://arxiv.org/abs/2606.11295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intervention-Based Self-Supervised Learning: A Causal Probe Paradigm for Remote Photoplethysmography](https://arxiv.org/abs/2605.00882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Intra-Class Subdivision for Pixel Contrastive Learning: Application to Semi-supervised Cardiac Image Segmentation](https://arxiv.org/abs/2602.00174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IntraStyler: Intra-Domain Style Synthesis for Cross-Modality MRI Domain Adaptation](https://arxiv.org/abs/2601.00212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Invariant Pretraining for Robust Code Representations](https://arxiv.org/abs/2608.15412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Investigating the Impact of Histopathological Foundation Models on Regressive Prediction of Homologous Recombination Deficiency](https://arxiv.org/abs/2602.00151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IQRA 2026: Interspeech Challenge on Automatic Pronunciation Assessment for Modern Standard Arabic (MSA)](https://arxiv.org/abs/2603.29087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IRIS: Implicit Rendering Matters for Pose-Free Novel View Synthesis](https://arxiv.org/abs/2609.18034) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [IRIS: Implicit Rendering Matters for Pose-Free Novel View Synthesis](https://doi.org/10.1145/3767308.3835537) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IRMA: Irregular Multivariate Time Series Forecasting and Classification with Transformers](https://arxiv.org/abs/2612.07212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is Domain Adaptation Always Helpful? A Frozen-Backbone Study of Cross-Domain Sentiment Transfer](https://arxiv.org/abs/2607.05937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Isotropy-Optimized Contrastive Learning for Semantic Course Recommendation](https://arxiv.org/abs/2601.11427) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Joint Embedding Variational Bayes](https://arxiv.org/abs/2602.05639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Text-Audio Alignment for EEG-to-Text Decoding in Chinese Speech Production and Perception](https://arxiv.org/abs/2607.25626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Jolia: Concept-Level Vision-Language Alignment for 3D CT Contrastive Learning](https://arxiv.org/abs/2606.24570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KairosHope: A Next-Generation Time-Series Foundation Model for Specialized Classification via Dual-Memory Architecture](https://arxiv.org/abs/2605.18657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KanAdapter: A Kolmogorov-Arnold Network-based Plug-and-Play Module for Efficient Fine-tuning of Foundation Speech Models](https://arxiv.org/abs/2609.05281) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

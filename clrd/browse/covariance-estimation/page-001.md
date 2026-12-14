@@ -44,6 +44,7 @@
 | [Outlier Robust Mean Estimation with Subgaussian Rates via Stability](https://proceedings.neurips.cc/paper_files/paper/2020/hash/13ec9935e17e00bed6ec8f06230e33a9-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Robust and Heavy-Tailed Mean Estimation Made Simple, via Regret Minimization](https://proceedings.neurips.cc/paper_files/paper/2020/hash/8a1276c25f5efe85f0fc4020fbf5b4f8-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Robust Gaussian Covariance Estimation in Nearly-Matrix Multiplication Time](https://proceedings.neurips.cc/paper_files/paper/2020/hash/9529fbba677729d3206b3b9073d1e9ca-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Joint Learning of Covariance Estimation and White Noise Gain for Robust MVDR Beamforming](https://doi.org/10.21437/interspeech.2026-2212) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Tyler’s M-estimator Through the Lens of Convex-Concave Programming](https://proceedings.mlr.press/v300/cederberg26a.html) | 2026 | AISTATS | C | A | Metadata verified | metadata_api |
 | [EqDeepRx: Learning a Scalable and Interference Mitigating MIMO Receiver](https://doi.org/10.1109/twc.2026.3747193) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Median-of-Means as an Extremal Convex Estimator and a Nonconvex Route to the Trimmed Oracle](https://doi.org/10.1007/s10994-026-07101-2) | 2026 | Machine Learning | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Inference for High-Dimensional Network Data](https://arxiv.org/abs/2608.26522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference for High-Dimensional Sparse Spectral Precision Matrices](https://arxiv.org/abs/2606.07986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference for Newton Methods with Accelerated Sketch-and-Project via Random Scaling](https://arxiv.org/abs/2609.12421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inference Theory for Functional Covariance Structure Across Sampling Regimes](https://arxiv.org/abs/2611.41049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

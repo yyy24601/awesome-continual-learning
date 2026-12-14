@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Context-Instrumental Data Distillation for Kubernetes Manifest Generation: Method and Experimental Evaluation](https://arxiv.org/abs/2605.25835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Context Pruning for Coding Agents via Multi-Rubric Latent Reasoning](https://arxiv.org/abs/2605.15315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Continual Learning for fMRI-Based Brain Disorder Diagnosis via Functional Connectivity Matrices Generative Replay](https://arxiv.org/abs/2604.14259) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contract And Conquer: How to Provably Compute Adversarial Examples for a Black-Box Model?](https://arxiv.org/abs/2603.10689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Contrastive Knowledge Distillation for Anomaly Detection in Multi-Illumination/Focus Display Images](https://doi.org/10.23919/mva57639.2023.10215808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convergence Theory of Knowledge Distillation in Asynchronous P2P Gossip Learning Network](https://arxiv.org/abs/2609.01952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoptV2X: Coupling-Aware Bilevel Optimization for V2X Perception Model Compression and Backend Scheduling](https://arxiv.org/abs/2611.37501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CORP: Closed-Form One-shot Representation-Preserving Structured Pruning](https://arxiv.org/abs/2602.05243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Correlation-Aware Reconstruction for Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2610.15250) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Correlation-Aware Structured Pruning for Large Language Models](https://arxiv.org/abs/2609.22131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Enhanced Knowledge Distillation for Detection Transformer via Teacher Prediction Refinement](https://arxiv.org/abs/2609.19964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Automatic Chord Recognition via Pseudo-Labeling and Knowledge Distillation](https://arxiv.org/abs/2602.19778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Neural Speech Coding with Semantic and Visual Cues](https://arxiv.org/abs/2609.05076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing stress–strain behaviour study in coarse-grained soils with an innovative transfer learning-based approach geotechnique](https://doi.org/10.1080/19386362.2026.2750353) | 2026 | International Journal of Geotechnical Engineering | — | — | Metadata verified | metadata_api |
-| [Enhancing the QA Model through a Multi-domain Debiasing Framework](https://arxiv.org/abs/2601.11581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Entropy-aware Masking for Masked Language Modeling](https://doi.org/10.18653/v1/2026.starsem-conference.27) | 2026 | Proceedings of the 15th Joint Conference on Lexical and Computational Semantics (&#42;SEM ) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Entropy Reveals Block Importance in Masked Self-Supervised Vision Transformers](https://arxiv.org/abs/2602.03918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Escaping the Procrustean Bed: Groupwise Orthogonal Connectors for Audio-Language Models](https://arxiv.org/abs/2607.06014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [E-SMAD: A Simple yet Effective Ensemble of Student Models for Adversarial Defense](https://arxiv.org/abs/2611.41272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ESTS at WMT26: Routing-Informed Expert Pruning for Model Compression](https://arxiv.org/abs/2609.12310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

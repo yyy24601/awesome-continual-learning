@@ -97748,6 +97748,1046 @@
         "method": "bibliographic_index_crossref_exact_title_year",
         "doi": "10.1109/tvt.2026.3742761"
       }
+    ],
+    "integratinghomomorphicencryptionandsyntheticdatainflforprivacyandlearningquality": [
+      {
+        "title": "Integrating Homomorphic Encryption and Synthetic Data in FL for Privacy and Learning Quality",
+        "venue": "IEEE 31st International Symposium on Local and Metropolitan Area Networks (LANMAN)",
+        "year": 2025,
+        "url": "https://doi.org/10.1109/lanman66415.2025.11154574",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/lanman66415.2025.11154574"
+      }
+    ],
+    "integratinginductivebiasesintransformersviadistillationforfinancialtimeseriesforecasting": [
+      {
+        "title": "Integrating Inductive Biases in Transformers via Distillation for Financial Time Series Forecasting",
+        "venue": "KDD",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3770855.3817749",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3770855.3817749"
+      }
+    ],
+    "integratingknowledgegraphsandmultilingualscholarlycorporafordomainadaptivellmsinssh": [
+      {
+        "title": "Integrating Knowledge Graphs and Multilingual Scholarly Corpora for Domain-Adaptive LLMs in SSH",
+        "venue": "Proceedings of the Language Resources and Evaluation Conference",
+        "year": 2026,
+        "url": "https://doi.org/10.63317/39e8u4rbsy8g",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.63317/39e8u4rbsy8g"
+      }
+    ],
+    "intelligentdomainadaptationforpowersystemtransientstabilityassessmentundervaryingoperatingscenarios": [
+      {
+        "title": "Intelligent Domain Adaptation for Power System Transient Stability Assessment Under Varying Operating Scenarios",
+        "venue": "IEEE Transactions on Industrial Informatics",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/tii.2026.3695907",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/tii.2026.3695907"
+      }
+    ],
+    "intelligentfrontendpersonalizationaidrivenuiadaptation": [
+      {
+        "title": "Intelligent Front-End Personalization: AI-Driven UI Adaptation",
+        "venue": "International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/acdsa67686.2026.11467738",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/acdsa67686.2026.11467738"
+      }
+    ],
+    "intellisaanintelligentstaticanalyzerforiacsecuritysmelldetectionusingsymbolicrulesandneuralinference": [
+      {
+        "title": "IntelliSA: An Intelligent Static Analyzer for IaC Security Smell Detection Using Symbolic Rules and Neural Inference",
+        "venue": "Proceedings of the 23rd International Conference on Mining Software Repositories",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3793302.3793340",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3793302.3793340"
+      }
+    ],
+    "intentcontextsynergyreinforcementlearningforautonomousuavdecisionmakinginaircombat": [
+      {
+        "title": "Intent-context synergy reinforcement learning for autonomous UAV decision-making in air combat",
+        "venue": "Aerospace Science and Technology",
+        "year": 2026,
+        "url": "https://doi.org/10.1016/j.ast.2026.112580",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1016/j.ast.2026.112580"
+      }
+    ],
+    "intentvlmopenvocabularyintentionrecognitionthroughforwardinversemodelingwithvideolanguagemodels": [
+      {
+        "title": "IntentVLM: Open-Vocabulary Intention Recognition through Forward–Inverse Modeling with Video-Language Models",
+        "venue": "Proceedings of the 28th International Conference On Multimodal Interaction",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3776574.3831202",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3776574.3831202"
+      }
+    ],
+    "interactionawarepredictiveenvironmentalcontrolbarrierfunctionforemergencylanechange": [
+      {
+        "title": "Interaction-Aware Predictive Environmental Control Barrier Function for Emergency Lane Change",
+        "venue": "IEEE Control Systems Letters",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/lcsys.2026.3704414",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/lcsys.2026.3704414"
+      }
+    ],
+    "interactionawarewholebodycontrolforcompliantobjecttransport": [
+      {
+        "title": "Interaction-Aware Whole-Body Control for Compliant Object Transport",
+        "venue": "IROS",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/iros61738.2026.11777192",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/iros61738.2026.11777192"
+      }
+    ],
+    "intercellinterferencesuppressionforchannelestimationanddatadetectioninmimoofdmsystemsviascorebasedvariationalinference": [
+      {
+        "title": "Inter-Cell Interference Suppression for Channel Estimation and Data Detection in MIMO-OFDM Systems via Score-Based Variational Inference",
+        "venue": "IEEE Transactions on Wireless Communications",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/twc.2026.3760917",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/twc.2026.3760917"
+      }
+    ],
+    "interceptinganagiletargetwithnetcarryingdronesusingcompetitivemultiagentreinforcementlearning": [
+      {
+        "title": "Intercepting an Agile Target with Net-Carrying Drones Using Competitive Multi-Agent Reinforcement Learning",
+        "venue": "International Conference on Unmanned Aircraft Systems (ICUAS)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icuas69441.2026.11598610",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icuas69441.2026.11598610"
+      }
+    ],
+    "interleavedtoolcallreasoningforproteinfunctionunderstanding": [
+      {
+        "title": "Interleaved Tool-Call Reasoning for Protein Function Understanding",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.acl-long.592",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.acl-long.592"
+      }
+    ],
+    "interleavingschedulingandmotionplanningwithincrementallearningofsymbolicspacetimemotionabstractions": [
+      {
+        "title": "Interleaving Scheduling and Motion Planning with Incremental Learning of Symbolic Space-Time Motion Abstractions",
+        "venue": "Proceedings of the International Conference on Automated Planning and Scheduling",
+        "year": 2026,
+        "url": "https://doi.org/10.1609/icaps.v36i1.42897",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1609/icaps.v36i1.42897"
+      }
+    ],
+    "internalizinginvestmentmandatesaneurosymbolicrlapproachtoportfolioallocation": [
+      {
+        "title": "Internalizing Investment Mandates: A Neurosymbolic RL Approach to Portfolio Allocation",
+        "venue": "Proceedings of the 7th ACM International Conference on AI in Finance",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3858063.3858904",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3858063.3858904"
+      }
+    ],
+    "interpretableattentionbasedmultiagentppoforlatencyspikeresolutionin6granslicing": [
+      {
+        "title": "Interpretable Attention-Based Multi-Agent PPO for Latency Spike Resolution in 6G RAN Slicing",
+        "venue": "ICC  - IEEE International Conference on Communications",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icc59461.2026.11586913",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icc59461.2026.11586913"
+      }
+    ],
+    "interpretablevisiontransformersinimageclassificationviasvda": [
+      {
+        "title": "Interpretable Vision Transformers in Image Classification via SVDA",
+        "venue": "IEEE Access",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/access.2026.3692081",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/access.2026.3692081"
+      }
+    ],
+    "interpretingstylerepresentationsviastyleelicitingprompts": [
+      {
+        "title": "Interpreting Style Representations via Style-Eliciting Prompts",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.findings-acl.2039",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.findings-acl.2039"
+      }
+    ],
+    "intraclasssubdivisionforpixelcontrastivelearningapplicationtosemisupervisedcardiacimagesegmentation": [
+      {
+        "title": "Intra-Class Subdivision for Pixel Contrastive Learning: Application to Semi-Supervised Cardiac Image Segmentation",
+        "venue": "ICASSP",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icassp55912.2026.11462091",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icassp55912.2026.11462091"
+      }
+    ],
+    "intronsandtemplatesmatterrethinkinglinkageingpgomea": [
+      {
+        "title": "Introns and Templates Matter: Rethinking Linkage in GP-GOMEA",
+        "venue": "Proceedings of the Genetic and Evolutionary Computation Conference",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3795095.3805139",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3795095.3805139"
+      }
+    ],
+    "intrygueinductionawareentropygatingforreliableraguncertaintyestimation": [
+      {
+        "title": "INTRYGUE: Induction-Aware Entropy Gating for Reliable RAG Uncertainty Estimation",
+        "venue": "EMNLP",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/2026.emnlp-main.2236",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/2026.emnlp-main.2236"
+      }
+    ],
+    "inversedesignoftunableinfraredmetasurfaceabsorbersviaaconditionalwassersteingenerativeadversarialnetwork": [
+      {
+        "title": "Inverse Design of Tunable Infrared Metasurface Absorbers via a Conditional Wasserstein Generative Adversarial Network",
+        "venue": "Advanced Optical Materials",
+        "year": 2026,
+        "url": "https://doi.org/10.1002/adom.71441",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1002/adom.71441"
+      }
+    ],
+    "inversestochasticcontrolviageneralizedschrödingerproblems": [
+      {
+        "title": "Inverse stochastic control via generalized Schrödinger problems",
+        "venue": "Systems &amp; Control Letters",
+        "year": 2027,
+        "url": "https://doi.org/10.1016/j.sysconle.2026.106614",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1016/j.sysconle.2026.106614"
+      }
+    ],
+    "investigatingbatchinferenceinasequentialmontecarloframeworkforneuralnetworks": [
+      {
+        "title": "Investigating Batch Inference in a Sequential Monte Carlo Framework for Neural Networks",
+        "venue": "ICASSP",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icassp55912.2026.11464387",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icassp55912.2026.11464387"
+      }
+    ],
+    "investigatingcalibrationchallengesinprobabilisticelectricitypriceforecasting": [
+      {
+        "title": "Investigating Calibration Challenges in Probabilistic Electricity Price Forecasting",
+        "venue": "Proceedings of the  ACM Sustainability Week",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3765611.3815392",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3765611.3815392"
+      }
+    ],
+    "investigatingcrossmodalskillinjectionscenariosmethodsandhyperparameters": [
+      {
+        "title": "Investigating Cross-Modal Skill Injection: Scenarios, Methods, and Hyperparameters",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.acl-long.571",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.acl-long.571"
+      }
+    ],
+    "investigatingtheeffectofknnpreprocessingondevelopinggraphneuralnetworksafairnessbasedperspective": [
+      {
+        "title": "Investigating the Effect of k-NN Preprocessing on Developing Graph Neural Networks: A Fairness-Based Perspective",
+        "venue": "16th International Conference on Information, Intelligence, Systems &amp; Applications (IISA)",
+        "year": 2025,
+        "url": "https://doi.org/10.1109/iisa66859.2025.11771048",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/iisa66859.2025.11771048"
+      }
+    ],
+    "investigatingthemultilingualcalibrationeffectsoflanguagemodelinstructiontuning": [
+      {
+        "title": "Investigating the Multilingual Calibration Effects of Language Model Instruction Tuning",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.eacl-short.1",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.eacl-short.1"
+      }
+    ],
+    "investigatingtherobustnessofsubtaskdistillationunderspuriouscorrelation": [
+      {
+        "title": "Investigating the Robustness of Subtask Distillation under Spurious Correlation",
+        "venue": "IJCNN",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/ijcnn69854.2026.11728813",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/ijcnn69854.2026.11728813"
+      }
+    ],
+    "investigatingtheviabilityofemployingmultimodallargelanguagemodelsinthecontextofaudiodeepfakedetection": [
+      {
+        "title": "Investigating the Viability of Employing Multi-modal Large Language Models in the Context of Audio Deepfake Detection",
+        "venue": "IEEE International Joint Conference on Biometrics (IJCB)",
+        "year": 2025,
+        "url": "https://doi.org/10.1109/ijcb65343.2025.11410761",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/ijcb65343.2025.11410761"
+      }
+    ],
+    "investigationontherobustnessofacousticfoundationmodelsonpostexercisespeech": [
+      {
+        "title": "Investigation on the Robustness of Acoustic Foundation Models on Post-Exercise Speech",
+        "venue": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/chase69719.2026.00060",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/chase69719.2026.00060"
+      }
+    ],
+    "ionspecificanomalouswaterdiffusioninaqueouselectrolytesamachinelearnedmanybodyforcefieldstudywithmace": [
+      {
+        "title": "Ion-specific anomalous water diffusion in aqueous electrolytes: A machine-learned many-body force field study with MACE",
+        "venue": "The Journal of Chemical Physics",
+        "year": 2026,
+        "url": "https://doi.org/10.1063/5.0339141",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1063/5.0339141"
+      }
+    ],
+    "iqlutinterpolatedandquantizedlutforefficientimagesuperresolution": [
+      {
+        "title": "IQ-LUT: Interpolated and Quantized LUT for Efficient Image Super-Resolution",
+        "venue": "ICASSP",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icassp55912.2026.11461965",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icassp55912.2026.11461965"
+      }
+    ],
+    "irisimplicitrenderingmattersforposefreenovelviewsynthesis": [
+      {
+        "title": "IRIS: Implicit Rendering Matters for Pose-Free Novel View Synthesis",
+        "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3767308.3835537",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3767308.3835537"
+      }
+    ],
+    "isbiomedicalspecializationstillworthitinsightsfromdomainadaptivelanguagemodellingwithanewfrenchhealthcorpus": [
+      {
+        "title": "Is Biomedical Specialization Still Worth It? Insights from Domain-Adaptive Language Modelling with a New French Health Corpus",
+        "venue": "Proceedings of the Language Resources and Evaluation Conference",
+        "year": 2026,
+        "url": "https://doi.org/10.63317/5aujtfs5wq6b",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.63317/5aujtfs5wq6b"
+      }
+    ],
+    "isknowledgedistillationactuallygreeneracasestudyinmachinetranslation": [
+      {
+        "title": "Is Knowledge Distillation Actually Greener? A Case Study in Machine Translation",
+        "venue": "EMNLP",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/2026.emnlp-main.330",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/2026.emnlp-main.330"
+      }
+    ],
+    "ismicrodomainadaptivepretrainingeffectiveforrealworldoperationsmultistepevaluationrevealspotentialandbottlenecks": [
+      {
+        "title": "Is Micro Domain-Adaptive Pre-Training Effective for Real-World Operations? Multi-Step Evaluation Reveals Potential and Bottlenecks",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.eacl-industry.22",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.eacl-industry.22"
+      }
+    ],
+    "ispromptselectionnecessaryfortaskfreeonlinecontinuallearning": [
+      {
+        "title": "Is Prompt Selection Necessary for Task-Free Online Continual Learning?",
+        "venue": "CVPR",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/cvprf71909.2026.00757",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/cvprf71909.2026.00757"
+      }
+    ],
+    "isthetriggeressentialafeaturebasedtriggerlessbackdoorattackinverticalfederatedlearning": [
+      {
+        "title": "Is the Trigger Essential? A Feature-Based Triggerless Backdoor Attack in Vertical Federated Learning",
+        "venue": "IEEE Transactions on Information Forensics and Security",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/tifs.2026.3757532",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/tifs.2026.3757532"
+      }
+    ],
+    "iterativestructuredpruningforlargelanguagemodelswithmultidomaincalibration": [
+      {
+        "title": "Iterative Structured Pruning for Large Language Models with Multi-Domain Calibration",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.eacl-industry.1",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.eacl-industry.1"
+      }
+    ],
+    "jailmeteranevidencebasedevaluationframeworkforjailbreakattacksonlargelanguagemodels": [
+      {
+        "title": "JailMeter: An Evidence-Based Evaluation Framework for Jailbreak Attacks on Large Language Models",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.findings-acl.786",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.findings-acl.786"
+      }
+    ],
+    "jointconditionalmaximumlikelihoodestimationofbetaregressionforpaneldatawithhigherorderautoregressiveerrors": [
+      {
+        "title": "Joint conditional maximum likelihood estimation of beta regression for panel data with higher-order autoregressive errors",
+        "venue": "Research in Statistics",
+        "year": 2026,
+        "url": "https://doi.org/10.1080/27684520.2026.2772197",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1080/27684520.2026.2772197"
+      }
+    ],
+    "jointlearningofcovarianceestimationandwhitenoisegainforrobustmvdrbeamforming": [
+      {
+        "title": "Joint Learning of Covariance Estimation and White Noise Gain for Robust MVDR Beamforming",
+        "venue": "INTERSPEECH",
+        "year": 2026,
+        "url": "https://doi.org/10.21437/interspeech.2026-2212",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.21437/interspeech.2026-2212"
+      }
+    ],
+    "jointlypredictingcoursesandgradesusingatransformerbasedmodel": [
+      {
+        "title": "Jointly predicting courses and grades using a transformer-based model",
+        "venue": "Discover Education",
+        "year": 2026,
+        "url": "https://doi.org/10.1007/s44217-026-02333-9",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1007/s44217-026-02333-9"
+      }
+    ],
+    "jointoptimizationoftrainingandinferenceinfederatededgelearningviaconstrainedmultiobjectivedeepreinforcementlearning": [
+      {
+        "title": "Joint Optimization of Training and Inference in Federated Edge Learning via Constrained Multi-Objective Deep Reinforcement Learning",
+        "venue": "IEEE Transactions on Mobile Computing",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/tmc.2026.3736717",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/tmc.2026.3736717"
+      }
+    ],
+    "jointroutingandmodelpruningfordecentralizedfederatedlearninginbandwidthconstrainedmultihopwirelessnetworks": [
+      {
+        "title": "Joint Routing and Model Pruning for Decentralized Federated Learning in Bandwidth-Constrained Multi-Hop Wireless Networks",
+        "venue": "IEEE Transactions on Cognitive Communications and Networking",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/tccn.2026.3676037",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/tccn.2026.3676037"
+      }
+    ],
+    "jointsegmentationandgradingwithiterativeoptimizationformultimodalglaucomadiagnosis": [
+      {
+        "title": "Joint Segmentation and Grading with Iterative Optimization for Multimodal Glaucoma Diagnosis",
+        "venue": "IEEE 23rd International Symposium on Biomedical Imaging (ISBI)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/isbi61048.2026.11515543",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/isbi61048.2026.11515543"
+      }
+    ],
+    "jointsleepmodeactivationandloadbalancingwithdynamiccellloadacombinatorialbanditapproach": [
+      {
+        "title": "Joint Sleep Mode Activation and Load Balancing with Dynamic Cell Load: A Combinatorial Bandit Approach",
+        "venue": "IEEE Wireless Communications and Networking Conference (WCNC)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/wcnc65185.2026.11555664",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/wcnc65185.2026.11555664"
+      }
+    ],
+    "jointtemporalstructuralrepresentationlearningfordistributedfaultdiscriminationinmicroservicearchitectures": [
+      {
+        "title": "Joint Temporal-Structural Representation Learning for Distributed Fault Discrimination in Microservice Architectures",
+        "venue": "IEEE 8th International Conference on Communications, Information System and Computer Engineering (CISCE)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/cisce69494.2026.11504875",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/cisce69494.2026.11504875"
+      }
+    ],
+    "jpassemisupervisedsimtoobstransferforrobuststargalaxyquasarclassification": [
+      {
+        "title": "J-PAS: Semisupervised Sim-to-Obs Transfer for Robust Star–Galaxy–Quasar Classification",
+        "venue": "The Astrophysical Journal",
+        "year": 2026,
+        "url": "https://doi.org/10.3847/1538-4357/ae915c",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.3847/1538-4357/ae915c"
+      }
+    ],
+    "justtalkoncecommunicationefficientsplitfederatedllmfinetuningonedgedevices": [
+      {
+        "title": "Just Talk Once: Communication-Efficient Split Federated LLM Fine-Tuning on Edge Devices",
+        "venue": "Proceedings of the Twenty-seventh International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3842721.3849670",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3842721.3849670"
+      }
+    ],
+    "juáabenchmarkforinformationretrievalinbrazilianlegaltextcollections": [
+      {
+        "title": "JUÁ—a benchmark for information retrieval in Brazilian legal text collections",
+        "venue": "Language Resources and Evaluation",
+        "year": 2026,
+        "url": "https://doi.org/10.1007/s10579-026-09977-x",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1007/s10579-026-09977-x"
+      }
+    ],
+    "jwvlavisionlanguagemodelforsolarphysics": [
+      {
+        "title": "JW-VL: A Vision-language Model for Solar Physics",
+        "venue": "Research in Astronomy and Astrophysics",
+        "year": 2026,
+        "url": "https://doi.org/10.1088/1674-4527/ae5a5d",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1088/1674-4527/ae5a5d"
+      }
+    ],
+    "kaserknowledgealignedstudenterrorsimulatorforopenendedcodingtasks": [
+      {
+        "title": "KASER: Knowledge-Aligned Student Error Simulator for Open-Ended Coding Tasks",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.acl-long.1858",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.acl-long.1858"
+      }
+    ],
+    "kclnetelectricallyequivalenceorientedgraphrepresentationlearningforanalogcircuits": [
+      {
+        "title": "KCLNet: Electrically Equivalence-Oriented Graph Representation Learning for Analog Circuits",
+        "venue": "AAAI",
+        "year": 2026,
+        "url": "https://doi.org/10.1609/aaai.v40i2.37109",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1609/aaai.v40i2.37109"
+      }
+    ],
+    "kd4mtasurveyofknowledgedistillationformachinetranslation": [
+      {
+        "title": "KD4MT: A Survey of Knowledge Distillation for Machine Translation",
+        "venue": "Computational Linguistics",
+        "year": 2026,
+        "url": "https://doi.org/10.1162/coli.a.651",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1162/coli.a.651"
+      }
+    ],
+    "kdmarlresourceawareknowledgedistillationinmultiagentreinforcementlearning": [
+      {
+        "title": "KD-MARL: Resource-Aware Knowledge Distillation in Multi-Agent Reinforcement Learning",
+        "venue": "IJCNN",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/ijcnn69854.2026.11729587",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/ijcnn69854.2026.11729587"
+      }
+    ],
+    "kdtwintaskawareknowledgedistillationforlightweightmultitaskdrivingscenesegmentation": [
+      {
+        "title": "KDTwin: Task-Aware Knowledge Distillation for Lightweight Multi-Task Driving Scene Segmentation",
+        "venue": "International Conference on Multimedia Analysis and Pattern Recognition (MAPR)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/mapr72750.2026.11685736",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/mapr72750.2026.11685736"
+      }
+    ],
+    "kernelcomplexityedgesanitizationfortrainingfreedefenseagainststructuralgraphattacks": [
+      {
+        "title": "Kernel-Complexity Edge Sanitization for Training-Free Defense against Structural Graph Attacks",
+        "venue": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3799682.3841029",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3799682.3841029"
+      }
+    ],
+    "kernelizededgeattentionaddressingsemanticattentionblurringintemporalgraphneuralnetworks": [
+      {
+        "title": "Kernelized Edge Attention: Addressing Semantic Attention Blurring in Temporal Graph Neural Networks",
+        "venue": "AAAI",
+        "year": 2026,
+        "url": "https://doi.org/10.1609/aaai.v40i31.39810",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1609/aaai.v40i31.39810"
+      }
+    ],
+    "keyframeguidedstructuredrewardsforreinforcementlearninginlonghorizonlaboratoryrobotics": [
+      {
+        "title": "Keyframe-Guided Structured Rewards for Reinforcement Learning in Long-Horizon Laboratory Robotics",
+        "venue": "IROS",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/iros61738.2026.11776461",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/iros61738.2026.11776461"
+      }
+    ],
+    "kgcmiknowledgegraphenhancedcrossmambainteractionformedicalvisualquestionanswering": [
+      {
+        "title": "KG-CMI: Knowledge Graph Enhanced Cross-Mamba Interaction for Medical Visual Question Answering",
+        "venue": "IEEE Transactions on Industrial Informatics",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/tii.2026.3676874",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/tii.2026.3676874"
+      }
+    ],
+    "kinguardhierarchicalkinshipawarefingerprintingtodefendagainstlargelanguagemodelstealing": [
+      {
+        "title": "KinGuard: Hierarchical Kinship-aware Fingerprinting to Defend Against Large Language Model Stealing",
+        "venue": "ICASSP",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icassp55912.2026.11461731",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icassp55912.2026.11461731"
+      }
+    ],
+    "kiraskeyframeguidedselfimitationforrobustandadaptiveskilllearninginquadrupedrobots": [
+      {
+        "title": "KiRAS: Keyframe Guided Self-Imitation for Robust and Adaptive Skill Learning in Quadruped Robots",
+        "venue": "ICRA",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icra57385.2026.11697528",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icra57385.2026.11697528"
+      }
+    ],
+    "kneeosteoarthritisseveritygradingusingoptimizeddeeplearningandllmdrivenintelligentaioncomputationallylimitedsystems": [
+      {
+        "title": "Knee Osteoarthritis Severity Grading Using Optimized Deep Learning and LLM-Driven Intelligent AI on Computationally Limited Systems",
+        "venue": "Second International Conference on Emerging Computational Intelligence (ICECI)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/iceci69159.2026.11519471",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/iceci69159.2026.11519471"
+      }
+    ],
+    "knowingwhennottopredictselfsupervisedlearningandabstentionforsaferdrscreening": [
+      {
+        "title": "Knowing When Not to Predict: Self Supervised Learning and Abstention for Safer DR Screening",
+        "venue": "IJCAI",
+        "year": 2026,
+        "url": "https://doi.org/10.24963/ijcai.2026/742",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.24963/ijcai.2026/742"
+      }
+    ],
+    "knowingwhentoabstainmedicalllmsunderclinicaluncertainty": [
+      {
+        "title": "Knowing When to Abstain: Medical LLMs Under Clinical Uncertainty",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.eacl-long.291",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.eacl-long.291"
+      }
+    ],
+    "knowledgeassistedmultigraphdependencylearningformultivariatetimeseriesanomalydetectioninmultistageindustrialprocesses": [
+      {
+        "title": "Knowledge-Assisted Multi-Graph Dependency Learning for Multivariate Time Series Anomaly Detection in Multi-Stage Industrial Processes",
+        "venue": "IEEE Transactions on Automation Science and Engineering",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/tase.2026.3715199",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/tase.2026.3715199"
+      }
+    ],
+    "knowledgeboundarydiscoveryforlargelanguagemodels": [
+      {
+        "title": "Knowledge Boundary Discovery for Large Language Models",
+        "venue": "AAAI",
+        "year": 2026,
+        "url": "https://doi.org/10.1609/aaai.v40i40.40670",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1609/aaai.v40i40.40670"
+      }
+    ],
+    "knowledgedistillationdrivensemanticnomawithganrefinementfor6groboticvehiclenetworks": [
+      {
+        "title": "Knowledge Distillation Driven Semantic NOMA with GAN Refinement for 6G Robotic Vehicle Networks",
+        "venue": "IEEE 103rd Vehicular Technology Conference (VTC2026-Spring)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/vtc2026-spring68026.2026.11757246",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/vtc2026-spring68026.2026.11757246"
+      }
+    ],
+    "knowledgedistillationforefficienttransformerbasedreinforcementlearninginhardwareconstrainedenergymanagementsystems": [
+      {
+        "title": "Knowledge Distillation for Efficient Transformer-Based Reinforcement Learning in Hardware-Constrained Energy Management Systems",
+        "venue": "ACM SIGEnergy Energy Informatics Review",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3861130.3861141",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3861130.3861141"
+      }
+    ],
+    "knowledgegraphsmeetgraphneuralnetworksacomprehensivesurvey": [
+      {
+        "title": "Knowledge Graphs Meet Graph Neural Networks: A Comprehensive Survey",
+        "venue": "CSUR",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3814608",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3814608"
+      }
+    ],
+    "knowledgeisnotenoughinjectingrlskillsforcontinualadaptation": [
+      {
+        "title": "Knowledge is Not Enough: Injecting RL Skills for Continual Adaptation",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.acl-long.550",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.acl-long.550"
+      }
+    ],
+    "kocobrainkuramotoguidedgraphnetworkforuncoveringstructurefunctioncouplinginadolescentprenataldrugexposure": [
+      {
+        "title": "KOCOBrain: Kuramoto-Guided Graph Network for Uncovering Structure-Function Coupling in Adolescent Prenatal Drug Exposure",
+        "venue": "IEEE 23rd International Symposium on Biomedical Imaging (ISBI)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/isbi61048.2026.11515768",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/isbi61048.2026.11515768"
+      }
+    ],
+    "koopmanoperatoridentificationofmodelparametertrajectoriesfortemporaldomaingeneralizationkomet": [
+      {
+        "title": "Koopman Operator Identification of Model Parameter Trajectories for Temporal Domain Generalization (KOMET)",
+        "venue": "ICML",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icmla69890.2026.00034",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icmla69890.2026.00034"
+      }
+    ],
+    "krigingviavariablyscaledkernels": [
+      {
+        "title": "Kriging via variably scaled kernels",
+        "venue": "Engineering Analysis with Boundary Elements",
+        "year": 2026,
+        "url": "https://doi.org/10.1016/j.enganabound.2026.106890",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1016/j.enganabound.2026.106890"
+      }
+    ],
+    "ksenseaknowledgeguidedselfaugmentedencoderforneurosemanticevaluationofmentalhealthconditionsonsocialmedia": [
+      {
+        "title": "K-SENSE: A Knowledge-Guided Self-Augmented Encoder for Neuro-Semantic Evaluation of Mental Health Conditions on Social Media",
+        "venue": "17th International Conference on Information, Intelligence, Systems &amp; Applications (IISA)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/iisa71656.2026.11705465",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/iisa71656.2026.11705465"
+      }
+    ],
+    "kstemitknowledgeinformedspatiotemporalefficientmultibranchgraphneuralnetworkforsubsurfacestratigraphythicknessestimationfromradardata": [
+      {
+        "title": "K-STEMIT: Knowledge-informed spatio-temporal efficient multi-branch graph neural network for subsurface stratigraphy thickness estimation from radar data",
+        "venue": "Neurocomputing",
+        "year": 2026,
+        "url": "https://doi.org/10.1016/j.neucom.2026.134633",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1016/j.neucom.2026.134633"
+      }
+    ],
+    "kvembeddingtrainingfreetextembeddingviainternalkvreroutingindecoderonlyllms": [
+      {
+        "title": "KV-Embedding: Training-free Text Embedding via Internal KV Re-routing in Decoder-only LLMs",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.acl-long.540",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.acl-long.540"
+      }
+    ],
+    "labelfreefinitevolumeresidualtrainingofattentiongraphneuralnetworksforcoupledthermofluidfields": [
+      {
+        "title": "Label-free finite-volume-residual training of attention graph neural networks for coupled thermo-fluid fields",
+        "venue": "npj Artificial Intelligence",
+        "year": 2026,
+        "url": "https://doi.org/10.1038/s44387-026-00172-5",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1038/s44387-026-00172-5"
+      }
+    ],
+    "labelfreetargetdomainadaptationforunconstrainedeventimagefeaturematchingviadualstagedistillation": [
+      {
+        "title": "Label-Free Target-Domain Adaptation for Unconstrained Event-Image Feature Matching via Dual-Stage Distillation",
+        "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3767308.3836054",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3767308.3836054"
+      }
+    ],
+    "ladlearningadvantagedistributionforreasoning": [
+      {
+        "title": "LAD: Learning Advantage Distribution for Reasoning",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.findings-acl.702",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.findings-acl.702"
+      }
+    ],
+    "laggedbackwardcompatiblephysicsinformedneuralnetworksforunsaturatedsoilconsolidationanalysis": [
+      {
+        "title": "Lagged backward-compatible physics-informed neural networks for unsaturated soil consolidation analysis",
+        "venue": "Canadian Geotechnical Journal",
+        "year": 2026,
+        "url": "https://doi.org/10.1139/cgj-2025-1013",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1139/cgj-2025-1013"
+      }
+    ],
+    "lagslowaltitudegaussiansplattingwithgroupwiseheterogeneousgraphlearning": [
+      {
+        "title": "LAGS: Low-Altitude Gaussian Splatting with Groupwise Heterogeneous Graph Learning",
+        "venue": "IEEE Transactions on Vehicular Technology",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/tvt.2026.3714265",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/tvt.2026.3714265"
+      }
+    ],
+    "lamarckianinheritanceindynamicenvironmentshowkeyvariablesaffectevolutionarydynamics": [
+      {
+        "title": "Lamarckian Inheritance in Dynamic Environments: How Key Variables Affect Evolutionary Dynamics",
+        "venue": "ALIFE : Proceedings of the  Artificial Life Conference",
+        "year": 2026,
+        "url": "https://doi.org/10.1162/isal.a.961",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1162/isal.a.961"
+      }
+    ],
+    "lamelearningtothinkinlatentspaceformultimodalembeddingviainformationbottleneck": [
+      {
+        "title": "LaME: Learning to Think in Latent Space for Multimodal Embedding via Information Bottleneck",
+        "venue": "EMNLP",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/2026.findings-emnlp.1008",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/2026.findings-emnlp.1008"
+      }
+    ],
+    "lang2actfinegrainedvisualreasoningthroughselfemergentlinguistictoolchains": [
+      {
+        "title": "Lang2Act: Fine-Grained Visual Reasoning through Self-Emergent Linguistic Toolchains",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.findings-acl.409",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.findings-acl.409"
+      }
+    ],
+    "languagecoupledreinforcementlearningformultilingualretrievalaugmentedgeneration": [
+      {
+        "title": "Language-Coupled Reinforcement Learning for Multilingual Retrieval-Augmented Generation",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.findings-acl.700",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.findings-acl.700"
+      }
+    ],
+    "languagemodelsstruggletouserepresentationslearnedincontext": [
+      {
+        "title": "Language Models Struggle to Use Representations Learned In-Context",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.acl-long.676",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.acl-long.676"
+      }
+    ],
+    "languageondemandknowledgeatcorecomposingllmswithencoderdecodertranslationmodelsforextensiblemultilinguality": [
+      {
+        "title": "Language on Demand, Knowledge at Core: Composing LLMs with Encoder-Decoder Translation Models for Extensible Multilinguality",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/v1/2026.acl-long.955",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/v1/2026.acl-long.955"
+      }
+    ],
+    "lapsimprovingincrementallidarmappingusingactivepoolingandsamplingforneuraldistancefields": [
+      {
+        "title": "LAPS: Improving Incremental LiDAR Mapping Using Active Pooling and Sampling for Neural Distance Fields",
+        "venue": "IEEE Robotics and Automation Letters",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/lra.2026.3699255",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/lra.2026.3699255"
+      }
+    ],
+    "largelanguagemodelsforphysicsinstrumentdesign": [
+      {
+        "title": "Large language models for physics instrument design",
+        "venue": "Machine Learning: Science and Technology",
+        "year": 2026,
+        "url": "https://doi.org/10.1088/2632-2153/ae7cdb",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1088/2632-2153/ae7cdb"
+      }
+    ],
+    "largemodelsforbatteryprognosticsandhealthmanagementareviewandfutureroadmap": [
+      {
+        "title": "Large models for battery prognostics and health management: A review and future roadmap",
+        "venue": "Renewable and Sustainable Energy Reviews",
+        "year": 2026,
+        "url": "https://doi.org/10.1016/j.rser.2026.117120",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1016/j.rser.2026.117120"
+      }
+    ],
+    "largemultimodalmodelsforembodiedintelligentdrivingenablingthenextgenerationofautonomousmobility": [
+      {
+        "title": "Large Multimodal Models for Embodied Intelligent Driving: Enabling the Next Generation of Autonomous Mobility",
+        "venue": "IEEE Vehicular Technology Magazine",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/mvt.2026.3750539",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/mvt.2026.3750539"
+      }
+    ],
+    "lasalanguageandsourceanchoredalignmentfordomaingeneralizedsemanticsegmentation": [
+      {
+        "title": "LASA: Language-and-Source-Anchored Alignment for Domain Generalized Semantic Segmentation",
+        "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3767308.3835016",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3767308.3835016"
+      }
+    ],
+    "latencyawarehumanintheloopreinforcementlearningforsemanticcommunications": [
+      {
+        "title": "Latency-aware Human-in-the-Loop Reinforcement Learning for Semantic Communications",
+        "venue": "ICC  - IEEE International Conference on Communications",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/icc59461.2026.11587924",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/icc59461.2026.11587924"
+      }
+    ],
+    "latentconfidencealignmentforllmselfassessment": [
+      {
+        "title": "Latent Confidence Alignment for LLM Self-Assessment",
+        "venue": "IEEE International Conference on Information Reuse and Integration for Data Science (IRI)",
+        "year": 2026,
+        "url": "https://doi.org/10.1109/iri69576.2026.00024",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/iri69576.2026.00024"
+      }
+    ],
+    "latentdenoisingimprovesvisualalignmentinlargemultimodalmodels": [
+      {
+        "title": "Latent Denoising Improves Visual Alignment in Large Multimodal Models",
+        "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3767308.3836424",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1145/3767308.3836424"
+      }
+    ],
+    "latentdynamicsgraphconvolutionalnetworksformodelorderreductionofparameterizedtimedependentpdes": [
+      {
+        "title": "Latent dynamics graph convolutional networks for model order reduction of parameterized time-dependent PDEs",
+        "venue": "Journal of Computational Physics",
+        "year": 2026,
+        "url": "https://doi.org/10.1016/j.jcp.2026.115150",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1016/j.jcp.2026.115150"
+      }
+    ],
+    "latentfactormodelingwithexpertnetworkformultibehaviorrecommendation": [
+      {
+        "title": "Latent Factor Modeling With Expert Network for Multi-Behavior Recommendation",
+        "venue": "IEEE Transactions on Knowledge and Data Engineering",
+        "year": 2025,
+        "url": "https://doi.org/10.1109/tkde.2025.3591503",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/tkde.2025.3591503"
+      }
+    ],
+    "latentmemcustomizinglatentmemoryformultiagentsystems": [
+      {
+        "title": "LatentMem: Customizing Latent Memory for Multi-Agent Systems",
+        "venue": "EMNLP",
+        "year": 2026,
+        "url": "https://doi.org/10.18653/2026.emnlp-main.457",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.18653/2026.emnlp-main.457"
+      }
+    ],
+    "latentpolicysteeringthroughonestepflowpolicies": [
+      {
+        "title": "Latent Policy Steering through One-Step Flow Policies",
+        "venue": "Robotics: Science and Systems XXII",
+        "year": 2026,
+        "url": "https://doi.org/10.15607/rss.2026.xxii.152",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.15607/rss.2026.xxii.152"
+      }
+    ],
+    "latentrepresentationlearningbasedmodelcorrectionanduncertaintyquantificationforpdes": [
+      {
+        "title": "Latent representation learning-based model correction and uncertainty quantification for PDEs",
+        "venue": "Journal of Computational Physics",
+        "year": 2027,
+        "url": "https://doi.org/10.1016/j.jcp.2026.115484",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1016/j.jcp.2026.115484"
+      }
+    ],
+    "latenttuneefficienttuningofhighdimensionaldatabaseparametersvialatentrepresentationlearning": [
+      {
+        "title": "LatentTune: Efficient Tuning of High Dimensional Database Parameters via Latent Representation Learning",
+        "venue": "IEEE 32nd International Conference on High Performance Computing, Data, and Analytics (HiPC)",
+        "year": 2025,
+        "url": "https://doi.org/10.1109/hipc66333.2025.00042",
+        "method": "bibliographic_index_crossref_exact_title_year",
+        "doi": "10.1109/hipc66333.2025.00042"
+      }
     ]
   },
   "sources": {

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fairness vs Performance: Characterizing the Pareto Frontier of Algorithmic Decision Systems](https://doi.org/10.1145/3805689.3812302) | 2026 | Proceedings of the  ACM Conference on Fairness, Accountability, and Transparency | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FAQNAS: FLOPs-aware Hybrid Quantum Neural Architecture Search using Genetic Algorithm](https://doi.org/10.23919/date69613.2026.11539209) | 2026 | Design, Automation &amp;amp;amp; Test in Europe Conference (DATE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fast optics-based modeling enabling large-scale optimization of the H4 and M2 beamlines in the CERN SPS North Area](https://arxiv.org/abs/2607.28370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feasibility Restoration under Conflicting STL Specifications with Pareto-Optimal Refinement](https://arxiv.org/abs/2603.06947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -110,13 +111,12 @@
 | [Intern-S2-Preview: Scientific Agentic Foundation Model](https://arxiv.org/abs/2608.13505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Machine Learning for Bioink Design and Printability Prediction](https://doi.org/10.1002/adhm.72050) | 2026 | Advanced Healthcare Materials | — | — | Metadata verified | metadata_api |
 | [Invariant Gradient Alignment for Robust Reasoning Distillation](https://arxiv.org/abs/2606.05025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inverse Design of Tunable Infrared Metasurface Absorbers via a Conditional Wasserstein Generative Adversarial Network](https://arxiv.org/abs/2602.03062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inverse Design of Tunable Infrared Metasurface Absorbers via a Conditional Wasserstein Generative Adversarial Network](https://doi.org/10.1002/adom.71441) | 2026 | Advanced Optical Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Investigation of Automated Design of Quantum Circuits for Imaginary Time Evolution Methods Using Deep Reinforcement Learning](https://arxiv.org/abs/2604.07951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is Complex Training Necessary for Long-Tailed OOD Detection? A Re-think from Feature Geometry](https://arxiv.org/abs/2605.17799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JevRec: Linguistic Encoding with Jev-like Decision Modeling for LLM-based Generative Recommendation](https://arxiv.org/abs/2610.36937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint 3D Trajectory Planning and Task Offloading in Multi-UAV MEC Systems: A Stackelberg Game and Decomposed MARL Approach](https://doi.org/10.21203/rs.3.rs-11625340/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Joint Design of Doppler-Resilient Unimodular Discrete-Phase Waveforms and Receiving Filters for MIMO Radars](https://arxiv.org/abs/2604.25728) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Optimization of Training and Inference in Federated Edge Learning via Constrained Multi-Objective Deep Reinforcement Learning](https://arxiv.org/abs/2605.25916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Sensor Deployment and Physics-Informed Graph Transformer for Smart Grid Attack Detection](https://arxiv.org/abs/2603.00085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Surrogate Learning of Objectives, Constraints, and Sensitivities for Efficient Multi-objective Optimization of Neural Dynamical Systems](https://arxiv.org/abs/2603.20984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Track-While-Scan Beam Scheduling for 6G Sub-Terahertz Multi-UE Clusters Using Resolving-Window Metrics at 140 GHz and 300 GHz](https://arxiv.org/abs/2608.00088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

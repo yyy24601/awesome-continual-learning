@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Few-Shot Lifelong Learning](https://doi.org/10.1609/aaai.v35i3.16334) | 2021 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Flattening sharpness for dynamic gradient projection memory benefits continual learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/9b16759a62899465ab21e2e79d2ef75c-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Formalizing the Generalization-Forgetting Trade-off in Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/901797aebf0b23ecbab534d61ad33bb1-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Generalized and Incremental Few-Shot Learning by Explicit Learning and Calibration without Forgetting](https://openaccess.thecvf.com/content/ICCV2021/html/Kukleva_Generalized_and_Incremental_Few-Shot_Learning_by_Explicit_Learning_and_Calibration_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [GP-Tree: A Gaussian Process Classifier for Few-Shot Incremental Learning](https://proceedings.mlr.press/v139/achituve21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Gradient-based editing of memory examples for online task-free continual learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/f45a1078feb35de77d26b3f7a52ef502-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Gradient Regularized Contrastive Learning for Continual Domain Adaptation](https://arxiv.org/abs/2007.12942) | 2021 | AAAI | A | A&#42; | Conflict | curated_label |
@@ -200,7 +204,3 @@
 | [Continual learning with adaptive weights (claw)](https://arxiv.org/abs/1911.09514) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Continual learning with hypernetworks](https://arxiv.org/abs/1906.00695) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Continual Unsupervised Representation Learning](https://proceedings.neurips.cc/paper_files/paper/2019/hash/861578d797aeb0634f77aff3f488cca2-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Convolution with even-sized kernels and symmetric padding](https://proceedings.neurips.cc/paper_files/paper/2019/hash/2afe4567e1bf64d32a5527244d104cea-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Deep Online Learning via Meta-Learning: Continual Adaptation for Model-Based RL](https://arxiv.org/abs/1812.07671) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Efficient Forward Architecture Search](https://proceedings.neurips.cc/paper_files/paper/2019/hash/6c468ec5a41d65815de23ec1d08d7951-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Efficient Lifelong Learning with A-GEM](https://arxiv.org/abs/1812.00420) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |

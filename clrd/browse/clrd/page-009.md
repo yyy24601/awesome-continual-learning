@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Convolution with even-sized kernels and symmetric padding](https://proceedings.neurips.cc/paper_files/paper/2019/hash/2afe4567e1bf64d32a5527244d104cea-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Deep Online Learning via Meta-Learning: Continual Adaptation for Model-Based RL](https://arxiv.org/abs/1812.07671) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Efficient Forward Architecture Search](https://proceedings.neurips.cc/paper_files/paper/2019/hash/6c468ec5a41d65815de23ec1d08d7951-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Efficient Lifelong Learning with A-GEM](https://arxiv.org/abs/1812.00420) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Episodic Memory in Lifelong Language Learning](https://proceedings.neurips.cc/paper_files/paper/2019/hash/f8d2e80c1458ea2501f98a2cafadb397-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Experience Replay for Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2019/hash/fa7cdfad1a5aaf8370ebeda47a1ff1c3-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Fast and Flexible Multi-Task Classification Using Conditional Neural Adaptive Processes](https://proceedings.neurips.cc/paper_files/paper/2019/hash/1138d90ef0a0848a542e57d1595f58ea-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | [A Stationary (and Therefore Compatible) Representation is All You Need](https://doi.org/10.1109/tpami.2026.3692279) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CLARE: Scalable Class-Incremental Continual Learning via a Sparsity-Based Framework](https://doi.org/10.5244/c.40.87) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [&#91;CLS&#93; and &#91;EOS&#93; Tokens are not Enough for CLIP-based Class-Incremental Learning](https://doi.org/10.1109/tmm.2026.3755578) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Continual Adaptation for Pacific Indigenous Speech Recognition](https://doi.org/10.21437/interspeech.2026-2215) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CORAL: Scalable Multi-Task Robot Learning via LoRA Experts](https://doi.org/10.1109/iros61738.2026.11777565) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Cross-Sample Relational Fusion: Unifying Domain Generalization and Class-Incremental Learning](https://doi.org/10.1109/tmm.2026.3719832) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Data-Free Class-Incremental Gesture Recognition with Prototype-Guided Pseudo Feature Replay](https://doi.org/10.1109/tip.2026.3671627) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

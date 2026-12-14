@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Learning Subgraph-Based Normality for Interpretable Graph-Level Anomaly Detection](https://doi.org/10.1109/tifs.2025.3647221) | 2025 | IEEE Transactions on Information Forensics and Security | A | — | Metadata verified | metadata_api |
+| [Semantic Covert Communication: Concealing Sensitive Image Information via Covertness-Oriented Artificial Noise](https://doi.org/10.1109/jsac.2025.3648706) | 2025 | IEEE Journal on Selected Areas in Communications | A | — | Metadata verified | metadata_api |
 | [Controllable Singing Style Conversion with Boundary-Aware Information Bottleneck](https://doi.org/10.1109/ijcnn69854.2026.11729582) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhanced Graph Transformer with Serialized Graph Tokens](https://doi.org/10.1109/icassp55912.2026.11462856) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning in PINNs: Phase transition, diffusion equilibrium, and generalization](https://doi.org/10.1016/j.neunet.2025.107983) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -178,15 +180,13 @@
 | [Internalizing Temporal Consistency in Video Object-Centric Learning without Explicit Regularization](https://arxiv.org/abs/2605.31508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretability-Guided Layer Selection over Subspace Projection: SAEs as Stethoscopes, Not Scalpels, for Raw Task Vector Model Editing](https://arxiv.org/abs/2605.28649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intrinsic Motivation in Reinforcement Learning: A Research Agenda for Adaptive Self-Organisation](https://arxiv.org/abs/2609.17325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Introns and Templates Matter: Rethinking Linkage in GP-GOMEA](https://arxiv.org/abs/2602.02311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Introns and Templates Matter: Rethinking Linkage in GP-GOMEA](https://doi.org/10.1145/3795095.3805139) | 2026 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IronMan: Information-Constrained Video-Action Learning for Robot Manipulation](https://arxiv.org/abs/2610.07961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is One Token All It Takes? Graph Pooling Tokens for LLM-based GraphQA](https://doi.org/10.63317/5fjja5d5fw33) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Is Text All You Need? Text as a Universal Information Bottleneck for Speech LLMs](https://arxiv.org/abs/2606.09366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JailMeter: An Evidence-Based Evaluation Framework for Jailbreak Attacks on Large Language Models](https://arxiv.org/abs/2607.19424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JEDI: Joint Embedding Diffusion World Model for Online Model-Based Reinforcement Learning](https://arxiv.org/abs/2605.13013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KEEP-Bench: Evaluating Evidence Preservation in Context Compression](https://arxiv.org/abs/2610.26827) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LaMe: a Joint Latent Mediation Framework for High-Dimensional Systems](https://arxiv.org/abs/2611.18180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LaME: Learning to Think in Latent Space for Multimodal Embedding via Information Bottleneck](https://arxiv.org/abs/2606.13061) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Layer-wise Input Recoverability in Deep Neural Networks](https://arxiv.org/abs/2610.14290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LDGuid: A Framework for Robust Change Detection via Latent Difference Guidance](https://arxiv.org/abs/2605.15582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lean 4 formalization of &quot;Discriminative Mutual Information Estimation for the Design of Channel Capacity Driven Autoencoders&quot; (arXiv:2111.07606)](https://github.com/google-deepmind/formal-papers-2021/tree/main/arxiv/2111.07606) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |

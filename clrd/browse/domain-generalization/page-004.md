@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generalization Theory for Through-the-Wall Radar Human Activity Recognition](https://arxiv.org/abs/2607.08144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [General learned delegation by clones](https://arxiv.org/abs/2602.13262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeneralThinker: Domain-General Reasoning through Likelihood-Guided Answer-Conditioned Optimization](https://arxiv.org/abs/2605.27934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative Inverse Estimation of 3D Atomic Coordination from Near-Edge Spectra via Equivariant Diffusion Models](https://doi.org/10.1038/s41524-026-02384-4) | 2026 | npj Computational Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -74,7 +75,6 @@
 | [KineBench: Benchmarking Embodied World Models via IDM-Free Kinematic Grounding](https://arxiv.org/abs/2607.19876) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kling-MotionControl Technical Report](https://arxiv.org/abs/2603.03160) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowing but Not Saying: Preventing Factual Access Failures in LLM SFT via Recall-Anchored Distillation](https://arxiv.org/abs/2608.20794) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Koopman Operator Identification of Model Parameter Trajectories for Temporal Domain Generalization (KOMET)](https://arxiv.org/abs/2603.26923) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Kurtosis Transformation for Multi-Source Domain Generalization Segmentation of OCT Images From Multi-Manufacturers&#x27; Devices](https://doi.org/10.1109/tbme.2025.3577271) | 2026 | IEEE Transactions on Biomedical Engineering | — | — | Metadata verified | metadata_api |
 | [LAB-Det: Language as a Domain-Invariant Bridge for Training-Free One-Shot Domain Generalization in Object Detection](https://arxiv.org/abs/2602.06474) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Label-Decoupled Style Augmentation for Domain Generalization in Multi-Label Remote Sensing Scene Classification](https://arxiv.org/abs/2607.12704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -84,8 +84,8 @@
 | [Language Guidance for Supervised Vision Training: An Empirical Study of Generalization](https://arxiv.org/abs/2610.27208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Language Models Solve a Classic Theory-of-Mind Task Using Domain-General Mechanisms for Divergence Detection](https://arxiv.org/abs/2611.40194) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large language model-enabled automated data extraction for concrete materials informatics](https://doi.org/10.1038/s41524-026-02304-6) | 2026 | npj Computational Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Large Models for Battery Prognostics and Health Management: A Review and Future Roadmap](https://doi.org/10.1016/j.rser.2026.117120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LASA: Language-and-Source-Anchored Alignment for Domain Generalized Semantic Segmentation](https://arxiv.org/abs/2608.08805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Large Models for Battery Prognostics and Health Management: A Review and Future Roadmap](https://doi.org/10.1016/j.rser.2026.117120) | 2026 | Renewable and Sustainable Energy Reviews | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [LASA: Language-and-Source-Anchored Alignment for Domain Generalized Semantic Segmentation](https://doi.org/10.1145/3767308.3835016) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Latent Context Compilation: Distilling Long Context into Compact Portable Memory](https://arxiv.org/abs/2602.21221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LCF3D: A Robust and Real-Time Late-Cascade Fusion Framework for 3D Object Detection in Autonomous Driving](https://doi.org/10.1016/j.patcog.2026.113046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learned Memory Attenuation in Sage-Husa Kalman Filters for Robust UAV State Estimation](https://arxiv.org/abs/2605.18704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

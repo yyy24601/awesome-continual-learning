@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evolution of Residual Populations in nGPT](https://arxiv.org/abs/2612.14983) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EX-FIQA: Leveraging Intermediate Early eXit Representations from Vision Transformers for Face Image Quality Assessment](https://doi.org/10.1109/fg67764.2026.11557000) | 2026 | IEEE 20th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Expectation and Acoustic Neural Network Representations Enhance Music Identification from Brain Activity](https://doi.org/10.1038/s41598-026-65711-1) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Experimental Analysis of Neural Network-Based Image Classification on the CIFAR-10 Dataset](https://arxiv.org/abs/2606.18565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainable Music Emotion Recognition for Stress-Relief-Oriented Music Recommendation Using Multi-Representation Learning](https://doi.org/10.32877/bt.v9i2.4329) | 2026 | bit-Tech | — | — | Metadata verified | metadata_api |
+| [Explicit Entropic Constructions for Coverage, Facility Location, and Graph Cuts](https://arxiv.org/abs/2601.12724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring cognitive levels in learning objectives: an analysis of CSM 2024 educational sessions](https://doi.org/10.1186/s12909-026-10859-7) | 2026 | BMC Medical Education | — | — | Metadata verified | metadata_api |
 | [Extending $μ$P: Spectral Conditions for Feature Learning Across Optimizers](https://arxiv.org/abs/2602.20937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EXTNN-FCO: Explainable, Secure, and Privacy-Preserving ECG-Based Heart Disease Detection Using a Euclidean Xception Transformer Neural Network Optimized with Felis Catus Optimization (Preprint)](https://doi.org/10.2196/preprints.119079) | 2026 | Unknown | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [HyperTree: Scalable Unsupervised Hierarchy Discovery in Hyperbolic Space](https://arxiv.org/abs/2612.02190) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hypnos: Learning Generalisable Representations of Sleep Physiology via Next-Token Prediction](https://arxiv.org/abs/2606.09605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyrax: An Extensible Framework for Rapid ML Experimentation and Unsupervised Discovery in the Era of Rubin, Roman, and Euclid](https://arxiv.org/abs/2605.18959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HyVIC: A Metric-Driven Spatio-Spectral Hyperspectral Image Compression Architecture Based on Variational Autoencoders](https://doi.org/10.1109/jstars.2026.3750496) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ICHOR: A Robust Representation Learning Approach for ASL CBF Maps with Self-Supervised Masked Autoencoders](https://arxiv.org/abs/2603.05247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IConE: Batch Independent Collapse Prevention for Self-Supervised Representation Learning](https://arxiv.org/abs/2603.15263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Identifiability of Potentially Degenerate Gaussian Mixture Models With Piecewise Affine Mixing](https://arxiv.org/abs/2604.13218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Identifiable Multimodal Causal Representation Learning under Partial Latent Sharing](https://arxiv.org/abs/2605.19135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Identify then Realize: Contrastive Learning of Latent Port-Hamiltonian Dynamics from Partial Observations](https://arxiv.org/abs/2605.16682) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

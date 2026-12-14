@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Intelligent Waste Detection Using Illumination-Enhanced Deep Learning From Trashnet Master Images](https://doi.org/10.4018/979-8-3373-9828-0.ch007) | 2026 | IGI Global eBooks | — | — | Metadata verified | metadata_api |
 | [Intensity-based Segmentation of Tissue Images Using a U-Net with a Pretrained ResNet-34 Encoder: Application to Mueller Microscopy](https://arxiv.org/abs/2602.09787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Internal-State Probes Read the Situation, Not the Action: Three Negative Results for Pre-Action Misalignment Monitoring](https://arxiv.org/abs/2606.30449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Deep Learning Models for Breast Cancer Diagnosis Using Medical Imaging](https://arxiv.org/abs/2610.37026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -14,7 +15,7 @@
 | [Interval and fuzzy physics-augmented neural networks (iPANN and fPANN) for uncertainty quantification and propagation in constitutive modeling](https://arxiv.org/abs/2607.20339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intra-YOLO: A Small Object Detection Model for Caries and Molar-Incisor Hypomineralization in Intraoral Photography Based on Transfer Learning with Reinforcement Learning](https://arxiv.org/abs/2605.28157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Introduction to Computer Vision](https://arxiv.org/abs/2609.39627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inverse Design of Tunable Infrared Metasurface Absorbers via a Conditional Wasserstein Generative Adversarial Network](https://arxiv.org/abs/2602.03062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inverse Design of Tunable Infrared Metasurface Absorbers via a Conditional Wasserstein Generative Adversarial Network](https://doi.org/10.1002/adom.71441) | 2026 | Advanced Optical Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Investigating the Benefit of Transfer Learning from the Locus Coeruleus for Substantia Nigra Pars Compacta Segmentation](https://arxiv.org/abs/2611.21229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Iris: Bringing Real-World Priors into Diffusion Model for Monocular Depth Estimation](https://arxiv.org/abs/2603.16340) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is One Score Enough? Rethinking the Evaluation of Sequentially Evolving LLM Memory](https://arxiv.org/abs/2605.15384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -22,23 +23,22 @@
 | [JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](https://arxiv.org/abs/2611.40844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint-Sparse Transfer Learning for High-Dimensional Multi-Output Regression](https://arxiv.org/abs/2609.30879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [JoyAI-RA 0.5: Scaling Robot Manipulation Learning via Dual Action Alignment](https://arxiv.org/abs/2608.05674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [J-PAS: Semi-Supervised Sim-to-Obs Transfer for Robust Star--Galaxy--Quasar Classification](https://arxiv.org/abs/2602.13902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [J-PAS: Semi-Supervised Sim-to-Obs Transfer for Robust Star--Galaxy--Quasar Classification](https://doi.org/10.3847/1538-4357/ae915c) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Just-in-Time Physics Adaptation: Regime-Adaptive PINNs](https://arxiv.org/abs/2612.07495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [KAD-Net: Kinematics-Aware Decoupled Learning for Robust 3D Hand Pose Estimation from a Single Depth Image](https://arxiv.org/abs/2609.12559) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KappaFormer: Physics-aware Transformer for lattice thermal conductivity via cross-domain transfer learning](https://arxiv.org/abs/2604.03547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KITE: Decoupling Kinematics and Interaction for Zero-Shot Cross-Embodiment Manipulation](https://arxiv.org/abs/2606.22113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KIT-TIP-NLP at MultiPride: Continual Learning with Multilingual Foundation Model](https://arxiv.org/abs/2605.13415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [kldu-ieee/Transfer_Learning_Review: Transfer Learning Review v1.0](https://doi.org/10.5281/zenodo.25079139) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Knee Osteoarthritis Severity Grading Using Optimized Deep Learning and LLM-Driven Intelligent AI on Computationally Limited Systems](https://arxiv.org/abs/2605.05731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Knee Osteoarthritis Severity Grading Using Optimized Deep Learning and LLM-Driven Intelligent AI on Computationally Limited Systems](https://doi.org/10.1109/iceci69159.2026.11519471) | 2026 | Second International Conference on Emerging Computational Intelligence (ICECI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [KNOU-Flood: Advancing global streamflow forecasting with lead-aware probabilistic machine learning](https://arxiv.org/abs/2610.20640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge is Not Enough: Injecting RL Skills for Continual Adaptation](https://arxiv.org/abs/2601.11258) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Transfer for Conditional Flow Matching: Frozen Estimation and Adaptation](https://arxiv.org/abs/2611.15150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Transfer Scaling Laws for 3D Medical Imaging](https://arxiv.org/abs/2605.06859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Know-Your-Scene (KYS)-SLAM: Hierarchical Semantic-Motion Priors for Feature Matching in Stereo Visual SLAM](https://arxiv.org/abs/2609.27509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Label-Efficient Learning for Ground-Based Sky-Image Classification: A Benchmark of Transfer Learning, Active Learning, and Pseudo-Labeling on GCD](https://arxiv.org/abs/2609.26631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LADDER: Landmark-Only Lip-Sync Deepfake Detection Across Generators and Languages](https://arxiv.org/abs/2604.16808) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lagged backward-compatible physics-informed neural networks for unsaturated soil consolidation analysis](https://arxiv.org/abs/2602.07031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lamarckian Inheritance in Dynamic Environments: How Key Variables Affect Evolutionary Dynamics](https://arxiv.org/abs/2605.15769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lagged backward-compatible physics-informed neural networks for unsaturated soil consolidation analysis](https://doi.org/10.1139/cgj-2025-1013) | 2026 | Canadian Geotechnical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Lamarckian Inheritance in Dynamic Environments: How Key Variables Affect Evolutionary Dynamics](https://doi.org/10.1162/isal.a.961) | 2026 | ALIFE : Proceedings of the  Artificial Life Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Langevin-Informed Transfer Learning: Replacing Target Samples by Black-Box Feedback](https://arxiv.org/abs/2610.01522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Language-Induced Priors for Domain Adaptation](https://arxiv.org/abs/2605.14301) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Language Model Harnesses can be Compositional Generalizers](https://arxiv.org/abs/2611.28298) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

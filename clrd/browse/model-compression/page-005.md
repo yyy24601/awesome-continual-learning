@@ -6,12 +6,12 @@
 |---|---:|---|---|---|---|---|
 | [Knowledge Distillation across Item and Code Spaces for Parallel Generative Recommendation](https://arxiv.org/abs/2610.32943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge distillation across teacher architectures for compact diabetic retinopathy grading](https://arxiv.org/abs/2610.35961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Distillation Driven Semantic NOMA with GAN Refinement for 6G Robotic Vehicle Networks](https://arxiv.org/abs/2608.27198) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Knowledge Distillation Driven Semantic NOMA with GAN Refinement for 6G Robotic Vehicle Networks](https://doi.org/10.1109/vtc2026-spring68026.2026.11757246) | 2026 | IEEE 103rd Vehicular Technology Conference (VTC2026-Spring) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Knowledge Distillation During Mid-Training Favors Reasoning over Factual Recall](https://arxiv.org/abs/2609.01532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation for Automated AI Tutor Evaluation](https://arxiv.org/abs/2607.10647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation for Collaborative Learning in Distributed Communications and Sensing](https://doi.org/10.1109/mcom.001.2500665) | 2026 | IEEE Communications Magazine | — | — | Metadata verified | metadata_api |
 | [Knowledge Distillation for Efficient Acoustic Echo Control](https://arxiv.org/abs/2608.25596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowledge Distillation for Efficient Transformer-Based Reinforcement Learning in Hardware-Constrained Energy Management Systems](https://arxiv.org/abs/2603.26249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Knowledge Distillation for Efficient Transformer-Based Reinforcement Learning in Hardware-Constrained Energy Management Systems](https://doi.org/10.1145/3861130.3861141) | 2026 | ACM SIGEnergy Energy Informatics Review | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Knowledge Distillation for Intelligent Softwarized Networks: Advances and Open Challenges](https://doi.org/10.1109/isncc70543.2026.11693877) | 2026 | International Symposium on Networks, Computers and Communications (ISNCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Knowledge Distillation for Large Language Models](https://arxiv.org/abs/2603.13765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Distillation for Lightweight Multimodal Sensing-Aided mmWave Beam Tracking](https://arxiv.org/abs/2604.16708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

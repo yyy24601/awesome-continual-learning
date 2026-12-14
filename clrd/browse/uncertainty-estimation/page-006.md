@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Inference-time Unlearning Using Conformal Prediction](https://arxiv.org/abs/2602.03787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inferring and Predicting Clade-Level Relative Transmission Fitness in Seasonal Influenza A Using Differential Population Growth Rate and Deep Learning](https://arxiv.org/abs/2606.22279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Inferring Clinically Relevant Molecular Subtypes of Pancreatic Cancer from Routine Histopathology Using Deep Learning](https://doi.org/10.1038/s43856-026-01952-5) | 2026 | Communications Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [InfGraND: An Influence-Guided GNN-to-MLP Knowledge Distillation](https://arxiv.org/abs/2601.08033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Aware KV Cache Compression for Long Reasoning](https://arxiv.org/abs/2606.26875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Based Exploration via Random Features for Reinforcement Learning](https://arxiv.org/abs/2607.17981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -12,16 +15,14 @@
 | [Integrating Local and Global Entropy for Uncertainty Quantification in LLMs](https://arxiv.org/abs/2606.09875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Neural Encoders in Bayesian Generalized Linear Mixed Models for Multimodal Data](https://arxiv.org/abs/2607.04647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intelligent Visual Inspection of Copper-Conductor and Solder-Joint Defects in PCB and PCBA Manufacturing: A Review](https://doi.org/10.3390/met16121348) | 2026 | Metals | — | — | Metadata verified | metadata_api |
-| [Interaction-Aware Predictive Environmental Control Barrier Function for Emergency Lane Change](https://arxiv.org/abs/2603.21958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Interaction-Aware Predictive Environmental Control Barrier Function for Emergency Lane Change](https://doi.org/10.1109/lcsys.2026.3704414) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Intercepting the Future: Latent-Space Predictive World Model for Dynamic VLA Manipulation](https://arxiv.org/abs/2606.02486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Meta-Learning for Multi-Objective Chemical Search](https://arxiv.org/abs/2606.20497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Interpretable Orthogonal Latent Diffusion with Scale-Selective Uncertainty for Medical Image Super-Resolution](https://arxiv.org/abs/2611.32135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Introspective Uncertainty Estimation for LLM-Based Code Generation](https://arxiv.org/abs/2609.13975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [INTRYGUE: Induction-Aware Entropy Gating for Reliable RAG Uncertainty Estimation](https://arxiv.org/abs/2603.21607) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Invariant EKF Based Active SLAM for 3D Exploration with Frontier-Guided Uncertainty-Aware Action Selection](https://arxiv.org/abs/2612.01506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Invascal: Inverse-Vacuity Self-Calibration for Uncertainty-Aware LiDAR Range-View Semantic Segmentation](https://arxiv.org/abs/2606.00069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Investigating Calibration Challenges in Probabilistic Electricity Price Forecasting](https://doi.org/10.1145/3765611.3815392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Investigating the Multilingual Calibration Effects of Language Model Instruction-Tuning](https://arxiv.org/abs/2601.01362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Investigating Calibration Challenges in Probabilistic Electricity Price Forecasting](https://doi.org/10.1145/3765611.3815392) | 2026 | Proceedings of the  ACM Sustainability Week | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IRIS: A Real-World Benchmark for Inverse Recovery and Identification of Physical Dynamic Systems from Monocular Video](https://doi.org/10.1007/978-3-032-37324-3_20) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IRSDE-Despeckle: A Physics-Grounded Diffusion Model for Generalizable Ultrasound Despeckling](https://arxiv.org/abs/2602.22717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Is BatchEnsemble a Single Model? On Calibration and Diversity of Efficient Ensembles](https://arxiv.org/abs/2601.16936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -44,15 +45,14 @@
 | [KGLP-Net: Kalman-Reliable Global--Local Learning With Group Fisher Pruning for Hyperspectral Image Classification](https://arxiv.org/abs/2611.29944) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KG-SoftMAP: Soft Knowledge-Graph Priors for Bayesian Network Structure Learning from Sparse Discrete Data](https://arxiv.org/abs/2606.10358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KMM-CP: Practical Conformal Prediction under Covariate Shift via Selective Kernel Mean Matching](https://arxiv.org/abs/2603.26415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Knowing When to Abstain: Medical LLMs Under Clinical Uncertainty](https://arxiv.org/abs/2601.12471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge-Constrained Shape Optimization with a Mixture-of-Experts Neural Operator for High-Confidence Design](https://arxiv.org/abs/2607.09763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Knowledge Manifold: A Riemannian Geometric Framework for Semantic Mapping and Geodesic Analysis of Scientific Literature](https://arxiv.org/abs/2606.05907) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Koopman-Based Robust Model Predictive Control for Nonlinear Systems with Stochastic Intermittent Measurements](https://arxiv.org/abs/2609.02079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Kriging via variably scaled kernels](https://arxiv.org/abs/2603.16950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Kriging via variably scaled kernels](https://doi.org/10.1016/j.enganabound.2026.106890) | 2026 | Engineering Analysis with Boundary Elements | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Laplace Approximation for Bayesian Tensor Network Kernel Machines](https://arxiv.org/abs/2604.26673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large-Scale Continuous Occupancy Mapping via Variance-Weighted Submap Joining](https://arxiv.org/abs/2606.10442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LATA: Laplacian-Assisted Transductive Adaptation for Conformal Uncertainty in Medical VLMs](https://arxiv.org/abs/2602.17535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Latent Confidence Alignment for LLM Self-Assessment](https://arxiv.org/abs/2606.21937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Latent Confidence Alignment for LLM Self-Assessment](https://doi.org/10.1109/iri69576.2026.00024) | 2026 | IEEE International Conference on Information Reuse and Integration for Data Science (IRI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LatentCP-DPO: Conformal Pessimism for DPO with Finite-Sample Guarantees](https://arxiv.org/abs/2611.34275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation](https://arxiv.org/abs/2611.32590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Leakage-safe temporal stacking with conformal prediction intervals for supply chain demand forecasting](https://doi.org/10.5281/zenodo.25015442) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |

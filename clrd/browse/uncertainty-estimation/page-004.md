@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Conformal risk control for model-form uncertainty in parametric non-intrusive reduced-order models](https://arxiv.org/abs/2608.03360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Risk Control for Non-Monotonic Losses](https://doi.org/10.1098/rsta.2025.0068) | 2026 | Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Conformal Risk Prediction for Non-Alcoholic Fatty Liver Disease Using Gradient Boosting with Distribution-Free Coverages](https://arxiv.org/abs/2606.09860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Robust Set Estimation](https://arxiv.org/abs/2604.18441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ConformalShift: Targeted Event Reordering Against Adaptive ECG Monitoring](https://arxiv.org/abs/2608.03628) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Structure Optimisation under a Matched Guarantee](https://arxiv.org/abs/2612.00622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Entropy-Guided k-Guard Sampling for Long-Horizon Autoregressive Video Generation](https://arxiv.org/abs/2601.19488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropy-Tree: Tree-Based Decoding with Entropy-Guided Exploration](https://arxiv.org/abs/2601.15296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EnTrust: Modeling Inter-Modal Conflict for Trustworthy Multimodal Medical Image Analysis](https://arxiv.org/abs/2606.21384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Epistemic Filtering and Collective Hallucination: A Jury Theorem for Confidence-Calibrated Agents](https://arxiv.org/abs/2602.22413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Epistemic Uncertainty Is Not the Reducible Kind](https://arxiv.org/abs/2606.12646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [E-QRGMM: Efficient Generative Metamodeling for Covariate-Dependent Uncertainty Quantification](https://arxiv.org/abs/2601.19256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

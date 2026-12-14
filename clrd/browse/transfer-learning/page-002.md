@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Model-Based Transfer Learning for Dynamic HVAC Control](https://doi.org/10.1109/tase.2026.3679728) | 2026 | IEEE Transactions on Automation Science and Engineering | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Decoupled Basis-Vector-Driven Generative Framework for Dynamic Multi-Objective Optimization](https://doi.org/10.1109/tevc.2026.3727397) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Compositional Meta-Learning for Mitigating Task Heterogeneity in Physics-Informed Neural Networks](https://doi.org/10.1016/j.patcog.2026.113797) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Constraint-Driven Warm-Freeze for Efficient Transfer Learning in Photovoltaic Systems](https://doi.org/10.1109/ijcnn69854.2026.11729378) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -30,6 +31,7 @@
 | [Detecting Transportation Mode Using Dense Smartphone GPS Trajectories and Transformer Models](https://doi.org/10.1080/13658816.2026.2640213) | 2026 | International Journal of Geographical Information Science | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dual Variational Autoencoders for Efficient Sim-to-Real Transfer in Low-Cost Robotic Navigation](https://doi.org/10.1016/j.imavis.2026.106121) | 2026 | Image and Vision Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HEEDFUL: Leveraging Sequential Transfer Learning for Robust WiFi Device Fingerprinting Amid Hardware Warm-Up Effects](https://doi.org/10.1109/tnsm.2025.3624126) | 2026 | IEEE Transactions on Network and Service Management | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Intelligent Domain Adaptation for Power System Transient Stability Assessment Under Varying Operating Scenarios](https://doi.org/10.1109/tii.2026.3695907) | 2026 | IEEE Transactions on Industrial Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust COVID-19 Detection from Cough Sounds using Deep Neural Decision Tree and Forest: A Comprehensive Cross-Datasets Evaluation](https://doi.org/10.1016/j.eswa.2026.131235) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust multi-task boosting using clustering and local ensembling](https://doi.org/10.1016/j.neucom.2026.134327) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [TabNSA: Native Sparse Attention for Efficient Tabular Data Learning](https://doi.org/10.1016/j.neucom.2026.132928) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Beyond Non-IID: Learner--Client Distribution Mismatch in Federated Learning](https://arxiv.org/abs/2608.27715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Owls: Subliminal Learning Can Transfer Learned Capabilities and Backdoors](https://arxiv.org/abs/2610.10657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Pseudo-Labeling: Retrieval-Augmented Visual Tuning for Semi-Supervised Learning in the Wild](https://arxiv.org/abs/2612.03958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Beyond Representation Transfer: An Empirical Study of Strict Zero-Shot Intrusion Detection Across Heterogeneous Operating-System Logs](https://doi.org/10.3390/electronics15245762) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
-| [Beyond Retention: Orchestrating Structural Safety and Plasticity in Continual Learning for LLMs](https://arxiv.org/abs/2601.18255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

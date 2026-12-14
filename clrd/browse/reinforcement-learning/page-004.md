@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Future Capabilities Agent for Tactical Air Traffic Control](https://doi.org/10.2514/6.2026-1203) | 2026 | AIAA SCITECH  Forum | — | — | Metadata verified | metadata_api |
+| [Agency and Architectural Limits: Why Optimization-Based Systems Cannot Be Norm-Responsive](https://arxiv.org/abs/2602.23239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agent4Crypto: A Dual-Reflective and Market-Feedback-Aligned LLM-Based Multi-Agent System for Cryptocurrency Trading](https://arxiv.org/abs/2611.12269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agent-Centric Analysis of Role Specialization and Cooperative Behavior in Multi-agent Reinforcement Learning](https://doi.org/10.1007/978-3-032-46902-1_45) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
+| [AgentCPM-Explore: Realizing Long-Horizon Deep Exploration for Edge-Scale Agents](https://arxiv.org/abs/2602.06485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agentic AI for Intent-driven Optimization in Cell-free O-RAN](https://doi.org/10.1109/icc59461.2026.11586920) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Agentic AI for Self-Driving Laboratories in Soft Matter: Taxonomy, Benchmarks,and Open Challenges](https://arxiv.org/abs/2601.17920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agentic AI, Retrieval-Augmented Generation, and the Institutional Turn: Legal Architectures and Financial Governance in the Age of Distributional AGI](https://doi.org/10.5281/zenodo.18711509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agentic-OPD: Recovering Forgotten Agent Capabilities via On-Policy Distillation for Agentic Tasks](https://arxiv.org/abs/2611.12799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic reinforcement learning empowers next-generation chemical language models for molecular design and synthesis](https://arxiv.org/abs/2601.17687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic Reward Modeling: Verifying GUI Agent via Progressive Trajectory-Grounded Interaction](https://arxiv.org/abs/2602.00575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AgentOPSD: Turn-Level Credit Assignment via Recursive Belief Revision](https://arxiv.org/abs/2611.12587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Broad-Persistent Advising in Interactive Reinforcement Learning via Latent State Encoding](https://arxiv.org/abs/2611.13712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building Autonomous GUI Navigation via Agentic-Q Estimation and Step-Wise Policy Optimization](https://arxiv.org/abs/2602.13653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Building World Models from Intrinsic Motivation](https://arxiv.org/abs/2611.13113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CACTO-BIC: Scalable Actor-Critic Learning via Biased Sampling and GPU-Accelerated Trajectory Optimization](https://doi.org/10.3390/robotics15080144) | 2026 | Robotics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CADENCE: Learning Acyclic Gaits for Model-Based Quadruped Locomotion](https://arxiv.org/abs/2611.23102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CADENT: Gated Hybrid Distillation for Sample-Efficient Transfer in Reinforcement Learning](https://arxiv.org/abs/2602.02532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CADET: Construction of PCB Routing Instances with Executable Demonstrations](https://arxiv.org/abs/2611.16913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CADO: From Imitation to Cost Minimization for Heatmap-based Solvers in Combinatorial Optimization](https://arxiv.org/abs/2602.08210) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAFE: Causally-Guided Automated Feature Engineering with Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2602.16435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Calibrated Decision Rewards: Training Language Models with a Judge That Knows How Sure It Is](https://arxiv.org/abs/2611.25135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can Bandits Learn to Share a Channel? Distributed Multi-Armed Bandits for Slotted ALOHA](https://arxiv.org/abs/2611.24676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can David Beat Goliath? On Multi-Hop Reasoning with Resource-Constrained Agents](https://arxiv.org/abs/2601.21699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

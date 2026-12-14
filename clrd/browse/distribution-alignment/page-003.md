@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Banach Control Barrier Functions for Large-Scale Swarm Control](https://arxiv.org/abs/2602.05011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BARQ: Balanced Codebook Refinement for Low-Bit LLM Quantization](https://arxiv.org/abs/2610.04490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Barron Optimal Transport I: Generative Modeling](https://arxiv.org/abs/2610.10875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Barycenters in Disintegrated optimal transport](https://arxiv.org/abs/2601.14928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Barycentric Projections of Optimal Transport Plans on Riemannian Manifolds](https://arxiv.org/abs/2606.07926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Barycentric Weak Inner-Product Gromov-Wasserstein](https://arxiv.org/abs/2608.25145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Data and code for: Cross-Machine Transfer Learning for a Compact Spherical-Tokamak Breeder: A Disruption Model Pre-Trained on TCV, DIII-D, and NSTX with Honest Transfer Uncertainty](https://doi.org/10.17632/r5pjsycczh) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [Data Curation and Model Souping: Unlocking Qwen3-0.6B for MS MARCO Passage Ranking](https://arxiv.org/abs/2610.14816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Driven, Geometry-Aware Optimal-Transport Calibration of Flavor Tagger](https://arxiv.org/abs/2605.01363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Data-driven transport modelling without overfit](https://arxiv.org/abs/2605.08801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DATAFARM: Distribution-Aligned Task and Motion Planning for Fine-Tuning Vision-Language-Action Models](https://arxiv.org/abs/2609.12316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DataPrep-Bench: Benchmarking LLMs as Training Data Preparators](https://arxiv.org/abs/2607.20465) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,12 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Inference Theory for Functional Covariance Structure Across Sampling Regimes](https://arxiv.org/abs/2611.41049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Geometric First-Passage Monitoring of Distributional Stability in Stochastic Systems](https://arxiv.org/abs/2604.24083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Theoretic Bounds for Sparse Covariance Estimation in the Vertical-Split Distributed Model](https://arxiv.org/abs/2606.07124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intrinsic Riemannian Cross-covariance for Manifold-valued Random Objects](https://arxiv.org/abs/2606.10212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [InvarOrd: Self-Supervised Ordinal Knowledge Distillation with Rank-Invariant Alignment for Label-Efficient Cross-Species Hyperspectral Fish Freshness Assessment](https://arxiv.org/abs/2611.19472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Conditional Maximum Likelihood Estimation of Beta Regression for Panel Data with Higher-Order Autoregressive Errors](https://arxiv.org/abs/2609.26226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Joint Learning of Covariance Estimation and White Noise Gain for Robust MVDR Beamforming](https://arxiv.org/abs/2606.24137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Conditional Maximum Likelihood Estimation of Beta Regression for Panel Data with Higher-Order Autoregressive Errors](https://doi.org/10.1080/27684520.2026.2772197) | 2026 | Research in Statistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Language as a Sensor: Calibrated Spatial Belief Estimation in 3D Scenes from Natural Language](https://arxiv.org/abs/2606.08666) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Covariance Matrix Estimation by Penalized Log‐Det Heuristics](https://doi.org/10.1002/sam.70115) | 2026 | Statistical Analysis and Data Mining The ASA Data Science Journal | — | — | Metadata verified | metadata_api |
 | [Lean 4 formalization of &quot;Robust Mean Estimation With Auxiliary Samples&quot; (arXiv:2501.18095)](https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2501.18095) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |

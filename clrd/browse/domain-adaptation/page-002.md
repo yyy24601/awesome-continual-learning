@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Automated Synthetic-to-Real Generalization](https://proceedings.mlr.press/v119/chen20x.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Bi-Directional Generation for Unsupervised Domain Adaptation](https://doi.org/10.1609/aaai.v34i04.6137) | 2020 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Classes Matter: A Fine-grained Adversarial Approach to Cross-domain Semantic Segmentation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2246_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [ContraGAN: Contrastive Learning for Conditional Image Generation](https://proceedings.neurips.cc/paper_files/paper/2020/hash/f490c742cd8318b8ee6dca10af2a163f-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -122,6 +123,7 @@
 | [Endoscopic Depth Estimation Based on Deep Learning: A Survey](https://doi.org/10.1016/j.neucom.2026.133958) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GMGaze: MoE-Based Context-Aware Gaze Estimation with CLIP and Multiscale Transformer](https://doi.org/10.1016/j.knosys.2026.116120) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HADUA: Hierarchical Attention and Dynamic Uniform Alignment for Robust Cross-Subject Emotion Recognition](https://doi.org/10.1109/jbhi.2026.3738383) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Intelligent Domain Adaptation for Power System Transient Stability Assessment Under Varying Operating Scenarios](https://doi.org/10.1109/tii.2026.3695907) | 2026 | IEEE Transactions on Industrial Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Site rs-fMRI Domain Alignment for Autism Spectrum Disorder Auxiliary Diagnosis Based on Hyperbolic Space](https://doi.org/10.1109/jbhi.2025.3588108) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MU-SHOT-Fi: Self-Supervised Multi-User Wi-Fi Sensing with Source-free Unsupervised Domain Adaptation](https://doi.org/10.1109/jiot.2026.3686090) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [One-shot federated unsupervised domain adaptation with Smoothed Knowledge Distillation and teacher refinement](https://doi.org/10.1016/j.engappai.2026.113946) | 2026 | Engineering Applications of Artificial Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [A Multi-Resolution Multi-Domain Pre-Training Framework for Universal Traffic Forecasting](https://arxiv.org/abs/2609.13878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Multisite Super Learner for Survival Prediction with Limited Target-Site Data](https://arxiv.org/abs/2611.23675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Adversarial Zero-Shot Learning Approach for Anomaly Detection in Multivariate IoT Traffic Data](https://arxiv.org/abs/2609.03505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Agentic Generative Large Language Model for Treatment Planning of Colorectal Cancer](https://arxiv.org/abs/2608.09142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Agentic Workflow for Detecting Personally Identifiable Information in Crash Narratives](https://arxiv.org/abs/2604.15369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

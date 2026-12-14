@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Not Just Object, But State: Compositional Incremental Learning without Forgetting](https://proceedings.neurips.cc/paper_files/paper/2024/hash/deddcfbf08f57489b0088b71a00db640-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Online Task-Free Continual Generative and Discriminative Learning via Dynamic Cluster Memory](https://openaccess.thecvf.com/content/CVPR2024/html/Ye_Online_Task-Free_Continual_Generative_and_Discriminative_Learning_via_Dynamic_Cluster_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [On the Approximation Risk of Few-Shot Class-Incremental Learning](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6766_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Parseval regularization for continual reinforcement learning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/e6df4efa20adf8ef9acb80e94072a429-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [PCoTTA: Continual Test-Time Adaptation for Multi-Task Point Cloud Understanding](https://proceedings.neurips.cc/paper_files/paper/2024/hash/ae8b0b5838ba510daff1198474e7b984-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Persistence Homology Distillation for Semi-supervised Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/8bd31288ad8e9a31d519fdeede7ee47d-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [PromptCCD: Learning Gaussian Mixture Prompt Pool for Continual Category Discovery](https://arxiv.org/abs/2407.19001) | 2024 | ECCV | B | A&#42; | Conflict | curated_label |
@@ -200,7 +204,3 @@
 | [Preventing Zero-Shot Transfer Degradation in Continual Learning of Vision-Language Models (ZSCL)](https://arxiv.org/abs/2303.06628) | 2023 | CVPR | A | A&#42; | Conflict | curated_label |
 | Progressive Prompts: Continual Learning for Language Models without Forgetting | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | Progressive Voronoi Diagram Subdivision Enables Accurate Data-free Class-Incremental Learning | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
-| [Saving 100x Storage: Prototype Replay for Reconstructing Training Sample Distribution in Class-Incremental Semantic Segmentation](https://proceedings.neurips.cc/paper_files/paper/2023/hash/708e0d691a22212e1e373dc8779cbe53-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| Sparse Coding in a Dual Memory System for Lifelong Learning | 2023 | AAAI | A | A&#42; | Candidate | curated_label |
-| [The dormant neuron phenomenon in deep reinforcement learning](https://proceedings.mlr.press/v202/sokar23a.html) | 2023 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Unsupervised Continual Semantic Adaptation through Neural Rendering](https://openaccess.thecvf.com/content/CVPR2023/html/Liu_Unsupervised_Continual_Semantic_Adaptation_Through_Neural_Rendering_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |

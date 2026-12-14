@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SIGMAE: A Spectral-Index-Guided Foundation Model for Multispectral Remote Sensing](https://doi.org/10.1016/j.neunet.2026.109931) | 2027 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A3-FPN: Asymptotic Content-Aware Pyramid Attention Network for Dense Visual Prediction](https://doi.org/10.1016/j.patcog.2026.113793) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Adaptive Conditional Contrast-Agnostic Deformable Image Registration with Uncertainty Estimation](https://doi.org/10.1109/tmi.2026.3652830) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Discriminative Correlation Platform for Feature Representation Learning in Multimodal Information Computing](https://doi.org/10.1145/3787857) | 2026 | ACM Transactions on Multimedia Computing, Communications, and Applications | B | — | Metadata verified | metadata_api |
 | [An Enhanced Geometric-Spectral Feature Learning Framework for Airborne Multispectral Point Cloud Classification](https://doi.org/10.1109/tgrs.2026.3739775) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [An event-based sequence modeling approach to recognizing non-triad chords with oversegmentation minimization](https://doi.org/10.1109/icassp55912.2026.11464925) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Audio Deepfake Detection at the First Greeting: &quot;Hi!&quot;](https://doi.org/10.1109/icassp55912.2026.11463587) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -45,10 +49,12 @@
 | [H-SemiS: Hierarchical Fusion of Semi and Self-Supervised Learning for Knee Osteoarthritis Severity Grading](https://doi.org/10.1016/j.eswa.2026.132279) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hybrid Imbalanced Regression Through Unified Data-Level and Algorithm-Level Balancing](https://doi.org/10.1016/j.eswa.2026.131908) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IBCapsNet: Information Bottleneck Capsule Network for Noise-Robust Representation Learning](https://doi.org/10.1109/lsp.2026.3675909) | 2026 | IEEE Signal Processing Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [K-STEMIT: Knowledge-Informed Spatio-Temporal Efficient Multi-Branch Graph Neural Network for Subsurface Stratigraphy Thickness Estimation from Radar Data](https://doi.org/10.1016/j.neucom.2026.134633) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MTS-LOF: Medical Time-Series Representation Learning via Occlusion-Invariant Features](https://doi.org/10.1109/jbhi.2024.3373439) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | metadata_api |
 | [Quasi-multimodal-based pathophysiological feature learning for retinal disease diagnosis](https://doi.org/10.1016/j.media.2025.103886) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SfMamba: Efficient Source-Free Domain Adaptation via Selective Scan Modeling](https://doi.org/10.1016/j.eswa.2026.132421) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SSMamba: A Self-Supervised Hybrid State Space Model for Pathological Image Classification](https://doi.org/10.1016/j.media.2026.104080) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Latent representation learning based model correction and uncertainty quantification for PDEs](https://doi.org/10.1016/j.jcp.2026.115484) | 2027 | Journal of Computational Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [3D CoCa v3: Contrastive Learners with Scene Graphs for Urban Scene Understanding](https://arxiv.org/abs/2611.33835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D Fourier-based Global Feature Extraction for Hyperspectral Image Classification](https://arxiv.org/abs/2603.16426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3DLAND: 3D Lesion Abdominal Anomaly Localization Dataset](https://arxiv.org/abs/2602.12820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Automatic feature identification in least-squares policy iteration using the Koopman operator framework](https://arxiv.org/abs/2603.26464) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automatic Modulation Classification via Green Machine Learning](https://arxiv.org/abs/2604.10317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Autonomous End-to-End SOH Prediction Services for Battery Systems via Temporal-Contrastive Representation Learning](https://arxiv.org/abs/2606.16434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AutoViVQA: A Large-Scale Automatically Constructed Dataset for Vietnamese Visual Question Answering](https://arxiv.org/abs/2603.09689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AV-Sim: a fully customizable Audio-Visual Simulator](https://arxiv.org/abs/2612.01479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Weakly Localized Anatomy-Guided Cross-Attention Network for Glaucoma Classification](https://doi.org/10.48084/etasr.20507) | 2026 | Engineering Technology &amp; Applied Science Research | — | — | Metadata verified | metadata_api |
-| [A World Model of Radiologist Reading for Medical Image Representation Learning](https://arxiv.org/abs/2605.23992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Backdoor Attacks on Contrastive Continual Learning for IoT Systems](https://arxiv.org/abs/2602.13062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Backdoor Attacks on Multi-modal Contrastive Learning](https://arxiv.org/abs/2601.11006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

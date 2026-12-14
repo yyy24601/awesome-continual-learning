@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unlocking the Potential of Unlabeled Data in Semi-Supervised Domain Generalization](https://openaccess.thecvf.com/content/CVPR2025/html/Lee_Unlocking_the_Potential_of_Unlabeled_Data_in_Semi-Supervised_Domain_Generalization_CVPR_2025_paper.html) | 2025 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [VaMP: Variational Multi-Modal Prompt Learning for Vision-Language Models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/812e3f4ff9877b318689a22d81172cf3-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Vicinity-Guided Discriminative Latent Diffusion for Privacy-Preserving Domain Adaptation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/d7152995e5e9ab9ce7dccee054f03dc0-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [What&#x27;s in a Latent? Leveraging Diffusion Latent Space for Domain Generalization](https://openaccess.thecvf.com/content/ICCV2025/html/Thomas_Whats_in_a_Latent_Leveraging_Diffusion_Latent_Space_for_Domain_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -203,4 +204,3 @@
 | [CATeye: Coupled Attribute-Topology Invariance Learning for Voucher Abuse Detection](https://doi.org/10.1145/3799682.3840105) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Causal Disentanglement-Inspired Degradation Representation Learning for Full-Reference Image Quality Assessment](https://arxiv.org/abs/2604.21654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Causality as the Statistical Conscience of Artificial Intelligence: From Pearl&#x27;s Ladder to Trustworthy Machines](https://arxiv.org/abs/2605.24076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CCF: Complementary Collaborative Fusion for Domain Generalized Multi-Modal 3D Object Detection](https://arxiv.org/abs/2603.23276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

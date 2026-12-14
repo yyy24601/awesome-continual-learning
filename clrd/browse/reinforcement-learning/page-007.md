@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fairness over Equality: Correcting Social Incentives in Asymmetric Sequential Social Dilemmas](https://doi.org/10.65109/czpz7833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fair Recourse for All: Ensuring Individual and Group Fairness in Counterfactual Explanations](https://doi.org/10.1109/tai.2026.3688207) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FamilySpace: From Emergent Chemical Semantics to Controllable Crystal Generation](https://arxiv.org/abs/2611.25452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FARE: Fast-Slow Agentic Robotic Exploration](https://arxiv.org/abs/2601.14681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FARM: Fundamental Agentic Reward Model For Multi-task Wireless Network Optimization](https://arxiv.org/abs/2610.02947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [FAROS: Forecast-Aware Risk-Informed Online Reinforcement Learning for Proactive O-RAN Slicing](https://arxiv.org/abs/2611.12638) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Faster and Better Alignment for Flow Matching Models via Step-aware Advantages](https://arxiv.org/abs/2602.01591) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FaST: Factored Synthesis of Transitions for Offline Reinforcement Learning](https://arxiv.org/abs/2611.13013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FastStair: Learning to Run Up Stairs with Humanoid Robots](https://doi.org/10.1109/lra.2026.3701575) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fatigue++: Spatial Resolution in Fatigue Models for Physics-Based Characters](https://doi.org/10.1145/3828647.3857305) | 2026 | ACM SIGGRAPH Conference on Motion, Interaction and Games (MIG) | — | — | Metadata verified | metadata_api |
 | [Fault Injection Attacks on Q-Learning: Analysis, Vulnerabilities, and Countermeasures](https://arxiv.org/abs/2611.16151) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feasible Pairings for Decentralized Integral Controllability of Non-Square Systems](https://arxiv.org/abs/2603.01076) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [ICPRL: Acquiring Physical Intuition from Interactive Control](https://arxiv.org/abs/2603.13295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying Latent Intentions via Inverse Reinforcement Learning in Repeated Linear Public Good Games](https://arxiv.org/abs/2601.08803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IDSelect: A RL-Based Cost-Aware Selection Agent for Video-based Multi-Modal Person Recognition](https://arxiv.org/abs/2602.18990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [iFAN Ecosystem: A Unified AI, Digital Twin, Cyber-Physical Security, and Robotics Environment for Advanced Nuclear Simulation and Operations](https://arxiv.org/abs/2601.19234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [iGRPO: Self-Feedback-Driven LLM Reasoning](https://arxiv.org/abs/2602.09000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IIB-LPO: Latent Policy Optimization via Iterative Information Bottleneck](https://arxiv.org/abs/2601.05870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Imagine a City: CityGenAgent for Procedural 3D City Generation](https://arxiv.org/abs/2602.05362) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ImagineAgent: What if Agents Could Imagine? Reinforcing Open-Vocabulary HOI Comprehension through Generation](https://arxiv.org/abs/2602.11499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IMAGINE: Intelligent Multi-Agent Godot-based Indoor Networked Exploration](https://arxiv.org/abs/2602.02858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Imitation Bootstrapped Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2611.18543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ImmuniFraug: A Metacognitive Intervention Anti-Fraud Approach to Enhance Undergraduate Students&#x27; Cyber Fraud Awareness](https://arxiv.org/abs/2601.06774) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ImpedanceMimic: Learned Impedance as Action Space for Force-Accurate Motion Imitation](https://arxiv.org/abs/2611.19153) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

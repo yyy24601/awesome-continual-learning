@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A100: A Hybrid Vision Foundation Model for Agricultural Plant Image Analysis](https://arxiv.org/abs/2610.22991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [$A^3$-VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation](https://arxiv.org/abs/2611.06447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Backbone Benchmarking Study on Self-supervised Learning as a Auxiliary Task with Texture-based Local Descriptors for Face Analysis](https://doi.org/10.1007/s42979-026-04871-3) | 2026 | SN Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AC2L-GAD: Active Counterfactual Contrastive Learning for Graph Anomaly Detection](https://arxiv.org/abs/2601.21171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cautionary Tale of Self-Supervised Learning for Imaging Biomarkers: Alzheimer&#x27;s Disease Case Study](https://arxiv.org/abs/2601.16467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Accurate Interpolation of Ambient Noise Empirical Green&#x27;s Functions by Denoising Diffusion Probabilistic Model and Implicit Neural Representation](https://doi.org/10.1093/gji/ggag489) | 2026 | Geophysical Journal International | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [BiGSyn: A Bi-Level Heterogeneous Graph Contrastive Learning Framework for Interpretable Drug Synergy Prediction](https://arxiv.org/abs/2611.20603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiJEPA: Bi-directional Joint Embedding Predictive Architecture for Symmetric Representation Learning](https://arxiv.org/abs/2603.00049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BioCOMPASS: Integrating Biomarkers into Transformer-Based Immunotherapy Response Prediction](https://arxiv.org/abs/2604.00739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BioME: A Resource-Efficient Bioacoustic Foundational Model for IoT Applications](https://arxiv.org/abs/2602.09970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology](https://doi.org/10.5445/ir/1000198476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BIPCL: Bilateral Intent-Enhanced Sequential Recommendation via Embedding Perturbation Contrastive Learning](https://arxiv.org/abs/2604.02833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
