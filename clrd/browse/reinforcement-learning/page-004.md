@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Line Switching for Cascade Mitigation in Power Systems via Graph Reinforcement Learning](https://arxiv.org/abs/2611.23423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Memory for Online Reinforcement Learning under Sparse Model Changes](https://arxiv.org/abs/2611.21879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Milestone Reward for GUI Agents](https://arxiv.org/abs/2602.11524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Model-Based Reinforcement Learning for Orbit Feedback Control in NSLS-II Storage Ring](https://doi.org/10.18429/jacow-icalepcs2025-frag004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Personalized Federated Reinforcement Learning for RIS-Assisted Aerial Relays in SAGINs with Fluid Antennas](https://arxiv.org/abs/2603.04788) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Probabilistic Skyline Analytics for Mobile Edge-Cloud Systems via State-Aware Deep Reinforcement Learning](https://arxiv.org/abs/2601.21855) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Problem Generation via Symbolic Representations](https://arxiv.org/abs/2602.19187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Quantization Preserves Fast Rates for TD Learning over Rate-Limited Channels](https://arxiv.org/abs/2611.12878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Quantum-Safe Cryptography for 6G Vehicular Networks via Context-Aware Optimization](https://doi.org/10.14722/futureg.2026.240099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adaptive Reinforcement Learning for Energy-Neutral Sleep Scheduling in Harvesting Sensor Networks](https://doi.org/10.36548/jsws.2026.4.007) | 2026 | IRO Journal on Sustainable Wireless Systems | — | — | Metadata verified | metadata_api |
 | [Adaptive Scaffolding for Cognitive Engagement in an Intelligent Tutoring System](https://arxiv.org/abs/2602.07308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Scheduling: A Reinforcement Learning Whittle Index Approach for Wireless Sensor Networks](https://doi.org/10.1109/access.2026.3673220) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Adaptive Uncertainty-Aware Tree Search for Robust Reasoning](https://arxiv.org/abs/2602.06493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Beyond Rewards in Reinforcement Learning for Cyber Defence](https://arxiv.org/abs/2602.04809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Scalar Scores: Reinforcement Learning for Error-Aware Quality Estimation of Machine Translation](https://arxiv.org/abs/2602.08600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond SMILES: Evaluating Agentic Systems for Drug Discovery](https://arxiv.org/abs/2602.10163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Solving: Prescriptive Probing for Neural Routing Solvers](https://arxiv.org/abs/2602.07216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond State-Wise Mirror Descent: Offline Policy Optimization with Parametric Policies](https://arxiv.org/abs/2602.23811) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Static Datasets: Robust Offline Policy Optimization via Vetted Synthetic Transitions](https://arxiv.org/abs/2601.18107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Success Rates: Trainability and Extractability for Offline GCRL](https://arxiv.org/abs/2602.05459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond the Dirac Delta: Mitigating Diversity Collapse in Reinforcement Fine-Tuning for Versatile Image Generation](https://arxiv.org/abs/2601.12401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond the Infinite-Deck Assumption: Distributional Shift, Value Perturbation and Policy Stability in Reinforcement Learning](https://doi.org/10.5281/zenodo.25097693) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Beyond True or False: Why You Can&#x27;t Trust the Reasoning in LLM-Generated Vulnerability Reports](https://arxiv.org/abs/2602.06687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Variance: Prompt-Efficient RLVR via Rare-Event Amplification and Bidirectional Pairing](https://arxiv.org/abs/2602.03452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BFS-PO: Best-First Search for Large Reasoning Models](https://arxiv.org/abs/2602.14917) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bi-level RL-Heuristic Optimization for Real-world Winter Road Maintenance](https://arxiv.org/abs/2602.24097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

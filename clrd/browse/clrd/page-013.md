@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bidirectional Semantic Complementary Tool Retrieval for Remote Sensing Agents](https://doi.org/10.1109/jstars.2026.3742354) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [BidirLM: From Text to Omnimodal Bidirectional Encoders by Adapting and Composing Causal LLMs](https://arxiv.org/abs/2604.02045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [BID-LoRA: A Parameter-Efficient Framework for Continual Learning and Unlearning](https://arxiv.org/abs/2604.12686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Bifurcation curve detection with deflation for multiparametric PDEs](https://arxiv.org/abs/2602.12940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Bilinear Optimization Divergence: Diagnosing Factor-Constrained LoRA Continual Learning](https://arxiv.org/abs/2609.23594) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Binding-Specific Relearning Savings for Test-Time Continual Learning](https://arxiv.org/abs/2610.22381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -201,6 +204,3 @@
 | [CoPE-CGL: Community-aware Prototype Extraction for Replay-Free Continual Graph Learning](https://arxiv.org/abs/2610.35313) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CoPeP: Benchmarking Continual Pretraining for Protein Language Models](https://arxiv.org/abs/2603.00253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Copies Are Not Confirmations: How News Duplication Fools LLM Judges and Continual Learners](https://arxiv.org/abs/2611.09203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CoPre-MoE: Consolidating and Preserving MoE for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2611.18417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CoRE: Concept-Reasoning Expansion for Continual Brain Lesion Segmentation](https://arxiv.org/abs/2604.25376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CORE: Counterfactual Robust Expert Learning for Backdoor-Resilient Continual Learning](https://arxiv.org/abs/2612.05185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

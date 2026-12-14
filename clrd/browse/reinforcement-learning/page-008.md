@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HiPER: Hierarchical Reinforcement Learning with Explicit Credit Assignment for Large Language Model Agents](https://arxiv.org/abs/2602.16165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [History Is Not Enough: An Adaptive Dataflow System for Financial Time-Series Synthesis](https://arxiv.org/abs/2601.10143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HiWET: Hierarchical World-Frame End-Effector Tracking for Long-Horizon Humanoid Loco-Manipulation](https://doi.org/10.15607/rss.2026.xxii.030) | 2026 | Robotics: Science and Systems XXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Homing through Reinforcement Learning](https://doi.org/10.1088/1742-5468/ae7f06) | 2026 | Journal of Statistical Mechanics: Theory and Experiment | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HONEST-CAV: Hierarchical Optimization of Network Signals and Trajectories for Connected and Automated Vehicles with Multi-Agent Reinforcement Learning](https://doi.org/10.1109/iv66570.2026.11624069) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Honesty Is a Race: Predicting When Verifiable-Reward RL Teaches a Model to Bluff](https://arxiv.org/abs/2611.15779) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HoRD: Robust Humanoid Control via History-Conditioned Reinforcement Learning and Online Distillation](https://arxiv.org/abs/2602.04412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Exploration Breaks Cooperation in Shared-Policy Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2601.05509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Far Does Lossless Re-tokenization Move an RLVR Update?](https://arxiv.org/abs/2611.27083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Reward Gain Imbalance Shapes Ranking: Rethinking Rubric-Based Reward Aggregation](https://arxiv.org/abs/2611.24005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How to Effectively Manage the Energy in Residential Systems: Development and Comparison of Methods](https://doi.org/10.13140/rg.2.2.13155.41763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How to Train Your Deep Research Agent? Prompt, Reward, and Policy Optimization in Search-R1](https://arxiv.org/abs/2602.19526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How well can off-the-shelf LLMs elucidate molecular structures from mass spectra using chain-of-thought reasoning?](https://doi.org/10.1186/s13321-026-01234-1) | 2026 | Journal of Cheminformatics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -194,13 +204,3 @@
 | [Learning To Sample From Diffusion Models Via Inverse Reinforcement Learning](https://arxiv.org/abs/2602.08689) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Stabilize: A Policy-Based Approach to Physics Simulation Parameter Control](https://doi.org/10.1145/3828647.3857301) | 2026 | ACM SIGGRAPH Conference on Motion, Interaction and Games (MIG) | — | — | Metadata verified | metadata_api |
 | [Learning to Trust Experience: A Monitor-Trust-Regulator Framework for Learning under Unobservable Feedback Reliability](https://arxiv.org/abs/2601.09261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Tune Pure Pursuit in Autonomous Racing: Joint Lookahead and Steering-Gain Control with PPO](https://doi.org/10.1109/lra.2026.3669765) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning to Undo: Transfer Reinforcement Learning under State Space Transformations](https://arxiv.org/abs/2611.23081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Learning to unfold cloth: Scaling up world models to deformable object manipulation](https://arxiv.org/abs/2602.16675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Transferability: A Two-Stage Reinforcement Learning Approach for Enhancing Quadruped Robots&#x27; Performance in U-Shaped Stair Climbing](https://arxiv.org/abs/2602.14473) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning User Interests via Reasoning and Distillation for Cross-Domain News Recommendation](https://arxiv.org/abs/2602.15005) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning When Diffusion Language Models Should Regenerate](https://arxiv.org/abs/2611.17320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning When to Transfer: Reinforcement Learning for Carbon-Footprint Modeling in New Manufacturing Domains](https://arxiv.org/abs/2610.18730) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Length-Unbiased Sequence Policy Optimization: Revealing and Controlling Response Length Variation in RLVR](https://arxiv.org/abs/2602.05261) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training](https://arxiv.org/abs/2612.05807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Let Execution Do the Teaching](https://arxiv.org/abs/2611.19875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

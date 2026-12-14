@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Benchmarking Adult Addressee Classification Across Child- and Adult-Directed Speech Datasets](https://arxiv.org/abs/2610.10240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Graph Self-Supervised Learning for Node-Level Tasks: Insights and a Strong Baseline](https://arxiv.org/abs/2612.02140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Positional Encoding Strategies for Transformer-Based EEG Foundation Models](https://arxiv.org/abs/2605.29754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking Self-Supervised Models for Cardiac Ultrasound View Classification](https://arxiv.org/abs/2602.15339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Benchmarking transferability of SSL pretraining to same and different modality segmentation tasks](https://arxiv.org/abs/2605.18491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BenthicDINO: Physics-Informed Self-Distillation for View-Invariant Side-Scan Sonar Representations](https://arxiv.org/abs/2608.23215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Binary Contrast: Modeling Continuous Skeleton Action Spaces with Transitional Anchors](https://arxiv.org/abs/2604.17914) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Binary: Reframing GUI Critique as Continuous Semantic Alignment](https://arxiv.org/abs/2605.14311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Capability Benchmarks: Learning Operational Fingerprints of LLM Cloud Services from Production Incident Metadata](https://arxiv.org/abs/2608.26332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [CoralBay: A Self-Supervised CT Foundation Model](https://arxiv.org/abs/2606.03888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CORD-KWS: Calibrated, Order-Aware Detection for Open-Vocabulary Keyword Spotting](https://arxiv.org/abs/2609.31869) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoRe-ECG: Advancing Self-Supervised Representation Learning for 12-Lead ECG via Contrastive and Reconstructive Synergy](https://arxiv.org/abs/2604.11359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CORE: Improving Compositional Reasoning in MLLM Embedding via Reranker Distillation](https://arxiv.org/abs/2609.04083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoRe: Joint Optimization with Contrastive Learning for Medical Image Registration](https://doi.org/10.3390/s26113425) | 2026 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CoughPhase-CLR: Designing an acoustics-informed foundation model for coughing sound classification](https://arxiv.org/abs/2606.21411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoughSense: Five-Class Respiratory Disease Classification via Whisper Encoder Fine-Tuning and Dual-Encoder Cross-Attention Fusion with Balanced Contrastive Learning](https://arxiv.org/abs/2606.02998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Counterfactual Reasoning for Robust Visual Question Answering](https://doi.org/10.1016/j.procs.2026.09.191) | 2026 | Procedia Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Covariant Contrastive Learning for Uncertainty-Aware Anomaly Detection](https://arxiv.org/abs/2609.35755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

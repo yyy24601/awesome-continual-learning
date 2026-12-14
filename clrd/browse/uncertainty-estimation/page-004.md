@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Conformal Prediction Through the Lens of Hypothesis Testing: Universality, Impossibility, and Optimality](https://arxiv.org/abs/2608.27310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Prediction via Transported Beta Laws](https://arxiv.org/abs/2605.19024) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Prediction with Macro-Coverage Guarantees](https://arxiv.org/abs/2606.28598) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Conformal Prediction with Nested Modality Masks](https://arxiv.org/abs/2612.02928) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Prediction with Time-Series Data via Sequential Conformalized Density Regions](https://arxiv.org/abs/2604.07325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Predictive Recognition for Goodness of Fit](https://arxiv.org/abs/2612.04605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Quantile Regression for Neural Probabilistic Constitutive Modeling](https://doi.org/10.1016/j.cma.2026.118981) | 2026 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Enhancing Clinician Decision-Making via Uncertainty-Aware Multi-Expert Fusion for Stroke Rehabilitation](https://arxiv.org/abs/2606.24960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Confidence Estimation in Telco LLMs via Twin-Pass CoT-Ensembling](https://doi.org/10.1109/vtc2026-fall68024.2026.11758253) | 2026 | IEEE 104th Vehicular Technology Conference (VTC2026-Fall) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Enhancing Tabular Anomaly Detection via Pseudo-Label-Guided Generation](https://arxiv.org/abs/2604.18266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing the Reliability of Medical AI through Expert-guided Uncertainty Modeling](https://arxiv.org/abs/2604.01898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ensemble-Based Dirichlet Modeling for Predictive Uncertainty and Selective Classification](https://arxiv.org/abs/2604.06032) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ensemble-Based Uncertainty Estimation for Code Correctness Estimation](https://arxiv.org/abs/2603.27098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ensemble Graph Neural Networks for Probabilistic Sea Surface Temperature Forecasting via Input Perturbations](https://doi.org/10.3390/electronics15081583) | 2026 | Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

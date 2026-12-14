@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| Learning without Prejudices: Continual Unbiased Learning via Benign and Malignant Forgetting | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
+| Lightweight Prompt Learning with General Representation for Rehearsal-free Continual Learning | 2023 | NeurIPS | A | A&#42; | Candidate | curated_label |
 | [Loss Decoupling for Task-Agnostic Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/249f73e01f0a2bb6c8d971b565f159a7-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [&#96;MEMO&#96;: A Model or 603 Exemplars: Towards Memory-Efficient Class-Incremental Learning. ICLR 2023](https://arxiv.org/abs/2205.13218) | 2023 | ICLR | A | A&#42; | Conflict | curated_label |
 | [Multi-Domain Lifelong Visual Question Answering via Self-Critical Distillation](https://dl.acm.org/doi/pdf/10.1145/3581783.3612121) | 2023 | ACM MM | A | A&#42; | Candidate | curated_label |
@@ -202,5 +204,3 @@
 | [Cross-Gradient Aggregation for Decentralized Learning from Non-IID data](https://proceedings.mlr.press/v139/esfandiari21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Curriculum-Meta Learning for Order-Robust Continual Relation Extraction](https://arxiv.org/abs/2101.01926) | 2021 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [Dataset Condensation with Differentiable Siamese Augmentation](https://proceedings.mlr.press/v139/zhao21a.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Deep Metric Learning for Open World Semantic Segmentation](https://openaccess.thecvf.com/content/ICCV2021/html/Cen_Deep_Metric_Learning_for_Open_World_Semantic_Segmentation_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [DER: Dynamically Expandable Representation for Class Incremental Learning](https://arxiv.org/abs/2103.16788) | 2021 | CVPR | A | A&#42; | Conflict | curated_label |

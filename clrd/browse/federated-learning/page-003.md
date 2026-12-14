@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Vision Transformer with Adaptive Focal Loss for Medical Image Classification](https://doi.org/10.1016/j.knosys.2026.115474) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FedLBW: A Loss-Based Weighting Strategy for Federated Learning on Non-IID Data in Wireless Networks](https://doi.org/10.1016/j.eswa.2025.130487) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedOptima: Optimizing Resource Utilization in Federated Learning](https://doi.org/10.1016/j.future.2026.108551) | 2026 | Future Generation Computer Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedPSA: Modeling Behavioral Staleness in Asynchronous Federated Learning](https://doi.org/10.1016/j.eswa.2026.133003) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedSADF: Discriminative Semantic Anchor Driven Personalized Federated Learning](https://doi.org/10.1016/j.eswa.2026.135471) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Byzantine-Resilient Federated Learning via QUBO-Based Client Selection on Quantum Annealers](https://arxiv.org/abs/2605.16438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Byzantine-Robust and Differentially Private Federated Optimization under Weaker Assumptions](https://arxiv.org/abs/2603.23472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Byzantine-Robust Federated Fire Detection with a Rotating Coordinator](https://arxiv.org/abs/2609.10647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Byzantine-Robust Federated Learning Framework with Post-Quantum Secure Aggregation for Real-Time Threat Intelligence Sharing in Critical IoT Infrastructure](https://arxiv.org/abs/2601.01053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Byzantine-Robust Federated Representation Learning](https://arxiv.org/abs/2609.36660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

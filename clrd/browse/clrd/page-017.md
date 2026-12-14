@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Masking by Design: Component-Conditioned Pretraining for User Interfaces](https://arxiv.org/abs/2611.41319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Matched Excess-Outranker Regularization for Candidate-Set Interference in Continual Knowledge Graph Embedding](https://arxiv.org/abs/2608.24273) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Matching Accuracy, Different Geometry: Evolution Strategies vs GRPO in LLM Post-Training](https://arxiv.org/abs/2604.01499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Material-Timescale Matching in Memristive Spiking Neural Networks for Continual Myoelectric Decoding](https://arxiv.org/abs/2611.39011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [MAUPITI: On-Device Prototype-Based Learning on a Smart Infrared Sensor](https://doi.org/10.1109/les.2026.3720995) | 2026 | IEEE Embedded Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Maximizing Capacity Utilization of LoRA Adapters for Mitigating the Learning-Forgetting Trade-off](https://arxiv.org/abs/2611.17191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -100,14 +103,13 @@
 | [Native Position Reindexing for Sparse Attention](https://arxiv.org/abs/2611.37952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Native Video-Action Pretraining for Generalizable Robot Control](https://arxiv.org/abs/2607.08639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Natural Gradient Descent for Online Continual Learning](https://arxiv.org/abs/2603.20898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Navigating the Latent Manifold: Proactive Concept Drift Adaptation for Resilient NIDS](https://arxiv.org/abs/2609.08623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Navigating the Latent Manifold: Proactive Concept Drift Adaptation for Resilient NIDS](https://doi.org/10.1145/3830454.3846612) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [NCCL-BOT: Closing the Loop on NCCL&#x27;s Cost Model with Online Bandits](https://arxiv.org/abs/2611.11303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Near-Zero Forgetting Is Not Enough: Out-of-Distribution Robustness in Continual Learning of Pretrained VLAs](https://arxiv.org/abs/2611.31511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Near-Zero Token Embeddings Silently Stall Training in Gated Sequence Models](https://arxiv.org/abs/2611.04449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Nemotron 3.5 Super and Lightning: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Models for Agentic AI](https://arxiv.org/abs/2610.38095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Nested Sparsity for Scalable Pretraining and Continual Learning](https://arxiv.org/abs/2610.31818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Networking-Aware Energy Efficiency in Agentic AI Inference: A Survey](https://arxiv.org/abs/2604.07857) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Network Reciprocity Shapes Evolutionary Cybersecurity Dynamics](https://arxiv.org/abs/2607.25568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [NeuCME: Toward Dynamic Multimodal Continual Learning via Neural Combinatorics of Multiple Experts](https://arxiv.org/abs/2609.07009) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [NeuMoSync: End-to-End Neuromodulatory Control for Plasticity and Adaptability in Continual Learning](https://arxiv.org/abs/2608.04358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Neural-Collapse-guided Task-Free Continual Anomaly Detection](https://arxiv.org/abs/2609.03406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -117,7 +119,6 @@
 | [NeuroGuard: Neural Gradient Update Aware of Representation Damage](https://arxiv.org/abs/2608.08068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [NeuroLoRA: Context-Aware Neuromodulation for Parameter-Efficient Multi-Task Adaptation](https://arxiv.org/abs/2603.12378) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Neuromorphic Continual Learning for Sequential Deployment of Nuclear Plant Monitoring Systems](https://arxiv.org/abs/2604.18611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Neuron-Guided Fine-Tuning: Unlocking Efficient Alignment Mechanisms for Large Language Models](https://arxiv.org/abs/2609.05913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Neurons Are All You Need](https://arxiv.org/abs/2611.00186) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [NeuroOnline: Bridging Pretraining and Online Adaptation for EEG Foundation Models](https://arxiv.org/abs/2607.03925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Neuro-Symbolic Agentic AI for Networked Low-Altitude UAVs](https://arxiv.org/abs/2609.19961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -143,12 +144,11 @@
 | [On Catastrophic Forgetting in Low-Rank Decomposition-Based Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2603.09684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OncoNoteBERT: A Foundation Representation Model for Natural Language Processing of Real-World Outpatient Oncology Notes](https://arxiv.org/abs/2610.03829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [On Demand, Not Uniformity: Adaptive Expert Orchestration for Multimodal Continual Instruction Tuning](https://arxiv.org/abs/2611.23865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [On-Device Adaptive Battery Power Prediction for Electric Vehicles](https://arxiv.org/abs/2607.09400) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [On-Device Continual Learning with Dual-Stage Buffer and Dynamic Loss for Point-of-Care Pneumonia Diagnosis](https://arxiv.org/abs/2605.19201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [One Adapter for All: Towards Unified Representation in Step-Imbalanced Class-Incremental Learning](https://arxiv.org/abs/2603.10237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [One Adapter, Many Tasks: Task-Conditioned Feature Transformations for Continual Learning](https://arxiv.org/abs/2608.31096) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [One Adapter, One Pass: Are Modular Adapters Necessary for Class-Incremental Learning?](https://arxiv.org/abs/2611.36251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [One-Shot Federated Model Editing for Device Dynamics at the Edge](https://arxiv.org/abs/2610.35212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [One-Shot Federated Model Editing for Device Dynamics at the Edge](https://doi.org/10.1109/ton.2026.3745736) | 2026 | IEEE Transactions on Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [One-Step Curvature Probes Miss the Fitting Operator: Retained Capacity and Terminal Null-Space Correction for Continual Learning](https://arxiv.org/abs/2610.03952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Online Continual Learning for Anomaly Detection in IoT under Data Distribution Shifts](https://arxiv.org/abs/2603.07507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Online Continual Learning for Time Series: a Natural Score-driven Approach](https://arxiv.org/abs/2601.12931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -165,7 +165,6 @@
 | [On the Stability of Growth in Structural Plasticity: Forward-Active yet Backward-Starved](https://arxiv.org/abs/2605.15435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OpenEvoShield: Dual Non-Stationary Continual Defense for Open-World Multi-Agent System Attacks](https://arxiv.org/abs/2607.19351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OpenKAGE: Open-Ended Lifelong Learning in the Open World via Knowledge-Sharing Agent-Group Evolution](https://arxiv.org/abs/2611.24302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [OpenSeal: Good, Fast, and Cheap Construction of an Open-Source Southeast Asian LLM via Parallel Data](https://arxiv.org/abs/2602.02266) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Operator-Guided Invariance Learning for Continuous Reinforcement Learning](https://arxiv.org/abs/2605.06500) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OProver: A Unified Framework for Agentic Formal Theorem Proving](https://arxiv.org/abs/2605.17283) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Optimal Explicit and Implicit Regularization Strengths in High-Dimensional Continual Linear Regression](https://arxiv.org/abs/2610.20804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +203,4 @@
 | [Past, Future, All at Once: Mitigating Stability-Plasticity Dilemma via Post-hoc JANUS Rectification](https://arxiv.org/abs/2609.19985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [PatchAdaNet: Unsupervised class incremental learning using local patches and global adapters](https://arxiv.org/abs/2611.24137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Patch the Distribution Mismatch: RL Rewriting Agent for Stable Off-Policy SFT](https://arxiv.org/abs/2602.11220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Paying Less Generalization Tax: A Cross-Domain Generalization Study of RL Training for LLM Agents](https://arxiv.org/abs/2601.18217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

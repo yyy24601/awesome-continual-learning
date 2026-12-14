@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Homophily-aware Supervised Contrastive Counterfactual Augmented Fair Graph Neural Network](https://doi.org/10.1109/satml68715.2026.00011) | 2026 | IEEE Conference on Secure and Trustworthy Machine Learning (SaTML) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [HoT-SSM:Higher-order Temporal Knowledge Graph Reasoning with State Space Models for Health Care](https://arxiv.org/abs/2606.05994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Do Decoder-Only LLMs Perceive Users? Rethinking Attention Masking for User Representation Learning](https://arxiv.org/abs/2602.10622) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How does feature learning reshape the function space?](https://arxiv.org/abs/2605.17718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Label Imbalance Shapes Geometry: A General Spectral Analysis of Multi-Label Neural Collapse](https://arxiv.org/abs/2605.01897) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Much Data is Enough? The Zeta Law of Discoverability in Biomedical Data, featuring the enigmatic Riemann zeta function](https://arxiv.org/abs/2604.17581) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How Neural Reward Models Learn Features for Policy Optimization: A Single-Index Analysis](https://arxiv.org/abs/2605.24749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How would you like intelligence in your robots? Interdisciplinary perspectives on intelligent machines - Proceedings](https://arxiv.org/abs/2612.02469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HQ-JEPA: Hybrid Quantum Joint-Embedding Predictive Architecture for Cross-Modal Remote Sensing Representation Learning](https://arxiv.org/abs/2605.31068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HSG: Hyperbolic Scene Graph](https://arxiv.org/abs/2604.17454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Machine-learned particle flow as a foundation model for collider physics](https://doi.org/10.1103/v5n3-d3tn) | 2026 | PRX Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MAD: Microenvironment-Aware Distillation -- A Pretraining Strategy for Virtual Spatial Omics from Microscopy](https://arxiv.org/abs/2603.13401) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MahaVar: OOD Detection via Class-wise Mahalanobis Distance Variance under Neural Collapse](https://arxiv.org/abs/2605.14413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Making Future-Predictive Representations Actionable](https://arxiv.org/abs/2611.22994) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MALNISI-Infused Graph Construction and Weighted Contrastive Loss based GAT for Unsupervised Representation Learning in HSI](https://arxiv.org/abs/2611.17199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mamba Learns in Context: Structure-Aware Domain Generalization for Multi-Task Point Cloud Understanding](https://arxiv.org/abs/2603.20739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MambaRain: Multi-Scale Mamba-Attention Framework for 0-3 Hour Precipitation Nowcasting](https://arxiv.org/abs/2605.14606) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Manifold-Matching Autoencoders](https://arxiv.org/abs/2603.16568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Many Senses, One World: Learning Hierarchical Multimodal World Representations for Bimanual Dexterous Manipulation](https://arxiv.org/abs/2611.31782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MARLIN: Multiscale And Directional Sparse Representation Learning for Imbalanced SAR Ship Classification](https://arxiv.org/abs/2611.20065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [LightSplit: Practical Privacy-Preserving Split Learning via Orthogonal Projections (Full Version)](https://arxiv.org/abs/2605.13265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LLM as Graph Kernel: Rethinking Message Passing on Text-Rich Graphs](https://arxiv.org/abs/2603.14937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Local Global Games and Network Common Learning](https://arxiv.org/abs/2607.28821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mask World Model: Predicting What Matters for Robust Robot Policy Learning](https://arxiv.org/abs/2604.19683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Massive MIMO CSI Feedback with Spiking Neural Networks](https://doi.org/10.1109/lwc.2026.3725921) | 2026 | IEEE Wireless Communications Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Mean Masked Autoencoder with Flow-Mixing for Encrypted Traffic Classification](https://arxiv.org/abs/2603.29537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -31,14 +34,11 @@
 | [Nonparametric Variational Differential Privacy via Embedding Parameter Clipping](https://arxiv.org/abs/2603.09583) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniReview: A Large-scale Benchmark and LLM-enhanced Framework for Realistic Reviewer Recommendation](https://arxiv.org/abs/2602.08896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On convexity and efficiency in semantic systems](https://arxiv.org/abs/2602.08238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OneRank: Unified Transformer-Native Ranking Architecture for Multi-Task Recommendation](https://arxiv.org/abs/2606.16838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-Step Score-Based Density Ratio Estimation](https://arxiv.org/abs/2604.10672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Cardinality of Optimal Representations in the Binary-Source Information Bottleneck](https://arxiv.org/abs/2610.06627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Information Bottleneck for Ergodic Finite-State Markov Chains: Stationary Approximation and Asymptotic Optimality](https://arxiv.org/abs/2610.25952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Information Bottleneck for Stable Variables](https://arxiv.org/abs/2610.08007) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Rate-Distortion-Complexity Tradeoff for Semantic Communication](https://doi.org/10.1109/jiot.2026.3689652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Opening the Black Box of Classifier-Free Guidance via Information Bottleneck](https://arxiv.org/abs/2610.13369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Open Rubric System: Scaling Reinforcement Learning with Pairwise Adaptive Rubric](https://arxiv.org/abs/2602.14069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OPE: Overcoming Information Saturation in Parallel Thinking via Outline-Guided Path Exploration](https://arxiv.org/abs/2602.08344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Operational Indirect Rate-Distortion Functions for Classification Tasks](https://arxiv.org/abs/2611.07946) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OPRD: On-Policy Representation Distillation](https://arxiv.org/abs/2606.06021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

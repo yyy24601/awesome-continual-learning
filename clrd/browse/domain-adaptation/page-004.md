@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cross-Domain Demo-to-Code via Neurosymbolic Counterfactual Reasoning](https://arxiv.org/abs/2603.18495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-domain object detection using unsupervised image translation](https://doi.org/10.1016/j.eswa.2021.116334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross domain Persistent Monitoring for Hybrid Aerial Underwater Vehicles](https://doi.org/10.1109/cros69211.2026.11565775) | 2026 | Brazilian Conference on Robotics (CROS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Domain Transfer with Self-Supervised Spectral-Spatial Modeling for Hyperspectral Image Classification](https://arxiv.org/abs/2601.18088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CrossHGL: A Text-Free Foundation Model for Cross-Domain Heterogeneous Graph Learning](https://arxiv.org/abs/2603.27685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [From Signals to Transfer: A Factorised Study of Probe-Based Uncertainty Estimation in Large Language Models](https://arxiv.org/abs/2606.27679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Understanding to Engagement: Personalized pharmacy Video Clips via Vision Language Models (VLMs)](https://arxiv.org/abs/2601.05059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FrontierMat: Benchmarking Language Models at the Frontier of Materials R&amp;D](https://arxiv.org/abs/2610.41162) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Frozen-Backbone Adaptation: An Empirical Study of Component Substitution in a Pretrained Deraining Network](https://arxiv.org/abs/2612.08290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FUSEP: A Multi-Center Benchmark for Diverse Tasks in Early Pregnancy Fetal Ultrasound Screening](https://arxiv.org/abs/2608.04766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

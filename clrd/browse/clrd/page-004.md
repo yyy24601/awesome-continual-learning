@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Robot-R1: Reinforcement Learning for Enhanced Embodied Reasoning in Robotics](https://proceedings.neurips.cc/paper_files/paper/2025/hash/ec46d737282bb408e642ed883a145c40-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [SciLitLLM: How to Adapt LLMs for Scientific Literature Understanding](https://proceedings.iclr.cc/paper_files/paper/2025/hash/8cb240de90aa20207db944c6c88a7cc0-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [SD-LoRA: Scalable Decoupled Low-Rank Adaptation for Class Incremental Learning](https://proceedings.iclr.cc/paper_files/paper/2025/hash/92f43b1d33fae4aa1958f75317f0cec1-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [SEE: Continual Fine-tuning with Sequential Ensemble of Experts](https://arxiv.org/abs/2504.06664) | 2025 | ACL | A | A&#42; | Metadata verified | curated_label |
 | [Seeing 3D Through 2D Lenses: 3D Few-Shot Class-Incremental Learning via Cross-Modal Geometric Rectification](https://openaccess.thecvf.com/content/ICCV2025/html/Xiang_Seeing_3D_Through_2D_Lenses_3D_Few-Shot_Class-Incremental_Learning_via_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Convolutional Prompting meets Language Models for Continual Learning](https://openaccess.thecvf.com/content/CVPR2024/html/Roy_Convolutional_Prompting_meets_Language_Models_for_Continual_Learning_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [COPAL: Continual Pruning in Large Language Generative Models](https://proceedings.mlr.press/v235/malla24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [CorDA: Context-Oriented Decomposition Adaptation of Large Language Models for Task-Aware Parameter-Efficient Fine-tuning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/83f95bb0ac5046338ea2afe3390e9f4b-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Craftax: A Lightning-Fast Benchmark for Open-Ended Reinforcement Learning](https://proceedings.mlr.press/v235/matthews24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [CroMo-Mixup: Augmenting Cross-Model Representations for Continual Self-Supervised Learning](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/10398_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |

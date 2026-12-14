@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [CORE: Improving Compositional Reasoning in MLLM Embedding via Reranker Distillation](https://arxiv.org/abs/2609.04083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoRe: Joint Optimization with Contrastive Learning for Medical Image Registration](https://doi.org/10.3390/s26113425) | 2026 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CoughPhase-CLR: Designing an acoustics-informed foundation model for coughing sound classification](https://arxiv.org/abs/2606.21411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoughSense: Five-Class Respiratory Disease Classification via Whisper Encoder Fine-Tuning and Dual-Encoder Cross-Attention Fusion with Balanced Contrastive Learning](https://arxiv.org/abs/2606.02998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Counterfactual Reasoning for Robust Visual Question Answering](https://doi.org/10.1016/j.procs.2026.09.191) | 2026 | Procedia Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Covariant Contrastive Learning for Uncertainty-Aware Anomaly Detection](https://arxiv.org/abs/2609.35755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoViT: Instance-Correspondence Contrastive Learning for Vision Transformer](https://arxiv.org/abs/2609.01787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Crab: Multi Layer Contrastive Supervision to Improve Speech Emotion Recognition Under Both Acted and Natural Speech Condition](https://arxiv.org/abs/2603.23673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CRAF: Cross-View Residual-Aware Fusion for Deepfake Speech Detection](https://arxiv.org/abs/2609.13842) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Evolutionary Multi-Objective Fusion of Deepfake Speech Detectors](https://doi.org/10.1109/cec69861.2026.11727188) | 2026 | IEEE Congress on Evolutionary Computation (CEC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EvolvingAvatar: Interactive 3D Head Generation That Adapts as Conversations Unfold](https://arxiv.org/abs/2609.35616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Evolving Dexterous Robots from Scratch](https://arxiv.org/abs/2609.33101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evo-Retriever: LLM-Guided Curriculum Evolution with Viewpoint-Pathway Collaboration for Multimodal Document Retrieval](https://arxiv.org/abs/2603.16455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Expanding SPHERE-JEPA: A Family of Statistical Regularizers for the Hypersphere](https://arxiv.org/abs/2606.17603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainable Deepfake Detection with Feature-robust Augmentation and Evidence-grounded Explanation Optimization](https://doi.org/10.1145/3767308.3838608) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Explainable Interictal Epileptiform Discharge Detection Method Based on Scalp EEG and Retrieval-Augmented Generation](https://arxiv.org/abs/2602.14170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploiting Intrinsic Duality for Multi-Hop Question Generation](https://arxiv.org/abs/2608.00712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Multi-Modal Large Language Models and Two-Stage Fine-Tuning for Fashion Image Retrieval](https://arxiv.org/abs/2606.19684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

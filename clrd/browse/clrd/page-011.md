@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cross-Modal Knowledge Distillation for Speech Large Language Models](https://doi.org/10.1109/icassp55912.2026.11464272) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
+| [DELNet: Continuous All-in-One Weather Removal via Dynamic Expert Library](https://doi.org/10.1109/icassp55912.2026.11463538) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DistilMOS: Layer-Wise Self-Distillation For Self-Supervised Learning Model-Based MOS Prediction](https://doi.org/10.1109/icassp55912.2026.11464858) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FadeMem: Biologically-Inspired Forgetting for Efficient Agent Memory](https://doi.org/10.1109/icassp55912.2026.11462095) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FGGM: Fisher-Guided Gradient Masking for Continual Learning](https://doi.org/10.1109/icassp55912.2026.11462111) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [A Text Classification Framework for Simple and Effective Early Depression Detection Over Social Media Streams](https://doi.org/10.1016/j.eswa.2019.05.023) | 2019 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Lifelong Learning for Scene Recognition in Remote Sensing Images](https://ieeexplore.ieee.org/document/8662768/) | 2019 | IEEE Geoscience and Remote Sensing Letters | C | — | Candidate | curated_label |
 | [Addressing Expensive Multi-objective Games with Postponed Preference Articulation via Memetic Co-evolution](https://doi.org/10.1016/j.knosys.2018.05.012) | 2018 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Incremental On-Line Learning: A Review and Comparison of State of the Art Algorithms](https://doi.org/10.1016/j.neucom.2017.06.084) | 2018 | Neurocomputing | C | — | Metadata verified | metadata_api |
-| [Self-Refreshing Memory in Artificial Neural Networks: Learning Temporal Sequences without Catastrophic Forgetting](https://doi.org/10.1080/09540090412331271199) | 2004 | Connection Science | C | — | Metadata verified | metadata_api |

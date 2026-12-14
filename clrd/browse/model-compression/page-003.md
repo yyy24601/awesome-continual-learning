@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Compressed Sensing Methods for Memory Reduction in Monte Carlo Simulations](https://doi.org/10.1080/23324309.2026.2628659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compressing LLMs with MoP: Mixture of Pruners](https://arxiv.org/abs/2602.06127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Compressing What Matters: Neuron Importance Meets Data-Aware Low Rank Approximation for Language Model Compression](https://doi.org/10.1109/access.2026.3653132) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Compression-Aware Fog–Cloud Inference for Smart-City Sensors](https://doi.org/10.65204/djes.v3i4.1000) | 2026 | Dijlah Journal of Engineering Sciences | — | — | Metadata verified | metadata_api |
 | [CompressionBench: How can your coding agents compress LLMs?](https://arxiv.org/abs/2611.06858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compression Forcing: Hierarchical History Tokenization Enables Flexible World Models](https://arxiv.org/abs/2611.04028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compression Formula for Nonattacking Fillings of Non-symmetric Macdonald Polynomials](https://arxiv.org/abs/2610.29950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [EGAD: Entropy-Guided Adaptive Distillation for Token-Level Knowledge Transfer](https://arxiv.org/abs/2605.01732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum](https://arxiv.org/abs/2612.13901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Elite-Driven Support Vector Machines for Classification](https://arxiv.org/abs/2604.25158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EL -RAKHAWI INFORMATION-THEORETIC DYNAMIC PRUNING FRAMEWORK (EITDP) A MATHEMATICAL APPROACH TO REAL-TIME NEURAL NETWORK SPARSIFICATION](https://doi.org/10.5281/zenodo.21494910) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Embodied Foundation Models at the Edge: A Survey of Deployment Constraints and Mitigation Strategies](https://arxiv.org/abs/2603.16952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Emergence of Fibrations, Compression, and Symmetry Breaking in Artificial Neural Networks](https://arxiv.org/abs/2609.01768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Emotion Recognition Technology in Human-Computer Interaction Based on Convolutional Neural Networks](https://doi.org/10.70267/cai.v3n9.0106) | 2026 | Computers and Artificial Intelligence | — | — | Metadata verified | metadata_api |

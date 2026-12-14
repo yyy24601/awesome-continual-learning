@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Active Perception for Radio Map Reconstruction in Uncharted 3D Air-Ground Environments](https://arxiv.org/abs/2606.12844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Act, Think or Abstain: Complexity-Aware Adaptive Inference for Vision-Language-Action Models](https://arxiv.org/abs/2603.05147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ACT, WAIT, or EXPERIMENT: A Causal Governance Framework for Retail Price Optimization Under Abstentions](https://arxiv.org/abs/2609.10615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Cubing Strategy for Identifying Stable Hyperparameter Regions for Uncertainty Quantification in Spatial Deep Learning](https://arxiv.org/abs/2605.16570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Action Horizon Selection via Flow-Field Uncertainty](https://arxiv.org/abs/2611.24178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Artificial Time-Delay Control with Barrier Lyapunov Constraints for Euler-Lagrange Robots](https://arxiv.org/abs/2605.31405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Confidence-weighted Expansion for Trustworthy Multi-Omics Multimodal Fusion](https://arxiv.org/abs/2607.20742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Beyond Dark Knowledge: Mixup-Based Distillation for Reliable Predictions](https://arxiv.org/abs/2606.12171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Data Splitting: Full-Data Conformal Prediction by Differential Privacy](https://arxiv.org/abs/2603.07522) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond ECE: Calibrated Size Ratio, Risk Assessment, and Confidence-Weighted Metrics](https://arxiv.org/abs/2605.01796) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Feature Fusion: Contextual Bayesian PEFT for Multimodal Uncertainty Estimation](https://arxiv.org/abs/2604.16615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Homoscedasticity: Decoupled Uncertainty Optimization for Deep Imbalanced Regression](https://doi.org/10.1145/3767308.3835898) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Beyond Marginal Validity: Finite-Sample Guarantees for Localized Conformal Prediction](https://arxiv.org/abs/2608.06206) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Network Topology: Biological Evidence Integration and Reproducible Benchmarking for Protein Complex Detection](https://arxiv.org/abs/2606.03178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

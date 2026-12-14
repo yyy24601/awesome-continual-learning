@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [GUI-Bee: Align GUI Action Grounding to Novel Environments via Autonomous Exploration](https://arxiv.org/abs/2501.13896) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [H2C: Hippocampal Circuit-inspired Continual Learning for Lifelong Trajectory Prediction in Autonomous Driving](https://arxiv.org/abs/2508.01158) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Hallucination as a Computational Boundary: A Hierarchy of Inevitability and the Oracle Escape](https://arxiv.org/abs/2508.07334) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [HanjaBridge: Resolving Semantic Ambiguity in Korean LLMs via Hanja-Augmented Pre-Training](https://arxiv.org/abs/2507.10920) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +203,4 @@
 | [LODAP: On-Device Incremental Learning Via Lightweight Operations and Data Pruning](https://doi.org/10.1016/j.sysarc.2025.103571) | 2025 | Journal of Systems Architecture | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LoKI: Low-damage Knowledge Implanting of Large Language Models](https://arxiv.org/abs/2505.22120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LoLA: Low-Rank Linear Attention With Sparse Caching](https://arxiv.org/abs/2505.23666) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [⭐ LongReD: Mitigating Short-Text Degradation of Long-Context Large Language Models via Restoration Distillation](https://arxiv.org/abs/2502.07365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Frozen-Backbone Adaptation: An Empirical Study of Component Substitution in a Pretrained Deraining Network](https://arxiv.org/abs/2612.08290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FUSEP: A Multi-Center Benchmark for Diverse Tasks in Early Pregnancy Fetal Ultrasound Screening](https://arxiv.org/abs/2608.04766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GAIN: Multiplicative Modulation for Domain Adaptation](https://arxiv.org/abs/2604.04516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generating Data-Driven Reasoning Rubrics for Domain-Adaptive Reward Modeling](https://arxiv.org/abs/2602.06795) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generation of Heterogeneous PET Images from Uniform Organ Activity Maps Using a Pretrained Domain-Adapted Diffusion Model](https://arxiv.org/abs/2605.20267) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Move What Matters: Parameter-Efficient Domain Adaptation via Optimal Transport Flow for Collaborative Perception](https://arxiv.org/abs/2602.11565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Moving beyond spatial and random cross-validation in environmental modelling: a call for prediction-domain adaptive evaluation](https://doi.org/10.1002/ecog.08938) | 2026 | Ecography | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multiaccuracy as an Error Benchmark for Learning with Distribution Shift](https://arxiv.org/abs/2611.19701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MultiCover: Cross-Cultural and Cross-Instrumental Music Cover Generation](https://arxiv.org/abs/2612.13366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-level latent-diffusion adaptation for cross-region point cloud segmentation of ancient terraces](https://arxiv.org/abs/2611.18033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

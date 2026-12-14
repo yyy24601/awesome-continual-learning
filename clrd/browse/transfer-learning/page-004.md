@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dual-Attention and Adversarial Transfer Networks for Sim-to-Real Cross-Orientation Wireless Sensing](https://arxiv.org/abs/2608.05664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DUST: Directional Uncertainty-aware and Scale-invariant Transfer Learning](https://arxiv.org/abs/2611.31948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamics Creation through Neural Dynamical Transfer Learning](https://doi.org/10.1103/ccgv-hgjb) | 2026 | Physical Review Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DyTransRM: A Unified Simulation-to-Real Framework for Dynamic Radio Map Prediction](https://arxiv.org/abs/2611.19430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E2E-Fly: An Integrated Training-to-Deployment System for End-to-End Quadrotor Autonomy](https://arxiv.org/abs/2604.12916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EBL: Efficient Broad Learning for Distributed Adaptive Harmonic Analysis](https://arxiv.org/abs/2609.16358) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [In defense of the two-stage framework for open-set domain adaptive semantic segmentation](https://arxiv.org/abs/2601.01439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [IndicEval: A Bilingual Indian Educational Evaluation Framework for Large Language Models](https://arxiv.org/abs/2602.16467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Industrial3D: A Water-Treatment TLS Point Cloud Dataset and Cross-Paradigm Benchmark for MEP Scene Understanding](https://arxiv.org/abs/2603.28660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inferential Evaluation of Surrogate-Derived Models under Covariate Shift](https://arxiv.org/abs/2608.15783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Information-Preserving Domain Transfer with Unlabeled Data in Misspecified Simulation-Based Inference](https://arxiv.org/abs/2605.05652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [INGLIZ-O‘ZBEK TILI KONTAKTLARIDA INTERFERENSIYA VA NATIVIZATSIYA: KORPUS-LINGVISTIK TAHLIL MEZONLARI VA FARQLASH PARAMETRLARI](https://doi.org/10.67227/817tf092) | 2026 | Ijtimoiy-gumanitar sohada ilmiy-innovatsion tadqiqotlar | — | — | Metadata verified | metadata_api |

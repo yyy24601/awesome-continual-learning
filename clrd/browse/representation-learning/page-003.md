@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Specialized Importance-Aware Quantum Convolutional Neural Network with Ring-Topology (IA-QCNN) for MGMT Promoter Methylation Prediction in Glioblastoma](https://arxiv.org/abs/2604.22877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Spectral Framework for Closed-Form Relative Density Estimation](https://arxiv.org/abs/2605.10668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Assessing Multimodal Chronic Wound Embeddings with Expert Triplet Agreement](https://arxiv.org/abs/2603.29376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A state-space-enhanced network with boundary-aware cross-scale attention for liver tumor segmentation from CT images](https://doi.org/10.1186/s12880-026-03143-z) | 2026 | BMC Medical Imaging | — | — | Metadata verified | metadata_api |
+| [A Surface-based Multimodal Framework for Multitask Analysis in Alzheimer&#x27;s Disease](https://arxiv.org/abs/2606.15692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Asymmetric Hierarchical Anchoring for Robust Audio-Visual Cross-Modal Generalization](https://arxiv.org/abs/2602.03570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Asymmetric Multimodal Learning: The Alignment Redundancy Bound and Decomposed JEPAs](https://arxiv.org/abs/2611.16639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Systematic Evaluation of Co-folding Model Representations for Small-Molecule Learning](https://arxiv.org/abs/2602.13249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A systematic literature Review for Transformer-based Software Vulnerability detection](https://arxiv.org/abs/2604.24822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Theory of Generalization in Deep Learning](https://arxiv.org/abs/2605.01172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [Conferencing Tokens: Learning Compact Human Representations for Video Communication](https://arxiv.org/abs/2612.07389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Confusion-Aware Spectral Regularizer for Long-Tailed Recognition](https://arxiv.org/abs/2603.16732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ConsisFormer: Compute-Efficient Transformer for Wireless Foundation Models Based on Channel Consistency](https://doi.org/10.1109/jstsp.2026.3753091) | 2026 | IEEE Journal of Selected Topics in Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Consistency-Aware Text-Driven Representation Learning for Multimodal Vehicle Re-Identification](https://arxiv.org/abs/2612.08131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constraints Matrix Diffusion based Generative Neural Solver for Vehicle Routing Problems](https://arxiv.org/abs/2603.07568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constructing Generalizable Parallel Algorithm Portfolios for Multi-Objective Binary Optimization via General-Purpose Instance Generation](https://arxiv.org/abs/2605.15729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation](https://arxiv.org/abs/2612.13773) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios](https://arxiv.org/abs/2612.07894) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Context-aware tokenization for Cross-subject Emotion Decoding from EEG](https://arxiv.org/abs/2606.00884) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Context Patch Fusion With Class Token Enhancement for Weakly Supervised Semantic Segmentation](https://doi.org/10.32604/cmes.2025.074467) | 2026 | Computer Modeling in Engineering &amp;amp; Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

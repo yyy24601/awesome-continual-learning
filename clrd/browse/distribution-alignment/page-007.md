@@ -30,7 +30,7 @@
 | [On the Regularity and Generalization of One-Step Wasserstein-guided Generative Models for PDE-Induced Measures](https://arxiv.org/abs/2605.21388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Role of Strain and Vorticity in Numerical Integration Error for Flow Matching](https://arxiv.org/abs/2605.06680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the structure of optimal free Dirichlet regions in mass transportation problems](https://arxiv.org/abs/2606.30826) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the transportation cost norm on finite metric graphs](https://arxiv.org/abs/2601.16859) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the transportation cost norm on finite metric graphs](https://doi.org/10.4171/lem/1107) | 2026 | L’Enseignement Mathématique | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Wasserstein Gradient Flow Interpretation of Drifting Models](https://arxiv.org/abs/2605.05118) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OnTrack: Real-Time Monitoring and Intervention in LLM Agent Trajectories via Streaming Structure-Aware Optimal Transport](https://arxiv.org/abs/2610.12375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open problems from the Length Optimization event at MDS 2026](https://arxiv.org/abs/2611.03403) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

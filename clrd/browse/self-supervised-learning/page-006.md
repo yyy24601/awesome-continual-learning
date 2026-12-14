@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Evo-Retriever: LLM-Guided Curriculum Evolution with Viewpoint-Pathway Collaboration for Multimodal Document Retrieval](https://arxiv.org/abs/2603.16455) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Expanding SPHERE-JEPA: A Family of Statistical Regularizers for the Hypersphere](https://arxiv.org/abs/2606.17603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainable Deepfake Detection with Feature-robust Augmentation and Evidence-grounded Explanation Optimization](https://doi.org/10.1145/3767308.3838608) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Explainable Interictal Epileptiform Discharge Detection Method Based on Scalp EEG and Retrieval-Augmented Generation](https://arxiv.org/abs/2602.14170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploiting Intrinsic Duality for Multi-Hop Question Generation](https://arxiv.org/abs/2608.00712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring Multi-Modal Large Language Models and Two-Stage Fine-Tuning for Fashion Image Retrieval](https://arxiv.org/abs/2606.19684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring Representation Autoencoders for Text-to-Audio Generation](https://arxiv.org/abs/2610.26881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the Potential of Contrastive Language-Image Pre-training for Multi-Source Remote Sensing Data](https://arxiv.org/abs/2609.03391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exposure Is Not Commitment: Double-Stratified Evaluation of Latent Monitors for Tool-Using Agents](https://arxiv.org/abs/2610.37679) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Information-Theoretic Constraints for Continual Vision-Language-Action Alignment](https://arxiv.org/abs/2603.13335) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information theoretic underpinning of self-supervised learning by clustering](https://arxiv.org/abs/2605.11870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inpainting physics: self-supervised learning for context-driven fluid simulation](https://arxiv.org/abs/2605.08832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Input-Aware Dynamic Backdoor Attack Against Quantum Neural Networks](https://arxiv.org/abs/2607.11843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instance Discrimination for Link Prediction](https://arxiv.org/abs/2605.20257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Instance Segmentation and Fine-grained Classification for Urban Buildings with Adaptive Region Dividing and Spatially-Supervised Contrastive Learning](https://arxiv.org/abs/2609.19631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InstrAct: Towards Action-Centric Understanding in Instructional Videos](https://arxiv.org/abs/2604.08762) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [InstructMixup: Instruction-Guided Salient Patch Editing for Robust Data Augmentation](https://arxiv.org/abs/2607.19324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrating Action Prefix Prediction and Alignment Across Modalities for Multimodal Reinforcement Learning](https://arxiv.org/abs/2611.13782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

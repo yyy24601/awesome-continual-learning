@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Incremental Learning of Retrievable Skills For Efficient Continual Task Adaptation](https://proceedings.neurips.cc/paper_files/paper/2024/hash/1f0832859514e53a0e4f229fc9b3a4a2-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Incremental Nuclei Segmentation from Histopathological Images via Future-class Awareness and Compatibility-inspired Distillation](https://openaccess.thecvf.com/content/CVPR2024/html/Wang_Incremental_Nuclei_Segmentation_from_Histopathological_Images_via_Future-class_Awareness_and_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Information Bottleneck Based Data Correction in Continual  Learning](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/11862_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Kalman Filter Online Classification from non-Stationary Data](https://openreview.net/attachment?id=ZzmKEpze8e&name=pdf) | 2024 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Latent Trajectory Learning for Limited Timestamps under Distribution Shift over Time](https://proceedings.iclr.cc/paper_files/paper/2024/hash/c30d6805267f90b61a30b1e6b71b7b10-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [Incrementer: Transformer for Class-Incremental Semantic Segmentation with Knowledge Distillation Focusing on Old Class](https://openaccess.thecvf.com/content/CVPR2023/html/Shang_Incrementer_Transformer_for_Class-Incremental_Semantic_Segmentation_With_Knowledge_Distillation_Focusing_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Knowledge Decomposition and Replay: A Novel Cross-modal Image-Text Retrieval Continual Learning Method](https://dl.acm.org/doi/10.1145/3581783.3612207) | 2023 | ACM MM | A | A&#42; | Candidate | curated_label |
 | [Large-scale Lifelong Learning of In-context Instructions and How to Tackle It](https://aclanthology.org/2023.acl-long.703/) | 2023 | ACL | A | A&#42; | Candidate | curated_label |
-| Learning without Prejudices: Continual Unbiased Learning via Benign and Malignant Forgetting | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
-| Lightweight Prompt Learning with General Representation for Rehearsal-free Continual Learning | 2023 | NeurIPS | A | A&#42; | Candidate | curated_label |

@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [A mean teacher algorithm for unlearning of language models](https://arxiv.org/abs/2504.13388) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [AMFT: Aligning LLM Reasoners by Meta-Learning the Optimal Imitation-Exploration Balance](https://arxiv.org/abs/2508.06944) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Multi-Encoder Frozen-Decoder Approach for Fine-Tuning Large Language Models](https://arxiv.org/abs/2501.07818) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [An Adaptive Real-Time Forecasting Framework for Cryogenic Fluid Management in Space Systems](https://arxiv.org/abs/2508.21802) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -204,3 +203,4 @@
 | [Completely Weakly Supervised Class-Incremental Learning for Semantic Segmentation](https://arxiv.org/abs/2505.10781) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Composition-Incremental Learning for Compositional Generalization](https://arxiv.org/abs/2511.09082) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Compression is Routing: Reconstruction Error as an Intrinsic Signal for Modular Language Models](https://arxiv.org/abs/2512.16963) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Concept Unlearning by Modeling Key Steps of Diffusion Process](https://arxiv.org/abs/2507.06526) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

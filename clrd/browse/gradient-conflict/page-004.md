@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-objective optimization of friction stir spot welded Al 6061-T6 incorporated with silicon carbide using hybrid Grey Rational Analysis-Taguchi technique](https://doi.org/10.1016/j.matpr.2022.12.086) | 2026 | Materials Today: Proceedings | — | — | Metadata verified | metadata_api |
 | [Multi-objective optimization of gradient obstacle channels for enhanced electrochemical performance of solid oxide fuel cells](https://doi.org/10.1007/s11581-026-07675-w) | 2026 | Ionics | — | — | Metadata verified | metadata_api |
 | [Multi-objective Optimization of Hybrid Photovoltaic-Wind Microgrids under Sahelian Climatic Conditions: Application to the Tafaghatt Mini-Grid, Niger](https://doi.org/10.9734/psij/2026/v30i61013) | 2026 | Physical Science International Journal | — | — | Metadata verified | metadata_api |
 | [Multi-objective optimization of machining parameters for drilling LM5/ZrO2/Gr composites by grey relational analysis](https://doi.org/10.1186/s40712-026-00663-y) | 2026 | Journal of Materials Science Materials in Engineering | — | — | Metadata verified | metadata_api |
@@ -35,7 +36,7 @@
 | [Not All Tokens Learn Alike: Attention Entropy Reveals Heterogeneous Signals in RL Reasoning](https://arxiv.org/abs/2605.07660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not All Variables Agree: Reliability-Aware Variable-Wise Gradient Surgery for Multivariate Time-Series Forecasting](https://arxiv.org/abs/2609.08554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Not Only NTP: Extending Training Signal Coverage for Generative Recommendation](https://arxiv.org/abs/2607.12277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Objective-Function Free Multi-Objective Optimization: Rate of Convergence and Performance of an Adagrad-like algorithm](https://arxiv.org/abs/2602.05893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Objective-Function Free Multi-Objective Optimization: Rate of Convergence and Performance of an Adagrad-like algorithm](https://doi.org/10.1007/s10589-026-00813-0) | 2026 | Computational Optimization and Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Off-Policy Safe Reinforcement Learning with Constrained Optimistic Exploration](https://arxiv.org/abs/2603.23889) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniISR: A Unified Framework for Centralized and Federated Learning via Intermediate Supervision and Regularization](https://arxiv.org/abs/2605.20276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniNFT: Modality-wise Omni Diffusion Reinforcement for Joint Audio-Video Generation](https://arxiv.org/abs/2605.12480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -49,8 +50,7 @@
 | [On the Failure of Boundary-Seeking Distillation in Bottlenecked Generative Architectures](https://arxiv.org/abs/2607.15919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the possibilities and limitations of LLM-based multi-agent systems for multi-criteria decision-making in healthcare operations management](https://arxiv.org/abs/2610.23673) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Structural Non-Preservation of Epistemic Behaviour under Policy Transformation](https://arxiv.org/abs/2602.21424) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the training of physics-informed neural operators for solving parametric partial differential equations](https://arxiv.org/abs/2606.06164) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OpenACMv2: An Accuracy-Constrained Co-Optimization Framework for Approximate DCiM](https://arxiv.org/abs/2603.13042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OpenACMv2: An Accuracy-Constrained Co-Optimization Framework for Approximate DCiM](https://doi.org/10.1145/3770743.3804259) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Open-MOPD: Diagnosing and Fixing Capability Imbalance in Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2608.19098) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal-Control Suggestion for Congestion on Freeways using Data Assimilation of Distributed Fiber-Optic Sensing](https://arxiv.org/abs/2604.26017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Design for Generalized Progressive Hybrid Censored Data via Constrained, Unconstrained, Compound, and Minimax Optimization](https://arxiv.org/abs/2607.14926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

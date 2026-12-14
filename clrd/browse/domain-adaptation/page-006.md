@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MultiCover: Cross-Cultural and Cross-Instrumental Music Cover Generation](https://arxiv.org/abs/2612.13366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-level latent-diffusion adaptation for cross-region point cloud segmentation of ancient terraces](https://arxiv.org/abs/2611.18033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multimodal Ambivalence/Hesitancy Recognition in Videos for Personalized Digital Health Interventions](https://doi.org/10.1109/acii71584.2026.11799247) | 2026 | 14th International Conference on Affective Computing and Intelligent Interaction (ACII) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multimodal Analysis of State-Funded News Coverage of the Israel-Hamas War on YouTube Shorts](https://doi.org/10.63317/5kxkswtz4mez) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multimodal domain adaptation under label shift and blockwise missing modalities](https://arxiv.org/abs/2608.01282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -19,7 +21,6 @@
 | [Multispectral Blind Image Super-Resolution for Standing Dead Tree Segmentation](https://arxiv.org/abs/2605.02471) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Cross-modal Learning for Chest X-ray Image Retrieval](https://arxiv.org/abs/2601.05399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MUSDA: Multi-source Multi-modality Unsupervised Domain Adaptive 3D Object Detection for Autonomous Driving](https://doi.org/10.1109/iv66570.2026.11624035) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Native3D: End-to-End 3D Scene Generation via Unified Mesh-Texture Modeling and Semantic Alignment](https://arxiv.org/abs/2606.07117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Native space based pipelines outperform template space based pipeline in subcortical segmentation](https://arxiv.org/abs/2606.21463) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NCP-ArchPreview Technical Report: Moving towards Latent Space Language Models through Next Concept Prediction](https://arxiv.org/abs/2609.10715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neighbourhood Transformer: Switchable Attention for Monophily-Aware Graph Learning](https://arxiv.org/abs/2604.08980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -34,11 +35,10 @@
 | [NuclearDiffusion: Text-to-Image Foundation Models for Learning Nuclear Energy Concepts](https://arxiv.org/abs/2608.04030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OEMA: Ontology-Enhanced Multi-Agent Collaboration Framework for Zero-Shot Clinical Named Entity Recognition](https://doi.org/10.1093/jamiaopen/ooag049) | 2026 | JAMIA Open | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [OmniLiDAR: A Unified Diffusion Framework for Multi-Domain 3D LiDAR Generation](https://arxiv.org/abs/2605.13815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Sequential Recommendation Model Pretrained from Synthetic Priors Predicts Multiple Datasets](https://arxiv.org/abs/2606.15752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One Size does not Fit All: Heterogeneous Latent Space Alignment for Unsupervised Domain Adaptation](https://arxiv.org/abs/2606.21415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Variance Reduction for Domain Adaptation on Streaming Data](https://arxiv.org/abs/2607.20374) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Cost and Benefit of Chain of Thought: A Learning-Theoretic Perspective](https://arxiv.org/abs/2605.21260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Role of MRI Sequences in Cross-Dataset Generalization for Brain Tumor Segmentation](https://doi.org/10.1109/sibgrapi72550.2026.11799158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Role of MRI Sequences in Cross-Dataset Generalization for Brain Tumor Segmentation](https://doi.org/10.1109/sibgrapi72550.2026.11799158) | 2026 | 39th SIBGRAPI Conference on Graphics, Patterns and Images (SIBGRAPI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Study of Biometric Spoofing Detection using Deep Learning](https://arxiv.org/abs/2606.11505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Transferability of Agricultural Weed Detection Under Cross-Field Distribution Shift](https://arxiv.org/abs/2608.21254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenLearnLM Benchmark: A Unified Framework for Evaluating Knowledge, Skill, and Attitude in Educational Large Language Models](https://arxiv.org/abs/2601.13882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

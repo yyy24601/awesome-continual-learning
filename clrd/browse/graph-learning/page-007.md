@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Graph Additive Models disentangling feature, topology, and interactions](https://arxiv.org/abs/2610.20662) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Alignment Topology as an Inductive Bias for Grounding Detection](https://arxiv.org/abs/2605.22963) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraphAllocBench: A Flexible Benchmark for Preference-Conditioned Multi-Objective Policy Learning](https://arxiv.org/abs/2601.20753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Attention Network for Node Regression on Random Geometric Graphs with Erdős--Rényi contamination](https://arxiv.org/abs/2601.23239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Augmented Reasoning with Large Language Models for Tobacco Pest and Disease Management](https://arxiv.org/abs/2602.02635) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-augmented Segmentation for Enhanced In-Situ Geometry Reconstruction of Complex Shapes in Laser Powder Bed Fusion](https://arxiv.org/abs/2604.24234) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Aware Stealthy Poison-Text Backdoors for Text-Attributed Graphs](https://arxiv.org/abs/2603.20339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Based Aggregation for Writer Identification and Retrieval](https://doi.org/10.1007/978-3-032-36207-0_8) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Hyperbolic Graph Representation Learning for Differential Diagnosis on Biomedical Knowledge Graphs](https://arxiv.org/abs/2609.18481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyper-Dimensional Fingerprints as Molecular Representations](https://arxiv.org/abs/2604.27810) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyperparameter Transfer in Graph Neural Networks](https://arxiv.org/abs/2607.05017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hypothesis Generation and Semantic Attribution in Inverse Perturbation Modeling](https://arxiv.org/abs/2611.29055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IANN: A Unified Framework for Equivariant InterAtomic Neural Networks with User-Friendly Implementation](https://arxiv.org/abs/2611.19793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Identifying Good Rules for Efficient SAT Encodings of Single-Constant Multiplication Using Machine Learning](https://doi.org/10.4204/eptcs.450.6) | 2026 | Electronic Proceedings in Theoretical Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Identifying the Group to Intervene on to Maximize Effect Under Cross-Group Interference](https://arxiv.org/abs/2603.11059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [If It Walks Like an Arbitrage: Protocol-Agnostic Detection with Decidable Structural Equivalence](https://arxiv.org/abs/2608.20377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Inferential Evaluation of Surrogate-Derived Models under Covariate Shift](https://arxiv.org/abs/2608.15783) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Information-Preserving Domain Transfer with Unlabeled Data in Misspecified Simulation-Based Inference](https://arxiv.org/abs/2605.05652) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [INGLIZ-O‘ZBEK TILI KONTAKTLARIDA INTERFERENSIYA VA NATIVIZATSIYA: KORPUS-LINGVISTIK TAHLIL MEZONLARI VA FARQLASH PARAMETRLARI](https://doi.org/10.67227/817tf092) | 2026 | Ijtimoiy-gumanitar sohada ilmiy-innovatsion tadqiqotlar | — | — | Metadata verified | metadata_api |
 | [Inheritance Between Feedforward and Convolutional Networks via Model Projection](https://arxiv.org/abs/2602.06245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Initialization matters in few-shot adaptation of vision-language models for histopathological image classification](https://arxiv.org/abs/2602.18766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instability-Avoiding Active Learning for Cluster Expansions in Complex Multielement Materials](https://arxiv.org/abs/2607.16486) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -177,15 +180,13 @@
 | [Net4Meows: A Lightweight Convolutional Architecture for Cat Vocalization Classification on Real-Time Embedded Applications](https://doi.org/10.3390/ani16243968) | 2026 | Animals | — | — | Metadata verified | metadata_api |
 | [Network sampling: a comparative review](https://arxiv.org/abs/2611.18736) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Cellular Automata Learn General Features in their Hidden Channels](https://arxiv.org/abs/2609.21870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural ensemble Kalman filter: Data assimilation for compressible flows with shocks](https://arxiv.org/abs/2602.23461) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural ensemble Kalman filter: Data assimilation for compressible flows with shocks](https://doi.org/10.1016/j.jcp.2026.115136) | 2026 | Journal of Computational Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neural Network Conversion of Machine Learning Pipelines](https://arxiv.org/abs/2603.25699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural operator accelerated atomistic to continuum concurrent multiscale simulations of viscoelasticity](https://arxiv.org/abs/2603.27430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Organ Transplantation (NOT): Checkpoint-Based Modular Adaptation for Transformer Models](https://arxiv.org/abs/2601.13580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Video Compression with Domain Transfer](https://arxiv.org/abs/2605.13476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NeuroAdaptTrainer: A Fiji/ImageJ Plugin for YOLO-Based Neuron Segmentation, InteractiveCorrection and Transfer Learning](https://arxiv.org/abs/2608.05226) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Video Compression with Domain Transfer](https://doi.org/10.1109/iscas66217.2026.11561917) | 2026 | IEEE International Symposium on Circuits and Systems (ISCAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [NeuroAdaptTrainer: A Fiji/ImageJ Plugin for YOLO-Based Neuron Segmentation, InteractiveCorrection and Transfer Learning](https://doi.org/10.1016/j.softx.2026.103150) | 2026 | SoftwareX | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neuron Incidence Redistribution for Fairness in Medical Image Classification](https://arxiv.org/abs/2605.19393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neuro-Symbolic Multitasking: A Unified Framework for Discovering Generalizable Solutions to PDE Families](https://arxiv.org/abs/2602.11630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Noise-Aware Named Entity Recognition for Historical VET Documents](https://arxiv.org/abs/2601.00488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nonlinear machine learning for cloud controlling factor analysis: from historical cloud variability to cloud feedbacks](https://doi.org/10.1088/3049-4753/aeccee) | 2026 | Machine Learning Earth | — | — | Metadata verified | metadata_api |
 | [Nonparametric Kernel Regression for Coordinated Energy Storage Peak Shaving with Stacked Services](https://doi.org/10.1109/pesgm58988.2026.11693320) | 2026 | IEEE Power &amp;amp; Energy Society General Meeting (PESGM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Not as Specialized as You Think: Auditing In-Domain Retention after VLM Post-Training](https://arxiv.org/abs/2611.38139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,7 +197,6 @@
 | [ODELoRA: Training Low-Rank Adaptation by Solving Ordinary Differential Equations](https://arxiv.org/abs/2602.07479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OkanNet: A Lightweight Deep Learning Architecture for Classification of Brain Tumor from MRI Images](https://arxiv.org/abs/2604.01264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniCyRisk: Reliability-oriented Multi-Consequence Forecasting of Tropical Cyclone Impacts from Limited and Partially Observed Evidence](https://doi.org/10.1016/j.ress.2026.113935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OneRank: Unified Transformer-Native Ranking Architecture for Multi-Task Recommendation](https://arxiv.org/abs/2606.16838) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One-Step Generative Modeling via Wasserstein Gradient Flows](https://arxiv.org/abs/2605.11755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Evaluating Quantum Kernel Robustness for Low-Resource Cross-Corpus Audio Deepfake Detection](https://arxiv.org/abs/2610.00649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Sleep-Wake Disorder Identification from Polysomnographic Representations](https://arxiv.org/abs/2610.17451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

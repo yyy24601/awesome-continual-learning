@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MergeSurv: Merging-Based Continual Learning for Survival Analysis on Whole-Slide Images](https://arxiv.org/abs/2607.04747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merge++: Universal Merge Refinement Through Data-Free Checkpoint Inversion](https://arxiv.org/abs/2609.22886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging Beyond: Streaming LLM Updates via Activation-Guided Rotations](https://arxiv.org/abs/2602.03237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging Large Language Models and Battery Physics for User-Aware Electric Vehicle Driving Management](https://arxiv.org/abs/2609.27050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -42,9 +43,8 @@
 | [No Task Vector Is an Island: A Comprehensive Study on the Composability of Task Vectors from On-Policy Distillation](https://arxiv.org/abs/2609.39405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Off-Policy Merging Beats On-Policy Self-Distillation for Continual Learning](https://arxiv.org/abs/2610.05872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Emergent Capabilities and Model Merging](https://arxiv.org/abs/2609.24504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Model to Translate Them All? A Journey to Mount Doom for Multilingual Model Merging](https://arxiv.org/abs/2604.02881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Limits of Model Merging for Multilinguality in Pre-Training](https://arxiv.org/abs/2605.25846) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the proposed concept of mechanical phasons in Ni-Mn-Ga modulated martensite](https://arxiv.org/abs/2604.27729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the proposed concept of mechanical phasons in Ni-Mn-Ga modulated martensite](https://doi.org/10.1557/s43578-026-01950-2) | 2026 | Journal of Materials Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Sparsity of Direct Preference Optimization: Weight Disentanglement in the NTK Regime](https://arxiv.org/abs/2610.37085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Vulnerability of Parameter-Level Defenses to Model Merging](https://arxiv.org/abs/2606.30360) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OptIMerge: Optimization-Based Merging of Diffusion Models](https://arxiv.org/abs/2611.07543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

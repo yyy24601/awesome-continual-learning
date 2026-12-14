@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Constrained Gradient Equilibrium: Approachability under Locally Constrained Adversaries](https://arxiv.org/abs/2610.33985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Constrained Hyperparameter Optimization for Streaming Data](https://arxiv.org/abs/2608.24712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Constrained Online Learning with Noisy Constraint Values](https://arxiv.org/abs/2609.06921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Context Channel Capacity: An Information-Theoretic Framework for Understanding Catastrophic Forgetting](https://arxiv.org/abs/2603.07415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Context-dependent Runtime Construction of Safe Regions of Attraction from Design-Time Identification for Multi-Candidate Simplex Architectures](https://arxiv.org/abs/2610.35040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Contextual Factors Underlying the Growth of Online Learning](https://doi.org/10.4324/9781003623601-13) | 2026 | Routledge eBooks | — | — | Metadata verified | metadata_api |
@@ -201,6 +204,3 @@
 | [Lean 4 formalization of &quot;Structure-Aware Online Optimization of the Age of Information with Unknown System Statistics&quot; (arXiv:2610.13142)](https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2610.13142) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Learning Adaptive SED for heterogeneous load balancing](https://arxiv.org/abs/2609.06881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning and Steering in Incomplete-Information Games](https://arxiv.org/abs/2611.07589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning a Speed-adaptive Hip Exoskeleton Control Policy Via Sim-to-real Reinforcement Learning](https://arxiv.org/abs/2609.28027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning-Augmented Algorithms: Guarantees, Construction Mechanisms, and System-Level Implications](https://arxiv.org/abs/2609.04787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Depth-3 Circuits with Polynomial Savings](https://arxiv.org/abs/2609.18166) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

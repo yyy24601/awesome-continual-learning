@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [⭐ LongReD: Mitigating Short-Text Degradation of Long-Context Large Language Models via Restoration Distillation](https://arxiv.org/abs/2502.07365) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LoRA-Based Continual Learning with Constraints on Critical Parameter Changes](https://arxiv.org/abs/2504.13407) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LoRA-Loop: Closing the Synthetic Replay Cycle for Continual VLM Learning](https://arxiv.org/abs/2507.13568) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LoRAX: LoRA eXpandable Networks for Continual Synthetic Image Attribution](https://arxiv.org/abs/2504.08149) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -161,6 +160,7 @@
 | [Offline Clustering of Linear Bandits: The Power of Clusters under Limited Data](https://arxiv.org/abs/2505.19043) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OFFSIDE: Benchmarking Unlearning Misinformation in Multimodal Large Language Models](https://arxiv.org/abs/2510.22535) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [OLR-WAA: Adaptive and Drift-Resilient Online Regression with Dynamic Weighted Averaging](https://arxiv.org/abs/2512.12779) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [On-Device Adaptive Battery Power Prediction for Electric Vehicles](https://doi.org/10.1109/edgecom66327.2025.00026) | 2025 | IEEE 11th International Conference on Edge Computing and Scalable Cloud (EdgeCom) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On-Device Continual Learning for Unsupervised Visual Anomaly Detection in Dynamic Manufacturing](https://arxiv.org/abs/2512.13497) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [On-device edge learning for IoT data streams: a survey](https://arxiv.org/abs/2502.17788) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [On-Device Federated Continual Learning on RISC-V-based Ultra-Low-Power SoC for Intelligent Nano-Drone Swarms](https://arxiv.org/abs/2503.17436) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

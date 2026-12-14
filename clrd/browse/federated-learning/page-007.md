@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Last-Layer to Cross-Layer: One-Shot Joint Classifier Reconstruction for Federated Learning](https://arxiv.org/abs/2610.26953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Patterns to Policy: A Scoping Review Based on Bibliometric Analysis (ScoRBA) of Intelligent and Secure Smart Hospital Ecosystems](https://arxiv.org/abs/2603.30004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Siloed Algorithms to Compliance-First Agentic Platforms: A Multi-Layered Architecture for Hospital AI Systems](https://doi.org/10.38124/ijisrt/26may1651) | 2026 | International Journal of Innovative Science and Research Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [From Task Mixtures to Specialized Experts](https://arxiv.org/abs/2610.00580) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Transfer to Collaboration: A Federated Framework for Cross-Market Sequential Recommendation](https://doi.org/10.1145/3767308.3835464) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -187,9 +189,8 @@
 | [Multi-Task Learning Framework for Reservoir Water Temperature Field Prediction Using Modal Decomposition and Federated Learning](https://doi.org/10.3390/su182211450) | 2026 | Sustainability | — | — | Metadata verified | metadata_api |
 | [Nautilus: A Verifiable Hierarchical Federated Learning Framework for Vehicular-Edge-Cloud Systems](https://arxiv.org/abs/2606.23017) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NBCLT: Parameter-Agnostic Norm-Ball Clipped Local Training](https://arxiv.org/abs/2610.17913) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Federated Learning for Livestock Growth Prediction](https://arxiv.org/abs/2603.28117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NEXUS-MI: Communication-Aware Federated Personalization for Gateway-Coordinated Motor-Imagery Brain-Computer Interfaces](https://arxiv.org/abs/2609.09786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NFSA: Non-Forward Secure Aggregation with One Server via Two Layer Secret Sharing](https://arxiv.org/abs/2607.15052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NFSA: Non-Forward Secure Aggregation with One Server via Two Layer Secret Sharing](https://doi.org/10.1145/3830454.3832583) | 2026 | Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [NOMAI: Scalable Federated Learning with Private Weights](https://arxiv.org/abs/2610.21059) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [No More Guessing: a Verifiable Gradient Inversion Attack in Federated Learning](https://arxiv.org/abs/2604.15063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Non-Coherent Over-the-Air Federated Learning: Protocol, Convergence, and Device Scheduling](https://arxiv.org/abs/2609.08312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +199,8 @@
 | [OmniFM: Toward Modality-Robust and Task-Agnostic Federated Learning for Heterogeneous Medical Imaging](https://arxiv.org/abs/2603.21660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniISR: A Unified Framework for Centralized and Federated Learning via Intermediate Supervision and Regularization](https://arxiv.org/abs/2605.20276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OmniMed-FL: A Robust Multimodal Federated Learning Framework for Clinical Diagnosis](https://arxiv.org/abs/2609.10364) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Convergence Analysis of Network-GIANT: An approximate Hessian-based fully distributed optimization algorithm](https://arxiv.org/abs/2602.14830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Convergence Analysis of Network-GIANT: An approximate Hessian-based fully distributed optimization algorithm](https://doi.org/10.1109/tcns.2026.3724306) | 2026 | IEEE Transactions on Control of Network Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On Electric Vehicle Energy Demand Forecasting and the Effect of Federated Learning](https://arxiv.org/abs/2602.20782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One Round Is All You Need: Analytic Federated Learning for Task-Heterogeneous Multi-Label Medical Image Classification](https://arxiv.org/abs/2607.20641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One-Shot Federated Model Editing for Device Dynamics at the Edge](https://arxiv.org/abs/2610.35212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One Round Is All You Need: Analytic Federated Learning for Task-Heterogeneous Multi-Label Medical Image Classification](https://doi.org/10.1109/ichi69079.2026.00250) | 2026 | IEEE 14th International Conference on Healthcare Informatics (ICHI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [One-Shot Federated Model Editing for Device Dynamics at the Edge](https://doi.org/10.1109/ton.2026.3745736) | 2026 | IEEE Transactions on Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [One-Shot Federated Ridge Regression: Exact Recovery via Sufficient Statistic Aggregation](https://arxiv.org/abs/2601.08216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Penalty Parameter Adaptation for ADMM: From Convex Theory to Nonconvex AI Workloads](https://arxiv.org/abs/2612.08436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

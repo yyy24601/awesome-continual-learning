@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [OFERA: Blendshape-driven 3D Gaussian Control for Occluded Facial Expression to Realistic Avatars in VR](https://doi.org/10.1109/tvcg.2026.3680590) | 2026 | IEEE Transactions on Visualization and Computer Graphics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Self-Supervised Trusted Dual Information Bottleneck for Multi-Modal Clustering](https://doi.org/10.1109/tip.2026.3757242) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | metadata_api |
 | [Target-Aware Data Augmentation (TADA) for Cross-Project Defect Prediction](https://doi.org/10.1145/3872431) | 2026 | ACM Transactions on Software Engineering and Methodology | A | — | Metadata verified | metadata_api |
 | [WACV 2021&#93; Zero-Shot Recognition via Optimal Transport&#91;&#91;pdf](https://openaccess.thecvf.com/content/WACV2021/papers/Wang_Zero-Shot_Recognition_via_Optimal_Transport_WACV_2021_paper.pdf) | Unknown | WACV | — | A | Candidate | publisher_url_hint |
 | [Addressing Spatial Indistinguishability in Spatiotemporal Prediction via Optimal Transport-Guided Masking](https://doi.org/10.1016/j.patcog.2026.115059) | 2027 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Averaged Mirror Descent and Dual Gradient Methods: Convergent Algorithms for Entropic Gromov-Wasserstein Problems](https://arxiv.org/abs/2609.31848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Video Diffusion Transformer as a Better Gaussian Atlas Generator Without Rendering Losses](https://arxiv.org/abs/2612.08303) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A vision foundation model for single-cell biology via spatial gene cartography](https://arxiv.org/abs/2607.14163) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Visual Dependence-Aware Framework for Multimodal Unsupervised Continual Post-Training](https://arxiv.org/abs/2608.26095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Avoiding Premature Collapse: Adaptive Annealing for Entropy-Regularized Structural Inference](https://arxiv.org/abs/2601.23039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

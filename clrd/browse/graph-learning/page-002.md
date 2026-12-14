@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [End to end learning and optimization on graphs](https://proceedings.neurips.cc/paper_files/paper/2019/hash/8bd39eae38511daad6152e84545e504d-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [GNNExplainer: Generating Explanations for Graph Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2019/hash/d80b7040b773199015de6d3b4293c8ff-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Graph U-Nets](https://proceedings.mlr.press/v97/gao19a.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [MixHop: Higher-Order Graph Convolutional Architectures via Sparsified Neighborhood Mixing](https://proceedings.mlr.press/v97/abu-el-haija19a.html) | 2019 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -55,6 +56,7 @@
 | [ML-Based Hierarchical Prediction for Practical Energy Scheduling in Dynamic NTN-WPT Systems](https://doi.org/10.1109/jsac.2026.3722488) | 2026 | IEEE Journal on Selected Areas in Communications | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Model Predictive Control of Tensegrity Robots via Contact-Aware Graph Neural Dynamics Model](https://doi.org/10.1109/iros61738.2026.11776235) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Phonation Graph Learning with Self-Supervised Speech Embeddings for ALS Detection and Progression Prediction](https://doi.org/10.21437/interspeech.2026-844) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Octopus-inspired Distributed Control for Soft Robotic Arms: A Graph Neural Network-Based Attention Policy with Environmental Interaction](https://doi.org/10.1109/iros61738.2026.11777598) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Relation-aware heterogeneous graph learning for robust cell-type annotation transfer with scHetGTL](https://doi.org/10.1093/bioinformatics/btag911) | 2026 | Bioinformatics | A | — | Metadata verified | metadata_api |
 | [GIANT - Global Path Integration and Attentive Graph Networks for Multi-Agent Trajectory Planning](https://doi.org/10.1109/iros60139.2025.11246312) | 2025 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LineMVGNN: Anti-Money Laundering with Line-Graph-Assisted Multi-View Graph Neural Networks](https://doi.org/10.3390/ai6040069) | 2025 | AI | A | Australasian B | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -96,6 +98,7 @@
 | [Modern Structure-Aware Simplicial Spatiotemporal Neural Network](https://doi.org/10.1109/icassp55912.2026.11464842) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Modal Sensing Residual-Corrected GNN for mmWave Path Loss Prediction via Synesthesia of Machines](https://doi.org/10.1109/tcomm.2026.3735719) | 2026 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Scale Adaptive Neighborhood Awareness Transformer For Graph Fraud Detection](https://doi.org/10.1109/icassp55912.2026.11461504) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [NeuroBRIDGE: Behavior-Conditioned Koopman Dynamics with Riemannian Alignment for Early Substance Use Initiation Prediction from Longitudinal Functional Connectome](https://doi.org/10.1109/icassp55912.2026.11460782) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Scalable GNN-Based Power Allocation for Rate-Splitting Cell-Free Massive MIMO Systems](https://doi.org/10.1109/tcomm.2026.3714303) | 2026 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Speeding Up Temporal Interaction Graph Representation Learning through Graph Partitioning](https://doi.org/10.1007/s41019-026-00375-5) | 2026 | Data Science and Engineering | B | — | Metadata verified | metadata_api |
 | [TGFormer: Towards Temporal Graph Transformer with Auto-Correlation Mechanism](https://doi.org/10.1016/j.patcog.2025.112053) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -134,6 +137,8 @@
 | [Improving Spatial Allocation for Energy System Coupling with Graph Neural Networks](https://doi.org/10.1016/j.epsr.2026.113519) | 2027 | Electric Power Systems Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Mesh-Free Discrete Differential Operators with Self-Supervised Graph Neural Networks](https://doi.org/10.1016/j.cma.2026.119388) | 2027 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Modelling magnetic material properties with uncertainty-aware neural networks](https://doi.org/10.1016/j.commatsci.2026.115073) | 2027 | Computational Materials Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Non-linear mechanical field reconstruction coupling recurrent neural networks with physics-informed graph neural networks](https://doi.org/10.1016/j.cma.2026.119466) | 2027 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [On Surrogate Modeling of Static Response of AM Short-Fiber Thermoplastics Using Graph Neural Networks](https://doi.org/10.1016/j.compositesb.2026.114144) | 2027 | Composites Part B: Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [1GC-7RC: One Graphic Card -- Seven Research Challenges! How Good Are AI Agents at Doing Your Job?](https://arxiv.org/abs/2605.17046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [3D software compensation of hadronic showers in the CRILIN crystal calorimeter](https://doi.org/10.1088/1748-0221/21/11/p11018) | 2026 | Journal of Instrumentation | — | — | Metadata verified | metadata_api |
 | [3D Weighted Geometric Graph Neural Networks for Sheep Facial Pain Assessment](https://arxiv.org/abs/2608.11050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [AGENTS4GEOS: agentic platform for open-source multi-physics simulation](https://arxiv.org/abs/2607.18557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AgForce Enables Antigen-conditioned Generative Antibody Design](https://arxiv.org/abs/2605.21610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aggregation Dispersion: An Information-Geometric Diagnostic of Oversmoothing in Graph Neural Networks](https://arxiv.org/abs/2611.29600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A GNN-Enhanced Reinforcement Learning Framework for Emergency Communications in ORAN-based Non-Terrestrial Networks](https://arxiv.org/abs/2609.06697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Graph-Based Control Interface for Traffic Signals on Heterogeneous Road Networks](https://arxiv.org/abs/2607.21831) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A graph-based Neural Network surrogate model for accelerating semi-analytical model of galaxy formation and evolution](https://arxiv.org/abs/2604.23147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Graph Learning Approach for Network-Wide Real-Time Traffic Flow Prediction During Wildfire Evacuations](https://arxiv.org/abs/2611.35566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Graph Neural Network approach to zero-shot Digital Twins](https://arxiv.org/abs/2607.20535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

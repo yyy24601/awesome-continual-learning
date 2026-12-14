@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Multi-Source Domain Adaptation with Collaborative Learning for Semantic Segmentation](https://openaccess.thecvf.com/content/CVPR2021/html/He_Multi-Source_Domain_Adaptation_With_Collaborative_Learning_for_Semantic_Segmentation_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Seeking Similarities over Differences: Similarity-based Domain Alignment for Adaptive Object Detection](https://openaccess.thecvf.com/content/ICCV2021/html/Rezaeianaran_Seeking_Similarities_Over_Differences_Similarity-Based_Domain_Alignment_for_Adaptive_Object_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Semi-supervised Domain Adaptation based on Dual-level Domain Mixing for Semantic Segmentation](https://openaccess.thecvf.com/content/CVPR2021/html/Chen_Semi-Supervised_Domain_Adaptation_Based_on_Dual-Level_Domain_Mixing_for_Semantic_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Source-Free Domain Adaptation for Semantic Segmentation](https://openaccess.thecvf.com/content/CVPR2021/html/Liu_Source-Free_Domain_Adaptation_for_Semantic_Segmentation_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Visualizing Adapted Knowledge in Domain Transfer](https://openaccess.thecvf.com/content/CVPR2021/html/Hou_Visualizing_Adapted_Knowledge_in_Domain_Transfer_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -202,5 +204,3 @@
 | [AeroGround: A Comprehensive Benchmark for Aerial-Ground Collaborative Reasoning](https://arxiv.org/abs/2608.14721) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Fast and Scalable Transformer Pipeline for Binary Black Hole Detection](https://arxiv.org/abs/2609.00339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Formative Study of Brief Affective Text as a Complement to Wearable Sensing for Longitudinal Student Health Monitoring](https://doi.org/10.1145/3857988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A General-Purpose Diversified 2D Seismic Image Dataset from NAMSS](https://doi.org/10.1109/ieeedata.2026.3713847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Agentic and Generative AI for Open-Source Intelligence and Cyber Investigations: Taxonomy, Evaluation, Challenges, and Future Directions](https://arxiv.org/abs/2607.03233) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

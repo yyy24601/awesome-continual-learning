@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dual-Space Discrepancy Sampling for Explainable Federated Active Learning](https://arxiv.org/abs/2612.09536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [DuoFuse: Communication-Efficient Graph-Attention Fusion for Federated Cyberbullying Detection in Code-Mixed Memes](https://doi.org/10.3390/math14244574) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |
 | [Dynamic Entanglement-Weighted Pruning for Quantum Federated Unlearning in Supply-Chain Risk Prediction](https://arxiv.org/abs/2608.17069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Feature-Embedding Communication via Codebook Distillation for Federated Recommendation](https://doi.org/10.1145/3799682.3841023) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dynamic Free-Rider Detection in Cross-Silo Federated Learning via Simulated Attack Patterns](https://arxiv.org/abs/2604.04611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Federated Learning for the Design of Parametric Insurance Indices under Heterogeneous Renewable Production Losses](https://arxiv.org/abs/2601.12178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning for Unmanned Aerial Systems: A Screened Bibliometric Census of an Emergent Sub-Literature](https://arxiv.org/abs/2611.26227) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated learning for unpaired multimodal data](https://arxiv.org/abs/2601.17986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning Framework for Privacy-Preserving Kidney Stone Detection](https://arxiv.org/abs/2609.19740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Learning Meets Non-Terrestrial Networks: A Comprehensive Survey](https://arxiv.org/abs/2612.02161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

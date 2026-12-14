@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [DCTracks: An Open Dataset for Machine Learning-Based Drift Chamber Track Reconstruction](https://arxiv.org/abs/2602.14571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DDNet: A Dual-Stream Graph Learning and Disentanglement Framework for Temporal Forgery Localization](https://arxiv.org/abs/2601.01784) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Debiasing Message Passing to Mitigate Popularity Bias in GNN-based Collaborative Filtering](https://arxiv.org/abs/2605.11145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decadal wave reconstruction in the Mediterranean Sea with graph neural networks](https://arxiv.org/abs/2608.16449) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decentralized Multi-Channel MANET Power Optimization Using Graph Neural Networks](https://doi.org/10.1109/icc59461.2026.11587961) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deciding two-variable logic with global and local Presburger quantification](https://arxiv.org/abs/2610.39108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Declarative Explanations for Graph Neural Networks: A Demonstration](https://arxiv.org/abs/2610.26104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Declining Modularity of Intellectual Bases During the Emergence of Research Areas](https://arxiv.org/abs/2608.16602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Explainable Fuzzy GNNs for Leak Detection in Water Distribution Networks](https://arxiv.org/abs/2601.03062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Graph Neural Networks for Interbank Contagion Surveillance: A Regulatory-Aligned Framework for the U.S. Banking Sector](https://arxiv.org/abs/2604.14232) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explaining Knowledge Utilization in Heterogeneous GNNs for 3D Semantic Scene Graphs](https://arxiv.org/abs/2612.01472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explaining Temporal Graph Neural Networks via Feature-induced Information Flow](https://arxiv.org/abs/2606.27201) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explaining Temporal Graph Predictions With Shapley Values](https://arxiv.org/abs/2604.24078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explicit Electric Potential-Embedded Machine Learning Framework: A Unified Description from Atomic to Electronic Scales](https://arxiv.org/abs/2604.07322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explicit Frictional Contact Modeling in Neural Garment Simulation](https://arxiv.org/abs/2610.33492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exploring Concept Subspace for Self-explainable Text-Attributed Graph Learning](https://arxiv.org/abs/2604.11986) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,8 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [OOD-GraphLLM: Graph Large Language Model for Out-of-Distribution Generalized Drug Synergy Prediction](https://arxiv.org/abs/2605.30247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OpenHEART: Opening Heterogeneous Articulated Objects with a Legged Manipulator](https://arxiv.org/abs/2603.05830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Generalization Gap in LLM Planning: Tests and Verifier-Reward RL](https://doi.org/10.1109/aim65483.2026.11657905) | 2026 | IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [On the post-hoc Evaluation of PDE Discovery: A Multifaceted Challenge of Scientific Advancement](https://arxiv.org/abs/2607.23753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Open-Vocabulary Domain Generalization in Urban-Scene Segmentation](https://arxiv.org/abs/2602.18853) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining](https://arxiv.org/abs/2609.07398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OptiGeo: Efficient Monocular Geometry for Embodied Perception in Optically Challenging Scenes](https://arxiv.org/abs/2608.29881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

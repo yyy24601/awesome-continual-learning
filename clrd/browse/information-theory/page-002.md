@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Linguistic Bias Mitigation for Spoofing Detection via Gradient Reversal and A Variational Information Bottleneck](https://doi.org/10.21437/interspeech.2026-676) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Multimodal Information Interactions Bottleneck for Multimodal Self-Supervised Learning](https://doi.org/10.1109/tpami.2026.3751756) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-Supervised Trusted Dual Information Bottleneck for Multi-Modal Clustering](https://doi.org/10.1109/tip.2026.3757242) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | metadata_api |
 | [Super Agents and Confounders: Influence of surrounding agents on vehicle trajectory prediction](https://doi.org/10.1109/iros61738.2026.11777389) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Embracing the Power of Known Class Bias in Open Set Recognition From a Reconstruction Perspective](https://doi.org/10.1109/tip.2025.3644791) | 2025 | IEEE Transactions on Image Processing | A | — | Metadata verified | metadata_api |
@@ -27,6 +29,7 @@
 | [Federated Domain‐Invariant Meta‐Hypernetworks for Zero‐Shot Cross‐Domain Spatiotemporal Forecasting](https://doi.org/10.1111/exsy.70526) | 2026 | Expert Systems | C | — | Metadata verified | metadata_api |
 | [IBCapsNet: Information Bottleneck Capsule Network for Noise-Robust Representation Learning](https://doi.org/10.1109/lsp.2026.3675909) | 2026 | IEEE Signal Processing Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Information Bottleneck-Guided Heterogeneous Graph Learning for Interpretable Neurodevelopmental Disorder Diagnosis](https://doi.org/10.1016/j.neucom.2026.133721) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [On the Rate-Distortion-Complexity Tradeoff for Semantic Communication](https://doi.org/10.1109/jiot.2026.3689652) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Dynamic Diffusion Graph Convolutional Network With Scene-Guided Gating for Trajectory Prediction in IoT-Based Intelligent Transportation Systems](https://doi.org/10.1109/jiot.2025.3647420) | 2025 | IEEE Internet of Things Journal | C | — | Metadata verified | metadata_api |
 | [Flexible Variational Information Bottleneck: Achieving Diverse Compression with a Single Training](https://doi.org/10.1016/j.neucom.2025.130198) | 2025 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Graph Information Bottleneck for Remote Sensing Segmentation](https://doi.org/10.1016/j.neucom.2025.131662) | 2025 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving](https://arxiv.org/abs/2612.02720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Physically Meaningful and Actionable Key Geometries via Multimodal Information Bottlenecks for Molecule--Surface System Discovery](https://arxiv.org/abs/2611.35504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lessons from Skill Development Programs -- Livelihood College of Dhamtari](https://doi.org/10.1007/978-3-031-80829-6_13) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LightSplit: Practical Privacy-Preserving Split Learning via Orthogonal Projections (Full Version)](https://arxiv.org/abs/2605.13265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLM as Graph Kernel: Rethinking Message Passing on Text-Rich Graphs](https://arxiv.org/abs/2603.14937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Local Global Games and Network Common Learning](https://arxiv.org/abs/2607.28821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Learning Framework for Privacy-Preserving Kidney Stone Detection](https://arxiv.org/abs/2609.19740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Learning Meets Non-Terrestrial Networks: A Comprehensive Survey](https://arxiv.org/abs/2612.02161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning Meets Random Access: Energy-Efficient Uplink Resource Allocation](https://doi.org/10.1109/iccworkshops63917.2026.11586396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning of AnDE Classifiers](https://doi.org/10.1007/978-3-032-19102-1_28) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning of Binary Neural Networks: Enabling Low-Cost Inference](https://arxiv.org/abs/2603.15507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [From Classifier Heads to Encoder Prototypes: Personalized Federated Learning with Head-Derived Clustering](https://arxiv.org/abs/2610.30075) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Coordinate Matching to Structural Alignment: Rethinking Prototype Alignment in Heterogeneous Federated Learning](https://arxiv.org/abs/2605.05959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Euclidean to Graph-Structured Data: A Survey of Collaborative Learning](https://arxiv.org/abs/2609.02984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Last-Layer to Cross-Layer: One-Shot Joint Classifier Reconstruction for Federated Learning](https://arxiv.org/abs/2610.26953) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Patterns to Policy: A Scoping Review Based on Bibliometric Analysis (ScoRBA) of Intelligent and Secure Smart Hospital Ecosystems](https://arxiv.org/abs/2603.30004) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

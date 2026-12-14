@@ -4,17 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [One Transit Is All You Need: Detecting Exoplanets Through Learned Stellar Behaviour with EXOVEIL](https://arxiv.org/abs/2606.02778) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Conformal Prediction Beyond Feedback](https://arxiv.org/abs/2608.07139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Conformal Prediction: Enforcing monotonicity via Online Optimization](https://arxiv.org/abs/2605.12668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Conformal Prediction for Non-Exchangeable Panel Data](https://arxiv.org/abs/2605.17705) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Conformal Prediction Methods for Sequential Loss Minimization](https://arxiv.org/abs/2611.38217) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Conformal Prediction with Corrupted Feedback](https://arxiv.org/abs/2605.20515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Generalised Predictive Coding](https://arxiv.org/abs/2605.02675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Irregular Multivariate Time Series Forecasting via Uncertainty-Driven Dual-Expert Calibration](https://arxiv.org/abs/2605.28603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Localized Conformal Prediction](https://arxiv.org/abs/2605.05497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online optimization of nonlinear lattice using a data-driven chaos indicator](https://arxiv.org/abs/2604.16180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online optimization of nonlinear lattice using a data-driven chaos indicator](https://doi.org/10.1103/4ywh-g2cq) | 2026 | Physical Review Accelerators and Beams | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online Reasoning Calibration: Test-Time Training Enables Generalizable Conformal LLM Reasoning](https://arxiv.org/abs/2604.01170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Selective Conformal Prediction with Asymmetric Rules: A Permutation Test Approach](https://arxiv.org/abs/2602.10018) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Only Train Once: Uncertainty-Aware One-Class Learning for Face Authenticity Detection](https://doi.org/10.1109/tmm.2026.3746713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Optimal Data Splitting for Split Conformal Prediction](https://arxiv.org/abs/2606.31600) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Burden of Achieving Fairness in Conformal Prediction](https://arxiv.org/abs/2605.14260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the effectiveness of reward functions in reinforcement learning for confidence calibration of large language models](https://arxiv.org/abs/2607.04332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

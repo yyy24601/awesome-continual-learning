@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Decoupling Task and Behavior: A Two-Stage Reward Curriculum in Reinforcement Learning for Robotics](https://arxiv.org/abs/2603.05113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoupling Time and Risk: Risk-Sensitive Reinforcement Learning with General Discounting](https://arxiv.org/abs/2602.04131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Dense Exploration for LLM Reinforcement Learning via Pivot-Driven Resampling](https://arxiv.org/abs/2602.14169) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeepGen 1.0: A Lightweight Unified Multimodal Model for Advancing Image Generation and Editing](https://arxiv.org/abs/2602.12205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep GraphRAG: A Balanced Approach to Hierarchical Retrieval and Adaptive Integration](https://arxiv.org/abs/2601.11144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Learning for Physicists: From Linear Regression to Reasoning Models](https://arxiv.org/abs/2611.21295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Q-Learning-Based Gain Scheduling for Nonlinear Quadcopter Dynamics](https://doi.org/10.1109/icuas69441.2026.11598571) | 2026 | International Conference on Unmanned Aircraft Systems (ICUAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Deep Q-Network Based Resilient Drone Communication:Neutralizing First-Order Markov Jammers](https://arxiv.org/abs/2601.06095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep reinforcement learning-based cooperative encirclement strategy for multiple unmanned surface vehicles in bounded obstacle-rich environments](https://doi.org/10.5281/zenodo.25100791) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Deep Reinforcement Learning-Based Dynamic Resource Allocation in Cell-Free Massive MIMO](https://doi.org/10.1109/icc59461.2026.11586919) | 2026 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Deep reinforcement learning-based hull cleaning planning with multiple cleaning modes in container shipping](https://doi.org/10.1016/j.tre.2026.105433) | 2026 | Transportation Research Part E Logistics and Transportation Review | — | — | Metadata verified | metadata_api |
 | [Deep Reinforcement Learning-Based Optimization Methods for Industrial Process Control](https://doi.org/10.1142/s2424862226500211) | 2026 | Journal of Industrial Integration and Management | — | — | Metadata verified | metadata_api |
 | [Deep reinforcement learning for active simultaneous localization and mapping: a systematic review](https://doi.org/10.3389/frobt.2026.2017674) | 2026 | Frontiers in Robotics and AI | — | — | Metadata verified | metadata_api |
@@ -194,13 +204,3 @@
 | [Event-Driven Deep RL Dispatcher for Post-Storm Distribution System Restoration](https://doi.org/10.1109/tpec67884.2026.11513160) | 2026 | IEEE Texas Power and Energy Conference (TPEC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [EventMemAgent: Hierarchical Event-Centric Memory for Online Video Understanding with Adaptive Tool Use](https://arxiv.org/abs/2602.15329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Event-Triggered Changing-Target PPO for CAV Lane-Change Optimization in Mixed Traffic under Dynamic Lane Operations](https://doi.org/10.26599/commtr.2026.9640080) | 2026 | Communications in Transportation Research | — | — | Metadata verified | metadata_api |
-| [EviDARL: Evidence-Centric Dual-Agent Reasoning via Alternating Reinforcement Learning for Multi-Table Question Answering](https://arxiv.org/abs/2611.22310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evidence-Based Credit Assignment for Search-Augmented Language Models](https://arxiv.org/abs/2611.23824) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evidence-based Distributional Alignment for Large Language Models](https://arxiv.org/abs/2603.13305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [evidence-from-labels: training a model to quote its evidence with a reward computed from document labels alone](https://doi.org/10.5281/zenodo.25086953) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Evolutionary System Prompt Learning for Reinforcement Learning in LLMs](https://arxiv.org/abs/2602.14697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EvolveGen: Algorithmic Level Hardware Model Checking Benchmark Generation through Reinforcement Learning](https://arxiv.org/abs/2602.22609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolving Afferent Architectures: Biologically-inspired Models for Damage-Avoidance Learning](https://arxiv.org/abs/2602.04807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolving Demonstration Optimization for Chain-of-Thought Feature Transformation](https://arxiv.org/abs/2603.09987) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evolving LLM-Derived Control Policies for Residential EV Charging and Vehicle-to-Grid Energy Optimization](https://arxiv.org/abs/2602.07275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EvoMem: Self-Evolving Skills for Time-Aware Long Video Memory Agents](https://arxiv.org/abs/2611.25889) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

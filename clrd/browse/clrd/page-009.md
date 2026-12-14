@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Organizing recurrent network dynamics by task-computation to enable continual learning](https://proceedings.neurips.cc/paper_files/paper/2020/hash/a576eafbce762079f7d1f77fca1c5cc2-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| Sharpness-aware minimization for efficiently improving generalization | 2020 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Topology-Preserving Class-Incremental Learning](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/3190_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [What is being transferred in transfer learning?](https://proceedings.neurips.cc/paper_files/paper/2020/hash/0607f4c705595b911a4f3e7a127b44e0-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [A comprehensive, application-oriented study of catastrophic forgetting in DNNs](https://arxiv.org/abs/1905.08101) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |
@@ -202,5 +204,3 @@
 | [&#96;RMM&#96;: RMM: Reinforced Memory Management for Class-Incremental Learning. NeurIPS2021](https://proceedings.neurips.cc/paper/2021/hash/1cbcaa5abbb6b70f378a3a03d0c26386-Abstract.html) | Unknown | NeurIPS | A | A&#42; | Candidate | curated_label |
 | Self-Evolved Dynamic Expansion Model for Task-Free Continual Learning | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
 | Self-Organizing Pathway Expansion for Non-Exemplar Class-Incremental Learning | Unknown | ICCV | A | A&#42; | Candidate | curated_label |
-| SPARK: Spatial-aware Online Incremental Attack Against Visual Tracking | Unknown | ECCV | B | A&#42; | Candidate | curated_label |
-| [Standard CL Benchmark](https://proceedings.neurips.cc/paper/2015/file/250cf8b51c773f3f8dc8b4be867a9a02-Paper.pdf) | Unknown | NeurIPS | A | A&#42; | Candidate | publisher_url_hint |

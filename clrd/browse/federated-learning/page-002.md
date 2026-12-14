@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Architecture Agnostic Federated Learning for Neural Networks](https://proceedings.mlr.press/v162/makhija22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Auditing Privacy Defenses in Federated Learning via Generative Gradient Leakage](https://openaccess.thecvf.com/content/CVPR2022/html/Li_Auditing_Privacy_Defenses_in_Federated_Learning_via_Generative_Gradient_Leakage_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Auto-FedRL: Federated Hyperparameter Optimization for Multi-institutional Medical Image Segmentation](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1129_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Bitwidth Heterogeneous Federated Learning with Progressive Weight Dequantization](https://proceedings.mlr.press/v162/yoon22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -174,6 +175,7 @@
 | [ISAC for AI: A Trade-off Framework Across Data Acquisition and Transfer in Federated Learning](https://doi.org/10.1109/twc.2026.3745990) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Movable-Element Multi-Functional RIS-Assisted Hybrid RSMA-NOMA: A Constrained Hybrid Reinforcement Learning Approach](https://doi.org/10.1109/tcomm.2026.3745136) | 2026 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multi-Model Over-the-Air Federated Learning via Transceiver Beamforming and Device Grouping](https://doi.org/10.1109/twc.2026.3752842) | 2026 | IEEE Transactions on Wireless Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Neural Federated Learning for Livestock Growth Prediction](https://doi.org/10.1109/ijcnn69854.2026.11729121) | 2026 | IJCNN | C | B | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ODIN: A Resource-Aware Control Plane for Open-World Federated Learning in Smart Cities](https://doi.org/10.1145/3801927.3858651) | 2026 | International Middleware Conference | B | — | Metadata verified | metadata_api |
 | [On the Limits of Momentum in Decentralized and Federated Optimization](https://doi.org/10.1007/s10994-026-07204-w) | 2026 | Machine Learning | B | — | Metadata verified | metadata_api |
 | [Pinching Antennas-Assisted Low-Latency Federated Learning Over Multi-User Wireless Networks](https://doi.org/10.1109/tcomm.2026.3726754) | 2026 | IEEE Transactions on Communications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Federated continual learning: A comprehensive survey on lifelong and privacy-preserving learning over distributed and non-stationary data](https://doi.org/10.1016/j.neucom.2026.133929) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Explainable Artificial Intelligence: Roles, Architectures, Evaluation, and Open Challenges](https://doi.org/10.1016/j.eswa.2026.133183) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Federated Reinforcement Learning for Efficient Mobile Crowdsensing under Incomplete Information](https://doi.org/10.1109/jiot.2026.3703076) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Federated Vision Transformer with Adaptive Focal Loss for Medical Image Classification](https://doi.org/10.1016/j.knosys.2026.115474) | 2026 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FedLBW: A Loss-Based Weighting Strategy for Federated Learning on Non-IID Data in Wireless Networks](https://doi.org/10.1016/j.eswa.2025.130487) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

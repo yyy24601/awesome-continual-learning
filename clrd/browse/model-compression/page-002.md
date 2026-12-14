@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On-Policy Distillation for Vision-Language Model Adaptation, an Effective Paradigm on Low-Quality Multimodal Data](https://doi.org/10.1016/j.inffus.2026.104812) | 2027 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [3D Reconstruction and Knowledge Distillation to Improve Multi-View Image Models to Explore Spike Volume Estimation in Wheat](https://arxiv.org/abs/2605.20940) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [4D Radar Perception Algorithms for Autonomous Driving: A Review](https://arxiv.org/abs/2609.19216) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AA-SVD : Anchored and Adaptive SVD for Large Language Model Compression](https://arxiv.org/abs/2604.02119) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Benchmark Study of Neural Network Compression Methods for Hyperspectral Image Classification](https://arxiv.org/abs/2603.04720) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Brief Overview: On-Policy Self-Distillation In Large Language Models](https://arxiv.org/abs/2605.18141) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Case Study on Energy-Efficient Edge AI Crack Segmentation](https://doi.org/10.23919/splitech70133.2026.11685503) | 2026 | 11th International Conference on Smart and Sustainable Technologies (SpliTech) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Compress-Distill: Reasoning Trace Compression for Efficient Knowledge Distillation](https://arxiv.org/abs/2606.05988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compressed LLM Reprogramming for Vision-Aided Beam Prediction in Vehicular Networks](https://arxiv.org/abs/2609.35459) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Compressed-Sensing-Guided, Inference-Aware Structured Reduction for Large Language Models](https://arxiv.org/abs/2604.14156) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compressed Sensing Methods for Memory Reduction in Monte Carlo Simulations](https://doi.org/10.1080/23324309.2026.2628659) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compressing LLMs with MoP: Mixture of Pruners](https://arxiv.org/abs/2602.06127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Compressing What Matters: Neuron Importance Meets Data-Aware Low Rank Approximation for Language Model Compression](https://doi.org/10.1109/access.2026.3653132) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Compression-Aware Fog–Cloud Inference for Smart-City Sensors](https://doi.org/10.65204/djes.v3i4.1000) | 2026 | Dijlah Journal of Engineering Sciences | — | — | Metadata verified | metadata_api |

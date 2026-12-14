@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [BioLM-Score: Language-Prior Conditioned Probabilistic Geometric Potentials for Protein-Ligand Scoring](https://doi.org/10.1093/bioinformatics/btag839) | 2026 | Bioinformatics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CausShield: Sample Reconstruction-Resilient Vertical FL via Causal Representation Learning](https://doi.org/10.1109/tdsc.2026.3733728) | 2026 | IEEE Transactions on Dependable and Secure Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CLIP-Guided Adaptable Self-Supervised Learning for Human-Centric Visual Tasks](https://doi.org/10.1109/tmm.2026.3699038) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Combating Pattern and Content Bias: Adversarial Feature Learning for Generalized AI-Generated Image Detection](https://doi.org/10.1109/tip.2026.3742643) | 2026 | IEEE Transactions on Image Processing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [COVTrack++: Learning Open-Vocabulary Multi-Object Tracking from Continuous Videos via a Synergistic Paradigm](https://doi.org/10.1109/tpami.2026.3728393) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DexViTac: Collecting Human Visuo-Tactile-Kinematic Demonstrations for Contact-Rich Dexterous Manipulation](https://doi.org/10.1109/iros61738.2026.11776801) | 2026 | IROS | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HyperVision: A Channel-Adaptive Ground-Based Hyperspectral Vision Pre-trained Backbone](https://doi.org/10.5244/c.40.76) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Impact Analysis of Speech Representation Learning Models for Acoustic Side-Channel Attack](https://doi.org/10.21437/interspeech.2026-3500) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LEADER: Lightweight End-to-End Attention-Gated Dual Encoder-Decoder Network for Robust Minutiae Extraction](https://doi.org/10.1109/tifs.2026.3746873) | 2026 | IEEE Transactions on Information Forensics and Security | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -17,6 +23,7 @@
 | [muat: portable transformer-based method for tumour classification and representation learning from somatic variants](https://doi.org/10.1093/bioinformatics/btag920) | 2026 | Bioinformatics | A | — | Metadata verified | metadata_api |
 | [MultiLinguahah : A New Unsupervised Multilingual Acoustic Laughter Segmentation Method](https://doi.org/10.21437/interspeech.2026-2352) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [NaviNeRF++: Towards Interpretable 3D Reconstruction Via Unsupervised Disentangled Representation Learning](https://doi.org/10.1109/tpami.2025.3601145) | 2026 | TPAMI | A | — | Metadata verified | metadata_api |
+| [OmniCodec: Low Frame Rate Universal Audio Codec with Semantic-Acoustic Disentanglement](https://doi.org/10.21437/interspeech.2026-494) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Scene Structure Guidance Network: Unfolding Graph Partitioning into Spatial Feature Learning](https://doi.org/10.1007/s11263-026-03159-6) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | metadata_api |
 | [SignFML: Gloss-Free Sign Language Production via Multi-Scale Latent Flow Matching](https://doi.org/10.5244/c.40.25) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [DeFM: Learning Foundation Representations from Depth for Robotics](https://doi.org/10.1109/tro.2026.3749449) | 2027 | IEEE Transactions on Robotics | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -197,10 +204,3 @@
 | [Artificial Intelligence and Symmetries: Learning, Encoding, and Discovering Structure in Physical Data](https://doi.org/10.1142/s0217751x26300085) | 2026 | International Journal of Modern Physics A | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ASAP: Advancing Medical Volumetric Representation Learning with Anatomy-aware Semantically-adaptive Pre-training](https://arxiv.org/abs/2606.00602) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASMa: Asymmetric Spatio-temporal Masking for Skeleton Action Representation Learning](https://arxiv.org/abs/2602.06251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Specialized Importance-Aware Quantum Convolutional Neural Network with Ring-Topology (IA-QCNN) for MGMT Promoter Methylation Prediction in Glioblastoma](https://arxiv.org/abs/2604.22877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Spectral Framework for Closed-Form Relative Density Estimation](https://arxiv.org/abs/2605.10668) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Assessing Multimodal Chronic Wound Embeddings with Expert Triplet Agreement](https://arxiv.org/abs/2603.29376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A state-space-enhanced network with boundary-aware cross-scale attention for liver tumor segmentation from CT images](https://doi.org/10.1186/s12880-026-03143-z) | 2026 | BMC Medical Imaging | — | — | Metadata verified | metadata_api |
-| [A Surface-based Multimodal Framework for Multitask Analysis in Alzheimer&#x27;s Disease](https://arxiv.org/abs/2606.15692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Asymmetric Hierarchical Anchoring for Robust Audio-Visual Cross-Modal Generalization](https://arxiv.org/abs/2602.03570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Asymmetric Multimodal Learning: The Alignment Redundancy Bound and Decomposed JEPAs](https://arxiv.org/abs/2611.16639) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

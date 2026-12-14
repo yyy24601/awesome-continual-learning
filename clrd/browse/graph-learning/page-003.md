@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A GNN-Enhanced Reinforcement Learning Framework for Emergency Communications in ORAN-based Non-Terrestrial Networks](https://arxiv.org/abs/2609.06697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Graph-Based Control Interface for Traffic Signals on Heterogeneous Road Networks](https://arxiv.org/abs/2607.21831) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A graph-based Neural Network surrogate model for accelerating semi-analytical model of galaxy formation and evolution](https://arxiv.org/abs/2604.23147) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Graph Learning Approach for Network-Wide Real-Time Traffic Flow Prediction During Wildfire Evacuations](https://arxiv.org/abs/2611.35566) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Graph Neural Network approach to zero-shot Digital Twins](https://arxiv.org/abs/2607.20535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A graph neural network based chemical mechanism reduction method for combustion applications](https://arxiv.org/abs/2603.22318) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A graph neural network for deep learning-based full event interpretation at FCC-ee](https://arxiv.org/abs/2610.06054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Graph Neural Network for Global Daily Fire Radiative Power Prediction at Medium-Range Lead Times](https://arxiv.org/abs/2610.11022) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Beyond Homophily: Towards Generalized Graph Reconstruction Attack and Defense](https://arxiv.org/abs/2606.08067) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Individual Mimicry: Constructing Human-Like Social network with Graph-Augmented LLM Agents](https://arxiv.org/abs/2605.12512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Message Passing: A Symbolic Alternative for Expressive and Interpretable Graph Learning](https://arxiv.org/abs/2602.16947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Observed Auxiliary Relations: Environment-Conditioned Modeling for Multi-Behavior Recommendation](https://doi.org/10.1145/3799682.3841033) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Beyond Oversquashing: Understanding Signal Propagation in GNNs Via Observables](https://arxiv.org/abs/2605.13383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Parameter Finetuning: Test-Time Representation Refinement for Node Classification](https://arxiv.org/abs/2601.21615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Phenotypic Similarity: Relation Refinement and Selective Population Graph Learning for Multimodal Brain Disorder Diagnosis](https://arxiv.org/abs/2610.30902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond SBDD: Geometric Deep Learning in Polypharmacology and Multi-target Drug Design](https://doi.org/10.1016/j.jpha.2026.101845) | 2026 | Journal of Pharmaceutical Analysis | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

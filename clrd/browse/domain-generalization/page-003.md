@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [By-Construction Numerical Grounding, Artifact-Scoped Verification, and Monotonic Coverage in Multi-Agent Long-Form Report Generation](https://doi.org/10.5281/zenodo.24961124) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [C2F-Thinker: Coarse-to-Fine Reasoning with Hint-Guided Reinforcement Learning for Multimodal Sentiment Analysis](https://arxiv.org/abs/2604.00013) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CAD-Free Learning of Spacecraft Pose Estimators via NeRF-Based Augmentations](https://arxiv.org/abs/2605.19649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Calibration and selective prediction, rather than discrimination, limit cross-database atrial fibrillation detection: a four-database study](https://doi.org/10.1088/1361-6579/aecc91) | 2026 | Physiological Measurement | — | — | Metadata verified | metadata_api |
 | [CamAct: Learning Robotic Manipulation from In-the-Wild Videos via Camera Motion](https://arxiv.org/abs/2611.34257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Coding Agents Build Robust Baselines? A Skill-Based Approach for Automating the Medical Imaging Model-Development Pipeline](https://arxiv.org/abs/2608.23336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Can Domain Generalization be Guaranteed in Small-Sample Learning?](https://arxiv.org/abs/2609.39512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [From Adult Renal Masses to Pediatric Wilms Tumors: Evaluating Cross-Domain Generalization of Kidney Lesion Segmentation on MRI](https://arxiv.org/abs/2610.23568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Articulated Kinematics to Routed Visual Control for Action-Conditioned Surgical Video Generation](https://arxiv.org/abs/2605.08712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Entropy to Epiplexity: Rethinking Information for Computationally Bounded Intelligence](https://arxiv.org/abs/2601.03220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Foresight to Insight: Grounding Robotic Manipulation in Physical Dynamics](https://arxiv.org/abs/2612.09072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Forgeries to Foundation Models: A Systematic Survey of Identity Document Attack and Detection](https://arxiv.org/abs/2607.01442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From General Vision to Reliable Traversability Estimation: Adapting Vision Foundation Models for Unstructured Outdoor Environments](https://arxiv.org/abs/2605.29565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Intuition to Investigation: A Tool-Augmented Reasoning MLLM Framework for Generalizable Face Anti-Spoofing](https://arxiv.org/abs/2603.01038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

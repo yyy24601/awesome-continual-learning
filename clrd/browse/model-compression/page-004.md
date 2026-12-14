@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EL -RAKHAWI INFORMATION-THEORETIC DYNAMIC PRUNING FRAMEWORK (EITDP) A MATHEMATICAL APPROACH TO REAL-TIME NEURAL NETWORK SPARSIFICATION](https://doi.org/10.5281/zenodo.21494910) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Embodied Foundation Models at the Edge: A Survey of Deployment Constraints and Mitigation Strategies](https://arxiv.org/abs/2603.16952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Emergence of Fibrations, Compression, and Symmetry Breaking in Artificial Neural Networks](https://arxiv.org/abs/2609.01768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Emotion Recognition Technology in Human-Computer Interaction Based on Convolutional Neural Networks](https://doi.org/10.70267/cai.v3n9.0106) | 2026 | Computers and Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [Empirical Minimal-Realisation Compression of Deep Neural Networks via Controllability-Observability Tests](https://arxiv.org/abs/2607.05457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empirical Validation of the Golden Topological Optimizer (GTO): Reproducible Benchmarks in Computer Vision and Autoregressive Language Modeling Across Multi-Scale Architectures](https://doi.org/10.5281/zenodo.24431675) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Empowering Compact LLMs with Fusion of Layer-wise Exits for Recommendation](https://arxiv.org/abs/2608.17316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [JetFormer: A Scalable and Efficient Transformer for Jet Tagging from Offline Analysis to FPGA Triggers](https://arxiv.org/abs/2601.17215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Joint Interpretability-Guided Pruning and Near-Optimal Weight Quantisation for Deep Vehicular Channel Estimators](https://arxiv.org/abs/2612.10893) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Joint Structural Pruning and Mixed-Precision Quantization for LLM Compression](https://arxiv.org/abs/2606.07819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JustQuant: You Don&#x27;t Need Smoothing, SVD, or Rotation for 4-Bit Activation Quantization](https://arxiv.org/abs/2609.33601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [JW-VL: A Vision-Language Model for Solar Physics](https://doi.org/10.1088/1674-4527/ae5a5d) | 2026 | Research in Astronomy and Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [K2P: Label-Free Knowledge to Prompt Distillation](https://arxiv.org/abs/2609.38898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [KBSpec: LLM-driven Formal Specification Generation with Evolving Domain Knowledge Base](https://arxiv.org/abs/2606.21339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

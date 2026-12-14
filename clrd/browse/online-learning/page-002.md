@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Stochastic Zeroth-Order Optimization under Strongly Convexity and Lipschitz Hessian: Minimax Sample Complexity](https://proceedings.neurips.cc/paper_files/paper/2024/hash/b444ad72520a5f5c467343be88e352ed-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Strategic Linear Contextual Bandits](https://proceedings.neurips.cc/paper_files/paper/2024/hash/d390199c28b467315b454789b6584f19-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [T4P: Test-Time Training of Trajectory Prediction via Masked Autoencoder and Actor-specific Token Memory](https://openaccess.thecvf.com/content/CVPR2024/html/Park_T4P_Test-Time_Training_of_Trajectory_Prediction_via_Masked_Autoencoder_and_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [The Limits of Differential Privacy in Online Learning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/77fa8253adfc8b33209639f3e9985741-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Tilting the Odds at the Lottery: the Interplay of Overparameterisation and Curricula in Neural Networks](https://proceedings.mlr.press/v235/mannelli24a.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -68,6 +70,7 @@
 | [Online Learning Extreme Learning Machine with Low-Complexity Predictive Plasticity Rule and FPGA Implementation](https://doi.org/10.1016/j.neucom.2026.135019) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Automatic Mind Wandering Detection in Educational Settings: A Systematic Review and Multimodal Benchmarking](https://doi.org/10.1016/j.compedu.2026.105781) | 2027 | Computers &amp;amp; Education | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Policy Adaptation for Voltage Control Under Unknown Topology Changes](https://doi.org/10.1016/j.epsr.2026.113622) | 2027 | Electric Power Systems Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Numerical Approach for On-the-Fly Active Flow Control via Flow Map Learning Method](https://doi.org/10.1016/j.jcp.2026.115567) | 2027 | Journal of Computational Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Self-Supervised Online Robot-Agnostic Traversability Estimation for Open-World Environments](https://doi.org/10.1109/lra.2026.3753831) | 2027 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ABC: Advantage-Based Control Variates for Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2609.36058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Benchmark Suite for Online Learning of Non-Stationary User Preferences in Recommender Systems](https://arxiv.org/abs/2612.10421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Confidence-driven lightweight adaptive online deep learning for IoT intrusion detection](https://doi.org/10.1007/s44595-026-00001-9) | 2026 | Discover Telecommunications | — | — | Metadata verified | metadata_api |
 | [Conformal Prediction Algorithms for Time Series Forecasting: Methods and Benchmarking](https://arxiv.org/abs/2601.18509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conic-Lifting for Learning-rate-free Convex Optimization](https://arxiv.org/abs/2610.39531) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constrained Gradient Equilibrium: Approachability under Locally Constrained Adversaries](https://arxiv.org/abs/2610.33985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constrained Hyperparameter Optimization for Streaming Data](https://arxiv.org/abs/2608.24712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constrained Online Learning with Noisy Constraint Values](https://arxiv.org/abs/2609.06921) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

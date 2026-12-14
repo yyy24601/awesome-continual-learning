@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Game-Theoretic Decision Framework for Optimal Selection of Coordination Detection Methods in Multi-UAV Fleet Operations](https://arxiv.org/abs/2606.02383) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agentic Discovery of Cryomicroneedle Formulations](https://arxiv.org/abs/2605.19677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Goal-Oriented Networking Approach for Intelligent IoT Service Deployment](https://arxiv.org/abs/2605.28502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Hierarchical Importance-Guided Multi-objective Evolutionary Framework for Deep Neural Network Pruning](https://doi.org/10.1016/j.cor.2026.107602) | 2026 | Computers &amp;amp; Operations Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Exergoeconomic multi-objective optimization of a geothermal steam–organic Rankine cascade hybridized with wind power for combined electricity and hydrogen production via PEM electrolysis](https://doi.org/10.17632/c5gbm2pykp) | 2026 | Mendeley Data | — | — | Metadata verified | metadata_api |
 | [Experimental Realization of Optimized Ternary Mirror Coatings](https://arxiv.org/abs/2601.17886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ExpertVerse: A General-Purpose Benchmark for Expert-Level Reasoning in Knowledge-Intensive Visual Synthesis](https://arxiv.org/abs/2607.19341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explainable Model Routing for Agentic Workflows](https://arxiv.org/abs/2604.03527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

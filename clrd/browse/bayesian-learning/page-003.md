@@ -54,7 +54,7 @@
 | [MUNI: Multimodal Unified Latent Diffusion for Coherent Any-to-Any Generation](https://arxiv.org/abs/2606.16408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mutual Information Collapse Explains Disentanglement Failure in $β$-VAEs](https://arxiv.org/abs/2602.09277) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nearest-Neighbor Non-Gaussian Processes for Geostatistical Modeling](https://arxiv.org/abs/2608.22422) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Aided Kalman Filtering for UAV State Estimation in Degraded Sensing Environments](https://arxiv.org/abs/2604.28107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Aided Kalman Filtering for UAV State Estimation in Degraded Sensing Environments](https://doi.org/10.1109/cai68641.2026.11536540) | 2026 | IEEE Conference on Artificial Intelligence (CAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neural Feature Governance: Extending Atom Prevalence](https://arxiv.org/abs/2607.21671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Manifolds as Crystallized Embeddings: A Synthesis of the Free Energy Principle, Generalized Synchronization, and Hebbian Plasticity](https://arxiv.org/abs/2605.04200) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Network Representation of Generalized Parton Distributions (NNGPD)](https://arxiv.org/abs/2610.23390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

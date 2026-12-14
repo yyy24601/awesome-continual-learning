@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adversarial Robust Memory-Based Continual Learner](https://openaccess.thecvf.com/content/ICCV2025/html/Mi_Adversarial_Robust_Memory-Based_Continual_Learner_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [A Generative Adaptive Replay Continual Learning Model for Temporal Knowledge Graph Reasoning](https://arxiv.org/abs/2506.04083) | 2025 | ACL | A | A&#42; | Metadata verified | curated_label |
 | [ALLaM: Large Language Models for Arabic and English](https://proceedings.iclr.cc/paper_files/paper/2025/hash/54c15a3033686e7999aecd2740c5a7c4-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [AnaCP: Toward Upper-Bound Continual Learning via Analytic Contrastive Projection](https://proceedings.neurips.cc/paper_files/paper/2025/hash/699b19e638a086ed3a6d1710c5aea504-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [AnalyticKWS: Towards Exemplar-Free Analytic Class Incremental Learning for Small-footprint Keyword Spotting](https://doi.org/10.18653/v1/2025.findings-acl.728) | 2025 | ACL | A | A&#42; | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Retrieval Head Mechanistically Explains Long-Context Factuality](https://proceedings.iclr.cc/paper_files/paper/2025/hash/9b77f07301b1ef1fe810aae96c12cb7b-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Revisiting Pool-based Prompt Learning for Few-shot Class-incremental Learning](https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_Revisiting_Pool-based_Prompt_Learning_for_Few-shot_Class-incremental_Learning_ICCV_2025_paper.html) | 2025 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [RobIA: Robust Instance-aware Continual Test-time Adaptation for Deep Stereo](https://proceedings.neurips.cc/paper_files/paper/2025/hash/4241fec6e94221526b0a9b24828bb774-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Robot-R1: Reinforcement Learning for Enhanced Embodied Reasoning in Robotics](https://proceedings.neurips.cc/paper_files/paper/2025/hash/ec46d737282bb408e642ed883a145c40-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [SciLitLLM: How to Adapt LLMs for Scientific Literature Understanding](https://proceedings.iclr.cc/paper_files/paper/2025/hash/8cb240de90aa20207db944c6c88a7cc0-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

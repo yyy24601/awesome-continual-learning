@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Foresight to Insight: Grounding Robotic Manipulation in Physical Dynamics](https://arxiv.org/abs/2612.09072) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Forgeries to Foundation Models: A Systematic Survey of Identity Document Attack and Detection](https://arxiv.org/abs/2607.01442) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From General Vision to Reliable Traversability Estimation: Adapting Vision Foundation Models for Unstructured Outdoor Environments](https://arxiv.org/abs/2605.29565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Intuition to Investigation: A Tool-Augmented Reasoning MLLM Framework for Generalizable Face Anti-Spoofing](https://arxiv.org/abs/2603.01038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Rebound to Remedy: Understanding and Mitigating Reward Hacking via Representation Engineering](https://arxiv.org/abs/2604.01476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Stochastic to Stable: Rank Stability and Structural Sufficiency in AI Visibility Measurement](https://arxiv.org/abs/2607.10341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Subspaces to Manifolds: Local Range-Null Decompositions for Domain Generalization](https://arxiv.org/abs/2612.01445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -174,12 +178,11 @@
 | [MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning](https://arxiv.org/abs/2611.41423) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Muses: Designing, Composing, Generating Nonexistent Fantasy 3D Creatures without Training](https://arxiv.org/abs/2601.03256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MVOFormer: Flow-Semantic Transformer for Robust Monocular Visual Odometry](https://doi.org/10.1109/lra.2026.3707361) | 2026 | IEEE Robotics and Automation Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [NADI 2026: The Second Multidialectal Arabic Speech Processing Shared Task](https://arxiv.org/abs/2609.27086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NADI 2026: The Second Multidialectal Arabic Speech Processing Shared Task](https://doi.org/10.18653/2026.arabicnlp-sharedtasks.1) | 2026 | Proceedings of The Fourth Arabic Natural Language Processing Conference: Shared Tasks | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Need for Speed: Zero-Shot Depth Completion with Single-Step Diffusion](https://arxiv.org/abs/2603.10584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeighborDiv: Training-free Zero-shot Generalist Graph Anomaly Detection via Neighbor Diversity](https://arxiv.org/abs/2605.20879) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Certificate Pricing for Combinatorial Optimization Problems](https://arxiv.org/abs/2607.01185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NeuralMUSIC: A Hybrid Neural-Subspace Framework for Robot Sound Source Localization](https://arxiv.org/abs/2606.18664) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural operator preconditioning from mixed dataset for the Helmholtz equations: Application to transcranial ultrasound](https://arxiv.org/abs/2607.16906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural-POD: A Plug-and-Play Neural Operator Framework for Infinite-Dimensional Functional Nonlinear Proper Orthogonal Decomposition](https://arxiv.org/abs/2602.15632) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Spline Flow Diffeomorphisms for Pullback Finite Element Methods on Complex Domains](https://arxiv.org/abs/2610.19092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -189,8 +192,7 @@
 | [Neuron-Aware Data Selection for Annotation-Free LLM Self-Distillation](https://arxiv.org/abs/2607.02460) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neuro-symbolic AI for Predictive Maintenance (PdM) -- review and recommendations](https://arxiv.org/abs/2602.00731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nonlinear Representation Learning in Deep Generative Models for Out-of-distribution Generation](https://arxiv.org/abs/2611.41411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nothing from Something: Can a Language Model Discover 0?](https://doi.org/10.32470/vp0ddtg) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Not Just What&#x27;s There: Enabling CLIP to Comprehend Negated Visual Descriptions Without Fine-tuning](https://arxiv.org/abs/2602.21035) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Nothing from Something: Can a Language Model Discover 0?](https://doi.org/10.32470/vp0ddtg) | 2026 | Proceedings of Cognitive Computational Neuroscience | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [NVAITC AI Scientist: A Governed End-to-End Research System -- A Hypertension GWAS Case Study](https://arxiv.org/abs/2607.11084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OASIS: Observation-Action Space Alignment via SE(3) Trajectory Prediction for Robotic Manipulation](https://arxiv.org/abs/2605.25829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OccAny: Generalized Unconstrained Urban 3D Occupancy](https://arxiv.org/abs/2603.23502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +201,6 @@
 | [OmniVaT: Single Domain Generalization for Multimodal Visual-Tactile Learning](https://arxiv.org/abs/2601.00352) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OneFocus: Enabling Real-World X-ray Security Screening with a Unified Vision-Language Model](https://arxiv.org/abs/2606.15663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One for All: A Non-Linear Transformer can Enable Cross-Domain Generalization for In-Context Reinforcement Learning](https://arxiv.org/abs/2605.09727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [One scale to rule them all: interpretable multi-scale Deep Learning for predicting cell survival after proton and carbon ion irradiation](https://arxiv.org/abs/2601.15106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [One scale to rule them all: interpretable multi-scale Deep Learning for predicting cell survival after proton and carbon ion irradiation](https://doi.org/10.3389/frai.2026.1807677) | 2026 | Frontiers in Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live IOS Apps](https://arxiv.org/abs/2610.39264) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On the Effectiveness of Adaptation Strategies for VLM-Based Federated Learning in Remote Sensing](https://doi.org/10.1117/12.3116724) | 2026 | Artificial Intelligence and Image and Signal Processing for Remote Sensing XXXII | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [On the Generalization Gap in LLM Planning: Tests and Verifier-Reward RL](https://arxiv.org/abs/2601.14456) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the post-hoc Evaluation of PDE Discovery: A Multifaceted Challenge of Scientific Advancement](https://arxiv.org/abs/2607.23753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

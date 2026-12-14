@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Inference for Newton Methods with Accelerated Sketch-and-Project via Random Scaling](https://arxiv.org/abs/2609.12421) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference Theory for Functional Covariance Structure Across Sampling Regimes](https://arxiv.org/abs/2611.41049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Geometric First-Passage Monitoring of Distributional Stability in Stochastic Systems](https://arxiv.org/abs/2604.24083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Information-Theoretic Bounds for Sparse Covariance Estimation in the Vertical-Split Distributed Model](https://arxiv.org/abs/2606.07124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -42,7 +43,6 @@
 | [Morpho-Spectral Projection Analysis (MSPA) for Plant Spectroscopy](https://arxiv.org/abs/2611.24599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Multivariate Functional Principal Component Analysis for Mixed-Type mHealth Data: An Application to Mood Disorders](https://arxiv.org/abs/2603.11385) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Network-informed minimum-variance portfolio optimization: Evidence from China&#x27;s A-share market](https://doi.org/10.1016/j.iref.2026.106154) | 2026 | International Review of Economics &amp; Finance | — | — | Metadata verified | metadata_api |
-| [Neural Network-Based Time-Frequency-Bin-Wise Linear Combination of Beamformers for Underdetermined Target Source Extraction](https://arxiv.org/abs/2603.15288) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nonlinear Joint State and Noise Estimation under Packet Dropouts and Additive Measurement Corruption](https://arxiv.org/abs/2611.21045) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nonparametric covariance estimation with bias correction for spatial lattice processes](https://arxiv.org/abs/2610.11860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Null-Calibrated Cycle Consistency of Cross-Human and Brain–AI Representation Alignment and Few-Shot Inductive Calibration](https://doi.org/10.5281/zenodo.24972211) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -55,7 +55,7 @@
 | [Online Expectile Regression and Heteroscedasticity Detection via Weight Substitution](https://arxiv.org/abs/2612.08087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Segmented Beamforming via Dynamic Programming](https://arxiv.org/abs/2605.08554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Statistical Inference for Derivative-Free Constrained Stochastic Optimization](https://arxiv.org/abs/2611.31687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On sample complexity for covariance estimation via the unadjusted Langevin algorithm](https://arxiv.org/abs/2601.21717) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On sample complexity for covariance estimation via the unadjusted Langevin algorithm](https://doi.org/10.1007/s42081-026-00382-w) | 2026 | Japanese Journal of Statistics and Data Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [On the Curse of Dimensionality in Private Sparse Covariance Estimation and PCA](https://arxiv.org/abs/2606.21951) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Opal.jl: a comprehensive, composable framework for data assimilation in Julia](https://arxiv.org/abs/2608.24265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimal Covariance Estimates for Schrödinger Semigroups with White Noise in $d=1,2$](https://arxiv.org/abs/2607.17393) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

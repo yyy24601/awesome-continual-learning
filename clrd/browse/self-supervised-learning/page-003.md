@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unsupervised pretraining transfers well across languages](https://doi.org/10.1109/icassp40776.2020.9054548) | 2020 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Boosting Point-supervised Temporal Action Localization via Text Refinement and Alignment](https://doi.org/10.1016/j.eswa.2026.134333) | 2027 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CAMEL-CLIP: Channel-aware Multimodal Electroencephalography-text Alignment for Generalizable Brain Foundation Models](https://doi.org/10.1016/j.neucom.2026.135900) | 2027 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [CF-JEPA: Mask-free forward prediction with asymmetric encoder utilization for time-series representation learning](https://doi.org/10.1016/j.knosys.2026.117305) | 2027 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Masked Generative-Contrastive Representation Learning for Cross-Dataset EEG-Based Emotion Recognition](https://doi.org/10.1016/j.neucom.2026.135030) | 2027 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Novel Contrastive Loss for Zero-Day Network Intrusion Detection](https://doi.org/10.1109/tnsm.2026.3652529) | 2026 | IEEE Transactions on Network and Service Management | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Beyond Sparse Supervision: Diffusion-Guided Learning for Few-Shot Graph Fraud Detection](https://doi.org/10.1016/j.neucom.2026.134570) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CMHANet: A Cross-Modal Hybrid Attention Network for Point Cloud Registration](https://doi.org/10.1016/j.neucom.2026.133318) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Contrastive Adapter Training and Consensus Knowledge Distillation for Multi-Source-Free Domain Adaptation in Skin Cancer Diagnosis](https://doi.org/10.1016/j.artmed.2026.103465) | 2026 | Artificial Intelligence in Medicine | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -198,9 +204,3 @@
 | [Bekko Embedding: Parameter-Efficient Multilingual Retrieval with Ultra-Compact Encoders](https://arxiv.org/abs/2607.25180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Below-ground Fungal Biodiversity Can be Monitored Using Self-Supervised Learning Satellite Features](https://arxiv.org/abs/2604.09818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BenchHAR: Benchmarking Self-Supervised Learning for Generalizable Sensor-based Activity Recognition](https://arxiv.org/abs/2605.08296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Adult Addressee Classification Across Child- and Adult-Directed Speech Datasets](https://arxiv.org/abs/2610.10240) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Graph Self-Supervised Learning for Node-Level Tasks: Insights and a Strong Baseline](https://arxiv.org/abs/2612.02140) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Positional Encoding Strategies for Transformer-Based EEG Foundation Models](https://arxiv.org/abs/2605.29754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking Self-Supervised Models for Cardiac Ultrasound View Classification](https://arxiv.org/abs/2602.15339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Benchmarking transferability of SSL pretraining to same and different modality segmentation tasks](https://arxiv.org/abs/2605.18491) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BenthicDINO: Physics-Informed Self-Distillation for View-Invariant Side-Scan Sonar Representations](https://arxiv.org/abs/2608.23215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
