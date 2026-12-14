@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Images to Decisions: Assistive Computer Vision for Non-Metallic Content Estimation in Scrap Metal](https://arxiv.org/abs/2602.07062) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Monolingual to Multilingual: Evaluating Mamba for ASR in South African Languages](https://arxiv.org/abs/2607.01502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Shots to Rallies to Sets: Hierarchy-Aligned Multi-Task Learning for Next-Shot Prediction in Racket Sports](https://arxiv.org/abs/2611.15529) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Sparse Decisions to Dense Reasoning: A Multi-attribute Trajectory Paradigm for Multimodal Moderation](https://arxiv.org/abs/2602.02536) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -51,13 +52,12 @@
 | [Leakage-Robust Evaluation and Data-Scale Sensitivity of Attention-Enhanced Multi-Task Learning for Joint Fault Diagnosis and Remaining Useful Life Estimation](https://arxiv.org/abs/2607.16493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Latent Reasoning Traces for Scalar Reward Models End-to-End](https://arxiv.org/abs/2607.29185) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Pareto Stationary Fronts via Single-Pass Backpropagation](https://arxiv.org/abs/2610.06397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Perceptual Representations for Gaming NR-VQA with Multi-Task FR Signals](https://arxiv.org/abs/2602.11903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Perceptual Representations for Gaming NR-VQA with Multi-Task FR Signals](https://doi.org/10.1109/icip61757.2026.11630255) | 2026 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Semantic and Co-engagement Aware Embedding for Item-to-Item Recommendation](https://arxiv.org/abs/2612.10396) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Unified Video and Image Representation for Video Face Forgery Detection](https://arxiv.org/abs/2608.13064) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LEIQ-Assessor: Multi-dimensional Quality Assessment of Low-light Enhanced Images via Multi-task Learning](https://arxiv.org/abs/2606.29752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [LEIQ-Assessor: Multi-dimensional Quality Assessment of Low-light Enhanced Images via Multi-task Learning](https://doi.org/10.1109/qomex69967.2026.11618385) | 2026 | 18th International Conference on Quality of Multimedia Experience (QoMEX) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Leveraging Dale&#x27;s Principle as an Inductive Bias in Recurrent Neural Networks](https://arxiv.org/abs/2610.34052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Gradient Reversal Loss and Multitask Learning for Datasets-Aware Audio Deepfake Detection](https://doi.org/10.21437/spsc.2026-22) | 2026 | 6th Symposium on Security and Privacy in Speech Communication joined with the VoicePrivacy  Challenge | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Leveraging Turn-taking Dynamics for Intent Recognition in Multi-party Conversations](https://arxiv.org/abs/2608.28926) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Listening to the Crowd: A Tri-View Hybrid Model of User Credibility, Stance, and Emotion for Early Detection of Arabic Rumors](https://doi.org/10.3390/electronics15235751) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [LLaVA-Assessor: Building the Foundation LMM For Visual Quality Assessment](https://arxiv.org/abs/2609.26205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM Benchmarking via Representation Multi-task Learning](https://arxiv.org/abs/2610.05613) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

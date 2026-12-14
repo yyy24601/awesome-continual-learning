@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Graph Cascades: Contagion-Based Mesoscopic Rewiring for Structure-Aware Graph Machine Learning](https://arxiv.org/abs/2606.05046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Classification via Network Usable Information: From Representation Evaluation to Structure Selection](https://arxiv.org/abs/2607.03587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph Computation Meets Circuit Algebra: A Task-Aligned Analysis of Graph Neural Networks for Electronic Design Automation](https://arxiv.org/abs/2605.08291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Conditioned Mixture of Graph Neural Network Experts for Traffic Forecasting](https://doi.org/10.1109/mdm71479.2026.00037) | 2026 | 27th IEEE International Conference on Mobile Data Management (MDM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Graph Convolutional Attention: A Spectral Perspective on Graph Denoising and Diffusion](https://arxiv.org/abs/2607.06546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraphDDR: Divide-Distill-Route Framework for Large-Scale Graphs](https://arxiv.org/abs/2612.05204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-dependent pooling: adaptive granularity in hierarchical graph neural networks](https://arxiv.org/abs/2610.33623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraphDLG: Exploring Deep Leakage from Gradients in Federated Graph Learning](https://arxiv.org/abs/2601.19745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GraphECG: A Physically Grounded, Electrode-Based Representation for Electrocardiogram Learning](https://arxiv.org/abs/2612.16343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Edit Distance Formulation for the Vehicle Routing Problem: Theory and Analysis](https://doi.org/10.1109/access.2026.3713601) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GraphFAS: A Distributed System for Automated Graph Feature Generation and Selection in Industrial Transaction Networks](https://doi.org/10.1145/3799682.3840143) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Graph Hierarchical Recurrence for Long-Range Generalization](https://arxiv.org/abs/2605.18387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Implicit Virtual Leader: Decentralized Vision-Only Relative Pose Estimation for Multi-Robot Formations](https://arxiv.org/abs/2607.15708) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved large-scale graph learning through ridge spectral sparsification](https://arxiv.org/abs/2604.20078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improved Learning of Molecular Energetics Through an Electron-Wise Joint Charge Density and Energy Objective](https://arxiv.org/abs/2609.32858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving and Learning to Guide Heuristics for 2-Edge-Connectivity Augmentation: Efficient, Lightweight, and Generalizable](https://doi.org/10.1109/access.2026.3758417) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Improving fine-grained expressivity of graph neural networks](https://arxiv.org/abs/2611.20020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Human-Robot Teamwork in Urban Search and Rescue Through Episodic Memory of Prior Collaboration](https://doi.org/10.1109/ro-man72286.2026.11714607) | 2026 | IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Improving LLM Final Representations with Inter-Layer Geometry](https://arxiv.org/abs/2603.22665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Improving Sensitivity to Rare Processes at the LHC with Geodesic-Aware Graph Neural Networks](https://arxiv.org/abs/2611.24091) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Including Node Textual Metadata in Laplacian-constrained Gaussian Graphical Models](https://arxiv.org/abs/2602.15920) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [In-Context Residual Calibration for Uncertainty Quantification of Energy Time Series over Graphs](https://arxiv.org/abs/2606.31804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incorporating Deep Learning Design in Database Queries](https://arxiv.org/abs/2605.24207) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incorporating Inelasticity Reconstruction into Neutrino Mass Ordering Studies with IceCube](https://arxiv.org/abs/2604.23055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

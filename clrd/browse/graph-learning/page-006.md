@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FairProp: Fair Node Representation Learning via Differentiable Propagation Layers](https://arxiv.org/abs/2610.06484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Faithful, Sufficient and Understandable: Rethinking Graph Counterfactual Explanations via Discrete Diffusion Inversion](https://arxiv.org/abs/2608.12083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fake News Detection in Social Media Using Graph Neural Networks and Reinforcement Learning](https://doi.org/10.20944/preprints202612.1072.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
+| [FAME: Forecasting Academic Impact via Continuous-Time Manifold Evolution](https://arxiv.org/abs/2605.07208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FASE : A Fairness-Aware Spatiotemporal Event Graph Framework for Predictive Policing](https://arxiv.org/abs/2604.18644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FAST: A Holistic Framework for Optimizing Memory-I/O, Computation, and Sampling in Temporal GNN Training](https://doi.org/10.1145/3832810.3832847) | 2026 | Proceedings of the 55th International Conference on Parallel Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Fast and Consistent Structure Learning in Graphical Models via Approximate Cross-Validation](https://arxiv.org/abs/2611.30822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast contracted Clebsch--Gordan tensor products for equivariant graph neural networks](https://doi.org/10.1088/2632-2153/aec40f) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Fast, Data-driven Congestion Management using Phase-shifting Transformers](https://arxiv.org/abs/2612.08029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fast Tri-Hybrid Beamforming via Deep Unfolding](https://doi.org/10.1109/tsp.2026.3739679) | 2026 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Feasible but Not Safe: Constraint Violations and Report-Channel Attacks in Learned Cell-Free ISAC Association](https://doi.org/10.1145/3842433.3843753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FEAST: Fully Connected Expressive Attention for Spatial Transcriptomics](https://arxiv.org/abs/2603.25247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Graph-Based Recognition of Simulated Train-Driver States From Facial and Upper-Body Keypoints](https://arxiv.org/abs/2610.07083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Based RL for Sequential Rendezvous Planning with Multiple Patrolling USVs](https://arxiv.org/abs/2611.12205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphBEAT: Graph-based Bucketized Event Aggregation Over Time for Early Risk Stratification of Gastrointestinal Cancers](https://arxiv.org/abs/2610.22014) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Cascades: Contagion-Based Mesoscopic Rewiring for Structure-Aware Graph Machine Learning](https://arxiv.org/abs/2606.05046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Classification via Network Usable Information: From Representation Evaluation to Structure Selection](https://arxiv.org/abs/2607.03587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph Computation Meets Circuit Algebra: A Task-Aligned Analysis of Graph Neural Networks for Electronic Design Automation](https://arxiv.org/abs/2605.08291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph-Conditioned Mixture of Graph Neural Network Experts for Traffic Forecasting](https://doi.org/10.1109/mdm71479.2026.00037) | 2026 | 27th IEEE International Conference on Mobile Data Management (MDM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Graph Convolutional Attention: A Spectral Perspective on Graph Denoising and Diffusion](https://arxiv.org/abs/2607.06546) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraphDDR: Divide-Distill-Route Framework for Large-Scale Graphs](https://arxiv.org/abs/2612.05204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Graph-dependent pooling: adaptive granularity in hierarchical graph neural networks](https://arxiv.org/abs/2610.33623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraphDLG: Exploring Deep Leakage from Gradients in Federated Graph Learning](https://arxiv.org/abs/2601.19745) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GraphECG: A Physically Grounded, Electrode-Based Representation for Electrocardiogram Learning](https://arxiv.org/abs/2612.16343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

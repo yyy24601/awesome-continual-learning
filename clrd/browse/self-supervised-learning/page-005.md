@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Cross-Path Sub-Hierarchy Decoding with Negative Supervision for Hierarchical Text Classification](https://arxiv.org/abs/2612.16435) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Cross-Scale Latent Predictive Pretraining for Whole-Slide Images](https://arxiv.org/abs/2611.35136) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Scale Pretraining: Enhancing Self-Supervised Learning for Low-Resolution Satellite Imagery for Semantic Segmentation](https://doi.org/10.1109/igarss60577.2026.11730989) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Cross-Sectional Asset Retrieval via Future-Aligned Soft Contrastive Learning](https://arxiv.org/abs/2602.10711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Slice Knowledge Transfer via Masked Multi-Modal Heterogeneous Graph Contrastive Learning for Spatial Gene Expression Inference](https://arxiv.org/abs/2603.22821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-species representation learning aligns mouse and human neural dynamics and tracks clinical drug efficacy](https://arxiv.org/abs/2610.11222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Subject EEG Emotion Recognition Based on Temporal Asynchronous Alignment Contrastive Learning](https://arxiv.org/abs/2605.22379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cross-Subject Generalization for EEG Decoding: A Survey of Deep Learning Methods](https://doi.org/10.1088/2516-1091/ae65f0) | 2026 | Progress in Biomedical Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Subject Generalization in Decoding Perceived Speech from Non-Invasive Brain Recordings](https://arxiv.org/abs/2608.22420) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-subject Muscle Fatigue Detection via Adversarial and Supervised Contrastive Learning with Inception-Attention Network](https://doi.org/10.1109/icarm69740.2026.11774675) | 2026 | International Conference on Advanced Robotics and Mechatronics (ICARM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Cross-Temperature Defect Identification in Atomistic Simulations via Multi-Level Domain Alignment](https://arxiv.org/abs/2608.22074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [FATE: Frame-Level Audio-Visual Temporal Embedding](https://arxiv.org/abs/2608.01310) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FeaTok: Feature-Loss Tokenization for Image Generation](https://arxiv.org/abs/2610.22060) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature-level Site Leakage Reduction for Cross-Hospital Chest X-ray Transfer via Self-Supervised Learning](https://arxiv.org/abs/2604.00263) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Feature Lottery? A Bifurcation Theory of Concept Emergence](https://arxiv.org/abs/2605.24057) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedCRF: A Federated Cross-domain Recommendation Method with Semantic-driven Deep Knowledge Fusion](https://doi.org/10.1016/j.ipm.2026.104827) | 2026 | Information Processing &amp;amp; Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Federated Learning and Unlearning for Recommendation with Personalized Data Sharing](https://arxiv.org/abs/2603.11610) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedKDX: Federated Learning with Negative Knowledge Distillation for Enhanced Healthcare AI Systems](https://arxiv.org/abs/2601.04587) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedRio: Personalized Federated Social Bot Detection via Cooperative Reinforced Contrastive Adversarial Distillation](https://arxiv.org/abs/2604.10678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FetSelect: Task-Specific Architectures and Self-Supervised Learning for Automated Fetal Ultrasound Frame Selection](https://arxiv.org/abs/2606.22487) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-shot learning for security bug report identification](https://arxiv.org/abs/2601.02971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Few-Shot Open-Set Hyperspectral Pixel-Wise Classification with Spatial Aware Label Propagation](https://doi.org/10.1109/jstars.2026.3732597) | 2026 | IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

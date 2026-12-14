@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MiLorE-SSL: Scaling Multilingual Capabilities in Self-Supervised Models without Forgetting](https://doi.org/10.1109/icassp55912.2026.11461310) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [MoTiC: Momentum Tightness and Contrast for Few-Shot Class-Incremental Learning](https://doi.org/10.1016/j.patcog.2025.112753) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Open-world Point Cloud Semantic Segmentation: A Human-in-the-loop Framework](https://doi.org/10.1109/tcsvt.2025.3596238) | 2026 | IEEE Transactions on Circuits and Systems for Video Technology | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SONAR: Self-Distilled Continual Pre-training for Domain Adaptive Audio Representation](https://doi.org/10.1109/icassp55912.2026.11465067) | 2026 | ICASSP | B | — | Metadata verified | curated_label |
+| [SSVD-O: Parameter-Efficient Fine-Tuning with Structured SVD for Speech Recognition](https://doi.org/10.1109/icassp55912.2026.11462142) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Understanding Textual Capability Degradation in Speech LLMs via Parameter Importance Analysis](https://doi.org/10.1109/icassp55912.2026.11461684) | 2026 | ICASSP | B | — | Metadata verified | metadata_api |
 | [Confusion distillation for Continual Self-Supervised Learning](https://www.sciencedirect.com/science/article/pii/S0031320326010368) | 2026 | Pattern Recognition | B | — | Candidate | curated_label |
 | [Lamer-SSL: Layer-aware Mixture of LoRA Experts for Continual Multilingual Expansion of Self-supervised Models without Forgetting](https://ieeexplore.ieee.org/document/11460741) | 2026 | ICASSP | B | — | Candidate | curated_label |
@@ -199,8 +204,3 @@
 | [AcePlayer: A Generalist 3D Game Player via Action-Conditioned Embedding Prediction of Scene Dynamics](https://arxiv.org/abs/2612.11122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Ace-Skill: Bootstrapping Multimodal Agents with Prioritized and Clustered Evolution](https://arxiv.org/abs/2605.08887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [ACIL: Active Class Incremental Learning for Image Classification](https://arxiv.org/abs/2602.04252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ACLArena: Agent Continue Learning in Multi-stage Post-training](https://arxiv.org/abs/2609.23989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [AC-MASAC: An Attentive Curriculum Learning Framework for Heterogeneous UAV Swarm Coordination](https://arxiv.org/abs/2602.11735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Comparative Empirical Study of Catastrophic Forgetting Mitigation in Sequential Task Adaptation for Continual Natural Language Processing Systems](https://arxiv.org/abs/2603.18641) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [A Continual Learning Framework for Adaptive Control of Modular Soft Robots](https://arxiv.org/abs/2607.06740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [ACORN-IDS: Adaptive Continual Novelty Detection for Intrusion Detection Systems](https://arxiv.org/abs/2602.07291) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

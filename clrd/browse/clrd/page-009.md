@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Continual learning by asymmetric loss approximation with single-side overestimation](https://arxiv.org/abs/1908.02984) | 2019 | ICCV | A | A&#42; | Metadata verified | curated_label |
+| [Continual learning with adaptive weights (claw)](https://arxiv.org/abs/1911.09514) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Continual learning with hypernetworks](https://arxiv.org/abs/1906.00695) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |
+| [Continual Unsupervised Representation Learning](https://proceedings.neurips.cc/paper_files/paper/2019/hash/861578d797aeb0634f77aff3f488cca2-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Convolution with even-sized kernels and symmetric padding](https://proceedings.neurips.cc/paper_files/paper/2019/hash/2afe4567e1bf64d32a5527244d104cea-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Deep Online Learning via Meta-Learning: Continual Adaptation for Model-Based RL](https://arxiv.org/abs/1812.07671) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Efficient Forward Architecture Search](https://proceedings.neurips.cc/paper_files/paper/2019/hash/6c468ec5a41d65815de23ec1d08d7951-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | [&#96;WA&#96;: Maintaining Discrimination and Fairness in Class Incremental Learning. CVPR2020](https://arxiv.org/abs/1911.07053) | Unknown | CVPR | A | A&#42; | Conflict | curated_label |
 | [Adapting Text LLMs to Speech via Multimodal Depth Up-Scaling](https://doi.org/10.21437/interspeech.2026-2099) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Alleviating Regional Shortcuts for Few-Shot Class-Incremental Learning](https://doi.org/10.1109/tmm.2026.3727872) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Multihead Continual Learning Framework for Fine-Grained Fashion Image Retrieval with Contrastive Learning and Exponential Moving Average Distillation](https://doi.org/10.1109/tmm.2026.3685542) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Stationary (and Therefore Compatible) Representation is All You Need](https://doi.org/10.1109/tpami.2026.3692279) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CLARE: Scalable Class-Incremental Continual Learning via a Sparsity-Based Framework](https://doi.org/10.5244/c.40.87) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [&#91;CLS&#93; and &#91;EOS&#93; Tokens are not Enough for CLIP-based Class-Incremental Learning](https://doi.org/10.1109/tmm.2026.3755578) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

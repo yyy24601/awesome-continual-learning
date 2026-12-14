@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bridging the Gap between Continual Learning and Test-Time Adaptation with Domain Preview](https://arxiv.org/abs/2611.29905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Bridging the Gap: Enabling Soft Actor Critic for High Performance Legged Locomotion](https://arxiv.org/abs/2605.24975) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Bring Back Language to Actions: Restoring VLM capabilities in VLA Models via Parameter Merging](https://arxiv.org/abs/2611.18891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Building Telecom Language Models with RSOD: Domain Data, Specialist Post-Training, Memory-Conscious Distillation, and Networking Evaluation](https://arxiv.org/abs/2610.27993) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [BYOL: Bring Your Own Language Into LLMs](https://arxiv.org/abs/2601.10804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [C2FL: Clustered Continual Federated Learning under Spatial and Temporal Drift](https://arxiv.org/abs/2606.18003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [C$^2$Path: Class-Conditional Pathway Decoupling for Vision-Language Incremental Object Detection](https://arxiv.org/abs/2608.21937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [C2P-VAR: Continual and Compositional Personalization in Visual Autoregressive Models](https://arxiv.org/abs/2605.19750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -199,8 +204,3 @@
 | [CREST: Exemplar-Free Continual Adaptation of Vision-Language Models via Shared Subspace Flow Routing](https://arxiv.org/abs/2611.36454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [CRL-VLA: Continual Vision-Language-Action Learning](https://arxiv.org/abs/2602.03445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Cross-Modal Forgetting and Transfer in Unified Multimodal Post-Training](https://arxiv.org/abs/2610.23918) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Cross-User Adaptation for sEMG Gesture Recognition via Continual Learning](https://arxiv.org/abs/2610.34011) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [CSD: Common-Support Distillation for Cross-Tokenizer Knowledge Transfer](https://arxiv.org/abs/2610.28895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Curiosity-0826-4B: Generative Medical Event Sequence Modeling Across Pediatric and Adult Populations](https://arxiv.org/abs/2611.15710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Curriculum-Driven 3D CT Report Generation via Language-Free Visual Grafting and Zone-Constrained Compression](https://arxiv.org/abs/2603.23308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Curriculum-Driven Deep Reinforcement Learning for Autonomous Far-Range Rocket Landing](https://arxiv.org/abs/2610.35954) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

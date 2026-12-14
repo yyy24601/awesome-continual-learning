@@ -4,6 +4,17 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Control Your Fund Flow: Detecting Smart Contract Rug Pulls via Contrastive Graph Representation Learning](https://doi.org/10.1007/978-3-032-47006-5_1) | 2026 | Lecture notes in networks and systems | — | — | Metadata verified | metadata_api |
+| [Convergent Evolution: How Different Language Models Learn Similar Number Representations](https://arxiv.org/abs/2604.20817) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CORA: Generalizable coronary artery disease assessment and risk stratification from coronary CT angiography using pathology-centric representation learning](https://arxiv.org/abs/2603.24847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoralBay: A Self-Supervised CT Foundation Model](https://arxiv.org/abs/2606.03888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoRe-BT: A Multimodal Radiology-Pathology-Text Benchmark for Robust Brain Tumor Typing](https://arxiv.org/abs/2603.03618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoRe-ECG: Advancing Self-Supervised Representation Learning for 12-Lead ECG via Contrastive and Reconstructive Synergy](https://arxiv.org/abs/2604.11359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CoRe: Joint Optimization with Contrastive Learning for Medical Image Registration](https://doi.org/10.3390/s26113425) | 2026 | Sensors | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Corner Reflector Array Jamming Discrimination Using Multi-Dimensional Micro-Motion Features with Frequency Agile Radar](https://arxiv.org/abs/2604.16008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CortiNet: A Physics-Perception Hybrid Cortical-Inspired Dual-Stream Network for Gallbladder Disease Diagnosis from Ultrasound](https://arxiv.org/abs/2602.01000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cosine-Normalized Attention for Hyperspectral Image Classification](https://arxiv.org/abs/2604.01763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cost-Driven Representation Learning for Linear Quadratic Gaussian Control: Part II](https://arxiv.org/abs/2603.07437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoSTL: Comprehensive Spatial-Temporal Representation Learning for Moment Retrieval and Highlight Detection](https://arxiv.org/abs/2606.01149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [COTTI: Contrastive Training and Time-Aware Inference for Robust Industrial Recommendation under Promotional Drift](https://arxiv.org/abs/2611.22597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CoughPhase-CLR: Designing an acoustics-informed foundation model for coughing sound classification](https://arxiv.org/abs/2606.21411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -193,14 +204,3 @@
 | [Enhancing Mixed Oil Length Prediction through Graph Representation Learning](https://arxiv.org/abs/2611.20660) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Pretrained Model-based Continual Representation Learning via Guided Random Projection](https://arxiv.org/abs/2603.19145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing Ride-Hailing Forecasting at DiDi with Multi-View Geospatial Representation Learning from the Web](https://doi.org/10.1145/3774904.3792789) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Enhancing Spectral Embedding through Robust and Flexible Knowledge Transfer in Electronic Health Records](https://doi.org/10.1080/01621459.2026.2704888) | 2026 | Journal of the American Statistical Association | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Entropy-Guided Self-Supervised Learning for Medical Image Classification](https://arxiv.org/abs/2605.21970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Environment-Robust Representation Learning with Empirical Bayes](https://arxiv.org/abs/2606.05365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EpiFormer: Learning Antigen-Antibody Interactions for Epitope Prediction via Geometric Deep Learning](https://arxiv.org/abs/2606.04154) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Epileptic Seizure Prediction Using Patient-Adaptive Transformer Networks](https://doi.org/10.1109/iccsic69301.2026.11521464) | 2026 | IEEE International Conference on Complex Systems and Intelligent Computing (ICCSIC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Epipolar-Constrained Graph Representation Learning for Geometric Pose Estimation](https://arxiv.org/abs/2604.04554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Epistemic Social Learning: Latent Behavioral Structure under Endogenous Multi-Agent Interaction](https://arxiv.org/abs/2611.27545) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ER-Pose: Rethinking Keypoint-Driven Representation Learning for Real-Time Human Pose Estimation](https://arxiv.org/abs/2603.08681) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Error Analysis of Deep Learning](https://arxiv.org/abs/2611.23321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Evaluating Tabular Representation Learning for Network Intrusion Detection](https://doi.org/10.1109/csr69374.2026.11759614) | 2026 | IEEE International Conference on Cyber Security and Resilience (CSR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [EviDep: Uncertainty-Aware Multimodal Depression Estimation via Disentangled Evidential Learning](https://arxiv.org/abs/2604.16579) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

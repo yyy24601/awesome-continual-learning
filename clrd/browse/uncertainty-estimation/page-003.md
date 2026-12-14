@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Beyond Predictive Uncertainty: Reliable Representation Learning with Structural Constraints](https://arxiv.org/abs/2601.16174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond recency and magnitude: Learning-aware uncertainty estimation for safety stock under evolving forecast-error distributions](https://arxiv.org/abs/2607.19835) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Semantics: An Evidential Reasoning-Aware Multi-View Learning Framework for Trustworthy Mental Health Prediction](https://arxiv.org/abs/2605.05121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Static Uncertainty: Modeling Temporal Uncertainty Dynamics for Probabilistic Time Series Forecasting](https://arxiv.org/abs/2603.24254) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Conformal Predictive Recognition for Goodness of Fit](https://arxiv.org/abs/2612.04605) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Conformal Quantile Regression for Neural Probabilistic Constitutive Modeling](https://doi.org/10.1016/j.cma.2026.118981) | 2026 | Computer Methods in Applied Mechanics and Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Conformal Reachability for Safe Control in Unknown Environments](https://arxiv.org/abs/2602.03799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Risk-Averse Decision Making with Optimized Certainty Equivalent Risk Control](https://arxiv.org/abs/2608.28179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

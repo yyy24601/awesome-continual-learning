@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GemNav: Discrete-Token Visual Robot Navigation using a Multimodal Large Language Model](https://arxiv.org/abs/2607.06882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GenCOPE: Syn2Real Generalized Category-Level Object Pose Estimation for Robotic Picking](https://arxiv.org/abs/2610.01758) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalizable 3D Gaussian Splatting enabled Semantic Coding for Real-Time Immersive Video Communications](https://arxiv.org/abs/2604.25330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalizable Knowledge Distillation from Vision Foundation Models for Semantic Segmentation](https://arxiv.org/abs/2603.02554) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Generalization Analysis and Method for Domain Generalization for a Family of Recurrent Neural Networks](https://arxiv.org/abs/2601.08122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generalization Theory for Through-the-Wall Radar Human Activity Recognition](https://arxiv.org/abs/2607.08144) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [General learned delegation by clones](https://arxiv.org/abs/2602.13262) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GeneralThinker: Domain-General Reasoning through Likelihood-Guided Answer-Conditioned Optimization](https://arxiv.org/abs/2605.27934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -87,27 +92,22 @@
 | [Large Models for Battery Prognostics and Health Management: A Review and Future Roadmap](https://doi.org/10.1016/j.rser.2026.117120) | 2026 | Renewable and Sustainable Energy Reviews | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LASA: Language-and-Source-Anchored Alignment for Domain Generalized Semantic Segmentation](https://doi.org/10.1145/3767308.3835016) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Latent Context Compilation: Distilling Long Context into Compact Portable Memory](https://arxiv.org/abs/2602.21221) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LCF3D: A Robust and Real-Time Late-Cascade Fusion Framework for 3D Object Detection in Autonomous Driving](https://doi.org/10.1016/j.patcog.2026.113046) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learned Memory Attenuation in Sage-Husa Kalman Filters for Robust UAV State Estimation](https://arxiv.org/abs/2605.18704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning domain-invariant features through channel-level sparsification for Out-Of Distribution Generalization](https://arxiv.org/abs/2603.25083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning domain-invariant features through channel-level sparsification for Out-Of Distribution Generalization](https://doi.org/10.1109/fasta70174.2026.11548810) | 2026 | 5th Conference on Fully Actuated System Theory and Applications (FASTA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Domain Trajectories with Flow Matching for Gradual Domain Adaptation](https://arxiv.org/abs/2610.30685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning from Mistakes: Negative Reasoning Samples Enhance Out-of-Domain Generalization](https://arxiv.org/abs/2601.04992) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning PDE evolution laws from few trajectories with a decoupled neural operator](https://arxiv.org/abs/2612.06754) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning Subset-Shared Invariances for Domain Generalization with Mixture-of-Experts](https://arxiv.org/abs/2606.25665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning the Target Priors Before Image Translation: A Decoupled Training Paradigm for Cross-Modal Image Translation in Remote Sensing](https://arxiv.org/abs/2608.28517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Perturb Hidden Representations for Generalizable Deep Learning](https://arxiv.org/abs/2605.29525) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Reason and Use Tools through Unsupervised Fine-Tuning in Task-Oriented Dialog Systems](https://arxiv.org/abs/2608.30426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Reason: Targeted Knowledge Discovery and Fuzzy Logic Update for Robust Image Recognition](https://arxiv.org/abs/2604.27759) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Transferable Channels for Exact-Budget Domain Generalization in Cross-Subject EEG Emotion Recognition](https://arxiv.org/abs/2612.09349) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Transferable Skills using Goal-Conditioned Bisimulation](https://arxiv.org/abs/2610.00676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning visual representations for compositional analysis of artworks and photographs](https://arxiv.org/abs/2608.06142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Less Is Moral: A CHARMing Framework for Moral Foundations Detection in Endorsement Behaviour](https://arxiv.org/abs/2609.03330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lessons and Open Questions from a Unified Study of Camera-Trap Species Recognition Over Time](https://arxiv.org/abs/2603.20509) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Let the Heads Talk: Beyond Diagonal Graph Attention](https://arxiv.org/abs/2610.01494) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LEVIRDet: A Million-Scale 159-Category Dataset and Foundation Model for Universal Remote Sensing Object Detection](https://arxiv.org/abs/2606.25312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lexicalized Constituency Parsing for Middle Dutch: Low-resource Training and Cross-Domain Generalization](https://arxiv.org/abs/2601.07008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lexicalized Constituency Parsing for Middle Dutch: Low-resource Training and Cross-Domain Generalization](https://doi.org/10.63317/3bg3jhcbj8in) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LiDAR Prompted Spatio-Temporal Multi-View Stereo for Autonomous Driving](https://arxiv.org/abs/2603.03765) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LIDEA: Human-to-Robot Imitation Learning via Implicit Feature Distillation and Explicit Geometry Alignment](https://arxiv.org/abs/2604.10677) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LiG-DETR: Local-in-Global Reassembly in Latent Space for Aerial Object Detection](https://arxiv.org/abs/2610.09511) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight and Scalable Transfer Learning Framework for Load Disaggregation](https://arxiv.org/abs/2603.04998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LinStereo: Linear-Complexity Global Attention for Multi-Scale Iterative Stereo Matching](https://arxiv.org/abs/2606.25437) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Phase Transitions in Attention: A Bayesian Theory of Copy Head Emergence](https://arxiv.org/abs/2606.12058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phi-Former: A Pairwise Hierarchical Approach for Compound-Protein Interactions Prediction](https://arxiv.org/abs/2602.05479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PhiJEPA: Denoising Latent Predictions for Visual Representation Learning](https://arxiv.org/abs/2611.27516) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models](https://arxiv.org/abs/2611.24938) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](https://arxiv.org/abs/2612.06223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Laws from Sequential Feature Recovery: A Solvable Hierarchical Model](https://arxiv.org/abs/2605.14567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scaling Mixture-of-Experts Image Generators with Better Representations](https://arxiv.org/abs/2611.41781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Scaling Multilingual Semantic Search in Uber Eats Delivery](https://arxiv.org/abs/2603.06586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

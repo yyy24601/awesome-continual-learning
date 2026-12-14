@@ -15,7 +15,7 @@
 | [Lean 4 formalization of &quot;Robust Mean Estimation With Auxiliary Samples&quot; (arXiv:2501.18095)](https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2501.18095) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Learning Arbitrary Finite Gaussian Location Mixtures](https://doi.org/10.5281/zenodo.23385522) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Learning Geometry-Aware Virtual Fixtures From Sparse Demonstrations](https://arxiv.org/abs/2609.32958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Mixture Models via Efficient High-dimensional Sparse Fourier Transforms](https://arxiv.org/abs/2601.05157) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Mixture Models via Efficient High-dimensional Sparse Fourier Transforms](https://doi.org/10.1145/3798129.3800903) | 2026 | Proceedings of the 58th Annual ACM Symposium on Theory of Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Moment Maps for Continuous-Time Markov Chains under Monte Carlo Noise](https://arxiv.org/abs/2606.18409) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Rate Selection for Generalized Posteriors via Infinitesimal-Jackknife Variance Matching](https://arxiv.org/abs/2610.39684) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LE-GDA: Layer Ensemble Gaussian Discriminant Analysis for Training-Free Few-Shot CLIP Adaptation](https://arxiv.org/abs/2610.34901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

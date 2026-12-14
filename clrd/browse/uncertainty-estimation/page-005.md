@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [EnTrust: Modeling Inter-Modal Conflict for Trustworthy Multimodal Medical Image Analysis](https://arxiv.org/abs/2606.21384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Epistemic Filtering and Collective Hallucination: A Jury Theorem for Confidence-Calibrated Agents](https://arxiv.org/abs/2602.22413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Epistemic Uncertainty Is Not the Reducible Kind](https://arxiv.org/abs/2606.12646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [E-QRGMM: Efficient Generative Metamodeling for Covariate-Dependent Uncertainty Quantification](https://arxiv.org/abs/2601.19256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [In-context learning enables continental-scale subsurface temperature prediction from sparse local observations](https://arxiv.org/abs/2605.16665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Context Residual Calibration for Uncertainty Quantification of Energy Time Series over Graphs](https://arxiv.org/abs/2606.31804) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inductive Venn-Abers and related regressors](https://arxiv.org/abs/2605.06646) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inference-Time Temporal Probability Smoothing for Stable Video Segmentation with SAM2 under Weak Prompts](https://arxiv.org/abs/2604.17115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

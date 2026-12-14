@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Revisiting Weighted Aggregation in Federated Learning with Neural Networks](https://proceedings.mlr.press/v202/li23s.html) | 2023 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Seasoning model soups for robustness to adversarial and natural distribution shifts](https://openaccess.thecvf.com/content/CVPR2023/html/Croce_Seasoning_Model_Soups_for_Robustness_to_Adversarial_and_Natural_Distribution_CVPR_2023_paper.html) | 2023 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Task Arithmetic in the Tangent Space: Improved Editing of Pre-Trained Models](https://proceedings.neurips.cc/paper_files/paper/2023/hash/d28077e5ff52034cd35b4aa15320caea-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [TIES-Merging: Resolving Interference When Merging Models](https://proceedings.neurips.cc/paper_files/paper/2023/hash/1644c9af28ab7916874f6fd6228a9bcf-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -175,14 +176,12 @@
 | [LARV: Data-Free Layer-wise Adaptive Rescaling Veneer for Model Merging](https://arxiv.org/abs/2602.09413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Cultural Vectors for Cross-Cultural Generation](https://arxiv.org/abs/2611.40086) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Learning Not To Interfere: Adapting Experts For Model Merging](https://arxiv.org/abs/2603.13467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Learning to Predict Future-Aligned Research Proposals with Language Models](https://arxiv.org/abs/2603.27146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Recover Task Experts from a Multi-Task Merged Model](https://arxiv.org/abs/2606.26902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Let Expert Confidence Guide LoRA Merging: Margin-Aware Spectral Adaptation](https://arxiv.org/abs/2611.37767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Leveraging Instruction Tuning and Merging for Reasoning Model Adaptation](https://arxiv.org/abs/2607.14895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Leveraging Model Soups to Classify Intangible Cultural Heritage Images from the Mekong Delta](https://doi.org/10.32913/mic-ict-research.v2025.n3.1395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LibraGen: Playing a Balance Game in Subject-Driven Video Generation](https://arxiv.org/abs/2603.13506) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lie-Algebraic Subspace Quantization for Zero-Shot Quantum Learning and Barren-Plateau Mitigation](https://arxiv.org/abs/2607.11174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lifelong Representations: A Survey on Continual Self-Supervised Learning for Vision Models](https://arxiv.org/abs/2607.09785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lifelong Representations: A Survey on Continual Self-Supervised Learning for Vision Models](https://doi.org/10.1109/eais69050.2026.11759761) | 2026 | IEEE International Conference on Evolving and Adaptive Intelligent Systems (EAIS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LightOnOCR: A 1B End-to-End Multilingual Vision-Language Model for State-of-the-Art OCR](https://arxiv.org/abs/2601.14251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linear Model Merging Unlocks Simple and Scalable Multimodal Data Mixture Optimization](https://arxiv.org/abs/2602.04937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLMOrbit: A Circular Taxonomy of Large Language Models -From Scaling Walls to Agentic AI Systems](https://arxiv.org/abs/2601.14053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +203,4 @@
 | [MergeSurv: Merging-Based Continual Learning for Survival Analysis on Whole-Slide Images](https://arxiv.org/abs/2607.04747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merge++: Universal Merge Refinement Through Data-Free Checkpoint Inversion](https://arxiv.org/abs/2609.22886) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Merging Beyond: Streaming LLM Updates via Activation-Guided Rotations](https://arxiv.org/abs/2602.03237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Merging Large Language Models and Battery Physics for User-Aware Electric Vehicle Driving Management](https://arxiv.org/abs/2609.27050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

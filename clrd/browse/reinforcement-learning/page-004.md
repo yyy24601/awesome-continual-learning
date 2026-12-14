@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Advantage-based Temporal Attack in Reinforcement Learning](https://arxiv.org/abs/2602.19582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Instance Generation and Robust Training for Neural Combinatorial Optimization with Multiple Objectives](https://arxiv.org/abs/2601.01665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Reward Auditing for Active Detection and Mitigation of Reward Hacking](https://arxiv.org/abs/2602.01750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AEGPO: Adaptive Entropy-Guided Policy Optimization for Diffusion Models](https://arxiv.org/abs/2602.06825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aesthetic Camera Viewpoint Suggestion with 3D Aesthetic Field](https://arxiv.org/abs/2602.20363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AffordanceGrasp-R1:Leveraging Reasoning-Based Affordance Segmentation with Reinforcement Learning for Robotic Grasping](https://arxiv.org/abs/2602.03547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A first realization of reinforcement learning-based closed-loop EEG-TMS](https://doi.org/10.1016/j.neuroimage.2026.122176) | 2026 | NeuroImage | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [After Talking with 1,000 Personas: Learning Preference-Aligned Proactive Assistants From Large-Scale Persona Interactions](https://arxiv.org/abs/2602.04000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Future Capabilities Agent for Tactical Air Traffic Control](https://doi.org/10.2514/6.2026-1203) | 2026 | AIAA SCITECH  Forum | — | — | Metadata verified | metadata_api |
 | [Agency and Architectural Limits: Why Optimization-Based Systems Cannot Be Norm-Responsive](https://arxiv.org/abs/2602.23239) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Agent4Crypto: A Dual-Reflective and Market-Feedback-Aligned LLM-Based Multi-Agent System for Cryptocurrency Trading](https://arxiv.org/abs/2611.12269) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Breaking Task Impasses Quickly: Adaptive Neuro-Symbolic Learning for Open-World Robotics](https://arxiv.org/abs/2601.16985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking the Grid: Distance-Guided Reinforcement Learning in Large Discrete Action Spaces](https://arxiv.org/abs/2602.08616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BRIDGE: Bridging Reasoning In Distillation Gap Elimination via Structure-Aware Masking](https://arxiv.org/abs/2602.17686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging Dynamics Gaps via Diffusion Schrödinger Bridge for Cross-Domain Reinforcement Learning](https://arxiv.org/abs/2602.23737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging Efficiency and Transparency: Explainable CoT Compression in Multimodal Large Reasoning Models](https://arxiv.org/abs/2602.09485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging the Simulation-to-Reality Gap in Reinforcement Learning-Based Autonomous Robot Navigation](https://doi.org/10.5281/zenodo.21791119) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Bridging the Terminology Gap: A Data-Centric Alignment Framework for Multilingual Translation in Cross-Border Corporation](https://arxiv.org/abs/2611.19858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging vision-language reasoning and learned control for legged navigation in the wild](https://doi.org/10.1126/scirobotics.aee1549) | 2026 | Science Robotics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Broad-Persistent Advising in Interactive Reinforcement Learning via Latent State Encoding](https://arxiv.org/abs/2611.13712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building Autonomous GUI Navigation via Agentic-Q Estimation and Step-Wise Policy Optimization](https://arxiv.org/abs/2602.13653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building World Models from Intrinsic Motivation](https://arxiv.org/abs/2611.13113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

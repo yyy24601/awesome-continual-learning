@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [HMAE: Self-Supervised Few-Shot Learning for Quantum Spin Systems](https://doi.org/10.3233/faia251031) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hold On! Is My Feedback Useful? Evaluating the Usefulness of Code Review Comments](https://doi.org/10.1007/s10664-025-10617-1) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Can Multimodal Remote Sensing Datasets Transform Classification via SpatialNet-ViT?](https://doi.org/10.1109/igarss55030.2025.11243935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Weight Resampling and Optimizers Shape the Dynamics of Continual Learning and Forgetting in Neural Networks](https://arxiv.org/abs/2507.01559) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -63,6 +62,7 @@
 | [Leveraging Self-Attention for Input-Dependent Soft Prompting in LLMs](https://arxiv.org/abs/2506.05629) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Transfer Learning and User-Specific Updates for Rapid Training of BCI Decoders](https://arxiv.org/abs/2506.14120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Transfer Learning to Overcome Data Limitations in Czochralski Crystal Growth](https://arxiv.org/abs/2506.18774) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Transfer Learning with Class-Specific Decoders for Laparoscopic Segmentation](https://doi.org/10.1109/bigdata66926.2025.11401034) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Lightweight Convolutional Neural Networks for Retinal Disease Classification](https://arxiv.org/abs/2506.03186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Limitations of Religious Data and the Importance of the Target Domain: Towards Machine Translation for Guinea-Bissau Creole](https://arxiv.org/abs/2504.02674) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Linguistic Knowledge Transfer Learning for Speech Enhancement](https://arxiv.org/abs/2503.07078) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

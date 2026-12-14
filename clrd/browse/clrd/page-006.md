@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Mitigating Catastrophic Forgetting in Online Continual Learning by Modeling Previous Task Interrelations via Pareto Optimization](https://proceedings.mlr.press/v235/wu24ab.html) | 2024 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Multi-layer Rehearsal Feature Augmentation for Class-Incremental Learning](https://proceedings.mlr.press/v235/zheng24p.html) | 2024 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [NICE: Neurogenesis Inspired Contextual Encoding for Replay-free Class Incremental Learning](https://openaccess.thecvf.com/content/CVPR2024/html/Gurbuz_NICE_Neurogenesis_Inspired_Contextual_Encoding_for_Replay-free_Class_Incremental_Learning_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Non-Exemplar Domain Incremental Learning via Cross-Domain Concept Integration](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6534_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Not Just Object, But State: Compositional Incremental Learning without Forgetting](https://proceedings.neurips.cc/paper_files/paper/2024/hash/deddcfbf08f57489b0088b71a00db640-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Online Task-Free Continual Generative and Discriminative Learning via Dynamic Cluster Memory](https://openaccess.thecvf.com/content/CVPR2024/html/Ye_Online_Task-Free_Continual_Generative_and_Discriminative_Learning_via_Dynamic_Cluster_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [On the Approximation Risk of Few-Shot Class-Incremental Learning](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6766_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | On the Soft-Subnetwork for Few-Shot Class Incremental Learning | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | [On the Stability-Plasticity Dilemma in Continual Meta-Learning: Theory and Algorithm](https://proceedings.neurips.cc/paper_files/paper/2023/hash/57587d8d6a7ede0e5302fc22d0878c53-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Poisoning Generative Replay in Continual Learning to Promote Forgetting](https://proceedings.mlr.press/v202/kang23c.html) | 2023 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Prediction and Control in Continual Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/c94bbbef466ab1b2cfa100e41413b3a8-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Preventing Zero-Shot Transfer Degradation in Continual Learning of Vision-Language Models (ZSCL)](https://arxiv.org/abs/2303.06628) | 2023 | CVPR | A | A&#42; | Conflict | curated_label |
-| Progressive Prompts: Continual Learning for Language Models without Forgetting | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
-| Progressive Voronoi Diagram Subdivision Enables Accurate Data-free Class-Incremental Learning | 2023 | ICLR | A | A&#42; | Candidate | curated_label |

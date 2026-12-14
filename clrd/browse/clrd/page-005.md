@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Diffusion Soup: Model Merging for Text-to-Image Diffusion Models](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/8027_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [DiNADO: Norm-Disentangled Neurally-Decomposed Oracles for Controlling Language Models](https://proceedings.mlr.press/v235/lu24o.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Discounted Adaptive Online Learning: Towards Better Regularization](https://proceedings.mlr.press/v235/zhang24e.html) | 2024 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Disentangling and mitigating the impact of task similarity for continual learning](https://proceedings.neurips.cc/paper_files/paper/2024/hash/05cdc7feee41e3572a9a3f4acb773891-Abstract-Conference.html) | 2024 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Divide and not forget: Ensemble of selectively trained experts in Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2024/hash/5f96a21345c138da929e99871fda138e-Abstract-Conference.html) | 2024 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [DS-AL: A Dual-Stream Analytic Learning for Exemplar-Free Class-Incremental Learning](https://arxiv.org/abs/2403.17503) | 2024 | AAAI | A | A&#42; | Metadata verified | curated_label |
 | [Each Test Image Deserves A Specific Prompt: Continual Test-Time Adaptation for 2D Medical Image Segmentation](https://openaccess.thecvf.com/content/CVPR2024/html/Chen_Each_Test_Image_Deserves_A_Specific_Prompt_Continual_Test-Time_Adaptation_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | [Long-Tail Class Incremental Learning via Independent Sub-prototype Construction](https://openaccess.thecvf.com/content/CVPR2024/html/Wang_Long-Tail_Class_Incremental_Learning_via_Independent_Sub-prototype_Construction_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | [Maintaining Fairness in Logit-based Knowledge Distillation for Class-Incremental Learning](https://ojs.aaai.org/index.php/AAAI/article/view/33842) | 2024 | AAAI | A | A&#42; | Candidate | curated_label |
 | [Mind the Interference: Retaining Pre-trained Knowledge in Parameter Efficient Continual Learning of Vision-Language Models (DIKI)](https://arxiv.org/abs/2407.05342) | 2024 | ECCV | B | A&#42; | Conflict | curated_label |
-| [Mitigating Catastrophic Forgetting in Online Continual Learning by Modeling Previous Task Interrelations via Pareto Optimization](https://proceedings.mlr.press/v235/wu24ab.html) | 2024 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Multi-layer Rehearsal Feature Augmentation for Class-Incremental Learning](https://proceedings.mlr.press/v235/zheng24p.html) | 2024 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [NICE: Neurogenesis Inspired Contextual Encoding for Replay-free Class Incremental Learning](https://openaccess.thecvf.com/content/CVPR2024/html/Gurbuz_NICE_Neurogenesis_Inspired_Contextual_Encoding_for_Replay-free_Class_Incremental_Learning_CVPR_2024_paper.html) | 2024 | CVPR | A | A&#42; | Candidate | official_proceedings_exact_title_year |
-| [Non-Exemplar Domain Incremental Learning via Cross-Domain Concept Integration](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6534_ECCV_2024_paper.php) | 2024 | ECCV | B | A&#42; | Candidate | official_proceedings_exact_title_year |

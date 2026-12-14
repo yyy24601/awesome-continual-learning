@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong](https://arxiv.org/abs/2612.17272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fairness vs Performance: Characterizing the Pareto Frontier of Algorithmic Decision Systems](https://doi.org/10.1145/3805689.3812302) | 2026 | Proceedings of the  ACM Conference on Fairness, Accountability, and Transparency | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FAQNAS: FLOPs-aware Hybrid Quantum Neural Architecture Search using Genetic Algorithm](https://doi.org/10.23919/date69613.2026.11539209) | 2026 | Design, Automation &amp;amp;amp; Test in Europe Conference (DATE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fast optics-based modeling enabling large-scale optimization of the H4 and M2 beamlines in the CERN SPS North Area](https://arxiv.org/abs/2607.28370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -134,7 +135,6 @@
 | [LESSER: Post-Training Data Selection with Output-Layer Gradients](https://arxiv.org/abs/2610.03702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging AutoML for Sustainable Deep Learning: A Multi-Objective HPO Approach on Deep Shift Neural Networks](https://arxiv.org/abs/2606.23208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Second-Order Curvature for Efficient Learned Image Compression: Theory and Empirical Evidence](https://arxiv.org/abs/2601.20769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lifecycle Cost-Effectiveness Modeling for Redundancy-Enhanced Multi-Chiplet Architectures](https://arxiv.org/abs/2601.18159) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LIGHTWEIGHT DRONE OBSTACLE AVOIDANCE BASED ON SPATIALLY ADAPTIVE DISTILLATION](https://doi.org/10.61784/jcsee3171) | 2026 | Journal of Computer Science and Electrical Engineering | — | — | Metadata verified | metadata_api |
 | [LLM4AIGQ: LLM-based AI Guidance Query Generation Framework for Multi Interest Mining](https://arxiv.org/abs/2609.03674) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLMs as Linguistic Chameleons: Decoupling Semantics and Structure for Privacy-Preserving Communication](https://arxiv.org/abs/2609.23193) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,7 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [AutoMixAlign: Adaptive Data Mixing for Multi-Task Preference Optimization in LLMs](https://arxiv.org/abs/2506.00569) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aya Vision: Advancing the Frontier of Multilingual Multimodality](https://arxiv.org/abs/2505.08751) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Backdoor Vectors: a Task Arithmetic View on Backdoor Attacks and Defenses](https://arxiv.org/abs/2510.08016) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BADTV: Unveiling Backdoor Threats in Third-Party Task Vectors](https://doi.org/10.1145/3830454.3832640) | 2025 | ACM SIGSAC Conference on Computer and Communications Security (CCS) | — | — | Metadata verified | metadata_api |
@@ -93,6 +92,7 @@
 | [Layer-Aware Task Arithmetic: Disentangling Task-Specific and Instruction-Following Knowledge](https://arxiv.org/abs/2502.20186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Composable Chains-of-Thought](https://arxiv.org/abs/2505.22635) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LED-Merging: Mitigating Safety-Utility Conflicts in Model Merging with Location-Election-Disjoint](https://doi.org/10.18653/v1/2025.acl-long.1055) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Leveraging Model Soups to Classify Intangible Cultural Heritage Images from the Mekong Delta](https://doi.org/10.32913/mic-ict-research.v2025.n3.1395) | 2025 | ICT Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Leveraging Parameter Space Symmetries for Reasoning Skill Transfer in LLMs](https://arxiv.org/abs/2511.10850) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LEWIS (LayEr WIse Sparsity) -- A Training Free Guided Model Merging Approach](https://arxiv.org/abs/2503.03874) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LFM2 Technical Report](https://arxiv.org/abs/2511.23404) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

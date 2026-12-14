@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On Token’s Dilemma: Dynamic MoE with Drift-Aware Token Assignment for Continual Learning of Large Vision Language Models](https://arxiv.org/abs/2603.27481) | 2026 | CVPR | A | A&#42; | Metadata verified | curated_label |
+| [Optimal Splitting of Language Models from Mixtures to Specialized Domains](https://proceedings.mlr.press/v306/seto26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [OptProver: Bridging Olympiad and Optimization through Continual Training in Formal Theorem Proving](https://proceedings.mlr.press/v306/li26ek.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Orthogonal Model Merging](https://proceedings.mlr.press/v306/yang26bm.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [OWLEYE: Zero-Shot Learner for Cross-Domain Graph Data Anomaly Detection](https://proceedings.iclr.cc/paper_files/paper/2026/hash/387982dbf23d9975c7fc45813dd3dabc-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [PACE: Pretrained Audio Continual Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/26cce1e512793f2072fd27c391e04652-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Panini: Continual Learning in Token Space via Structured Memory](https://proceedings.mlr.press/v306/rajesh26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | [Are Greedy Task Orderings Better Than Random in Continual Linear Regression?](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e433e40575f677fb3f7eb7b6b2fb3dd2-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Are LLMs Prescient? A Continuous Evaluation using Daily News as the Oracle](https://proceedings.mlr.press/v267/dai25l.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [A Second-Order Perspective on Model Compositionality and Incremental Learning](https://proceedings.iclr.cc/paper_files/paper/2025/hash/bb0eb2b4c6e88ad546e20339f7a4783b-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [A Selective Learning Method for Temporal Graph Continual Learning](https://proceedings.mlr.press/v267/liu25l.html) | 2025 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Ask and Remember: A Questions-Only Replay Strategy for Continual Visual Question Answering](https://arxiv.org/abs/2502.04469) | 2025 | ICCV | A | A&#42; | Conflict | curated_label |
-| [A Theory of Initialisation&#x27;s Impact on Specialisation](https://proceedings.iclr.cc/paper_files/paper/2025/hash/8f31e582a956549d86d0e46743b2d079-Abstract-Conference.html) | 2025 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Auto-Compressing Networks](https://proceedings.neurips.cc/paper_files/paper/2025/hash/9ff1ac9a659085fed0735362cafe5e53-Abstract-Conference.html) | 2025 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

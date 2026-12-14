@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Blocked Gibbs meets Diffusion Transformers: Unsupervised Learning for Constraint Optimization](https://arxiv.org/abs/2605.25129) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BoostFGL: Boosting Fairness in Federated Graph Learning](https://arxiv.org/abs/2601.16496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BOOST-RPF: Boosted Sequential Trees for Radial Power Flow](https://arxiv.org/abs/2603.21977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BOSH MIYA MOTOR PO&#x27;STLOG&#x27;I BIOELEKTRIK FAOLLIGINI GRAPH NEURAL NETWORKS VA CONVOLUTIONAL NEURAL NETWORKS MODELLARI YORDAMIDA KLASSIFIKATSIYA QILISH: HARAKAT FIZIOLOGIYASINI RAQAMLI DEKODLASH](https://doi.org/10.5281/zenodo.25097300) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Boundary-Aware Multi-Behavior Dynamic Graph Transformer for Sequential Recommendation](https://arxiv.org/abs/2602.10493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Boundary Representation-Driven Graph Transformer Modeling for Machining Operation Sequencing](https://doi.org/10.1115/detc2026-195044) | 2026 | Volume 2A: 46th Computers and Information in Engineering Conference (CIE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [BRACE: Calibrated Multi-View Tabular Ensembles for Interbank Credit Rating and Graph Anomaly Detection](https://arxiv.org/abs/2611.37669) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BRAID: Learning Equilibrium Maps in Interdependent Security Games via Weight-Tied Iterative Graph Neural Networks](https://arxiv.org/abs/2608.14856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BrainNet Studio: A Unified Toolkit for Brain Network Construction, Intelligent Analysis, and Visualization](https://arxiv.org/abs/2609.37956) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Breaking Symmetry Bottlenecks in GNN Readouts](https://arxiv.org/abs/2602.05950) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BRIDGE: Biological Evidence Refinement and Heterogeneous Dynamic Gating for Gene Regulatory Networks](https://arxiv.org/abs/2606.14734) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridge the Gaps: Heterogeneous Attributed Graph Clustering via Quaternion Representation Learning](https://doi.org/10.1109/tetci.2026.3716781) | 2026 | IEEE Transactions on Emerging Topics in Computational Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -195,12 +204,3 @@
 | [Deep-Learning-Accelerated Dopant Selection for High-k HfO2 Dielectrics: A Disorder-Resolved Study of Y, Si and Al](https://arxiv.org/abs/2608.11725) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeepNC: A Fast GNN-based Pre-Verification Surrogate for TSN Configuration](https://arxiv.org/abs/2607.24398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Neural Sheaf Diffusion](https://arxiv.org/abs/2605.19021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Reinforcement Learning on Item-Compatibility Graphs for One-Dimensional Bin Packing](https://arxiv.org/abs/2609.25397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DeepStage: Learning Autonomous Defense Policies Against Multi-Stage APT Campaigns](https://doi.org/10.1109/csr69374.2026.11759781) | 2026 | IEEE International Conference on Cyber Security and Resilience (CSR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DeepXplain: XAI-Guided Autonomous Defense Against Multi-Stage APT Campaigns](https://arxiv.org/abs/2603.21296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DefaultGNN: A Dual-Perspective GNN Framework for Predicting Corporate Default from Buyer-Seller Transaction Networks](https://doi.org/10.1145/3799682.3840153) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DEFEAT: Stitching Fragmented File I/O Contexts for Early Ransomware Detection](https://arxiv.org/abs/2609.21426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Degeneracy-Aware Resilient Resource Allocation in Cell-Free Cache-Aided MU-MIMO Networks](https://arxiv.org/abs/2606.24611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Degraded but Not Entirely Ineffective: PE-Based Deformable Graph Neural Networks](https://arxiv.org/abs/2609.13712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Degree-Mass Message Passing for Betweenness Ranking in Directed and Undirected Networks](https://doi.org/10.1145/3799682.3840622) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DeKoR: Decomposed Knowledge Routing for Efficient GNN--LLM Fusion](https://arxiv.org/abs/2610.14710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

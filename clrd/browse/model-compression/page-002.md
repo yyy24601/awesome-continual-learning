@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Closed-Loop Evaluation of Capability Loss and Recovery in Compressed Driving Policies](https://arxiv.org/abs/2609.00718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comprehensive Survey of Agent Distillation across Models, Artifacts, and Harnesses](https://arxiv.org/abs/2609.36630) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comprehensive Survey on Deep Learning-Based LiDAR Super-Resolution for Autonomous Driving](https://doi.org/10.1109/iv66570.2026.11624031) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A Controlled Study of Feature-Based Knowledge Distillation Across Student Designs](https://arxiv.org/abs/2608.08294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Acoustic-to-Text KV Compression for Full-Duplex Speech Models](https://arxiv.org/abs/2609.31224) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Acquire, Preserve, or Abstain: Student-Aware Factual Knowledge Distillation](https://arxiv.org/abs/2612.00676) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ActionCodec2: A Streaming Action Tokenizer](https://arxiv.org/abs/2611.15490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Compression Through a Context Lens: Evaluating Adaptation, Quantization, and Distillation in Arabic Legal LLMs](https://arxiv.org/abs/2611.07988) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Concatenated Matrix SVD: Compression Bounds, Incremental Approximation, and Error-Constrained Clustering](https://arxiv.org/abs/2601.11626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ConQUESTA: Topology-Aware Post-Training Structural Pruning of Quantum Neural Networks](https://arxiv.org/abs/2610.23415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Consistently Informative Soft-Label Temperature for Knowledge Distillation](https://arxiv.org/abs/2605.20357) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constrained Dynamic Gaussian Splatting](https://arxiv.org/abs/2602.03538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Constraint-Driven Model Optimization: An Industry Framework for Selecting Compression and Acceleration Techniques in Modern Machine Learning Systems](https://arxiv.org/abs/2607.13735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Context-Aware Generation and Modulation of Expressive Motion Behavior using Multimodal Foundation Models](https://doi.org/10.1145/3757279.3785635) | 2026 | Proceedings of the 21st ACM/IEEE International Conference on Human-Robot Interaction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

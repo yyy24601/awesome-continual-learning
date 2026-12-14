@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GeoRay: Gauge-Aware Feed-Forward Satellite 3D Reconstruction in the Geodetic Frame](https://arxiv.org/abs/2608.29680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GeoStack: A Framework for Quasi-Abelian Knowledge Composition in VLMs](https://arxiv.org/abs/2605.06477) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GMM-COMET: Continual Source-Free Universal Domain Adaptation via a Mean Teacher and Gaussian Mixture Model-Based Pseudo-Labeling](https://arxiv.org/abs/2601.11161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GMN4AD: Graph Matching Network for Alzheimer&#x27;s Disease Diagnosis with Test-Time Domain Adaptation using Multi-centered Structure Magnetic Resonance Imaging](https://arxiv.org/abs/2606.13919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GOLD-BEV: GrOund and aeriaL Data for Dense Semantic BEV Mapping of Dynamic Scenes](https://arxiv.org/abs/2604.19411) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradual Adversarial Transition Alignment for Robust Vision-Language Models](https://arxiv.org/abs/2612.09619) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Domain Adaptation Does Not End with Representation Learning](https://arxiv.org/abs/2609.25692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Grounding User Preferences in Shared Multimodal Concepts for Recommendation](https://arxiv.org/abs/2611.34436) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -113,8 +118,6 @@
 | [Learning aligned EEG representations with subject-specific encoders](https://doi.org/10.1038/s41598-026-69220-z) | 2026 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning Domain Knowledge in Multimodal Large Language Models through Reinforcement Fine-Tuning](https://arxiv.org/abs/2601.16419) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Domain Trajectories with Flow Matching for Gradual Domain Adaptation](https://arxiv.org/abs/2610.30685) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Fair Domain Adaptation with Virtual Label Distribution](https://arxiv.org/abs/2601.18171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Faster with Better Tokens: Parameter-Efficient Vocabulary Adaptation for Specialized Text Summarization](https://arxiv.org/abs/2605.17379) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning from imperfect quantum data via unsupervised domain adaptation with classical shadows](https://arxiv.org/abs/2603.28294) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Label-Efficient Interpretable Medical Image Diagnosis via Semi-supervised Hypergraph Concept Bottleneck Model](https://arxiv.org/abs/2606.01698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Reliable Pseudo-Labels for Source-Free Remote Sensing Object Detection](https://doi.org/10.3390/rs18244253) | 2026 | Remote Sensing | — | — | Metadata verified | metadata_api |
@@ -124,19 +127,16 @@
 | [Legal2LogicICL: Improving Generalization in Transforming Legal Cases to Logical Formulas via Diverse Few-Shot Learning](https://arxiv.org/abs/2604.11699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LegalBench-BR: A Benchmark for Evaluating Large Language Models on Brazilian Legal Decision Classification](https://doi.org/10.5281/zenodo.19298367) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Legal Domain Adaptation of Modern BERT Models](https://arxiv.org/abs/2606.28538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Legal Nugget Extraction for Granular Retrieval over Long Jurisprudential Texts](https://arxiv.org/abs/2607.22479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LegalOne: A Family of Foundation Models for Reliable Legal Reasoning](https://arxiv.org/abs/2602.00642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LeGend: A Data-Driven Framework for Lemma Generation in Hardware Model Checking](https://arxiv.org/abs/2602.24010) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Legal Nugget Extraction for Granular Retrieval over Long Jurisprudential Texts](https://doi.org/10.5753/stil.2026.26588) | 2026 | Anais do XVII Simpósio Brasileiro de Tecnologia da Informação e da Linguagem Humana (STIL ) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [LeGend: A Data-Driven Framework for Lemma Generation in Hardware Model Checking](https://doi.org/10.1145/3770743.3803986) | 2026 | Proceedings of the 63rd ACM/IEEE Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LELA: an LLM-based Entity Linking Approach with Zero-Shot Domain Adaptation](https://arxiv.org/abs/2601.05192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LEMUR: A Corpus for Robust Fine-Tuning of Multilingual Law Embedding Models for Retrieval](https://arxiv.org/abs/2602.09570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Less Supervision, Better Generalization: Weakly Supervised Fake Region Localization in Diffusion-Edited Images](https://arxiv.org/abs/2609.36882) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leveraging Image Editing Foundation Models for Data-Efficient CT Metal Artifact Reduction](https://arxiv.org/abs/2604.05934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lexicalized Constituency Parsing for Middle Dutch: Low-resource Training and Cross-Domain Generalization](https://arxiv.org/abs/2601.07008) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LFM: Leveraging Foundation Models for Source-Free Universal Domain Adaptation](https://doi.org/10.1109/tmm.2026.3730952) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Lexicalized Constituency Parsing for Middle Dutch: Low-resource Training and Cross-Domain Generalization](https://doi.org/10.63317/3bg3jhcbj8in) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LGSA: Cross-Scale Graph Domain Adaptation via Local-Global Structural Alignment](https://arxiv.org/abs/2612.00457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LIA: Supervised Fine-Tuning of Large Language Models for Automatic Issue Assignment](https://arxiv.org/abs/2601.01780) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LiDAR Remote Sensing Meets Weak Supervision: Concepts, Methods, and Perspectives](https://doi.org/10.1016/j.isprsjprs.2026.03.004) | 2026 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [LiDSeg: Linear DehazeFormer Guidance for Efficient Semantic Segmentation in Adverse Weather Conditions](https://arxiv.org/abs/2611.20864) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Light Entropic Optimal Transport on Riemannian Manifolds](https://arxiv.org/abs/2610.03085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Light-FMP: Lightweight Feature and Model Pruning for Enhanced Deep Recommender Systems](https://arxiv.org/abs/2605.06441) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lightweight Adaptation of EEG Foundation Models for Stroke Motor Imagery Decoding: Domain Shift and Subject-Level Robustness](https://arxiv.org/abs/2609.00282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

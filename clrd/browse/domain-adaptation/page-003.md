@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Multi-Dataset Benchmark of YOLO-Based Weed Detection in Precision Agriculture](https://arxiv.org/abs/2609.33991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Multi-Modal Framework with Cross-Subject Pseudo-Labeling and Semantic Alignment for Micro-Gesture Recognition](https://arxiv.org/abs/2606.13030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Multi-Resolution Multi-Domain Pre-Training Framework for Universal Traffic Forecasting](https://arxiv.org/abs/2609.13878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Multisite Super Learner for Survival Prediction with Limited Target-Site Data](https://arxiv.org/abs/2611.23675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Adversarial Zero-Shot Learning Approach for Anomaly Detection in Multivariate IoT Traffic Data](https://arxiv.org/abs/2609.03505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Agentic Generative Large Language Model for Treatment Planning of Colorectal Cancer](https://arxiv.org/abs/2608.09142) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Agentic Workflow for Detecting Personally Identifiable Information in Crash Narratives](https://arxiv.org/abs/2604.15369) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analyzing and Clarifying Software Change Intentions via Project Asset Dependency Mining](https://arxiv.org/abs/2612.02053) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [CrossPortrait: Cross-Species Portrait Animation via Adversarial Motion Alignment](https://arxiv.org/abs/2610.17532) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Presentation Generalization and Deployment Reliability in Early Academic Risk Prediction: A Time-Forward Evaluation on OULAD](https://doi.org/10.3390/app162412264) | 2026 | Applied Sciences | — | — | Metadata verified | metadata_api |
 | [Cross-Receiver Open-Set Radio Frequency Fingerprinting via Structure-First Adaptation](https://arxiv.org/abs/2607.02567) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Resolution Semantic Learning for Graph Domain Adaptation](https://arxiv.org/abs/2607.29365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Sensor Generalization of Minutiae-Eigenface Fusion Pipelines: A Domain Adaptation Study for Multi-Vendor Electoral Biometric Hardware](https://doi.org/10.13140/rg.2.2.34381.06885) | 2026 | Unknown | — | — | Metadata verified | — |
-| [Cross-Sign Language Transfer Learning Using Domain Adaptation with Multi-scale Temporal Alignment](https://doi.org/10.1007/s11042-023-16703-0) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Cross-Stage Coherence in Hierarchical Driving VQA: A Consistency Protocol and Parameter-Efficient Gated Context Routing](https://arxiv.org/abs/2604.22560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CruiseBench: A Real-Flight-Aligned N-CMAPSS Benchmark for Engine RUL Prediction](https://arxiv.org/abs/2607.19380) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

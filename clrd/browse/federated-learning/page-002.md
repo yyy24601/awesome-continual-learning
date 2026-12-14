@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Auditing Privacy Defenses in Federated Learning via Generative Gradient Leakage](https://openaccess.thecvf.com/content/CVPR2022/html/Li_Auditing_Privacy_Defenses_in_Federated_Learning_via_Generative_Gradient_Leakage_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Auto-FedRL: Federated Hyperparameter Optimization for Multi-institutional Medical Image Segmentation](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1129_ECCV_2022_paper.php) | 2022 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Bitwidth Heterogeneous Federated Learning with Progressive Weight Dequantization](https://proceedings.mlr.press/v162/yoon22a.html) | 2022 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [CD$^2$-pFed: Cyclic Distillation-guided Channel Decoupling for Model Personalization in Federated Learning](https://openaccess.thecvf.com/content/CVPR2022/html/Shen_CD2-pFed_Cyclic_Distillation-Guided_Channel_Decoupling_for_Model_Personalization_in_Federated_CVPR_2022_paper.html) | 2022 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -120,6 +121,7 @@
 | [Hijack Vertical Federated Learning Models as One Party](https://doi.org/10.1109/tdsc.2024.3358081) | 2026 | IEEE Transactions on Dependable and Secure Computing | A | — | Metadata verified | metadata_api |
 | [Hybrid Hierarchical Federated Learning over 5G/NextG Wireless Networking](https://doi.org/10.1109/tmc.2026.3681750) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Is the Trigger Essential? A Feature-Based Triggerless Backdoor Attack in Vertical Federated Learning](https://doi.org/10.1109/tifs.2026.3757532) | 2026 | IEEE Transactions on Information Forensics and Security | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Lean Clients, Full Accuracy: Hybrid Zeroth- and First-Order Split Federated Learning](https://doi.org/10.1109/jsac.2026.3739757) | 2026 | IEEE Journal on Selected Areas in Communications | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Multimodal Online Federated Learning with Modality Missing in Internet of Things](https://doi.org/10.1109/tmc.2025.3608269) | 2026 | IEEE Transactions on Mobile Computing | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SpecGradFilter: A Spectral Gradient Filtering Framework for Taming Federated Heterogeneity](https://doi.org/10.1109/tpami.2026.3747377) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unlocking In-Context Learning in Audio-Language Models from Decentralized Medical Audio](https://doi.org/10.21437/interspeech.2026-430) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [FedOptima: Optimizing Resource Utilization in Federated Learning](https://doi.org/10.1016/j.future.2026.108551) | 2026 | Future Generation Computer Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedPSA: Modeling Behavioral Staleness in Asynchronous Federated Learning](https://doi.org/10.1016/j.eswa.2026.133003) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedSADF: Discriminative Semantic Anchor Driven Personalized Federated Learning](https://doi.org/10.1016/j.eswa.2026.135471) | 2026 | Expert Systems with Applications | C | — | Metadata verified | metadata_api |
-| [FedTVD: Balancing Data Quality and Quantity for Robust Federated Learning](https://doi.org/10.1016/j.future.2025.108177) | 2026 | Future Generation Computer Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [From Data Heterogeneity to Convergence: A Data-Centric Review of Federated Learning](https://doi.org/10.1016/j.neucom.2026.135005) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Inference-Time Temporal Probability Smoothing for Stable Video Segmentation with SAM2 under Weak Prompts](https://arxiv.org/abs/2604.17115) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inference-time Unlearning Using Conformal Prediction](https://arxiv.org/abs/2602.03787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inferring and Predicting Clade-Level Relative Transmission Fitness in Seasonal Influenza A Using Differential Population Growth Rate and Deep Learning](https://arxiv.org/abs/2606.22279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inferring Clinically Relevant Molecular Subtypes of Pancreatic Cancer from Routine Histopathology Using Deep Learning](https://doi.org/10.1038/s43856-026-01952-5) | 2026 | Communications Medicine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -58,7 +59,7 @@
 | [Leakage-safe temporal stacking with conformal prediction intervals for supply chain demand forecasting](https://doi.org/10.5281/zenodo.25015442) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Learning a Food World Model That Predicts the Next State from Production Data](https://arxiv.org/abs/2611.28319) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning a Sampling-Free Variational DNN Plugin from Tiny Training Sets to Refine OOD Segmentation With Uncertainty Estimation](https://doi.org/10.59275/j.melba.2026-6d54) | 2026 | Machine Learning for Biomedical Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Learning-Based Geometric Leader-Follower Control for Cooperative Rigid-Payload Transport with Aerial Manipulators](https://arxiv.org/abs/2602.21768) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning-Based Geometric Leader-Follower Control for Cooperative Rigid-Payload Transport with Aerial Manipulators](https://doi.org/10.1109/icuas69441.2026.11598608) | 2026 | International Conference on Unmanned Aircraft Systems (ICUAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning-Based Motion Planning for Dynamic Environments: From Foundational Algorithms to Emerging Paradigms](https://arxiv.org/abs/2608.00625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Complex Physical Regimes via Coverage-oriented Uncertainty Quantification: An application to the Critical Heat Flux](https://arxiv.org/abs/2602.21701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Context-conditioned Gaussian Overbounds for Convolution-Based Uncertainty Propagation](https://arxiv.org/abs/2605.15789) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -73,8 +74,7 @@
 | [Learning to Adapt and Calibrate: Score Distribution Alignment for Few-Shot Uncertainty Prediction in Medical VLMs](https://arxiv.org/abs/2609.10333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Adapt Cross-Domain Preferences via Meta-LoRA for LLM Personalization](https://arxiv.org/abs/2608.12389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Probe LLM-Generated Controllers Online with Conformally Regularized Data Sampling](https://arxiv.org/abs/2611.40112) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning to Select Like Humans: Explainable Active Learning for Medical Imaging](https://arxiv.org/abs/2602.13308) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Learning Uncertainty from Sequential Internal Dispersion in Large Language Models](https://arxiv.org/abs/2604.15741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning to Select Like Humans: Explainable Active Learning for Medical Imaging](https://doi.org/10.1109/cai68641.2026.11536249) | 2026 | IEEE Conference on Artificial Intelligence (CAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Learning When to Sample: Confidence-Aware Selective Sampling for Efficient Chain-of-Thought Reasoning](https://arxiv.org/abs/2603.08999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning with Embedded Linear Equality Constraints via Variational Bayesian Inference](https://arxiv.org/abs/2604.24911) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Leave a Window Out: Modifying the Jackknife for Predictive Inference in Time Series](https://arxiv.org/abs/2605.30292) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

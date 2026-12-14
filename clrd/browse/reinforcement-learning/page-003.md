@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [StitchCUDA: An Automated Multi-Agents End-to-End GPU Programing Framework with Rubric-based Agentic Reinforcement Learning](https://proceedings.mlr.press/v306/li26jc.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Stop Unnecessary Reflection: Training LRMs for Efficient Reasoning with Adaptive Reflection and Length Coordinated Penalty](https://proceedings.iclr.cc/paper_files/paper/2026/hash/08fe50bf209c57eecf0804f9f9ed639f-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Structure Detection for Contextual Reinforcement Learning](https://doi.org/10.1609/aaai.v40i34.40137) | 2026 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [STVG-R1: Incentivizing Instance-Level Reasoning and Grounding in Videos via Reinforcement Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ee6630dcbcff857026e474fc857aa9f0-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [SUSD: Structured Unsupervised Skill Discovery through State Factorization](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a94bdb20bfb4bd6fb534cf8f9c6bd124-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [SWE-MiniSandbox: Container-Free Reinforcement Learning for Building Software Engineering Agents](https://proceedings.mlr.press/v306/yuan26l.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale](https://proceedings.mlr.press/v306/badertdinov26a.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Synergizing Understanding and Generation with Interleaved Analyzing-Drafting Thinking](https://proceedings.iclr.cc/paper_files/paper/2026/hash/741ff9e19bc28050b4d815726ec792c9-Abstract-Conference.html) | 2026 | ICLR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [TABX: A High-Throughput Sandbox Battle Simulator for Multi-Agent Reinforcement Learning](https://proceedings.mlr.press/v306/lee26az.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [TADPO: Reinforcement Learning Goes Off-road](https://doi.org/10.1109/icra57385.2026.11695992) | 2026 | ICRA | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Task-Aware Exploration via a Predictive Bisimulation Metric](https://proceedings.mlr.press/v306/liang26o.html) | 2026 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -196,11 +204,3 @@
 | [Advancing Medical Imaging and AI: The Siemens Healthineers AI Center and FAU Partnership](https://doi.org/10.1007/978-3-032-43539-2_17) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
 | [Advancing Quantum Reinforcement Learning with Differentiable Quantum Architecture Search and Adaptive Non-local Observables](https://arxiv.org/abs/2611.19182) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Advancing Smart and Sustainable Utilities with AI at the Pattern Recognition Lab](https://doi.org/10.1007/978-3-032-43539-2_14) | 2026 | Lecture notes in computer science | — | — | Metadata verified | metadata_api |
-| [Advantage-based Temporal Attack in Reinforcement Learning](https://arxiv.org/abs/2602.19582) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adversarial Instance Generation and Robust Training for Neural Combinatorial Optimization with Multiple Objectives](https://arxiv.org/abs/2601.01665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Adversarial Reward Auditing for Active Detection and Mitigation of Reward Hacking](https://arxiv.org/abs/2602.01750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AEGPO: Adaptive Entropy-Guided Policy Optimization for Diffusion Models](https://arxiv.org/abs/2602.06825) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Aesthetic Camera Viewpoint Suggestion with 3D Aesthetic Field](https://arxiv.org/abs/2602.20363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AffordanceGrasp-R1:Leveraging Reasoning-Based Affordance Segmentation with Reinforcement Learning for Robotic Grasping](https://arxiv.org/abs/2602.03547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A first realization of reinforcement learning-based closed-loop EEG-TMS](https://doi.org/10.1016/j.neuroimage.2026.122176) | 2026 | NeuroImage | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [After Talking with 1,000 Personas: Learning Preference-Aligned Proactive Assistants From Large-Scale Persona Interactions](https://arxiv.org/abs/2602.04000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

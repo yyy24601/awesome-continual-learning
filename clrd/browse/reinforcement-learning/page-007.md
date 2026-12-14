@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Exposure-Aware Informative Path Planning Using Deep Reinforcement Learning](https://arxiv.org/abs/2611.26302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ExRL: Sample-Efficient Online Adaptation of Long-Chunk Policies via Execution Length Control](https://arxiv.org/abs/2611.13482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Extending Puzzle for Mixture-of-Experts Reasoning Models with Application to GPT-OSS Acceleration](https://arxiv.org/abs/2602.11937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ExtremControl: Low-Latency Humanoid Teleoperation with Scaled Velocity Feedforward](https://arxiv.org/abs/2602.11321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Eyes in the Update? Learning Where Rewards Land in Multimodal Reasoning](https://arxiv.org/abs/2611.22438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fade to... Red? Scheduling Coloured Noise Exploration Supports Efficient Robot Learning with Reduced Movement Jerk](https://arxiv.org/abs/2611.11868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fairness-Aware Clustered Deep Reinforcement Learning for Multi-User Dynamic Spectrum Access under Imperfect Sensing](https://doi.org/10.5281/zenodo.25076509) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Fairness Begins with State: Purifying Latent Preferences for Hierarchical Reinforcement Learning in Interactive Recommendation](https://arxiv.org/abs/2603.03820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fairness over Equality: Correcting Social Incentives in Asymmetric Sequential Social Dilemmas](https://doi.org/10.65109/czpz7833) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fair Recourse for All: Ensuring Individual and Group Fairness in Counterfactual Explanations](https://doi.org/10.1109/tai.2026.3688207) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FamilySpace: From Emergent Chemical Semantics to Controllable Crystal Generation](https://arxiv.org/abs/2611.25452) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [HyperGraphPro: Progress-Aware Reinforcement Learning for Structure-Guided Hypergraph RAG](https://arxiv.org/abs/2601.17755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperPage: Learned Page Layouts for Disk-Resident Graph Vector Indexes](https://arxiv.org/abs/2611.16149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperSkill: Training-Free Omnimodal GRPO via Hypergraph-Indexed Skill-Library Evolution](https://arxiv.org/abs/2611.15178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hypersonic Flow Control: Generalized Deep Reinforcement Learning for Hypersonic Intake Unstart Control under Uncertainty](https://doi.org/10.1063/5.0324870) | 2026 | Physics of Fluids | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [HyperWalker: Dynamic Hypergraph-Based Deep Diagnosis for Multi-Hop Clinical Modeling across EHR and X-Ray in Medical VLMs](https://arxiv.org/abs/2601.13919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hán Dān Xué Bù (Mimicry) or Qīng Chū Yú Lán (Mastery)? A Cognitive Perspective on Reasoning Distillation in Large Language Models](https://arxiv.org/abs/2601.05019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [I2C-GRPO: Insight Importance Checklist for Reinforcement Learning in a Multi-Agent DDoS Alert Triage Workflow](https://arxiv.org/abs/2611.17534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IBISAgent: Reinforcing Pixel-Level Visual Reasoning in MLLMs for Universal Biomedical Object Referring and Segmentation](https://arxiv.org/abs/2601.03054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ICPRL: Acquiring Physical Intuition from Interactive Control](https://arxiv.org/abs/2603.13295) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Identifying Latent Intentions via Inverse Reinforcement Learning in Repeated Linear Public Good Games](https://arxiv.org/abs/2601.08803) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [IDSelect: A RL-Based Cost-Aware Selection Agent for Video-based Multi-Modal Person Recognition](https://arxiv.org/abs/2602.18990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

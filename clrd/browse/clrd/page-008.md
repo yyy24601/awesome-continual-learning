@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedSpeech: Federated Text-to-Speech with Continual Learning](https://doi.org/10.24963/ijcai.2021/527) | 2021 | IJCAI | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Few-Shot and Continual Learning with Attentive Independent Mechanisms](https://openaccess.thecvf.com/content/ICCV2021/html/Lee_Few-Shot_and_Continual_Learning_With_Attentive_Independent_Mechanisms_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Few-Shot Class-Incremental Learning via Relation Knowledge Distillation](https://doi.org/10.1609/aaai.v35i2.16213) | 2021 | AAAI | A | A&#42; | Metadata verified | metadata_api |
+| [Few-Shot Incremental Learning with Continually Evolved Classifiers](https://openaccess.thecvf.com/content/CVPR2021/html/Zhang_Few-Shot_Incremental_Learning_With_Continually_Evolved_Classifiers_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Few-Shot Lifelong Learning](https://doi.org/10.1609/aaai.v35i3.16334) | 2021 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Flattening sharpness for dynamic gradient projection memory benefits continual learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/9b16759a62899465ab21e2e79d2ef75c-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Formalizing the Generalization-Forgetting Trade-off in Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/901797aebf0b23ecbab534d61ad33bb1-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | [Backpropamine: Training Self-Modifying Neural Networks with Differentiable Neuromodulated Plasticity](https://arxiv.org/abs/2002.10585) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Compacting, Picking and Growing for Unforgetting Continual Learning](https://proceedings.neurips.cc/paper_files/paper/2019/hash/3b220b436e5f3d917a1e649a0dc0281c-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Complementary Learning for Overcoming Catastrophic Forgetting Using Experience Replay](https://arxiv.org/abs/1903.04566) | 2019 | IJCAI | B | A&#42; | Metadata verified | curated_label |
-| [Continual learning by asymmetric loss approximation with single-side overestimation](https://arxiv.org/abs/1908.02984) | 2019 | ICCV | A | A&#42; | Metadata verified | curated_label |
-| [Continual learning with adaptive weights (claw)](https://arxiv.org/abs/1911.09514) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Continual learning with hypernetworks](https://arxiv.org/abs/1906.00695) | 2019 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [Continual Unsupervised Representation Learning](https://proceedings.neurips.cc/paper_files/paper/2019/hash/861578d797aeb0634f77aff3f488cca2-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

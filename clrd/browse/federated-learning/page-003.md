@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedTVD: Balancing Data Quality and Quantity for Robust Federated Learning](https://doi.org/10.1016/j.future.2025.108177) | 2026 | Future Generation Computer Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [From Data Heterogeneity to Convergence: A Data-Centric Review of Federated Learning](https://doi.org/10.1016/j.neucom.2026.135005) | 2026 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Function-Space ADMM for Decentralized Federated Learning: A Control Theoretic Perspective](https://doi.org/10.1109/jiot.2026.3690200) | 2026 | IEEE Internet of Things Journal | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GTAFL: Addressing Test-Agnostic Long-Tailed Federated Learning in Medical Image](https://doi.org/10.1109/jbhi.2026.3693747) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [IoT and AI Architectures for Environmental Monitoring: A Deployment-Aware Systematic Review on Desertification and Illegal Logging](https://doi.org/10.3390/iot7040108) | 2026 | IoT | C | — | Metadata verified | metadata_api |
@@ -202,5 +204,3 @@
 | [Byzantine-Robust Muon: Resilient Momentum Orthogonalization for Distributed Learning](https://arxiv.org/abs/2611.13137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [C2FL: Clustered Continual Federated Learning under Spatial and Temporal Drift](https://arxiv.org/abs/2606.18003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CA-AFP: Cluster-Aware Adaptive Federated Pruning](https://arxiv.org/abs/2603.01739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CACTUS: Mask-Guided Semantic Clean-Label Backdoors in Decentralized Federated Learning](https://arxiv.org/abs/2609.02450) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CA-HFP: Curvature-Aware Heterogeneous Federated Pruning with Model Reconstruction](https://doi.org/10.1109/icme66108.2026.11791936) | 2026 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Repurposing Backdoors for Good: Ephemeral Intrinsic Proofs for Verifiable Aggregation in Cross-silo Federated Learning](https://arxiv.org/abs/2603.10692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reputation-driven Cooperation in Lattice-based Decentralized Federated Learning through Evolutionary Game Theory](https://arxiv.org/abs/2608.01197) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resilience Beyond Stationary Client Unavailability: Unlocking Efficient and Unbiased Federated Learning](https://arxiv.org/abs/2609.04763) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resilient cellular networks: a comprehensive review of security, privacy, and DDoS mitigation across 4G, 5G, and emerging 6G networks](https://doi.org/10.1186/s13638-026-02711-9) | 2026 | Journal on Wireless Communications and Networking | — | — | Metadata verified | metadata_api |
 | [Resilient Decentralized Wireless Federated Learning via Gradient Tracking with AdamW](https://arxiv.org/abs/2608.25535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -204,3 +202,5 @@
 | [TIP: Resisting Gradient Inversion via Targeted Interpretable Perturbation in Federated Learning](https://arxiv.org/abs/2602.11633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TITAN-FedAnil+: Trust-Based Adaptive Blockchain Federated Learning for Resource-Constrained Intelligent Enterprises](https://arxiv.org/abs/2606.04388) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TL++: Accuracy and Privacy Preserving Traversal Learning for Distributed Intelligent Systems](https://arxiv.org/abs/2606.25627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TOFD: Target-Oriented Feature Decoupling against Poisoning Attacks in Split Federated Learning](https://arxiv.org/abs/2608.07274) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tokenized Reward Systems for Federated Learning: The Privacy vs. Fairness Tradeoff](https://arxiv.org/abs/2611.16065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

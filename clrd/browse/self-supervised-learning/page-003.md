@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rethinking the Sample Relations for Few-Shot Classification](https://doi.org/10.1016/j.imavis.2025.105550) | 2025 | Image and Vision Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Global Cross-Modal Geo-Localization: A Million-Scale Dataset and a Physical Consistency Learning Framework](https://doi.org/10.1016/j.isprsjprs.2026.10.001) | 2027 | ISPRS Journal of Photogrammetry and Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Improving Spatial Allocation for Energy System Coupling with Graph Neural Networks](https://doi.org/10.1016/j.epsr.2026.113519) | 2027 | Electric Power Systems Research | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Toward Robust LLM-Based Judges: Taxonomic Bias Evaluation and Debiasing Optimization](https://doi.org/10.1016/j.inffus.2026.104801) | 2027 | Information Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [16 new quasars at the end of the reionization unveiled by self-supervised learning](https://doi.org/10.1051/0004-6361/202557039) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | metadata_api |
+| [3D Cell Morphology--Clinical Text Contrastive Learning with Voxel Swin Transformer and Finding Encoder Domain-Adaptation](https://arxiv.org/abs/2611.18686) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [3D CT-to-PET Translation via Latent Brownian Bridge Diffusion](https://doi.org/10.1109/swc69865.2026.11764020) | 2026 | IEEE Smart World Congress (SWC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [3D Masked Autoencoders are Robust Learners of Volumetric and Multimodal Cellular Representations for Microscopy](https://arxiv.org/abs/2606.23964) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A100: A Hybrid Vision Foundation Model for Agricultural Plant Image Analysis](https://arxiv.org/abs/2610.22991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [$A^3$-VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation](https://arxiv.org/abs/2611.06447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Backbone Benchmarking Study on Self-supervised Learning as a Auxiliary Task with Texture-based Local Descriptors for Face Analysis](https://doi.org/10.1007/s42979-026-04871-3) | 2026 | SN Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -196,11 +204,3 @@
 | [Beyond Statistical Co-occurrence: Unlocking Intrinsic Semantics for Tabular Data Clustering](https://arxiv.org/abs/2604.10865) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Success and Failure: Length-Aware Contrastive Learning for GUI Agents](https://arxiv.org/abs/2608.21830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond the Academic Monoculture: A Unified Framework and Industrial Perspective for Attributed Graph Clustering](https://arxiv.org/abs/2603.20829) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Topical Similarity: Contrastive Evidence Retrieval with Interpretable Attention Alignment in RAG](https://arxiv.org/abs/2606.01482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Waveform Robustness: Robust Feature-Vocoder Adversarial Attacks on Automatic Speech Recognition](https://arxiv.org/abs/2606.05678) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bias Mitigation in Face Recognition via Demographic-based Supervised Contrastive Learning](https://arxiv.org/abs/2608.12971) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bifrost: Empowering Pretrained Language Model with Fallibility Representation for Log-Based Fault Diagnosis](https://doi.org/10.1145/3832783.3834433) | 2026 | Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [BiggerGeoSound: Scaling and Rethinking Bioacoustic Cross-View Geo-Localization](https://arxiv.org/abs/2612.13078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BiGSyn: A Bi-Level Heterogeneous Graph Contrastive Learning Framework for Interpretable Drug Synergy Prediction](https://arxiv.org/abs/2611.20603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BiJEPA: Bi-directional Joint Embedding Predictive Architecture for Symmetric Representation Learning](https://arxiv.org/abs/2603.00049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BioCOMPASS: Integrating Biomarkers into Transformer-Based Immunotherapy Response Prediction](https://arxiv.org/abs/2604.00739) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

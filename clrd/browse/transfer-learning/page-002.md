@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Clustering Individual Changes-Driven Transfer Learning and Interpolation Strategy for Dynamic Multiobjective Optimization](https://doi.org/10.1109/tevc.2025.3640711) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | metadata_api |
 | [Adaptive Model-Based Transfer Learning for Dynamic HVAC Control](https://doi.org/10.1109/tase.2026.3679728) | 2026 | IEEE Transactions on Automation Science and Engineering | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Decoupled Basis-Vector-Driven Generative Framework for Dynamic Multi-Objective Optimization](https://doi.org/10.1109/tevc.2026.3727397) | 2026 | IEEE Transactions on Evolutionary Computation | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Compositional Meta-Learning for Mitigating Task Heterogeneity in Physics-Informed Neural Networks](https://doi.org/10.1016/j.patcog.2026.113797) | 2026 | Pattern Recognition | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -22,6 +23,7 @@
 | [Beyond Humans: Multispecies Animal Face Recognition Using Transfer Learning](https://doi.org/10.1016/j.imavis.2026.106279) | 2027 | Image and Vision Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Evolutionary-based Transfer Learning for Physical Attack on End-to-End Autoencoder Communications](https://doi.org/10.1016/j.jnca.2026.104622) | 2027 | Journal of Network and Computer Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fairness-Aware Partial-label Domain Adaptation for Voice Classification of Parkinson&#x27;s and ALS](https://doi.org/10.1016/j.patrec.2026.11.023) | 2027 | Pattern Recognition Letters | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Learning Rate Engineering: From Coarse Single Parameter to Layered Evolution](https://doi.org/10.1016/j.neucom.2026.135504) | 2027 | Neurocomputing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Data Efficiency Study of Synthetic Fog for Object Detection Using the Clear2Fog Pipeline](https://doi.org/10.1016/j.neucom.2026.134798) | 2026 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [Adopting State-of-the-Art Pretrained Audio Representations for Music Recommender Systems](https://doi.org/10.1145/3808222) | 2026 | ACM Transactions on Recommender Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Priority-Aware Dual-Channel Feature Fusion Method for Urban Rail Service Traffic Classification](https://doi.org/10.1007/s10489-026-07560-z) | 2026 | Applied Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [Beyond Feature and Structure Alignment: Learning Transferable Propagation Knowledge for Graph Foundation Models](https://arxiv.org/abs/2607.28980) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Hate: Differentiating Uncivil and Intolerant Speech in Multimodal Content Moderation](https://arxiv.org/abs/2603.22985) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Non-IID: Learner--Client Distribution Mismatch in Federated Learning](https://arxiv.org/abs/2608.27715) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Owls: Subliminal Learning Can Transfer Learned Capabilities and Backdoors](https://arxiv.org/abs/2610.10657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Beyond Pseudo-Labeling: Retrieval-Augmented Visual Tuning for Semi-Supervised Learning in the Wild](https://arxiv.org/abs/2612.03958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

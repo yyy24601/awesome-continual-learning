@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Demand Acceptance using Reinforcement Learning for Dynamic Vehicle Routing Problem with Emission Quota](https://arxiv.org/abs/2603.13279) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Demonstration-Free Skill Composition for Navigation and Manipulation](https://arxiv.org/abs/2611.25462) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Demonstration-Guided Observation Attacks on Black-Box Safe Reinforcement Learning Controllers for Robotic Systems](https://arxiv.org/abs/2602.16543) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dep-Search: Learning Dependency-Aware Reasoning Traces with Persistent Memory](https://arxiv.org/abs/2601.18771) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Depth Before Breadth: Reverse-to-Forward Curriculum with Advantage Decomposition for LLM Agent](https://arxiv.org/abs/2611.24697) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DER Aggregators in Wholesale Electricity Markets: A Hybrid Mean-Field Framework with Endogenous Price Feedback](https://arxiv.org/abs/2611.16230) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeRep: Learning Depth Representations for End-to-End Navigation in Cluttered Environments](https://arxiv.org/abs/2611.13499) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DermoGPT: Open Weights and Open Data for Morphology-Grounded Dermatological Reasoning MLLMs](https://arxiv.org/abs/2601.01868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Descent-Guided Policy Gradient for Scalable Cooperative Multi-Agent Learning](https://arxiv.org/abs/2602.20078) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Design and Effectiveness Evaluation of Multi-Strategy Collaborative Control Algorithm for Expressways](https://doi.org/10.4271/2026-99-3124) | 2026 | SAE technical papers on CD-ROM/SAE technical paper series | — | — | Metadata verified | metadata_api |
 | [Design and Empirical Study of a Large Language Model-Based Multi-Agent Investment System for Chinese Public REITs](https://arxiv.org/abs/2602.00082) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Explore with Long-term Memory: A Benchmark and Multimodal LLM-based Reinforcement Learning Framework for Embodied Exploration](https://arxiv.org/abs/2601.10744) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the holographic entropy cone via reinforcement learning](https://doi.org/10.1007/jhep06(2026)267) | 2026 | Journal of High Energy Physics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring Weaknesses in Function Call Models via Reinforcement Learning: An Adversarial Data Augmentation Approach](https://arxiv.org/abs/2601.19122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exposure-Aware Informative Path Planning Using Deep Reinforcement Learning](https://arxiv.org/abs/2611.26302) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ExRL: Sample-Efficient Online Adaptation of Long-Chunk Policies via Execution Length Control](https://arxiv.org/abs/2611.13482) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Extending Puzzle for Mixture-of-Experts Reasoning Models with Application to GPT-OSS Acceleration](https://arxiv.org/abs/2602.11937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ExtremControl: Low-Latency Humanoid Teleoperation with Scaled Velocity Feedforward](https://arxiv.org/abs/2602.11321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Eyes in the Update? Learning Where Rewards Land in Multimodal Reasoning](https://arxiv.org/abs/2611.22438) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fade to... Red? Scheduling Coloured Noise Exploration Supports Efficient Robot Learning with Reduced Movement Jerk](https://arxiv.org/abs/2611.11868) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fairness-Aware Clustered Deep Reinforcement Learning for Multi-User Dynamic Spectrum Access under Imperfect Sensing](https://doi.org/10.5281/zenodo.25076509) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Fairness Begins with State: Purifying Latent Preferences for Hierarchical Reinforcement Learning in Interactive Recommendation](https://arxiv.org/abs/2603.03820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

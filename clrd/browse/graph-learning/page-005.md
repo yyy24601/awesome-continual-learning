@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Deep Reinforcement Learning on Item-Compatibility Graphs for One-Dimensional Bin Packing](https://arxiv.org/abs/2609.25397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DeepStage: Learning Autonomous Defense Policies Against Multi-Stage APT Campaigns](https://doi.org/10.1109/csr69374.2026.11759781) | 2026 | IEEE International Conference on Cyber Security and Resilience (CSR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DeepXplain: XAI-Guided Autonomous Defense Against Multi-Stage APT Campaigns](https://arxiv.org/abs/2603.21296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DefaultGNN: A Dual-Perspective GNN Framework for Predicting Corporate Default from Buyer-Seller Transaction Networks](https://doi.org/10.1145/3799682.3840153) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DEFEAT: Stitching Fragmented File I/O Contexts for Early Ransomware Detection](https://arxiv.org/abs/2609.21426) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Degeneracy-Aware Resilient Resource Allocation in Cell-Free Cache-Aided MU-MIMO Networks](https://arxiv.org/abs/2606.24611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Degraded but Not Entirely Ineffective: PE-Based Deformable Graph Neural Networks](https://arxiv.org/abs/2609.13712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Degree-Mass Message Passing for Betweenness Ranking in Directed and Undirected Networks](https://doi.org/10.1145/3799682.3840622) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DeKoR: Decomposed Knowledge Routing for Efficient GNN--LLM Fusion](https://arxiv.org/abs/2610.14710) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Demographically-Informed Heat-Mortality Risk Curves via Risk Graph Neural Networks](https://arxiv.org/abs/2607.21131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DeNA-SGN: Deterministic Neighborhood Aggregation for Verified Spiking Graph Inference](https://arxiv.org/abs/2611.14775) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DepTGL: A Parallel Framework for Memory-based TGNN Training with Adaptive Temporal Data Dependency Management](https://arxiv.org/abs/2608.16305) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Factored Sparse Approximate Inverse Preconditioning via Spectral Optimization](https://arxiv.org/abs/2606.22742) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FairGU: Fairness-aware Graph Unlearning in Social Networks](https://arxiv.org/abs/2601.09469) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fairness-Aware Network Embeddings: Methods, Applications, and Challenges](https://arxiv.org/abs/2608.19381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FairProp: Fair Node Representation Learning via Differentiable Propagation Layers](https://arxiv.org/abs/2610.06484) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Faithful, Sufficient and Understandable: Rethinking Graph Counterfactual Explanations via Discrete Diffusion Inversion](https://arxiv.org/abs/2608.12083) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fake News Detection in Social Media Using Graph Neural Networks and Reinforcement Learning](https://doi.org/10.20944/preprints202612.1072.v1) | 2026 | Preprints.org | — | — | Metadata verified | metadata_api |
-| [FAME: Forecasting Academic Impact via Continuous-Time Manifold Evolution](https://arxiv.org/abs/2605.07208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FASE : A Fairness-Aware Spatiotemporal Event Graph Framework for Predictive Policing](https://arxiv.org/abs/2604.18644) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FAST: A Holistic Framework for Optimizing Memory-I/O, Computation, and Sampling in Temporal GNN Training](https://doi.org/10.1145/3832810.3832847) | 2026 | Proceedings of the 55th International Conference on Parallel Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Fast and Consistent Structure Learning in Graphical Models via Approximate Cross-Validation](https://arxiv.org/abs/2611.30822) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast contracted Clebsch--Gordan tensor products for equivariant graph neural networks](https://doi.org/10.1088/2632-2153/aec40f) | 2026 | Machine Learning: Science and Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Fast, Data-driven Congestion Management using Phase-shifting Transformers](https://arxiv.org/abs/2612.08029) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

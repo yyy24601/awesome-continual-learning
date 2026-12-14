@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Prediction and Control in Continual Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/c94bbbef466ab1b2cfa100e41413b3a8-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
+| [Preventing Zero-Shot Transfer Degradation in Continual Learning of Vision-Language Models (ZSCL)](https://arxiv.org/abs/2303.06628) | 2023 | CVPR | A | A&#42; | Conflict | curated_label |
+| Progressive Prompts: Continual Learning for Language Models without Forgetting | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
+| Progressive Voronoi Diagram Subdivision Enables Accurate Data-free Class-Incremental Learning | 2023 | ICLR | A | A&#42; | Candidate | curated_label |
 | [Saving 100x Storage: Prototype Replay for Reconstructing Training Sample Distribution in Class-Incremental Semantic Segmentation](https://proceedings.neurips.cc/paper_files/paper/2023/hash/708e0d691a22212e1e373dc8779cbe53-Abstract-Conference.html) | 2023 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |
 | Sparse Coding in a Dual Memory System for Lifelong Learning | 2023 | AAAI | A | A&#42; | Candidate | curated_label |
 | [The dormant neuron phenomenon in deep reinforcement learning](https://proceedings.mlr.press/v202/sokar23a.html) | 2023 | ICML | A | A&#42; | Candidate | official_proceedings_exact_title_year |
@@ -200,7 +204,3 @@
 | [ECONET: Effective Continual Pretraining of Language Models for Event Temporal Reasoning](https://arxiv.org/abs/2012.15283) | 2021 | EMNLP | B | A&#42; | Metadata verified | curated_label |
 | [Efficient Feature Transformations for Discriminative and Generative Continual Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Verma_Efficient_Feature_Transformations_for_Discriminative_and_Generative_Continual_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Federated Continual Learning with Weighted Inter-client Transfer](https://proceedings.mlr.press/v139/yoon21b.html) | 2021 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [FedSpeech: Federated Text-to-Speech with Continual Learning](https://doi.org/10.24963/ijcai.2021/527) | 2021 | IJCAI | B | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Few-Shot and Continual Learning with Attentive Independent Mechanisms](https://openaccess.thecvf.com/content/ICCV2021/html/Lee_Few-Shot_and_Continual_Learning_With_Attentive_Independent_Mechanisms_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Few-Shot Class-Incremental Learning via Relation Knowledge Distillation](https://doi.org/10.1609/aaai.v35i2.16213) | 2021 | AAAI | A | A&#42; | Metadata verified | metadata_api |
-| [Few-Shot Incremental Learning with Continually Evolved Classifiers](https://openaccess.thecvf.com/content/CVPR2021/html/Zhang_Few-Shot_Incremental_Learning_With_Continually_Evolved_Classifiers_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |

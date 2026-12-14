@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Dictionary Approach to Domain-Invariant Learning in Deep Networks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/490640b43519c77281cb2f8471e61a71-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Attract, Perturb, and Explore: Learning a Feature Alignment Network for Semi-supervised Domain Adaptation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2235_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Automated Synthetic-to-Real Generalization](https://proceedings.mlr.press/v119/chen20x.html) | 2020 | ICML | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Bi-Directional Generation for Unsupervised Domain Adaptation](https://doi.org/10.1609/aaai.v34i04.6137) | 2020 | AAAI | A | A&#42; | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Classes Matter: A Fine-grained Adversarial Approach to Cross-domain Semantic Segmentation](https://www.ecva.net/papers/eccv_2020/papers_ECCV/html/2246_ECCV_2020_paper.php) | 2020 | ECCV | B | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -44,6 +46,8 @@
 | [GAN-based Domain Adaptation for Image-aware Layout Generation in Advertising Poster Design](https://doi.org/10.1109/tpami.2025.3602846) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [GSwap: Realistic Head Swapping with Dynamic Neural Gaussian Field](https://doi.org/10.1109/tvcg.2026.3670403) | 2026 | IEEE Transactions on Visualization and Computer Graphics | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Gumbel-BEARD: Automatic Layer Selection for Self-Supervised Adaptation of Whisper in Low-Resource Domains](https://doi.org/10.21437/interspeech.2026-825) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [LFM: Leveraging Foundation Models for Source-Free Universal Domain Adaptation](https://doi.org/10.1109/tmm.2026.3730952) | 2026 | IEEE Transactions on Multimedia | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [LiDSeg: Linear DehazeFormer Guidance for Efficient Semantic Segmentation in Adverse Weather Conditions](https://doi.org/10.5244/c.40.306) | 2026 | BMVC | C | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MambAdapter: Lightweight Mamba-Based Adapters for Parameter-Efficient Transfer Learning in Speech and Audio](https://doi.org/10.21437/interspeech.2026-1522) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Source-Free Domain Adaptation with Vision-Language Prior](https://doi.org/10.1007/s11263-026-03023-7) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Unknown-aware Dual-temperature Open-set Contrastive Graph Domain Adaptation](https://doi.org/10.1109/tpami.2026.3759479) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -86,6 +90,7 @@
 | [GeoDINO: A Unified Geometry-Aware Framework for Multimodal Remote Sensing Semantic Segmentation Across Domains](https://doi.org/10.1109/tgrs.2026.3755058) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HMVLA: Hyperbolic Multimodal Fusion for Vision-Language-Action Models](https://doi.org/10.1109/icassp55912.2026.11464207) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LeapVAD: A Leap in Autonomous Driving via Cognitive Perception and Dual-Process Thinking](https://doi.org/10.1109/tnnls.2025.3626711) | 2026 | TNNLS | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Learning Fair Domain Adaptation with Virtual Label Distribution](https://doi.org/10.1109/icassp55912.2026.11461457) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Memory-anchored multimodal cross-domain adaptation for drug response prediction from cell lines to patients](https://doi.org/10.1016/j.patcog.2026.114142) | 2026 | Pattern Recognition | B | — | Metadata verified | metadata_api |
 | [Modality representation disentanglement and domain-guided learning for unsupervised domain adaptation](https://doi.org/10.1016/j.cviu.2026.105055) | 2026 | Computer Vision and Image Understanding | B | — | Metadata verified | metadata_api |
 | [Open-Set Domain Adaptation via Free Boundary Optimal Transport With Support Control](https://doi.org/10.1109/tnnls.2026.3710193) | 2026 | TNNLS | B | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [A Lightweight Foundation Model for Collider Physics with Multi-Domain Adaptation](https://arxiv.org/abs/2607.27501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aligning the Incomplete: Joint Distribution Calibration for Multimodal EEG-Eye Emotion Recognition](https://arxiv.org/abs/2609.39413) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching](https://arxiv.org/abs/2611.23229) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Multi-Dataset Benchmark of YOLO-Based Weed Detection in Precision Agriculture](https://arxiv.org/abs/2609.33991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Multi-Modal Framework with Cross-Subject Pseudo-Labeling and Semantic Alignment for Micro-Gesture Recognition](https://arxiv.org/abs/2606.13030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Multi-Resolution Multi-Domain Pre-Training Framework for Universal Traffic Forecasting](https://arxiv.org/abs/2609.13878) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Multisite Super Learner for Survival Prediction with Limited Target-Site Data](https://arxiv.org/abs/2611.23675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Adversarial Zero-Shot Learning Approach for Anomaly Detection in Multivariate IoT Traffic Data](https://arxiv.org/abs/2609.03505) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
