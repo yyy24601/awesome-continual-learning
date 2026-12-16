@@ -4,7 +4,23 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Incremental Object Detection via Meta-Learning](https://doi.org/10.1109/tpami.2021.3124133) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Improving Scheduled Sampling with Elastic Weight Consolidation for Neural Machine Translation](https://arxiv.org/abs/2109.06308) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Class Learning using Variational Autoencoders with Similarity Learning](https://arxiv.org/abs/2110.01303) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental cluster validity index-guided online learning for performance and robustness to presentation order](https://arxiv.org/abs/2108.07743) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Deep Neural Network Learning using Classification Confidence Thresholding](https://arxiv.org/abs/2106.11437) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Few-shot Text Classification with Multi-round New Classes: Formulation, Dataset and System](https://arxiv.org/abs/2104.11882) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Knowledge Based Question Answering](https://arxiv.org/abs/2101.06938) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Learning and State-Space Evolving Fuzzy Control of Nonlinear Time-Varying Systems with Unknown Model](https://arxiv.org/abs/2102.09503) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Learning for Animal Pose Estimation using RBF k-DPP](https://arxiv.org/abs/2110.13598) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Learning for End-to-End Automatic Speech Recognition](https://doi.org/10.1109/asru51503.2021.9687910) | 2021 | IEEE Automatic Speech Recognition and Understanding Workshop (ASRU) | — | — | Metadata verified | metadata_api |
+| [Incremental Learning for Multi-organ Segmentation with Partially Labeled Datasets](https://arxiv.org/abs/2103.04526) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Learning for Personalized Recommender Systems](https://arxiv.org/abs/2108.13299) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental learning of LSTM framework for sensor fusion in attitude estimation](https://arxiv.org/abs/2108.03173) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Learning of Probabilistic Movement Primitives (ProMPs) for Human-Robot Cooperation](https://arxiv.org/abs/2105.13775) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Learning Techniques for Online Human Activity Recognition](https://arxiv.org/abs/2109.09435) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incrementally Zero-Shot Detection by an Extreme Value Analyzer](https://arxiv.org/abs/2103.12609) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Meta-Learning via Episodic Replay Distillation for Few-Shot Image Recognition](https://arxiv.org/abs/2111.04993) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Multi-Target Domain Adaptation for Object Detection with Efficient Domain Transfer](https://arxiv.org/abs/2104.06476) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [In Defense of the Learning Without Forgetting for Task Incremental Learning](https://arxiv.org/abs/2107.12304) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Inexact bilevel stochastic gradient methods for constrained and unconstrained lower-level problems](https://arxiv.org/abs/2110.00604) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Intrusion Prevention through Optimal Stopping](https://arxiv.org/abs/2111.00289) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -188,19 +204,3 @@
 | [TIE: A Framework for Embedding-based Incremental Temporal Knowledge Graph Completion](https://arxiv.org/abs/2104.08419) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Time Waits for No One! Analysis and Challenges of Temporal Misalignment](https://arxiv.org/abs/2111.07408) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Towards a theory of out-of-distribution learning](https://arxiv.org/abs/2109.14501) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Towards Continual Entity Learning in Language Models for Conversational Agents](https://arxiv.org/abs/2108.00082) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Towards Continual, Online, Self-Supervised Depth](https://arxiv.org/abs/2103.00369) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Towards Fair Affective Robotics: Continual Learning for Mitigating Bias in Facial Expression and Action Unit Recognition](https://arxiv.org/abs/2103.09233) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Towards Federated Learning on Time-Evolving Heterogeneous Data](https://arxiv.org/abs/2112.13246) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Towards Generalized and Incremental Few-Shot Object Detection](https://arxiv.org/abs/2109.11336) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Towards Multi-agent Reinforcement Learning for Wireless Network Protocol Synthesis](https://arxiv.org/abs/2102.01611) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Towards Realistic Single-Task Continuous Learning Research for NER](https://arxiv.org/abs/2110.14694) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Train on Small, Play the Large: Scaling Up Board Games with AlphaZero and GNN](https://arxiv.org/abs/2107.08387) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Transfer Learning for Sequence Generation: from Single-source to Multi-source](https://arxiv.org/abs/2105.14809) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Transfer Learning Gaussian Anomaly Detection by Fine-tuning Representations](https://arxiv.org/abs/2108.04116) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Tuned Compositional Feature Replays for Efficient Stream Learning](https://arxiv.org/abs/2104.02206) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [TyXe: Pyro-based Bayesian neural nets for Pytorch](https://arxiv.org/abs/2110.00276) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Uncertainty-aware Incremental Learning for Multi-organ Segmentation](https://arxiv.org/abs/2103.05227) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Understanding Catastrophic Forgetting and Remembering in Continual Learning with Optimal Relevance Mapping](https://arxiv.org/abs/2102.11343) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Understanding Continual Learning Settings with Data Distribution Drift Analysis](https://arxiv.org/abs/2104.01678) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Unsupervised Class-Incremental Learning Through Confusion](https://arxiv.org/abs/2104.04450) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

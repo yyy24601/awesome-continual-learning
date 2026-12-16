@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Inclusive KL Gradient Flows: Otto-Wasserstein, Fisher-Rao-Gaussian, and Local-Estimator Dynamics](https://arxiv.org/abs/2411.00214) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Incorporating Group Prior into Variational Inference for Tail-User Behavior Modeling in CTR Prediction](https://arxiv.org/abs/2410.15098) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Incorporating uncertainty quantification into travel mode choice modeling: a Bayesian neural network (BNN) approach and an uncertainty-guided active survey framework](https://arxiv.org/abs/2406.10948) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Integrated Near Field Sensing and Communications Using Unitary Approximate Message Passing Based Matrix Factorization](https://arxiv.org/abs/2406.07272) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [jaxspec : a fast and robust Python library for X-ray spectral fitting](https://doi.org/10.1051/0004-6361/202451736) | 2024 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Joint Bayesian Parameter and Model Order Estimation for Low-Rank Probability Mass Tensors](https://arxiv.org/abs/2410.06329) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [J-PLUS: Bayesian object classification with a strum of BANNJOS](https://doi.org/10.1051/0004-6361/202450503) | 2024 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [J-UBIK: The JAX-accelerated Universal Bayesian Imaging Kit](https://arxiv.org/abs/2409.10381) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

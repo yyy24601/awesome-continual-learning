@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficiency, Feasibility, and Incentive-Awareness in Constrained Online Resource Allocation](https://arxiv.org/abs/2507.09473) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Algorithms for Learning and Compressing Monophonic Halfspaces in Graphs](https://arxiv.org/abs/2506.23186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient and Optimal No-Regret Caching under Partial Observation](https://arxiv.org/abs/2503.02758) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Controllable Diffusion via Optimal Classifier Guidance](https://arxiv.org/abs/2505.21666) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Hyperparameter Search for Non-Stationary Model Training](https://arxiv.org/abs/2512.01258) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Knowledge Tracing Leveraging Higher-Order Information in Integrated Graphs](https://arxiv.org/abs/2507.18668) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Model-Based Reinforcement Learning for Robot Control via Online Optimization](https://arxiv.org/abs/2510.18518) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Online Learning and Adaptive Planning for Robotic Information Gathering Based on Streaming Data](https://arxiv.org/abs/2507.13053) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Online Learning with Probing for Sequential User-Centric Selection](https://doi.org/10.3233/faia251181) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OnlineMate: An LLM-Based Multi-Agent Companion System for Cognitive Support in Online Learning](https://arxiv.org/abs/2509.14803) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online model learning with data-assimilated reservoir computers](https://doi.org/10.1007/978-3-031-97567-7_5) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Optimal Parameter Compensation method of High-dimensional PID Controller for Robust stability](https://arxiv.org/abs/2504.14486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Optimization on Hadamard Manifolds: Curvature Independent Regret Bounds on Horospherically Convex Objectives](https://arxiv.org/abs/2509.11236) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Optimization with Unknown Time-varying Parameters](https://arxiv.org/abs/2503.14898) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online-Optimized Gated Radial Basis Function Neural Network-Based Adaptive Control](https://arxiv.org/abs/2506.13168) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online-Optimized RAG for Tool Use and Function Calling](https://arxiv.org/abs/2509.20415) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

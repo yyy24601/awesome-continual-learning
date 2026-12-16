@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Smart Enough to Go Extinct? An Evolutionary Challenge to the Value of General Intelligence and Its Ethical Implications for AGI](https://doi.org/10.1007/s13347-026-01176-4) | 2026 | Philosophy &amp;amp; Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SNR-Adaptive Unified Diffusion for Multi-Task Medical Image Segmentation](https://doi.org/10.1109/smc63593.2026.11789197) | 2026 | IEEE International Conference on Systems, Man, and Cybernetics (SMC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SOAR: Self-Correction for Optimal Alignment and Refinement in Diffusion Models](https://arxiv.org/abs/2604.12617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SoFT: Soft Targets for Generalizable LLM Fine-Tuning](https://arxiv.org/abs/2609.32493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Source-Directed Trajectory Perturbation at First-Order Cost for Domain Generalization in Speech Deepfake Detection](https://arxiv.org/abs/2610.10094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -15,6 +17,7 @@
 | [Spectral Gradient Surgery for Domain-Generalizable Dataset Distillation](https://arxiv.org/abs/2605.18836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spectral Rewiring for Exploration, Purification, and Model Merging](https://arxiv.org/abs/2607.03065) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spoofing-Aware Speaker Verification via Wavelet Prompt Tuning and Multi-Model Ensembles](https://arxiv.org/abs/2601.17557) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation](https://arxiv.org/abs/2612.22905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [SPRINT: Single-Step Generative Recommendation via Average Probability Velocity](https://arxiv.org/abs/2609.34306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [stable-worldmodel: A Platform for Reproducible World Modeling Research and Evaluation](https://arxiv.org/abs/2605.21800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [STAMP: Predicting Out-of-Distribution Generalization without Target Data](https://arxiv.org/abs/2609.32672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [A mathematical theory for understanding when abstract representations emerge in neural networks](https://arxiv.org/abs/2510.09816) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A multi-task neural network for atypical mitosis recognition under domain shift](https://arxiv.org/abs/2508.21035) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Analyzing Memory Effects in Large Language Models through the lens of Cognitive Psychology](https://arxiv.org/abs/2509.17138) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AngioDG: Interpretable Channel-informed Feature-modulated Single-source Domain Generalization for Coronary Vessel Segmentation in X-ray Angiography](https://arxiv.org/abs/2511.17724) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Application of Whisper in Clinical Practice: the Post-Stroke Speech Assessment during a Naming Task](https://arxiv.org/abs/2507.17326) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Approaching Domain Generalization with Embeddings for Robust Discrimination and Recognition of RF Communication Signals](https://arxiv.org/abs/2510.23186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

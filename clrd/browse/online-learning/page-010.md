@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ODEStream: A Buffer-Free Online Learning Framework with ODE-based Adaptor for Streaming Time Series Forecasting](https://arxiv.org/abs/2411.07413) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OffLight: An Offline Multi-Agent Reinforcement Learning Framework for Traffic Signal Control](https://arxiv.org/abs/2411.06601) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OML-AD: Online Machine Learning for Anomaly Detection in Time Series Data](https://arxiv.org/abs/2409.09742) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OMLog: Online Log Anomaly Detection for Evolving System with Meta-learning](https://arxiv.org/abs/2410.16612) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Building Myopic MPC Policies using Supervised Learning](https://arxiv.org/abs/2401.12546) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [One nose but two nostrils: Learn to align with sparse connections between two olfactory cortices](https://doi.org/10.1103/prxlife.2.043016) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OnePerc: A Randomness-aware Compiler for Photonic Quantum Computing](https://arxiv.org/abs/2403.01829) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [A Unified Analysis of Nonstochastic Delayed Feedback for Combinatorial Semi-Bandits, Linear Bandits, and MDPs](https://arxiv.org/abs/2305.08629) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Aux-Drop: Handling Haphazard Inputs in Online Learning Using Auxiliary Dropouts](https://arxiv.org/abs/2303.05155) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bandit Online Learning in Merely Coherent Games with Multi-Point Pseudo-Gradient Estimate](https://arxiv.org/abs/2303.16430) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Best-of-Three-Worlds Linear Bandit Algorithm with Variance-Adaptive Regret Bounds](https://arxiv.org/abs/2302.12370) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Binding-and-folding recognition of an intrinsically disordered protein using online learning molecular dynamics](https://arxiv.org/abs/2302.10348) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bounds for the Tracking Error and Dynamic Regret of Inexact Online Optimization Methods: A General Analysis via Sequential Semidefinite Programs](https://arxiv.org/abs/2303.00937) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Brain-Inspired Spiking Neural Network for Online Unsupervised Time Series Prediction](https://arxiv.org/abs/2304.04697) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

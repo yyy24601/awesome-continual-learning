@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient Training of Probabilistic Neural Networks for Survival Analysis](https://doi.org/10.1109/jbhi.2024.3417369) | 2025 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Infinitely deep Bayesian neural network with signature transform](https://doi.org/10.1016/j.neucom.2025.132563) | 2025 | Neurocomputing | C | — | Metadata verified | metadata_api |
 | [Knowledge-infused probabilistic modelling for decision support in metal additive manufacturing](https://doi.org/10.1016/j.knosys.2025.115212) | 2025 | Knowledge-Based Systems | C | — | Metadata verified | metadata_api |
 | [Seeded Poisson Factorization: leveraging domain knowledge to fit topic models](https://doi.org/10.1016/j.knosys.2025.114116) | 2025 | Knowledge-Based Systems | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -21,6 +22,7 @@
 | [Accelerating Particle-based Energetic Variational Inference](https://doi.org/10.1007/s11222-026-10901-0) | 2026 | Statistics and Computing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Acceleration and its Limits in Gaussian Variational Inference](https://arxiv.org/abs/2610.21020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Collective Variational Principle Unifying Bayesian Inference, Game Theory, and Thermodynamics](https://arxiv.org/abs/2604.27942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comparative Study of Machine Learning Models for Indirect Evaporative Cooling Performance Prediction](https://doi.org/10.2991/978-94-6239-903-7_24) | 2026 | Advances in Engineering Research | — | — | Metadata verified | metadata_api |
 | [A Comprehensive Bayesian Approach to Entity Resolution for Data with Multiple Truths](https://arxiv.org/abs/2608.20601) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cross-Domain Simulator and Benchmark for Uncertainty Quantification in Global 21-cm Inference](https://arxiv.org/abs/2611.30444) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active Inference as the Test-Time Scaling Law for Physical AI Agents](https://arxiv.org/abs/2606.22813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -67,7 +69,8 @@
 | [A Pseudo-Maximum Likelihood Estimator for Nonlinear Diffusions via Projected Gaussian Transition Kernels](https://hal.science/hal-05751127v1) | 2026 | HAL | — | — | Metadata verified | metadata_api |
 | [A quantum-assisted latent surrogate model for Bayesian inversion of heterogeneous material properties on NISQ hardware](https://arxiv.org/abs/2610.18942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Short Review of Estimators for the GLM predictive of Laplace Bayesian Neural Networks](https://arxiv.org/abs/2607.00214) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Stratified Shrinkage Estimation Method for Demand Forecasting in Small and Medium-Sized Enterprises Under Small-Sample Conditions](https://doi.org/10.21203/rs.3.rs-12043263/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [A Stratified Shrinkage Estimation Method for Demand Forecasting in Small and Medium-Sized Enterprises Under Small-Sample Conditions](https://doi.org/10.21203/rs.3.rs-12043263/v1) | 2026 | Research Square | — | — | Conflict | metadata_api |
+| [A Stratified Shrinkage Estimation Method for Demand Forecasting in Small and Medium-Sized Enterprises Under Small-Sample Conditions](https://doi.org/10.2139/ssrn.7781279) | 2026 | SSRN Electronic Journal | — | — | Conflict | metadata_api |
 | [A Survey of Learn-to-Compute Paradigms for Rate-Distortion-Type Problems](https://doi.org/10.1109/mbits.2026.3708110) | 2026 | IEEE BITS the Information Theory Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Asymptotically Valid Laplace Variational Inference for Bayesian Nonparametric Clustering of Marked Point Patterns](https://arxiv.org/abs/2605.09562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Synonymous Variational Perspective on the Rate-Distortion-Perception Tradeoff](https://doi.org/10.1109/jsait.2026.3730187) | 2026 | IEEE Journal on Selected Areas in Information Theory | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Generalized reparametrized variational Bayes with skew-symmetric normalization](https://arxiv.org/abs/2607.16698) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generative artificial intelligence models and their applications in digital agriculture](https://doi.org/10.26898/0370-8799-2026-11-1) | 2026 | Siberian Herald of Agricultural Science | — | — | Metadata verified | metadata_api |
 | [Generative Recursive Reasoning](https://arxiv.org/abs/2605.19376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [GHZ is All You Need: Quantum Sensing with VISTA](https://arxiv.org/abs/2605.04203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gibbs Variational Last Layers for Long-Horizon Dynamics Learning](https://arxiv.org/abs/2611.02891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Globalized Constrained Stein Variational Inference for Diverse Feasible Robot Motion Planning](https://arxiv.org/abs/2607.12732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

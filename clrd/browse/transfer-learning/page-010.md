@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Exploring Graph Learning Tasks with Pure LLMs: A Comprehensive Benchmark and Investigation](https://arxiv.org/abs/2502.18771) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring Group Convolutional Networks for Sign Problem Mitigation via Contour Deformation](https://arxiv.org/abs/2502.04104) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring Image Transforms derived from Eye Gaze Variables for Progressive Autism Diagnosis](https://arxiv.org/abs/2506.09065) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring Transfer Learning for Deep Learning Polyp Detection in Colonoscopy Images Using YOLOv8](https://arxiv.org/abs/2502.00133) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring Visual Prompting: Robustness Inheritance and Beyond](https://arxiv.org/abs/2506.06823) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast and Fourier Features for Transfer Learning of Interatomic Potentials](https://arxiv.org/abs/2505.05652) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fault Detection in New Wind Turbines with Limited Data by Generative Transfer Learning](https://doi.org/10.1016/j.egyai.2025.100626) | 2025 | Energy and AI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [FCKT: Fine-Grained Cross-Task Knowledge Transfer with Semantic Contrastive Learning for Targeted Sentiment Analysis](https://arxiv.org/abs/2505.21040) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FiberKAN: Kolmogorov-Arnold Networks for Nonlinear Fiber Optics](https://arxiv.org/abs/2504.18833) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FilterLoss: A Transfer Learning Approach for Communication Scene Recognition](https://doi.org/10.1109/iccc68654.2025.11438138) | 2025 | 11th International Conference on Computer and Communications (ICCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Fine-tuning foundation models of materials interatomic potentials with frozen transfer learning](https://arxiv.org/abs/2502.15582) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fine-tuning machine-learned particle-flow reconstruction for new detector geometries in future colliders](https://doi.org/10.1103/physrevd.111.092015) | 2025 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Finetuning Vision-Language Models as OCR Systems for Low-Resource Languages: A Case Study of Manchu](https://arxiv.org/abs/2507.06761) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fixed-Gaussian Spectral Algorithms: Minimax Optimal Rates for Misspecified Learning and Transfer](https://arxiv.org/abs/2501.10870) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlexPINN: Modeling Fluid Dynamics and Mass Transfer in 3D Micromixer Geometries Using a Flexible Physics-Informed Neural Network](https://doi.org/10.1038/s41598-026-40254-7) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Focal Cortical Dysplasia Type II Detection Using Cross Modality Transfer Learning and Grad-CAM in 3D-CNNs for MRI Analysis](https://arxiv.org/abs/2504.07775) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [Offline-to-online hyperparameter transfer for stochastic bandits](https://arxiv.org/abs/2501.02926) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Omni-Perception: Omnidirectional Collision Avoidance for Legged Locomotion in Dynamic Environments](https://arxiv.org/abs/2505.19214) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [On Designing Diffusion Autoencoders for Efficient Generation and Representation Learning](https://arxiv.org/abs/2506.00136) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On-site estimation of battery electrochemical parameters via transfer learning based physics-informed neural network approach](https://doi.org/10.1109/tii.2025.3632935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Acquisition of Shared Grammatical Representations in Bilingual Language Models](https://arxiv.org/abs/2503.03962) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Mechanisms of Adversarial Data Augmentation for Robust and Adaptive Transfer Learning](https://arxiv.org/abs/2505.12681) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Role of Individual Differences in Current Approaches to Computational Image Aesthetics](https://arxiv.org/abs/2502.20518) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the Transfer of Knowledge in Quantum Algorithms](https://arxiv.org/abs/2501.14120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On the workflow, opportunities and challenges of developing foundation model in geophysics](https://arxiv.org/abs/2504.17384) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OpenAg: Democratizing Agricultural Intelligence](https://arxiv.org/abs/2506.04571) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimal Policy Adaptation under Covariate Shift](https://arxiv.org/abs/2501.08067) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing Breast Cancer Detection in Mammograms: A Comprehensive Study of Transfer Learning, Resolution Reduction, and Multi-View Classification](https://doi.org/10.1002/ima.70436) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing Deep Learning for Skin Cancer Classification: A Computationally Efficient CNN with Minimal Accuracy Trade-Off](https://arxiv.org/abs/2505.21597) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Optimizing Specific and Shared Parameters for Efficient Parameter Tuning](https://arxiv.org/abs/2504.03450) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [opXRD: Open Experimental Powder X-ray Diffraction Database](https://arxiv.org/abs/2503.05577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Out-of-distribution evaluations of channel agnostic masked autoencoders in fluorescence microscopy](https://arxiv.org/abs/2503.19149) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

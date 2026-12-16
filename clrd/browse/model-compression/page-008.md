@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Talking with the Latents -- how to convert your LLM into an astronomer](https://arxiv.org/abs/2602.09670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TamedFlow: Trajectory-Aware Distillation for Teacher-Assisted Diffusion Sampling](https://arxiv.org/abs/2610.26025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TAM: Task-Aware Memory Distillation for Efficient Spatiotemporal Prediction](https://arxiv.org/abs/2610.11617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TaPD: Temporal-adaptive Progressive Distillation for Observation-Adaptive Trajectory Forecasting in Autonomous Driving](https://arxiv.org/abs/2603.06231) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [TAP: Efficient Long-Horizon Agent Pruning via Trajectory-Anchored Recovery](https://arxiv.org/abs/2610.09074) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Target-Oriented Statistical Compression: Sufficiency, Reverse Martingales, and Sequential Monitoring](https://arxiv.org/abs/2605.26568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [ShiftCNN: Generalized Low-Precision Architecture for Inference of Convolutional Neural Networks](https://arxiv.org/abs/1706.02393) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ShuffleNet: An Extremely Efficient Convolutional Neural Network for Mobile Devices](https://arxiv.org/abs/1707.01083) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Soft Weight-Sharing for Neural Network Compression](https://arxiv.org/abs/1702.04008) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ThiNet: A Filter Level Pruning Method for Deep Neural Network Compression](https://arxiv.org/abs/1707.06342) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [To prune, or not to prune: exploring the efficacy of pruning for model compression](https://arxiv.org/abs/1710.01878) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Training Shallow and Thin Networks for Acceleration via Knowledge Distillation with Conditional Adversarial Networks](https://arxiv.org/abs/1709.00513) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

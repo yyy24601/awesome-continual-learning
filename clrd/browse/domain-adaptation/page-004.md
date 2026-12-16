@@ -200,7 +200,7 @@
 | [Dual-Foundation Models for Unsupervised Domain Adaptation](https://arxiv.org/abs/2605.03365) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual Gradient Consensus for Adaptive Learning to Transient Out-of-Distribution Disturbances in Quadrotor Control](https://arxiv.org/abs/2610.34538) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dual-Granularity Contrastive Reward via Generated Episodic Guidance for Efficient Embodied RL](https://arxiv.org/abs/2602.12636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dual-StabNet: An Unsupervised Domain Adaptation Network for PET Image Segmentation via Dual Decoders and Stability-Guided Pseudo Labels](https://doi.org/10.1088/2057-1976/aece96) | 2026 | Biomedical Physics &amp; Engineering Express | — | — | Metadata verified | metadata_api |
 | [Dual-Stream Semantic Guidance with Prototype Anchor Calibration for Source-Fully-Free Adaptation of Vision-Language Models](https://arxiv.org/abs/2608.28145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DV-VLN: Dual Verification for Reliable LLM-Based Vision-and-Language Navigation](https://arxiv.org/abs/2601.18492) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DyTransRM: A Unified Simulation-to-Real Framework for Dynamic Radio Map Prediction](https://arxiv.org/abs/2611.19430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [EchoPed-Agent: A Traceable Multi-Agent Framework for Pediatric Echocardiography Diagnosis](https://arxiv.org/abs/2612.14933) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

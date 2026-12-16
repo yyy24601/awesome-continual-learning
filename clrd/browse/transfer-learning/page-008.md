@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Toward property prediction of Mg-based alloys via MACETransformer model development](https://doi.org/10.1088/1361-651x/aeccff) | 2026 | Modelling and Simulation in Materials Science and Engineering | — | — | Metadata verified | metadata_api |
+| [Towards Automated Diagnosis of Inherited Arrhythmias: Combined Arrhythmia Classification Using Lead-Aware Spatial Attention Networks](https://arxiv.org/abs/2601.07124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Data-Efficient Cross-Device Generalization of Grad-Shafranov Equilibria via Transfer Learning Neural Operator](https://arxiv.org/abs/2606.15512) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Fair Benchmarking of Quantum Transfer Learning for Visual Classification](https://arxiv.org/abs/2605.19417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Non-Transferable Multimodal Large Language Models via Language-Guided Visual Nullification](https://arxiv.org/abs/2612.06931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Rapid Constitutive Model Discovery from Multi-Modal Data: Physics Augmented Finite Element Model Updating (paFEMU)](https://arxiv.org/abs/2604.07746) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Reversible Forgetting: Managing Obsolete Knowledge in Continual Enterprise AI Agents](https://arxiv.org/abs/2608.18177) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Universal Khmer Text Recognition](https://arxiv.org/abs/2603.00702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TRACE: Efficient Transfer Learning for Neural Whole-Body Control Across Humanoid Embodiments](https://arxiv.org/abs/2610.17999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TRACE: Temporal Reasoning over Context and Evidence for Activity Recognition in Smart Homes](https://doi.org/10.1145/3857956) | 2026 | Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies | — | — | Metadata verified | metadata_api |
+| [Traffic-Context-Aware Driver Emotion Recognition with Expectation-Deviation-Driven Inference](https://arxiv.org/abs/2610.33713) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training a Custom CNN on Five Heterogeneous Image Datasets](https://arxiv.org/abs/2601.04727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training-Free Active Test-Time Adaptation for Vision-Language Models](https://arxiv.org/abs/2611.09084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training-Time Domain Transfer for Generator-Free Diagnostics on Novel Modalities in Computational Pathology](https://arxiv.org/abs/2611.02931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferability-Aware Cross-cohort Transfer Learning for Multi-omics Breast Cancer Subtype Classification](https://doi.org/10.21203/rs.3.rs-11282269/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Transferability for General Reasoning: An Automated Curriculum for Multi-Domain RLVR](https://arxiv.org/abs/2606.25178) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [AlgoRxplorers &#124; Precision in Mutation: Enhancing Drug Design with Advanced Protein Stability Prediction Tools](https://arxiv.org/abs/2501.07014) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Lightweight and Explainable DenseNet-121 Framework for Grape Leaf Disease Classification](https://doi.org/10.1109/iccit68739.2025.11490211) | 2025 | 28th International Conference on Computer and Information Technology (ICCIT) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [All-in-One Transferring Image Compression from Human Perception to Multi-Machine Perception](https://arxiv.org/abs/2504.12997) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Macro- and Micro-Hierarchical Transfer Learning Framework for Cross-Domain Fake News Detection](https://doi.org/10.1145/3696410.3714517) | 2025 | Proceedings of the ACM on Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Model Zoo on Phase Transitions in Neural Networks](https://arxiv.org/abs/2504.18072) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Multimodal Lightweight Approach to Fault Diagnosis of Induction Motors in High-Dimensional Dataset](https://arxiv.org/abs/2501.03746) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Multi-output Gaussian Process Regression with Negative Transfer Mitigation for Generating Boundary Test Scenarios of Multi-UAV Systems](https://doi.org/10.1016/j.rineng.2025.107366) | 2025 | Results in Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [An Adaptive ML Framework for Power Converter Monitoring via Federated Transfer Learning](https://doi.org/10.1109/tpel.2025.3559132) | 2025 | IEEE Transactions on Power Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [An AI-driven framework for the prediction of personalised health response to air pollution](https://arxiv.org/abs/2505.10556) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Amplitude-Encoding-Based Classical-Quantum Transfer Learning framework: Outperforming Classical Methods in Image Recognition](https://arxiv.org/abs/2502.20184) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An analysis of data variation and bias in image-based dermatological datasets for machine learning classification](https://arxiv.org/abs/2501.08962) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Effective End-to-End Solution for Multimodal Action Recognition](https://arxiv.org/abs/2506.09345) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An efficient plant disease detection using transfer learning approach](https://doi.org/10.1038/s41598-025-02271-w) | 2025 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [An Embedded Real-time Object Alert System for Visually Impaired: A Monocular Depth Estimation based Approach through Computer Vision](https://arxiv.org/abs/2507.08165) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Explainable Nature-Inspired Framework for Monkeypox Diagnosis: Xception Features Combined with NGBoost and African Vultures Optimization Algorithm](https://arxiv.org/abs/2504.17540) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Object-Based Deep Learning Approach for Building Height Estimation from Single SAR Images](https://doi.org/10.3390/rs17172922) | 2025 | Remote Sensing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Discovery of an accretion streamer and a slow wide-angle outflow around FU Orionis](https://doi.org/10.3847/1538-4357/ad31a1) | 2024 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Diversity-grounded Channel Prototypical Learning for Out-of-Distribution Intent Detection](https://arxiv.org/abs/2409.11114) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Effective Prompt Pool Learning for Continual Category Discovery](https://arxiv.org/abs/2407.19001) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [EIANet: A Novel Domain Adaptation Approach to Maximize Class Distinction with Neural Collapse Principles](https://arxiv.org/abs/2407.16189) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EOL: Transductive Few-Shot Open-Set Recognition by Enhancing Outlier Logits](https://arxiv.org/abs/2408.02052) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Episodic fine-tuning prototypical networks for optimization-based few-shot learning: Application to audio classification](https://arxiv.org/abs/2410.05302) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EPL: Empirical Prototype Learning for Deep Face Recognition](https://arxiv.org/abs/2405.12447) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [EPL: Evidential Prototype Learning for Semi-supervised Medical Image Segmentation](https://arxiv.org/abs/2404.06181) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explainable Transformer Prototypes for Medical Diagnoses](https://doi.org/10.1109/isbi56570.2024.10635182) | 2024 | IEEE International Symposium on Biomedical Imaging (ISBI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Exploiting Interpretable Capabilities with Concept-Enhanced Diffusion and Prototype Networks](https://arxiv.org/abs/2410.18705) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Extracting Clean and Balanced Subset for Noisy Long-tailed Classification](https://arxiv.org/abs/2404.06795) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [&#96;Eyes of a Hawk and Ears of a Fox&#x27;: Part Prototype Network for Generalized Zero-Shot Learning](https://arxiv.org/abs/2404.08761) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedMLP: Federated Multi-Label Medical Image Classification under Task Heterogeneity](https://arxiv.org/abs/2406.18995) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -194,13 +204,3 @@
 | [Open-World Object Detection via Discriminative Class Prototype Learning](https://doi.org/10.1109/icip46576.2022.9897461) | 2022 | IEEE International Conference on Image Processing (ICIP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Out-of-Distribution Detection for Long-tailed and Fine-grained Skin Lesion Images](https://arxiv.org/abs/2206.15186) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predicting Stock Price Movement after Disclosure of Corporate Annual Reports: A Case Study of 2021 China CSI 300 Stocks](https://arxiv.org/abs/2206.12528) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Progressive Tree-Structured Prototype Network for End-to-End Image Captioning](https://doi.org/10.1145/3503161.3548024) | 2022 | Proceedings of the 30th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [ProGReST: Prototypical Graph Regression Soft Trees for Molecular Property Prediction](https://arxiv.org/abs/2210.03745) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PROTOCALC: an artificial calibrator source for CMB telescopes](https://doi.org/10.1117/12.2628312) | 2022 | Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy XI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Protoformer: Embedding Prototypes for Transformers](https://doi.org/10.1007/978-3-031-05933-9_35) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototype-guided Cross-task Knowledge Distillation for Large-scale Models](https://arxiv.org/abs/2212.13180) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototype Memory for Large-scale Face Representation Learning](https://doi.org/10.1109/access.2022.3146059) | 2022 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Prototypical Calibration for Few-shot Learning of Language Models](https://arxiv.org/abs/2205.10183) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProtSi: Prototypical Siamese Network with Data Augmentation for Few-Shot Subjective Answer Evaluation](https://arxiv.org/abs/2211.09855) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Report on the energy consumption of the IOTA 2.0 prototype network (GoShimmer 0.8.3) under different testing scenarios](https://arxiv.org/abs/2210.13996) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Searching, Learning, and Subtopic Ordering: A Simulation-based Analysis](https://arxiv.org/abs/2201.11181) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

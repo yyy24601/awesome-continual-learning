@@ -4,6 +4,16 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Progressive Tree-Structured Prototype Network for End-to-End Image Captioning](https://doi.org/10.1145/3503161.3548024) | 2022 | Proceedings of the 30th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [ProGReST: Prototypical Graph Regression Soft Trees for Molecular Property Prediction](https://arxiv.org/abs/2210.03745) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PROTOCALC: an artificial calibrator source for CMB telescopes](https://doi.org/10.1117/12.2628312) | 2022 | Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy XI | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Protoformer: Embedding Prototypes for Transformers](https://doi.org/10.1007/978-3-031-05933-9_35) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prototype-guided Cross-task Knowledge Distillation for Large-scale Models](https://arxiv.org/abs/2212.13180) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prototype Memory for Large-scale Face Representation Learning](https://doi.org/10.1109/access.2022.3146059) | 2022 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Prototypical Calibration for Few-shot Learning of Language Models](https://arxiv.org/abs/2205.10183) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ProtSi: Prototypical Siamese Network with Data Augmentation for Few-Shot Subjective Answer Evaluation](https://arxiv.org/abs/2211.09855) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Report on the energy consumption of the IOTA 2.0 prototype network (GoShimmer 0.8.3) under different testing scenarios](https://arxiv.org/abs/2210.13996) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Searching, Learning, and Subtopic Ordering: A Simulation-based Analysis](https://arxiv.org/abs/2201.11181) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Segment-level Metric Learning for Few-shot Bioacoustic Event Detection](https://arxiv.org/abs/2207.07773) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Simpler is Better: off-the-shelf Continual Learning Through Pretrained Backbones](https://arxiv.org/abs/2205.01586) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Skin Lesion Recognition with Class-Hierarchy Regularized Hyperbolic Embeddings](https://arxiv.org/abs/2209.05842) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

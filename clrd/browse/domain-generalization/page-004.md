@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Exposure-Conditioned Depth-Free Space-Variant Defocus Augmentation for Single Domain-Generalized Detection](https://arxiv.org/abs/2612.13333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Extending Rademacher Complexity-Based Generalization Theory to Domain Generalization](https://arxiv.org/abs/2611.25650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [External Benchmarking of Lung Ultrasound Models for Pneumothorax-Related Signs: A Manifest-Based Multi-Source Study](https://doi.org/10.1002/ctd2.70152) | 2026 | Clinical and Translational Discovery | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FailBench: How Reliable are VLMs at Judging Robot Task Success?](https://arxiv.org/abs/2609.03611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FAIR_XAI: Improving Multimodal Foundation Model Fairness via Explainability for Wellbeing Assessment](https://doi.org/10.1145/3776574.3831199) | 2026 | Proceedings of the 28th International Conference On Multimodal Interaction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -202,5 +204,3 @@
 | [MOMENTA: Mixture-of-Experts Over Multimodal Embeddings with Neural Temporal Aggregation for Misinformation Detection](https://arxiv.org/abs/2604.16172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [M-SQE: Multilingual Skill Quality Estimation for Enhancing Language Equality in Agentic Skill Use](https://arxiv.org/abs/2609.18445) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multiaccuracy as an Error Benchmark for Learning with Distribution Shift](https://arxiv.org/abs/2611.19701) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Multi-Aspect Affective Representation Enhancement for Low-Shot Single-Source Domain Generalization in Visual Emotion Recognition](https://arxiv.org/abs/2612.14688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Multi-condition temperature rise prediction method for friction elements of multi-disc wet clutch based on multi-data stream driven data augmentation](https://doi.org/10.1177/09544070261510324) | 2026 | Proceedings of the Institution of Mechanical Engineers Part D Journal of Automobile Engineering | — | — | Metadata verified | metadata_api |

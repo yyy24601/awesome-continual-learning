@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Explainable Fusion and Balanced Learning in Multimodal Sentiment Analysis](https://arxiv.org/abs/2504.12151) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards LLM-Empowered Fine-Grained Speech Descriptors for Explainable Emotion Recognition](https://arxiv.org/abs/2505.23236) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Minimal Causal Representations for Human Multimodal Language Understanding](https://arxiv.org/abs/2509.21805) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards the Generalization of Multi-view Learning: An Information-theoretical Analysis](https://arxiv.org/abs/2501.16768) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [TreeQ: Pushing the Quantization Boundary of Diffusion Transformer via Tree-Structured Mixed-Precision Search](https://arxiv.org/abs/2512.06353) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tree structure guided graph neural networks for soft sensing and anomaly regulation](https://doi.org/10.1088/1361-6501/ae2aff) | 2025 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
+| [Tuning without Peeking: Provable Generalization Bounds and Robust LLM Post-Training](https://arxiv.org/abs/2507.01752) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Turbulence as Record Overflow The Structural Origin of Chaos and Pattern Formation](https://doi.org/10.5281/zenodo.18084457) | 2025 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Two Facets of the Same Optimization Coin: Model Degradation and Representation Collapse in Graph Foundation Models](https://arxiv.org/abs/2509.08401) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unbiased Visual Reasoning with Controlled Visual Inputs](https://arxiv.org/abs/2512.22183) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Unleashing the Power of Large Language Model for Denoising Recommendation](https://doi.org/10.1145/3696410.3714758) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VARAN: Variational Inference for Self-Supervised Speech Models Fine-Tuning on Downstream Tasks](https://arxiv.org/abs/2508.12061) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Disentangled Information Bottleneck guided Privacy-Protective JSCC for Image Transmission](https://arxiv.org/abs/2309.10263) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangled Representation Learning with Transmitted Information Bottleneck](https://arxiv.org/abs/2311.01686) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Distributed Information Bottleneck for a Primitive Gaussian Diamond MIMO Channel](https://arxiv.org/abs/2305.04559) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Encoding and Decoding of Information for Split Learning in Mobile-Edge Computing: Leveraging Information Bottleneck Theory](https://arxiv.org/abs/2309.02787) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dynamic Multimodal Information Bottleneck for Multimodality Classification](https://arxiv.org/abs/2311.01066) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient algorithms for quantum information bottleneck](https://doi.org/10.22331/q-2023-03-02-936) | 2023 | Quantum | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient and Effective Deep Multi-view Subspace Clustering](https://arxiv.org/abs/2310.09718) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient data transport over multimode light-pipes with Megapixel images using differentiable ray tracing and Machine-learning](https://arxiv.org/abs/2301.06496) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Elastic Information Bottleneck](https://arxiv.org/abs/2311.03955) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Enhancing Phrase Representation by Information Bottleneck Guided Text Diffusion Process for Keyphrase Extraction](https://arxiv.org/abs/2308.08739) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Estimating the Density Ratio between Distributions with High Discrepancy using Multinomial Logistic Regression](https://arxiv.org/abs/2305.00869) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [eVAE: Evolutionary Variational Autoencoder](https://doi.org/10.1109/tnnls.2024.3359275) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

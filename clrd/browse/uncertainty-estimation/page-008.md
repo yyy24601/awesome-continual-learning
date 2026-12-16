@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Quantifying parameter and predictive uncertainty with generalised profiling](https://arxiv.org/abs/2612.21320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Quantifying Uncertainty in AI Visibility: A Statistical Framework for Generative Search Measurement](https://arxiv.org/abs/2603.08924) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantifying uncertainty in physics-based predictions of rare-isotope production cross sections via Bayesian-inspired model averaging across nuclear mass tables](https://doi.org/10.1103/rd5c-4m5w) | 2026 | Physical Review C | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Quantile Adaptive Temperature Scaling for Confidence Calibration](https://arxiv.org/abs/2606.21749) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantile of Means: A Bonus-Free Ensemble Method for Minimax Optimal Reinforcement Learning](https://arxiv.org/abs/2606.20107) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantitative measurement of microwave power at millikelvin temperatures: Comparison between dispersively and directly coupled superconducting qubits](https://arxiv.org/abs/2611.21397) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Quantized Probabilistic AI for Gear Fault Diagnosis in Motor Drives](https://doi.org/10.23919/ipec-nagasaki2026-ec64663.2026.11596624) | 2026 | International Power Electronics Conference (IPEC-Nagasaki  - ECCE Asia) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [QuantumGuard-IoMT: A Hybrid Quantum–Classical Model for Intrusion and Risk Assessment](https://doi.org/10.25258/ijddt.16.79s.34) | 2026 | International Journal of Drug Delivery Technology | — | — | Metadata verified | metadata_api |
 | [Quantum-Inspired Entropy Regulation for Reliable AI Inference and Digital Trust in Healthcare](https://doi.org/10.4018/979-8-2600-5662-2.ch009) | 2026 | Advances in computational intelligence and robotics book series | — | — | Metadata verified | metadata_api |
 | [Quantum Measurement Statistics as Bayesian Uncertainty Estimators for Physics-Constrained Learning](https://arxiv.org/abs/2604.10896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Vault: Symmetric No-Cloning Protection for Token Issuer and User (Benchmarked on IBMQ)](https://arxiv.org/abs/2605.03564) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -36,6 +44,7 @@
 | [Reflective Prompt Tuning through Language Model Function-Calling](https://arxiv.org/abs/2605.21781) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost](https://arxiv.org/abs/2612.15802) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RegimeFormer: A Large Protein Model of Global Perturbation Regimes](https://arxiv.org/abs/2608.26586) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Regional Response Estimation and Joint Predictive Uncertainty in Synthetic Cerebral Perfusion Maps: A Controlled Denominator and Distribution-Shift Audit](https://doi.org/10.21203/rs.3.rs-12113527/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Reinforcement Learning over Predictive Distributions for LLM Regression](https://arxiv.org/abs/2605.20740) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rejections Based on Predictive Uncertainty Enable Reliable Routine Soil Spectroscopy](https://arxiv.org/abs/2606.21179) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Releasing Low-Carbon Concrete Mixes on Model Predictions: A Case Study of Miscalibration at the Selected Mix and of Release Protocols with a Guaranteed Failure Rate](https://arxiv.org/abs/2611.35497) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [SPIRIT: Perceptive Shared Autonomy for Robust Robotic Manipulation under Deep Learning Uncertainty](https://arxiv.org/abs/2603.05111) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Split Conformal Prediction with Label-Shift-Adjusted Bayesian Scores](https://arxiv.org/abs/2609.12386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SQUAD: Scalable Quorum Adaptive Decisions via ensemble of early exit neural networks](https://arxiv.org/abs/2601.22711) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SSB-Based Sensing-Assisted Robust Beamforming for High-Mobility UAV Communications in LAWN](https://doi.org/10.1109/tvt.2026.3743774) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Stable Multivariate Functional Time Series Prediction for Major Geomagnetic Indices](https://arxiv.org/abs/2606.14417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Staggered Integral Online Conformal Prediction for Safe Dynamics Adaptation with Multi-Step Coverage Guarantees](https://arxiv.org/abs/2604.06058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical and Deep Learning Approaches for Predicting Degradation of Polymeric Materials in Photovoltaics](https://doi.org/10.1080/00224065.2026.2723885) | 2026 | Journal of Quality Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Statistical Estimation of Adversarial Risk in Large Language Models under Best-of-N Sampling](https://arxiv.org/abs/2601.22636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Learning Analysis of Physics-Informed Neural Networks](https://arxiv.org/abs/2602.11097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Model Checking of the Keynes+Schumpeter Model: A Transient Sensitivity Analysis of a Macroeconomic ABM](https://arxiv.org/abs/2605.10447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Statistical Modelling of Planetary Boundary Layer Height and Its Measurement Uncertainty Using GRUAN Profiles](https://arxiv.org/abs/2607.14960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STEPS: Semantic Contract-Guided Scheduling for LLM-Assisted Natural Language-Driven Edge AI Services](https://arxiv.org/abs/2606.09537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

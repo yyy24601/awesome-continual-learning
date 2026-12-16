@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [PAD-Net: Multi-tasks Guided Prediction-and-Distillation Network for Simultaneous Depth Estimation and Scene Parsing](https://arxiv.org/abs/1805.04409) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Taskonomy: Disentangling Task Transfer Learning](https://arxiv.org/abs/1804.08328) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unifying and Merging Well-trained Deep Neural Networks for Inference Stage](https://arxiv.org/abs/1805.04980) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Multi-task Learning for Text Classification](https://arxiv.org/abs/1704.05742) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

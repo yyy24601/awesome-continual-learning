@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Bilevel Data Curation for LLM Fine-tuning: Offline Selection and Online Self-Refining Generation](https://arxiv.org/abs/2511.21056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BINGO! Simple Optimizers Win Big if Problems Collapse to a Few Buckets](https://arxiv.org/abs/2506.04509) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bio-Inspired Neuron Synapse Optimization for Adaptive Learning and Smart Decision-Making](https://arxiv.org/abs/2511.00042) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BoKDiff: Best-of-K Diffusion Alignment for Target-Specific 3D Molecule Generation](https://arxiv.org/abs/2501.15631) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Boomda: Balanced Multi-objective Optimization for Multimodal Domain Adaptation](https://arxiv.org/abs/2511.08152) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Machine Learning for Designing Undesignable Metal-Organic Frameworks](https://doi.org/10.1109/istas65609.2025.11269612) | 2025 | IEEE International Symposium on Technology and Society (ISTAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MALBO: Optimizing LLM-Based Multi-Agent Teams via Multi-Objective Bayesian Optimization](https://arxiv.org/abs/2511.11788) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MAPGD: Multi-Agent Prompt Gradient Descent for Collaborative Prompt Optimization](https://arxiv.org/abs/2509.11361) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Maritime Communication in Evaporation Duct Environment with Ship Trajectory Optimization](https://arxiv.org/abs/2510.06946) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MASC: Integrated Sensing and Communications for the Martian Internet of Space](https://arxiv.org/abs/2506.16198) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

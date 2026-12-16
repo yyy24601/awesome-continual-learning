@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AgentRL Lab: An Exploratory Study of Episode-Adaptive Potential-Based Reward Shaping](https://doi.org/10.5281/zenodo.25189332) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [Agent Skills for Large Language Models: Architecture, Acquisition, Security, and the Path Forward](https://arxiv.org/abs/2602.12430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agents of Diffusion: Enhancing Diffusion Language Models with Multi-Agent Reinforcement Learning for Structured Data Generation (Extended Version)](https://doi.org/10.65109/ggjl7344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AgentVNE: LLM-Augmented Graph Reinforcement Learning for Affinity-Aware Multi-Agent Placement in Edge Agentic AI](https://arxiv.org/abs/2601.02021) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agile Reinforcement Learning through Separable Neural Architecture and Applications](https://arxiv.org/abs/2601.23225) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Agri-R1: Agricultural Reasoning for Disease Diagnosis via Automated-Synthesis and Reinforcement Learning](https://arxiv.org/abs/2601.04672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AHBid: An Adaptable Hierarchical Bidding Framework for Cross-Channel Advertising](https://doi.org/10.1145/3774904.3792322) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Hessian-Free Actor-Critic Algorithm for Bi-Level Reinforcement Learning with Applications to LLM Fine-Tuning](https://arxiv.org/abs/2601.16399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI Agent for Reverse-Engineering Legacy Finite-Difference Code and Translating to Devito](https://arxiv.org/abs/2601.18381) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Bridging Efficiency and Transparency: Explainable CoT Compression in Multimodal Large Reasoning Models](https://arxiv.org/abs/2602.09485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Simulation-to-Reality Gap in Reinforcement Learning-Based Autonomous Robot Navigation](https://doi.org/10.5281/zenodo.21791119) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Bridging the Terminology Gap: A Data-Centric Alignment Framework for Multilingual Translation in Cross-Border Corporation](https://arxiv.org/abs/2611.19858) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging vision-language reasoning and learned control for legged navigation in the wild](https://doi.org/10.1126/scirobotics.aee1549) | 2026 | Science Robotics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Broad-Persistent Advising in Interactive Reinforcement Learning via Latent State Encoding](https://arxiv.org/abs/2611.13712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building Autonomous GUI Navigation via Agentic-Q Estimation and Step-Wise Policy Optimization](https://arxiv.org/abs/2602.13653) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Building World Models from Intrinsic Motivation](https://arxiv.org/abs/2611.13113) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CACTO-BIC: Scalable Actor-Critic Learning via Biased Sampling and GPU-Accelerated Trajectory Optimization](https://doi.org/10.3390/robotics15080144) | 2026 | Robotics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [CADENCE: Learning Acyclic Gaits for Model-Based Quadruped Locomotion](https://arxiv.org/abs/2611.23102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Prompt engineering does not universally improve Large Language Model performance across clinical decision-making tasks](https://arxiv.org/abs/2512.22966) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [PromptGuard at BLP-2025 Task 1: A Few-Shot Classification Framework Using Majority Voting and Keyword Similarity for Bengali Hate Speech Detection](https://arxiv.org/abs/2510.09771) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prompt Tuning Vision Language Models with Margin Regularizer for Few-Shot Learning under Distribution Shifts](https://arxiv.org/abs/2505.15506) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ProtoN: Prototype Node Graph Neural Network for Unconstrained Multi-Impression Ear Recognition](https://arxiv.org/abs/2508.04381) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ProtoTopic: Prototypical Network for Few-Shot Medical Topic Modeling](https://arxiv.org/abs/2510.13542) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prototypical Contrastive Learning For Improved Few-Shot Audio Classification](https://doi.org/10.1109/mlsp62443.2025.11204215) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Provably Robust Adaptation for Language-Empowered Foundation Models](https://arxiv.org/abs/2510.08659) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [QFFN-BERT: An Empirical Study of Depth, Performance, and Data Efficiency in Hybrid Quantum-Classical Transformers](https://doi.org/10.1109/access.2026.3709398) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quadrant Segmentation VLM with Few-Shot Adaptation and OCT Learning-based Explainability Methods for Diabetic Retinopathy](https://arxiv.org/abs/2512.22197) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Dental Severity Assessment through Few-shot Learning and SBERT Fine-tuning](https://arxiv.org/abs/2402.15755) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Derm-T2IM: Harnessing Synthetic Skin Lesion Data via Stable Diffusion Models for Enhanced Skin Disease Classification using ViT and CNN](https://doi.org/10.1109/embc53108.2024.10781852) | 2024 | 46th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Design Environment of Quantization-Aware Edge AI Hardware for Few-Shot Learning](https://doi.org/10.1109/mwscas60917.2024.10658789) | 2024 | IEEE 67th International Midwest Symposium on Circuits and Systems (MWSCAS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Detecting Endangered Marine Species in Autonomous Underwater Vehicle Imagery Using Point Annotations and Few-Shot Learning](https://arxiv.org/abs/2406.01932) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Detecting Statements in Text: A Domain-Agnostic Few-Shot Solution](https://arxiv.org/abs/2405.05705) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DIAGen: Semantically Diverse Image Augmentation with Generative Models for Few-Shot Learning](https://arxiv.org/abs/2408.14584) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diversity Over Quantity: A Lesson From Few Shot Relation Classification](https://arxiv.org/abs/2412.05434) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Does Few-Shot Learning Help LLM Performance in Code Synthesis?](https://arxiv.org/abs/2412.02906) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [DrugLLM: Open Large Language Model for Few-shot Molecule Generation](https://arxiv.org/abs/2405.06690) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

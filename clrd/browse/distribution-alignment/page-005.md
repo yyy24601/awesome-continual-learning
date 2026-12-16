@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Exact regions for the symmetrized Blest coefficient](https://arxiv.org/abs/2611.08026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Existence, Equivalence, and Convergence of Unbalanced Optimal Transport](https://arxiv.org/abs/2610.41321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Existence of periodic measure-valued solutions to the nonlocal continuity equation via optimal transport](https://arxiv.org/abs/2602.19692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Existence of $q$-Bass martingales in the semidiscrete setting](https://arxiv.org/abs/2607.15872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Expected Batch Optimal Transport Plans and Consequences for Flow Matching](https://arxiv.org/abs/2605.12174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Experimental demonstration of low-speckle computer-generated holography using fast optimal-transport initialization](https://doi.org/10.1364/oe.621056) | 2026 | Optics Express | — | — | Conflict | metadata_api |
+| [Experimental demonstration of low-speckle computer-generated holography using fast optimal-transport initialization](https://doi.org/10.6084/m9.figshare.c.8848570) | 2026 | Figshare | — | — | Conflict | metadata_api |
+| [Explainable Interictal Epileptiform Discharge Detection Method Based on Scalp EEG and Retrieval-Augmented Generation](https://arxiv.org/abs/2602.14170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Explicitly Aligned Multi-View Breast Cancer Risk Prediction from Variable-Length Screening Histories](https://arxiv.org/abs/2610.16329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exponential convergence of Sinkhorn algorithm for entropy martingale optimal transport](https://arxiv.org/abs/2609.18850) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exponential Convergence of the Sinkhorn Algorithm for the Schrödinger Bridge with Regime Switching](https://arxiv.org/abs/2607.19176) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Extension of coupling via the Projection of Optimal Transport](https://arxiv.org/abs/2603.27535) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -70,6 +79,7 @@
 | [FoundDP: Revisiting Weak Disparity Observability in Dual-Pixel Depth Estimation](https://arxiv.org/abs/2607.01900) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Four Quadrants of Difficulty: A Simple Categorisation and its Limits](https://arxiv.org/abs/2601.01488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FPSGen: Flexible Point Cloud Scene Generation with BEV-Supported Transport Flows](https://arxiv.org/abs/2607.26645) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FRAME: finite element reasoning and AI-agent model engine for generative physics understanding benchmark and fine-tuning](https://doi.org/10.1038/s41524-026-02387-1) | 2026 | npj Computational Materials | — | — | Metadata verified | metadata_api |
 | [Free information geometry and the model theory of noncommutative stochastic processes](https://arxiv.org/abs/2604.12212) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency Adapter with SAM for Generalized Medical Image Segmentation](https://arxiv.org/abs/2605.09925) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequency-Domain Regularized Adversarial Alignment for Transferable Attacks against Closed-Source MLLMs](https://arxiv.org/abs/2605.21541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -172,6 +182,8 @@
 | [Guidance Without Labels: Flow Matching from Coupled Gaussian Mixtures](https://arxiv.org/abs/2610.16654) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GVC-RT: Towards Real-Time Generative Video Compression at Ultra-Low Bitrates](https://doi.org/10.1145/3767308.3836357) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HamFormer: A Hamiltonian Flow-based SE(3)-Transformer for Conformation Optimization](https://arxiv.org/abs/2611.00875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Harmonicity and the geodesic rule for topological defects](https://arxiv.org/abs/2612.21989) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [HARMONIC-KGR: Hierarchical attention with resonance modeling for optimal navigation and information consolidation in knowledge graph-enhanced recommendations](https://doi.org/10.1016/j.asej.2026.104557) | 2026 | Ain Shams Engineering Journal | — | — | Metadata verified | metadata_api |
 | [Harnessing Heterogeneous Data for Conditional Optimization via Optimal Transport](https://arxiv.org/abs/2607.19761) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HaRP: High Dynamic Range Photosequencing through Dual Reversed Shutter Scanning](https://arxiv.org/abs/2609.28439) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hausdorff dimension of the singular set in optimal transport](https://arxiv.org/abs/2610.28228) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -192,15 +204,3 @@
 | [HiPath: Hierarchical Vision-Language Alignment for Structured Pathology Report Prediction](https://arxiv.org/abs/2603.19957) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Histogram-constrained Image Generation](https://arxiv.org/abs/2606.31683) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Histology-Molecular Feature Alignment for Predicting Tumour Aggressiveness in Breast Cancer](https://doi.org/10.65470/technexa.2026.029) | 2026 | Unknown | — | — | Metadata verified | — |
-| [HLGFA: High-Low Resolution Guided Feature Alignment for Unsupervised Anomaly Detection](https://arxiv.org/abs/2602.09524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HNR-DAC: Hard-Negative Reranking and Distribution-Aligned Classification for Scientific Claim Verification](https://arxiv.org/abs/2608.07204) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Holistic Optimal Label Selection for Robust Prompt Learning under Partial Labels](https://arxiv.org/abs/2604.06614) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Holography and Optimal Transport: Emergent Wasserstein Spacetime in Harmonic Oscillator, SYK and Krylov Complexity](https://arxiv.org/abs/2604.17649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Homogeneous maximizers of the Blaschke--Santalo-type functionals](https://arxiv.org/abs/2602.09818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HOT: Harmonic-Constrained Optimal Transport for Remote Photoplethysmography Domain Adaptation](https://arxiv.org/abs/2604.01675) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HOT-POT: Optimal Transport for Sparse Stereo Matching](https://doi.org/10.1007/s10851-026-01336-3) | 2026 | Journal of Mathematical Imaging and Vision | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Huber-Wasserstein barycenters for robust distribution-valued data](https://arxiv.org/abs/2608.13131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Human-Centric Topic Modeling with Goal-Prompted Contrastive Learning and Optimal Transport](https://arxiv.org/abs/2604.12663) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hyperbolic Multimodal Generative Representation Learning for Generalized Zero-Shot Multimodal Information Extraction](https://doi.org/10.1145/3774904.3792311) | 2026 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Hyper Input Convex Neural Networks for Shape Constrained Learning and Optimal Transport](https://arxiv.org/abs/2604.26942) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hyperspherical Autoencoder for High-Fidelity Image Reconstruction and Generation](https://arxiv.org/abs/2601.22904) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

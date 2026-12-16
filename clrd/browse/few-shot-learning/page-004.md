@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Chronological Contrastive Learning: Few-Shot Progression Assessment in Irreversible Diseases](https://arxiv.org/abs/2603.21935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CIWI-CKT: Chaos-Informed Wave Interference Feature Fusion and Cross-City Knowledge Transfer for Traffic Flow Forecasting](https://arxiv.org/abs/2606.15642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closed-Form Feedback-Free Learning with Forward Projection](https://doi.org/10.1038/s41467-026-69161-1) | 2026 | Nature Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CoFi: A Fast Coarse-to-Fine Few-Shot Pipeline for Glomerular Basement Membrane Segmentation](https://doi.org/10.1117/12.3085858) | 2026 | Medical Imaging : Digital and Computational Pathology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -21,6 +22,7 @@
 | [Custom Named Entity Recognition and Topic Classification for Global Health Publications](https://arxiv.org/abs/2609.24625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data and code reproducibility package for Few-shot retinal disease diagnosis from OCTA projections: foundation-model embeddings versus hand-crafted features](https://doi.org/10.5281/zenodo.24223782) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [DATA-EFFICIENT DETECTION OF EMERGING CYBERATTACKS USING FEW-SHOT LEARNING](https://doi.org/10.32014/2026.2518-1726.491) | 2026 | NEWS OF THE NATIONAL ACADEMY OF SCIENCES OF THE REPUBLIC OF KAZAKHSTAN | — | — | Metadata verified | metadata_api |
+| [DAVI-Adapter: Deterministic Asymmetric Variational Inference for Uncertainty-Aware Few-Shot Adaptation of Vision-Language Models](https://doi.org/10.5281/zenodo.25154976) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Decompose, Compare, and Decide: Multimodal LLMs are Implicit Few-Shot Learners](https://arxiv.org/abs/2607.00125) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupled I/O-Dominant Pipelines for Large-Scale Whole-Slide Image Embedding Extraction](https://arxiv.org/abs/2608.27278) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Generative Models in Condition and Structural Health Monitoring: Opportunities, Limitations and Future Outlook](https://doi.org/10.1016/j.ymssp.2026.114277) | 2026 | Mechanical Systems and Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -55,6 +57,7 @@
 | [Exploiting Spatial Structure for Transductive Few-Shot Classification of Whole-Slide Images](https://arxiv.org/abs/2609.31040) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploratory Unstructured Data Analysis: A Formative Study and Implications for Human-AI Collaboration](https://doi.org/10.1145/3829807.3829882) | 2026 | Proceedings of the 14th Nordic Conference on Human-Computer Interaction | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Exploring different approaches to customize language models for domain-specific text-to-code generation](https://arxiv.org/abs/2603.16526) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Exploring the potential of large language models for chemical reaction yield prediction](https://doi.org/10.1186/s13321-026-01358-4) | 2026 | Journal of Cheminformatics | — | — | Metadata verified | metadata_api |
 | [Exploring the Potential of Program Flowcharts on Code Generation Using Multimodal LLMs](https://arxiv.org/abs/2607.09146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FederatedFactory: Generative One-Shot Learning for Extremely Non-IID Distributed Scenarios](https://arxiv.org/abs/2603.16370) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Few-Shot Learning on Neuromorphic Hardware: An Empirical Study Across Physical Edge Nodes](https://arxiv.org/abs/2603.13037) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -63,6 +66,7 @@
 | [Few Can Be More: Few-Shot Learning for 3D Point Cloud Recognition Based on Adaptive Constraint Reduction in Feature Structure](https://doi.org/10.3390/jimaging12120638) | 2026 | Journal of Imaging | — | — | Metadata verified | metadata_api |
 | [FewMMBench: A Benchmark for Multimodal Few-Shot Learning](https://arxiv.org/abs/2602.21854) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Adaptation Benchmark for Remote Sensing Vision-Language Models](https://doi.org/10.1109/igarss60577.2026.11730916) | 2026 | IGARSS  -  IEEE International Geoscience and Remote Sensing Symposium | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Few-shot attention encoder with a soft actor-critic-inspired reject policy for zero-day malware detection](https://doi.org/10.3389/frai.2026.1946174) | 2026 | Frontiers in Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [Few-shot learning-based rapid classification of optical defects in substation equipment](https://doi.org/10.1117/12.3138030) | 2026 | International Conference on Graph Neural Networks, Photonic Sensing, and Intelligence (GNNPS ) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Few-Shot Learning for Dynamic Operations of Automated Electric Taxi Fleets under Evolving Charging Infrastructure: A Meta-Deep Reinforcement Learning Approach](https://arxiv.org/abs/2601.21312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Few-Shot Learning for Network Intrusion Detection: Methods, Datasets, and Performance](https://arxiv.org/abs/2609.11275) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -149,6 +153,7 @@
 | [Mind the Discriminability Trap in Source-Free Cross-domain Few-shot Learning](https://arxiv.org/abs/2603.13341) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mind the Gap: Bridging Prior Shift in Realistic Few-Shot Crop-Type Classification](https://doi.org/10.5194/isprs-annals-xi-3-2026-787-2026) | 2026 | ISPRS Annals of the Photogrammetry, Remote Sensing and Spatial Information Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [MobileViTv3-FLFF: Feature enhancing-based lightweight few-shot learning for intraspecific fish identification](https://doi.org/10.1016/j.compag.2026.112784) | 2026 | Computers and Electronics in Agriculture | — | — | Metadata verified | metadata_api |
+| [Model-Based Covariance Clustering for Large-Scale Few-Shot Classification](https://doi.org/10.1080/10618600.2026.2777890) | 2026 | Journal of Computational and Graphical Statistics | — | — | Metadata verified | metadata_api |
 | [Model of Models: When Does Emitting a Specialist Beat Attending, Adapting, or Tuning?](https://arxiv.org/abs/2608.21386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Modular Foundation Models for Time-Series Perception in Digital Twins](https://arxiv.org/abs/2607.03585) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MQAdapter: Multi-Modal Quantum Adapter for Coarse-to-Fine VLM Fine-tuning](https://arxiv.org/abs/2607.12418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Reevaluating the Intra-Modal Misalignment Hypothesis in CLIP](https://arxiv.org/abs/2603.16100) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Regime-aware financial volatility forecasting via in-context learning](https://arxiv.org/abs/2603.10299) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Remedying Target-Domain Astigmatism for Cross-Domain Few-Shot Object Detection](https://arxiv.org/abs/2603.18541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representation Learning via Composite Subspace Flow Matching](https://arxiv.org/abs/2610.32256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Reprogramming Vision-Language Models via Structured Prompt Reparameterization](https://arxiv.org/abs/2609.36680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Prototype-based Similarity Learning for Few-Shot Object Detection](https://arxiv.org/abs/2606.23069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Side-Channel Analysis: Automated Discovery and Analysis of Side-Channel Leakage with LLM-Assisted Agents](https://arxiv.org/abs/2605.17406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rethinking Sparse-View 3D Gaussian Splatting: A Few-Shot Learning Perspective on Overfitting Prevention](https://arxiv.org/abs/2610.25887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [One-Shot Learning for k-SAT](https://doi.org/10.1016/j.ic.2025.105385) | 2025 | Information and Computation | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [PICASSO: A Feed-Forward Framework for Parametric Inference of CAD Sketches via Rendering Self-Supervision](https://doi.org/10.1109/wacv61041.2025.00631) | 2025 | WACV | — | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reliable Few-shot Learning under Dual Noises](https://doi.org/10.1109/tpami.2025.3584051) | 2025 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RePD: Defending Jailbreak Attack through a Retrieval-based Prompt Decomposition Process](https://doi.org/10.18653/v1/2025.findings-naacl.16) | 2025 | NAACL | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [CCoMAML: Efficient Cattle Identification Using Cooperative Model-Agnostic Meta-Learning](https://doi.org/10.1109/tbiom.2026.3738547) | 2026 | IEEE Transactions on Biometrics, Behavior, and Identity Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Chameleon: A Multiplier-Free Temporal Convolutional Network Accelerator for End-to-End Few-Shot and Continual Learning from Sequential Data](https://doi.org/10.1109/jssc.2025.3645640) | 2026 | IEEE Journal of Solid-State Circuits | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Chaos-Enhanced Prototypical Networks for Few-Shot Medical Image Classification](https://doi.org/10.1007/s44196-026-01568-6) | 2026 | International Journal of Computational Intelligence Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Chronological Contrastive Learning: Few-Shot Progression Assessment in Irreversible Diseases](https://arxiv.org/abs/2603.21935) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

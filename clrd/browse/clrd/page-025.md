@@ -4,6 +4,26 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Fusing Bidirectional Chains of Thought and Reward Mechanisms A Method for Enhancing Question-Answering Capabilities of Large Language Models for Chinese Intangible Cultural Heritage](https://arxiv.org/abs/2505.08167) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [FusionFM: All-in-One Multi-Modal Image Fusion with Flow Matching](https://arxiv.org/abs/2511.13794) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [GaitAdapt: Continual Learning for Evolving Gait Recognition](https://arxiv.org/abs/2508.03375) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [GaLLoP: Gradient-based Sparse Learning on Low-Magnitude Parameters](https://arxiv.org/abs/2510.19778) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [GATSim: Urban Mobility Simulation with Generative Agents](https://arxiv.org/abs/2506.23306) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [GB-DQN: Gradient Boosted DQN Models for Non-stationary Reinforcement Learning](https://arxiv.org/abs/2512.17034) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [GDI-Bench: A Benchmark for General Document Intelligence with Vision and Reasoning Decoupling](https://arxiv.org/abs/2505.00063) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [GenCNER: A Generative Framework for Continual Named Entity Recognition](https://arxiv.org/abs/2510.11444) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Gene42: Long-Range Genomic Foundation Model With Dense Attention](https://arxiv.org/abs/2503.16565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Gene Incremental Learning for Single-Cell Transcriptomics](https://arxiv.org/abs/2511.13762) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Generative Binary Memory: Pseudo-Replay Class-Incremental Learning on Binarized Embeddings](https://arxiv.org/abs/2503.10333) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Generative Model-Aided Continual Learning for CSI Feedback in FDD mMIMO-OFDM Systems](https://arxiv.org/abs/2511.19490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Genesis: A Spiking Neuromorphic Accelerator With On-chip Continual Learning](https://arxiv.org/abs/2509.05858) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [GeRe: Towards Efficient Anti-Forgetting in Continual Learning of LLM via General Samples Replay](https://arxiv.org/abs/2508.04676) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [GitChameleon 2.0: Evaluating AI Code Generation Against Python Library Version Incompatibilities](https://arxiv.org/abs/2507.12367) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [GLAM: Efficient Continual Learning at Scale via Grouped LoRA Adapter Merging](https://arxiv.org/abs/2509.13211) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Global Convergence of Continual Learning on Non-IID Data](https://arxiv.org/abs/2503.18511) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Global Pre-fixing, Local Adjusting: A Simple yet Effective Contrastive Strategy for Continual Learning](https://arxiv.org/abs/2509.15347) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [GluMind: Multimodal Parallel Attention and Knowledge Retention for Robust Cross-Population Blood Glucose Forecasting](https://arxiv.org/abs/2509.18457) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [GoalfyMax: A Protocol-Driven Multi-Agent System for Intelligent Experience Entities](https://arxiv.org/abs/2507.09497) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [GOAT-TTS: Expressive and Realistic Speech Generation via A Dual-Branch LLM](https://arxiv.org/abs/2504.12339) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [GOTHAM: Graph Class Incremental Learning Framework under Weak Supervision](https://arxiv.org/abs/2504.04954) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [GPS: Distilling Compact Memories via Grid-based Patch Sampling for Efficient Online Class-Incremental Learning](https://arxiv.org/abs/2504.10409) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -184,23 +204,3 @@
 | [LiBOG: Lifelong Learning for Black-Box Optimizer Generation](https://arxiv.org/abs/2505.13025) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LifeAlign: Lifelong Alignment for Large Language Models with Memory-Augmented Focalized Preference Optimization](https://arxiv.org/abs/2509.17183) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LiFeChain: Lightweight Blockchain for Secure and Efficient Federated Lifelong Learning in IoT](https://arxiv.org/abs/2509.01434) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LifelongAgentBench: Evaluating LLM Agents as Lifelong Learners](https://arxiv.org/abs/2505.11942) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Domain Adaptive 3D Human Pose Estimation](https://arxiv.org/abs/2512.23860) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Evolution: Collaborative Learning between Large and Small Language Models for Continuous Emergent Fake News Detection](https://arxiv.org/abs/2506.04739) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Evolution of Swarms](https://arxiv.org/abs/2503.17763) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Learner: Discovering Versatile Neural Solvers for Vehicle Routing Problems](https://arxiv.org/abs/2508.11679) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Learning of Large Language Model based Agents: A Roadmap](https://arxiv.org/abs/2501.07278) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Learning with Task-Specific Adaptation: Addressing the Stability-Plasticity Dilemma](https://arxiv.org/abs/2503.06213) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Machine Learning Potentials for Chemical Reaction Network Explorations](https://arxiv.org/abs/2504.11933) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LifelongPR: Lifelong point cloud place recognition based on sample replay and prompt learning](https://arxiv.org/abs/2507.10034) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Reinforcement Learning with Similarity-Driven Weighting by Large Models](https://arxiv.org/abs/2503.12923) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lifelong Whole Slide Image Analysis: Online Vision-Language Adaptation and Past-to-Present Gradient Distillation](https://arxiv.org/abs/2505.01984) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Light distillation for Incremental Graph Convolution Collaborative Filtering](https://arxiv.org/abs/2505.19810) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LiloDriver: A Lifelong Learning Framework for Closed-loop Motion Planning in Long-tail Autonomous Driving Scenarios](https://arxiv.org/abs/2505.17209) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LIMAO: A Framework for Lifelong Modular Learned Query Optimization](https://arxiv.org/abs/2507.00188) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Link-Aware Energy-Frugal Continual Learning for Fault Detection in IoT Networks](https://arxiv.org/abs/2512.13340) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Lipschitz Lifelong Monte Carlo Tree Search for Mastering Non-Stationary Tasks](https://arxiv.org/abs/2502.00633) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LiteUpdate: A Lightweight Framework for Updating AI-Generated Image Detectors](https://arxiv.org/abs/2511.07192) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Llama-3.1-FoundationAI-SecurityLLM-Base-8B Technical Report](https://arxiv.org/abs/2504.21039) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Llama-GENBA-10B: A Trilingual Large Language Model for German, English and Bavarian](https://arxiv.org/abs/2509.05668) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Llama-Nemotron: Efficient Reasoning Models](https://arxiv.org/abs/2505.00949) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

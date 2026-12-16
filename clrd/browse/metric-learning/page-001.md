@@ -178,6 +178,7 @@
 | [Distance metric learning for conditional anomaly detection](https://arxiv.org/abs/2605.00490) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Graph Structure Learning via Resistance Curvature Flow](https://arxiv.org/abs/2601.08149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Editor Note to article entitled “Robust microarray data feature selection using a correntropy based distance metric learning approach” &#91;Comput. Biol. Med. 161, (2023), 107056&#93;](https://doi.org/10.1016/j.compbiomed.2026.112073) | 2026 | Computers in Biology and Medicine | — | — | Metadata verified | metadata_api |
+| [EGRGC: Evidence-Gated Reference Group Consistency for Long-Tailed Deep Metric Learning](https://arxiv.org/abs/2612.23949) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FEAST: Retrieval-Augmented Multi-Hierarchical Food Classification for the FoodEx2 System](https://doi.org/10.3233/faia251309) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving Iris Biometrics Using Deep Learning and Identity-Preserving Generative Models](https://doi.org/10.7274/35166406) | 2026 | University of Notre Dame | — | — | Metadata verified | metadata_api |
 | [Interictal Intracranial EEG Predicts Surgical Success in Epilepsy Patients Using Machine Learning Techniques](https://doi.org/10.1201/9781042045105-79) | 2026 | CRC Press eBooks | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Comparing Contrastive and Triplet Loss: Variance Analysis and Optimization Behavior](https://arxiv.org/abs/2510.02161) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Cross-Modal Deep Metric Learning for Time Series Anomaly Detection](https://arxiv.org/abs/2509.12540) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Learning Framework for Adversarial Malware Generation and Detection](https://doi.org/10.12732/ijam.v38i12s.1586) | 2025 | International Journal of Apllied Mathematics | — | — | Metadata verified | metadata_api |
-| [DynaECG-Net: Dynamic Margin Metric Learning for Arrhythmia Classification using Single-Lead Electrocardiogram](https://doi.org/10.22489/cinc.2025.226) | 2025 | Computing in cardiology | — | — | Metadata verified | metadata_api |

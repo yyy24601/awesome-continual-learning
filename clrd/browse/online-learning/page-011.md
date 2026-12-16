@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Best-of-Three-Worlds Linear Bandit Algorithm with Variance-Adaptive Regret Bounds](https://arxiv.org/abs/2302.12370) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Binding-and-folding recognition of an intrinsically disordered protein using online learning molecular dynamics](https://arxiv.org/abs/2302.10348) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bounds for the Tracking Error and Dynamic Regret of Inexact Online Optimization Methods: A General Analysis via Sequential Semidefinite Programs](https://arxiv.org/abs/2303.00937) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Brain-Inspired Spiking Neural Network for Online Unsupervised Time Series Prediction](https://arxiv.org/abs/2304.04697) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging Imitation and Online Reinforcement Learning: An Optimistic Tale](https://arxiv.org/abs/2303.11369) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bridging the Usability Gap: Theoretical and Methodological Advances for Spectral Learning of Hidden Markov Models](https://arxiv.org/abs/2302.07437) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bringing active learning, experimentation, and student-created videos in engineering: A study about teaching electronics and physical computing integrating online and mobile learning](https://doi.org/10.1002/cae.22673) | 2023 | Computer Applications in Engineering Education | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

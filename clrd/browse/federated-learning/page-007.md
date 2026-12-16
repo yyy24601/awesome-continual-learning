@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FedStain: Modeling Higher-Order Stain Statistics for Federated Domain Generalization in Computational Pathology](https://arxiv.org/abs/2605.14590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSteer: Taming Extreme Gradient Staleness in Federated Learning with Corrective Projections and Caching](https://arxiv.org/abs/2606.10124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSurrogate: Backdoor Defense in Federated Learning via Layer Criticality and Surrogate Replacement](https://arxiv.org/abs/2605.11122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSwitch: Federated Region Classification From Wireless Channel Measurements](https://arxiv.org/abs/2610.03523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSym: A Symbolic Framework for Communication-Efficient Federated Learning](https://eprints.whiterose.ac.uk/id/eprint/248004/) | 2026 | White Rose Research Online (University of Leeds, The University of Sheffield, University of York) | — | — | Metadata verified | metadata_api |
 | [FedTaste: Topology-Aware Structural Transfer for Multimodal Federated Learning with Missing Modalities](https://doi.org/10.1145/3767308.3836035) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedTopo: Relation-Level Topology Sharing for Model-Heterogeneous Federated Learning](https://arxiv.org/abs/2607.26801) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedTransKD-IDS: Robust Federated Transfer Learning with Knowledge Distillation for Intrusion Detection in IoT](https://doi.org/10.1109/icwr69602.2026.11513359) | 2026 | 12th International Conference on Web Research (ICWR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -199,8 +204,3 @@
 | [LLM-Guided Dual-Stage Latency Optimization for Closed-Loop 6G V2I Digital Twins](https://arxiv.org/abs/2610.22848) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Epochs as Optimal Stopping: Theory and Evidence in Federated Learning](https://arxiv.org/abs/2610.21832) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Local Gradient Regulation Stabilizes Federated Learning under Client Heterogeneity](https://arxiv.org/abs/2601.03584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Locality and redundancy: attempts at learning without end-to-end back-propagation](https://arxiv.org/abs/2612.09117) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Local Layer-wise Differential Privacy in Federated Learning](https://arxiv.org/abs/2601.01737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Local Updates in Distributed Optimization: Provable Acceleration and Topology Effects](https://doi.org/10.1109/tcns.2026.3727542) | 2026 | IEEE Transactions on Control of Network Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [LoDAdaC: a unified local training-based decentralized framework with adaptive gradients and compressed communication](https://arxiv.org/abs/2604.09970) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LOSCAR-SGD: Local SGD with Communication-Computation Overlap and Delay-Corrected Sparse Model Averaging](https://arxiv.org/abs/2605.20866) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

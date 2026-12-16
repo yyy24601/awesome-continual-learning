@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [wav2tok 2.0: Scalable Audio Tokenization Maintaining Explicit Pairwise Token Alignment for Efficient Audio Retrieval](https://doi.org/10.21437/interspeech.2026-141) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [When AUC Meets Generative Reconstruction: A Unified Principle for Balanced Visual Representation Learning](https://doi.org/10.1109/tpami.2026.3754040) | 2026 | TPAMI | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Your U-Net Dereverberation Model is Secretly an RIR Encoder](https://doi.org/10.21437/interspeech.2026-2707) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Zero-Shot Domain Generalization via Domain Prompt Learning](https://doi.org/10.1007/s11263-026-03088-4) | 2026 | International Journal of Computer Vision | A | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Zero-Shot Respiratory Sound Classification through LLM-Augmented Audio-Text Alignment](https://doi.org/10.21437/interspeech.2026-2235) | 2026 | INTERSPEECH | B | A | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -72,7 +74,7 @@
 | [SGMA: Semantic-Guided Modality-Aware Segmentation for Remote Sensing with Incomplete Multimodal Data](https://doi.org/10.1109/tgrs.2026.3692798) | 2026 | IEEE Transactions on Geoscience and Remote Sensing | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [STACodec: Semantic Token Assignment for Balancing Acoustic Fidelity and Semantic Information in Audio Codecs](https://doi.org/10.1109/icassp55912.2026.11462866) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Stage-aware Multimodal Brain Graph Contrastive Learning for Neurodegenerative Disorder Diagnosis](https://doi.org/10.1109/tnnls.2026.3748017) | 2026 | TNNLS | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [SWT: Self-Supervised Video Object Segmentation via Sliding, Wavelet and Transportation](https://doi.org/10.1145/3857356) | 2026 | ACM Transactions on Multimedia Computing, Communications, and Applications | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SWT: Self-Supervised Video Object Segmentation via Sliding, Wavelet and Transportation](https://doi.org/10.1145/3857356) | 2026 | ACM Transactions on Multimedia Computing Communications and Applications | B | — | Metadata verified | metadata_api |
 | [Temperature-Free Loss Function for Contrastive Learning](https://doi.org/10.1016/j.neunet.2026.109222) | 2026 | Neural Networks | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Topology-aware Pathological Consistency Matching for Weakly-Paired IHC Virtual Staining](https://doi.org/10.1109/tmi.2026.3747764) | 2026 | IEEE Transactions on Medical Imaging | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Towards noise-robust speech inversion through multi-task learning with speech enhancement](https://doi.org/10.1109/icassp55912.2026.11462056) | 2026 | ICASSP | B | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -111,6 +113,7 @@
 | [MiTHras: Task-specific Hierarchical Semi-supervised Contrastive Masked Autoencoder for Mitotic Figure Analysis](https://doi.org/10.1109/jbhi.2026.3736928) | 2026 | IEEE Journal of Biomedical and Health Informatics | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Preference-Guided Debiasing for No-Reference Enhancement Image Quality Assessment](https://doi.org/10.1016/j.imavis.2026.106033) | 2026 | Image and Vision Computing | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robustness of Graph Self-Supervised Learning to Real-World Noise: A Case Study on Text-Driven Biomedical Graphs](https://doi.org/10.1007/s10489-026-07583-6) | 2026 | Applied Intelligence | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [SAFARI: A Self-Supervised Tumor-Agnostic Framework for Radiomics Representation Learning in Oncology Practice](https://doi.org/10.1145/3859479) | 2026 | ACM Transactions on Computing for Healthcare | C | — | Metadata verified | metadata_api |
 | [Scaling up self-supervised learning for improved surgical foundation models](https://doi.org/10.1016/j.media.2025.103873) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SIGNL: A Label-Efficient Audio Deepfake Detection System via Spectral-Temporal Graph Non-Contrastive Learning](https://doi.org/10.1016/j.eswa.2025.131056) | 2026 | Expert Systems with Applications | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SSMamba: A Self-Supervised Hybrid State Space Model for Pathological Image Classification](https://doi.org/10.1016/j.media.2026.104080) | 2026 | Medical Image Analysis | C | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -131,6 +134,7 @@
 | [A Backbone Benchmarking Study on Self-supervised Learning as a Auxiliary Task with Texture-based Local Descriptors for Face Analysis](https://doi.org/10.1007/s42979-026-04871-3) | 2026 | SN Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AC2L-GAD: Active Counterfactual Contrastive Learning for Graph Anomaly Detection](https://arxiv.org/abs/2601.21171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cautionary Tale of Self-Supervised Learning for Imaging Biomarkers: Alzheimer&#x27;s Disease Case Study](https://arxiv.org/abs/2601.16467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AcceleRest: a physiology-aware masked autoencoder for wrist accelerometer-based sleep staging and apnea evaluation](https://doi.org/10.1038/s44323-026-00116-x) | 2026 | npj Biological Timing and Sleep | — | — | Metadata verified | metadata_api |
 | [Accurate Interpolation of Ambient Noise Empirical Green&#x27;s Functions by Denoising Diffusion Probabilistic Model and Implicit Neural Representation](https://doi.org/10.1093/gji/ggag489) | 2026 | Geophysical Journal International | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [ACDC: Adaptive Curriculum Planning with Dynamic Contrastive Control for Goal-Conditioned Reinforcement Learning in Robotic Manipulation](https://arxiv.org/abs/2603.02104) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Achieving Fine-grained Cross-modal Understanding through Brain-inspired Hierarchical Representation Learning](https://arxiv.org/abs/2601.01339) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [AnalogRetriever: Learning Cross-Modal Representations for Analog Circuit Retrieval](https://arxiv.org/abs/2604.23195) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Analysis of Self-supervised Pre-training with Dependent Samples](https://arxiv.org/abs/2609.05031) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Anatomical Grounding and Leakage-Aware Multimodal Contrastive Learning for Alzheimer&#x27;s Disease Classification from Structural MRI](https://arxiv.org/abs/2609.15888) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Anatomy-Anchored Self-Supervision: Distilling Vision Foundation Models for Invariant Ultrasound Representation](https://arxiv.org/abs/2605.25402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Anatomy-Guided Self-Supervised Learning for Chest X-Ray Images](https://doi.org/10.13140/rg.2.2.32441.20325) | 2026 | Unknown | — | — | Metadata verified | — |
-| [Anchor Divergence for Semantic Geometry in Contrastive Learning](https://arxiv.org/abs/2610.06919) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An EHR foundation model for clinical decision-making in intensive care](https://arxiv.org/abs/2612.09222) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

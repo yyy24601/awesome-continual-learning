@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Transformers can do Bayesian Clustering](https://arxiv.org/abs/2510.24318) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transforming Traditional Neural Networks into Neuromorphic Quantum-Cognitive Models: A Tutorial with Applications](https://arxiv.org/abs/2503.07681) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Tubular Riemannian Laplace Approximations for Bayesian Neural Networks](https://arxiv.org/abs/2512.24381) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [U-GIFT: Uncertainty-Guided Firewall for Toxic Speech in Few-Shot Scenario](https://arxiv.org/abs/2501.00907) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ultrasonic Medical Tissue Imaging Using Probabilistic Inversion: Leveraging Variational Inference for Speed Reconstruction and Uncertainty Quantification](https://arxiv.org/abs/2501.07348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unbiased Stochastic Optimization for Gaussian Processes on Finite Dimensional RKHS](https://arxiv.org/abs/2508.20588) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Autonomous Vehicles: Predicting the Road Ahead](https://arxiv.org/abs/2510.22680) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-aware data assimilation through variational inference](https://arxiv.org/abs/2510.17268) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty Estimation for Trust Attribution to Speed-of-Sound Reconstruction with Variational Networks](https://arxiv.org/abs/2504.11307) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -79,7 +85,6 @@
 | [A Particle Algorithm for Mean-Field Variational Inference](https://arxiv.org/abs/2412.20385) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Preference-oriented Diversity Model Based on Mutual-information in Re-ranking for E-commerce Search](https://arxiv.org/abs/2405.15521) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Primer on Variational Inference for Physics-Informed Deep Generative Modelling](https://arxiv.org/abs/2409.06560) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Priori Uncertainty Quantification of Reacting Turbulence Closure Models using Bayesian Neural Networks](https://doi.org/10.1016/j.engappai.2024.109821) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ASPIRE: Iterative Amortized Posterior Inference for Bayesian Inverse Problems](https://arxiv.org/abs/2405.05398) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Assessment of Uncertainty Quantification in Universal Differential Equations](https://arxiv.org/abs/2406.08853) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Structured Review of Literature on Uncertainty in Machine Learning &amp; Deep Learning](https://arxiv.org/abs/2406.00332) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Improving Graph Out-of-distribution Generalization Beyond Causality](https://arxiv.org/abs/2407.10204) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving the performance of Stein variational inference through extreme sparsification of physically-constrained neural network models](https://arxiv.org/abs/2407.00761) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Inadequacy of common stochastic neural networks for reliable clinical decision support](https://arxiv.org/abs/2401.13657) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Inclusive KL Gradient Flows: Otto-Wasserstein, Fisher-Rao-Gaussian, and Local-Estimator Dynamics](https://arxiv.org/abs/2411.00214) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incorporating Group Prior into Variational Inference for Tail-User Behavior Modeling in CTR Prediction](https://arxiv.org/abs/2410.15098) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Incorporating uncertainty quantification into travel mode choice modeling: a Bayesian neural network (BNN) approach and an uncertainty-guided active survey framework](https://arxiv.org/abs/2406.10948) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Integrated Near Field Sensing and Communications Using Unitary Approximate Message Passing Based Matrix Factorization](https://arxiv.org/abs/2406.07272) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [jaxspec : a fast and robust Python library for X-ray spectral fitting](https://doi.org/10.1051/0004-6361/202451736) | 2024 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

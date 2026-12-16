@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Trajectory CPHD Filtering for Multiple Turning Vehicles With Decoupled Orientation and Axial-Scale Estimation](https://arxiv.org/abs/2609.17242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transit Destination Inference from Tap-In-Only Bus Smart-Card Data: A Hierarchical Bayesian Approach](https://arxiv.org/abs/2608.11223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [U-FaceBP: Uncertainty-aware Bayesian Ensemble Deep Learning for Face Video-based Blood Pressure Estimation](https://doi.org/10.1109/tim.2026.3687304) | 2026 | IEEE Transactions on Instrumentation and Measurement | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Ultra Low-Power, Lightweight, Probabilistic RSS-Based Path Reconstruction: A System for Landscape-Scale Bee Tracking](https://arxiv.org/abs/2608.27152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unbiased Diffusion Variational Inversion via Principled Posterior Matching](https://arxiv.org/abs/2605.25042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-Aware Bone Age Assessment: Analysis of Conformal and Bayesian Methods](https://arxiv.org/abs/2612.23199) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Uncertainty-aware classification and triage of structural heart disease using electrocardiography and echocardiography metrics](https://arxiv.org/abs/2605.22968) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-aware component criticality analysis using expert-informed Bayesian neural networks: A CNC lathe case study](https://doi.org/10.1016/j.cie.2026.112539) | 2026 | Computers &amp; Industrial Engineering | — | — | Metadata verified | metadata_api |
 | [Uncertainty-Aware Deep Learning for Genomics Applications: Insights from an Empirical Study](https://arxiv.org/abs/2608.11054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Exploring Efficient Quantification of Modeling Uncertainties with Differentiable Physics-Informed Machine Learning Architectures](https://arxiv.org/abs/2506.18247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Factor Analysis with Correlated Topic Model for Multi-Modal Data](https://arxiv.org/abs/2504.18914) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fail2Progress: Learning from Real-World Robot Failures with Stein Variational Inference](https://arxiv.org/abs/2509.01746) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [False Discovery Rate Control via Bayesian Mirror Statistic](https://arxiv.org/abs/2510.00875) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast adaptation to student cognitive states: A confidence-aware meta-learning framework for intelligent tutoring systems](https://doi.org/10.1177/18724981251399734) | 2025 | Intelligent Decision Technologies | — | — | Metadata verified | metadata_api |
-| [Fast Bayesian Updates via Harmonic Representations](https://arxiv.org/abs/2511.06978) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Fast Variational Bayes for Large Spatial Data](https://arxiv.org/abs/2507.12251) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Feature Extraction and Abnormal Pattern Recognition Technology for Fault Diagnosis of Electrical Automation Systems](https://doi.org/10.1109/ai3e69313.2025.00103) | 2025 | International Conference on Artificial Intelligence, Electrical and Electronic Engineering (AI3E) | — | — | Metadata verified | metadata_api |
-| [Feature Preserving Shrinkage on Bayesian Neural Networks via the R2D2 Prior](https://arxiv.org/abs/2505.18280) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

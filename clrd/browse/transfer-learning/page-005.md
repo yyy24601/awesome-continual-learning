@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Generative vs. Encoder Models for Multilingual NER: A Comprehensive Empirical Study on Naamapadam](https://arxiv.org/abs/2608.29959) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Geometric-to-Semantic Spherical Transfer Learning for Cortical Sulci Labeling](https://arxiv.org/abs/2609.12627) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Ghost Features and Spooky Transfer Learning for Hypercomplex-Valued Neural Networks](https://arxiv.org/abs/2608.07735) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GLASS: Graph-Language Alignment with Spherical Scoring for Transferable Graph-Level Anomaly Detection](https://arxiv.org/abs/2609.05253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GMoT: Gated Motion-Aware Tokenization for Fine-Grained Micro-Gesture Video Reasoning with Multimodal LLMs](https://doi.org/10.1145/3767308.3835254) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Goal-Oriented Learning at the Edge: Graph Neural Networks Over-the-Air for Blockage Prediction](https://arxiv.org/abs/2603.13094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gradient-Energy Guided Block-Wise Perturbations for Sharpness-Aware Minimization](https://arxiv.org/abs/2607.18306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [GRADING DIABETIC RETINOPATHY SEVERITY FROM FUNDUS IMAGES USING DEEP LEARNING MODELS](https://doi.org/10.5281/zenodo.25182702) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [GRAFT: Auditing Graph Neural Networks via Global Feature Attribution](https://arxiv.org/abs/2605.03377) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Based Dynamic Expert Selection for Personalized Federated Learning](https://arxiv.org/abs/2603.28006) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph-Based Inference and Topology-Aware Multi-Agent Reinforcement Learning for Large-Scale Railway Network Management](https://arxiv.org/abs/2609.30150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [MAP4CS: A Multi-dimensional Data Pruning Framework for Efficient Code Retriever Fine-tuning](https://arxiv.org/abs/2610.11727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MarsCast: Transfer Learning of AI Weather Foundation Models to Planetary Atmospheres](https://arxiv.org/abs/2608.05054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Mask-Guided Multi-Task Network for Face Attribute Recognition](https://doi.org/10.1007/s13042-025-02900-w) | 2026 | International Journal of Machine Learning and Cybernetics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Matched-Learning-Rate Analysis of Attention Drift and Transfer Retention in Fine-Tuned CLIP](https://arxiv.org/abs/2604.16410) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Matched-View Cross-Domain Evaluation of WireGuard VPN Traffic Classification Using Early-Flow Fingerprints](https://doi.org/10.23919/cnsm71600.2026.11814829) | 2026 | 22nd International Conference on Network and Service Management (CNSM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [$\mathcal{B}^{3}$-Net: Controlled Posterior Bridge Learning for Multi-Task Dense Prediction](https://doi.org/10.1109/tcsvt.2026.3751332) | 2026 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [McMg: A Learned Phase-Space Multi-channel Multigrid Preconditioner for Helmholtz Equation](https://arxiv.org/abs/2606.30495) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Mechanical Conscience: A Mathematical Framework for Dependability of Machine Intelligence](https://arxiv.org/abs/2605.03847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MemHarness: Memory Is Reconstructed, Not Replayed](https://arxiv.org/abs/2607.28272) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Memory-Efficient Transfer Learning with Fading Side Networks via Masked Dual Path Distillation](https://arxiv.org/abs/2604.09088) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MetaARIMA: Configuration-Level Transfer Learning for ARIMA Models](https://doi.org/10.1016/j.ijforecast.2026.11.003) | 2026 | International Journal of Forecasting | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Effects of Structural Allocation of Geometric Task Diversity in Linear Meta-Learning Models](https://arxiv.org/abs/2509.18349) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient and Reliable Vector Similarity Search Using Asymmetric Encoding with NAND-Flash for Many-Class Few-Shot Learning](https://doi.org/10.1145/3658617.3697574) | 2025 | Proceedings of the 30th Asia and South Pacific Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Efficient Detection of Intermittent Job Failures Using Few-Shot Learning](https://doi.org/10.1109/icsme64153.2025.00064) | 2025 | IEEE International Conference on Software Maintenance and Evolution (ICSME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Efficient Few-Shot Learning in Remote Sensing: Fusing Vision and Vision-Language Models](https://doi.org/10.1002/ail2.70010) | 2025 | Applied AI Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Efficient Few-Shot Medical Image Analysis via Hierarchical Contrastive Vision-Language Learning](https://arxiv.org/abs/2501.09294) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Masked Attention Transformer for Few-Shot Classification and Segmentation](https://doi.org/10.1007/978-3-032-12840-9_18) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empirical Evaluation of Concept Drift in ML-Based Android Malware Detection](https://arxiv.org/abs/2507.22772) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enabling Robust In-Context Memory and Rapid Task Adaptation in Transformers with Hebbian and Gradient-Based Plasticity](https://arxiv.org/abs/2510.21908) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhanced Urdu Intent Detection with Large Language Models and Prototype-Informed Predictive Pipelines](https://arxiv.org/abs/2505.07857) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [ProFi-Net: Prototype-based Feature Attention with Curriculum Augmentation for WiFi-based Gesture Recognition](https://arxiv.org/abs/2504.20193) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Program Slicing in the Era of Large Language Models](https://doi.org/10.1109/compsac65507.2025.00155) | 2025 | IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Prompt Balance Matters: Understanding How Imbalanced Few-Shot Learning Affects Multilingual Sense Disambiguation in LLMs](https://arxiv.org/abs/2510.03762) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prompt engineering does not universally improve Large Language Model performance across clinical decision-making tasks](https://arxiv.org/abs/2512.22966) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PromptGuard at BLP-2025 Task 1: A Few-Shot Classification Framework Using Majority Voting and Keyword Similarity for Bengali Hate Speech Detection](https://arxiv.org/abs/2510.09771) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prompt Tuning Vision Language Models with Margin Regularizer for Few-Shot Learning under Distribution Shifts](https://arxiv.org/abs/2505.15506) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProtoN: Prototype Node Graph Neural Network for Unconstrained Multi-Impression Ear Recognition](https://arxiv.org/abs/2508.04381) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ProtoTopic: Prototypical Network for Few-Shot Medical Topic Modeling](https://arxiv.org/abs/2510.13542) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototypical Contrastive Learning For Improved Few-Shot Audio Classification](https://doi.org/10.1109/mlsp62443.2025.11204215) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

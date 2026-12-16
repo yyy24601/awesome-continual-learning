@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Subspace Optimization for Efficient Federated Learning under Heterogeneous Data](https://arxiv.org/abs/2604.25467) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SUM: Unified Geometric Surgery on Spatio-Temporal Adaptation Vectors for Federated Class Incremental Learning](https://arxiv.org/abs/2607.19384) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SuperSFL: Resource-Heterogeneous Federated Split Learning with Weight-Sharing Super-Networks](https://arxiv.org/abs/2601.02092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SurgFed: Language-guided Multi-Task Federated Learning for Surgical Video Understanding](https://arxiv.org/abs/2603.09496) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Survey on Remote Sensing Scene Classification: From Traditional Methods to Large Generative AI Models](https://doi.org/10.1007/s44443-026-00694-7) | 2026 | Journal of King Saud University Computer and Information Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Surviving the Edge: Federated Learning under Networking and Resource Constraints](https://arxiv.org/abs/2605.03870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sustainable Federated Fine-Tuning with LoRA: Environmental Impact and Performance Footprint](https://arxiv.org/abs/2611.16856) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SwarmSense-DNN: A Trustworthy and Decentralized Neural Framework for Proactive Anomaly Defense in Consumer IoT](https://doi.org/10.1109/tce.2025.3634160) | 2026 | IEEE Transactions on Consumer Electronics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SWB-DM: A Calibrated Sliced-Wasserstein-Barycenter Aggregator with Delayed-Momentum Caching for Byzantine-Robust Federated Learning under Partial Participation](https://arxiv.org/abs/2609.16099) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synchronous and Asynchronous Parallelism Approaches for Generalized Canonical Polyadic Tensor Decomposition with GenTen](https://arxiv.org/abs/2605.20353) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SynPre-FL: Synthetic data-driven pretraining integrated Federated Learning training framework](https://arxiv.org/abs/2607.19524) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [A new framework for prognostics in decentralized industries: Enhancing fairness, security, and transparency through Blockchain and Federated Learning](https://arxiv.org/abs/2503.05725) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A New Perspective on Privacy Protection in Federated Learning with Granular-Ball Computing](https://arxiv.org/abs/2501.04940) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Interactive Framework for Implementing Privacy-Preserving Federated Learning: Experiments on Large Language Models](https://arxiv.org/abs/2502.08008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Anomaly Detection in Double-entry Bookkeeping Data by Federated Learning System with Non-model Sharing Approach](https://doi.org/10.1038/s41598-025-26120-y) | 2025 | Scientific Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Note on Efficient Privacy-Preserving Similarity Search for Encrypted Vectors](https://arxiv.org/abs/2502.14291) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Novel Algorithm for Personalized Federated Learning: Knowledge Distillation with Weighted Combination Loss](https://doi.org/10.3390/a18050274) | 2025 | Algorithms | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Novel Pearson Correlation-Based Merging Algorithm for Robust Distributed Machine Learning with Heterogeneous Data](https://arxiv.org/abs/2501.11112) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [An Overview on the Landscape of Self-Adaptive Cloud Design and Operation Patterns: Goals, Strategies, Tooling, Evaluation, and Dataset Perspectives](https://doi.org/10.3390/fi17100434) | 2025 | Future Internet | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Anti-adversarial Learning: Desensitizing Prompts for Large Language Models](https://arxiv.org/abs/2505.01273) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A performance analysis of VM-based Trusted Execution Environments for Confidential Federated Learning](https://doi.org/10.1109/pdp66500.2025.00035) | 2025 | 33rd Euromicro International Conference on Parallel, Distributed, and Network-Based Processing (PDP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [A Post-Processing-Based Fair Federated Learning Framework](https://arxiv.org/abs/2501.15318) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

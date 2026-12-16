@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Domain Adaptation for Ulcerative Colitis Severity Estimation Using Patient-Level Diagnoses](https://arxiv.org/abs/2509.14573) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Adaptation Framework for Turning Movement Count Estimation with Limited Data](https://arxiv.org/abs/2503.20113) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Adaptation from Generated Multi-Weather Images for Unsupervised Maritime Object Classification](https://arxiv.org/abs/2501.15503) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation in Structural Health Monitoring of Civil Infrastructure: A Systematic Review](https://arxiv.org/abs/2512.18780) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation Method and Modality Gap Impact in Audio-Text Models for Prototypical Sound Classification](https://arxiv.org/abs/2506.04376) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation of Attention Heads for Zero-shot Anomaly Detection](https://arxiv.org/abs/2505.22259) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Hands-off Image Editing: Language-guided Editing without any Task-specific Labeling, Masking or even Training](https://arxiv.org/abs/2502.10064) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HARE: an entity and relation centric evaluation framework for histopathology reports](https://arxiv.org/abs/2509.16326) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Harnessing Test-time Adaptation for NLU tasks Involving Dialects of English](https://arxiv.org/abs/2503.12858) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HASD: Hierarchical Adaption for pathology Slide-level Domain-shift](https://arxiv.org/abs/2506.23673) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HAWK: A Hierarchical Workflow Framework for Multi-Agent Collaboration](https://arxiv.org/abs/2507.04067) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HEAL: Learning-Free Source Free Unsupervised Domain Adaptation for Cross-Modality Medical Image Segmentation](https://arxiv.org/abs/2511.17958) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

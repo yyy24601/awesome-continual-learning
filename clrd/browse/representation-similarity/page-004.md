@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Revisiting Visual Representation Enhancement of VLMs via Kernel Canonical Correlation Analysis](https://arxiv.org/abs/2610.02718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revolutionizing cardiovascular health: blockchain-enabled LSTM with self-attention for abnormality detection](https://doi.org/10.1515/jbcpp-2026-0246) | 2026 | Journal of Basic and Clinical Physiology and Pharmacology | — | — | Metadata verified | metadata_api |
 | [Riemannian optimization framework on the generalized quaternionic Stiefel Manifold](https://doi.org/10.1109/lcsys.2026.3706469) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust Evaluation of Neural Encoding Models via ground-truth approximation](https://arxiv.org/abs/2604.14694) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RPG-AE: Neuro-Symbolic Graph Autoencoders with Rare Pattern Mining for Provenance-Based Anomaly Detection](https://arxiv.org/abs/2602.02929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -26,6 +28,7 @@
 | [Shared representations in brains and models reveal a two-route cortical organization during scene perception](https://doi.org/10.1038/s42003-026-10169-0) | 2026 | Communications Biology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Sheaf-Theoretic Transport and Obstruction for Detecting Scientific Theory Shift in AI Agents](https://arxiv.org/abs/2605.14033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Shell Petroleum Development Company (SPDC) Agricultural Corporate Social Responsibility (CSRs) and livelihood of Farmers in Rivers state, Nigeria: Canonical Analysis Approach](https://doi.org/10.56201/jhsp.v10.no3.2024.pg23.35) | 2026 | JOURNAL OF HUMANITIES AND SOCIAL POLICY | — | — | Metadata verified | metadata_api |
+| [Similarity Is Real, Reuse Is Weak: Representational Similarity and Frozen Readout Transfer in PermWorld](https://doi.org/10.5281/zenodo.25167145) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Similarity of Neural Network Representations in Superposition](https://arxiv.org/abs/2604.00208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SIMPLER: Efficient Foundation Model Adaptation via Similarity-Guided Layer Pruning for Earth Observation](https://arxiv.org/abs/2603.19873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SkyLink: A Large Vision-Language Model Driven Re-ranking Framework for Cross-View UAV geolocalization](https://arxiv.org/abs/2603.08063) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -33,6 +36,7 @@
 | [SlimFormer++: Token Mixing Where It Matters for Efficient 3D Medical Image Segmentation](https://arxiv.org/abs/2610.25488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sociodemographic and clinical factors associated with health-related quality of life among patients with endometrial cancer: a multicentre cross-sectional study](https://doi.org/10.1186/s12905-026-05082-x) | 2026 | BMC Women s Health | — | — | Metadata verified | metadata_api |
 | [Spatial Kernel Restricted Canonical Correlation Analysis: Population Targets, Identifiability, and Stability](https://arxiv.org/abs/2610.17830) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Spatial Operators Converge, Temporal Operators Diverge: A Factorial Study of Representational Identity in Traffic Forecasting](https://arxiv.org/abs/2612.18347) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Spatiotemporal Convolutions on EEG signal -- A Representation Learning Perspective on Efficient and Explainable EEG Classification with Convolutional Neural Nets](https://doi.org/10.1109/aicconf69182.2026.11600693) | 2026 | 4th Cognitive Models and Artificial Intelligence Conference (AICCONF) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Spatiotemporal Graph Contrastive Learning with Dual-Graph Regularized Sparse Canonical Correlation Analysis for Longitudinal Imaging-Multi-Omics Integration in Early Mild Cognitive Impairment](https://arxiv.org/abs/2611.38058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spectral clustering of time-evolving networks using spatio-temporal random walks](https://doi.org/10.1088/2632-072x/aeb0fd) | 2026 | Journal of Physics: Complexity | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Graph-based Molecular In-context Learning Grounded on Morgan Fingerprints](https://arxiv.org/abs/2502.05414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Canonical Correlation Analysis](https://arxiv.org/abs/2502.01780) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphFusion3D: Dynamic Graph Attention Convolution with Adaptive Cross-Modal Transformer for 3D Object Detection](https://arxiv.org/abs/2512.02991) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Abstraction Enables Human-Like 3D Object Recognition in Deep Learning Models](https://arxiv.org/abs/2507.09830) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Attention for Sparse Volumetric Anomaly Detection in Subclinical Keratoconus](https://arxiv.org/abs/2512.03346) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High Dimensional Sparse Canonical Correlation Analysis for Elliptical Symmetric Distributions](https://arxiv.org/abs/2504.13018) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [How weak are weak factors? Uniform inference for signal strength in signal plus noise models](https://arxiv.org/abs/2507.18554) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

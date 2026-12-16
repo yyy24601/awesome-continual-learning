@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Granite-Function Calling Model: Introducing Function Calling Abilities via Multi-task Learning of Granular Tasks](https://arxiv.org/abs/2407.00121) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphERE: Jointly Multiple Event-Event Relation Extraction via Graph-Enhanced Event Embeddings](https://arxiv.org/abs/2403.12523) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Neural Networks for Surfactant Multi-Property Prediction](https://doi.org/10.1016/j.colsurfa.2024.134133) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraSAME: Injecting Token-Level Structural Information to Pretrained Language Models via Graph-guided Self-Attention Mechanism](https://arxiv.org/abs/2404.06911) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Robust Long-Range Perception Against Sensor Misalignment in Autonomous Vehicles](https://arxiv.org/abs/2408.11196) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Multi-Modal Speech In-Painting: A Sequence-to-Sequence Approach](https://arxiv.org/abs/2406.00901) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Training Objectives Improve Embedding-based Retrieval in Industrial Recommendation Systems](https://arxiv.org/abs/2409.14682) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ROCOv2: Radiology Objects in COntext Version 2, an Updated Multimodal Image Dataset](https://doi.org/10.1038/s41597-024-03496-6) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

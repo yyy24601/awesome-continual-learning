@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated Prompting and Chain-of-Thought Reasoning for Improving LLMs Answering](https://arxiv.org/abs/2304.13911) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Prompt Learning for Weather Foundation Models on Devices](https://arxiv.org/abs/2305.14244) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FederatedScope-LLM: A Comprehensive Package for Fine-tuning Large Language Models in Federated Learning](https://arxiv.org/abs/2309.00363) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedSplitX: Federated Split Learning for Computationally-Constrained Heterogeneous Clients](https://arxiv.org/abs/2310.14579) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FiNER-ORD: Financial Named Entity Recognition Open Research Dataset](https://arxiv.org/abs/2302.11157) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FinGPT: Instruction Tuning Benchmark for Open-Source Large Language Models in Financial Datasets](https://arxiv.org/abs/2310.04793) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FinRED: A Dataset for Relation Extraction in Financial Domain](https://arxiv.org/abs/2306.03736) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From frequency-dependent models to frequency-independent enriched continua for mechanical metamaterials](https://arxiv.org/abs/2309.09219) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [How Close is ChatGPT to Human Experts? Comparison Corpus, Evaluation, and Detection](https://arxiv.org/abs/2301.07597) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Huatuo-26M, a Large-scale Chinese Medical QA Dataset](https://arxiv.org/abs/2305.01526) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HuatuoGPT, towards Taming Language Model to Be a Doctor](https://arxiv.org/abs/2305.15075) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [A Compressive Sensing Approach for Federated Learning over Massive MIMO Communication Systems](https://arxiv.org/abs/2003.08059) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Adaptive Federated Learning With Gradient Compression in Uplink NOMA](https://arxiv.org/abs/2003.01344) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Federated Optimization](https://arxiv.org/abs/2003.00295) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Adaptive Gradient Sparsification for Efficient Federated Learning: An Online Learning Approach](https://arxiv.org/abs/2001.04756) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [(&#42;) Adaptive Personalized Federated Learning](https://arxiv.org/abs/2003.13461) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Addressing Class Imbalance in Federated Learning](https://arxiv.org/abs/2008.06217) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Distributed Trust Framework for Privacy-Preserving Machine Learning](https://doi.org/10.1007/978-3-030-58986-8_14) | 2020 | Lecture Notes in Computer Science | — | — | Conflict | metadata_api |
-| [A Federated Learning Framework for Healthcare IoT devices](https://arxiv.org/abs/2005.05083) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Framework for Evaluating Gradient Leakage Attacks in Federated Learning](https://arxiv.org/abs/2004.10397) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [An Accuracy-Lossless Perturbation Method for Defending Privacy Attacks in Federated Learning](https://arxiv.org/abs/2002.09843) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [An Accurate, Scalable and Verifiable Protocol for Federated Differentially Private Averaging](https://arxiv.org/abs/2006.07218) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

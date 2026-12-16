@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On-site estimation of battery electrochemical parameters via transfer learning based physics-informed neural network approach](https://doi.org/10.1109/tii.2025.3632935) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Acquisition of Shared Grammatical Representations in Bilingual Language Models](https://arxiv.org/abs/2503.03962) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Mechanisms of Adversarial Data Augmentation for Robust and Adaptive Transfer Learning](https://arxiv.org/abs/2505.12681) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Role of Individual Differences in Current Approaches to Computational Image Aesthetics](https://arxiv.org/abs/2502.20518) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Transfer of Knowledge in Quantum Algorithms](https://arxiv.org/abs/2501.14120) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the workflow, opportunities and challenges of developing foundation model in geophysics](https://arxiv.org/abs/2504.17384) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [OpenAg: Democratizing Agricultural Intelligence](https://arxiv.org/abs/2506.04571) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal Policy Adaptation under Covariate Shift](https://arxiv.org/abs/2501.08067) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimizing Breast Cancer Detection in Mammograms: A Comprehensive Study of Transfer Learning, Resolution Reduction, and Multi-View Classification](https://doi.org/10.1002/ima.70436) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimizing Deep Learning for Skin Cancer Classification: A Computationally Efficient CNN with Minimal Accuracy Trade-Off](https://arxiv.org/abs/2505.21597) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimizing Specific and Shared Parameters for Efficient Parameter Tuning](https://arxiv.org/abs/2504.03450) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [opXRD: Open Experimental Powder X-ray Diffraction Database](https://arxiv.org/abs/2503.05577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Out-of-distribution evaluations of channel agnostic masked autoencoders in fluorescence microscopy](https://arxiv.org/abs/2503.19149) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [P2W: From Power Traces to Weights Matrix -- An Unconventional Transfer Learning Approach](https://arxiv.org/abs/2502.14968) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PAD: Towards Efficient Data Generation for Transfer Learning Using Phrase Alignment](https://arxiv.org/abs/2503.18250) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [PaliGemma-CXR: A Multi-task Multimodal Model for TB Chest X-ray Interpretation](https://arxiv.org/abs/2503.00171) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -191,16 +204,3 @@
 | [Transfer learning from first-principles calculations to experiments with chemistry-informed domain transformation](https://arxiv.org/abs/2504.02848) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Learning from Visual Speech Recognition to Mouthing Recognition in German Sign Language](https://doi.org/10.1109/fg61629.2025.11099322) | 2025 | IEEE 19th International Conference on Automatic Face and Gesture Recognition (FG) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Transfer Learning in Financial Time Series with Gramian Angular Field](https://arxiv.org/abs/2504.00378) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning in Latent Contextual Bandits with Covariate Shift Through Causal Transportability](https://arxiv.org/abs/2502.20153) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning in Physics-Informed Neural Networks: Full Fine-Tuning, Lightweight Fine-Tuning, and Low-Rank Adaptation](https://arxiv.org/abs/2502.00782) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer learning in Scalable Graph Neural Network for Improved Physical Simulation](https://arxiv.org/abs/2502.06848) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning of CATE with Kernel Ridge Regression](https://doi.org/10.1080/01621459.2026.2719040) | 2025 | Journal of the American Statistical Association | — | — | Metadata verified | metadata_api |
-| [Transfer learning of many-body electronic correlation entropy from local measurements](https://doi.org/10.1103/st7y-4qgl) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning of Surrogate Models: Integrating Domain Warping and Affine Transformations](https://arxiv.org/abs/2501.18344) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning of Surrogate Models via Domain Affine Transformation Across Synthetic and Real-World Benchmarks](https://arxiv.org/abs/2501.14012) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning of Tabular Data by Finetuning Large Language Models](https://arxiv.org/abs/2501.06863) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning Strategies for Pathological Foundation Models: A Systematic Evaluation in Brain Tumor Classification](https://arxiv.org/abs/2501.11014) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning through Enhanced Sufficient Representation: Enriching Source Domain Knowledge with Target Data](https://arxiv.org/abs/2502.20414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning Under High-Dimensional Network Convolutional Regression Model](https://arxiv.org/abs/2504.19979) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Learning via Auxiliary Labels with Application to Cold-Hardiness Prediction](https://arxiv.org/abs/2504.13142) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer learning via Regularized Linear Discriminant Analysis](https://arxiv.org/abs/2501.02411) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

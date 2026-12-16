@@ -130,6 +130,7 @@
 | [Beyond Domain-Routed Supervision: Cross-Teacher Guarding for Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2610.13521) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Layers: Position-Resolved Gradient Conflict and Position-Aware Modulation for Unified Multimodal Models](https://arxiv.org/abs/2609.38485) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Speedups: Hardware-Aware Evaluation of Evolutionary Algorithms on GPUs](https://arxiv.org/abs/2601.18446) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [BFN-Sculptor: Probing-Dock-Free In-Situ 3D Lead Refinement via Intrinsic Bayesian Flow Diagnostics and Dual-Scale Manifold Sculpting](https://doi.org/10.5281/zenodo.25144048) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Bgolearn: a Unified Bayesian Optimization Framework for Accelerating Materials Discovery](https://doi.org/10.1038/s41524-026-02226-3) | 2026 | npj Computational Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bi-level Heterogeneous Learning for Time Series Foundation Models: A Federated Learning Approach](https://arxiv.org/abs/2604.06727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Binary Optimization with Complex Constraints via Quantum Approximate Multi-Objective Optimization](https://arxiv.org/abs/2609.13790) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Design optimization of tendon-driven robots considering tendon wrapping and shortcut](https://doi.org/10.1080/01691864.2026.2723650) | 2026 | Advanced Robotics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Design-Time Optimization of Deep Neural Networks for Intermittent Learning on Microcontrollers](https://arxiv.org/abs/2608.03589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deterministic State-Space Governance of LLMs via Multi-Objective Optimization Envelopes and Jacobian Steering](https://arxiv.org/abs/2612.08873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Development of an Optimization System of Rotor Geometry for Single Screw Compressors Using Evolutionary Computation](https://doi.org/10.5703/1288284318865) | 2026 | Purdue e-Pubs (Purdue University System) | — | — | Metadata verified | metadata_api |

@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Asymmetrical Latent Representation for Individual Treatment Effect Modeling](https://arxiv.org/abs/2501.14006) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Asymmetric Co-Training for Source-Free Few-Shot Domain Adaptation](https://arxiv.org/abs/2502.14214) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Tale of Two Experts: Cooperative Learning for Source-Free Unsupervised Domain Adaptation](https://arxiv.org/abs/2509.22229) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified Analysis of Generalization and Sample Complexity for Semi-Supervised Domain Adaptation](https://arxiv.org/abs/2507.22632) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated MCQA Benchmarking at Scale: Evaluating Reasoning Traces as Retrieval Sources for Domain Adaptation of Small Language Models](https://arxiv.org/abs/2509.10744) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated SNOMED CT Concept Annotation in Clinical Text Using Bi-GRU Neural Networks](https://doi.org/10.1145/3774976.3774989) | 2025 | Proceedings of the 12th International Conference on Bioinformatics Research and Applications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [Domain Adaptation for Image Classification of Defects in Semiconductor Manufacturing](https://arxiv.org/abs/2506.15260) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation for Japanese Sentence Embeddings with Contrastive Learning based on Synthetic Sentence Generation](https://arxiv.org/abs/2503.09094) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Domain Adaptation for Multi-label Image Classification: a Discriminator-free Approach](https://arxiv.org/abs/2505.14333) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptation for Ulcerative Colitis Severity Estimation Using Patient-Level Diagnoses](https://arxiv.org/abs/2509.14573) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptation Framework for Turning Movement Count Estimation with Limited Data](https://arxiv.org/abs/2503.20113) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptation from Generated Multi-Weather Images for Unsupervised Maritime Object Classification](https://arxiv.org/abs/2501.15503) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

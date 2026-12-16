@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Toward Enhanced Robustness in Unsupervised Graph Representation Learning: A Graph Information Bottleneck Perspective](https://arxiv.org/abs/2201.08557) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards 3D Object Detection with 2D Supervision](https://arxiv.org/abs/2211.08287) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Consistency and Complementarity: A Multiview Graph Information Bottleneck Approach](https://arxiv.org/abs/2210.05676) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Explanation for Unsupervised Graph-Level Representation Learning](https://arxiv.org/abs/2205.09934) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Human-Agent Communication via the Information Bottleneck Principle](https://arxiv.org/abs/2207.00088) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards True Lossless Sparse Communication in Multi-Agent Systems](https://arxiv.org/abs/2212.00115) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training quantum neural networks using the Quantum Information Bottleneck method](https://arxiv.org/abs/2212.02600) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Entropy Bottleneck: Learning Sequence to Sequence Information Transfer](https://arxiv.org/abs/2211.16607) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Triangular Dropout: Variable Network Width without Retraining](https://arxiv.org/abs/2205.01235) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Domain Adaptation for Cardiac Segmentation: Towards Structure Mutual Information Maximization](https://arxiv.org/abs/2204.09334) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Unsupervised Domain Adaptation for Video Transformers in Action Recognition](https://arxiv.org/abs/2207.12842) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Variational Distillation for Multi-View Learning](https://arxiv.org/abs/2206.09548) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Resource Allocation in Mobility-Aware Federated Learning Networks: A Deep Reinforcement Learning Approach](https://arxiv.org/abs/1910.09172) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Revocable Federated Learning: A Benchmark of Federated Forest](https://arxiv.org/abs/1911.03242) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Aggregation for Federated Learning](https://doi.org/10.1109/tsp.2022.3153135) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Robust and Communication-Efficient Federated Learning From Non-i.i.d. Data](https://arxiv.org/abs/1903.02891) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Federated Learning in a Heterogeneous Environment](https://arxiv.org/abs/1906.06629) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Federated Learning Through Representation Matching and Adaptive Hyper-parameters](https://arxiv.org/abs/1912.13075) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Robust Federated Learning with Noisy Communication](https://arxiv.org/abs/1911.00251) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Robust Federated Training via Collaborative Machine Teaching using Trusted Instances](https://arxiv.org/abs/1905.02941) | 2019 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Scalable and Differentially Private Distributed Aggregation in the Shuffled Model](https://arxiv.org/abs/1906.08320) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scheduling Policies for Federated Learning in Wireless Networks](https://arxiv.org/abs/1908.06287) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Secure and Efficient Federated Transfer Learning](https://arxiv.org/abs/1910.13271) | 2019 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [FMore: An Incentive Scheme of Multi-dimensional Auction for Federated Learning in MEC. ICDCS 2020 (2020 International Conference on Distributed Computing Systems)](https://arxiv.org/abs/2002.09699) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [FOCUS: Dealing with Label Quality Disparity in Federated Learning. 2020-01](https://arxiv.org/abs/2001.11359) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Free-riders in Federated Learning: Attacks and Defenses. 2019-11-28](https://arxiv.org/abs/1911.12560) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [From Federated Learning to Fog Learning: Towards Large-Scale Distributed Machine Learning in Heterogeneous Wireless Networks](https://arxiv.org/abs/2006.03594) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [(GAN) Federated Generative Adversarial Learning. 2020-05-07](https://arxiv.org/abs/2005.03793) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Generative Models for Effective ML on Private, Decentralized Datasets. Google. ICLR 2020](https://arxiv.org/abs/1911.06679) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [generative sequence models (e.g., language models)](https://arxiv.org/abs/2006.07490) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Global Multiclass Classification from Heterogeneous Local Models. 2020](https://arxiv.org/abs/2005.10848) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Gradient Estimation for Federated Learning over Massive MIMO Communication Systems](https://arxiv.org/abs/2003.08059) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Gradient Sparification for Asynchronous Distributed Training. 2019-10-24](https://arxiv.org/abs/1910.10929) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Gradient Statistics Aware Power Control for Over-the-Air Federated Learning. 2020-05-04](https://arxiv.org/abs/2003.02089) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

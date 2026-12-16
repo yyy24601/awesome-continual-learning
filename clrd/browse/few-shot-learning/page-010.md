@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Unified Quantum State Tomography and Hamiltonian Learning Using Transformer Models: A Language-Translation-Like Approach for Quantum Systems](https://doi.org/10.1103/physrevapplied.21.014037) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Universal Few-shot Learning of Dense Prediction Tasks with Visual Token Matching](https://arxiv.org/abs/2303.14969) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Unleashing the Power of Shared Label Structures for Human Activity Recognition](https://doi.org/10.1145/3583780.3615101) | 2023 | Proceedings of the 32nd ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Unsupervised Meta-Learning via Few-shot Pseudo-supervised Contrastive Learning](https://arxiv.org/abs/2303.00996) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WikiGoldSK: Annotated Dataset, Baselines and Few-Shot Learning Experiments for Slovak Named Entity Recognition](https://arxiv.org/abs/2304.04026) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Unified Framework for Attention-Based Few-Shot Object Detection](https://arxiv.org/abs/2201.02052) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploring the potential of prototype-based soft-labels data distillation for imbalanced data classification](https://doi.org/10.1109/synasc57785.2022.00034) | 2022 | 24th International Symposium on Symbolic and Numeric Algorithms for Scientific Computing (SYNASC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Fine-grained Few-shot Recognition by Deep Object Parsing](https://arxiv.org/abs/2207.07110) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction](https://doi.org/10.1145/3485447.3511998) | 2022 | Proceedings of the ACM Web Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

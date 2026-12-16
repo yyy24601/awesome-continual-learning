@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Difficulty-Controllable Cloze Question Distractor Generation](https://arxiv.org/abs/2511.01526) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dimension-reduced Optimization of Multi-zone Thermostatically Controlled Loads](https://arxiv.org/abs/2505.00585) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DIMT25@ICDAR2025: HW-TSC&#x27;s End-to-End Document Image Machine Translation System Leveraging Large Vision-Language Model](https://arxiv.org/abs/2504.17315) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Direct Preference Optimization-Enhanced Multi-Guided Diffusion Model for Traffic Scenario Generation](https://arxiv.org/abs/2502.12178) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Multimodal Mixture of Low-Rank Experts for Sentiment Analysis and Emotion Recognition](https://arxiv.org/abs/2505.14143) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Mode Process Control Using Multi-Task Inverse Reinforcement Learning](https://arxiv.org/abs/2505.21026) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multiple Wasserstein Gradient Descent Algorithm for Multi-Objective Distributional Optimization](https://arxiv.org/abs/2505.18765) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MultiTab: A Scalable Foundation for Multitask Learning on Tabular Data](https://arxiv.org/abs/2511.09970) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

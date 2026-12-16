@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Development of an Optimization System of Rotor Geometry for Single Screw Compressors Using Evolutionary Computation](https://doi.org/10.5703/1288284318865) | 2026 | Purdue e-Pubs (Purdue University System) | — | — | Metadata verified | metadata_api |
 | [Dimension-Specific Imbalance and an Adaptive Hybrid Label Strategy for Multi-Task Affective State Recognition in Classroom Video](https://arxiv.org/abs/2609.31750) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiReCT: Disentangled Regularization of Contrastive Trajectories for Physics-Refined Video Generation](https://arxiv.org/abs/2603.25931) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Disentangling Shared and Task-Specific Representations from Multi-Modal Clinical Data](https://arxiv.org/abs/2605.03570) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Loss Landscape Geometry of Partial Differential Equation Emulators: Or, Symmetry Learning via Gradient Alignment](https://arxiv.org/abs/2601.20172) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lost in Refusal: How Far Can Guard-Measured Safety Drift Be Trusted After Benign Multilingual Fine-Tuning?](https://arxiv.org/abs/2611.39414) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Low-Rank Adapters Initialization via Gradient Surgery for Continual Learning](https://arxiv.org/abs/2605.12752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Lyapunov Stability of Stochastic Vector Optimization: Theory and Numerical Implementation](https://doi.org/10.1007/s10957-026-03171-3) | 2026 | Journal of Optimization Theory and Applications | — | — | Metadata verified | metadata_api |

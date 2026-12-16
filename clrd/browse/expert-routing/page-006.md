@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GPU-Initiated CPU Expert Offload on Intel GPUs: Device-Side Hand-off Pitfalls and the Exposed CPU Step](https://arxiv.org/abs/2612.10247) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Graph-Conditioned Mixture of Graph Neural Network Experts for Traffic Forecasting](https://doi.org/10.1109/mdm71479.2026.00037) | 2026 | 27th IEEE International Conference on Mobile Data Management (MDM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Graph Machine: Towards Better Pretraining via Edges](https://arxiv.org/abs/2609.02881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GraphMAR: Geometry-Aware Graph Learning Framework for Spatially Adaptive CT Metal Artifact Reduction](https://arxiv.org/abs/2605.17343) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Normalization: Fast Binarizing Dynamics for Differentiable MWIS](https://arxiv.org/abs/2605.05330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -173,6 +175,7 @@
 | [Learning Subset-Shared Invariances for Domain Generalization with Mixture-of-Experts](https://arxiv.org/abs/2606.25665) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning to Access Computation: Accessibility Plasticity as a Principle of Adaptive Intelligence](https://arxiv.org/abs/2607.22748) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning Token-Population Geometry for Sparse Mixture-of-Experts](https://arxiv.org/abs/2612.07026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning What to Transfer: Permission-Routed Mechanism Experts for Multimodal Short-Video Misinformation Detection](https://arxiv.org/abs/2612.18541) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [LED-ML: Causal Lens of Layer-wise Energy Dissipation in LLM](https://arxiv.org/abs/2612.11729) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LegoMPS: Transparent Multi-Tenant GPU Sharing with CUDA-Error Isolation and Elastic Resource Reallocation](https://arxiv.org/abs/2612.19616) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training](https://arxiv.org/abs/2612.05807) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -201,6 +204,3 @@
 | [LLM Compression by Block Removal with Constrained Binary Optimization](https://arxiv.org/abs/2602.00161) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [LLM-Empowered Multimodal Fusion Framework for Autonomous Driving: Semantic Enhancement and Channel-Adaptive Design](https://doi.org/10.1109/pimrc69400.2026.11711568) | 2026 | IEEE 37th International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LLM-Powered Flood Depth Estimation from Social Media Imagery: A Vision-Language Model Framework with Mechanistic Interpretability for Transportation Resilience](https://arxiv.org/abs/2603.17108) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLMs for Text-Based Exploration and Navigation Under Partial Observability](https://arxiv.org/abs/2604.09604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [LLMs or Naive Bayes? Old Gems or New Ways](https://doi.org/10.1145/3785462.3815880) | 2026 | Proceedings of the Practice and Experience in Advanced Research Computing : Resilient Roots + Empowered Communities | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [LM-SimBench: A Unified Framework, Dataset, and Benchmark for Large Language Model Training Simulation](https://arxiv.org/abs/2611.14285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -148,6 +148,7 @@
 | [From White Canes to Edge AI: A Survey of Assistive Navigation Technologies for Blind and Low-Vision Individuals](https://arxiv.org/abs/2611.00671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FSKD: Monocular Forest Structure Inference via LiDAR-to-RGBI Knowledge Distillation](https://arxiv.org/abs/2604.01766) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FTerViT: Fully Ternary Vision Transformer](https://arxiv.org/abs/2605.21171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FUNCTIONAL-SIMILARITY INDICATOR FOR DUPLICATE NODES IN RETRAINING-FREE NEURAL NETWORK COMPRESSION](https://doi.org/10.5281/zenodo.25144770) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Functional Subspace Watermarking for Large Language Models](https://arxiv.org/abs/2603.18793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GaitKD: A Universal Decoupled Distillation Framework for Efficient Gait Recognition](https://arxiv.org/abs/2604.26255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GA-SVD: Generation-aware Singular Value Decomposition for LLM Compression](https://arxiv.org/abs/2610.15398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Hierarchical Multi-to-Single-Modal Knowledge Distillation for Disruption Prediction in EAST](https://doi.org/10.1088/1741-4326/aec576) | 2026 | Nuclear Fusion | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hierarchical Reinforcement Learning for Neural Network Compression (HiReLC): Pruning and Quantization](https://arxiv.org/abs/2606.26002) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hierarchical Spatio-Channel Clustering for Efficient Model Compression in Medical Image Analysis](https://arxiv.org/abs/2604.23375) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hilbert Operator for Progressive Encoding (HOPE): A Mathematical Framework for Deconstructing Learned Representations in Deep Networks](https://arxiv.org/abs/2607.21366) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

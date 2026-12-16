@@ -4,6 +4,13 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ADVANCING MULTISPECTRAL OBJECT DETECTION FOR AIRBORNE PLATFORMS](https://doi.org/10.13021/84282) | 2026 | George Mason University | — | — | Metadata verified | metadata_api |
+| [Adversarial Balancing for Estimating the Causal Effect of Caregiver Burden on Patient Long-Term Care Transitions](https://doi.org/10.21872/annual2026_16827) | 2026 | IISE Annual Conference &amp; Expo | — | — | Metadata verified | metadata_api |
+| [Adversarial Label Invariant Graph Data Augmentations for Out-of-Distribution Generalization](https://arxiv.org/abs/2604.08404) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adversarial Transferability as a Layerwise Representation Probe in Robust Deep Neural Networks](https://arxiv.org/abs/2612.15845) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AdvSynGNN: Structure-Adaptive Graph Neural Nets via Adversarial Synthesis and Self-Corrective Propagation](https://arxiv.org/abs/2602.17071) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Dynamical Microscope for Multivariate Oscillatory Signals: Validating Regime Recovery on Shared Manifolds](https://arxiv.org/abs/2602.11054) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Aelyrýxa II - Exact Optimal Frame Cardinality for Smooth Geometric Deep Learning: Sharp n+k and n+k+1 Laws, Spectral Frame Construction, and Universal Differentiability Obstructions for Rotation Equivariance](https://doi.org/10.5281/zenodo.25105260) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [AFD-INSTRUCTION: A Comprehensive Antibody Instruction Dataset with Functional Annotations for LLM-Based Understanding and Design](https://arxiv.org/abs/2602.04916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [After Talking with 1,000 Personas: Learning Preference-Aligned Proactive Assistants From Large-Scale Persona Interactions](https://arxiv.org/abs/2602.04000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Fully Automated Pipeline for Representation Learning of EEG Topographic Maps for Artefact Identification and Mitigation Authors](https://doi.org/10.21427/g1xf-jz13) | 2026 | Arrow - TU Dublin (Technological University Dublin) | — | — | Metadata verified | metadata_api |
@@ -75,6 +82,7 @@
 | [Are Emotions Arranged in a Circle? Geometric Analysis of Emotion Representations via Hyperspherical Contrastive Learning](https://arxiv.org/abs/2601.06575) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are UFOs Real? Introducing Unified Factored Organizers](https://arxiv.org/abs/2611.11862) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Review of Loss Functions in Deep Learning with Emphasis on Mathematical Properties, Optimisation Dynamics and Generalisation](https://doi.org/10.5281/zenodo.25036006) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [A review on foundation models for polymer informatics](https://doi.org/10.1557/s43577-026-01235-3) | 2026 | MRS Bulletin | — | — | Metadata verified | metadata_api |
 | [ARMA-C3: A Contrastive ARMA Convolutional Framework for Unsupervised and Semi-supervised Classification](https://arxiv.org/abs/2605.25657) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ArrowFlow: Hierarchical Machine Learning in the Space of Permutations](https://arxiv.org/abs/2604.04087) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Articulation in Prime: Primitive-Based Articulated Object Understanding from a Single Casual Video](https://arxiv.org/abs/2605.18645) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [CABrain: A Correlation-Aware Brain Foundation Model for EEG Decoding](https://arxiv.org/abs/2611.11782) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAETC: Causal Autoencoding and Treatment Conditioning for Counterfactual Estimation over Time](https://arxiv.org/abs/2603.11565) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CAIRO: Decoupling Order from Scale in Regression](https://arxiv.org/abs/2602.14440) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CalibFree: Self-Supervised View Feature Separation for Calibration-Free Multi-Camera Multi-Object Tracking](https://arxiv.org/abs/2605.09245) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Camera and Scene Motion Interfere with Each Other in Video Representations](https://arxiv.org/abs/2611.36350) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CAMPA: Efficient and Aligned Multimodal Graph Learning via Decoupled Propagation and Aggregation](https://arxiv.org/abs/2605.11468) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?](https://arxiv.org/abs/2611.33836) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Canonicalizing Multimodal Contrastive Representation Learning](https://arxiv.org/abs/2602.17584) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Canonical Regularisation of Wide Feature-Learning Neural Networks](https://arxiv.org/abs/2605.18180) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can pre-trained Deep Learning models predict groove ratings?](https://arxiv.org/abs/2603.27237) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Can We Really Learn One Representation to Optimize All Rewards?](https://arxiv.org/abs/2602.11399) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

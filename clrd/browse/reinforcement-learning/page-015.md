@@ -4,6 +4,30 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Safety Rationales Hallucinate: Diagnosing and Grounding Multimodal Safety Guards](https://arxiv.org/abs/2611.25793) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Sensors Fail: Temporal Sequence Models for Robust PPO under Sensor Drift](https://arxiv.org/abs/2603.04648) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Sharpening Becomes Collapse: Sampling Bias and Semantic Coupling in RL with Verifiable Rewards](https://arxiv.org/abs/2601.15609) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When should I search more: Adaptive Complex Query Optimization with Reinforcement Learning](https://arxiv.org/abs/2601.21208) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Where is it hardest to publish without an affiliation? A latent-quality, multi-objective and reinforcement-learning model of journal submission across seven fields](https://doi.org/10.21203/rs.3.rs-11660138/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Where Should LLM Agents Adapt at Test Time? In Context, in Weights, or Both](https://arxiv.org/abs/2611.19700) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Where to Touch, How to Contact: A Hierarchical RL-MPC Framework for Geometry-Aware Sim-to-Real Manipulation](https://arxiv.org/abs/2601.10930) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Where-to-Unmask: Ground-Truth-Guided Unmasking Order Learning for Masked Diffusion Language Models](https://arxiv.org/abs/2602.09501) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Which Tool Response Should I Trust? Tool-Expertise-Aware Chest X-ray Agent with Multimodal Agentic Learning](https://arxiv.org/abs/2602.21517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Whispering to a Blackbox: Bootstrapping Frozen OCR with Visual Prompts](https://arxiv.org/abs/2603.05276) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Who Deserves the Reward? SHARP: Shapley Credit-based Optimization for Multi-Agent System](https://arxiv.org/abs/2602.08335) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Whole-Brain Connectomic Graph Model Enables Whole-Body Locomotion Control in Fruit Fly](https://arxiv.org/abs/2602.17997) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Who Should Be on the Panel? Task-Conditioned Persona Selection for LLM Trading Agents](https://arxiv.org/abs/2611.18150) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Why Code, Why Now: An Information-Theoretic Perspective on the Limits of Machine Learning](https://arxiv.org/abs/2602.13934) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Why Does RLAIF Work At All?](https://arxiv.org/abs/2603.03000) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Why Does RL Generalize Better Than SFT? A Data-Centric Perspective on VLM Post-Training](https://arxiv.org/abs/2602.10815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Why GRPO Needs Normalization: A Local-Curvature Perspective on Adaptive Gradients](https://arxiv.org/abs/2601.23135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Why Look at It at All?: Vision-Free Multifingered Blind Grasping Using Uniaxial Fingertip Force Sensing](https://arxiv.org/abs/2602.07326) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WideSeek-R1: Exploring Width Scaling for Broad Information Seeking via Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2602.04634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning](https://arxiv.org/abs/2611.21143) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wireless Edge-Assisted Adaptive Latent Reasoning for Vision-Language-Action Models in Physical AI](https://arxiv.org/abs/2611.19131) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Wireless TokenCom: RL-Based Tokenizer Agreement for Multi-User Wireless Token Communications](https://arxiv.org/abs/2602.12338) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [World-Grounded Reinforcement Learning for Pollution-Aware Bird Movement Modeling Using a Multi-Instance DQN Framework](https://arxiv.org/abs/2611.21895) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [World-Gymnast: Training Robots with Reinforcement Learning in a World Model](https://arxiv.org/abs/2602.02454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [World Models as an Intermediary between Agents and the Real World](https://arxiv.org/abs/2602.00785) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [World-VLA-Loop: Closed-Loop Learning of Video World Model and VLA Policy](https://arxiv.org/abs/2602.06508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WoVR: World Models as Reliable Simulators for Post-Training VLA Policies with RL](https://arxiv.org/abs/2602.13977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

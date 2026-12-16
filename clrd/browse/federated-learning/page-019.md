@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [From Federated Learning to Fog Learning: Towards Large-Scale Distributed Machine Learning in Heterogeneous Wireless Networks](https://arxiv.org/abs/2006.03594) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [(GAN) Federated Generative Adversarial Learning. 2020-05-07](https://arxiv.org/abs/2005.03793) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Generative Models for Effective ML on Private, Decentralized Datasets. Google. ICLR 2020](https://arxiv.org/abs/1911.06679) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [generative sequence models (e.g., language models)](https://arxiv.org/abs/2006.07490) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Global Multiclass Classification from Heterogeneous Local Models. 2020](https://arxiv.org/abs/2005.10848) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Gradient Estimation for Federated Learning over Massive MIMO Communication Systems](https://arxiv.org/abs/2003.08059) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Gradient Sparification for Asynchronous Distributed Training. 2019-10-24](https://arxiv.org/abs/1910.10929) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Gradient Statistics Aware Power Control for Over-the-Air Federated Learning. 2020-05-04](https://arxiv.org/abs/2003.02089) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [GRAFFL: Gradient-free Federated Learning of a Bayesian Generative Model](https://arxiv.org/abs/1910.08489) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [GS-WGAN: A Gradient-Sanitized Approach for Learning Differentially Private Generators. 2020-06-15](https://arxiv.org/abs/2006.08848) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Heterogeneity-Aware Federated Learning](https://arxiv.org/abs/2006.06983) | Unknown | arXiv (formal venue unconfirmed) | — | — | Conflict | — |

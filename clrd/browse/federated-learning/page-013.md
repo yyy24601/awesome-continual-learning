@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [In-network Attack Detection with Federated Deep Learning in IoT Networks: Real Implementation and Analysis](https://doi.org/10.1109/icei68356.2025.11603755) | 2025 | IEEE Conference on Engineering Informatics (ICEI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Integrating Homomorphic Encryption and Synthetic Data in FL for Privacy and Learning Quality](https://doi.org/10.1109/lanman66415.2025.11154574) | 2025 | IEEE 31st International Symposium on Local and Metropolitan Area Networks (LANMAN) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Integrating Identity-Based Identification against Adaptive Adversaries in Federated Learning](https://doi.org/10.1109/access.2025.3609448) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Integrating Personalized Federated Learning with Control Systems for Enhanced Performance](https://arxiv.org/abs/2501.15728) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Intelligent Attacks and Defense Methods in Federated Learning-enabled Energy-Efficient Wireless Networks](https://arxiv.org/abs/2504.18519) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Invariant Federated Learning for Edge Intelligence: Mitigating Heterogeneity and Asynchrony via Exit Strategy and Invariant Penalty](https://arxiv.org/abs/2503.06158) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Joint Graph Estimation and Signal Restoration for Robust Federated Learning](https://arxiv.org/abs/2505.11648) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [KeTS: Kernel-based Trust Segmentation against Model Poisoning Attacks](https://arxiv.org/abs/2501.06729) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Krum Federated Chain (KFC): Using blockchain to defend against adversarial attacks in Federated Learning](https://arxiv.org/abs/2502.06917) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Large Language Models (LLMs) and Generative AI in Cybersecurity and Privacy: A Survey of Dual-Use Risks, AI-Generated Malware, Explainability, and Defensive Strategies](https://doi.org/10.1109/svcc65277.2025.11133642) | 2025 | Silicon Valley Cybersecurity Conference (SVCC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [LATTEO: A Framework to Support Learning Asynchronously Tempered with Trusted Execution and Obfuscation](https://arxiv.org/abs/2502.04601) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [Sparse Incremental Aggregation in Satellite Federated Learning](https://arxiv.org/abs/2501.11385) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparsification Under Siege: Dual-Level Defense Against Poisoning in Communication-Efficient Federated Learning](https://arxiv.org/abs/2505.01454) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SparsyFed: Sparse Adaptive Federated Training](https://arxiv.org/abs/2504.05153) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Split Federated Learning for Low-Altitude Wireless Networks: Joint Sensing, Communication, Computation, and Control Co-design](https://arxiv.org/abs/2504.01443) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stackelberg Game Based Performance Optimization in Digital Twin Assisted Federated Learning over NOMA Networks](https://arxiv.org/abs/2501.01584) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Standing Firm in 5G: A Single-Round, Dropout-Resilient Secure Aggregation for Federated Learning](https://doi.org/10.1145/3734477.3734719) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [STHFL: Spatio-Temporal Heterogeneous Federated Learning](https://arxiv.org/abs/2501.05775) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Stratify: Rethinking Federated Learning for Non-IID Data through Balanced Sampling](https://arxiv.org/abs/2504.13462) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [SVAFD: A Secure and Verifiable Co-Aggregation Protocol for Federated Distillation](https://arxiv.org/abs/2505.13319) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [S-VOTE: Similarity-based Voting for Client Selection in Decentralized Federated Learning](https://arxiv.org/abs/2501.19279) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Switch-Based Multi-Part Neural Network](https://arxiv.org/abs/2504.18241) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

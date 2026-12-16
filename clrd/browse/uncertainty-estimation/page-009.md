@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [SSB-Based Sensing-Assisted Robust Beamforming for High-Mobility UAV Communications in LAWN](https://doi.org/10.1109/tvt.2026.3743774) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Stable Multivariate Functional Time Series Prediction for Major Geomagnetic Indices](https://arxiv.org/abs/2606.14417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Staggered Integral Online Conformal Prediction for Safe Dynamics Adaptation with Multi-Step Coverage Guarantees](https://arxiv.org/abs/2604.06058) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical and Deep Learning Approaches for Predicting Degradation of Polymeric Materials in Photovoltaics](https://doi.org/10.1080/00224065.2026.2723885) | 2026 | Journal of Quality Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Statistical Estimation of Adversarial Risk in Large Language Models under Best-of-N Sampling](https://arxiv.org/abs/2601.22636) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Learning Analysis of Physics-Informed Neural Networks](https://arxiv.org/abs/2602.11097) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Model Checking of the Keynes+Schumpeter Model: A Transient Sensitivity Analysis of a Macroeconomic ABM](https://arxiv.org/abs/2605.10447) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Statistical Modelling of Planetary Boundary Layer Height and Its Measurement Uncertainty Using GRUAN Profiles](https://arxiv.org/abs/2607.14960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [STEPS: Semantic Contract-Guided Scheduling for LLM-Assisted Natural Language-Driven Edge AI Services](https://arxiv.org/abs/2606.09537) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ST-LoRA: Single Trajectory LoRA Ensemble for Uncertainty Aware Agricultural Segmentation](https://arxiv.org/abs/2608.01530) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stochastic Actor-Critic: Mitigating Overestimation via Temporal Aleatoric Uncertainty](https://arxiv.org/abs/2601.00737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Stop Going in Circles:Loop-Triggered Routing for System 1 Decision Agents](https://arxiv.org/abs/2611.25363) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -17,6 +26,7 @@
 | [Structured Spectral Step-Sizes and Rebound-Aware Ordering for Gradient Methods](https://arxiv.org/abs/2606.25311) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Structure-preserving variational neural fields: Uncertainty-quantified reduced-order modeling of nonlinear conservation laws](https://arxiv.org/abs/2607.10965) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Subjective Risk Decomposition: A New View for Uncertainty Quantification](https://arxiv.org/abs/2607.15196) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sumeru-4B: Pushing the Frontier of Scientific Reasoning at 4B Scale](https://arxiv.org/abs/2612.22238) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [SuperExtract: Native-PDF Scientific Table Extraction with Measurement Auditing and Explicit Abstention](https://doi.org/10.5281/zenodo.24974136) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Supervised Learning of Functional Outcomes with Predictors at Different Scales: A Functional Gaussian Process Approach](https://arxiv.org/abs/2602.09351) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SURE-CP: Support-Driven Calibration Sharing for Grouped Conformal Prediction with Extremely Data-Scarce Classes](https://arxiv.org/abs/2612.12149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -79,6 +89,7 @@
 | [TMF-RSE: Tri-Modal Fusion with Regional Semantics and Evidential Uncertainty for Lung Severity Scoring](https://doi.org/10.1109/avss69871.2026.11814963) | 2026 | International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [To Agree or To Be Right? The Grounding-Sycophancy Tradeoff in Medical Vision-Language Models](https://arxiv.org/abs/2603.22623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Tomographer: End-to-end Redshift Distribution Estimation for Source Catalogs and Intensity Maps](https://arxiv.org/abs/2608.03415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Topology-Aware Neural Graph Operator (TANGO): Learning the topology-mechanics map of disordered polymer networks](https://arxiv.org/abs/2612.23253) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [To Predict or Not to Predict? Towards reliable uncertainty estimation in the presence of noise](https://doi.org/10.63317/5ecb4bj2cv4v) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Toward Actionable Digital Twins for Radiation-Based Imaging and Therapy: Mathematical Formulation, Modular Workflow, and an OpenKBP-Based Dose-Surrogate Prototype](https://arxiv.org/abs/2603.26820) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward a multi-scale digital twin of exercise response](https://doi.org/10.55092/bi20260003) | 2026 | Biomedical Informatics | — | — | Metadata verified | metadata_api |
@@ -173,10 +184,12 @@
 | [Uncertainty-Aware Learning from Multi-Expert Interval Targets](https://arxiv.org/abs/2610.00102) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware LLM-Guided Policy Shaping for Sparse-Reward Reinforcement Learning](https://doi.org/10.1109/cai68641.2026.11536354) | 2026 | IEEE Conference on Artificial Intelligence (CAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Uncertainty-Aware Longitudinal Forecasting of Alzheimer&#x27;s Disease Progression Using Deep Learning](https://arxiv.org/abs/2606.24604) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-Aware Machine Learning for Early Prediction of Satellite–Space Debris Collision Risks: A Systematic Review, Meta-Analysis and Proposed Hybrid Predictive Framework](https://doi.org/10.17605/osf.io/e96n8) | 2026 | Open Science Framework | — | — | Metadata verified | metadata_api |
 | [Uncertainty-aware Machine Learning Interatomic Potentials via Learned Functional Perturbations](https://arxiv.org/abs/2605.19939) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Mapping from 3D Keypoints to Anatomical Landmarks for Markerless Biomechanics](https://arxiv.org/abs/2603.26844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Modality Fusion for Unaligned RGB-T Salient Object Detection](https://arxiv.org/abs/2612.00898) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Motion Planning for Autonomous Driving in Mixed Traffic Environment](https://arxiv.org/abs/2606.09958) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-aware multi-fidelity learning of function-valued electromagnetic responses for metamaterial design](https://doi.org/10.1007/s00366-026-02472-5) | 2026 | Engineering With Computers | — | — | Metadata verified | metadata_api |
 | [Uncertainty-Aware Multimodal Anti-UAV Detection via Evidential Fusion and Conflict-Discounted Belief Aggregation](https://arxiv.org/abs/2608.29235) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Multimodal Deep Learning for Prediction of Radiation-Induced Xerostomia in Head and Neck Cancer](https://arxiv.org/abs/2611.25481) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Multimodal Emotion Recognition through Dirichlet Parameterization](https://arxiv.org/abs/2602.09121) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -185,22 +198,9 @@
 | [Uncertainty-Aware Parameter Estimation for Condition Monitoring of Power Converters](https://arxiv.org/abs/2609.00218) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Pedestrian Attribute Recognition via Evidential Deep Learning](https://arxiv.org/abs/2604.26873) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Prediction of Lung Tumor Growth from Sparse Longitudinal CT Data via Bayesian Physics-Informed Neural Networks](https://arxiv.org/abs/2605.13560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Uncertainty-aware prediction of the stress-strain response of moisture-sensitive red sandstone using a deep ensemble of GRU networks](https://doi.org/10.1080/19648189.2026.2775566) | 2026 | European Journal of Environmental and Civil engineering | — | — | Metadata verified | metadata_api |
 | [Uncertainty-aware reinforcement learning for chemical language models](https://arxiv.org/abs/2606.24990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Resource Orchestration for Agentic AI Systems](https://arxiv.org/abs/2611.05392) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Reward Modeling for Stable RLHF](https://arxiv.org/abs/2606.19818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Sea-Ice Type Mapping with Multiple Ice Charts](https://doi.org/10.1145/3849740.3856205) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Uncertainty-Aware Simulation-Based Inference for Operations Research with Large Language Models](https://arxiv.org/abs/2608.00019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-Aware Solar Flare Regression](https://arxiv.org/abs/2603.06712) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-aware Spatial-Frequency Registration and Fusion for Infrared and Visible Images](https://arxiv.org/abs/2605.13049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-Aware Structure-Property Mapping of Spinodoid Metamaterials via Heteroscedastic Gaussian Process Regression](https://doi.org/10.1016/j.matdes.2026.116914) | 2026 | Materials &amp;amp; Design | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Uncertainty-Aware Transfer Learning for Cross-Building Energy Forecasting: Toward Robust and Scalable District-Level Energy Management](https://doi.org/10.1145/3765611.3815363) | 2026 | Proceedings of the  ACM Sustainability Week | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Uncertainty-Aware Transformers: Conformal Prediction for Language Models](https://arxiv.org/abs/2604.08885) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-Calibrated Explainable Artificial Intelligence for Fetal Ultrasound Plane Classification: A Systematic Review](https://arxiv.org/abs/2601.00990) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty Decomposition for Bayes-Filtered Transformers via Bayesian Predictive Inference](https://arxiv.org/abs/2602.04596) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-Driven Anomaly Detection for Psychotic Relapse Using Smartwatches: Forecasting and Multi-Task Learning Fusion](https://arxiv.org/abs/2605.13816) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-Driven Replay Memory for Reinforcement Learning](https://arxiv.org/abs/2608.29860) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty-driven training for three-dimensional calibrated lung nodule classification](https://doi.org/10.1007/978-3-032-38407-2_21) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty Estimation and Generalization Bounds for Modern Deep Learning](https://arxiv.org/abs/2606.13818) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty Estimation for Deep Reconstruction in Actuatic Disaster Scenarios with Autonomous Vehicles](https://arxiv.org/abs/2604.06387) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty Estimation for Molecular Diffusion Models](https://arxiv.org/abs/2606.13451) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Uncertainty Estimation for the Open-Set Text Classification systems](https://arxiv.org/abs/2604.08560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

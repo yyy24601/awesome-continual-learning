@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Nested Graph Pseudo-Label Refinement for Noisy Label Domain Adaptation Learning](https://arxiv.org/abs/2508.00716) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Neural Kalman Filters for Acoustic Echo Cancellation](https://doi.org/10.1109/msp.2024.3449557) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [NeuroADDA: Active Discriminative Domain Adaptation in Connectomic](https://arxiv.org/abs/2503.06196) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeuroLex: A Lightweight Domain Language Model for EEG Report Understanding and Generation](https://arxiv.org/abs/2511.12851) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeuroVascU-Net: A Unified Multi-Scale and Cross-Domain Adaptive Feature Fusion U-Net for Precise 3D Segmentation of Brain Vessels in Contrast-Enhanced T1 MRI](https://arxiv.org/abs/2511.18422) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Nexus: A Lightweight and Scalable Multi-Agent Framework for Complex Tasks Automation](https://arxiv.org/abs/2502.19091) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Soybean pod and seed counting in both outdoor fields and indoor laboratories using unions of deep neural networks](https://doi.org/10.1007/978-3-031-91835-3_2) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SpaceSeg: A High-Precision Intelligent Perception Segmentation Method for Multi-Spacecraft On-Orbit Targets](https://arxiv.org/abs/2503.11133) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPA++: Generalized Graph Spectral Alignment for Versatile Domain Adaptation](https://arxiv.org/abs/2508.05182) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparse Optimization for Transfer Learning: A L0-Regularized Framework for Multi-Source Domain Adaptation](https://arxiv.org/abs/2504.04812) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparse Partial Optimal Transport via Quadratic Regularization](https://doi.org/10.3844/jcssp.2025.1677.1687) | 2025 | Journal of Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Spatial and Frequency Domain Adaptive Fusion Network for Image Deblurring](https://arxiv.org/abs/2502.14209) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

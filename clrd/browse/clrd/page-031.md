@@ -4,6 +4,25 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Deep orthogonal decomposition: a continuously adaptive data-driven approach to model order reduction](https://arxiv.org/abs/2404.18841) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Deep progressive reinforcement learning-based flexible resource scheduling framework for IRS and UAV-assisted MEC system](https://arxiv.org/abs/2408.01248) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [DeepSeek-Coder: When the Large Language Model Meets Programming -- The Rise of Code Intelligence](https://arxiv.org/abs/2401.14196) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Defying Imbalanced Forgetting in Class Incremental Learning](https://arxiv.org/abs/2403.14910) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [-  DELTA: Decoupling Long-Tailed Online Continual Learning](https://arxiv.org/abs/2404.04476) | 2024 | CVPR Workshop | — | — | Metadata verified | curated_label |
+| [Delve into Base-Novel Confusion: Redundancy Exploration for Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2405.04918) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Delving into Multi-modal Multi-task Foundation Models for Road Scene Understanding: From Learning Paradigm Perspectives](https://arxiv.org/abs/2402.02968) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Delving into Parameter-Efficient Fine-Tuning in Code Change Learning: An Empirical Study](https://arxiv.org/abs/2402.06247) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Densely Distilling Cumulative Knowledge for Continual Learning](https://arxiv.org/abs/2405.09820) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Detecting Out-of-Distribution Samples via Conditional Distribution Entropy with Optimal Transport](https://arxiv.org/abs/2401.11726) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [DiffClass: Diffusion-Based Class Incremental Learning](https://arxiv.org/abs/2403.05016) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Diffusion Augmented Agents: A Framework for Efficient Exploration and Transfer Learning](https://arxiv.org/abs/2407.20798) | 2024 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Diffusion-Driven Data Replay: A Novel Approach to Combat Forgetting in Federated Class Continual Learning](https://doi.org/10.1007/978-3-031-73404-5_18) | 2024 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [Diffusion Model Meets Non-Exemplar Class-Incremental Learning and Beyond](https://arxiv.org/abs/2408.02983) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Disentangled Prototype-Guided Dynamic Memory Replay for Continual Learning in Acoustic Signal Classification](https://doi.org/10.1109/access.2024.3482105) | 2024 | IEEE Access | — | — | Metadata verified | metadata_api |
+| [Distal Interference: Exploring the Limits of Model-Based Continual Learning](https://arxiv.org/abs/2402.08255) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Distilling System 2 into System 1](https://arxiv.org/abs/2407.06023) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Distributed Continual Learning](https://arxiv.org/abs/2405.17466) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Distributed Continual Learning with CoCoA in High-dimensional Linear Regression](https://doi.org/10.1109/tsp.2024.3361714) | 2024 | IEEE Transactions on Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Distribution-Aware Replay for Continual MRI Segmentation](https://arxiv.org/abs/2407.21216) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Distribution-Level Memory Recall for Continual Learning: Preserving Knowledge and Avoiding Confusion](https://arxiv.org/abs/2408.02695) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Diverse and Tailored Image Generation for Zero-shot Multi-label Classification](https://arxiv.org/abs/2404.03144) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -17,7 +36,7 @@
 | [Double Mixture: Towards Continual Event Detection from Speech](https://arxiv.org/abs/2404.13289) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [DP-CRE: Continual Relation Extraction via Decoupled Contrastive Learning and Memory Structure Preservation](https://arxiv.org/abs/2403.02718) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Drift to Remember](https://arxiv.org/abs/2409.13997) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [DSLR: Diversity Enhancement and Structure Learning for Rehearsal-based Graph Continual Learning](https://arxiv.org/abs/2402.13711) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [DSLR: Diversity Enhancement and Structure Learning for Rehearsal-based Graph Continual Learning](https://doi.org/10.1145/3589334.3645561) | 2024 | Proceedings of the ACM Web Conference | — | — | Metadata verified | metadata_api |
 | [Dual-CBA: Improving Online Continual Learning via Dual Continual Bias Adaptors from a Bi-level Optimization Perspective](https://arxiv.org/abs/2408.13991) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dual-Phase Continual Learning: Supervised Adaptation Meets Unsupervised Retention](https://arxiv.org/abs/2406.13653) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dynamically Anchored Prompting for Task-Imbalanced Continual Learning](https://arxiv.org/abs/2404.14721) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -80,7 +99,7 @@
 | [Exploring Continual Learning of Compositional Generalization in NLI](https://arxiv.org/abs/2403.04400) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Exploring Design Choices for Building Language-Specific LLMs](https://arxiv.org/abs/2406.14670) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Exploring Emerging Trends in 5G Malicious Traffic Analysis and Incremental Learning Intrusion Detection Strategies](https://arxiv.org/abs/2402.14353) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Exploring the Efficacy of Federated-Continual Learning Nodes with Attention-Based Classifier for Robust Web Phishing Detection: An Empirical Investigation](https://doi.org/10.1109/apci61480.2024.10617245) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Exploring the Efficacy of Federated-Continual Learning Nodes with Attention-Based Classifier for Robust Web Phishing Detection: An Empirical Investigation](https://doi.org/10.1109/apci61480.2024.10617245) | 2024 | International Conference on Advancements in Power, Communication and Intelligent Systems (APCI) | — | — | Metadata verified | metadata_api |
 | [Eyes on the Phish(er): Towards Understanding Users&#x27; Email Processing Pattern and Mental Models in Phishing Detection](https://arxiv.org/abs/2409.07717) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Face to Cartoon Incremental Super-Resolution using Knowledge Distillation](https://arxiv.org/abs/2401.15366) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FACT: Feature Adaptive Continual-learning Tracker for Multiple Object Tracking](https://arxiv.org/abs/2409.07904) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -92,15 +111,15 @@
 | [Feature Aggregation with Latent Generative Replay for Federated Continual Learning of Socially Appropriate Robot Behaviours](https://arxiv.org/abs/2405.15773) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Feature Expansion and enhanced Compression for Class Incremental Learning](https://arxiv.org/abs/2405.08038) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FedCL-Ensemble Learning: A Framework of Federated Continual Learning with Ensemble Transfer Learning Enhanced for Alzheimer&#x27;s MRI Classifications while Preserving Privacy](https://arxiv.org/abs/2411.12756) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Class Incremental Learning: A Pseudo Feature Based Approach Without Exemplars](https://doi.org/10.1007/978-981-96-0963-5_21) | 2024 | Lecture Notes in Computer Science | — | — | Conflict | metadata_api |
 | [Federated Class-Incremental Learning with Hierarchical Generative Prototypes](https://arxiv.org/abs/2406.02447) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Federated continual learning based on prototype learning](https://doi.org/10.1360/ssi-2023-0239) | 2024 | SCIENTIA SINICA Informationis | — | — | Metadata verified | metadata_api |
 | [Federated continual learning based on weight self-optimization algorithm in non-iid](https://doi.org/10.1117/12.3032841) | 2024 | Third International Conference on Electronic Information Engineering and Data Processing (EIEDP ) | — | — | Metadata verified | metadata_api |
 | [Federated Continual Learning for Edge-AI: A Comprehensive Survey](https://arxiv.org/abs/2411.13740) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Federated Continual Learning via Knowledge Fusion: A Survey](https://doi.org/10.1109/tkde.2024.3363240) | 2024 | IEEE TKDE | — | — | Metadata verified | curated_label |
 | [Federated Impression for Learning with Distributed Heterogeneous Data](https://arxiv.org/abs/2409.07351) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Federated Learning of Socially Appropriate Agent Behaviours in Simulated Home Environments](https://arxiv.org/abs/2403.07586) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FedMeS: Personalized Federated Continual Learning Leveraging Local Memory](https://arxiv.org/abs/2404.12710) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [FedProK: Trustworthy Federated Class-Incremental Learning via Prototypical Feature Knowledge Transfer](https://doi.org/10.1109/cvprw63382.2024.00424) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [FedProK: Trustworthy Federated Class-Incremental Learning via Prototypical Feature Knowledge Transfer](https://doi.org/10.1109/cvprw63382.2024.00424) | 2024 | CVPR Workshop | — | — | Metadata verified | metadata_api |
 | [FedRewind: Rewinding Continual Model Exchange for Decentralized Federated Learning](https://arxiv.org/abs/2411.09842) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FedSKF: Selective Knowledge Fusion via Optimal Transport in Federated Class Incremental Learning](https://doi.org/10.3390/electronics13091772) | 2024 | Electronics | — | — | Metadata verified | metadata_api |
 | [FETCH: A Memory-Efficient Replay Approach for Continual Learning in Image Classification](https://arxiv.org/abs/2407.12375) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -121,7 +140,7 @@
 | [&quot;Flipped&quot; University: LLM-Assisted Lifelong Learning Environment](https://arxiv.org/abs/2409.10553) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [F-MALLOC: Feed-forward Memory Allocation for Continual Learning in Neural Machine Translation](https://arxiv.org/abs/2404.04846) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Forward-Backward Knowledge Distillation for Continual Clustering](https://arxiv.org/abs/2405.19234) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [FPPL: An Efficient and Non-IID Robust Federated Continual Learning Framework](https://doi.org/10.1109/bigdata62323.2024.10825220) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [FPPL: An Efficient and Non-IID Robust Federated Continual Learning Framework](https://doi.org/10.1109/bigdata62323.2024.10825220) | 2024 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | metadata_api |
 | [From LLMs to Actions: Latent Codes as Bridges in Hierarchical Robot Control](https://arxiv.org/abs/2405.04798) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [From Uncertainty to Clarity: Uncertainty-Guided Class-Incremental Learning for Limited Biomedical Samples via Semantic Expansion](https://arxiv.org/abs/2409.07757) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [From Words to Molecules: A Survey of Large Language Models in Chemistry](https://arxiv.org/abs/2402.01439) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -185,22 +204,3 @@
 | [Integrating kNN with Foundation Models for Adaptable and Privacy-Aware Image Classification](https://arxiv.org/abs/2402.12500) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Integrating Present and Past in Unsupervised Continual Learning](https://arxiv.org/abs/2404.19132) | 2024 | CoLLAs | — | — | Metadata verified | curated_label |
 | [Intelligent Learning Rate Distribution to reduce Catastrophic Forgetting in Transformers](https://arxiv.org/abs/2404.01317) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Interactive Continual Learning Architecture for Long-Term Personalization of Home Service Robots](https://arxiv.org/abs/2403.03462) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Interactive incremental learning of generalizable skills with local trajectory modulation](https://arxiv.org/abs/2409.05655) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Introducing Adaptive Continuous Adversarial Training (ACAT) to Enhance ML Robustness](https://arxiv.org/abs/2403.10461) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Investigating Continual Pretraining in Large Language Models: Insights and Implications](https://arxiv.org/abs/2402.17400) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Investigating the Catastrophic Forgetting in Multimodal Large Language Models](https://arxiv.org/abs/2309.10313) | 2024 | PMLR | — | — | Metadata verified | curated_label |
-| [IOR: Inversed Objects Replay for Incremental Object Detection](https://arxiv.org/abs/2406.04829) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [IRCoder: Intermediate Representations Make Language Models Robust Multilingual Code Generators](https://arxiv.org/abs/2403.03894) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is Continual Learning Ready for Real-world Challenges?](https://arxiv.org/abs/2402.10130) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Joint Input and Output Coordination for Class-Incremental Learning](https://arxiv.org/abs/2409.05620) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Juru: Legal Brazilian Large Language Model from Reputable Sources](https://arxiv.org/abs/2403.18140) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [KAN or MLP: A Fairer Comparison](https://arxiv.org/abs/2407.16674) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Keyframer: Empowering Animation Design using Large Language Models](https://arxiv.org/abs/2402.06071) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [KG-RAG: Bridging the Gap Between Knowledge and Creativity](https://arxiv.org/abs/2405.12035) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [KIF: Knowledge Identification and Fusion for Language Model Continual Learning](https://arxiv.org/abs/2408.05200) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [kNN-CLIP: Retrieval Enables Training-Free Segmentation on Continually Expanding Large Vocabularies](https://arxiv.org/abs/2404.09447) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Knowledge Adaptation Network for Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2409.11770) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [KoReA-SFL: Knowledge Replay-based Split Federated Learning Against Catastrophic Forgetting](https://arxiv.org/abs/2404.12846) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Label Augmentation for Neural Networks Robustness](https://arxiv.org/abs/2408.01977) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [LAB: Large-Scale Alignment for ChatBots](https://arxiv.org/abs/2403.01081) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

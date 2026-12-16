@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Comparative Study of Graph Neural Network Layer Selection for Interaction Modelling in Driving Trajectory Prediction](https://doi.org/10.1109/ivworkshops71735.2026.11624111) | 2026 | IEEE Intelligent Vehicles Symposium Workshops (IV Workshops) | — | — | Metadata verified | metadata_api |
+| [A complete discussion on fully reconfigurable, digital, scalable, graph and sparsity-aware near-memory accelerator for graph neural networks](https://arxiv.org/abs/2605.19405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Completion-Aware Framework for Impactful Counterfactual Explainability in Graph Neural Networks](https://arxiv.org/abs/2606.22033) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Constraint-Aware Generative Framework for Synthetic Origin-Destination Demand in Logistics Networks](https://arxiv.org/abs/2609.04345) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AcOrch: Accelerating Sampling-based GNN Training under CPU-NPU Heterogeneous Environments](https://doi.org/10.1007/s11704-025-50893-0) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -106,6 +108,7 @@
 | [An Attention-Driven Heterogeneous GNN Model for Credit Card Fraud Detection](https://arxiv.org/abs/2609.32106) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Attention-Guided Graph Neural Network Surrogate for Boundary Integral Computation in Physical Field Reconstruction](https://arxiv.org/abs/2610.15590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AnchorRM: Parallel Intra-Batch State Reconstruction with Anchor-Based Residual Memory for Temporal Graph Neural Networks](https://arxiv.org/abs/2610.27558) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [An Efficient FPGA Accelerator for Branch-Aware Ternary Weight Graph Transformers with Linear Attention](https://doi.org/10.3390/electronics15245876) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [An Efficient High-Degree, High-Order Equivariant Graph Neural Network for Direct Crystal Structure Optimization](https://arxiv.org/abs/2603.23941) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Enhanced Adaptive Graph Neural Network (AGNN) for Hardware Trojan Identification](https://arxiv.org/abs/2611.40534) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A New Workflow for Materials Discovery Bridging the Gap Between Experimental Databases and Graph Neural Networks](https://doi.org/10.1016/j.jmmm.2026.174131) | 2026 | Journal of Magnetism and Magnetic Materials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -133,6 +136,7 @@
 | [A PyTorch Library for Hyperspectral Image Models: Technical Report](https://arxiv.org/abs/2609.39871) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ArborNet: Volume- and skeleton-aware completion of tree quantitative structure models from incomplete point clouds using anchor-conditioned graph learning](https://arxiv.org/abs/2611.29148) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ARCHITECTURAL, RELATIONAL, AND VALUE-BASED PARADIGMS IN MODERN DEEP LEARNING: PARAMETER-EFFICIENT ADAPTATION, REINFORCEMENT LEARNING, AND GRAPH NEURAL NETWORKS](https://doi.org/10.58532/nbennur3205c5) | 2026 | Iterative International Publishers eBooks | — | — | Metadata verified | metadata_api |
+| [A Reliability-Oriented Evaluation Framework for Graph Neural Networks on Product Co-purchase Data](https://doi.org/10.54254/2755-2721/2026.ld40030) | 2026 | Applied and Computational Engineering | — | — | Metadata verified | metadata_api |
 | [Are LLM-Enhanced Graph Neural Networks Robust against Poisoning Attacks?](https://doi.org/10.1109/sp63933.2026.00212) | 2026 | IEEE Symposium on Security and Privacy (SP) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Research Prototype for Closed-Loop Generative Design of Customized Foot Orthoses via Semantic-Physics Alignment](https://arxiv.org/abs/2607.16631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Review of Emerging Technologies for Secure Online Transaction Fraud Detection](https://doi.org/10.5281/zenodo.25084217) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
@@ -144,6 +148,7 @@
 | [ArtifactLinker: Linking Scientific Artifacts for Automatic State-of-the-Art Discovery](https://arxiv.org/abs/2605.16902) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Artificial intelligence-driven personalized cancer therapeutics: from biomarker discovery to precision drug design](https://doi.org/10.3389/fonc.2026.1971509) | 2026 | Frontiers in Oncology | — | — | Metadata verified | metadata_api |
 | [Artificial Intelligence for Spatially Reconfigurable Antennas: Movable, Fluid, and Pinching Antenna Systems](https://arxiv.org/abs/2608.00255) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ARTIFICIAL INTELLIGENCE IN DRUG DISCOVERY AND DEVELOPMENT](https://doi.org/10.5281/zenodo.25235623) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Artificial Intelligence in Social Media: Deep Learning Architectures, Transfer Learning, and Class Imbalance in Misinformation Detection](https://doi.org/10.48175/ijarsct-41812) | 2026 | International Journal of Advanced Research in Science Communication and Technology | — | — | Metadata verified | metadata_api |
 | [A Scalable Information System for Personalized Rural Tourism Route Recommendation Integrating Knowledge Graphs and Graph Neural Networks](https://doi.org/10.21203/rs.3.rs-11462740/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
 | [Ascend-SpMM: Accelerating Sparse Matrix-Dense Matrix Multiplication on Ascend NPUs](https://arxiv.org/abs/2611.01936) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [AutoGNN: End-to-End Hardware-Driven Graph Preprocessing for Enhanced GNN Performance](https://doi.org/10.1109/hpca68181.2026.11408516) | 2026 | IEEE International Symposium on High Performance Computer Architecture (HPCA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [AutoGrable: What Is a Good Graph for a Table?](https://arxiv.org/abs/2608.11431) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automated AFGL quantum number assignment for CO$_2$ isotopologues using a graph neural network](https://doi.org/10.1016/j.jqsrt.2026.110111) | 2026 | Journal of Quantitative Spectroscopy and Radiative Transfer | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Automated Detection of Match Phases in Football from Spatio-Temporal Tracking Data Using Graph Neural Networks](https://arxiv.org/abs/2610.11571) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automating Reformulation for Parallel ADMM](https://arxiv.org/abs/2603.19417) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Automorphism-Induced Non-Canonicity in Top-k Explanations of Graph Neural Networks](https://arxiv.org/abs/2607.26344) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AutoPDR: Circuit-Aware Solver Configuration Prediction for Hardware Model Checking](https://doi.org/10.1109/iseda70083.2026.11751498) | 2026 | International Symposium of Electronics Design Automation (ISEDA) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Autotuning T-PaiNN: Enabling Data-Efficient GNN Interatomic Potential Development via Classical-to-Quantum Transfer Learning](https://arxiv.org/abs/2603.24752) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

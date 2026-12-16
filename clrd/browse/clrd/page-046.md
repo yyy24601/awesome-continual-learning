@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [A Computational Framework for Nonlinear Dimensionality Reduction of Large Data Sets: The Exploratory Inspection Machine (XIM)](https://arxiv.org/abs/1106.2156) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Diffusion Adaptation Strategies for Distributed Optimization and Learning over Networks](https://arxiv.org/abs/1111.0034) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Effective Mechanism for Social Recommendation of News](https://arxiv.org/abs/1102.0674) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [General Extinction Results for Stochastic Partial Differential Equations and Applications](https://arxiv.org/abs/1110.0896) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Incremental Learning with Accuracy Prediction of Social and Individual Properties from Mobile-Phone Data](https://arxiv.org/abs/1111.4645) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Online Sum-Radii Clustering](https://arxiv.org/abs/1109.5325) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Teraflop-scale Incremental Machine Learning](https://arxiv.org/abs/1103.1003) | 2011 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [A Dirichlet process characterization of a class of reflected diffusions](https://doi.org/10.1214/09-aop487) | 2010 | The Annals of Probability | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [A GMM-Based Robust Incremental Adaptation with a Forgetting Factor for Speaker Verification](https://doi.org/10.1007/978-3-642-14932-0_24) | 2010 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
+| [A Learning Algorithm based on High School Teaching Wisdom](https://arxiv.org/abs/1008.1643) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Growth-induced mass flows in fungal networks](https://arxiv.org/abs/1005.5305) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Intrinsic dimension estimation of data by principal component analysis](https://arxiv.org/abs/1002.2050) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [LiquidXML: Adaptive XML Content Redistribution](https://arxiv.org/abs/1008.0557) | 2010 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Adaptive Learning with Binary Neurons](https://arxiv.org/abs/0904.4587) | 2009 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Experience-driven formation of parts-based representations in a model of layered visual memory](https://arxiv.org/abs/0905.2125) | 2009 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [On the Optimal Convergence Probability of Univariate Estimation of Distribution Algorithms](https://arxiv.org/abs/0901.0597) | 2009 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

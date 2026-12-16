@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Promoting Security and Trust on Social Networks: Explainable Cyberbullying Detection Using Large Language Models in a Stream-Based Machine Learning Framework](https://doi.org/10.1109/snams64316.2024.10883785) | 2024 | 11th International Conference on Social Networks Analysis, Management and Security (SNAMS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Prompt as Free Lunch: Enhancing Diversity in Source-Free Cross-domain Few-shot Learning through Semantic-Guided Prompting](https://arxiv.org/abs/2412.00767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prompt Diffusion Robustifies Any-Modality Prompt Learning](https://arxiv.org/abs/2410.20164) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Proto-OOD: Enhancing OOD Object Detection with Prototype Feature Similarity](https://arxiv.org/abs/2409.05466) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Prototype Optimization with Neural ODE for Few-Shot Learning](https://arxiv.org/abs/2411.12259) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Putting GPT-4o to the Sword: A Comprehensive Evaluation of Language, Vision, Speech, and Multimodal Proficiency](https://doi.org/10.3390/app14177782) | 2024 | Applied Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Quantum Active Learning](https://doi.org/10.1103/c8q9-6vy7) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Quantum Latent Diffusion Models](https://doi.org/10.1007/s42484-024-00224-6) | 2024 | Quantum Machine Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RAGSys: Item-Cold-Start Recommender as RAG System](https://arxiv.org/abs/2405.17587) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Task-Adaptive Pseudo Labeling for Transductive Meta-Learning](https://arxiv.org/abs/2304.11173) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Task Weighting in Meta-learning with Trajectory Optimisation](https://arxiv.org/abs/2301.01400) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Addressing Training Data Scarcity Challenge in Emerging Radio Access Networks: A Survey and Framework](https://arxiv.org/abs/2304.12480) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unified Quantum State Tomography and Hamiltonian Learning Using Transformer Models: A Language-Translation-Like Approach for Quantum Systems](https://doi.org/10.1103/physrevapplied.21.014037) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Universal Few-shot Learning of Dense Prediction Tasks with Visual Token Matching](https://arxiv.org/abs/2303.14969) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unleashing the Power of Shared Label Structures for Human Activity Recognition](https://doi.org/10.1145/3583780.3615101) | 2023 | Proceedings of the 32nd ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Unsupervised Meta-Learning via Few-shot Pseudo-supervised Contrastive Learning](https://arxiv.org/abs/2303.00996) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [WikiGoldSK: Annotated Dataset, Baselines and Few-Shot Learning Experiments for Slovak Named Entity Recognition](https://arxiv.org/abs/2304.04026) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Unified Framework for Attention-Based Few-Shot Object Detection](https://arxiv.org/abs/2201.02052) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

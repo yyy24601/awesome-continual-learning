@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Detecting Endangered Marine Species in Autonomous Underwater Vehicle Imagery Using Point Annotations and Few-Shot Learning](https://arxiv.org/abs/2406.01932) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Detecting Statements in Text: A Domain-Agnostic Few-Shot Solution](https://arxiv.org/abs/2405.05705) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DIAGen: Semantically Diverse Image Augmentation with Generative Models for Few-Shot Learning](https://arxiv.org/abs/2408.14584) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Diversity Over Quantity: A Lesson From Few Shot Relation Classification](https://arxiv.org/abs/2412.05434) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Does Few-Shot Learning Help LLM Performance in Code Synthesis?](https://arxiv.org/abs/2412.02906) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [DrugLLM: Open Large Language Model for Few-shot Molecule Generation](https://arxiv.org/abs/2405.06690) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dude: Dual Distribution-Aware Context Prompt Learning For Large Vision-Language Model](https://arxiv.org/abs/2407.04489) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Few-Shot Learning for Knowledge Graph Question Answering](https://arxiv.org/abs/2407.01409) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EEG-Reptile: An Automatized Reptile-Based Meta-Learning Library for BCIs](https://arxiv.org/abs/2412.19725) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Predicting Electricity Consumption with Random Walks on Gaussian Processes](https://arxiv.org/abs/2409.05934) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Predictive uncertainty estimation in deep learning for lung carcinoma classification in digital pathology under real dataset shifts](https://arxiv.org/abs/2408.08432) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Privacy Policy Analysis through Prompt Engineering for LLMs](https://arxiv.org/abs/2409.14879) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Promoting Security and Trust on Social Networks: Explainable Cyberbullying Detection Using Large Language Models in a Stream-Based Machine Learning Framework](https://doi.org/10.1109/snams64316.2024.10883785) | 2024 | 11th International Conference on Social Networks Analysis, Management and Security (SNAMS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Prompt as Free Lunch: Enhancing Diversity in Source-Free Cross-domain Few-shot Learning through Semantic-Guided Prompting](https://arxiv.org/abs/2412.00767) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prompt Diffusion Robustifies Any-Modality Prompt Learning](https://arxiv.org/abs/2410.20164) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Proto-OOD: Enhancing OOD Object Detection with Prototype Feature Similarity](https://arxiv.org/abs/2409.05466) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Prototype Optimization with Neural ODE for Few-Shot Learning](https://arxiv.org/abs/2411.12259) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Putting GPT-4o to the Sword: A Comprehensive Evaluation of Language, Vision, Speech, and Multimodal Proficiency](https://doi.org/10.3390/app14177782) | 2024 | Applied Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

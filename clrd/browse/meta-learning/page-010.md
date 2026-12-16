@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Decentralized Multimedia Data Sharing in IoV: A Learning-based Equilibrium of Supply and Demand](https://doi.org/10.1109/tvt.2023.3322270) | 2024 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Deep self-supervised learning with visualisation for automatic gesture recognition](https://arxiv.org/abs/2406.12440) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Deep Transductive Outlier Detection](https://arxiv.org/abs/2404.03495) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dental Severity Assessment through Few-shot Learning and SBERT Fine-tuning](https://arxiv.org/abs/2402.15755) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Diabetic Retinopathy Detection Using Quantum Transfer Learning](https://arxiv.org/abs/2405.01734) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Digital Twin Assisted Intelligent Network Management for Vehicular Applications](https://doi.org/10.1109/mwc.013.2300441) | 2024 | IEEE Wireless Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [DIPPER: Direct Preference Optimization to Accelerate Primitive-Enabled Hierarchical Reinforcement Learning](https://arxiv.org/abs/2406.10892) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Discovering Minimal Reinforcement Learning Environments](https://arxiv.org/abs/2406.12589) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distilling Symbolic Priors for Concept Learning into Neural Networks](https://arxiv.org/abs/2402.07035) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Distributed Estimation by Two Agents with Different Feature Spaces](https://doi.org/10.23919/acc60939.2024.10644868) | 2024 | American Control Conference (ACC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Does In-Context Learning Really Learn? Rethinking How Large Language Models Respond and Solve Tasks via In-Context Learning](https://arxiv.org/abs/2404.07546) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Generalization through Meta-Learning: A Survey](https://doi.org/10.1007/s10462-024-10922-z) | 2024 | Artificial Intelligence Review | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Dual Dynamic Threshold Adjustment Strategy for Deep Metric Learning](https://arxiv.org/abs/2404.19282) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dyadic Interaction Modeling for Social Behavior Generation](https://arxiv.org/abs/2403.09069) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Indoor Fingerprinting Localization based on Few-Shot Meta-Learning with CSI Images](https://arxiv.org/abs/2401.05711) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Dynamic Neural Control Flow Execution: An Agent-Based Deep Equilibrium Approach for Binary Vulnerability Detection](https://doi.org/10.1145/3627673.3679726) | 2024 | Proceedings of the 33rd ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient Automatic Tuning for Data-driven Model Predictive Control via Meta-Learning](https://arxiv.org/abs/2404.00232) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

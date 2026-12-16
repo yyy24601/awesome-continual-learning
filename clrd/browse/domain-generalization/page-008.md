@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [FrogDogNet: Fourier frequency Retained visual prompt Output Guidance for Domain Generalization of CLIP in Remote Sensing](https://arxiv.org/abs/2504.16433) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Attribution to Action: Jointly ALIGNing Predictions and Explanations](https://arxiv.org/abs/2511.06944) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [From Black Hole to Galaxy: Neural Operator: Framework for Accretion and Feedback Dynamics](https://arxiv.org/abs/2512.01576) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Canopy to Ground via ForestGen3D: Learning Cross-Domain Generation of 3D Forest Structure from Aerial-to-Terrestrial LiDAR](https://arxiv.org/abs/2509.16346) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Mathematical Reasoning to Code: Generalization of Process Reward Models in Test-Time Scaling](https://arxiv.org/abs/2506.00027) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [From Narrow Unlearning to Emergent Misalignment: Causes, Consequences, and Containment in LLMs](https://arxiv.org/abs/2511.14017) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Optimizing Cross-Domain Transfer for Universal Machine Learning Interatomic Potentials](https://arxiv.org/abs/2510.11241) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Optimizing Specific and Shared Parameters for Efficient Parameter Tuning](https://arxiv.org/abs/2504.03450) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [OTR: Synthesizing Overlay Text Dataset for Text Removal](https://doi.org/10.1145/3746027.3758297) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Out-of-Distribution Generalization in Climate-Aware Yield Prediction with Earth Observation Data](https://arxiv.org/abs/2510.07350) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Out-of-Distribution Generalization in the ARC-AGI Domain: Comparing Execution-Guided Neural Program Synthesis and Test-Time Fine-Tuning](https://arxiv.org/abs/2507.15877) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Out-of-Distribution Generalization of In-Context Learning: A Low-Dimensional Subspace Perspective](https://arxiv.org/abs/2505.14808) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

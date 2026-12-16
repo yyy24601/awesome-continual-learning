@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Semi-Supervised Learning Meets Transfer Learning: Training Strategies, Models and Datasets](https://arxiv.org/abs/1812.05313) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [Adversarial Feature Augmentation for Unsupervised Domain Adaptation](https://arxiv.org/abs/1711.08561) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Domain Adaptation for Visual Applications: A Comprehensive Survey](https://arxiv.org/abs/1702.05374) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ensemble Adversarial Training: Attacks and Defenses](https://arxiv.org/abs/1705.07204) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Generate To Adapt: Aligning Domains using Generative Adversarial Networks](https://arxiv.org/abs/1704.01705) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Image-Image Domain Adaptation with Preserved Self-Similarity and Domain-Dissimilarity for Person Re-identification](https://arxiv.org/abs/1711.07027) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

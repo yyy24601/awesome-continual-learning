@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards a Rigorous Understanding of the Population Dynamics of the NSGA-III: Tight Runtime Bounds](https://arxiv.org/abs/2511.07125) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Fast LLM Fine-tuning through Zeroth-Order Optimization with Projected Gradient-Aligned Perturbations](https://arxiv.org/abs/2510.18228) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Generative Design Using Optimal Transport for Shape Exploration and Solution Field Interpolation](https://arxiv.org/abs/2511.17111) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Harnessing the Collaborative Power of Large and Small Models for Domain Tasks](https://arxiv.org/abs/2504.17421) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Imperceptible Adversarial Defense: A Gradient-Driven Shield against Facial Manipulations](https://arxiv.org/abs/2510.01699) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Variable-Rate Learned Image Compression with Multi-Objective Optimization and Quantization-Reconstruction Offsets](https://arxiv.org/abs/2402.18930) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Alleviating Overfitting in Transformation-Interaction-Rational Symbolic Regression with Multi-Objective Optimization](https://doi.org/10.1007/s10710-023-09461-3) | 2023 | Genetic Programming and Evolvable Machines | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Modifiable Architectural Design for Commercial Greenhouses Energy Economic Dispatch Testbed](https://doi.org/10.1007/978-3-031-48649-4_14) | 2023 | Lecture Notes in Computer Science | — | — | Metadata verified | metadata_api |
-| [CASPER: Carbon-Aware Scheduling and Provisioning for Distributed Web Services](https://doi.org/10.1145/3634769.3634812) | 2023 | Proceedings of the 14th International Green and Sustainable Computing Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Anchor Point Deployment for Low Latency Connectivity in MEC-Assisted C-V2X Scenarios](https://doi.org/10.1109/tvt.2023.3297017) | 2023 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

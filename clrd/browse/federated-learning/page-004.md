@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Autonomous Cyber Defense in Connected Vehicles: A Multi-Agent Approach to V2X Security](https://arxiv.org/abs/2608.19135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Van Trees Lower Bound for Fully Interactive Differentially Private Federated Learning](https://arxiv.org/abs/2605.19813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning](https://arxiv.org/abs/2612.11932) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BackDFL: A Unified Benchmark For Backdoor Attacks and Defenses In Decentralized Federated Learning](https://arxiv.org/abs/2608.21137) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [DeFiRank: Federated Pairwise Ranking for Governance in Decentralized Financial Networks](https://arxiv.org/abs/2610.12916) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Democratizing Federated Learning with Blockchain and Multi-Task Peer Prediction](https://arxiv.org/abs/2603.28434) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Democratizing LLM Training with the Edge: Challenges, Systems, and the Road Ahead](https://arxiv.org/abs/2610.32215) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deployment-Efficiency Claims in Federated IoT Intrusion Detection: Evidence, Complexity, and Cost Trade-offs](https://arxiv.org/abs/2612.11430) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

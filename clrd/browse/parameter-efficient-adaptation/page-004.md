@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Efficient and Adaptive Human Activity Recognition via LLM Backbones](https://doi.org/10.1109/smartcomp69968.2026.00022) | 2026 | IEEE International Conference on Smart Computing (SmartComp) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Efficient and Robust Drafting with Multi-Token Prediction](https://arxiv.org/abs/2611.25813) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient domain-adaptation of Whisper on resource constrained devices](https://arxiv.org/abs/2611.36405) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Fine-Tuning Methods for Portuguese Question Answering: A Comparative Study of PEFT on BERTimbau and Exploratory Evaluation of Generative LLMs](https://arxiv.org/abs/2603.21418) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Handwriting-Based Alzheimer,s Disease Diagnosis Using a Low-Rank Mixture of Experts Deep Learning Framework](https://arxiv.org/abs/2605.04079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient Multi-View 3D Object Detection by Dynamic Token Selection and Fine-Tuning](https://doi.org/10.1109/access.2026.3747583) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Efficient PEFT Methods with Adaptive Checkpointing for Vision Models and VLMs on Resource Constrained Consumer-GPUs](https://arxiv.org/abs/2607.02158) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Efficient Self-Supervised Adaptation of 3D Abdominal Vision-Language Model for Institution-Specific HCC Classification via Full Fine-Tuning and PEFT](https://arxiv.org/abs/2611.22504) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EG-ARSA: An Expert-Grounded Open Model for Visual Road Safety Auditing in Low-Resource Settings](https://arxiv.org/abs/2608.23563) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -176,6 +182,7 @@
 | [GFRRN: Explore the Gaps in Single Image Reflection Removal](https://arxiv.org/abs/2602.22695) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GiVA: Gradient-Informed Bases for Vector-Based Adaptation](https://arxiv.org/abs/2604.21901) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GLT-PEFT: Gated Lie-Tucker Parameter-Efficient Fine-Tuning for Alzheimer&#x27;s Disease Diagnosis with Hippocampal Segmentation Pretraining](https://arxiv.org/abs/2605.16769) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Governing Generative Artificial Intelligence in Educational Information Systems: A Hybrid Architecture with a Deterministic Validation Gate for Albanian Orthography Exercise Generation](https://doi.org/10.3390/info17121294) | 2026 | Information | — | — | Metadata verified | metadata_api |
 | [GPart: End-to-End Isometric Fine-Tuning via Global Parameter Partitioning](https://arxiv.org/abs/2605.14841) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GPTQ-intrinsic LoRA: A Near-optimal Algorithm for Low-precision Quantization with Low-rank Adaptation](https://arxiv.org/abs/2606.01412) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Graph Attention Design Choices Matter: A Controlled Study of LoRA-Adapted Audio Anti-Spoofing](https://arxiv.org/abs/2609.15650) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +204,3 @@
 | [HERA: High Effective Rank Adaptation via Kronecker-Structured Bases for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2612.10249) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [HermesHFL: Incentive-Compatible Hierarchical Federated Unlearning for Dynamic LLM Fine-Tuning](https://arxiv.org/abs/2607.11528) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hidden Trajectories Don&#x27;t Lie: Correcting Corruption Drift for Test-Time Adaptation](https://arxiv.org/abs/2610.24220) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Hierarchical Low-Rank Reparameterization for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2610.37068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HIFI: A Highly Efficient Framework for Statistical Inference with Foundation Models](https://arxiv.org/abs/2610.34550) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HIFICL: High-Fidelity In-Context Learning for Multimodal Tasks](https://arxiv.org/abs/2603.12760) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [HiFiPix: Bringing High-Fidelity Real-World Super-Resolution Back to Pixel Space](https://arxiv.org/abs/2610.35515) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High-Dimensional Theory of LoRA Fine-Tuning in a Solvable Attention Model](https://arxiv.org/abs/2606.05899) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High-Probability Generalization Analysis of LoRA Training by SGD](https://arxiv.org/abs/2612.06649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [High-Rank Structured Modulation for Parameter-Efficient Fine-Tuning](https://arxiv.org/abs/2601.07507) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [RapidMitDet: Boosting Computational Efficiency for Mitosis Detection via Magnification Alignment](https://arxiv.org/abs/2611.08542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAP: KV-Cache Compression via RoPE-Aligned Pruning](https://arxiv.org/abs/2602.02599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rationale-Guided Knowledge Distillation for Cross-Lingual Stance Detection](https://arxiv.org/abs/2607.18693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ReAD: Reinforcement-Guided Capability Distillation for Large Language Models](https://arxiv.org/abs/2605.11290) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Real Image Denoising with Knowledge Distillation for High-Performance Mobile NPUs](https://arxiv.org/abs/2605.03680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -187,6 +189,7 @@
 | [Student Capacity Moderates Knowledge Distillation Effectiveness: A Systematic Study Across ResNet Teacher-Student Pairs on CIFAR-10](https://arxiv.org/abs/2605.31191) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Student-in-the-Loop Chain-of-Thought Distillation via Generation-Time Selection](https://arxiv.org/abs/2604.02819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SubFLOT: Submodel Extraction for Efficient and Personalized Federated Learning via Optimal Transport](https://arxiv.org/abs/2604.06631) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Subset Selection Techniques for Robust and Efficient Machine Learning](https://arxiv.org/abs/2612.21772) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Supernodes and Halos: Loss-Critical Hubs in LLM Feed-Forward Layers](https://arxiv.org/abs/2604.23475) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sustainable Face Recognition on Low-Power Devices with VQ-VAE Embeddings](https://doi.org/10.1109/bigdataservice70481.2026.00041) | 2026 | IEEE 12th International Conference on Big Data Computing Service and Machine Learning Applications (BigDataService) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [SVD-Surgeon: Optimal Singular-Value Surgery for Large Language Model Compression](https://arxiv.org/abs/2606.23568) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [TagLLM: A Fine-Grained Tag Generation Approach for Note Recommendation](https://doi.org/10.1145/3799682.3840088) | 2026 | Proceedings of the 35th ACM International Conference on Information and Knowledge Management | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Takt-Adaptive Online Defect Detection of Mechanical Parts on Edge Devices via Nested Structured Pruning of a Real-Time Object Detector](https://doi.org/10.5281/zenodo.24782083) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [TALD: Transferability-Aware Logit Disentanglement for Cross-Modal Knowledge Distillation](https://arxiv.org/abs/2611.25126) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Talking with the Latents -- how to convert your LLM into an astronomer](https://arxiv.org/abs/2602.09670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TamedFlow: Trajectory-Aware Distillation for Teacher-Assisted Diffusion Sampling](https://arxiv.org/abs/2610.26025) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TAM: Task-Aware Memory Distillation for Efficient Spatiotemporal Prediction](https://arxiv.org/abs/2610.11617) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

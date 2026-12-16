@@ -4,6 +4,26 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dynamical Alignment: A Principle for Adaptive Neural Computation](https://arxiv.org/abs/2508.10064) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dynamic Allocation Hypernetwork with Adaptive Model Recalibration for FCL](https://arxiv.org/abs/2503.18064) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Dynamic Allocation Hypernetwork with Adaptive Model Recalibration for Federated Continual Learning](https://arxiv.org/abs/2503.20808) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Dynamically evolving segment anything model with continuous learning for medical image segmentation](https://arxiv.org/abs/2503.06236) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dynamical mean-field analysis of adaptive Langevin diffusions: Propagation-of-chaos and convergence of the linear response](https://arxiv.org/abs/2504.15556) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dynamical mean-field analysis of adaptive Langevin diffusions: Replica-symmetric fixed point and empirical Bayes](https://arxiv.org/abs/2504.15558) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dynamic Continual Learning: Harnessing Parameter Uncertainty for Improved Network Adaptation](https://arxiv.org/abs/2501.10861) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dynamic Dual Buffer with Divide-and-Conquer Strategy for Online Continual Learning](https://arxiv.org/abs/2505.18101) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dynamic Dual-level Defense Routing for Continual Adversarial Training](https://arxiv.org/abs/2509.21392) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dynamic Entropy Tuning in Reinforcement Learning Low-Level Quadcopter Control: Stochasticity vs Determinism](https://arxiv.org/abs/2512.18336) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dynamic Expert Specialization: Towards Catastrophic Forgetting-Free Multi-Domain MoE Adaptation](https://arxiv.org/abs/2509.16882) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dynamic Feedback Engines: Layer-Wise Control for Self-Regulating Continual Learning](https://arxiv.org/abs/2512.21743) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dynamic gain neuromodulation attenuates stability gaps during continual joint training](https://arxiv.org/abs/2507.14056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dynamic Mixture of Experts Against Severe Distribution Shifts](https://arxiv.org/abs/2511.18987) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dynamic Mixture-of-Experts for Incremental Graph Learning](https://arxiv.org/abs/2508.09974) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dynamic Mixture of Progressive Parameter-Efficient Expert Library for Lifelong Robot Learning](https://arxiv.org/abs/2506.05985) | 2025 | arXiv (formal venue unconfirmed) | — | — | Conflict | curated_label |
+| [Dynamic Nested Hierarchies: Pioneering Self-Evolution in Machine Learning Architectures for Lifelong Intelligence](https://arxiv.org/abs/2511.14823) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dynamic Orthogonal Continual Fine-tuning for Mitigating Catastrophic Forgettings](https://arxiv.org/abs/2509.23893) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dynamic Perturbed Adaptive Method for Infinite Task-Conflicting Time Series](https://arxiv.org/abs/2505.11902) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Dynamic Prototype Rehearsal for Continual ECG Arrhythmia Detection](https://arxiv.org/abs/2501.07555) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dynamic Robot-Assisted Surgery with Hierarchical Class-Incremental Semantic Segmentation](https://arxiv.org/abs/2508.01713) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dynamic Strategy Adaptation in Multi-Agent Environments with Large Language Models](https://arxiv.org/abs/2507.02002) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Dynamic Time-aware Continual User Representation Learning](https://arxiv.org/abs/2504.16501) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
@@ -184,23 +204,3 @@
 | [Fun-Audio-Chat Technical Report](https://arxiv.org/abs/2512.20156) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Functional Compression as Occam&#x27;s Razor: Algebraic Complexity from Sensitivity Minimization](https://arxiv.org/abs/2511.23152) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FunReason: Enhancing Large Language Models&#x27; Function Calling via Self-Refinement Multiscale Loss and Automated Data Refinement](https://arxiv.org/abs/2505.20192) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Fusing Bidirectional Chains of Thought and Reward Mechanisms A Method for Enhancing Question-Answering Capabilities of Large Language Models for Chinese Intangible Cultural Heritage](https://arxiv.org/abs/2505.08167) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [FusionFM: All-in-One Multi-Modal Image Fusion with Flow Matching](https://arxiv.org/abs/2511.13794) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [GaitAdapt: Continual Learning for Evolving Gait Recognition](https://arxiv.org/abs/2508.03375) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [GaLLoP: Gradient-based Sparse Learning on Low-Magnitude Parameters](https://arxiv.org/abs/2510.19778) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [GATSim: Urban Mobility Simulation with Generative Agents](https://arxiv.org/abs/2506.23306) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [GB-DQN: Gradient Boosted DQN Models for Non-stationary Reinforcement Learning](https://arxiv.org/abs/2512.17034) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [GDI-Bench: A Benchmark for General Document Intelligence with Vision and Reasoning Decoupling](https://arxiv.org/abs/2505.00063) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [GenCNER: A Generative Framework for Continual Named Entity Recognition](https://arxiv.org/abs/2510.11444) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Gene42: Long-Range Genomic Foundation Model With Dense Attention](https://arxiv.org/abs/2503.16565) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Gene Incremental Learning for Single-Cell Transcriptomics](https://arxiv.org/abs/2511.13762) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Generative Binary Memory: Pseudo-Replay Class-Incremental Learning on Binarized Embeddings](https://arxiv.org/abs/2503.10333) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Generative Model-Aided Continual Learning for CSI Feedback in FDD mMIMO-OFDM Systems](https://arxiv.org/abs/2511.19490) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Genesis: A Spiking Neuromorphic Accelerator With On-chip Continual Learning](https://arxiv.org/abs/2509.05858) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [GeRe: Towards Efficient Anti-Forgetting in Continual Learning of LLM via General Samples Replay](https://arxiv.org/abs/2508.04676) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [GitChameleon 2.0: Evaluating AI Code Generation Against Python Library Version Incompatibilities](https://arxiv.org/abs/2507.12367) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [GLAM: Efficient Continual Learning at Scale via Grouped LoRA Adapter Merging](https://arxiv.org/abs/2509.13211) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Global Convergence of Continual Learning on Non-IID Data](https://arxiv.org/abs/2503.18511) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [Global Pre-fixing, Local Adjusting: A Simple yet Effective Contrastive Strategy for Continual Learning](https://arxiv.org/abs/2509.15347) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [GluMind: Multimodal Parallel Attention and Knowledge Retention for Robust Cross-Population Blood Glucose Forecasting](https://arxiv.org/abs/2509.18457) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [GoalfyMax: A Protocol-Driven Multi-Agent System for Intelligent Experience Entities](https://arxiv.org/abs/2507.09497) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |

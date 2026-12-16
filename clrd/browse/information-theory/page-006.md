@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Dynamic Encoding and Decoding of Information for Split Learning in Mobile-Edge Computing: Leveraging Information Bottleneck Theory](https://arxiv.org/abs/2309.02787) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Dynamic Multimodal Information Bottleneck for Multimodality Classification](https://arxiv.org/abs/2311.01066) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient algorithms for quantum information bottleneck](https://doi.org/10.22331/q-2023-03-02-936) | 2023 | Quantum | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Efficient and Effective Deep Multi-view Subspace Clustering](https://arxiv.org/abs/2310.09718) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Efficient data transport over multimode light-pipes with Megapixel images using differentiable ray tracing and Machine-learning](https://arxiv.org/abs/2301.06496) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Elastic Information Bottleneck](https://arxiv.org/abs/2311.03955) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Enhancing Phrase Representation by Information Bottleneck Guided Text Diffusion Process for Keyphrase Extraction](https://arxiv.org/abs/2308.08739) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Estimating the Density Ratio between Distributions with High Discrepancy using Multinomial Logistic Regression](https://arxiv.org/abs/2305.00869) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [eVAE: Evolutionary Variational Autoencoder](https://doi.org/10.1109/tnnls.2024.3359275) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Recommender with Geometric Information Bottleneck](https://arxiv.org/abs/2305.05331) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Explainable Spatio-Temporal Graph Neural Networks](https://arxiv.org/abs/2310.17149) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exploiting Label Skews in Federated Learning with Model Concatenation](https://arxiv.org/abs/2312.06290) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [The Information Bottleneck Principle in Corporate Hierarchies](https://arxiv.org/abs/2210.14861) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The Lack of Convexity of the Relevance-Compression Function](https://arxiv.org/abs/2204.10957) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [The learning phases in NN: From Fitting the Majority to Fitting a Few](https://arxiv.org/abs/2202.08299) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Toward Enhanced Robustness in Unsupervised Graph Representation Learning: A Graph Information Bottleneck Perspective](https://arxiv.org/abs/2201.08557) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards 3D Object Detection with 2D Supervision](https://arxiv.org/abs/2211.08287) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Consistency and Complementarity: A Multiview Graph Information Bottleneck Approach](https://arxiv.org/abs/2210.05676) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Explanation for Unsupervised Graph-Level Representation Learning](https://arxiv.org/abs/2205.09934) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Human-Agent Communication via the Information Bottleneck Principle](https://arxiv.org/abs/2207.00088) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards True Lossless Sparse Communication in Multi-Agent Systems](https://arxiv.org/abs/2212.00115) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Training quantum neural networks using the Quantum Information Bottleneck method](https://arxiv.org/abs/2212.02600) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transfer Entropy Bottleneck: Learning Sequence to Sequence Information Transfer](https://arxiv.org/abs/2211.16607) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Triangular Dropout: Variable Network Width without Retraining](https://arxiv.org/abs/2205.01235) | 2022 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -11,6 +11,7 @@
 | [BattVAE-GP: Generative Modeling of Long-Horizon Battery Degradation with Uncertainty Quantification](https://arxiv.org/abs/2607.11943) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayes, E-values and Testing](https://arxiv.org/abs/2602.04146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian 3D Steerable CNNs: Enabling Equivariance and Uncertainty Quantification Simultaneously](https://arxiv.org/abs/2606.15479) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Bayesian Additive Modeling of Carbon Stock in Eucalypt Plantations](https://doi.org/10.1080/10549811.2026.2775420) | 2026 | Journal of Sustainable Forestry | — | — | Metadata verified | metadata_api |
 | [Bayesian Complete-Pooling in Cross-Subject Classification for Motor Imagery Electroencephalogram](https://doi.org/10.1088/2057-1976/aec567) | 2026 | Biomedical Physics &amp;amp; Engineering Express | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Bayesian Conformal Prediction as a Decision Risk Problem](https://arxiv.org/abs/2602.03331) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Doppler Imaging: Simultaneous Inference of Surface Maps and Geometric Parameters](https://doi.org/10.3847/1538-4357/ae6fa7) | 2026 | The Astrophysical Journal | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -203,4 +204,3 @@
 | [Confident but Unreliable: A Behavioral Safety Audit of Vision-Language Models on Brain MRI](https://doi.org/10.1145/3806096.3844866) | 2026 | Proceedings of the ACM AI Leadership Summit | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Conflict Forecasting via Conformal Prediction for Markov Processes](https://arxiv.org/abs/2604.25139) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ConformaDecompose: Explaining Uncertainty via Calibration Localization](https://arxiv.org/abs/2604.27149) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Conformal Adversarial Generative Ensemble](https://doi.org/10.1007/978-981-96-6579-2_10) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

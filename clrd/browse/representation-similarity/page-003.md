@@ -24,6 +24,7 @@
 | [Event Topology Classifiers at the Large Hadron Collider](https://doi.org/10.1016/j.physrep.2026.04.001) | 2026 | Physics Reports | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Examining the Limits of Word2Vec with Toki Pona](https://doi.org/10.18653/v1/2026.scil-main.4) | 2026 | Proceedings of the Society for Computation in Linguistics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Explainability of Complex AI Models with Correlation Impact Ratio](https://doi.org/10.1109/tai.2026.3732283) | 2026 | IEEE Transactions on Artificial Intelligence | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Exploring complementarity towards enhanced remote sensing foundation models](https://doi.org/10.1080/15481603.2026.2775164) | 2026 | GIScience &amp; Remote Sensing | — | — | Metadata verified | metadata_api |
 | [FAIRER: False-Negative Mining with Representation-based Classifiers and Raw-signal Priors for Multi-sensor Time Series Contrastive Learning](https://arxiv.org/abs/2612.15171) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Feature Encoding in VAE-based Audio Decoders: Effects of Input, Depth and Distribution](https://doi.org/10.1109/taslpro.2026.3742214) | 2026 | IEEE Transactions on Audio, Speech and Language Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Feature Geometry of LoRA Adapters: A Sparse Autoencoder Analysis of Representational Divergence in Fine-Tuned Language Models](https://arxiv.org/abs/2605.28896) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -70,6 +71,7 @@
 | [Graph Canonical Coherence Analysis](https://doi.org/10.1080/00031305.2026.2730356) | 2026 | The American Statistician | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Grounding Synthetic Data Generation With Vision and Language Models](https://arxiv.org/abs/2603.09625) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HAPE: Hybrid Alignment of Pretrained Encoders for Face-Voice Association Across Languages and Gender](https://arxiv.org/abs/2612.08687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [HardMonotonicRiskNet: A Cross-Horizon Monotonically Constrained Expert System for Credit Risk Assessment](https://arxiv.org/abs/2612.19173) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [HAWK: Rethinking Multimodal Drafting for Speculative Decoding](https://arxiv.org/abs/2610.00623) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Heard but Not Heeded: Paralinguistic Information Encoding and Loss in Audio-Language Models](https://arxiv.org/abs/2609.00727) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hear Every Sound Object: Rescuing Overlooked Sources in Auditory Scene Analysis](https://arxiv.org/abs/2610.30874) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [ReSAGE-PAR: Representational Similarity Assessment for Generative Expansion in Pedestrian Attribute Recognition](https://arxiv.org/abs/2606.06020) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Research on Sketch-to-Real Image Translation Using SUNetGAN](https://doi.org/10.3390/electronics15245795) | 2026 | Electronics | — | — | Metadata verified | metadata_api |
 | [Rethinking Where to Edit: Task-Aware Localization for Instruction-Based Image Editing](https://doi.org/10.1145/3767308.3835797) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Revisiting Visual Representation Enhancement of VLMs via Kernel Canonical Correlation Analysis](https://arxiv.org/abs/2610.02718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Revolutionizing cardiovascular health: blockchain-enabled LSTM with self-attention for abnormality detection](https://doi.org/10.1515/jbcpp-2026-0246) | 2026 | Journal of Basic and Clinical Physiology and Pharmacology | — | — | Metadata verified | metadata_api |

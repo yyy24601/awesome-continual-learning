@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GHZ is All You Need: Quantum Sensing with VISTA](https://arxiv.org/abs/2605.04203) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Gibbs Variational Last Layers for Long-Horizon Dynamics Learning](https://arxiv.org/abs/2611.02891) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Globalized Constrained Stein Variational Inference for Diverse Feasible Robot Motion Planning](https://arxiv.org/abs/2607.12732) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Going NUTS with ADVI: Exploring various Bayesian Inference techniques with Facebook Prophet](https://arxiv.org/abs/2601.20120) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Grassmannian Mixture-of-Experts: Concentration-Controlled Routing on Subspace Manifolds](https://arxiv.org/abs/2602.17798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Guiding Posterior Exploration with Optimizer-Derived Geometry](https://arxiv.org/abs/2607.25312) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -44,6 +47,7 @@
 | [Last-Iterate Convergence of Stochastic Gradient Methods for Unbounded Problems](https://arxiv.org/abs/2611.07334) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Latent Matters: Learning Deep State-Space Models](https://arxiv.org/abs/2602.23050) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Latent Memory Palace: Reasoning for Control as Autoregressive Variational Inference](https://arxiv.org/abs/2607.08724) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Latent Ring Inference Across Small-World Network Models](https://arxiv.org/abs/2612.22517) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Latent Similarity Gaussian Processes: A Theory-Grounded Approach to Personalized Suicide-Risk Forecasting for Clinical Decision-Support](https://arxiv.org/abs/2610.06355) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Lean 4 formalization of &quot;Analytic Mutual Information in Bayesian Neural Networks&quot; (arXiv:2201.09815)](https://github.com/google-deepmind/formal-papers-2022/tree/main/arxiv/2201.09815) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Lean 4 formalization of &quot;Can Bayesian Neural Networks Make Confident Predictions?&quot; (arXiv:2501.11773)](https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2501.11773) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
@@ -132,6 +136,7 @@
 | [Reconstructing Galactic Gravitational Potentials from Stellar Kinematics with Physics-Informed Neural Networks](https://arxiv.org/abs/2606.18386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reconstructing Gamma Ray Burst Energy Relations with Observational H(z) data in Neural Network Framework](https://doi.org/10.1140/epjc/s10052-026-16318-3) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reliability and Preventive Maintenance for Multivariate Gamma Degradation with Shared Random Effects and Cumulative Environmental Shock Damage](https://arxiv.org/abs/2610.21079) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Replication-Free Risk-Averse Bayesian Optimization via Disentangled Uncertainty Learning](https://arxiv.org/abs/2612.20809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Reproducibility materials for simultaneous loss-quantile model decisions](https://doi.org/10.6084/m9.figshare.35205145) | 2026 | Figshare | — | — | Metadata verified | metadata_api |
 | [Research on multimodal matching recommendation model of music learning resources based on VAE and CLIP](https://doi.org/10.1007/s44163-026-02889-3) | 2026 | Discover Artificial Intelligence | — | — | Metadata verified | metadata_api |
 | [Rethinking Likelihood distributions: Student&#x27;s t Likelihood Boosts Bayesian Neural Network Performance](https://arxiv.org/abs/2607.25376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [Towards a Unified Theory of MoE: Variational Inference, Entropy, and Orthogonality](https://arxiv.org/abs/2601.03577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards E-Value Based Stopping Rules for Bayesian Deep Ensembles](https://arxiv.org/abs/2604.18089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Reliable Simulation-based Inference](https://arxiv.org/abs/2603.08947) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Trajectory CPHD Filtering for Multiple Turning Vehicles With Decoupled Orientation and Axial-Scale Estimation](https://arxiv.org/abs/2609.17242) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transit Destination Inference from Tap-In-Only Bus Smart-Card Data: A Hierarchical Bayesian Approach](https://arxiv.org/abs/2608.11223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [U-FaceBP: Uncertainty-aware Bayesian Ensemble Deep Learning for Face Video-based Blood Pressure Estimation](https://doi.org/10.1109/tim.2026.3687304) | 2026 | IEEE Transactions on Instrumentation and Measurement | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Ultra Low-Power, Lightweight, Probabilistic RSS-Based Path Reconstruction: A System for Landscape-Scale Bee Tracking](https://arxiv.org/abs/2608.27152) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unbiased Diffusion Variational Inversion via Principled Posterior Matching](https://arxiv.org/abs/2605.25042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

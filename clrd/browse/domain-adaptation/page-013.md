@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Sparse Optimization for Transfer Learning: A L0-Regularized Framework for Multi-Source Domain Adaptation](https://arxiv.org/abs/2504.04812) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Sparse Partial Optimal Transport via Quadratic Regularization](https://doi.org/10.3844/jcssp.2025.1677.1687) | 2025 | Journal of Computer Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Spatial and Frequency Domain Adaptive Fusion Network for Image Deblurring](https://arxiv.org/abs/2502.14209) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatial Distillation based Distribution Alignment (SDDA) for Cross-Headset EEG Classification](https://doi.org/10.1109/tbme.2025.3631604) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Spatially-Delineated Domain-Adapted AI Classification: An Application for Oncology Data](https://arxiv.org/abs/2501.11695) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [SPEAR-MM: Selective Parameter Evaluation and Restoration via Model Merging for Efficient Financial LLM Adaptation](https://doi.org/10.1109/bigdata66926.2025.11402347) | 2025 | IEEE International Conference on Big Data (BigData) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -201,6 +204,3 @@
 | [A Survey on Deep Domain Adaptation for LiDAR Perception](https://doi.org/10.1109/ivworkshops54471.2021.9669228) | 2021 | IEEE Intelligent Vehicles Symposium Workshops (IV Workshops) | — | — | Metadata verified | metadata_api |
 | [CDTrans: Cross-domain Transformer for Unsupervised Domain Adaptation](https://arxiv.org/abs/2109.06165) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [ConDA: Continual Unsupervised Domain Adaptation](https://arxiv.org/abs/2103.11056) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ConDA: Unsupervised Domain Adaptation for LiDAR Segmentation via Regularized Domain Concatenation](https://arxiv.org/abs/2111.15242) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Adaptation for Semantic Segmentation via Patch-Wise Contrastive Learning](https://arxiv.org/abs/2104.11056) | 2021 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Domain Generalization via Inference-time Label-Preserving Target Projections](https://arxiv.org/abs/2103.01134) | 2021 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

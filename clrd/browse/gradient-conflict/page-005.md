@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Rigorous modelling and multi-objective optimization for hybrid absorption-adsorption separation process of CH4/C2H6 using ZIF-8/iso-hexadecane slurry](https://doi.org/10.1016/j.gce.2025.07.002) | 2026 | Green Chemical Engineering | — | — | Metadata verified | metadata_api |
 | [RIMS: Preference Optimization via Smoothed Multi-pair Aggregation for Small-Scale LLM Retrieval-Augmented Generation](https://arxiv.org/abs/2607.16431) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Multi-Objective Optimization for Bicycle Rebalancing in Shared Mobility Systems](https://doi.org/10.1145/3795095.3805158) | 2026 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Robust optimal design of shell and tube heat exchangers against fouling: multi objective optimization of a cooling process for hot styrene streams](https://doi.org/10.1515/cppm-2026-0111) | 2026 | Chemical Product and Process Modeling | — | — | Metadata verified | metadata_api |
@@ -101,6 +102,7 @@
 | [Trade-off invariance for weighted scalarizations in multi-objective optimization](https://arxiv.org/abs/2606.24493) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trading Utility for Dynamic Fairness in Multiple Resource Division with Sequential Demand](https://arxiv.org/abs/2606.10472) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training Data Selection with Gradient Orthogonality for Efficient Domain Adaptation](https://arxiv.org/abs/2602.06359) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training PINNs to Model the Neutron Flux during a Reactor Transient over a 1-d Slab](https://arxiv.org/abs/2612.23560) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Tri-Hybrid Beamforming Design for Large-Scale MIMO ISAC Systems](https://arxiv.org/abs/2609.20092) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Truncated backpropagation through time induces a two-sided gradient turnpike property](https://arxiv.org/abs/2611.07415) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Trust by Design: Skill Profiles for Transparent, Cost-Aware LLM Routing](https://arxiv.org/abs/2602.02386) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Beyond Advertising: Mechanism Design for Platform-Wide Marketing Service &quot;QuanZhanTui&quot;](https://doi.org/10.1145/3711896.3736853) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Beyond Quality: Unlocking Diversity in Ad Headline Generation with Large Language Models](https://arxiv.org/abs/2508.18739) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BiFair: A Fairness-aware Training Framework for LLM-enhanced Recommender Systems via Bi-level Optimization](https://arxiv.org/abs/2507.04294) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bilevel Data Curation for LLM Fine-tuning: Offline Selection and Online Self-Refining Generation](https://arxiv.org/abs/2511.21056) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [BINGO! Simple Optimizers Win Big if Problems Collapse to a Few Buckets](https://arxiv.org/abs/2506.04509) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

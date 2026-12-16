@@ -142,6 +142,7 @@
 | [Artificial Intelligence for Power-Converter-Rich Electrical Systems: A Review](https://arxiv.org/abs/2606.15948) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Self-Attentive Meta-Optimizer with Group-Adaptive Learning Rates and Weight Decay](https://arxiv.org/abs/2605.04055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Separation Principle for Adversarial Attacks and Defense of Graph Neural Networks](https://arxiv.org/abs/2610.38127) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Server-Side LLM-Supervised Multi-Agent Framework for Personalized Federated Learning in Brain MRI Tumor Classification](https://doi.org/10.3390/technologies14120874) | 2026 | Technologies | — | — | Metadata verified | metadata_api |
 | [A short tour of operator learning theory: Convergence rates, statistical limits, and open questions](https://arxiv.org/abs/2603.00819) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Spectral Boundary for Independence Learnability](https://arxiv.org/abs/2610.38999) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A statistical physics framework for optimal learning](https://doi.org/10.1093/pnasnexus/pgag182) | 2026 | PNAS Nexus | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -149,6 +150,7 @@
 | [A Survey on AI for 6G: Challenges and Opportunities](https://doi.org/10.1109/ojcoms.2026.3677293) | 2026 | IEEE Open Journal of the Communications Society | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Survey on Wi-Fi Sensing Generalizability: Taxonomy, Techniques, Datasets, and Future Research Prospects](https://doi.org/10.1109/comst.2026.3670854) | 2026 | IEEE Communications Surveys &amp;amp; Tutorials | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Tensor Network Framework for Interpretable Graph Analysis of Brain Networks](https://arxiv.org/abs/2608.21368) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ATLAS-EV: an adaptive meta-learning framework for electric vehicle routing problem with time windows](https://doi.org/10.1038/s41598-026-70503-8) | 2026 | Scientific Reports | — | — | Metadata verified | metadata_api |
 | [Attribution-Guided Continual Learning for Large Language Models](https://arxiv.org/abs/2605.05285) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Unified View of Distribution Shift in Machine Learning: From Classical Foundations to Foundation Models](https://arxiv.org/abs/2611.40336) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoHebb: Self-Modifying Neural Networks that Zero-Shot Infer and Continually Learn](https://arxiv.org/abs/2610.40757) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -197,10 +199,8 @@
 | [Causal Multi-Task Demand Learning](https://arxiv.org/abs/2602.09969) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CCoMAML: Efficient Cattle Identification Using Cooperative Model-Agnostic Meta-Learning](https://doi.org/10.1109/tbiom.2026.3738547) | 2026 | IEEE Transactions on Biometrics, Behavior, and Identity Science | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [CHORD: Cross-Model Hallucination Detection via Relational Graph Discrimination](https://arxiv.org/abs/2610.38314) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [CI-Meta-RL: Cognitive Intention-Aware Meta-Reinforcement Learning for Mixed-Vehicle Platooning](https://doi.org/10.5281/zenodo.25238996) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [CIWI-CKT: Chaos-Informed Wave Interference Feature Fusion and Cross-City Knowledge Transfer for Traffic Flow Forecasting](https://arxiv.org/abs/2606.15642) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closed-loop policy optimisation for cylinder wake control via differentiable simulation](https://arxiv.org/abs/2611.27670) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closing the loop in learning with missing data](https://arxiv.org/abs/2608.09030) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Closing the Semantic-Edge Gap: Tiny Language Models for 6G Wireless Intelligence](https://arxiv.org/abs/2609.03747) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ClustRecNet: A Novel End-to-End Deep Learning Framework for Clustering Algorithm Recommendation](https://doi.org/10.1109/access.2026.3697689) | 2026 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Co-Evolving Acting and Forecasting for Language Agents](https://arxiv.org/abs/2610.20597) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [CoINA: Bridging Privacy and Performance in Multi-Domain Service Function Chain Partitioning with Communication-Native Attention](https://arxiv.org/abs/2612.14070) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

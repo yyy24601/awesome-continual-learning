@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Improving Online Reinforcement Learning via Bidirectional Behavior Prior Distillation](https://arxiv.org/abs/2609.20268) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Improving scalable oversight with co-trained monitors](https://arxiv.org/abs/2609.36049) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [In-Context Learning for Data-Driven Censored Inventory Control](https://arxiv.org/abs/2605.14840) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Independent Multi-Agent Reinforcement Learning with Counterfactual Semantic-Social World Models](https://arxiv.org/abs/2610.07704) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -41,6 +42,7 @@
 | [Lean 4 formalization of &quot;Online Optimization on Hadamard Manifolds: Curvature Independent Regret Bounds on Horospherically Convex Objectives&quot; (arXiv:2509.11236)](https://github.com/google-deepmind/formal-papers-2025/tree/main/arxiv/2509.11236) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Lean 4 formalization of &quot;Structure-Aware Online Optimization of the Age of Information with Unknown System Statistics&quot; (arXiv:2610.13142)](https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2610.13142) | 2026 | Formal Papers | — | — | Metadata verified | metadata_api |
 | [Learning Adaptive SED for heterogeneous load balancing](https://arxiv.org/abs/2609.06881) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Learning Analytics for Predicting Student Performance in Online Learning Environments](https://doi.org/10.24108/preprints-3114750) | 2026 | Unknown | — | — | Metadata verified | — |
 | [Learning and Steering in Incomplete-Information Games](https://arxiv.org/abs/2611.07589) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning a Speed-adaptive Hip Exoskeleton Control Policy Via Sim-to-real Reinforcement Learning](https://arxiv.org/abs/2609.28027) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Learning-Augmented Algorithms: Guarantees, Construction Mechanisms, and System-Level Implications](https://arxiv.org/abs/2609.04787) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -107,6 +109,7 @@
 | [Multi-Depth Temporal Fusion for Feedforward, Locally Trained Spiking Neural Networks](https://arxiv.org/abs/2609.37047) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Objective Causal Bandits: Minimal Intervention Space and Policy-Level Learning](https://arxiv.org/abs/2611.19634) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multiparametric continuous-time optimal control via Pontryagin&#x27;s Maximum Principle: explicit solutions and comparisons with discrete-time formulations](https://arxiv.org/abs/2603.16887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Multi-timescale hierarchical reinforcement learning scheduling with shutdown and discrete production level decisions under demand and price uncertainty](https://doi.org/10.1016/j.apenergy.2026.129532) | 2026 | Applied Energy | — | — | Metadata verified | metadata_api |
 | [Multi-User Dueling Bandits: A Fair Approach using Nash Social Welfare](https://arxiv.org/abs/2605.01961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Week, In-Class Deployments of Telepresence Robots With Four Homebound K-12 Students: Benefits, Challenges, and Recommendations](https://doi.org/10.1007/s10639-025-13855-4) | 2026 | Education and Information Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Nearly Linear-Time Follow-the-Perturbed-Leader for Weakly Observable Graph Bandits](https://arxiv.org/abs/2611.04307) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Online semi-supervised perception: Real-time learning without explicit feedback](https://doi.org/10.1109/cvprw.2010.5543877) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Sharp-Calibrated Bayesian Optimization](https://arxiv.org/abs/2605.10572) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Statistical Inference for Derivative-Free Constrained Stochastic Optimization](https://arxiv.org/abs/2611.31687) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Online Survival Analysis: A Bandit Approach under Cox PH Model](https://arxiv.org/abs/2604.20296) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OnlineWM: Causality-Aware Active Online Learning for Effective World Modeling](https://arxiv.org/abs/2609.23753) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [On Randomized Algorithms in Online Strategic Classification](https://arxiv.org/abs/2602.06257) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

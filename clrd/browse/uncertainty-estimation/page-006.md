@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [GroupEnsemble: Efficient Uncertainty Estimation for DETR-based Object Detection](https://doi.org/10.1109/iv66570.2026.11623972) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Hallucination Detection and Mitigation in Large Language Models](https://arxiv.org/abs/2601.09929) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hamiltonian dynamics for stochastic reconstruction in emission tomography](https://doi.org/10.1088/1361-6560/aea1d7) | 2026 | Physics in Medicine &amp;amp; Biology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Harnessing Floating Car Data, Traffic Camera Observations, and Network Flow Analysis for Traffic Volume Estimation](https://doi.org/10.1007/s44290-026-00657-x) | 2026 | Discover Civil Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [HeAD-CP: Heterophily-Aware Diffused Conformal Prediction Sets for Graph Neural Networks](https://doi.org/10.1109/mapr72750.2026.11685707) | 2026 | International Conference on Multimedia Analysis and Pattern Recognition (MAPR) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Hear Both Sides: Efficient Multi-Agent Debate via Diversity-Aware Message Retention](https://arxiv.org/abs/2603.20640) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -37,6 +40,7 @@
 | [Hybrid epistemic uncertainty modeling for open-world gas turbine fault diagnosis based on sine-focal evidential deep learning and scalable prototype learning](https://doi.org/10.1088/1361-6501/aecd11) | 2026 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
 | [Hybrid Neural World Models](https://arxiv.org/abs/2605.28317) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid Probabilistic Zonotopes for Identifiable and Refinable Predictive Uncertainty](https://arxiv.org/abs/2608.05454) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HyMFU-Net: Fuzzy Uncertainty-Aware Hybrid Feature Fusion for Multispectral Classification](https://arxiv.org/abs/2612.22376) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Hypergraph Neural Stochastic Diffusion: An SDE Framework for Uncertainty Estimation](https://arxiv.org/abs/2607.07330) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HyperMC: Multi-Fidelity Hyperparameter Tuning for Stochastic Gradient MCMC](https://arxiv.org/abs/2609.02138) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hyper-V2X: Hypernetworks for Estimating Epistemic and Aleatoric Uncertainty in Cooperative Bird&#x27;s-Eye-View Semantic Segmentation](https://doi.org/10.1109/iv66570.2026.11624043) | 2026 | IEEE Intelligent Vehicles Symposium (IV) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -67,6 +71,7 @@
 | [Information-Based Exploration via Random Features for Reinforcement Learning](https://arxiv.org/abs/2607.17981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Instance-Dependent Conformal Prediction with Temporal Adaptation for Time-Series Forecasting](https://arxiv.org/abs/2612.15806) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrated UV spectrophotometry and uncertainty-aware small-data machine learning for the development of quercetin lipid nanocarriers](https://doi.org/10.1039/d6ra09275f) | 2026 | RSC Advances | — | — | Metadata verified | metadata_api |
+| [Integrating a hydrogeological digital twin, predictive uncertainty, and multi-criteria decision analysis for long-term contaminated groundwater site management](https://doi.org/10.3389/frwa.2026.1900312) | 2026 | Frontiers in Water | — | — | Metadata verified | metadata_api |
 | [Integrating Local and Global Entropy for Uncertainty Quantification in LLMs](https://arxiv.org/abs/2606.09875) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Integrating Neural Encoders in Bayesian Generalized Linear Mixed Models for Multimodal Data](https://arxiv.org/abs/2607.04647) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intelligent Visual Inspection of Copper-Conductor and Solder-Joint Defects in PCB and PCBA Manufacturing: A Review](https://doi.org/10.3390/met16121348) | 2026 | Metals | — | — | Metadata verified | metadata_api |
@@ -199,8 +204,3 @@
 | [Model-independent constraints on generalized FLRW consistency relations with bootstrap-based symbolic regression](https://doi.org/10.1103/jy1h-5zt1) | 2026 | Physical Review D | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Modeling Doppler Shifts in Radial-Velocity Data with Deep Learning toward Earth-mass Exoplanet Detection](https://doi.org/10.1051/0004-6361/202659375) | 2026 | Astronomy &amp;amp; Astrophysics | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Modeling Local Ambiguity and Global Structure for Robust Vertebral Landmark Localization](https://doi.org/10.1145/3862739.3863210) | 2026 | ACM International Conference on Multimedia in Asia (MMAsia) | — | — | Metadata verified | metadata_api |
-| [Modelling scintillation in Fast Radio Bursts](https://arxiv.org/abs/2611.27527) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Modular Diffusion Models for Structured Visual Recognition](https://arxiv.org/abs/2606.22702) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Molecular Uncertainty Gradients: Exact Decomposition of Predictive Variance Onto Molecular Substructures](https://arxiv.org/abs/2612.01905) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [MonoQPM: Splitting Features into Concepts for Inherent Interpretability and Predictive Performance](https://arxiv.org/abs/2611.33252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Monte Carlo conformal prediction for quantifying uncertainty in radio galaxy classification under ambiguous ground truth](https://doi.org/10.1093/rasti/rzag033) | 2026 | RAS Techniques and Instruments | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

@@ -57,6 +57,7 @@
 | [A Cognitively Grounded Bayesian Framework for Misinformation Susceptibility](https://arxiv.org/abs/2605.09483) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Active Sensing for RIS-Aided Tracking and Power Control: A Hybrid Neuroevolution and Supervised Learning Approach](https://arxiv.org/abs/2607.00056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adversarial Vulnerability Transcends Computational Paradigms: Feature Engineering Provides No Defense Against Neural Adversarial Transfer](https://arxiv.org/abs/2601.21323) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Galois-Inspired Box Geometry for Ordered Semantic Relation](https://arxiv.org/abs/2612.18548) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [A Generalized Information Bottleneck Method: A Decision-Theoretic Perspective](https://doi.org/10.1587/transfun.2026tap0011) | 2026 | IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Agent-based imitation dynamics can yield efficiently compressed population-level vocabularies](https://arxiv.org/abs/2603.15903) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AI-Generated Image Detectors Exploit Global Artifacts: Evidence from Inpainting Exchange](https://arxiv.org/abs/2602.00192) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -182,6 +183,7 @@
 | [IB-Mixer: Information Bottleneck Guided Model Composition for Text-Driven Human Interaction Motion Generation](https://arxiv.org/abs/2612.12408) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [IIB-LPO: Latent Policy Optimization via Iterative Information Bottleneck](https://arxiv.org/abs/2601.05870) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Imagine Before You Draw: Visual Prompt Engineering for Image Generation](https://arxiv.org/abs/2606.04457) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [ImIBR: Inter-modal Information Bottleneck Reconstruction Framework for Robust Multimodal Learning with Incomplete Modalities](https://arxiv.org/abs/2612.18843) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [Improving the Robustness/Accuracy Tradeoff Against Adversarial Attacks Using Information Bottleneck Distillation Through Dual Teachers](https://arxiv.org/abs/2607.27737) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Incompressible quantum information](https://arxiv.org/abs/2611.28361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Indexing: the Beginning and the End](https://arxiv.org/abs/2607.22361) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Interpretability-Guided Layer Selection over Subspace Projection: SAEs as Stethoscopes, Not Scalpels, for Raw Task Vector Model Editing](https://arxiv.org/abs/2605.28649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Intrinsic Motivation in Reinforcement Learning: A Research Agenda for Adaptive Self-Organisation](https://arxiv.org/abs/2609.17325) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Introns and Templates Matter: Rethinking Linkage in GP-GOMEA](https://doi.org/10.1145/3795095.3805139) | 2026 | Proceedings of the Genetic and Evolutionary Computation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [IronMan: Information-Constrained Video-Action Learning for Robot Manipulation](https://arxiv.org/abs/2610.07961) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Is One Token All It Takes? Graph Pooling Tokens for LLM-based GraphQA](https://doi.org/10.63317/5fjja5d5fw33) | 2026 | Proceedings of the Language Resources and Evaluation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

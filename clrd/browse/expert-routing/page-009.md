@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Qwen-Scope: Turning Sparse Features into Development Tools for Large Language Models](https://arxiv.org/abs/2605.11887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [RAID: Retrieval-Augmented Anomaly Detection](https://arxiv.org/abs/2602.19611) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rainfall-dependent vector recruitment and extrinsic incubation in a chikungunya host–vector model: Thresholds, sensitivity, and computational assessment](https://doi.org/10.1016/j.array.2026.101554) | 2026 | Array | — | — | Metadata verified | metadata_api |
 | [RA-LWLM: Retrieval-Augmented In-Context Localization with Wireless Foundation Models](https://doi.org/10.1109/jstsp.2026.3753089) | 2026 | IEEE Journal of Selected Topics in Signal Processing | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [RA-MoE: Routing-Aligned Fine-Tuning for Multilingual Adaptation of Mixture-of-Experts Models](https://arxiv.org/abs/2605.28306) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RaMP: Runtime-Aware Megakernel Polymorphism for Mixture-of-Experts](https://arxiv.org/abs/2604.26039) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [Sparse, admissible and interpretable: discovery of isotropic limit surfaces with extended invariant libraries, physically gated mixtures of experts, and end-to-end structural identification](https://arxiv.org/abs/2611.15476) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse by Command: Task-Conditional Compute Skipping for Multi-Task Inference Accelerators](https://arxiv.org/abs/2607.22038) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sparse Conditional Neural Routing for Downstream-Oriented Low-Light Image Enhancement](https://doi.org/10.3390/math14244611) | 2026 | Mathematics | — | — | Metadata verified | metadata_api |
-| [Sparse Crosscoders for diffing MoEs and Dense models](https://arxiv.org/abs/2603.05805) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparse-Dense Mixture of Experts Adapter for Multi-Modal Tracking](https://arxiv.org/abs/2603.13719) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Sparse Layers are Critical to Scaling Looped Language Models](https://arxiv.org/abs/2605.09165) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

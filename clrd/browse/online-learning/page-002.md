@@ -156,7 +156,8 @@
 | [Approximate Adjoint Models for Memory and Compute-Efficient Online Learning of Hybrid Models](https://arxiv.org/abs/2611.26095) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Practical Algorithm for Feature-Rich, Non-Stationary Bandit Problems](https://arxiv.org/abs/2603.16755) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Programmer&#x27;s Guide to Cascaded Adaptive Combiners: Online Learning by Biologically Accurate Models of Multilayer Neuron Networks](https://arxiv.org/abs/2606.14146) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AP-S Net: analysis code for a multicentre machine-learning model of acute pancreatitis complicated by sepsis (v1.0.0)](https://doi.org/10.5281/zenodo.25139354) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
+| [AP-S Net: analysis code for a multicentre machine-learning model of acute pancreatitis complicated by sepsis (v1.0.0)](https://doi.org/10.5281/zenodo.25139354) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
+| [AP-S Net: analysis code for a multicentre machine-learning model of acute pancreatitis complicated by sepsis (v1.0.1)](https://doi.org/10.5281/zenodo.25139354) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Conflict | metadata_api |
 | [A Qualitative Comparative Study of Communication in Higher Distance Education](https://doi.org/10.37394/232010.2026.23.14) | 2026 | WSEAS Transactions on Advances in Engineering Education | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Qualitative Study of IT Students&#x27; Skill Development: Comparing Online and Face- to-Face Learning Environments](https://doi.org/10.13140/rg.2.2.17561.94562) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Query Is Not a Commitment: Learning to Correct Expert Answers in Online Deferral](https://arxiv.org/abs/2610.07084) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Blackwell Approachability and Gradient Equilibrium are Equivalent](https://arxiv.org/abs/2606.27315) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bounded Coupled AI Learning Dynamics in Tri-Hierarchical Drone Swarms](https://arxiv.org/abs/2603.20333) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BRAVR: An AP-Assisted Online DRL Mechanism for Interactive VR Bitrate Adaptation over Wi-Fi](https://arxiv.org/abs/2606.24389) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Bridging Natural Language and Microgrid Dynamics: A Context-Aware Simulator and Dataset](https://arxiv.org/abs/2604.05429) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

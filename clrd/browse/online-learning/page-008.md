@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Online Optimal Parameter Compensation method of High-dimensional PID Controller for Robust stability](https://arxiv.org/abs/2504.14486) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Optimization on Hadamard Manifolds: Curvature Independent Regret Bounds on Horospherically Convex Objectives](https://arxiv.org/abs/2509.11236) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online Optimization with Unknown Time-varying Parameters](https://arxiv.org/abs/2503.14898) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online-Optimized Gated Radial Basis Function Neural Network-Based Adaptive Control](https://arxiv.org/abs/2506.13168) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Online-Optimized RAG for Tool Use and Function Calling](https://arxiv.org/abs/2509.20415) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Pricing and Allocation with Demand Learning and Fulfillment Cost](https://arxiv.org/abs/2501.18049) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online Prompt Selection for Program Synthesis](https://arxiv.org/abs/2501.05247) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Online regularization of Poincaré map of storage rings with Shannon entropy](https://doi.org/10.1103/physrevaccelbeams.28.034001) | 2025 | Physical Review Accelerators and Beams | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -183,7 +188,6 @@
 | [A Personalized MOOC Learning Group and Course Recommendation Method Based on Graph Neural Network and Social Network Analysis](https://arxiv.org/abs/2410.10658) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Primal-Dual Online Learning Approach for Dynamic Pricing of Sequentially Displayed Complementary Items under Sale Constraints](https://arxiv.org/abs/2407.05793) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are LLMs Capable of Data-based Statistical and Causal Reasoning? Benchmarking Advanced Quantitative Reasoning with Data](https://arxiv.org/abs/2402.17644) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Retrospective of the Tutorial on Opportunities and Challenges of Online Deep Learning](https://doi.org/10.1007/978-3-031-74630-7_25) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Risk-Averse Just-In-Time Scheme for Learning-Based Operation of Microgrids with Coupled Electricity-Hydrogen-Ammonia under Uncertainties](https://arxiv.org/abs/2410.20485) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Simple and Adaptive Learning Rate for FTRL in Online Learning with Minimax Regret of $Θ(T^{2/3})$ and its Application to Best-of-Both-Worlds](https://arxiv.org/abs/2405.20028) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey of Offline and Online Learning-Based Algorithms for Multirotor UAVs](https://doi.org/10.3390/drones8040116) | 2024 | Drones | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -200,7 +204,3 @@
 | [Automatic design optimization of preference-based subjective evaluation with online learning in crowdsourcing environment](https://arxiv.org/abs/2403.06100) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Automatic question generation for propositional logical equivalences](https://arxiv.org/abs/2405.05513) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [AutoRAG-HP: Automatic Online Hyper-Parameter Tuning for Retrieval-Augmented Generation](https://arxiv.org/abs/2406.19251) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [AxiomVision: Accuracy-Guaranteed Adaptive Visual Model Selection for Perspective-Aware Video Analytics](https://arxiv.org/abs/2407.20124) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Balancing Forecast Accuracy and Switching Costs in Online Optimization of Energy Management Systems](https://arxiv.org/abs/2407.03368) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Balans: Multi-Armed Bandits-based Adaptive Large Neighborhood Search for Mixed-Integer Programming Problem](https://arxiv.org/abs/2412.14382) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Barriers to Welfare Maximization with No-Regret Learning](https://arxiv.org/abs/2411.01720) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

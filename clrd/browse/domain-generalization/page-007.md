@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AngioDG: Interpretable Channel-informed Feature-modulated Single-source Domain Generalization for Coronary Vessel Segmentation in X-ray Angiography](https://arxiv.org/abs/2511.17724) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Application of Whisper in Clinical Practice: the Post-Stroke Speech Assessment during a Naming Task](https://arxiv.org/abs/2507.17326) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Approaching Domain Generalization with Embeddings for Robust Discrimination and Recognition of RF Communication Signals](https://arxiv.org/abs/2510.23186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Practical Synthesis of Detecting AI-Generated Textual, Visual, and Audio Content](https://arxiv.org/abs/2504.02898) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Are Domain Generalization Benchmarks with Accuracy on the Line Misspecified?](https://arxiv.org/abs/2504.00186) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Sensor Agnostic Domain Generalization Framework for Leveraging Geospatial Foundation Models: Enhancing Semantic Segmentation viaSynergistic Pseudo-Labeling and Generative Learning](https://arxiv.org/abs/2505.01558) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [FreeVPS: Repurposing Training-Free SAM2 for Generalizable Video Polyp Segmentation](https://arxiv.org/abs/2508.19705) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FreqGRL: Suppressing Low-Frequency Bias and Mining High-Frequency Knowledge for Cross-Domain Few-Shot Learning](https://arxiv.org/abs/2511.06648) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FRIEREN: Federated Learning with Vision-Language Regularization for Segmentation](https://arxiv.org/abs/2510.02114) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FrogDogNet: Fourier frequency Retained visual prompt Output Guidance for Domain Generalization of CLIP in Remote Sensing](https://arxiv.org/abs/2504.16433) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Attribution to Action: Jointly ALIGNing Predictions and Explanations](https://arxiv.org/abs/2511.06944) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Black Hole to Galaxy: Neural Operator: Framework for Accretion and Feedback Dynamics](https://arxiv.org/abs/2512.01576) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

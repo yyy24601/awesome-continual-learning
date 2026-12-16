@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [On the Convergence of Adam-Type Algorithm for Bilevel Optimization under Unbounded Smoothness](https://arxiv.org/abs/2503.03908) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On the Performance of Unmanned Aerial Vehicles with MIMO VLC](https://doi.org/10.1109/icc52391.2025.11161036) | 2025 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [OntoTune: Ontology-Driven Learning for Query Optimization with Convolutional Models](https://arxiv.org/abs/2511.06780) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [On Tractability, Complexity, and Mixed-Integer Convex Programming Representability of Distributionally Favorable Optimization](https://doi.org/10.1007/s10107-025-02299-w) | 2025 | Mathematical Programming | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [OpenCML: End-to-End Framework of Open-world Machine Learning to Learn Unknown Classes Incrementally](https://arxiv.org/abs/2511.19491) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Opioid Named Entity Recognition (ONER-2025) from Reddit](https://arxiv.org/abs/2504.00027) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Opt-ICL at LeWiDi-2025: Maximizing In-Context Signal from Rater Examples via Meta-Learning](https://arxiv.org/abs/2510.07105) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimal treatment regimes for the net benefit of a treatment](https://arxiv.org/abs/2503.22580) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimization as a Dynamical System: Generative Schedules from Latent ODEs](https://arxiv.org/abs/2509.23052) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimizing Mastery Learning by Fast-Forwarding Over-Practice Steps](https://arxiv.org/abs/2506.17577) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Optimizing Value of Learning in Task-Oriented Federated Meta-Learning Systems](https://doi.org/10.1109/icc52391.2025.11161276) | 2025 | ICC  - IEEE International Conference on Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Overlap-aware meta-learning attention to enhance hypergraph neural networks for node classification](https://arxiv.org/abs/2503.07961) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Parallel Momentum Methods Under Biased Gradient Estimations](https://doi.org/10.1109/tcns.2025.3527255) | 2025 | IEEE Transactions on Control of Network Systems | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Pedestrian crossing decisions can be explained by bounded optimal decision-making under noisy visual perception](https://doi.org/10.1016/j.trc.2024.104963) | 2025 | Transportation Research Part C: Emerging Technologies | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Pediatric Pneumonia Detection from Chest X-Rays:A Comparative Study of Transfer Learning and Custom CNNs](https://arxiv.org/abs/2601.00837) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Federated Learning via Learning Dynamic Graphs](https://arxiv.org/abs/2503.05474) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Personalized Multi-Interest Modeling for Cross-Domain Recommendation to Cold-Start Users](https://doi.org/10.1109/icde65448.2025.00305) | 2025 | IEEE 41st International Conference on Data Engineering (ICDE) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
@@ -190,17 +204,3 @@
 | [Data-Driven Performance Guarantees for Classical and Learned Optimizers](https://arxiv.org/abs/2404.13831) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Data-Efficient and Robust Task Selection for Meta-Learning](https://arxiv.org/abs/2405.07083) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decentralised Traffic Incident Detection via Network Lasso](https://arxiv.org/abs/2402.18167) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decentralized Multimedia Data Sharing in IoV: A Learning-based Equilibrium of Supply and Demand](https://doi.org/10.1109/tvt.2023.3322270) | 2024 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Deep self-supervised learning with visualisation for automatic gesture recognition](https://arxiv.org/abs/2406.12440) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Deep Transductive Outlier Detection](https://arxiv.org/abs/2404.03495) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dental Severity Assessment through Few-shot Learning and SBERT Fine-tuning](https://arxiv.org/abs/2402.15755) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Diabetic Retinopathy Detection Using Quantum Transfer Learning](https://arxiv.org/abs/2405.01734) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Digital Twin Assisted Intelligent Network Management for Vehicular Applications](https://doi.org/10.1109/mwc.013.2300441) | 2024 | IEEE Wireless Communications | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [DIPPER: Direct Preference Optimization to Accelerate Primitive-Enabled Hierarchical Reinforcement Learning](https://arxiv.org/abs/2406.10892) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Discovering Minimal Reinforcement Learning Environments](https://arxiv.org/abs/2406.12589) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distilling Symbolic Priors for Concept Learning into Neural Networks](https://arxiv.org/abs/2402.07035) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Distributed Estimation by Two Agents with Different Feature Spaces](https://doi.org/10.23919/acc60939.2024.10644868) | 2024 | American Control Conference (ACC) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Does In-Context Learning Really Learn? Rethinking How Large Language Models Respond and Solve Tasks via In-Context Learning](https://arxiv.org/abs/2404.07546) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Domain Generalization through Meta-Learning: A Survey](https://doi.org/10.1007/s10462-024-10922-z) | 2024 | Artificial Intelligence Review | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Dual Dynamic Threshold Adjustment Strategy for Deep Metric Learning](https://arxiv.org/abs/2404.19282) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Dyadic Interaction Modeling for Social Behavior Generation](https://arxiv.org/abs/2403.09069) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

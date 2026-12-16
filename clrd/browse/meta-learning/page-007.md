@@ -4,6 +4,20 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Zero-Flow Two-Sample Tests](https://arxiv.org/abs/2607.21542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [AbideGym: Turning Static RL Worlds into Adaptive Challenges](https://arxiv.org/abs/2509.21234) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Accelerating Parameter Initialization in Quantum Chemical Simulations via LSTM-FC-VQE](https://doi.org/10.1109/access.2025.3628966) | 2025 | IEEE Access | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Accessible Gesture-Driven Augmented Reality Interaction System](https://arxiv.org/abs/2506.15189) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Chain-of-Thought Subspace Meta-Learning for Few-shot Image Captioning with Large Vision and Language Models](https://arxiv.org/abs/2502.13942) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Achieving Fair Skin Lesion Detection through Skin Tone Normalization and Channel Pruning](https://arxiv.org/abs/2509.22712) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comprehensive Review of AI Agents: Transforming Possibilities in Technology and Beyond](https://arxiv.org/abs/2508.11957) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comprehensive Survey of Mixture-of-Experts: Algorithms, Theory, and Applications](https://arxiv.org/abs/2503.07137) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Comprehensive Survey on Machine Learning Driven Material Defect Detection](https://doi.org/10.1145/3730576) | 2025 | CSUR | — | — | Metadata verified | metadata_api |
+| [A Comprehensive Survey on Self-Supervised Learning for Recommendation](https://doi.org/10.1145/3746280) | 2025 | CSUR | — | — | Metadata verified | metadata_api |
+| [A Contrastive Learning-Guided Confident Meta-learning for Zero Shot Anomaly Detection](https://arxiv.org/abs/2508.17827) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Acquiring and Adapting Priors for Novel Tasks via Neural Meta-Architectures](https://arxiv.org/abs/2507.10446) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Action-Dynamics Modeling and Cross-Temporal Interaction for Online Action Understanding](https://arxiv.org/abs/2510.10682) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Adapting to the Unknown: Robust Meta-Learning for Zero-Shot Financial Time Series Forecasting](https://arxiv.org/abs/2504.09664) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive 3D Gaussian Splatting Video Streaming: Visual Saliency-Aware Tiling and Meta-Learning-Based Bitrate Adaptation](https://arxiv.org/abs/2507.14454) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Clipping for Privacy-Preserving Few-Shot Learning: Enhancing Generalization with Limited Data](https://arxiv.org/abs/2503.22749) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Federated Few-Shot Rare-Disease Diagnosis with Energy-Aware Secure Aggregation](https://arxiv.org/abs/2510.00976) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -190,17 +204,3 @@
 | [Fit Pixels, Get Labels: Meta-learned Implicit Networks for Image Segmentation](https://doi.org/10.1007/978-3-032-04947-6_19) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Flow to Learn: Flow Matching on Neural Network Parameters](https://arxiv.org/abs/2503.19371) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Fodor and Pylyshyn&#x27;s Legacy: Still No Human-like Systematic Compositionality in Neural Networks](https://arxiv.org/abs/2506.01820) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FOGNITE: Federated Learning-Enhanced Fog-Cloud Architecture](https://arxiv.org/abs/2507.16668) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Forecasting Technological Directions in Wireless Networks and Mobile Computing via AutoML Framework](https://doi.org/10.1109/mecom67453.2025.11439456) | 2025 | IEEE Middle East Conference on Communications and Networking (MECOM) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [From Abstraction to Reality: DARPA&#x27;s Vision for Robust Sim-to-Real Autonomy](https://doi.org/10.1002/aaai.70015) | 2025 | AI Magazine | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [From Black-Box Tuning to Guided Optimization via Hyperparameters Interaction Analysis](https://doi.org/10.1109/ictai66417.2025.00056) | 2025 | IEEE 37th International Conference on Tools with Artificial Intelligence (ICTAI) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [From Data to Decision: A Multi-Stage Framework for Class Imbalance Mitigation in Optical Network Failure Analysis](https://doi.org/10.1364/jocn.576774) | 2025 | Journal of Optical Communications and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [From Detection to Discovery: A Closed-Loop Approach for Simultaneous and Continuous Medical Knowledge Expansion and Depression Detection on Social Media](https://arxiv.org/abs/2510.23626) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Few-Label to Zero-Label: An Approach for Cross-System Log-Based Anomaly Detection with Meta-Learning](https://doi.org/10.1145/3696630.3728519) | 2025 | Proceedings of the 33rd ACM International Conference on the Foundations of Software Engineering | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [From Grunts to Lexicons: Emergent Language from Cooperative Foraging](https://arxiv.org/abs/2505.12872) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From Physics to Machine Learning and Back: Part II - Learning and Observational Bias in PHM](https://arxiv.org/abs/2509.21207) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FSPO: Few-Shot Optimization of Synthetic Preferences Personalizes to Real Users](https://arxiv.org/abs/2502.19312) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FusionLog: Cross-System Log-based Anomaly Detection via Fusion of General and Proprietary Knowledge](https://arxiv.org/abs/2511.05878) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Future-Proofing Programmers: Optimal Knowledge Tracing for AI-Assisted Personalized Education](https://arxiv.org/abs/2509.23996) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gaussian Process Assisted Meta-learning for Image Classification and Object Detection Models](https://arxiv.org/abs/2512.20021) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Gene finding revisited: improved robustness through structured decoding from learned embeddings](https://arxiv.org/abs/2505.03377) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

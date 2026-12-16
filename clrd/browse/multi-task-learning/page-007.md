@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [VinDr-CXR-VQA: A Visual Question Answering Dataset for Explainable Chest X-Ray Analysis with Multi-Task Learning](https://arxiv.org/abs/2511.00504) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VISAT: Benchmarking Adversarial and Distribution Shift Robustness in Traffic Sign Recognition with Visual Attributes](https://arxiv.org/abs/2510.26833) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Weakly Supervised Multimodal Temporal Forgery Localization via Multitask Learning](https://arxiv.org/abs/2508.02179) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [WeakSupCon: Weakly Supervised Contrastive Learning for Encoder Pre-training](https://arxiv.org/abs/2503.04165) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [GMP-TL: Gender-augmented Multi-scale Pseudo-label Enhanced Transfer Learning for Speech Emotion Recognition](https://arxiv.org/abs/2405.02151) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GR-2: A Generative Video-Language-Action Model with Web-Scale Knowledge for Robot Manipulation](https://arxiv.org/abs/2410.06158) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [GradCraft: Elevating Multi-task Recommendations through Holistic Gradient Crafting](https://doi.org/10.1145/3637528.3671585) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Granite-Function Calling Model: Introducing Function Calling Abilities via Multi-task Learning of Granular Tasks](https://arxiv.org/abs/2407.00121) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

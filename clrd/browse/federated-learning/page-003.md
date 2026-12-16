@@ -169,6 +169,7 @@
 | [ASA: Adaptive Smart Agent Federated Learning via Device-Aware Clustering for Heterogeneous IoT](https://arxiv.org/abs/2602.14391) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Second Opinion for Every Label: Federated Learning under Client-Specific Label Noise](https://arxiv.org/abs/2611.40390) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Secure and Private Distributed Bayesian Federated Learning Design](https://arxiv.org/abs/2602.20003) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Server-Side LLM-Supervised Multi-Agent Framework for Personalized Federated Learning in Brain MRI Tumor Classification](https://doi.org/10.3390/technologies14120874) | 2026 | Technologies | — | — | Metadata verified | metadata_api |
 | [AS-FedBridge: Pseudo-Spike Bridge Distillation for Heterogeneous ANN-SNN Federated Learning](https://arxiv.org/abs/2608.03324) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Simulated Federated Analysis of MS-Induced Brain Lesions](https://doi.org/10.1109/cbms69103.2026.00235) | 2026 | IEEE 39th International Symposium on Computer-Based Medical Systems (CBMS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Asking the Crowd the Right Question: Bias-Cancelling Weights for Federated Learning](https://arxiv.org/abs/2610.04671) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Automating aggregation strategy selection in federated learning](https://arxiv.org/abs/2604.08056) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Autonomous Collaborative Learning Among an Ensemble of Tsetlin Machines with Consensus-Based Inference](https://arxiv.org/abs/2607.20124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Autonomous CSI Prediction Framework for O-RAN-Enabled 5G mmWave Vehicular Networks](https://doi.org/10.1109/tvt.2026.3718162) | 2026 | IEEE Transactions on Vehicular Technology | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Autonomous Cyber Defense in Connected Vehicles: A Multi-Agent Approach to V2X Security](https://arxiv.org/abs/2608.19135) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

@@ -4,6 +4,11 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Representation Learning via Composite Subspace Flow Matching](https://arxiv.org/abs/2610.32256) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Reprogramming Vision-Language Models via Structured Prompt Reparameterization](https://arxiv.org/abs/2609.36680) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Prototype-based Similarity Learning for Few-Shot Object Detection](https://arxiv.org/abs/2606.23069) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Side-Channel Analysis: Automated Discovery and Analysis of Side-Channel Leakage with LLM-Assisted Agents](https://arxiv.org/abs/2605.17406) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Rethinking Sparse-View 3D Gaussian Splatting: A Few-Shot Learning Perspective on Overfitting Prevention](https://arxiv.org/abs/2610.25887) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Test-Time Training: Tilting The Latent Distribution For Few-Shot Source-Free Adaptation](https://arxiv.org/abs/2602.02633) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking the Good Enough Embedding for Easy Few-Shot Learning](https://arxiv.org/abs/2605.14145) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rethinking Token-Level Policy Optimization for Multimodal Chain-of-Thought](https://arxiv.org/abs/2603.22847) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -32,6 +37,7 @@
 | [Source Code for “Self-Supervised Learning for Synthetic Aperture Radar Image Classification Assisted by Semantic Information from Unpaired Optical Imagery”](https://doi.org/10.57760/sciencedb.j00240.000bb) | 2026 | ScienceDB | — | — | Metadata verified | metadata_api |
 | [Spacecraft Classification Dataset](https://doi.org/10.57760/sciencedb.01e1i) | 2026 | ScienceDB | — | — | Metadata verified | metadata_api |
 | [SpurAudio: A Benchmark for Studying Shortcut Learning in Few-Shot Audio Classification](https://arxiv.org/abs/2605.13672) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Supervised contrastive representation learning for few-shot classification of marine species](https://doi.org/10.1016/j.ecoinf.2026.104192) | 2026 | Ecological Informatics | — | — | Metadata verified | metadata_api |
 | [Support-set weighted prototype few-shot learning predicts fermentation state and volatile compounds in strong-flavor baijiu Zaopei](https://doi.org/10.1016/j.foodres.2026.121387) | 2026 | Food Research International | — | — | Metadata verified | metadata_api |
 | [Survey on Remote Sensing Scene Classification: From Traditional Methods to Large Generative AI Models](https://doi.org/10.1007/s44443-026-00694-7) | 2026 | Journal of King Saud University Computer and Information Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Task Complexity Matters: An Empirical Study of Reasoning in LLMs for Sentiment Analysis](https://doi.org/10.1007/978-981-92-1468-6_18) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Dynamic Context-Aware Prompt Recommendation for Domain-Specific AI Applications](https://arxiv.org/abs/2506.20815) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EEG-D3: A Solution to the Hidden Overfitting Problem of Deep Learning Models](https://arxiv.org/abs/2512.13806) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EEG-GPT: Exploring Capabilities of Large Language Models for EEG Classification and Interpretation](https://doi.org/10.1109/ner61569.2025.11589079) | 2025 | 12th International IEEE/EMBS Conference on Neural Engineering (NER) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Effects of Structural Allocation of Geometric Task Diversity in Linear Meta-Learning Models](https://arxiv.org/abs/2509.18349) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient and Reliable Vector Similarity Search Using Asymmetric Encoding with NAND-Flash for Many-Class Few-Shot Learning](https://doi.org/10.1145/3658617.3697574) | 2025 | Proceedings of the 30th Asia and South Pacific Design Automation Conference | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Detection of Intermittent Job Failures Using Few-Shot Learning](https://doi.org/10.1109/icsme64153.2025.00064) | 2025 | IEEE International Conference on Software Maintenance and Evolution (ICSME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Few-Shot Learning in Remote Sensing: Fusing Vision and Vision-Language Models](https://doi.org/10.1002/ail2.70010) | 2025 | Applied AI Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [Efficient Few-Shot Medical Image Analysis via Hierarchical Contrastive Vision-Language Learning](https://arxiv.org/abs/2501.09294) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Efficient Masked Attention Transformer for Few-Shot Classification and Segmentation](https://doi.org/10.1007/978-3-032-12840-9_18) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

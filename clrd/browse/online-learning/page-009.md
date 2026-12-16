@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [AxiomVision: Accuracy-Guaranteed Adaptive Visual Model Selection for Perspective-Aware Video Analytics](https://arxiv.org/abs/2407.20124) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Balancing Forecast Accuracy and Switching Costs in Online Optimization of Energy Management Systems](https://arxiv.org/abs/2407.03368) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Balans: Multi-Armed Bandits-based Adaptive Large Neighborhood Search for Mixed-Integer Programming Problem](https://arxiv.org/abs/2412.14382) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Barriers to Welfare Maximization with No-Regret Learning](https://arxiv.org/abs/2411.01720) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [BayesCNS: A Unified Bayesian Approach to Address Cold Start and Non-Stationarity in Search Systems at Scale](https://arxiv.org/abs/2410.02126) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Bayesian Collaborative Bandits with Thompson Sampling for Improved Outreach in Maternal Health Program](https://arxiv.org/abs/2410.21405) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Best-of-Both-Worlds Policy Optimization for CMDPs with Bandit Feedback](https://arxiv.org/abs/2410.02269) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [No-Regret M${}^{\natural}$-Concave Function Maximization: Stochastic Bandit Algorithms and Hardness of Adversarial Full-Information Setting](https://arxiv.org/abs/2405.12439) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Numerical solution of a PDE arising from prediction with expert advice](https://doi.org/10.1017/s0956792525000075) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Occam&#x27;s Razor in Residential PV-Battery Systems: Theoretical Interpretation, Practical Implications, and Possible Improvements](https://arxiv.org/abs/2411.18876) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [ODEStream: A Buffer-Free Online Learning Framework with ODE-based Adaptor for Streaming Time Series Forecasting](https://arxiv.org/abs/2411.07413) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OffLight: An Offline Multi-Agent Reinforcement Learning Framework for Traffic Signal Control](https://arxiv.org/abs/2411.06601) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OML-AD: Online Machine Learning for Anomaly Detection in Time Series Data](https://arxiv.org/abs/2409.09742) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [OMLog: Online Log Anomaly Detection for Evolving System with Meta-learning](https://arxiv.org/abs/2410.16612) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

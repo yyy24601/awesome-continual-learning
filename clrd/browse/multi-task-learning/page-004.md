@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Response-free item difficulty modelling for multiple-choice items with fine-tuned transformers: Component-wise representation and multi-task learning](https://arxiv.org/abs/2605.16991) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RF-Based Macronutrient Estimation in Liquid Foods via Composition-Aware Multi-Task Learning](https://arxiv.org/abs/2611.19052) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Multi-Source Covid-19 Detection in CT Images](https://arxiv.org/abs/2604.03320) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Robust Multi-Task Learning for Principal Component Analysis](https://arxiv.org/abs/2609.20733) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [DG-STMTL: A Novel Graph Convolutional Network for Multi-Task Spatio-Temporal Traffic Forecasting](https://arxiv.org/abs/2504.07822) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [DiagrammaticLearning: A Graphical Language for Compositional Training Regimes](https://arxiv.org/abs/2501.01515) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Diffeomorphic Temporal Alignment Nets for Time-series Joint Alignment and Averaging](https://arxiv.org/abs/2502.06591) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Difficulty-Controllable Cloze Question Distractor Generation](https://arxiv.org/abs/2511.01526) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

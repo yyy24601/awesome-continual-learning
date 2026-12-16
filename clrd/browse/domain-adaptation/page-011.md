@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [HASD: Hierarchical Adaption for pathology Slide-level Domain-shift](https://arxiv.org/abs/2506.23673) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HAWK: A Hierarchical Workflow Framework for Multi-Agent Collaboration](https://arxiv.org/abs/2507.04067) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [HEAL: Learning-Free Source Free Unsupervised Domain Adaptation for Cross-Modality Medical Image Segmentation](https://arxiv.org/abs/2511.17958) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Health Prognostics in Multi-sensor Systems Based on Multivariate Functional Data Analysis](https://arxiv.org/abs/2503.07854) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [HEDN: A Hard-Easy Dual Network with Source Reliability Assessment for Cross-Subject EEG Emotion Recognition](https://doi.org/10.1109/jbhi.2026.3708734) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Heterogeneous-Modal Unsupervised Domain Adaptation via Latent Space Bridging](https://arxiv.org/abs/2506.15971) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [MVTD: A Benchmark Dataset for Maritime Visual Object Tracking](https://arxiv.org/abs/2506.02866) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MVT: Mask-Grounded Vision-Language Models for Taxonomy-Aligned Land-Cover Tagging](https://arxiv.org/abs/2509.18693) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Navigating through the hidden embedding space: steering LLMs to improve mental health assessment](https://arxiv.org/abs/2510.16373) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Nested Graph Pseudo-Label Refinement for Noisy Label Domain Adaptation Learning](https://arxiv.org/abs/2508.00716) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Neural Kalman Filters for Acoustic Echo Cancellation](https://doi.org/10.1109/msp.2024.3449557) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [NeuroADDA: Active Discriminative Domain Adaptation in Connectomic](https://arxiv.org/abs/2503.06196) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

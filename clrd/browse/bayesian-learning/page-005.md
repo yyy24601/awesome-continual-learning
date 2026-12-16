@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [False Discovery Rate Control via Bayesian Mirror Statistic](https://arxiv.org/abs/2510.00875) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast adaptation to student cognitive states: A confidence-aware meta-learning framework for intelligent tutoring systems](https://doi.org/10.1177/18724981251399734) | 2025 | Intelligent Decision Technologies | — | — | Metadata verified | metadata_api |
+| [Fast Bayesian Updates via Harmonic Representations](https://arxiv.org/abs/2511.06978) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Fast Variational Bayes for Large Spatial Data](https://arxiv.org/abs/2507.12251) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Feature Extraction and Abnormal Pattern Recognition Technology for Fault Diagnosis of Electrical Automation Systems](https://doi.org/10.1109/ai3e69313.2025.00103) | 2025 | International Conference on Artificial Intelligence, Electrical and Electronic Engineering (AI3E) | — | — | Metadata verified | metadata_api |
+| [Feature Preserving Shrinkage on Bayesian Neural Networks via the R2D2 Prior](https://arxiv.org/abs/2505.18280) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Variational Inference for Bayesian Mixture Models](https://arxiv.org/abs/2502.12684) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FlowVAT: Normalizing Flow Variational Inference with Affine-Invariant Tempering](https://arxiv.org/abs/2505.10466) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Frequentist Asymptotics of Variational Laplace](https://arxiv.org/abs/2507.17697) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -198,9 +204,3 @@
 | [Towards trustworthy AI in radiotherapy: a comprehensive review of uncertainty-aware techniques](https://doi.org/10.1088/1361-6560/ae2a9f) | 2025 | Physics in Medicine and Biology | — | — | Metadata verified | metadata_api |
 | [Towards understanding Accelerated Stein Variational Gradient Flow -- Analysis of Generalized Bilinear Kernels for Gaussian target distributions](https://arxiv.org/abs/2509.04008) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Training Latent Diffusion Models with Interacting Particle Algorithms](https://arxiv.org/abs/2505.12412) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transformers can do Bayesian Clustering](https://arxiv.org/abs/2510.24318) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Transforming Traditional Neural Networks into Neuromorphic Quantum-Cognitive Models: A Tutorial with Applications](https://arxiv.org/abs/2503.07681) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tubular Riemannian Laplace Approximations for Bayesian Neural Networks](https://arxiv.org/abs/2512.24381) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
-| [U-GIFT: Uncertainty-Guided Firewall for Toxic Speech in Few-Shot Scenario](https://arxiv.org/abs/2501.00907) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Ultrasonic Medical Tissue Imaging Using Probabilistic Inversion: Leveraging Variational Inference for Speed Reconstruction and Uncertainty Quantification](https://arxiv.org/abs/2501.07348) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Unbiased Stochastic Optimization for Gaussian Processes on Finite Dimensional RKHS](https://arxiv.org/abs/2508.20588) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

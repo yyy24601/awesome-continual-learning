@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Split Federated Learning for Low-Altitude Wireless Networks: Joint Sensing, Communication, Computation, and Control Co-design](https://arxiv.org/abs/2504.01443) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stackelberg Game Based Performance Optimization in Digital Twin Assisted Federated Learning over NOMA Networks](https://arxiv.org/abs/2501.01584) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Standing Firm in 5G: A Single-Round, Dropout-Resilient Secure Aggregation for Federated Learning](https://doi.org/10.1145/3734477.3734719) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [STHFL: Spatio-Temporal Heterogeneous Federated Learning](https://arxiv.org/abs/2501.05775) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Stratify: Rethinking Federated Learning for Non-IID Data through Balanced Sampling](https://arxiv.org/abs/2504.13462) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [SVAFD: A Secure and Verifiable Co-Aggregation Protocol for Federated Distillation](https://arxiv.org/abs/2505.13319) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [S-VOTE: Similarity-based Voting for Client Selection in Decentralized Federated Learning](https://arxiv.org/abs/2501.19279) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Switch-Based Multi-Part Neural Network](https://arxiv.org/abs/2504.18241) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Sybil-based Virtual Data Poisoning Attacks in Federated Learning](https://arxiv.org/abs/2505.09983) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synergizing AI and Digital Twins for Next-Generation Network Optimization, Forecasting, and Security](https://arxiv.org/abs/2503.06302) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Synesthesia of Machines (SoM)-Aided FDD Precoding with Sensing Heterogeneity: A Vertical Federated Learning Approach](https://arxiv.org/abs/2501.10941) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -196,11 +204,3 @@
 | [FedDAT: An Approach for Foundation Model Finetuning in Multi-Modal Heterogeneous Federated Learning](https://arxiv.org/abs/2308.12305) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Class-Incremental Learning with Prompting](https://arxiv.org/abs/2310.08948) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Learning of Large Language Models with Parameter-Efficient Prompt Tuning and Adaptive Optimization](https://arxiv.org/abs/2310.15080) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Prompting and Chain-of-Thought Reasoning for Improving LLMs Answering](https://arxiv.org/abs/2304.13911) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Federated Prompt Learning for Weather Foundation Models on Devices](https://arxiv.org/abs/2305.14244) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FederatedScope-LLM: A Comprehensive Package for Fine-tuning Large Language Models in Federated Learning](https://arxiv.org/abs/2309.00363) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedSplitX: Federated Split Learning for Computationally-Constrained Heterogeneous Clients](https://arxiv.org/abs/2310.14579) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FiNER-ORD: Financial Named Entity Recognition Open Research Dataset](https://arxiv.org/abs/2302.11157) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinGPT: Instruction Tuning Benchmark for Open-Source Large Language Models in Financial Datasets](https://arxiv.org/abs/2310.04793) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FinRED: A Dataset for Relation Extraction in Financial Domain](https://arxiv.org/abs/2306.03736) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [From frequency-dependent models to frequency-independent enriched continua for mechanical metamaterials](https://arxiv.org/abs/2309.09219) | 2023 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

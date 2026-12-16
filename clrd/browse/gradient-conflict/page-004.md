@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Lyapunov Stability of Stochastic Vector Optimization: Theory and Numerical Implementation](https://doi.org/10.1007/s10957-026-03171-3) | 2026 | Journal of Optimization Theory and Applications | — | — | Metadata verified | metadata_api |
 | [Machine-Learning-Assisted Geometry Optimization of Variable-Speed Scroll Compressors with Vapor Injection for Low-GWP Refrigerants](https://doi.org/10.5703/1288284318868) | 2026 | Purdue e-Pubs (Purdue University System) | — | — | Metadata verified | metadata_api |
 | [Machine Learning-Driven Prediction and Multi-objective Optimization of Mechanical Behaviour in Flax Fiber Reinforced Aluminium 6082 Natural Fiber Metal Laminates](https://doi.org/10.1007/s40033-026-01101-1) | 2026 | Journal of The Institution of Engineers (India) Series D | — | — | Metadata verified | metadata_api |
 | [Machine Learning for optimizing the parameters of DFB laser under generation of short pulses](https://doi.org/10.1088/1402-4896/aecd2d) | 2026 | Physica Scripta | — | — | Metadata verified | metadata_api |
@@ -203,4 +204,3 @@
 | [Retrieve, Schedule, Reflect: LLM Agents for Chip QoR Optimization](https://arxiv.org/abs/2603.13767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reward-Estimated Hypergradient for Bilevel Reinforcement Learning with Black-Box Follower](https://arxiv.org/abs/2611.11998) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Reward Lightning: Fast Video Generation via Homologous Preference Distillation](https://arxiv.org/abs/2607.03960) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Rigorous modelling and multi-objective optimization for hybrid absorption-adsorption separation process of CH4/C2H6 using ZIF-8/iso-hexadecane slurry](https://doi.org/10.1016/j.gce.2025.07.002) | 2026 | Green Chemical Engineering | — | — | Metadata verified | metadata_api |

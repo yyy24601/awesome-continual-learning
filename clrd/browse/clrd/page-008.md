@@ -4,8 +4,6 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
-| [Rehearsal revealed: The limits and merits of revisiting samples in continual learning](https://openaccess.thecvf.com/content/ICCV2021/html/Verwimp_Rehearsal_Revealed_The_Limits_and_Merits_of_Revisiting_Samples_in_ICCV_2021_paper.html) | 2021 | ICCV | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
-| [Representational continuity for unsupervised continual learning](https://arxiv.org/abs/2110.06976) | 2021 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [RMM: Reinforced Memory Management for Class-Incremental Learning](https://proceedings.neurips.cc/paper_files/paper/2021/hash/1cbcaa5abbb6b70f378a3a03d0c26386-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Self-Promoted Prototype Refinement for Few-Shot Class-Incremental Learning](https://openaccess.thecvf.com/content/CVPR2021/html/Zhu_Self-Promoted_Prototype_Refinement_for_Few-Shot_Class-Incremental_Learning_CVPR_2021_paper.html) | 2021 | CVPR | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Self-Supervised GANs with Label Augmentation](https://proceedings.neurips.cc/paper_files/paper/2021/hash/6cb5da3513bd26085ee3fad631ebb37a-Abstract.html) | 2021 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -75,7 +73,7 @@
 | [Dreaming to Distill: Data-free Knowledge Transfer via DeepInversion](https://arxiv.org/abs/1912.08795) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Eec: Learning to encode and regenerate images for continual learning](https://arxiv.org/abs/2101.04904) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
 | [Efficient continual learning with modular networks and task-driven priors](https://arxiv.org/abs/2012.12631) | 2020 | ICLR | A | A&#42; | Metadata verified | curated_label |
-| [ERNIE 2.0: A Continual Pre-Training Framework for Language Understanding](https://doi.org/10.1609/aaai.v34i05.6428) | 2020 | AAAI | A | A&#42; | Metadata verified | curated_label |
+| [ERNIE 2.0: A Continual Pre-Training Framework for Language Understanding](https://doi.org/10.1609/aaai.v34i05.6428) | 2020 | AAAI | A | A&#42; | Metadata verified | metadata_api |
 | [Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2004.10956) | 2020 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Firefly Neural Architecture Descent: a General Approach for Growing Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2020/hash/fdbe012e2e11314b96402b32c0df26b7-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Gan memory with no forgetting](https://proceedings.neurips.cc/paper_files/paper/2020/hash/bf201d5407a6509fa536afc4b380577e-Abstract.html) | 2020 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
@@ -204,3 +202,5 @@
 | [Task-Free Continual Learning](https://arxiv.org/abs/1812.03596) | 2019 | CVPR | A | A&#42; | Metadata verified | curated_label |
 | [Uncertainty-based continual learning with adaptive regularization](https://proceedings.neurips.cc/paper_files/paper/2019/hash/2c3ddf4bf13852db711dd1901fb517fa-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
 | [Visualizing the PHATE of Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2019/hash/b4d168b48157c623fbd095b4a565b5bb-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Metadata verified | official_proceedings_exact_title_year |
+| [Adaptive Deep Models for Incremental Learning: Considering Capacity Scalability and Sustainability](http://www.lamda.nju.edu.cn/yangy/KDD19.pdf) | 2019 | KDD | — | A&#42; | Candidate | curated_label |
+| [A Meta-MDP Approach to Exploration for Lifelong Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2019/hash/c1b70d965ca504aa751ddb62ad69c63f-Abstract.html) | 2019 | NeurIPS | A | A&#42; | Candidate | official_proceedings_exact_title_year |

@@ -4,6 +4,15 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [When Does Text Inform? Benchmarking Information-Theoretic Metrics for Multimodal Time-Series Forecasting](https://arxiv.org/abs/2609.11282) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Do Multi-Agent Systems Help? An Information Bottleneck Perspective](https://arxiv.org/abs/2607.16133) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Efficient Communication Explains Convexity](https://arxiv.org/abs/2602.02821) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [When Reasoning Hurts Legal Drafting: The Verbalization Bottleneck in Patent Claim Generation](https://arxiv.org/abs/2607.10480) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching](https://arxiv.org/abs/2612.05187) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
+| [Why Self-Supervised Encoders Want to Be Normal](https://arxiv.org/abs/2604.27743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [XFACTORS: Disentangled Information Bottleneck via Contrastive Supervision](https://arxiv.org/abs/2601.21688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Your Probabilistic JEPA Is Secretly a Hidden Markov Model: A State-Space Interpretation of Joint-Embedding Predictive Learning](https://arxiv.org/abs/2608.13621) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Zero-Shot Skeleton-Based Action Anticipation](https://arxiv.org/abs/2608.14243) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Cross-Modal Rumor Detection Scheme via Contrastive Learning by Exploring Text and Image internal Correlations](https://arxiv.org/abs/2508.11141) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Ensemble Aggregation for Actor-Critics](https://arxiv.org/abs/2507.23501) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Adaptive Redundancy Regulation for Balanced Multimodal Information Refinement](https://arxiv.org/abs/2511.13755) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [Toward Robust Signed Graph Learning through Joint Input-Target Denoising](https://arxiv.org/abs/2510.22513) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Comprehensive Information-theoretic Multi-view Learning](https://arxiv.org/abs/2509.02084) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Efficient VLMs: Information-Theoretic Driven Compression via Adaptive Structural Pruning](https://arxiv.org/abs/2511.19518) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Explainable Fusion and Balanced Learning in Multimodal Sentiment Analysis](https://arxiv.org/abs/2504.12151) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards LLM-Empowered Fine-Grained Speech Descriptors for Explainable Emotion Recognition](https://arxiv.org/abs/2505.23236) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Minimal Causal Representations for Human Multimodal Language Understanding](https://arxiv.org/abs/2509.21805) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards the Generalization of Multi-view Learning: An Information-theoretical Analysis](https://arxiv.org/abs/2501.16768) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [TreeQ: Pushing the Quantization Boundary of Diffusion Transformer via Tree-Structured Mixed-Precision Search](https://arxiv.org/abs/2512.06353) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Tree structure guided graph neural networks for soft sensing and anomaly regulation](https://doi.org/10.1088/1361-6501/ae2aff) | 2025 | Measurement Science and Technology | — | — | Metadata verified | metadata_api |
-| [Tuning without Peeking: Provable Generalization Bounds and Robust LLM Post-Training](https://arxiv.org/abs/2507.01752) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Turbulence as Record Overflow The Structural Origin of Chaos and Pattern Formation](https://doi.org/10.5281/zenodo.18084457) | 2025 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
-| [Two Facets of the Same Optimization Coin: Model Degradation and Representation Collapse in Graph Foundation Models](https://arxiv.org/abs/2509.08401) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

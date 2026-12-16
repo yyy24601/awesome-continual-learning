@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Hierarchical Abstraction Enables Human-Like 3D Object Recognition in Deep Learning Models](https://arxiv.org/abs/2507.09830) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Hierarchical Attention for Sparse Volumetric Anomaly Detection in Subclinical Keratoconus](https://arxiv.org/abs/2512.03346) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [High Dimensional Sparse Canonical Correlation Analysis for Elliptical Symmetric Distributions](https://arxiv.org/abs/2504.13018) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [How weak are weak factors? Uniform inference for signal strength in signal plus noise models](https://arxiv.org/abs/2507.18554) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Hybrid Image Resolution Quality Metric (HIRQM):A Comprehensive Perceptual Image Quality Assessment Framework](https://arxiv.org/abs/2505.02001) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Identifying multi-omics interactions for lung cancer drug targets discovery using Kernel Machine Regression](https://doi.org/10.3390/app152111506) | 2025 | Applied Sciences | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Identifying Prompted Artist Names from Generated Images](https://arxiv.org/abs/2507.18633) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -200,7 +204,3 @@
 | [Quantifying Feature Space Universality Across Large Language Models via Sparse Autoencoders](https://arxiv.org/abs/2410.06981) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Ranking Plausible Patches by Historic Feature Frequencies](https://arxiv.org/abs/2407.17240) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Rates of convergence in CLT and ASIP for sequences of expanding maps](https://arxiv.org/abs/2401.08802) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Recurrent Joint Embedding Predictive Architecture with Recurrent Forward Propagation Learning](https://arxiv.org/abs/2411.16695) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Refining Remote Photoplethysmography Architectures using CKA and Empirical Methods](https://arxiv.org/abs/2401.04801) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Regularised Canonical Correlation Analysis: graphical lasso, biplots and beyond](https://arxiv.org/abs/2403.02979) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Representational Transfer Learning for Matrix Completion](https://arxiv.org/abs/2412.06233) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

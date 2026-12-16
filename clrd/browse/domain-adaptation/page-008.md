@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Towards Real-world Lens Active Alignment with Unlabeled Data via Domain Adaptation](https://arxiv.org/abs/2601.03718) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards Real-World RUL Prediction for Aircraft Compressors Under Variable Conditions with Physics-Guided Domain Adaptation](https://arxiv.org/abs/2607.24809) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Towards regularized learning from functional data with covariate shift](https://arxiv.org/abs/2601.21019) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Robust Deep Learning-based Rumex Obtusifolius Detection from Drone Images](https://arxiv.org/abs/2604.25316) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Robust Uncertainty-Aware Speaker Modeling](https://arxiv.org/abs/2607.04937) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Towards Scalable Customization and Deployment of Multi-Agent Systems for Enterprise Applications](https://arxiv.org/abs/2606.18502) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -201,6 +204,3 @@
 | [A Structured Review and Quantitative Profiling of Public Brain MRI Datasets for Foundation Model Development](https://doi.org/10.3390/jimaging11120454) | 2025 | Journal of Imaging | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [A Survey on Post-training of Large Language Models](https://arxiv.org/abs/2503.06072) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [A Survey on Vietnamese Document Analysis and Recognition: Challenges and Future Directions](https://arxiv.org/abs/2506.05061) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Asymmetrical Latent Representation for Individual Treatment Effect Modeling](https://arxiv.org/abs/2501.14006) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Asymmetric Co-Training for Source-Free Few-Shot Domain Adaptation](https://arxiv.org/abs/2502.14214) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [A Tale of Two Experts: Cooperative Learning for Source-Free Unsupervised Domain Adaptation](https://arxiv.org/abs/2509.22229) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

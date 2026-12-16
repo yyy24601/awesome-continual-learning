@@ -4,6 +4,12 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Control Laguerre Tessellation: Semi-discrete Optimal Transport Over Control Systems](https://doi.org/10.1109/lcsys.2026.3741511) | 2026 | IEEE Control Systems Letters | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
+| [Controlla: Learning Controllability via Graph-Constrained Latent Geometry](https://arxiv.org/abs/2605.16603) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convergence Framework for Monotone Discretizations of Prescribed Jacobian Equations on Unbounded Subsets of Euclidean Space](https://arxiv.org/abs/2612.12322) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convergence of empirical subgradients for optimal transport-based objectives](https://arxiv.org/abs/2605.28134) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convergence of potential-preserving annealed Sinkhorn algorithm](https://arxiv.org/abs/2611.30984) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Convergence of the Sinkhorn Riemannian metric for finitely supported measures](https://arxiv.org/abs/2609.14651) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convergence Rates for Distribution Matching with Sliced Optimal Transport](https://arxiv.org/abs/2602.10691) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Convex extensions and optimal transport](https://hal.science/hal-05413245) | 2026 | HAL | — | — | Metadata verified | metadata_api |
 | [Convex Potential Learning for Optimal Transport Between Medical Images](https://arxiv.org/abs/2610.37844) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -12,7 +18,9 @@
 | [CORE: In-Context Reconstruction for Unified Tabular Anomaly Detection](https://arxiv.org/abs/2607.27615) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Correcting CondOT: Exact Finite-Step Sampling in Gaussian Flow Matching](https://arxiv.org/abs/2609.39488) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [CosmosAlign: Adapting a World Foundation Model for Generative Traffic Video Forecasting](https://arxiv.org/abs/2608.07693) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Cost and Domain Conditions for Regularity in Semi-Discrete Optimal Transport](https://arxiv.org/abs/2612.22265) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [COT-FM: Cluster-wise Optimal Transport Flow Matching](https://arxiv.org/abs/2603.13395) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Coulomb Fluctuations Reach √(2N) with Macroscopic Electron Jumps in Positive Ions](https://doi.org/10.5281/zenodo.25159022) | 2026 | Hexagon | — | — | Metadata verified | metadata_api |
 | [Counterexamples and Sufficient Conditions: Comments on &quot;Optimally-Transported Generalized Method of Moments&quot;](https://arxiv.org/abs/2609.20260) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Counterfactually Fair Regression via Optimal Transport](https://arxiv.org/abs/2605.28251) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Counting Trees from Satellite Imagery with Noisy Supervision](https://arxiv.org/abs/2606.24786) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -55,7 +63,7 @@
 | [Debiasing optimal transport: classical and entropic](https://arxiv.org/abs/2604.19981) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [deblais: A Network Simplex for Exact Optimal Transport in Linear Memory](https://arxiv.org/abs/2612.10976) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decision-Focused Optimal Transport](https://arxiv.org/abs/2602.02800) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Decoding cell signaling via optimal transport and information theory](https://arxiv.org/abs/2602.18028) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Decoding cell signaling via optimal transport and information theory](https://doi.org/10.1038/s41467-026-79873-z) | 2026 | Nature Communications | — | — | Metadata verified | metadata_api |
 | [Decomposing Earth Embeddings with Sparse Autoencoders](https://arxiv.org/abs/2611.11398) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupled Motion Representation Learning for Moving Infrared Small Target Detection](https://arxiv.org/abs/2606.15286) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Decoupled Structure-Feature Alignment via Alternating Optimization for Graph Learning](https://arxiv.org/abs/2607.11577) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -163,6 +171,7 @@
 | [Empirical optimal transport potentials: fast rates and a functional central limit theorem](https://arxiv.org/abs/2608.00649) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Empowering Heterogeneous Graph Foundation Models via Decoupled Relation Alignment](https://arxiv.org/abs/2605.00731) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [EMS Coreset: An Efficient Expectation-Maximization Algorithm for Sinkhorn Coreset](https://arxiv.org/abs/2608.16101) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Endpoint Curved Kakeya--Brascamp--Lieb Inequalities and Low Regularity](https://arxiv.org/abs/2612.20799) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [End-to-end Feature Alignment: A Simple CNN with Intrinsic Class Attribution](https://arxiv.org/abs/2603.25798) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Enhancing time-frequency resolution with optimal transport and barycentric fusion of multiple spectrogram](https://arxiv.org/abs/2604.15055) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Entropic Martingale Optimal Transport with Wasserstein Relaxed Marginal Constraints](https://arxiv.org/abs/2611.08743) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -195,12 +204,3 @@
 | [EVL-ECG: Efficient ECG Interpretation With Multi-Aspect Heterogeneous Knowledge Distillation](https://arxiv.org/abs/2605.29977) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact Common Information and Exact Channel Synthesis for Correlated Gaussian Sources](https://arxiv.org/abs/2608.26012) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Exact Optimal Transport by Matching](https://arxiv.org/abs/2610.04085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Exact regions for the symmetrized Blest coefficient](https://arxiv.org/abs/2611.08026) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Existence, Equivalence, and Convergence of Unbalanced Optimal Transport](https://arxiv.org/abs/2610.41321) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Existence of periodic measure-valued solutions to the nonlocal continuity equation via optimal transport](https://arxiv.org/abs/2602.19692) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Existence of $q$-Bass martingales in the semidiscrete setting](https://arxiv.org/abs/2607.15872) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Expected Batch Optimal Transport Plans and Consequences for Flow Matching](https://arxiv.org/abs/2605.12174) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Experimental demonstration of low-speckle computer-generated holography using fast optimal-transport initialization](https://doi.org/10.1364/oe.621056) | 2026 | Optics Express | — | — | Conflict | metadata_api |
-| [Experimental demonstration of low-speckle computer-generated holography using fast optimal-transport initialization](https://doi.org/10.6084/m9.figshare.c.8848570) | 2026 | Figshare | — | — | Conflict | metadata_api |
-| [Explainable Interictal Epileptiform Discharge Detection Method Based on Scalp EEG and Retrieval-Augmented Generation](https://arxiv.org/abs/2602.14170) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Explicitly Aligned Multi-View Breast Cancer Risk Prediction from Variable-Length Screening Histories](https://arxiv.org/abs/2610.16329) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

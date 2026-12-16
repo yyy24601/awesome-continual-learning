@@ -4,6 +4,9 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ThiNet: A Filter Level Pruning Method for Deep Neural Network Compression](https://arxiv.org/abs/1707.06342) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [To prune, or not to prune: exploring the efficacy of pruning for model compression](https://arxiv.org/abs/1710.01878) | 2017 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Training Shallow and Thin Networks for Acceleration via Knowledge Distillation with Conditional Adversarial Networks](https://arxiv.org/abs/1709.00513) | 2017 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Binarized Neural Networks: Training Deep Neural Networks with Weights and Activations Constrained to +1 or -1](https://arxiv.org/abs/1602.02830) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Deep Model Compression: Distilling Knowledge from Noisy Teachers](https://arxiv.org/abs/1610.09650) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Designing Energy-Efficient Convolutional Neural Networks using Energy-Aware Pruning](https://arxiv.org/abs/1611.05128) | 2016 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

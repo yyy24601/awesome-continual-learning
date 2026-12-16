@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Recurrent Joint Embedding Predictive Architecture with Recurrent Forward Propagation Learning](https://arxiv.org/abs/2411.16695) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Refining Remote Photoplethysmography Architectures using CKA and Empirical Methods](https://arxiv.org/abs/2401.04801) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Regularised Canonical Correlation Analysis: graphical lasso, biplots and beyond](https://arxiv.org/abs/2403.02979) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Representational Transfer Learning for Matrix Completion](https://arxiv.org/abs/2412.06233) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Representation Similarity: A Better Guidance of DNN Layer Sharing for Edge Computing without Training](https://doi.org/10.1145/3636534.3695903) | 2024 | Proceedings of the 30th Annual International Conference on Mobile Computing and Networking | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Reprogramming Distillation for Medical Foundation Models](https://arxiv.org/abs/2407.06504) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Resonant inelastic X-ray scattering in the topological semimetal FeSi](https://doi.org/10.1103/physrevb.110.245137) | 2024 | Physical Review B | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

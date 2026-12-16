@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [MultiTab: A Scalable Foundation for Multitask Learning on Tabular Data](https://arxiv.org/abs/2511.09970) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MultiTaskDeltaNet: Change Detection-based Image Segmentation for Operando ETEM with Application to Carbon Gasification Kinetics](https://arxiv.org/abs/2507.16803) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-Task Dense Prediction Fine-Tuning with Mixture of Fine-Grained Experts](https://doi.org/10.1145/3746027.3755586) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Multi-task Domain Adaptation for Computation Offloading in Edge-intelligence Networks](https://arxiv.org/abs/2501.07585) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [Urban Representation Learning for Fine-grained Economic Mapping: A Semi-supervised Graph-based Approach](https://arxiv.org/abs/2505.11645) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Urinary Tract Infection Detection in Digital Remote Monitoring: Strategies for Managing Participant-Specific Prediction Complexity](https://arxiv.org/abs/2502.17484) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [VADMamba: Exploring State Space Models for Fast Video Anomaly Detection](https://doi.org/10.1109/icme59968.2025.11209020) | 2025 | IEEE International Conference on Multimedia and Expo (ICME) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [VinDr-CXR-VQA: A Visual Question Answering Dataset for Explainable Chest X-Ray Analysis with Multi-Task Learning](https://arxiv.org/abs/2511.00504) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

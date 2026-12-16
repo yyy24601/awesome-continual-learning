@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Measuring Users&#x27; Security and Privacy Concerns About Third-Party Community Bots on Discord](https://arxiv.org/abs/2610.36626) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MEDALLION: Manifold Embedding Distillation and Attributions for Low-dimensional Latent InterpretatiON](https://arxiv.org/abs/2611.08767) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedCore: Boundary-Preserving Medical Core Pruning for MedSAM](https://arxiv.org/abs/2605.13688) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MedThink: Enhancing Diagnostic Accuracy in Small Models via Teacher-Guided Reasoning Correction](https://arxiv.org/abs/2605.08094) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -77,6 +78,7 @@
 | [NeuralLVC: Neural Lossless Video Compression via Masked Diffusion with Temporal Conditioning](https://doi.org/10.1145/3767308.3835727) | 2026 | Proceedings of the 34th ACM International Conference on Multimedia | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [Neural Network Compression by Approximate Differential Equivalence](https://arxiv.org/abs/2606.01402) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Network Compression Method Integrating Pretraining-Free Pruning and Self-Learned Quantization](https://doi.org/10.3778/j.issn.1673-9418.2510039) | 2026 | Jisuanji kexue yu tansuo | — | — | Metadata verified | metadata_api |
+| [Neural Network Compression of Polyconvex Envelopes of Isotropic Functions](https://doi.org/10.5281/zenodo.25187941) | 2026 | Zenodo (CERN European Organization for Nuclear Research) | — | — | Metadata verified | metadata_api |
 | [Neural Network Conversion of Machine Learning Pipelines](https://arxiv.org/abs/2603.25699) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Neural Networks With Dense Computational Graphs Are Not Universal Approximators](https://arxiv.org/abs/2602.07618) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [NeuroGuard: Neural Gradient Update Aware of Representation Damage](https://arxiv.org/abs/2608.08068) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [Rank-Reliable Teacher-Guided Fitness Approximation for Expensive Evolutionary Optimization: A TinyML Architecture Search Study](https://arxiv.org/abs/2609.30553) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Raon-Speech Technical Report](https://arxiv.org/abs/2605.23912) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [RAPID: Increasing Efficiency of Internal Distillation via Randomized Methods](https://arxiv.org/abs/2611.04081) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RapidMitDet: Boosting Computational Efficiency for Mitosis Detection via Magnification Alignment](https://arxiv.org/abs/2611.08542) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RAP: KV-Cache Compression via RoPE-Aligned Pruning](https://arxiv.org/abs/2602.02599) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

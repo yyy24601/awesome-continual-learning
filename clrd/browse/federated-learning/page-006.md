@@ -4,6 +4,10 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Federated and Personalized Federated Learning for Cross-Machine Bearing Fault Diagnosis in Smart Manufacturing](https://doi.org/10.21203/rs.3.rs-11563225/v1) | 2026 | Research Square | — | — | Metadata verified | metadata_api |
+| [Federated Art Chase: Privacy Leakage and Data Poisoning in Federated Fine-Tuning](https://arxiv.org/abs/2610.21547) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated Attack Campaign Detection via Contrastive Encoding of Threat Indicators in Gradient Updates](https://arxiv.org/abs/2609.04815) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Federated attention for collective intelligence in large language models](https://doi.org/10.1073/pnas.2623763123) | 2026 | Proceedings of the National Academy of Sciences | — | — | Metadata verified | metadata_api |
 | [Federated Balanced Learning](https://arxiv.org/abs/2601.14042) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Federated Binary Gating with Server-Side Vision-Language Inference for Surveillance Anomaly Classification](https://doi.org/10.1109/avss69871.2026.11814860) | 2026 | International Conference on Advanced Visual and Signal-Based Systems (AVSS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FederatedBytes: Tokenizer-Free, Byte-Level Small Language Models for Efficient Multimodal Federated Learning](https://arxiv.org/abs/2610.22906) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -167,6 +171,7 @@
 | [FedPBS: Proximal-Balanced Scaling Federated Learning Model for Robust Personalized Training for Non-IID Data](https://arxiv.org/abs/2603.13909) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedPCD: Priority-Constrained Federated Aggregation](https://arxiv.org/abs/2610.13508) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedPDPO: Federated Personalized Direct Preference Optimization for Large Language Model Alignment](https://arxiv.org/abs/2603.19741) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [FedPDS: Dual-Path Personalized Federated Learning Under Dynamic Class-Proportion Shift](https://arxiv.org/abs/2612.22223) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | curated_label |
 | [FedPGT: Progressive Gradient Transmission for Vehicular Federated Learning over Time-Varying Channels](https://arxiv.org/abs/2609.18089) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedPLT: Scalable, Resource-Efficient, and Heterogeneity-Aware Federated Learning via Partial Layer Training](https://arxiv.org/abs/2605.02337) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedPrism: Adaptive Personalized Federated Learning under Non-IID Data](https://arxiv.org/abs/2603.08252) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -199,8 +204,3 @@
 | [FedSPM: Routing-Enabled Federated Learning under Dual Heterogeneity via Semiparametric Mixture](https://arxiv.org/abs/2607.04085) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [FedSpy-LLM: Towards Scalable and Generalizable Data Reconstruction Attacks from Gradients on LLMs](https://doi.org/10.1109/satml68715.2026.00070) | 2026 | IEEE Conference on Secure and Trustworthy Machine Learning (SaTML) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
 | [FedSQ: Optimized Weight Averaging via Fixed Gating](https://doi.org/10.1109/flics70075.2026.11621960) | 2026 | 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS) | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |
-| [FedStain: Modeling Higher-Order Stain Statistics for Federated Domain Generalization in Computational Pathology](https://arxiv.org/abs/2605.14590) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedSteer: Taming Extreme Gradient Staleness in Federated Learning with Corrective Projections and Caching](https://arxiv.org/abs/2606.10124) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedSurrogate: Backdoor Defense in Federated Learning via Layer Criticality and Surrogate Replacement](https://arxiv.org/abs/2605.11122) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedSwitch: Federated Region Classification From Wireless Channel Measurements](https://arxiv.org/abs/2610.03523) | 2026 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [FedSym: A Symbolic Framework for Communication-Efficient Federated Learning](https://eprints.whiterose.ac.uk/id/eprint/248004/) | 2026 | White Rose Research Online (University of Leeds, The University of Sheffield, University of York) | — | — | Metadata verified | metadata_api |

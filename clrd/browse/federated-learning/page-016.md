@@ -4,6 +4,14 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Adaptive Gradient Sparsification for Efficient Federated Learning: An Online Learning Approach](https://arxiv.org/abs/2001.04756) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [(&#42;) Adaptive Personalized Federated Learning](https://arxiv.org/abs/2003.13461) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Addressing Class Imbalance in Federated Learning](https://arxiv.org/abs/2008.06217) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Distributed Trust Framework for Privacy-Preserving Machine Learning](https://doi.org/10.1007/978-3-030-58986-8_14) | 2020 | Lecture Notes in Computer Science | — | — | Conflict | metadata_api |
+| [A Federated Learning Framework for Healthcare IoT devices](https://arxiv.org/abs/2005.05083) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [A Framework for Evaluating Gradient Leakage Attacks in Federated Learning](https://arxiv.org/abs/2004.10397) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [An Accuracy-Lossless Perturbation Method for Defending Privacy Attacks in Federated Learning](https://arxiv.org/abs/2002.09843) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
+| [An Accurate, Scalable and Verifiable Protocol for Federated Differentially Private Averaging](https://arxiv.org/abs/2006.07218) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [An Efficiency-boosting Client Selection Scheme for Federated Learning with Fairness Guarantee](https://doi.org/10.1109/tpds.2020.3040887) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [An Efficient Framework for Clustered Federated Learning](https://arxiv.org/abs/2006.04088) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [An On-Device Federated Learning Approach for Cooperative Model Update between Edge Devices](https://doi.org/10.1109/access.2021.3093382) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
@@ -196,11 +204,3 @@
 | [Proxy Experience Replay: Federated Distillation for Distributed Reinforcement Learning](https://arxiv.org/abs/2005.06105) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Real-Time Edge Intelligence in the Making: A Collaborative Learning Framework via Federated Meta-Learning](https://arxiv.org/abs/2001.03229) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Real-time Federated Evolutionary Neural Architecture Search](https://arxiv.org/abs/2003.02793) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Resource Management for Blockchain-enabled Federated Learning: A Deep Reinforcement Learning Approach](https://arxiv.org/abs/2004.04104) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [R-GAP: Recursive Gradient Attack on Privacy](https://arxiv.org/abs/2010.07733) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robust Federated Learning: The Case of Affine Distribution Shifts](https://arxiv.org/abs/2006.08907) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Robust Federated Recommendation System](https://arxiv.org/abs/2006.08259) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Robustness analytics to data heterogeneity in edge computing](https://arxiv.org/abs/2002.05038) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Robustness and Personalization in Federated Learning: A Unified Approach via Regularization](https://arxiv.org/abs/2009.06303) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [RPN: A Residual Pooling Network for Efficient Federated Learning](https://arxiv.org/abs/2001.08600) | 2020 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
-| [Salvaging Federated Learning by Local Adaptation](https://arxiv.org/abs/2002.04758) | 2020 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

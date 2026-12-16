@@ -4,6 +4,19 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Transfer Learning in Latent Contextual Bandits with Covariate Shift Through Causal Transportability](https://arxiv.org/abs/2502.20153) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning in Physics-Informed Neural Networks: Full Fine-Tuning, Lightweight Fine-Tuning, and Low-Rank Adaptation](https://arxiv.org/abs/2502.00782) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer learning in Scalable Graph Neural Network for Improved Physical Simulation](https://arxiv.org/abs/2502.06848) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning of CATE with Kernel Ridge Regression](https://doi.org/10.1080/01621459.2026.2719040) | 2025 | Journal of the American Statistical Association | — | — | Metadata verified | metadata_api |
+| [Transfer learning of many-body electronic correlation entropy from local measurements](https://doi.org/10.1103/st7y-4qgl) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning of Surrogate Models: Integrating Domain Warping and Affine Transformations](https://arxiv.org/abs/2501.18344) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning of Surrogate Models via Domain Affine Transformation Across Synthetic and Real-World Benchmarks](https://arxiv.org/abs/2501.14012) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning of Tabular Data by Finetuning Large Language Models](https://arxiv.org/abs/2501.06863) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning Strategies for Pathological Foundation Models: A Systematic Evaluation in Brain Tumor Classification](https://arxiv.org/abs/2501.11014) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning through Enhanced Sufficient Representation: Enriching Source Domain Knowledge with Target Data](https://arxiv.org/abs/2502.20414) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning Under High-Dimensional Network Convolutional Regression Model](https://arxiv.org/abs/2504.19979) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer Learning via Auxiliary Labels with Application to Cold-Hardiness Prediction](https://arxiv.org/abs/2504.13142) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [Transfer learning via Regularized Linear Discriminant Analysis](https://arxiv.org/abs/2501.02411) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer Neyman-Pearson Algorithm for Outlier Detection](https://arxiv.org/abs/2501.01525) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transfer of Structural Knowledge from Synthetic Languages](https://arxiv.org/abs/2505.15769) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Transferring Graph Neural Networks for Soft Sensor Modeling using Process Topologies](https://doi.org/10.69997/sct.185977) | 2025 | Systems and Control Transactions | — | — | Metadata verified | bibliographic_index_crossref_exact_title_year |

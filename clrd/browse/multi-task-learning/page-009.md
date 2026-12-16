@@ -4,6 +4,7 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [ROCOv2: Radiology Objects in COntext Version 2, an Updated Multimodal Image Dataset](https://doi.org/10.1038/s41597-024-03496-6) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [S3Net: Innovating Stereo Matching and Semantic Segmentation with a Single-Branch Semantic Stereo Network in Satellite Epipolar Imagery](https://doi.org/10.1109/igarss53475.2024.10640492) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Multitask Learning Using Gradient-based Estimation of Task Affinity](https://doi.org/10.1145/3637528.3671835) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Scalable Training of Trustworthy and Energy-Efficient Predictive Graph Foundation Models for Atomistic Materials Modeling: A Case Study with HydraGNN](https://doi.org/10.1007/s11227-025-07029-9) | 2024 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -203,4 +204,3 @@
 | [End-to-end multi-task learning with attention](https://arxiv.org/abs/1803.10704) | 2018 | arXiv (formal venue unconfirmed) | — | — | Conflict | — |
 | [Evolutionary architecture search for deep multitask networks](https://arxiv.org/abs/1803.03745) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Gradient Adversarial Training of Neural Networks](https://arxiv.org/abs/1806.08028) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [PAD-Net: Multi-tasks Guided Prediction-and-Distillation Network for Simultaneous Depth Estimation and Scene Parsing](https://arxiv.org/abs/1805.04409) | 2018 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |

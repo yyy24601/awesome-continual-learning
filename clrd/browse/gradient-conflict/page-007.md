@@ -4,6 +4,8 @@
 
 | Paper | Year | Venue | CCF | ICORE | Status | Venue evidence |
 |---|---:|---|---|---|---|---|
+| [Maritime Communication in Evaporation Duct Environment with Ship Trajectory Optimization](https://arxiv.org/abs/2510.06946) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
+| [MASC: Integrated Sensing and Communications for the Martian Internet of Space](https://arxiv.org/abs/2506.16198) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MasHost Builds It All: Autonomous Multi-Agent System Directed by Reinforcement Learning](https://arxiv.org/abs/2506.08507) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [MatLLMSearch: Crystal Structure Discovery with Evolution-Guided Large Language Models](https://arxiv.org/abs/2502.20933) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Maximum Dispersion, Maximum Concentration: Enhancing the Quality of MOP Solutions](https://doi.org/10.1007/978-3-032-15984-7_11) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
@@ -202,5 +204,3 @@
 | [TOAST: Task-Oriented Adaptive Semantic Transmission over Dynamic Wireless Environments](https://arxiv.org/abs/2506.21900) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Topology optimization of decoupling feeding networks for antenna arrays](https://doi.org/10.1109/tap.2025.3621265) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
 | [Toward Autonomous and Efficient Cybersecurity: A Multi-Objective AutoML-based Intrusion Detection System](https://doi.org/10.1109/tmlcn.2025.3631379) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards a Rigorous Understanding of the Population Dynamics of the NSGA-III: Tight Runtime Bounds](https://arxiv.org/abs/2511.07125) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
-| [Towards Fast LLM Fine-tuning through Zeroth-Order Optimization with Projected Gradient-Aligned Perturbations](https://arxiv.org/abs/2510.18228) | 2025 | arXiv (formal venue unconfirmed) | — | — | Metadata verified | — |
